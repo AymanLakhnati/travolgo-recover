@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"one-night hotel room in Istanbul near Sultanahmet, halal food, 14th of the month\",\"budget_mad\":2360}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "one-night hotel room in Istanbul near Sultanahmet, halal food, 14th of the month",
+  "budget_mad": 2360
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"one-night hotel room in Istanbul near Sultanahmet, halal food, 14th of the month\",\"budget_mad\":2360}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 724,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 1526
+}

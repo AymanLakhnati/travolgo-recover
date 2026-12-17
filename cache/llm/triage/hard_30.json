@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"4-star hotel in Marrakech near Jemaa el Fna, 2 nights, couple, breakfast included\",\"budget_mad\":920}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "4-star hotel in Marrakech near Jemaa el Fna, 2 nights, couple, breakfast included",
+  "budget_mad": 920
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"4-star hotel in Marrakech near Jemaa el Fna, 2 nights, couple, breakfast included\",\"budget_mad\":920}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 392,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 1452
+}

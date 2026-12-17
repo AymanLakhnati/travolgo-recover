@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"مب فاهم وايد 😅 كم السعر لليله؟\",\"lost_revenue_mad\":2000,\"recoverability\":74,\"summary\":\"The Gulf Arabic-speaking customer kept struggling with the bot's English-only replies and never completed booking details before drifting to an unanswered side question.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca, 12–17, 5 nights, writing in Gulf Arabic.\",\"Bot answered every message in English despite consistent Arabic input.\",\"Customer signalled confusion repeatedly: 'مب فاهم وايد', asked what 'cancelation' and 'proceed' mean.\",\"Customer never gave name or email; the last message, a side question, went unanswered.\",\"Language beats missing_info: the bot answered the facts, but the customer could not follow them.\",\"Sindbad Beach at 400 MAD x 5 = 2,000 MAD; high interest, an Arabic follow-up should close it.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "مب فاهم وايد 😅 كم السعر لليله؟",
+  "lost_revenue_mad": 2000,
+  "recoverability": 74,
+  "summary": "The Gulf Arabic-speaking customer kept struggling with the bot's English-only replies and never completed booking details before drifting to an unanswered side question.",
+  "reasoning_steps": [
+   "Customer wanted a single room in Casablanca, 12–17, 5 nights, writing in Gulf Arabic.",
+   "Bot answered every message in English despite consistent Arabic input.",
+   "Customer signalled confusion repeatedly: 'مب فاهم وايد', asked what 'cancelation' and 'proceed' mean.",
+   "Customer never gave name or email; the last message, a side question, went unanswered.",
+   "Language beats missing_info: the bot answered the facts, but the customer could not follow them.",
+   "Sindbad Beach at 400 MAD x 5 = 2,000 MAD; high interest, an Arabic follow-up should close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS5AkKEAgkGAI4AUIIdGhpbmtpbmcSDME6kfFCKOZyGXyb3xoM9Xc3SDxIBOCR39FNIjBBMqxSBzquE7OSE/u6p5wf0bJL/8VeWu+JTbJ47nTymBMNUGcPlD4t79Hp2O6U+mYqgQlr48TijNU38hQ0BiLX2BZmYK1KU8YDH8IdK7lLzyNDjb6KzziNt4JLkAs3PYbgGqVjmLt+PGuQ9DDTSu7ErIBvx7OQgeTBrs1Vc2LnxpfRbHSHD7yxgpI5+9xM7vInmGQfPNQd0lxgHrocsGsLfHwNMY+qLV9GbyIDB38/jkfaCqy2wSyjknbMo/gBl1vv8edBb9N1WLOVSOtnhbA5yWxwaCGI1N9M3m4tu0zOhHvWIw7Wb4QdmhZqFSG0dypE2duMpKWY+qVXEXLNehT6kG+y3gTNnu81a8fWXc0+0MGhAt0kXKoKpZQb1rwFHCcQmcLL/M0jnxtI5zlpuPidaYSUixu3N2OzaKlABk/DvijiPSf7ixiZlFJBfuvyjaHoBjez1mhaFqrMaUgTARKDjmwdN29oALMyi546V+6Eg8Lsglt8IT6n7pvZ8qp4Sirn8+Xce9WlgnL+dwN9C5pTIw+cgdjTQuT65CHi1Y23MytUwALgzDUCi3mEiqFGdBTibvMpcH0kNv84yjSU3nCe4h7RDGivxXpKgG2gluj4QDUSI+ca40xqhQn7zWTxFxadym+A3Y/3+Nuh6WATA8/zx6w1VTXhmNN9fsxoBF4hQeFCnNz1ex7XBc/76eiytZ8vAVbYYur7KkFt7fYO/UxoQ6wuG78PdeCfcND6U9G2d+CrtdutENgTjng/J932RugRbySPcZJz3lO8PH+Fc7yTRQgr6/znzWKBKS5p8KRBNAjpmP0acAwZLaGfdkuxiFaCR4jMogLYcVtMK0sqkctkhPI/uN+yomfW6OzW2f9b43Bv4QfkVz9iLjgPfg4iJ+yra8SW7rZUHjzoAXBa2zQ/465xaIPdrGzUb6Vg38HN60nz+eY48HkCfgaRLdZQabBjqm2rWtjsbj+7iyv0WT3HGw974OZ0jidpjHC5tIP2fVMlAelNwFgeMeFEk3R2A53kHdhhYGhKti3J971GW2qH6IrrvKXKCyc5vK/dnSjUIneXQSTOuROm6llnJ+uy+WrvoUETsYaL2st9DmP6ZrMe/Sd2U8cXZPCEoRCoOGWxu+nFwYrM4TOgVI6NM8k2JuUIDFSrFQ19qhCcxnxeNI0Myw879bDrW+8S5RbT0FeessVTEzjDaE0ZdXMLAbZ9XlP2Cot7YmasPmT1op9m/hnx0ih7yGp6VQzHtwTJCPtD/CKJyIGU+Xvi/IcNptY0Zt9H2eOQNE++mvuXbwXvfLh5HNYCwigY0qsVbT/ylFFPZ6caTAEjphJzuHXqp6t3LELIz4zMBfTcX10tgNvXEjTCQId51wNQoXtUwD2Gdk+u+dtvrF306V3WE4UU9e61pE5xAliXFTdv81PkHb65Vu0vhmlMq1XXdQPhTZXuS04ZF4n9vDuvQc4U2nxeMbu5N9NuubmvQ281Qyw6yHISGrbo7B6Uzpac6sqKtPLfLokhv51yKYKpm9/9f+s4V6KfQX9JR+wDsNdmmu1sdTYhWeZITyoHDeh9gneHgY5eKvM3x+Ycwd9ScPkRFOXeeQ0TYgZAzio0GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"مب فاهم وايد 😅 كم السعر لليله؟\",\"lost_revenue_mad\":2000,\"recoverability\":74,\"summary\":\"The Gulf Arabic-speaking customer kept struggling with the bot's English-only replies and never completed booking details before drifting to an unanswered side question.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca, 12–17, 5 nights, writing in Gulf Arabic.\",\"Bot answered every message in English despite consistent Arabic input.\",\"Customer signalled confusion repeatedly: 'مب فاهم وايد', asked what 'cancelation' and 'proceed' mean.\",\"Customer never gave name or email; the last message, a side question, went unanswered.\",\"Language beats missing_info: the bot answered the facts, but the customer could not follow them.\",\"Sindbad Beach at 400 MAD x 5 = 2,000 MAD; high interest, an Arabic follow-up should close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 664,
+  "out": 592,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015348,
+ "latency_ms": 6345
+}

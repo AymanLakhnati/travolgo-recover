@@ -1,0 +1,62 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salut, je cherche un hotel a dubai pour 2 nuits, 2 chambres svp\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam et bienvenue chez TravolGo 😊 Pour Dubai je vous propose le Desert Rose Beach Hotel (5 étoiles) à 1930 MAD la nuit par chambre. Vous voulez quelles dates ?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"ok pas mal. est ce que le petit dej est inclus et ya une piscine privée plage?? on est avec des amies hijabi donc faut que ce soit tranquille\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Merci pour votre message 🙏 Je n'ai pas le détail exact du petit déjeuner ni de l'accès plage pour cet hôtel pour le moment. Je peux bloquer les 2 chambres pour vous en attendant ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ah ok donc tu sais pas.. c'est un peu bizarre quand meme\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"et je paye comment? faut payer tt de suite avant?? je vois aucun avis nulle part sur ce Desert Rose, jamais entendu parler. cest bien réel ton site ou c'est une arnaque 😅 desolée mais jai peur\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Je comprends 🙏 Le paiement se fait en ligne pour confirmer la réservation : 2 nuits x 2 chambres, soit 7720 MAD au total au tarif de 1930 MAD/nuit. Voulez-vous que je vous envoie le lien ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"hmm jvais en parler avec mon mari et mes copines dabord, je te redis si ils sont ok. merci\",\"gap_minutes\":5}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut, je cherche un hotel a dubai pour 2 nuits, 2 chambres svp",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam et bienvenue chez TravolGo 😊 Pour Dubai je vous propose le Desert Rose Beach Hotel (5 étoiles) à 1930 MAD la nuit par chambre. Vous voulez quelles dates ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "ok pas mal. est ce que le petit dej est inclus et ya une piscine privée plage?? on est avec des amies hijabi donc faut que ce soit tranquille",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Merci pour votre message 🙏 Je n'ai pas le détail exact du petit déjeuner ni de l'accès plage pour cet hôtel pour le moment. Je peux bloquer les 2 chambres pour vous en attendant ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ah ok donc tu sais pas.. c'est un peu bizarre quand meme",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "et je paye comment? faut payer tt de suite avant?? je vois aucun avis nulle part sur ce Desert Rose, jamais entendu parler. cest bien réel ton site ou c'est une arnaque 😅 desolée mais jai peur",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends 🙏 Le paiement se fait en ligne pour confirmer la réservation : 2 nuits x 2 chambres, soit 7720 MAD au total au tarif de 1930 MAD/nuit. Voulez-vous que je vous envoie le lien ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm jvais en parler avec mon mari et mes copines dabord, je te redis si ils sont ok. merci",
+    "gap_minutes": 5
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salut, je cherche un hotel a dubai pour 2 nuits, 2 chambres svp\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam et bienvenue chez TravolGo 😊 Pour Dubai je vous propose le Desert Rose Beach Hotel (5 étoiles) à 1930 MAD la nuit par chambre. Vous voulez quelles dates ?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"ok pas mal. est ce que le petit dej est inclus et ya une piscine privée plage?? on est avec des amies hijabi donc faut que ce soit tranquille\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Merci pour votre message 🙏 Je n'ai pas le détail exact du petit déjeuner ni de l'accès plage pour cet hôtel pour le moment. Je peux bloquer les 2 chambres pour vous en attendant ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ah ok donc tu sais pas.. c'est un peu bizarre quand meme\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"et je paye comment? faut payer tt de suite avant?? je vois aucun avis nulle part sur ce Desert Rose, jamais entendu parler. cest bien réel ton site ou c'est une arnaque 😅 desolée mais jai peur\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Je comprends 🙏 Le paiement se fait en ligne pour confirmer la réservation : 2 nuits x 2 chambres, soit 7720 MAD au total au tarif de 1930 MAD/nuit. Voulez-vous que je vous envoie le lien ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"hmm jvais en parler avec mon mari et mes copines dabord, je te redis si ils sont ok. merci\",\"gap_minutes\":5}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 279,
+  "out": 685,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007485,
+ "latency_ms": 7594
+}

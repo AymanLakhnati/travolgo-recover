@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":13,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"hadchi tan 3 sa3at w ana ntsnna\",\"lost_revenue_mad\":12880,\"recoverability\":72,\"summary\":\"The customer was ready to book two Marina rooms but waited hours for basic answers, and the bot never acted on the customer's final 'ok' reply.\",\"reasoning_steps\":[\"Customer wanted 2 rooms near Dubai Marina for 4 nights, 4 people, and liked the 4-star offer.\",\"They asked about breakfast and free cancellation, then chased with 'allo?' and said they needed to finish today.\",\"The bot took over 7 hours to answer, then 10 more hours to re-offer, and ignored the final 'ok'.\",\"The answers were good and the price was accepted ('wow mzyan'), so latency beats missing_info or price.\",\"Quoted 1610 MAD per room per night x 2 rooms x 4 nights = 12,880 MAD at stake.\",\"Highly recoverable: the customer's last word was 'ok', so a prompt Darija follow-up could likely close it.\"]}",
+ "data": {
+  "drop_turn": 13,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "hadchi tan 3 sa3at w ana ntsnna",
+  "lost_revenue_mad": 12880,
+  "recoverability": 72,
+  "summary": "The customer was ready to book two Marina rooms but waited hours for basic answers, and the bot never acted on the customer's final 'ok' reply.",
+  "reasoning_steps": [
+   "Customer wanted 2 rooms near Dubai Marina for 4 nights, 4 people, and liked the 4-star offer.",
+   "They asked about breakfast and free cancellation, then chased with 'allo?' and said they needed to finish today.",
+   "The bot took over 7 hours to answer, then 10 more hours to re-offer, and ignored the final 'ok'.",
+   "The answers were good and the price was accepted ('wow mzyan'), so latency beats missing_info or price.",
+   "Quoted 1610 MAD per room per night x 2 rooms x 4 nights = 12,880 MAD at stake.",
+   "Highly recoverable: the customer's last word was 'ok', so a prompt Darija follow-up could likely close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSrgsKEAgkGAI4AUIIdGhpbmtpbmcSDLLCOMh16g4y080NFRoMV1iV8ahpfXH7m9I7IjC+pbDCPgdjmHtyGVoecc/PfNxtM6CPl7gz/6KMJVIxqGZqs5ckp7dsINiV5+mxZvAqywrgHQyrWgFz+jFFMYqujZajWQYFWGQOe0oxGCxuxNjOyZ47p8YGKI7TmmTE+RxrwSnsfpapqPKvz4vQB7cQOSGWqExwJdtas17YqOFwehtg23z1E1O+j3486SOigUxgmu4HaG1hQt76c2x9oUwK3+ftFcNR2mqL8DYTVpEwMKv+YLZubdki68YghqyAQNr5IvsRCkrLJQF8qR/7DxDOSje9c6cTtJ2FqB9US0CRru+jRIDeBv0z5spSglQ0wsduB+qPHgxmjVMafx2VKZ7tCyjoD/CfqiTpbqoi4Z9d8EzyDancBiyDXOJxIOWXxY2fO716p2yOC1eOmsuWFHn4WMboLtTrKcocqP1CprXR07LQMaNLV53G6PPviNKiIIHzfeK0NwoDawRAURY3N98Rn+64EGyAGcvw5k7Ecu7x9+fbxvRPeiuI4+o9sU5TMBu/YDQTh6+1sin1wAlcMYXo0V+SnHrpQUevbo2MVl3e4QtH1us1KQ1Q5Nx/Kqupy5uIt1+t7+93K5QtT9qlRJ8ODV8hR5DKrKOYdHD6Qoi+FFB82YGxJ4yhsH+epHVtkCdEakVD5g0eFj6J2SjF26/aEPrCDhViowRcVkDqFpRxo2NUptqAAVN6rQM6n+MGoKzXCMgJZHP89JYAKR8wjxQYf9WyQ+dVTdclTPSq+mFsH3lm272RzmspbDzdjWvN+ipI42m+cLGEQfFHOI250BIADQYWgSXSLHdWCj1n/Ns8VkoVZpEMPIrWTZMDJlAjh3bSuGbWSym8xZQP2lyBGhL7/QW0KCpJhnL7F3xkpYYs/PVOepB8GsK2LASSVuAag2Gag9K9URxrhHZrAvrzuldBQ5T/3/gxOlZGzYy5BFhbHc0exPvahIGdl23FuX+gRJfIViJ2Acas91rsi3e7bA2QAzlAF6EY2SHMt71jDz7to6xyxb7jIriiU6KWy0NC2zamMsODzJPHvKhOEhifwVmgf8s/wl46qZQhc84RQWJC+IAV4UxW5u3Lcma5pxmk66b2KVPSlg8FtNB+GcKQ1DkLQWzLexKE1glVSk45368GM3U9VoU8zv2uNXWQJUnOycBryONnXn3654IQgx0qgswHM27BMIFjid+lu5JZJVYeYBmTnFwUIvDTdwpjMW0HHK77E4SWYimRmTw+H6GNZDGomoLjds3obGq6lvj5kRjapea5FdMaODQCznkh7ORdtZzJGPQmgI8t2/6i084y0WRhKM/1G26MAyHuZgSn3BEwBFsTrFVM6YzWJwPCyPHgztZUgGIGGG1cIdF1bfJWKJO2T2FAbt4DAsYuSVe8/s8GfVFQJ39OUsM1A1AtRagHkeKlLFZs6Yv/IhdsxjAp7dJC11K16Fnl5szR5d0MJkgrxCT0NdAwyS0XBsj0kpS/wceAPglJ6+kSxzUr+gmOObtmS8Uo678be+lQ6muj2E+/Hr9vIg3hf9uXf4tQNHmPm79CXTW/swtHpp3w9jv7ciIDyW0Ltx2E3W+dDn848dO3ojucifx2zQxPBwsgYczYwzzw0eoMt5M70lvu/wGMw8cyDM6A/CM08dSAWpn0U6XqxolpNpxLmpLuS561RhwNjrspzOgjZg0/fJDP2zHEadFBP2lhJCvM7CGhTxiia7bFHsFcD2DKFonoOxbNRfD9xYplryDXMfWa4VCqIARmmwstFHHe8k2HFD1rO3cq/XcnE8U3HQdK86OD0YHCuBOdoee3wY85O2mc4U+d1co6lJJx/29P+NPn3W+i/2K0z9/AgFF4/YpBuJOi87s7D4RIfGRyrEA+jSanPZ9l7Zmb/BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":13,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"hadchi tan 3 sa3at w ana ntsnna\",\"lost_revenue_mad\":12880,\"recoverability\":72,\"summary\":\"The customer was ready to book two Marina rooms but waited hours for basic answers, and the bot never acted on the customer's final 'ok' reply.\",\"reasoning_steps\":[\"Customer wanted 2 rooms near Dubai Marina for 4 nights, 4 people, and liked the 4-star offer.\",\"They asked about breakfast and free cancellation, then chased with 'allo?' and said they needed to finish today.\",\"The bot took over 7 hours to answer, then 10 more hours to re-offer, and ignored the final 'ok'.\",\"The answers were good and the price was accepted ('wow mzyan'), so latency beats missing_info or price.\",\"Quoted 1610 MAD per room per night x 2 rooms x 4 nights = 12,880 MAD at stake.\",\"Highly recoverable: the customer's last word was 'ok', so a prompt Darija follow-up could likely close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 659,
+  "out": 749,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.018468,
+ "latency_ms": 8174
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"la mashi 5, men 12 l 17 !! kteb lik hadchi lfou9\",\"lost_revenue_mad\":3050,\"recoverability\":62,\"summary\":\"The bot repeatedly misread the request (wrong city, wrong guest count, wrong room count and wrong dates), so the frustrated customer left to consult family.\",\"reasoning_steps\":[\"Customer wanted one double room in Casablanca for 2 adults, nights 12 to 17, and asked for Darija.\",\"The bot offered Marrakech for 1 guest, then 2 rooms, then the 5th as check-in.\",\"Each correction was ignored again; the final offer was still for 1 guest.\",\"The language request was unmet, but the exit line 'ma fhmtini' blames the repeated misreadings.\",\"Oasis Suites was quoted at 610 MAD x 5 nights x 1 room, so 3050 MAD is at stake.\",\"Intent was real and the exit was polite, so a correct Darija offer could likely win it back.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "la mashi 5, men 12 l 17 !! kteb lik hadchi lfou9",
+  "lost_revenue_mad": 3050,
+  "recoverability": 62,
+  "summary": "The bot repeatedly misread the request (wrong city, wrong guest count, wrong room count and wrong dates), so the frustrated customer left to consult family.",
+  "reasoning_steps": [
+   "Customer wanted one double room in Casablanca for 2 adults, nights 12 to 17, and asked for Darija.",
+   "The bot offered Marrakech for 1 guest, then 2 rooms, then the 5th as check-in.",
+   "Each correction was ignored again; the final offer was still for 1 guest.",
+   "The language request was unmet, but the exit line 'ma fhmtini' blames the repeated misreadings.",
+   "Oasis Suites was quoted at 610 MAD x 5 nights x 1 room, so 3050 MAD is at stake.",
+   "Intent was real and the exit was polite, so a correct Darija offer could likely win it back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSiAsKEAgkGAI4AUIIdGhpbmtpbmcSDFER5DROJxGOUfDNqhoMu8G7RWTlvfrevwt+IjBMfdovetLWZMYqNr5m0v9PrgFdGpgW3pzRm5F3fVhVzqgm9sRnShC20qzNw/xIXFIqpQqpof4SaRM4luQzePTN6qDm12dJweFT5p1eWva+3eWMyIkju/D/HRTmAky6q25GU/sx55RhvqFkXApiHiazWGgP4LIlzGJryaxs5SR89pa5kjkxl0N8L1Ne5998Hk9gjUYDgHIyaTXVciE4MpOto1Iy0hr9Ay/q9HVpUz4gmANm320lvItygqvnb/I88iyGcdYIVbEoUXyW2U5Lv+E/Zr+6dYSYHVaK17004Wx/9p/48KfgKlViqYkYCpNmQ0uLfdDN8a4YTZFiyYcRiY42f/EWbCbpsZGY1R34OxOsb/rRpVf0eFB3H8uZ0EiwPLuFmFrRzGsdiGR5kXik/Ml1BAzhrFWgYK9qnoHLq+LfBM/o9h/qWWhmmYsm7UCOHIoIKFHm2s3iVpaXHeHo4c7JbFkhrH1AJ5jwWs0nNwBbboMzMEfV6brcH+tboXLYlSv+p8+zf44bGCLs2Hu7L5vI8/t4mrj069686Nfr9s5W6AfzV2ZjoeNMdd7m/h55dfo5O2x2eiPMkC9VbTnLb2U2ru55BvYujp/Mn2NAhgiZkpp4lgFFac5qbtrzulSzK/lVFtePoL5dVomhPfUA7UOoqELNUGBpF0xH2GWmQiCpXVBXcjDaiUhq589FcXi01xeNLa120hjOrAcX2zCFsrKlnBkKL7mZ6UqjkOK9jUdusb0OkHX5Hrp+Zk+TDArqStgTHiPICX9/anPIudmTKXgnqaHWgBr64H7BiCKvsK9FaYnId1fWljVHcaokE/ikey/lKsc1We9TOmhYahHyOhg4My33djUy+26f1Bbqae7uW0Qax8j57VmlMpruQoDl2UvvHxUY6CEz3qS2Dl2PB88dVqbnlxN9DFRwMTvtV78hvhgJg00MQSHfSDHsp3Hi0hw3ziTeIhOGimvH6Dkk+gkMyOkukuQWSr8sBAD2aIkNhTLRlBttLhKTNSpnehZ0ADIytr2Yozdczu+UtAkNZ7+NBTALfR9mgQ5TVMFPsxQhNEaBQUeFFuxDzA4aTU2GtwfheFoi0NovpJ5hwzq9sYTPqIu8HHlLymFdZ+UXrimdV6sx6Of6mkqeWopHKPVnFzHiCQIkOAxakRjpEYZh0rOlipmN0wpbGTt9qW6dgMnoBI/Iue8KEqLcKgvSOvRnZ9kQKd1KN9xZX/mHdV4Gz80nFukfnuYyeflby8tRCcIWlbizk7RRm++2QJHATHGZrtx7vXEcHafyb/+Z6dgRfuTak+1/PYUqztFRqpmgzVzyGOMLsmvVmHbzOZ1I+53su7slaf9gsdifut/9kCQDgfzv/9RxNeoWG4e6Y86HMF7mYzLUaHFK3dyOaP/sR/RKuJdKgymdku2PJ3XAWlhg+q704fWM5EggV8yQbXEQzB3FXVEcJglSrZYKBcH+tXn3joan0i4MC4vqFKCvHDTi4hCQ/G5AKHDFfceePnBCApzt9TVvi/97Cmgkq7OtzbZhekYkdO9T20+4qlZujjh6VZtlggnGPv6FO6B9xFsdgYEt4VaGzsjUwZ6nBjDmGMIIqmO9j0NeSUyUpGjvSnxxI4fi9/sPs56D6UXuT+nSqLFtX3i19CH/5uiQOp5uH97rlRI1i0OdyP54DElZkRlUr9egr/46Jps3xFYwQ+ztMQSz3L3+Y2xUTK0/NbCsj+GsuNddcXjtAG4BrvrUKi1oUC5yVjdHf1lZO58NPAecBYWYxvnDehKXdPvzvAv4vpoV/nyTa8n3IpwykKkRAyARyeUQY2FpXeRExDcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"la mashi 5, men 12 l 17 !! kteb lik hadchi lfou9\",\"lost_revenue_mad\":3050,\"recoverability\":62,\"summary\":\"The bot repeatedly misread the request (wrong city, wrong guest count, wrong room count and wrong dates), so the frustrated customer left to consult family.\",\"reasoning_steps\":[\"Customer wanted one double room in Casablanca for 2 adults, nights 12 to 17, and asked for Darija.\",\"The bot offered Marrakech for 1 guest, then 2 rooms, then the 5th as check-in.\",\"Each correction was ignored again; the final offer was still for 1 guest.\",\"The language request was unmet, but the exit line 'ma fhmtini' blames the repeated misreadings.\",\"Oasis Suites was quoted at 610 MAD x 5 nights x 1 room, so 3050 MAD is at stake.\",\"Intent was real and the exit was polite, so a correct Darija offer could likely win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 562,
+  "out": 695,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.017,
+ "latency_ms": 7509
+}

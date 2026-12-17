@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Casablanca near corniche, 5 nights, 1 room, check-in 14 March\",\"budget_mad\":510}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel in Casablanca near corniche, 5 nights, 1 room, check-in 14 March",
+  "budget_mad": 510
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Casablanca near corniche, 5 nights, 1 room, check-in 14 March\",\"budget_mad\":510}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 557,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.8e-05,
+ "latency_ms": 1420
+}

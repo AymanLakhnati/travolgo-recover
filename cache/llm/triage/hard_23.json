@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Dubai, 2 nights, 2 rooms, quiet beach with breakfast for hijabi friends\", \"budget_mad\": 1930}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Dubai, 2 nights, 2 rooms, quiet beach with breakfast for hijabi friends",
+  "budget_mad": 1930
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Dubai, 2 nights, 2 rooms, quiet beach with breakfast for hijabi friends\", \"budget_mad\": 1930}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 560,
+  "out": 74,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000103,
+ "latency_ms": 1558
+}

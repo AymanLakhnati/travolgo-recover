@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Marrakech, 2 nights, couple, 1 room, weekend\",\"budget_mad\":450}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel in Marrakech, 2 nights, couple, 1 room, weekend",
+  "budget_mad": 450
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Marrakech, 2 nights, couple, 1 room, weekend\",\"budget_mad\":450}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 410,
+  "out": 60,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000192,
+ "latency_ms": 1938
+}

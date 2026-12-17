@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Dubai hotel, 1 night, 1 room, needs halal and alcohol info\",\"budget_mad\":990}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "Dubai hotel, 1 night, 1 room, needs halal and alcohol info",
+  "budget_mad": 990
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Dubai hotel, 1 night, 1 room, needs halal and alcohol info\",\"budget_mad\":990}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 535,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.3e-05,
+ "latency_ms": 983
+}

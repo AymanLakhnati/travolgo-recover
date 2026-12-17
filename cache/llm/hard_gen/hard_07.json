@@ -1,0 +1,62 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salut jvoulais reserver un hotel a casa pour 3 nuits, 2 chambres\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! Avec plaisir 😊 Pour quelles dates ? Je vous propose le Corniche Hotel (4 étoiles) à 750 MAD la nuit par chambre, face à la mer.\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"hmm 750 par nuit ct un peu cher pr moi jpensais genre 500 max 😅 tu na pa moins cher ?\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Je comprends! Pour 3 nuits x 2 chambres ça fait 4 500 MAD au total. Je peux regarder des 3 étoiles aussi si vous voulez. Sinon le Corniche reste très bien noté pour le rapport qualité/prix 👍\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok mé jvoi aucun avis ni photo la, cé koi ce site exactemnt?? jconnai pa travolgo\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"TravolGo est une agence de réservation d'hôtels. Pour confirmer il faut un acompte de 30% (1 350 MAD) et le reste se paye à l'hôtel.\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"🎤 (voice note 0:09)\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ahh mais payer avant sur whatsapp sans rien vérifier jsui pa tro a l'aise la, jvé demander a mon mari dabord et jte dis aprè ok\",\"gap_minutes\":1}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut jvoulais reserver un hotel a casa pour 3 nuits, 2 chambres",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Avec plaisir 😊 Pour quelles dates ? Je vous propose le Corniche Hotel (4 étoiles) à 750 MAD la nuit par chambre, face à la mer.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 750 par nuit ct un peu cher pr moi jpensais genre 500 max 😅 tu na pa moins cher ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends! Pour 3 nuits x 2 chambres ça fait 4 500 MAD au total. Je peux regarder des 3 étoiles aussi si vous voulez. Sinon le Corniche reste très bien noté pour le rapport qualité/prix 👍",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok mé jvoi aucun avis ni photo la, cé koi ce site exactemnt?? jconnai pa travolgo",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "TravolGo est une agence de réservation d'hôtels. Pour confirmer il faut un acompte de 30% (1 350 MAD) et le reste se paye à l'hôtel.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ahh mais payer avant sur whatsapp sans rien vérifier jsui pa tro a l'aise la, jvé demander a mon mari dabord et jte dis aprè ok",
+    "gap_minutes": 1
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salut jvoulais reserver un hotel a casa pour 3 nuits, 2 chambres\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! Avec plaisir 😊 Pour quelles dates ? Je vous propose le Corniche Hotel (4 étoiles) à 750 MAD la nuit par chambre, face à la mer.\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"hmm 750 par nuit ct un peu cher pr moi jpensais genre 500 max 😅 tu na pa moins cher ?\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Je comprends! Pour 3 nuits x 2 chambres ça fait 4 500 MAD au total. Je peux regarder des 3 étoiles aussi si vous voulez. Sinon le Corniche reste très bien noté pour le rapport qualité/prix 👍\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok mé jvoi aucun avis ni photo la, cé koi ce site exactemnt?? jconnai pa travolgo\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"TravolGo est une agence de réservation d'hôtels. Pour confirmer il faut un acompte de 30% (1 350 MAD) et le reste se paye à l'hôtel.\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"🎤 (voice note 0:09)\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ahh mais payer avant sur whatsapp sans rien vérifier jsui pa tro a l'aise la, jvé demander a mon mari dabord et jte dis aprè ok\",\"gap_minutes\":1}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 283,
+  "out": 606,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006703,
+ "latency_ms": 7261
+}

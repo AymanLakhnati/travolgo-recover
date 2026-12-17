@@ -64,6 +64,12 @@ export interface EvalReport {
   n: number; triage_abandoned_acc: number; triage_language_acc: number; root_cause_acc: number;
   root_cause_macro_f1: number; drop_turn_exact: number; drop_turn_within1: number; revenue_mae_mad: number;
   confusion: Record<string, Record<string, number>>; source: string; note: string;
+  hard_set?: HardSet | null;
+}
+export interface HardSet {
+  n: number; n_abandoned: number; triage_abandoned_acc: number; triage_language_acc: number; root_cause_acc: number;
+  root_cause_macro_f1: number; drop_turn_exact: number; drop_turn_within1: number; revenue_mae_mad: number;
+  primary_or_secondary_acc: number; misses: Record<string, unknown>[]; note: string; writer_model?: string;
 }
 export interface CostSummary { calls: number; total_usd: number; p50_ms: number; by_task: Record<string, Record<string, number>> }
 export interface Overview {

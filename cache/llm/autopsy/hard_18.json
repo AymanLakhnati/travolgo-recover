@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"سمعت بزاف د النصب فهاد الحجوزات على واتساب 😬\",\"lost_revenue_mad\":3020,\"recoverability\":45,\"summary\":\"The customer accepted the price but doubted TravolGo's legitimacy, and the bot offered no reviews, official website or proof before pushing a payment link.\",\"reasoning_steps\":[\"Customer wanted a 4-star Dubai hotel for two nights, one room, writing in Darija.\",\"Price was accepted ('ماشي غالي'), but the customer then asked who TravolGo is.\",\"Customer said there were no reviews or official site and feared WhatsApp booking scams.\",\"Bot gave generic reassurance with no proof, website or reviews, then offered the payment link again.\",\"Trust beats payment friction: the fear was legitimacy, not the payment method. At stake: 1510 x 2 = 3020 MAD.\",\"Moderately recoverable: the price fit, but the customer needs verifiable proof such as reviews or a pay-at-hotel option.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "trust_or_safety_concern",
+  "evidence_quote": "سمعت بزاف د النصب فهاد الحجوزات على واتساب 😬",
+  "lost_revenue_mad": 3020,
+  "recoverability": 45,
+  "summary": "The customer accepted the price but doubted TravolGo's legitimacy, and the bot offered no reviews, official website or proof before pushing a payment link.",
+  "reasoning_steps": [
+   "Customer wanted a 4-star Dubai hotel for two nights, one room, writing in Darija.",
+   "Price was accepted ('ماشي غالي'), but the customer then asked who TravolGo is.",
+   "Customer said there were no reviews or official site and feared WhatsApp booking scams.",
+   "Bot gave generic reassurance with no proof, website or reviews, then offered the payment link again.",
+   "Trust beats payment friction: the fear was legitimacy, not the payment method. At stake: 1510 x 2 = 3020 MAD.",
+   "Moderately recoverable: the price fit, but the customer needs verifiable proof such as reviews or a pay-at-hotel option."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"سمعت بزاف د النصب فهاد الحجوزات على واتساب 😬\",\"lost_revenue_mad\":3020,\"recoverability\":45,\"summary\":\"The customer accepted the price but doubted TravolGo's legitimacy, and the bot offered no reviews, official website or proof before pushing a payment link.\",\"reasoning_steps\":[\"Customer wanted a 4-star Dubai hotel for two nights, one room, writing in Darija.\",\"Price was accepted ('ماشي غالي'), but the customer then asked who TravolGo is.\",\"Customer said there were no reviews or official site and feared WhatsApp booking scams.\",\"Bot gave generic reassurance with no proof, website or reviews, then offered the payment link again.\",\"Trust beats payment friction: the fear was legitimacy, not the payment method. At stake: 1510 x 2 = 3020 MAD.\",\"Moderately recoverable: the price fit, but the customer needs verifiable proof such as reviews or a pay-at-hotel option.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 678,
+  "out": 374,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011044,
+ "latency_ms": 4507
+}

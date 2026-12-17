@@ -1,0 +1,87 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, need hotel in casa 4 nights, 1 room. wat u have?\",\"gap_minutes\":0},{\"sender\":\"customer\",\"text\":\"hello?? anyone there\",\"gap_minutes\":190},{\"sender\":\"bot\",\"text\":\"Salam! Sorry for the wait 🙏 Happy to help. Which dates for the 4 nights in Casablanca?\",\"gap_minutes\":45},{\"sender\":\"customer\",\"text\":\"this fri to tuesday inchallah. nothing too fancy khoya, just clean n close to center\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Perfect. I'd suggest Oasis Suites (3 stars), clean, central, breakfast available. It's 610 MAD per night, so 2,440 MAD for the 4 nights 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"🎤 (voice note 0:09)\",\"gap_minutes\":6},{\"sender\":\"customer\",\"text\":\"sorry cant listen to this at work lol. 610 per nite?? wallah i was thinkin like 400 max\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"I understand! Let me check what else I can find around that range. Do you prefer to stay near the Corniche or the city center?\",\"gap_minutes\":240},{\"sender\":\"customer\",\"text\":\"i wrote u yesterday also and u took ages to ansr tbh\",\"gap_minutes\":35},{\"sender\":\"bot\",\"text\":\"Really sorry about that 🙏 We can also keep Oasis Suites at 610 MAD/night for you while I look at cheaper options. Want me to hold it?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"hmm 2440 for 4 nites its alot no? ok lemme see\",\"gap_minutes\":5},{\"sender\":\"bot\",\"text\":\"Of course! Just tell me if you'd like me to hold the room or search other options 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok ill think about it, inchallah 🙏\",\"gap_minutes\":12}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, need hotel in casa 4 nights, 1 room. wat u have?",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "customer",
+    "text": "hello?? anyone there",
+    "gap_minutes": 190
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Sorry for the wait 🙏 Happy to help. Which dates for the 4 nights in Casablanca?",
+    "gap_minutes": 45
+   },
+   {
+    "sender": "customer",
+    "text": "this fri to tuesday inchallah. nothing too fancy khoya, just clean n close to center",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect. I'd suggest Oasis Suites (3 stars), clean, central, breakfast available. It's 610 MAD per night, so 2,440 MAD for the 4 nights 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "customer",
+    "text": "sorry cant listen to this at work lol. 610 per nite?? wallah i was thinkin like 400 max",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "I understand! Let me check what else I can find around that range. Do you prefer to stay near the Corniche or the city center?",
+    "gap_minutes": 240
+   },
+   {
+    "sender": "customer",
+    "text": "i wrote u yesterday also and u took ages to ansr tbh",
+    "gap_minutes": 35
+   },
+   {
+    "sender": "bot",
+    "text": "Really sorry about that 🙏 We can also keep Oasis Suites at 610 MAD/night for you while I look at cheaper options. Want me to hold it?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 2440 for 4 nites its alot no? ok lemme see",
+    "gap_minutes": 5
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! Just tell me if you'd like me to hold the room or search other options 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok ill think about it, inchallah 🙏",
+    "gap_minutes": 12
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, need hotel in casa 4 nights, 1 room. wat u have?\",\"gap_minutes\":0},{\"sender\":\"customer\",\"text\":\"hello?? anyone there\",\"gap_minutes\":190},{\"sender\":\"bot\",\"text\":\"Salam! Sorry for the wait 🙏 Happy to help. Which dates for the 4 nights in Casablanca?\",\"gap_minutes\":45},{\"sender\":\"customer\",\"text\":\"this fri to tuesday inchallah. nothing too fancy khoya, just clean n close to center\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Perfect. I'd suggest Oasis Suites (3 stars), clean, central, breakfast available. It's 610 MAD per night, so 2,440 MAD for the 4 nights 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"🎤 (voice note 0:09)\",\"gap_minutes\":6},{\"sender\":\"customer\",\"text\":\"sorry cant listen to this at work lol. 610 per nite?? wallah i was thinkin like 400 max\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"I understand! Let me check what else I can find around that range. Do you prefer to stay near the Corniche or the city center?\",\"gap_minutes\":240},{\"sender\":\"customer\",\"text\":\"i wrote u yesterday also and u took ages to ansr tbh\",\"gap_minutes\":35},{\"sender\":\"bot\",\"text\":\"Really sorry about that 🙏 We can also keep Oasis Suites at 610 MAD/night for you while I look at cheaper options. Want me to hold it?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"hmm 2440 for 4 nites its alot no? ok lemme see\",\"gap_minutes\":5},{\"sender\":\"bot\",\"text\":\"Of course! Just tell me if you'd like me to hold the room or search other options 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok ill think about it, inchallah 🙏\",\"gap_minutes\":12}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 309,
+  "out": 695,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007645,
+ "latency_ms": 6487
+}

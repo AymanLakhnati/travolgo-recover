@@ -1,0 +1,82 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, bghit hotel f Dubai 2 nights, 1 room 🙏\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Hello and welcome to TravolGo! 😊 I'd be happy to help. What dates are you travelling, and what's your budget per night?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"ana kanhder b darija chwiya.. dates howa 14 l 16 next month, budget around 1500 mad\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Perfect, thank you. I recommend Majlis Grand Hotel (4 stars) at 1510 MAD per night, 2 nights comes to 3020 MAD total. Breakfast and free Wi-Fi are available.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok mzyan 👍 wach kayn something b l3arabiya wla francais? hhh ghir bach nfhem mzyan\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Of course! The hotel offers a pool, a gym and a rooftop restaurant. Shall I proceed with the booking? 😊\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"ok ok. wach l restaurant dyalhom halal? ana makanakolch ila mashi halal\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"The rooftop restaurant serves international cuisine with a great view of the Dubai skyline! Would you like me to reserve the room for you?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"hhh ok but halal wla la? sorry l'question wa7da 🙂\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"I understand! Majlis Grand Hotel is a very popular choice for travellers. I can hold the room at 1510 MAD per night for you now, just confirm your full name 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"mchi hadchi li sowelt 3lih\",\"gap_minutes\":4},{\"sender\":\"customer\",\"text\":\"👍\",\"gap_minutes\":6}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit hotel f Dubai 2 nights, 1 room 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Hello and welcome to TravolGo! 😊 I'd be happy to help. What dates are you travelling, and what's your budget per night?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "ana kanhder b darija chwiya.. dates howa 14 l 16 next month, budget around 1500 mad",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect, thank you. I recommend Majlis Grand Hotel (4 stars) at 1510 MAD per night, 2 nights comes to 3020 MAD total. Breakfast and free Wi-Fi are available.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok mzyan 👍 wach kayn something b l3arabiya wla francais? hhh ghir bach nfhem mzyan",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! The hotel offers a pool, a gym and a rooftop restaurant. Shall I proceed with the booking? 😊",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "ok ok. wach l restaurant dyalhom halal? ana makanakolch ila mashi halal",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "The rooftop restaurant serves international cuisine with a great view of the Dubai skyline! Would you like me to reserve the room for you?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hhh ok but halal wla la? sorry l'question wa7da 🙂",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "I understand! Majlis Grand Hotel is a very popular choice for travellers. I can hold the room at 1510 MAD per night for you now, just confirm your full name 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mchi hadchi li sowelt 3lih",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "👍",
+    "gap_minutes": 6
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, bghit hotel f Dubai 2 nights, 1 room 🙏\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Hello and welcome to TravolGo! 😊 I'd be happy to help. What dates are you travelling, and what's your budget per night?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"ana kanhder b darija chwiya.. dates howa 14 l 16 next month, budget around 1500 mad\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Perfect, thank you. I recommend Majlis Grand Hotel (4 stars) at 1510 MAD per night, 2 nights comes to 3020 MAD total. Breakfast and free Wi-Fi are available.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok mzyan 👍 wach kayn something b l3arabiya wla francais? hhh ghir bach nfhem mzyan\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Of course! The hotel offers a pool, a gym and a rooftop restaurant. Shall I proceed with the booking? 😊\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"ok ok. wach l restaurant dyalhom halal? ana makanakolch ila mashi halal\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"The rooftop restaurant serves international cuisine with a great view of the Dubai skyline! Would you like me to reserve the room for you?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"hhh ok but halal wla la? sorry l'question wa7da 🙂\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"I understand! Majlis Grand Hotel is a very popular choice for travellers. I can hold the room at 1510 MAD per night for you now, just confirm your full name 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"mchi hadchi li sowelt 3lih\",\"gap_minutes\":4},{\"sender\":\"customer\",\"text\":\"👍\",\"gap_minutes\":6}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 266,
+  "out": 726,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007869,
+ "latency_ms": 9471
+}

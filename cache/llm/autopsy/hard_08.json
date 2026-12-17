@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"wach momkin tahder bdarija chwiya? mafhamtch mzyan chno ya3ni rate plan\",\"lost_revenue_mad\":1020,\"recoverability\":78,\"summary\":\"The customer, writing in Darija, twice asked the bot to speak Darija in simple words, but it kept replying in formal English and never clearly answered about breakfast.\",\"reasoning_steps\":[\"Customer wanted a Casablanca room near the Corniche for 2 nights, writing in Darija.\",\"Hyatt was full; the bot found Corniche Plaza at 510 MAD/night, which the customer liked.\",\"The customer asked twice for Darija and simple words because the formal English about rate plans was confusing.\",\"The bot kept answering in jargon-heavy English, then jumped to asking for passport details.\",\"Language beats missing_info: the breakfast answer was given, but the customer could not understand it.\",\"510 MAD x 2 nights = 1,020 MAD; very recoverable with a clear Darija reply on breakfast.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "wach momkin tahder bdarija chwiya? mafhamtch mzyan chno ya3ni rate plan",
+  "lost_revenue_mad": 1020,
+  "recoverability": 78,
+  "summary": "The customer, writing in Darija, twice asked the bot to speak Darija in simple words, but it kept replying in formal English and never clearly answered about breakfast.",
+  "reasoning_steps": [
+   "Customer wanted a Casablanca room near the Corniche for 2 nights, writing in Darija.",
+   "Hyatt was full; the bot found Corniche Plaza at 510 MAD/night, which the customer liked.",
+   "The customer asked twice for Darija and simple words because the formal English about rate plans was confusing.",
+   "The bot kept answering in jargon-heavy English, then jumped to asking for passport details.",
+   "Language beats missing_info: the breakfast answer was given, but the customer could not understand it.",
+   "510 MAD x 2 nights = 1,020 MAD; very recoverable with a clear Darija reply on breakfast."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"wach momkin tahder bdarija chwiya? mafhamtch mzyan chno ya3ni rate plan\",\"lost_revenue_mad\":1020,\"recoverability\":78,\"summary\":\"The customer, writing in Darija, twice asked the bot to speak Darija in simple words, but it kept replying in formal English and never clearly answered about breakfast.\",\"reasoning_steps\":[\"Customer wanted a Casablanca room near the Corniche for 2 nights, writing in Darija.\",\"Hyatt was full; the bot found Corniche Plaza at 510 MAD/night, which the customer liked.\",\"The customer asked twice for Darija and simple words because the formal English about rate plans was confusing.\",\"The bot kept answering in jargon-heavy English, then jumped to asking for passport details.\",\"Language beats missing_info: the breakfast answer was given, but the customer could not understand it.\",\"510 MAD x 2 nights = 1,020 MAD; very recoverable with a clear Darija reply on breakfast.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 832,
+  "out": 367,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01152,
+ "latency_ms": 4475
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Casablanca hotel near Corniche, 6 nights, 1 room, family, asks pool and halal food\",\"budget_mad\":1210}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "Casablanca hotel near Corniche, 6 nights, 1 room, family, asks pool and halal food",
+  "budget_mad": 1210
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Casablanca hotel near Corniche, 6 nights, 1 room, family, asks pool and halal food\",\"budget_mad\":1210}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 439,
+  "out": 67,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 1569
+}

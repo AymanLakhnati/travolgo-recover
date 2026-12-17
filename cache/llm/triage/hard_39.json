@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"budget hotel in Istanbul near center, 1 night, solo traveler, Saturday\",\"budget_mad\":380}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "budget hotel in Istanbul near center, 1 night, solo traveler, Saturday",
+  "budget_mad": 380
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"budget hotel in Istanbul near center, 1 night, solo traveler, Saturday\",\"budget_mad\":380}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 580,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.8e-05,
+ "latency_ms": 1465
+}

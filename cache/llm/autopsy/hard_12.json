@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"3afak tqder tkteb liya b darija wla français chwiya? my english is not that good\",\"lost_revenue_mad\":1400,\"recoverability\":70,\"summary\":\"The customer, writing in Darija, explicitly asked for Darija or French, but the bot kept replying in formal English until the confused customer dropped off.\",\"reasoning_steps\":[\"Couple wanted one room in Istanbul, 4 nights from 12 April, writing in Darija/Arabizi.\",\"Bot quoted Karakoy Grand at 350 MAD/night but replied only in formal English.\",\"At turn 8 the customer said they didn't understand and asked for Darija or French.\",\"Bot said 'Of course!' yet stayed in English; customer then struggled with 'tram w funi'.\",\"Language beats missing_info: the unpriced breakfast mattered less than the explicit, ignored language request.\",\"At stake: 350 x 4 = 1400 MAD; interest was real, so a Darija follow-up could recover it.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "3afak tqder tkteb liya b darija wla français chwiya? my english is not that good",
+  "lost_revenue_mad": 1400,
+  "recoverability": 70,
+  "summary": "The customer, writing in Darija, explicitly asked for Darija or French, but the bot kept replying in formal English until the confused customer dropped off.",
+  "reasoning_steps": [
+   "Couple wanted one room in Istanbul, 4 nights from 12 April, writing in Darija/Arabizi.",
+   "Bot quoted Karakoy Grand at 350 MAD/night but replied only in formal English.",
+   "At turn 8 the customer said they didn't understand and asked for Darija or French.",
+   "Bot said 'Of course!' yet stayed in English; customer then struggled with 'tram w funi'.",
+   "Language beats missing_info: the unpriced breakfast mattered less than the explicit, ignored language request.",
+   "At stake: 350 x 4 = 1400 MAD; interest was real, so a Darija follow-up could recover it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSpwgKEAgkGAI4AUIIdGhpbmtpbmcSDLr8gD0ykYn4WlBtpxoMrtZda2zgbkDWOzEHIjCadV1oQOvMYZEhCKqhRbc5dNBQvH9uRknW/BWtGHCrNHmhSK3l7OmHaM/YeA0+QSkqxAe5dFqNLa40Yg8a4PKYrpWjhm5ZK6JsOoOckkeQiFNwUu1VrFl/kw5HCw1WVvP7s/U/RFZoa8CEa9hFc3gatMHY0pnuEJBByH+gZd1ptab4OEgwtshGfABRTiIBseyOni0EWgnxMTjRxnmHpijJ2KfAnEy5ru+fplflHyaUYqncZs70dM7vJfGcisL45eCQamTE20Vum3qQrAZ9cgbYdzn6iEJdsDjc9/Vh8o5nRHbTe40nZ2Bra6S059uMTH6MoMS2MXYciIoirl2lEKSnY845wCdu8O9j0uNMuxxvueyKLyytfDk0cru8SyVNxBXuL2y/v1o10zvbN+a+xQHNy9SBKl2yGv02otehKr/JHJ/zJklQ5MRbve3VKp0dfllNS19bMVeuy/cVnCp+jPhAN/nlix/uRcsl3KO5ap41NEGbfeEXLf9nSgn9IfRP4xvtgNRQ/DZA728Tjy6fZWCdieOlhqIfzKSJDxiVJQj4ToiivbAmMVImt2OPslwKJNWxkGCIw/4ZebKbp4s3PPfi11Ti1Jqlr+aqAwUaE8kFZGpLikOz+1LcyP34Qva0TEGhmWb7wHZuvyKKz+emKyDqpjB4TsFQ+PVuKsx8QjE/cnTlGhCGZS8rIShgrIjQG6uAYBLq+af52sghmw/MLNKnR+8WpT//hUto6c54j90I6+9sYsRCE2LO+lI97iU4sw5T2xZ60lo3jtr4Ccpg1b1RpjrkHNIn/ZEEIhCUsYQ08uY623Bk1CHTvsX3NAEwHXl7SdhEiBTybNzU846ebNl7cszlhWEEC2bv+izQlsDL9a8yUaBI802C+n9gmhGU40RILUfCNjxJE0qnninWzQRCi3KdvEct/+sFg0TjU/igdsm+kPvq8gAIfpXmJqvB2RIIsEp8T6oI2owo4ZlM0UT+jDRF9WzxcklC6SpdapfXPmDeNSpPCMWcaArOiVSxiR8gcUK/6zmAcOd7MYeBXAMamVGPEPHAUzIIpCaEyDTNw7OYEEpEUzQuiNbe4kBQKxvO8rpJzGVDkBQxlvjU1VCelqu4JOVK/WbNfaJn4jPlEq63p0sKA6OKgE/tDyDOaSmM04TqPEKwQ9HFbUueRYyKms89HkbHteFAhZmtqgC4iihG6XuDnSswVjD5EQIZBRx6J4uJYfzJw33U1VyoNgRA3PKwFMe78/+uAloVsGN7kzvJu2BKtBrFjKo2PEusx8a3BwoXdSAoUDN/kBSz48KeQdOm0Uiyi1IKJgsAhNiowJfjtsGQVwM38A6G6P+YgRgmLajabK9KGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"3afak tqder tkteb liya b darija wla français chwiya? my english is not that good\",\"lost_revenue_mad\":1400,\"recoverability\":70,\"summary\":\"The customer, writing in Darija, explicitly asked for Darija or French, but the bot kept replying in formal English until the confused customer dropped off.\",\"reasoning_steps\":[\"Couple wanted one room in Istanbul, 4 nights from 12 April, writing in Darija/Arabizi.\",\"Bot quoted Karakoy Grand at 350 MAD/night but replied only in formal English.\",\"At turn 8 the customer said they didn't understand and asked for Darija or French.\",\"Bot said 'Of course!' yet stayed in English; customer then struggled with 'tram w funi'.\",\"Language beats missing_info: the unpriced breakfast mattered less than the explicit, ignored language request.\",\"At stake: 350 x 4 = 1400 MAD; interest was real, so a Darija follow-up could recover it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 664,
+  "out": 527,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014048,
+ "latency_ms": 5606
+}

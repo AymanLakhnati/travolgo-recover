@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Casablanca center hotel, 2 nights, 1 room, 14-16 this month\",\"budget_mad\":1100}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "Casablanca center hotel, 2 nights, 1 room, 14-16 this month",
+  "budget_mad": 1100
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Casablanca center hotel, 2 nights, 1 room, 14-16 this month\",\"budget_mad\":1100}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 748,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 1000
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":11,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"jvais booker sur booking si jai pas de rep ce soir\",\"lost_revenue_mad\":17700,\"recoverability\":35,\"summary\":\"The bot stalled for hours on the customer's hotel questions, missed their same-night deadline, and replied 13 hours later without answering, likely losing them to Booking.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 6 nights, 1 room, 14 to 20 March, and liked the offer.\",\"They asked about location, metro, pool, breakfast and halal; the bot twice promised to come back.\",\"There were 3h and 13h gaps, a chaser 'allo ??', and a deadline before switching to Booking.\",\"Slowness beats missing_info: the customer complained about waiting and set a deadline that the bot missed.\",\"Mirage Creek Inn was quoted at 2950 MAD x 6 nights = 17,700 MAD at stake.\",\"Low-moderate recoverability: the 👍 hints at some interest, but they likely booked elsewhere after the deadline.\"]}",
+ "data": {
+  "drop_turn": 11,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "jvais booker sur booking si jai pas de rep ce soir",
+  "lost_revenue_mad": 17700,
+  "recoverability": 35,
+  "summary": "The bot stalled for hours on the customer's hotel questions, missed their same-night deadline, and replied 13 hours later without answering, likely losing them to Booking.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai hotel for 6 nights, 1 room, 14 to 20 March, and liked the offer.",
+   "They asked about location, metro, pool, breakfast and halal; the bot twice promised to come back.",
+   "There were 3h and 13h gaps, a chaser 'allo ??', and a deadline before switching to Booking.",
+   "Slowness beats missing_info: the customer complained about waiting and set a deadline that the bot missed.",
+   "Mirage Creek Inn was quoted at 2950 MAD x 6 nights = 17,700 MAD at stake.",
+   "Low-moderate recoverability: the 👍 hints at some interest, but they likely booked elsewhere after the deadline."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS8QkKEAgkGAI4AUIIdGhpbmtpbmcSDN5blYmnq7jCL9PljxoME+UXSgA8LwxukqUcIjDRyPu9h3c7Jkp8bZZ71msPz2kP2tV4k72JeJIl3SmJ7pOyxGogx6VkARSSvVlKvMkqjgkOmFsob7yxZTQLHwI5hSWfsUjxSFxODa20PZojkFbQivghEaAHK5iueYjXZ54SpopwLc/qN4wzq3f6RwMfsWLBjPdDi0R+ndNeMKix702Pbq3k4QdxOjpDVNJ1/2MnDn3Retsa791Nq3ZBGSeEryYf5JFihy+b2+wqbCgP4l9ANKHXDh66yFw8XQqTBCS8izgEONzPqyahAY/jo4YV69UkvdJCTgk7iK66n6mqzVoPpDcrq3B2mgFkoVcuW7XYXpmhbHJhotEH4y8vhAJ565gALjYTIwYA1fCSoEumfovfk+JylIpJpGrjmVHxUoz2tSK7BIfRc4HEekI+eX1uqqRJmON5zHu0VOi/gn95nZnPF8BvnCc/xZB/ByL+lqfKVqccdvi27Q9iVaQMwPR8PFT+SY9O7iYYFA+3KKJqlIYHPR6BS73pdDodNgHj/BKNL9v1yNb4L42wedDFcbcPmnnzo1Uk27dX0NWLv0uTl9Mvf1P/F8qRAy6H9iIhqYDKFQYcOrZbz7aCwh9wZGOhjwoK8R4pV2EcdeuMaiRo1rfRP73LNk35UjOmmIJIY7LnP5P9fhcuFyuY8zJYhb7mg/7x3BAgnHUQimB1qQfYbs4pytTX6ukmuajBTh+eoblmXC3+RPRrlVa8RfFQnCtDAY3oDrNLa7BsblueEGh2LgyRohlV8MfoMpSkbgDAmNGan5rK4+GY4cLjSQgYvye+s5ez0VJ516BtBc1JEjV9qwvn8mUaMkCZFAMxZnsV5gPIA02cYHQZ+4IR6Lb8RuTY8jsA0nQfTMw5ktHpU/O96ZtYXmxTurT/Idq2tQtZMzcjMjABZPTAvnQbSa56Adw27fqO4jRH5ZIngw31bPzdckjn99AzI6eIFBb2NdoBk+k7wB3NkDS53YaZZM3fBSDP6OlM3Z0g7Fz8ISDvkxTAU6Yw7oUv99yne94UdCOVwWT64sPCosfK0dctiyCta+WjiPOlTWYuaY6TC7iNNB6UEjzRVe6PXoSkISoh0GUNFypYSo4pRVGBCNr1/PqnEy1q4Fh9Fx5T2G5TE1TKCxOPMLoipnzwFZOhmOSuvAx+xqY8WCNge/+55qsxr++NH40qxT52vmfSZvO4t4nNhhspMA3dqVawTaqwEKgojumuSQLm5vUDF9HYsfhtKzGkscQD1Tdnbb7suoWl2tqDUEpaVQC6okJ0BOVbAH0mIaG1hE+lqYQl50OYfWjh8erxWBQo7Vt+L6LPQ8ZNxYwAaHgpZZYq3rLwNEHPYqCsB/iFvwOSBOU2c9MrnhHtC/ntwG7/HCkRG7HpItIyPNIoTxuTJ7Wky731CsjOvsqO8wWBZaVSKW21G33rRX+uXlFzwWJdipy8LDE/sEzRnLeqpy/b1yglFJU+pUPmGTPtJoP9lJdpLTiIpDQ/zk8nVXUVhtjkm/m5fFCVf+s7v2RY93BKh87sFDAlHKrDf+bcfw4fFlx8bxon4kvnrlUp1E1HlHnQpIfRq7itlw70dibEvSYetXmrDB9nLQK6iB4dqxwxw3VeTJg4/kHxMEHVovVrOUMvFBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":11,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"jvais booker sur booking si jai pas de rep ce soir\",\"lost_revenue_mad\":17700,\"recoverability\":35,\"summary\":\"The bot stalled for hours on the customer's hotel questions, missed their same-night deadline, and replied 13 hours later without answering, likely losing them to Booking.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 6 nights, 1 room, 14 to 20 March, and liked the offer.\",\"They asked about location, metro, pool, breakfast and halal; the bot twice promised to come back.\",\"There were 3h and 13h gaps, a chaser 'allo ??', and a deadline before switching to Booking.\",\"Slowness beats missing_info: the customer complained about waiting and set a deadline that the bot missed.\",\"Mirage Creek Inn was quoted at 2950 MAD x 6 nights = 17,700 MAD at stake.\",\"Low-moderate recoverability: the 👍 hints at some interest, but they likely booked elsewhere after the deadline.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 591,
+  "out": 637,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015956,
+ "latency_ms": 6738
+}

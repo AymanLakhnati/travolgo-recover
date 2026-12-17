@@ -23,5 +23,6 @@ The whole build (triage of 300 chats, 195 Opus autopsies, 25 agentic win-back dr
 
 ## Honest limits (say these out loud)
 - Autopsy accuracy is 100% on this data (root cause 195/195, drop turn exact). That is because the chats are synthetic and generated from the ground-truth reason. It shows the pipeline is wired correctly, **not** that real-world accuracy is 100%. First real step: run the autopsy on 300 real chats and hand-label 50.
+- On a harder set of 40 messy, code-switched chats written by a second model (Sonnet 5.5) from hidden labels, root cause was still 34/34 and language triage 72.5%. Two models agreeing on LLM-written chats is weak evidence; the real test is 50 hand-labelled real chats.
 - The bot-coach simulation does **not** prove lift. Simulated before/after was 5/10 vs 6/10 booked, within noise, with a lenient simulated customer; a deliberately strict customer persona gave 0/10 vs 0/10. Treat patches as hypotheses for a live A/B test.
 - Language triage was 94%: 15 Arabizi chats were labelled Darija. Real mixed-script chats will blur this more.

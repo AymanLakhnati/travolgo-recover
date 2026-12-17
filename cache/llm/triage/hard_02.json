@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Saffron Beach Hotel Dubai, 5 nights, single person\",\"budget_mad\":830}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "Saffron Beach Hotel Dubai, 5 nights, single person",
+  "budget_mad": 830
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Saffron Beach Hotel Dubai, 5 nights, single person\",\"budget_mad\":830}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 736,
+  "out": 55,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000222,
+ "latency_ms": 1760
+}

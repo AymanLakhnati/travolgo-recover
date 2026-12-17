@@ -20,11 +20,12 @@ run.bat          # Windows: creates venv, installs, starts API :8000 + UI :3000
 ```
 or `make setup`, then `make api` and `make ui`. Copy `.env.example` to `.env`; default is `DEMO_MODE=1`. Set `DEMO_MODE=0` plus `ANTHROPIC_API_KEY` for live model calls.
 
-Tests: `make test` (112 pytest: discount cap, schemas, revenue math, DEMO_MODE replay, data), `make e2e` (6 Playwright smoke tests on fixtures), `make e2e-real` (6 on the real API; run the API with DEMO_MODE=1).
+Tests: `make test` (115 pytest: discount cap, schemas, revenue math, DEMO_MODE replay, data), `make e2e` (6 Playwright smoke tests on fixtures), `make e2e-real` (6 on the real API; run the API with DEMO_MODE=1).
 
 ## Results (synthetic data; read the caveats)
 - 300 chats, 195 abandoned, **1,057,485 MAD** lost, 625,352 MAD recoverability-weighted. See [docs/WHY_TRAVOLGO.md](docs/WHY_TRAVOLGO.md) and the [2-minute script](docs/DEMO_SCRIPT.md).
 - Autopsy vs ground truth (n=300): abandoned detection 100%, language 94%, root cause 195/195, drop turn exact 100%, 0/195 non-verbatim quotes. **This is 100% because the synthetic chats are generated from the labels. It validates the pipeline, not real-world accuracy.**
+- **Hard set (n=40, written by claude-sonnet-5-5 from hidden labels):** code-switching FR/Darija/Arabizi, typos, vague endings, 23 chats with a competing second reason, 6 that end in a booking. The pipeline saw only the text. Result: abandoned detection 100%, root cause 34/34, drop turn exact 34/34, **language 72.5%** (Arabizi vs Darija and English-with-Arabizi chats are genuinely ambiguous). So the hard set did **not** separate the model on root cause: LLM-written chats telegraph their reason, and both sides share the same taxonomy. It is not evidence of 100% on real customers. Reproduce: `python -m scripts.hard_set`.
 - Bot coach: before/after **5/10 → 6/10** booked in simulation, within noise. The simulated customer is lenient; a strict persona gave 0/10 → 0/10 (`COACH_PERSONA=strict`, kept as a sensitivity check). Patches are hypotheses for a live A/B test. The shown run is the best of 3 patch iterations (5→5, 5→6, 5→5).
 - Total API spend for everything, including experiments: about US$7.5.
 

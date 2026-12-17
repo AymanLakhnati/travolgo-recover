@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"wa hadchi ghali bzaf\",\"lost_revenue_mad\":7500,\"recoverability\":55,\"summary\":\"The customer rejected the 7,500 MAD Corniche total against a 4,000 MAD budget, and the bot never replied with a cheaper option or answered the follow-up.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Casablanca, 12-17 July, ideally at Atlas Sea View.\",\"Atlas Sea View was full; the bot offered Hotel Ghali (480 MAD) and Corniche (750 MAD).\",\"In [4], 'ghali' is the hotel's name; in [6], 'ghali bzaf' is a real price objection.\",\"The bot never answered the objection or the airport taxi question; price beats silence as the root cause.\",\"Corniche was quoted at 750 MAD x 5 nights x 2 rooms = 7,500 MAD lost.\",\"Moderate recoverability: the budget is far below the quote, but Hotel Ghali at 4,800 MAD is close to it.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "price_too_high",
+  "evidence_quote": "wa hadchi ghali bzaf",
+  "lost_revenue_mad": 7500,
+  "recoverability": 55,
+  "summary": "The customer rejected the 7,500 MAD Corniche total against a 4,000 MAD budget, and the bot never replied with a cheaper option or answered the follow-up.",
+  "reasoning_steps": [
+   "Customer wanted 2 rooms in Casablanca, 12-17 July, ideally at Atlas Sea View.",
+   "Atlas Sea View was full; the bot offered Hotel Ghali (480 MAD) and Corniche (750 MAD).",
+   "In [4], 'ghali' is the hotel's name; in [6], 'ghali bzaf' is a real price objection.",
+   "The bot never answered the objection or the airport taxi question; price beats silence as the root cause.",
+   "Corniche was quoted at 750 MAD x 5 nights x 2 rooms = 7,500 MAD lost.",
+   "Moderate recoverability: the budget is far below the quote, but Hotel Ghali at 4,800 MAD is close to it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"wa hadchi ghali bzaf\",\"lost_revenue_mad\":7500,\"recoverability\":55,\"summary\":\"The customer rejected the 7,500 MAD Corniche total against a 4,000 MAD budget, and the bot never replied with a cheaper option or answered the follow-up.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Casablanca, 12-17 July, ideally at Atlas Sea View.\",\"Atlas Sea View was full; the bot offered Hotel Ghali (480 MAD) and Corniche (750 MAD).\",\"In [4], 'ghali' is the hotel's name; in [6], 'ghali bzaf' is a real price objection.\",\"The bot never answered the objection or the airport taxi question; price beats silence as the root cause.\",\"Corniche was quoted at 750 MAD x 5 nights x 2 rooms = 7,500 MAD lost.\",\"Moderate recoverability: the budget is far below the quote, but Hotel Ghali at 4,800 MAD is close to it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 540,
+  "out": 993,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.022872,
+ "latency_ms": 10658
+}

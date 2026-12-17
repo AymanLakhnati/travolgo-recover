@@ -11,6 +11,9 @@ test("overview: real KPIs, sankey, heatmap, eval", async ({ page }) => {
   await expect(page.getByTestId("sankey")).toBeVisible();
   expect(await page.getByTestId("heat-cell").count()).toBeGreaterThanOrEqual(20);
   await expect(page.getByTestId("eval-card")).toContainText("n=300");
+  await expect(page.getByTestId("eval-acc-hard")).toBeVisible();
+  await expect(page.getByTestId("eval-hard-lang")).toContainText("%");
+  await expect(page.getByTestId("eval-hard-caveat")).toContainText("LLM-written");
   await expect(page.getByTestId("cost-card")).toContainText("US$");
 });
 

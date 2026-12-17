@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"jrbt mshat 3DS mjatnich l code walo, 3awdt 2 marrat\",\"lost_revenue_mad\":5000,\"recoverability\":78,\"summary\":\"The customer accepted the price and tried to pay, but the 3DS SMS code never arrived twice, and the bot offered no alternative payment method beyond retrying.\",\"reasoning_steps\":[\"Customer wanted one room in Casablanca for 5 nights, 12 to 17, and hesitated at 1000 MAD versus a 700 budget.\",\"The bot justified the price with the beach location and free cancellation, and the customer agreed to book.\",\"At checkout the 3DS code never arrived after two attempts, and the customer was visibly frustrated.\",\"The bot only offered another card or a new link, with no pay-at-hotel option or human help, and ignored the voice note.\",\"Payment friction beats price: the price objection was resolved before payment failed. 1000 x 5 = 5000 MAD at stake.\",\"Highly recoverable: the customer was ready to pay and said they would come back; a working link or alternative method should close it.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "payment_friction",
+  "evidence_quote": "jrbt mshat 3DS mjatnich l code walo, 3awdt 2 marrat",
+  "lost_revenue_mad": 5000,
+  "recoverability": 78,
+  "summary": "The customer accepted the price and tried to pay, but the 3DS SMS code never arrived twice, and the bot offered no alternative payment method beyond retrying.",
+  "reasoning_steps": [
+   "Customer wanted one room in Casablanca for 5 nights, 12 to 17, and hesitated at 1000 MAD versus a 700 budget.",
+   "The bot justified the price with the beach location and free cancellation, and the customer agreed to book.",
+   "At checkout the 3DS code never arrived after two attempts, and the customer was visibly frustrated.",
+   "The bot only offered another card or a new link, with no pay-at-hotel option or human help, and ignored the voice note.",
+   "Payment friction beats price: the price objection was resolved before payment failed. 1000 x 5 = 5000 MAD at stake.",
+   "Highly recoverable: the customer was ready to pay and said they would come back; a working link or alternative method should close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"jrbt mshat 3DS mjatnich l code walo, 3awdt 2 marrat\",\"lost_revenue_mad\":5000,\"recoverability\":78,\"summary\":\"The customer accepted the price and tried to pay, but the 3DS SMS code never arrived twice, and the bot offered no alternative payment method beyond retrying.\",\"reasoning_steps\":[\"Customer wanted one room in Casablanca for 5 nights, 12 to 17, and hesitated at 1000 MAD versus a 700 budget.\",\"The bot justified the price with the beach location and free cancellation, and the customer agreed to book.\",\"At checkout the 3DS code never arrived after two attempts, and the customer was visibly frustrated.\",\"The bot only offered another card or a new link, with no pay-at-hotel option or human help, and ignored the voice note.\",\"Payment friction beats price: the price objection was resolved before payment failed. 1000 x 5 = 5000 MAD at stake.\",\"Highly recoverable: the customer was ready to pay and said they would come back; a working link or alternative method should close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 581,
+  "out": 389,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010956,
+ "latency_ms": 4823
+}

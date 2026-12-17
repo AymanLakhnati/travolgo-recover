@@ -1,0 +1,67 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salut jcherche 2 chambres a casa pour 4 nuits, du 14 au 18 mars\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salut ! 😊 Avec plaisir. Pour Casablanca je vous propose Corniche Suites (3 étoiles) à 470 MAD la nuit. C'est pour 1 chambre, c'est ça ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"non 2 chambres lol, on est 4 adultes. 2 par chambre\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Parfait ! Corniche Suites à 470 MAD/nuit, pour 1 nuit du 14 mars. Je confirme ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"1 nuit?? jai dit 4 nuits, 14 au 18. et 2 chambres\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Merci pour la précision 🙏 Corniche Suites est à 470 MAD la nuit pour 2 personnes. Vous voulez que je réserve pour 2 personnes ?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"bah non 4 personnes en 2 chambres... tu lis pas mes msg la\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Désolé ! Je vous recommande Corniche Suites, 470 MAD par nuit. Souhaitez-vous plus de détails sur la piscine ou le petit-déjeuner ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"laisse tomber. sinon tu sais a quelle heure ferme la gare casa voyageurs ? jdois chopper un train\",\"gap_minutes\":4}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut jcherche 2 chambres a casa pour 4 nuits, du 14 au 18 mars",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salut ! 😊 Avec plaisir. Pour Casablanca je vous propose Corniche Suites (3 étoiles) à 470 MAD la nuit. C'est pour 1 chambre, c'est ça ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "non 2 chambres lol, on est 4 adultes. 2 par chambre",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait ! Corniche Suites à 470 MAD/nuit, pour 1 nuit du 14 mars. Je confirme ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "1 nuit?? jai dit 4 nuits, 14 au 18. et 2 chambres",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Merci pour la précision 🙏 Corniche Suites est à 470 MAD la nuit pour 2 personnes. Vous voulez que je réserve pour 2 personnes ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "bah non 4 personnes en 2 chambres... tu lis pas mes msg la",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Désolé ! Je vous recommande Corniche Suites, 470 MAD par nuit. Souhaitez-vous plus de détails sur la piscine ou le petit-déjeuner ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "laisse tomber. sinon tu sais a quelle heure ferme la gare casa voyageurs ? jdois chopper un train",
+    "gap_minutes": 4
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salut jcherche 2 chambres a casa pour 4 nuits, du 14 au 18 mars\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salut ! 😊 Avec plaisir. Pour Casablanca je vous propose Corniche Suites (3 étoiles) à 470 MAD la nuit. C'est pour 1 chambre, c'est ça ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"non 2 chambres lol, on est 4 adultes. 2 par chambre\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Parfait ! Corniche Suites à 470 MAD/nuit, pour 1 nuit du 14 mars. Je confirme ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"1 nuit?? jai dit 4 nuits, 14 au 18. et 2 chambres\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Merci pour la précision 🙏 Corniche Suites est à 470 MAD la nuit pour 2 personnes. Vous voulez que je réserve pour 2 personnes ?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"bah non 4 personnes en 2 chambres... tu lis pas mes msg la\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Désolé ! Je vous recommande Corniche Suites, 470 MAD par nuit. Souhaitez-vous plus de détails sur la piscine ou le petit-déjeuner ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"laisse tomber. sinon tu sais a quelle heure ferme la gare casa voyageurs ? jdois chopper un train\",\"gap_minutes\":4}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 225,
+  "out": 621,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006737,
+ "latency_ms": 6556
+}

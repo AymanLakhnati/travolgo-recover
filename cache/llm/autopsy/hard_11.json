@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"ana kont mfakkr 400 ola 450 max, 3 étoiles hadi ghalya chwia\",\"lost_revenue_mad\":4200,\"recoverability\":62,\"summary\":\"The customer found the 700 MAD/night Bebek hotel too expensive against a 400-450 MAD budget, and the bot pushed the same offer instead of presenting cheaper options.\",\"reasoning_steps\":[\"Customer wanted a room in Bebek or Besiktas, 12-18 June, for two people.\",\"The bot fixed an early language issue by switching to French.\",\"The 700 MAD/night quote drew an objection against a stated 400-450 MAD budget.\",\"The bot mentioned cheaper options vaguely but pushed the same hotel; the language issue was already resolved, so price is the cause.\",\"Customer said the price was 'ghalya' and the total too big; 4,200 MAD lost over 6 nights.\",\"Moderately recoverable: polite exit and clear budget, so a concrete Besiktas option near 450 MAD could win it back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "price_too_high",
+  "evidence_quote": "ana kont mfakkr 400 ola 450 max, 3 étoiles hadi ghalya chwia",
+  "lost_revenue_mad": 4200,
+  "recoverability": 62,
+  "summary": "The customer found the 700 MAD/night Bebek hotel too expensive against a 400-450 MAD budget, and the bot pushed the same offer instead of presenting cheaper options.",
+  "reasoning_steps": [
+   "Customer wanted a room in Bebek or Besiktas, 12-18 June, for two people.",
+   "The bot fixed an early language issue by switching to French.",
+   "The 700 MAD/night quote drew an objection against a stated 400-450 MAD budget.",
+   "The bot mentioned cheaper options vaguely but pushed the same hotel; the language issue was already resolved, so price is the cause.",
+   "Customer said the price was 'ghalya' and the total too big; 4,200 MAD lost over 6 nights.",
+   "Moderately recoverable: polite exit and clear budget, so a concrete Besiktas option near 450 MAD could win it back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"ana kont mfakkr 400 ola 450 max, 3 étoiles hadi ghalya chwia\",\"lost_revenue_mad\":4200,\"recoverability\":62,\"summary\":\"The customer found the 700 MAD/night Bebek hotel too expensive against a 400-450 MAD budget, and the bot pushed the same offer instead of presenting cheaper options.\",\"reasoning_steps\":[\"Customer wanted a room in Bebek or Besiktas, 12-18 June, for two people.\",\"The bot fixed an early language issue by switching to French.\",\"The 700 MAD/night quote drew an objection against a stated 400-450 MAD budget.\",\"The bot mentioned cheaper options vaguely but pushed the same hotel; the language issue was already resolved, so price is the cause.\",\"Customer said the price was 'ghalya' and the total too big; 4,200 MAD lost over 6 nights.\",\"Moderately recoverable: polite exit and clear budget, so a concrete Besiktas option near 450 MAD could win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 599,
+  "out": 374,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010728,
+ "latency_ms": 5336
+}

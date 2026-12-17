@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Casablanca hotel, 4 nights, single room, card payment failed\",\"budget_mad\":690}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "Casablanca hotel, 4 nights, single room, card payment failed",
+  "budget_mad": 690
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Casablanca hotel, 4 nights, single room, card payment failed\",\"budget_mad\":690}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 707,
+  "out": 54,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000218,
+ "latency_ms": 1515
+}

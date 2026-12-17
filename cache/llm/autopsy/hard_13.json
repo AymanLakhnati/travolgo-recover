@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هاذا واجد والله، انا كنت ماشي على 250 300 max للغرفة\",\"lost_revenue_mad\":820,\"recoverability\":58,\"summary\":\"The customer rejected 410 MAD per room against a 250-300 MAD budget, and the bot only offered to search instead of showing cheaper Marrakech options.\",\"reasoning_steps\":[\"Gulf Arabic speaker wanted two rooms for one night in Marrakech.\",\"Early scam and review doubts were answered reasonably at turns 4 and 6.\",\"At turn 7 the customer objected that 820 MAD was too much, with a 250-300 MAD per-room budget.\",\"The bot repeated the price and only offered to search, never presenting actual cheaper hotels.\",\"Price beats trust: trust was addressed, and the final unresolved objection was cost. 410 × 2 rooms × 1 night = 820 MAD.\",\"Moderately recoverable: sending concrete options under 300 MAD per room could close it, though some trust doubts linger.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "هاذا واجد والله، انا كنت ماشي على 250 300 max للغرفة",
+  "lost_revenue_mad": 820,
+  "recoverability": 58,
+  "summary": "The customer rejected 410 MAD per room against a 250-300 MAD budget, and the bot only offered to search instead of showing cheaper Marrakech options.",
+  "reasoning_steps": [
+   "Gulf Arabic speaker wanted two rooms for one night in Marrakech.",
+   "Early scam and review doubts were answered reasonably at turns 4 and 6.",
+   "At turn 7 the customer objected that 820 MAD was too much, with a 250-300 MAD per-room budget.",
+   "The bot repeated the price and only offered to search, never presenting actual cheaper hotels.",
+   "Price beats trust: trust was addressed, and the final unresolved objection was cost. 410 × 2 rooms × 1 night = 820 MAD.",
+   "Moderately recoverable: sending concrete options under 300 MAD per room could close it, though some trust doubts linger."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هاذا واجد والله، انا كنت ماشي على 250 300 max للغرفة\",\"lost_revenue_mad\":820,\"recoverability\":58,\"summary\":\"The customer rejected 410 MAD per room against a 250-300 MAD budget, and the bot only offered to search instead of showing cheaper Marrakech options.\",\"reasoning_steps\":[\"Gulf Arabic speaker wanted two rooms for one night in Marrakech.\",\"Early scam and review doubts were answered reasonably at turns 4 and 6.\",\"At turn 7 the customer objected that 820 MAD was too much, with a 250-300 MAD per-room budget.\",\"The bot repeated the price and only offered to search, never presenting actual cheaper hotels.\",\"Price beats trust: trust was addressed, and the final unresolved objection was cost. 410 × 2 rooms × 1 night = 820 MAD.\",\"Moderately recoverable: sending concrete options under 300 MAD per room could close it, though some trust doubts linger.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 718,
+  "out": 736,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.018444,
+ "latency_ms": 7622
+}

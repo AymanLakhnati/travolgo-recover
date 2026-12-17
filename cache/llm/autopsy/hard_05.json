@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":13,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"ما فيه كاش عند الوصول؟\",\"lost_revenue_mad\":2760,\"recoverability\":72,\"summary\":\"The customer was ready to book but both cards failed (decline and missing 3DS code), and the bot refused any pay-at-hotel option.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca for 4 nights and accepted Sindbad Suites at 690 MAD.\",\"Location, breakfast and cancellation questions went unanswered, but the customer moved past them and said to proceed.\",\"At payment, one card was declined and the second never received its 3DS code.\",\"Customer asked for cash on arrival; the bot refused and only said to retry later.\",\"Payment beats missing_info because the customer explicitly chose to book; 2760 MAD total at stake.\",\"Intent was strong; an alternate payment route or a human agent could likely recover it.\"]}",
+ "data": {
+  "drop_turn": 13,
+  "root_cause": "payment_friction",
+  "evidence_quote": "ما فيه كاش عند الوصول؟",
+  "lost_revenue_mad": 2760,
+  "recoverability": 72,
+  "summary": "The customer was ready to book but both cards failed (decline and missing 3DS code), and the bot refused any pay-at-hotel option.",
+  "reasoning_steps": [
+   "Customer wanted a single room in Casablanca for 4 nights and accepted Sindbad Suites at 690 MAD.",
+   "Location, breakfast and cancellation questions went unanswered, but the customer moved past them and said to proceed.",
+   "At payment, one card was declined and the second never received its 3DS code.",
+   "Customer asked for cash on arrival; the bot refused and only said to retry later.",
+   "Payment beats missing_info because the customer explicitly chose to book; 2760 MAD total at stake.",
+   "Intent was strong; an alternate payment route or a human agent could likely recover it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":13,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"ما فيه كاش عند الوصول؟\",\"lost_revenue_mad\":2760,\"recoverability\":72,\"summary\":\"The customer was ready to book but both cards failed (decline and missing 3DS code), and the bot refused any pay-at-hotel option.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca for 4 nights and accepted Sindbad Suites at 690 MAD.\",\"Location, breakfast and cancellation questions went unanswered, but the customer moved past them and said to proceed.\",\"At payment, one card was declined and the second never received its 3DS code.\",\"Customer asked for cash on arrival; the bot refused and only said to retry later.\",\"Payment beats missing_info because the customer explicitly chose to book; 2760 MAD total at stake.\",\"Intent was strong; an alternate payment route or a human agent could likely recover it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 717,
+  "out": 319,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.030558,
+ "latency_ms": 3883
+}

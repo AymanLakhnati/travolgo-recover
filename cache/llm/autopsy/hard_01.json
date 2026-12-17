@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"Parfait, 3 nuits pour 2 personnes au Skyline Palm Resort\",\"lost_revenue_mad\":1980,\"recoverability\":50,\"summary\":\"The bot ignored the halal and pool questions, then booked 3 nights for 2 people despite the customer's correction, so the customer gave up laughing.\",\"reasoning_steps\":[\"Customer wanted a Dubai room for one person, 2 nights (14-16 March), and asked about halal food and the pool.\",\"The bot dodged the halal and pool questions twice, pushing to book instead.\",\"The customer corrected it: 1 person, 2 nights. The bot then confirmed 3 nights for 2 people.\",\"Missing info hurt too, but the misread booking directly preceded 'laisse tomber', so misunderstanding is the proximate cause.\",\"The Skyline Palm Resort was quoted at 990 MAD x 2 nights, about 1,980 MAD at stake.\",\"Moderately recoverable: the exit was amused, not hostile. A correct quote with halal and pool answers could revive it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "Parfait, 3 nuits pour 2 personnes au Skyline Palm Resort",
+  "lost_revenue_mad": 1980,
+  "recoverability": 50,
+  "summary": "The bot ignored the halal and pool questions, then booked 3 nights for 2 people despite the customer's correction, so the customer gave up laughing.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai room for one person, 2 nights (14-16 March), and asked about halal food and the pool.",
+   "The bot dodged the halal and pool questions twice, pushing to book instead.",
+   "The customer corrected it: 1 person, 2 nights. The bot then confirmed 3 nights for 2 people.",
+   "Missing info hurt too, but the misread booking directly preceded 'laisse tomber', so misunderstanding is the proximate cause.",
+   "The Skyline Palm Resort was quoted at 990 MAD x 2 nights, about 1,980 MAD at stake.",
+   "Moderately recoverable: the exit was amused, not hostile. A correct quote with halal and pool answers could revive it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"Parfait, 3 nuits pour 2 personnes au Skyline Palm Resort\",\"lost_revenue_mad\":1980,\"recoverability\":50,\"summary\":\"The bot ignored the halal and pool questions, then booked 3 nights for 2 people despite the customer's correction, so the customer gave up laughing.\",\"reasoning_steps\":[\"Customer wanted a Dubai room for one person, 2 nights (14-16 March), and asked about halal food and the pool.\",\"The bot dodged the halal and pool questions twice, pushing to book instead.\",\"The customer corrected it: 1 person, 2 nights. The bot then confirmed 3 nights for 2 people.\",\"Missing info hurt too, but the misread booking directly preceded 'laisse tomber', so misunderstanding is the proximate cause.\",\"The Skyline Palm Resort was quoted at 990 MAD x 2 nights, about 1,980 MAD at stake.\",\"Moderately recoverable: the exit was amused, not hostile. A correct quote with halal and pool answers could revive it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 491,
+  "out": 769,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.038654,
+ "latency_ms": 8639
+}

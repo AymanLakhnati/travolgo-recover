@@ -1,0 +1,72 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"hi, looking for a hotel in marrakech 2 nights, me and my wife. 1 room\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam and welcome to TravolGo! 😊 Happy to help. What dates are you thinking?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"this friday to sunday inchallah. something nice, 4 stars maybe, with breakfast\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Perfect! I can offer Riad Yasmine Resort & Spa (4 stars) at 920 MAD per night, so 1840 MAD for the 2 nights. Pool, spa and breakfast is available. Shall I check your dates?\",\"gap_minutes\":4},{\"sender\":\"customer\",\"text\":\"sounds good wallah 👌 is it close to jemaa el fna? we dont want taxi every time\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"and is breakfast included in the 920 or extra\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"hello?? 🙂\",\"gap_minutes\":95},{\"sender\":\"customer\",\"text\":\"khoya im still waiting, need to book today before the price change, other places are answering me\",\"gap_minutes\":240},{\"sender\":\"bot\",\"text\":\"Sorry for the delay! Yes, Riad Yasmine is about 10 min from Jemaa el Fna, and breakfast is included 🙏\",\"gap_minutes\":380},{\"sender\":\"customer\",\"text\":\"its been like 8 hours bro 😅 we already\",\"gap_minutes\":45}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "hi, looking for a hotel in marrakech 2 nights, me and my wife. 1 room",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam and welcome to TravolGo! 😊 Happy to help. What dates are you thinking?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "this friday to sunday inchallah. something nice, 4 stars maybe, with breakfast",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect! I can offer Riad Yasmine Resort & Spa (4 stars) at 920 MAD per night, so 1840 MAD for the 2 nights. Pool, spa and breakfast is available. Shall I check your dates?",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "sounds good wallah 👌 is it close to jemaa el fna? we dont want taxi every time",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "and is breakfast included in the 920 or extra",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "hello?? 🙂",
+    "gap_minutes": 95
+   },
+   {
+    "sender": "customer",
+    "text": "khoya im still waiting, need to book today before the price change, other places are answering me",
+    "gap_minutes": 240
+   },
+   {
+    "sender": "bot",
+    "text": "Sorry for the delay! Yes, Riad Yasmine is about 10 min from Jemaa el Fna, and breakfast is included 🙏",
+    "gap_minutes": 380
+   },
+   {
+    "sender": "customer",
+    "text": "its been like 8 hours bro 😅 we already",
+    "gap_minutes": 45
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"hi, looking for a hotel in marrakech 2 nights, me and my wife. 1 room\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam and welcome to TravolGo! 😊 Happy to help. What dates are you thinking?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"this friday to sunday inchallah. something nice, 4 stars maybe, with breakfast\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Perfect! I can offer Riad Yasmine Resort & Spa (4 stars) at 920 MAD per night, so 1840 MAD for the 2 nights. Pool, spa and breakfast is available. Shall I check your dates?\",\"gap_minutes\":4},{\"sender\":\"customer\",\"text\":\"sounds good wallah 👌 is it close to jemaa el fna? we dont want taxi every time\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"and is breakfast included in the 920 or extra\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"hello?? 🙂\",\"gap_minutes\":95},{\"sender\":\"customer\",\"text\":\"khoya im still waiting, need to book today before the price change, other places are answering me\",\"gap_minutes\":240},{\"sender\":\"bot\",\"text\":\"Sorry for the delay! Yes, Riad Yasmine is about 10 min from Jemaa el Fna, and breakfast is included 🙏\",\"gap_minutes\":380},{\"sender\":\"customer\",\"text\":\"its been like 8 hours bro 😅 we already\",\"gap_minutes\":45}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 238,
+  "out": 547,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006023,
+ "latency_ms": 5683
+}

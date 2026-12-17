@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"2 rooms in Casablanca, 4 adults, 4 nights from 14 to 18 March\",\"budget_mad\":470}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "2 rooms in Casablanca, 4 adults, 4 nights from 14 to 18 March",
+  "budget_mad": 470
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"2 rooms in Casablanca, 4 adults, 4 nights from 14 to 18 March\",\"budget_mad\":470}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 482,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.9e-05,
+ "latency_ms": 861
+}

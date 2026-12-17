@@ -19,7 +19,7 @@ test:
 	cd backend && ../$(PY) -m pytest tests -q
 e2e:             # hermetic, mock fixtures
 	cd frontend && npx playwright test
-e2e-real:        # against API on :8000 (run it with DEMO_MODE=1)
+e2e-real:        # against API on :8000 (run it with DEMO_MODE=1); E2E_BASE_URL=http://localhost:3000 targets the stage build
 	cd frontend && E2E_REAL=1 npx playwright test
 clean-live:      # remove live-simulated chats (ids >= 1000) from the demo DB
 	$(PY) -c "import sqlite3;c=sqlite3.connect('data/travolgo.db');[c.execute(f'delete from {t} where {k}>=1000') for t,k in [('message','conv_id'),('triage','conv_id'),('autopsy','conv_id'),('winbackdraft','conv_id'),('conversation','id')]];c.commit()"

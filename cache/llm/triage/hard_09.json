@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"single room in Istanbul, 1 night, date 14th next month\",\"budget_mad\":810}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "single room in Istanbul, 1 night, date 14th next month",
+  "budget_mad": 810
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"single room in Istanbul, 1 night, date 14th next month\",\"budget_mad\":810}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 598,
+  "out": 51,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 1003
+}

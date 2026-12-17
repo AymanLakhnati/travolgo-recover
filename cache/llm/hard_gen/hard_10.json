@@ -1,0 +1,62 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"سلام، بغيت شي أوطيل فكازا من 12 حتى 17 يوليوز، 2 chambres\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"مرحبا بيك فـ TravolGo 🌸 واش عندك شي أوطيل معين فبالك؟\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"Hotel Atlas Sea View كان عجبني، واش خاوي؟\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"سمح ليا، Atlas Sea View ممعمرش فهاد التواريخ 😔 ولكن لقيت ليك Hotel Ghali 3 نجوم قريب من المدينة القديمة، 480 درهم للّيلة، ولا Corniche Hotel 4 نجوم 750 درهم للّيلة.\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"ghali هاداك بعيد على البحر ولا؟ والصور ديالو ماشي زوينين بزاف\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"عندك الحق، بعيد شوية على البحر (حوالي 15 دقيقة). Corniche قدام البحر مباشرة، فطور مشمول. 750 درهم للّيلة لكل غرفة، يعني 5 ليالي x 2 غرف = 7500 درهم 🌊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"7500؟؟ wa hadchi ghali bzaf 😅 أنا كنت ناوي مانزيدش فوق 4000 للكل\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"بالمناسبة واش تعرف شي طاكسي ولا نقل من مطار محمد الخامس لكازا بثمن معقول؟\",\"gap_minutes\":5}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "سلام، بغيت شي أوطيل فكازا من 12 حتى 17 يوليوز، 2 chambres",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "مرحبا بيك فـ TravolGo 🌸 واش عندك شي أوطيل معين فبالك؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "Hotel Atlas Sea View كان عجبني، واش خاوي؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "سمح ليا، Atlas Sea View ممعمرش فهاد التواريخ 😔 ولكن لقيت ليك Hotel Ghali 3 نجوم قريب من المدينة القديمة، 480 درهم للّيلة، ولا Corniche Hotel 4 نجوم 750 درهم للّيلة.",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "ghali هاداك بعيد على البحر ولا؟ والصور ديالو ماشي زوينين بزاف",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "عندك الحق، بعيد شوية على البحر (حوالي 15 دقيقة). Corniche قدام البحر مباشرة، فطور مشمول. 750 درهم للّيلة لكل غرفة، يعني 5 ليالي x 2 غرف = 7500 درهم 🌊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "7500؟؟ wa hadchi ghali bzaf 😅 أنا كنت ناوي مانزيدش فوق 4000 للكل",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "بالمناسبة واش تعرف شي طاكسي ولا نقل من مطار محمد الخامس لكازا بثمن معقول؟",
+    "gap_minutes": 5
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"سلام، بغيت شي أوطيل فكازا من 12 حتى 17 يوليوز، 2 chambres\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"مرحبا بيك فـ TravolGo 🌸 واش عندك شي أوطيل معين فبالك؟\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"Hotel Atlas Sea View كان عجبني، واش خاوي؟\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"سمح ليا، Atlas Sea View ممعمرش فهاد التواريخ 😔 ولكن لقيت ليك Hotel Ghali 3 نجوم قريب من المدينة القديمة، 480 درهم للّيلة، ولا Corniche Hotel 4 نجوم 750 درهم للّيلة.\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"ghali هاداك بعيد على البحر ولا؟ والصور ديالو ماشي زوينين بزاف\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"عندك الحق، بعيد شوية على البحر (حوالي 15 دقيقة). Corniche قدام البحر مباشرة، فطور مشمول. 750 درهم للّيلة لكل غرفة، يعني 5 ليالي x 2 غرف = 7500 درهم 🌊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"7500؟؟ wa hadchi ghali bzaf 😅 أنا كنت ناوي مانزيدش فوق 4000 للكل\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"بالمناسبة واش تعرف شي طاكسي ولا نقل من مطار محمد الخامس لكازا بثمن معقول؟\",\"gap_minutes\":5}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 272,
+  "out": 654,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007161,
+ "latency_ms": 9024
+}

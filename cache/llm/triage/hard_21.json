@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"budget room in Casablanca, 5 nights (12-17), 1 guest, beach access\",\"budget_mad\":400}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "budget room in Casablanca, 5 nights (12-17), 1 guest, beach access",
+  "budget_mad": 400
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"budget room in Casablanca, 5 nights (12-17), 1 guest, beach access\",\"budget_mad\":400}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 654,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1004
+}

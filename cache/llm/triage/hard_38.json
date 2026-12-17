@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Istanbul hotel by the sea, 5 nights, 1 room, 14-19 next month\",\"budget_mad\":660}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "Istanbul hotel by the sea, 5 nights, 1 room, 14-19 next month",
+  "budget_mad": 660
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Istanbul hotel by the sea, 5 nights, 1 room, 14-19 next month\",\"budget_mad\":660}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 638,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 944
+}

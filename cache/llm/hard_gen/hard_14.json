@@ -1,0 +1,67 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam khoya, need hotel in casa for 1 night, this fri. 1 room. wanna be close to the corniche inchallah\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Bonjour et bienvenue chez TravolGo ! 😊 Avec plaisir. Pour vendredi, une chambre, 1 nuit, c'est bien ça ? Je peux vous proposer des hôtels près de la Corniche.\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"sorry my frensh is not good lol 😅 english pls. ye 1 night fri. wanted Sofitel or Hyatt if posible\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Of course, English it is! 😊 Sadly the Hyatt Regency and Sofitel are fully booked this Friday. I can offer Corniche Hotel (4 stars) at 750 MAD per night, right by the seafront. Shall I hold it?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"🎤 (voice note 0:09)\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Sorry, I can't play voice notes here 🙏 Could you type it? Do you want me to reserve Corniche Hotel at 750 MAD for Friday?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"wallah no sofitel at all?? even for sat? and wat other ones u got, not the old looking ones pls\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Saturday is full too, unfortunately. Other options left for Friday are Corniche Hotel (750 MAD) or a 3-star in the city centre, Hotel Racine, around 480 MAD, though it's a bit far from the sea.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"hmm ok ill think abt it, inchallah we will see 🙏\",\"gap_minutes\":6}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam khoya, need hotel in casa for 1 night, this fri. 1 room. wanna be close to the corniche inchallah",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Bonjour et bienvenue chez TravolGo ! 😊 Avec plaisir. Pour vendredi, une chambre, 1 nuit, c'est bien ça ? Je peux vous proposer des hôtels près de la Corniche.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "sorry my frensh is not good lol 😅 english pls. ye 1 night fri. wanted Sofitel or Hyatt if posible",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Of course, English it is! 😊 Sadly the Hyatt Regency and Sofitel are fully booked this Friday. I can offer Corniche Hotel (4 stars) at 750 MAD per night, right by the seafront. Shall I hold it?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Sorry, I can't play voice notes here 🙏 Could you type it? Do you want me to reserve Corniche Hotel at 750 MAD for Friday?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wallah no sofitel at all?? even for sat? and wat other ones u got, not the old looking ones pls",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Saturday is full too, unfortunately. Other options left for Friday are Corniche Hotel (750 MAD) or a 3-star in the city centre, Hotel Racine, around 480 MAD, though it's a bit far from the sea.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm ok ill think abt it, inchallah we will see 🙏",
+    "gap_minutes": 6
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam khoya, need hotel in casa for 1 night, this fri. 1 room. wanna be close to the corniche inchallah\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Bonjour et bienvenue chez TravolGo ! 😊 Avec plaisir. Pour vendredi, une chambre, 1 nuit, c'est bien ça ? Je peux vous proposer des hôtels près de la Corniche.\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"sorry my frensh is not good lol 😅 english pls. ye 1 night fri. wanted Sofitel or Hyatt if posible\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Of course, English it is! 😊 Sadly the Hyatt Regency and Sofitel are fully booked this Friday. I can offer Corniche Hotel (4 stars) at 750 MAD per night, right by the seafront. Shall I hold it?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"🎤 (voice note 0:09)\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Sorry, I can't play voice notes here 🙏 Could you type it? Do you want me to reserve Corniche Hotel at 750 MAD for Friday?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"wallah no sofitel at all?? even for sat? and wat other ones u got, not the old looking ones pls\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Saturday is full too, unfortunately. Other options left for Friday are Corniche Hotel (750 MAD) or a 3-star in the city centre, Hotel Racine, around 480 MAD, though it's a bit far from the sea.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"hmm ok ill think abt it, inchallah we will see 🙏\",\"gap_minutes\":6}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 325,
+  "out": 666,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007387,
+ "latency_ms": 8097
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Downtown Dubai hotel room, 3 nights, 14-17 March, Rove Downtown requested\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Downtown Dubai hotel room, 3 nights, 14-17 March, Rove Downtown requested",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Downtown Dubai hotel room, 3 nights, 14-17 March, Rove Downtown requested\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 694,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 1500
+}

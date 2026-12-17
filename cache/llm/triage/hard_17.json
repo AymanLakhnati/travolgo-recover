@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Marrakech near medina, 6 nights, 2 rooms for 5 people, April 14-20\",\"budget_mad\":550}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Marrakech near medina, 6 nights, 2 rooms for 5 people, April 14-20",
+  "budget_mad": 550
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Marrakech near medina, 6 nights, 2 rooms for 5 people, April 14-20\",\"budget_mad\":550}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 658,
+  "out": 67,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000109,
+ "latency_ms": 937
+}

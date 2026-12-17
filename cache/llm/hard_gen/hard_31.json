@@ -1,0 +1,82 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salut, je cherche un hotel a Dubai pr 6 nuits, 1 chambre, du 14 au 20 mars jcrois\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salut ! 😊 Avec plaisir. Je vous propose le Mirage Creek Inn (5 étoiles) à 2950 MAD la nuit, soit 17 700 MAD pour 6 nuits. Je vous le réserve ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok sympa. il est ou exactement? proche du metro ou pas? et la piscine c ouvert toute l'année ?\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Merci pour votre question ! Je vérifie ces détails pour vous et je reviens vers vous très vite 🙏\",\"gap_minutes\":4},{\"sender\":\"customer\",\"text\":\"ok\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"et le petit dej est inclus? c important pr moi, et aussi je veux savoir si c halal\",\"gap_minutes\":12},{\"sender\":\"bot\",\"text\":\"Je note vos questions 😊 Un instant, je reviens vers vous avec les infos.\",\"gap_minutes\":185},{\"sender\":\"customer\",\"text\":\"allo ?? 😅\",\"gap_minutes\":20},{\"sender\":\"customer\",\"text\":\"jvais booker sur booking si jai pas de rep ce soir\",\"gap_minutes\":45},{\"sender\":\"customer\",\"text\":\"🎤 (vocal 0:07)\",\"gap_minutes\":300},{\"sender\":\"bot\",\"text\":\"Bonjour ! Désolé pour l'attente. Le Mirage Creek Inn à 2950 MAD/nuit est toujours disponible, souhaitez-vous confirmer ?\",\"gap_minutes\":780},{\"sender\":\"customer\",\"text\":\"👍\",\"gap_minutes\":240}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut, je cherche un hotel a Dubai pr 6 nuits, 1 chambre, du 14 au 20 mars jcrois",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salut ! 😊 Avec plaisir. Je vous propose le Mirage Creek Inn (5 étoiles) à 2950 MAD la nuit, soit 17 700 MAD pour 6 nuits. Je vous le réserve ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok sympa. il est ou exactement? proche du metro ou pas? et la piscine c ouvert toute l'année ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Merci pour votre question ! Je vérifie ces détails pour vous et je reviens vers vous très vite 🙏",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "ok",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "et le petit dej est inclus? c important pr moi, et aussi je veux savoir si c halal",
+    "gap_minutes": 12
+   },
+   {
+    "sender": "bot",
+    "text": "Je note vos questions 😊 Un instant, je reviens vers vous avec les infos.",
+    "gap_minutes": 185
+   },
+   {
+    "sender": "customer",
+    "text": "allo ?? 😅",
+    "gap_minutes": 20
+   },
+   {
+    "sender": "customer",
+    "text": "jvais booker sur booking si jai pas de rep ce soir",
+    "gap_minutes": 45
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (vocal 0:07)",
+    "gap_minutes": 300
+   },
+   {
+    "sender": "bot",
+    "text": "Bonjour ! Désolé pour l'attente. Le Mirage Creek Inn à 2950 MAD/nuit est toujours disponible, souhaitez-vous confirmer ?",
+    "gap_minutes": 780
+   },
+   {
+    "sender": "customer",
+    "text": "👍",
+    "gap_minutes": 240
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salut, je cherche un hotel a Dubai pr 6 nuits, 1 chambre, du 14 au 20 mars jcrois\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salut ! 😊 Avec plaisir. Je vous propose le Mirage Creek Inn (5 étoiles) à 2950 MAD la nuit, soit 17 700 MAD pour 6 nuits. Je vous le réserve ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok sympa. il est ou exactement? proche du metro ou pas? et la piscine c ouvert toute l'année ?\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Merci pour votre question ! Je vérifie ces détails pour vous et je reviens vers vous très vite 🙏\",\"gap_minutes\":4},{\"sender\":\"customer\",\"text\":\"ok\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"et le petit dej est inclus? c important pr moi, et aussi je veux savoir si c halal\",\"gap_minutes\":12},{\"sender\":\"bot\",\"text\":\"Je note vos questions 😊 Un instant, je reviens vers vous avec les infos.\",\"gap_minutes\":185},{\"sender\":\"customer\",\"text\":\"allo ?? 😅\",\"gap_minutes\":20},{\"sender\":\"customer\",\"text\":\"jvais booker sur booking si jai pas de rep ce soir\",\"gap_minutes\":45},{\"sender\":\"customer\",\"text\":\"🎤 (vocal 0:07)\",\"gap_minutes\":300},{\"sender\":\"bot\",\"text\":\"Bonjour ! Désolé pour l'attente. Le Mirage Creek Inn à 2950 MAD/nuit est toujours disponible, souhaitez-vous confirmer ?\",\"gap_minutes\":780},{\"sender\":\"customer\",\"text\":\"👍\",\"gap_minutes\":240}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 269,
+  "out": 657,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007185,
+ "latency_ms": 6596
+}

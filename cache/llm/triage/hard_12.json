@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Istanbul, 4 nights, couple, check-in 12 April\",\"budget_mad\":350}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel in Istanbul, 4 nights, couple, check-in 12 April",
+  "budget_mad": 350
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Istanbul, 4 nights, couple, check-in 12 April\",\"budget_mad\":350}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 654,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1102
+}

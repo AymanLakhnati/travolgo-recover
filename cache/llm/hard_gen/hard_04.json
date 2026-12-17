@@ -1,0 +1,72 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, nheb chambre f Istanbul Besiktas, nuit wahda ghir 🙏\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! 😊 Welcome to TravolGo. For 1 night in Besiktas I can offer Besiktas Terrace Hotel (4 stars) at 1430 MAD per night, 1 room. Want me to check your dates?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok looks good. wach kayen breakfast w wifi? w is it far from the ferry, i have early boat to the islands\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Great choice! The hotel is in the Besiktas area, a lovely neighbourhood. Shall I hold the room for you? 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"yeah but 3la breakfast? hadchi important lia\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"I can confirm the price of 1430 MAD per night for 1 room. To book I just need your name and a payment card 💳\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"jarabt carte dyali bghit ndfa3 mais makhdamach, kaytlob code 3DS w ma jatnich sms 😤\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Sorry about that! You can try again with the payment link, sometimes the code takes a few minutes 🙏\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"mashi mochkil daba. sowelt 2 marat 3la breakfast w distance l ferry w ma jawbtini. 3ndk jawab wla la?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"bghit n3rf9 ila kayn shuttle wla n7taj taxi, wlla n7awl nchouf wa7ed akhor li\",\"gap_minutes\":1}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, nheb chambre f Istanbul Besiktas, nuit wahda ghir 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Welcome to TravolGo. For 1 night in Besiktas I can offer Besiktas Terrace Hotel (4 stars) at 1430 MAD per night, 1 room. Want me to check your dates?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok looks good. wach kayen breakfast w wifi? w is it far from the ferry, i have early boat to the islands",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Great choice! The hotel is in the Besiktas area, a lovely neighbourhood. Shall I hold the room for you? 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "yeah but 3la breakfast? hadchi important lia",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "I can confirm the price of 1430 MAD per night for 1 room. To book I just need your name and a payment card 💳",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "jarabt carte dyali bghit ndfa3 mais makhdamach, kaytlob code 3DS w ma jatnich sms 😤",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Sorry about that! You can try again with the payment link, sometimes the code takes a few minutes 🙏",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mashi mochkil daba. sowelt 2 marat 3la breakfast w distance l ferry w ma jawbtini. 3ndk jawab wla la?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "bghit n3rf9 ila kayn shuttle wla n7taj taxi, wlla n7awl nchouf wa7ed akhor li",
+    "gap_minutes": 1
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, nheb chambre f Istanbul Besiktas, nuit wahda ghir 🙏\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! 😊 Welcome to TravolGo. For 1 night in Besiktas I can offer Besiktas Terrace Hotel (4 stars) at 1430 MAD per night, 1 room. Want me to check your dates?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok looks good. wach kayen breakfast w wifi? w is it far from the ferry, i have early boat to the islands\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Great choice! The hotel is in the Besiktas area, a lovely neighbourhood. Shall I hold the room for you? 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"yeah but 3la breakfast? hadchi important lia\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"I can confirm the price of 1430 MAD per night for 1 room. To book I just need your name and a payment card 💳\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"jarabt carte dyali bghit ndfa3 mais makhdamach, kaytlob code 3DS w ma jatnich sms 😤\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Sorry about that! You can try again with the payment link, sometimes the code takes a few minutes 🙏\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"mashi mochkil daba. sowelt 2 marat 3la breakfast w distance l ferry w ma jawbtini. 3ndk jawab wla la?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"bghit n3rf9 ila kayn shuttle wla n7taj taxi, wlla n7awl nchouf wa7ed akhor li\",\"gap_minutes\":1}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 278,
+  "out": 666,
+  "cache_read": 0,
+  "cache_write": 773
+ },
+ "cost_usd": 0.009149,
+ "latency_ms": 10776
+}

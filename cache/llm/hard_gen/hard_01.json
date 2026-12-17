@@ -1,0 +1,67 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, nhtaj chambre a Dubai pour 2 nuits, ghadi nkoun wahed 😊\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! Avec plaisir 🌴 Je vous propose le Skyline Palm Resort (3 étoiles) à 990 MAD la nuit. Pour quelles dates ?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"du 14 au 16 mars. wach kayn restaurant halal f l'hotel ? ou la piscine ouverte?\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Super, le Skyline Palm Resort est très bien situé et très apprécié de nos clients ✨ Souhaitez-vous que je réserve pour 14-16 mars ?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"hmm je t'ai demandé pour le halal 😅 kayn wla la?\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Je comprends! Le prix est de 990 MAD par nuit pour 2 nuits. Combien de personnes serez-vous ?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"wahed brit nqolik, 1 personne. et 2 nuits mashi 3 ... 14 l 16 hhh\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Parfait, 3 nuits pour 2 personnes au Skyline Palm Resort à 990 MAD la nuit, je confirme la réservation ? 😊\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"lol non laisse tomber 😂 sinon tu sais a quelle heure ferme la poste a Casa le samedi ?\",\"gap_minutes\":4}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, nhtaj chambre a Dubai pour 2 nuits, ghadi nkoun wahed 😊",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Avec plaisir 🌴 Je vous propose le Skyline Palm Resort (3 étoiles) à 990 MAD la nuit. Pour quelles dates ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "du 14 au 16 mars. wach kayn restaurant halal f l'hotel ? ou la piscine ouverte?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Super, le Skyline Palm Resort est très bien situé et très apprécié de nos clients ✨ Souhaitez-vous que je réserve pour 14-16 mars ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmm je t'ai demandé pour le halal 😅 kayn wla la?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends! Le prix est de 990 MAD par nuit pour 2 nuits. Combien de personnes serez-vous ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wahed brit nqolik, 1 personne. et 2 nuits mashi 3 ... 14 l 16 hhh",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait, 3 nuits pour 2 personnes au Skyline Palm Resort à 990 MAD la nuit, je confirme la réservation ? 😊",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "lol non laisse tomber 😂 sinon tu sais a quelle heure ferme la poste a Casa le samedi ?",
+    "gap_minutes": 4
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, nhtaj chambre a Dubai pour 2 nuits, ghadi nkoun wahed 😊\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! Avec plaisir 🌴 Je vous propose le Skyline Palm Resort (3 étoiles) à 990 MAD la nuit. Pour quelles dates ?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"du 14 au 16 mars. wach kayn restaurant halal f l'hotel ? ou la piscine ouverte?\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Super, le Skyline Palm Resort est très bien situé et très apprécié de nos clients ✨ Souhaitez-vous que je réserve pour 14-16 mars ?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"hmm je t'ai demandé pour le halal 😅 kayn wla la?\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Je comprends! Le prix est de 990 MAD par nuit pour 2 nuits. Combien de personnes serez-vous ?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"wahed brit nqolik, 1 personne. et 2 nuits mashi 3 ... 14 l 16 hhh\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Parfait, 3 nuits pour 2 personnes au Skyline Palm Resort à 990 MAD la nuit, je confirme la réservation ? 😊\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"lol non laisse tomber 😂 sinon tu sais a quelle heure ferme la poste a Casa le samedi ?\",\"gap_minutes\":4}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 275,
+  "out": 621,
+  "cache_read": 0,
+  "cache_write": 773
+ },
+ "cost_usd": 0.008693,
+ "latency_ms": 8950
+}

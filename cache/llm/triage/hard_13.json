@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"2 rooms in Marrakech, 1 night, budget-conscious, asked about legitimacy\",\"budget_mad\":250}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "2 rooms in Marrakech, 1 night, budget-conscious, asked about legitimacy",
+  "budget_mad": 250
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"2 rooms in Marrakech, 1 night, budget-conscious, asked about legitimacy\",\"budget_mad\":250}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 708,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 1619
+}

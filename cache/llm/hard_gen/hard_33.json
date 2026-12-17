@@ -1,0 +1,92 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, je cherche un hotel a marrakech pour 4 nuits, 1 chambre\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! Avec plaisir 😊 C'est pour quelles dates exactement ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"du 14 au 18 mars, on est 2 personnes\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Parfait! Je vous propose le Majorelle Hotel (3 étoiles) a 470 MAD la nuit, petit dej en option. Ca vous dit ?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"ah pas mal, cest proche de la medina ?\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Oui environ 10 min en taxi de Jemaa el-Fna, et quartier Gueliz tres vivant 👌\",\"gap_minutes\":4},{\"sender\":\"customer\",\"text\":\"ok bien. et annulation gratuite? wach kayn?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"jusqua quand\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"allo?\",\"gap_minutes\":95},{\"sender\":\"bot\",\"text\":\"Desolé pour l'attente! Oui annulation gratuite jusqu'a 48h avant l'arrivée.\",\"gap_minutes\":260},{\"sender\":\"customer\",\"text\":\"jai attendu toute la journée la... je voulais reserver ce matin\",\"gap_minutes\":310},{\"sender\":\"customer\",\"text\":\"voice note 0:07\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Je suis la! Souhaitez-vous que je confirme la reservation pour le Majorelle Hotel ?\",\"gap_minutes\":720},{\"sender\":\"customer\",\"text\":\"ok\",\"gap_minutes\":480}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, je cherche un hotel a marrakech pour 4 nuits, 1 chambre",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Avec plaisir 😊 C'est pour quelles dates exactement ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "du 14 au 18 mars, on est 2 personnes",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait! Je vous propose le Majorelle Hotel (3 étoiles) a 470 MAD la nuit, petit dej en option. Ca vous dit ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "ah pas mal, cest proche de la medina ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Oui environ 10 min en taxi de Jemaa el-Fna, et quartier Gueliz tres vivant 👌",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "ok bien. et annulation gratuite? wach kayn?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "jusqua quand",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "allo?",
+    "gap_minutes": 95
+   },
+   {
+    "sender": "bot",
+    "text": "Desolé pour l'attente! Oui annulation gratuite jusqu'a 48h avant l'arrivée.",
+    "gap_minutes": 260
+   },
+   {
+    "sender": "customer",
+    "text": "jai attendu toute la journée la... je voulais reserver ce matin",
+    "gap_minutes": 310
+   },
+   {
+    "sender": "customer",
+    "text": "voice note 0:07",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Je suis la! Souhaitez-vous que je confirme la reservation pour le Majorelle Hotel ?",
+    "gap_minutes": 720
+   },
+   {
+    "sender": "customer",
+    "text": "ok",
+    "gap_minutes": 480
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, je cherche un hotel a marrakech pour 4 nuits, 1 chambre\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! Avec plaisir 😊 C'est pour quelles dates exactement ?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"du 14 au 18 mars, on est 2 personnes\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Parfait! Je vous propose le Majorelle Hotel (3 étoiles) a 470 MAD la nuit, petit dej en option. Ca vous dit ?\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"ah pas mal, cest proche de la medina ?\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Oui environ 10 min en taxi de Jemaa el-Fna, et quartier Gueliz tres vivant 👌\",\"gap_minutes\":4},{\"sender\":\"customer\",\"text\":\"ok bien. et annulation gratuite? wach kayn?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"jusqua quand\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"allo?\",\"gap_minutes\":95},{\"sender\":\"bot\",\"text\":\"Desolé pour l'attente! Oui annulation gratuite jusqu'a 48h avant l'arrivée.\",\"gap_minutes\":260},{\"sender\":\"customer\",\"text\":\"jai attendu toute la journée la... je voulais reserver ce matin\",\"gap_minutes\":310},{\"sender\":\"customer\",\"text\":\"voice note 0:07\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Je suis la! Souhaitez-vous que je confirme la reservation pour le Majorelle Hotel ?\",\"gap_minutes\":720},{\"sender\":\"customer\",\"text\":\"ok\",\"gap_minutes\":480}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 216,
+  "out": 652,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007029,
+ "latency_ms": 7796
+}

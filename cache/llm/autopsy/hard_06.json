@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":9,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"its way more than i planned\",\"lost_revenue_mad\":1560,\"recoverability\":66,\"summary\":\"The customer rejected the 780 MAD/night price against a stated 450 MAD budget, and the bot never actually offered a cheaper option.\",\"reasoning_steps\":[\"Couple wanted a Marrakech room for 2 nights, Friday to Sunday.\",\"Bot quoted Riad Atlas at 780 MAD/night; customer reacted with '780??' and a 450 MAD max.\",\"Bot justified the price and asked for a budget already given, but never showed a cheaper hotel.\",\"Price is the stated objection; 'ask my wife' is a soft exit after an unresolved price gap.\",\"Quoted 780 MAD x 2 nights = 1560 MAD at stake.\",\"Fairly recoverable: clear budget and real intent; a 450 MAD riad offer could close it.\"]}",
+ "data": {
+  "drop_turn": 9,
+  "root_cause": "price_too_high",
+  "evidence_quote": "its way more than i planned",
+  "lost_revenue_mad": 1560,
+  "recoverability": 66,
+  "summary": "The customer rejected the 780 MAD/night price against a stated 450 MAD budget, and the bot never actually offered a cheaper option.",
+  "reasoning_steps": [
+   "Couple wanted a Marrakech room for 2 nights, Friday to Sunday.",
+   "Bot quoted Riad Atlas at 780 MAD/night; customer reacted with '780??' and a 450 MAD max.",
+   "Bot justified the price and asked for a budget already given, but never showed a cheaper hotel.",
+   "Price is the stated objection; 'ask my wife' is a soft exit after an unresolved price gap.",
+   "Quoted 780 MAD x 2 nights = 1560 MAD at stake.",
+   "Fairly recoverable: clear budget and real intent; a 450 MAD riad offer could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSugcKEAgkGAI4AUIIdGhpbmtpbmcSDHPpaJEb3dwtcbo9eRoMtpLVPWaRtwcGd5ETIjCZgqPkkZ0cfGh0mlDYpTF/SuY50OnmiNKVqKk9I0sGLyPYRzHGqfi4ZCvn5YoVoScq1wZbEv74yrTouMrh7YQTzFfEypE/6eo5sVywfgFx8K95SsCxUiaeMKi3CQcpw0yUDy0/EkJ1zTOTeZSQC9rtIcf21pkPvoana6eJtoOJT+XxkCc2RWDgcbmjDWHcS7Qrgt81Iqlha+FiJyfY/Jgk9DNI8fHMC4fJF1XZAP8p68ySEmCPDvLv/eY86LT0CZM6+1cOHjcOn6dOXauDse6eGwNITPd/7xBiglyQb1AVUhOn78dB3Zz3YG2iHQQkl2vrPIT8I3OMiUX1W8jEKnfc1bDDsGGOpHsJHYOtz+Y0opVJnSIozxOWBH5kADocNDB99K/9oT9oGdBmGSeQICihaYlZ6yHJo4sXGqdGG/11qjKl/6L+oljsDzRu4owPqHp2RN9j+7NzC+LpdB5n6Rs39v/EoNwacloAhy7CPZyoprUeFDK3gFGXX5XrRatMTZZTpE8ln+0f/axrMACo7l/av5qSUeb71BIfHPWo9UuyE9TB221SxotZ4eoQYMYiOiTpC9T3gz6z3iXQq9fVI0o7ZvCoB6R+gJPjR+hrHQGMZ9mtznhquxrmbL+G3NqqVYPyEcmFu+jOphts0NtaDPHwix3Cr+hKDkVqm8AWUZlDjwhXpUK6RqhdVkeuB82Nw2Rg8SM9XpR6C3PLYcp7NP1evEtsAOxciU1nMZz8a3I9Vm0E+ryO1gQZElKfyy0Db28dnzckF+E3f0S6HzpxnLG0FvsHGOcZBpnnaIF+wTLnVTZQrhy1AQo8jBhyUHtphEqDLSjbaktHVuHQEydFzddoncF2lu5geJVdQFgiZboWrzLLWidLLemDpfC6mB0hQJzb5CXm36YSq6wfRzNMKm2t46FqT+W6/FWMhlcuBho/tAf+LO5q6W6c9kAKU3jEtb/DtEgqzG8BVz5LcZnnoRWU0g+7r9CCFkM8hfUkSn/BYwLjCdZ8lF8j0RVGfHp87yo3iig4A5+WR7xFBJBwhFI5DfvJFzmY+SpE5DNg2nNc+R3kH1zl31/GceNgk8Svadzkh+3aV+Gt3hHcy+qjiSeE58QEZY76dVz/eDom8lVrHYsebN1OAhGjU/Xi/VL5GoIpnfMkvYAjRmF4GCCYVrVbyCQs0ESUc/GldhmiA+EjykkTiHZ8OCZLMX4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":9,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"its way more than i planned\",\"lost_revenue_mad\":1560,\"recoverability\":66,\"summary\":\"The customer rejected the 780 MAD/night price against a stated 450 MAD budget, and the bot never actually offered a cheaper option.\",\"reasoning_steps\":[\"Couple wanted a Marrakech room for 2 nights, Friday to Sunday.\",\"Bot quoted Riad Atlas at 780 MAD/night; customer reacted with '780??' and a 450 MAD max.\",\"Bot justified the price and asked for a budget already given, but never showed a cheaper hotel.\",\"Price is the stated objection; 'ask my wife' is a soft exit after an unresolved price gap.\",\"Quoted 780 MAD x 2 nights = 1560 MAD at stake.\",\"Fairly recoverable: clear budget and real intent; a 450 MAD riad offer could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 420,
+  "out": 446,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.03191,
+ "latency_ms": 4682
+}

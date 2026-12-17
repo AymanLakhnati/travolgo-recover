@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"وملي دخلتو قال ليا transaction refusée 😤 جربت مرتين\",\"lost_revenue_mad\":4150,\"recoverability\":78,\"summary\":\"Payment friction: a customer ready to book had his Moroccan card refused twice at 3DS, and the bot offered no alternative such as bank transfer, cash or pay-at-hotel.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 5 nights, one room, and accepted 830 MAD per night.\",\"The trust concern was resolved: he checked the reviews and said he would book.\",\"His Moroccan card failed twice at 3DS with 'transaction refusée'.\",\"The bot ruled out cash and offered no transfer or pay-at-hotel option, so his last question went unanswered.\",\"He asked about payment methods while ready to buy, so payment_friction beats trust; 4,150 MAD is at stake.\",\"Highly recoverable: an alternative payment method or a call to his bank would likely close the booking.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "payment_friction",
+  "evidence_quote": "وملي دخلتو قال ليا transaction refusée 😤 جربت مرتين",
+  "lost_revenue_mad": 4150,
+  "recoverability": 78,
+  "summary": "Payment friction: a customer ready to book had his Moroccan card refused twice at 3DS, and the bot offered no alternative such as bank transfer, cash or pay-at-hotel.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai hotel for 5 nights, one room, and accepted 830 MAD per night.",
+   "The trust concern was resolved: he checked the reviews and said he would book.",
+   "His Moroccan card failed twice at 3DS with 'transaction refusée'.",
+   "The bot ruled out cash and offered no transfer or pay-at-hotel option, so his last question went unanswered.",
+   "He asked about payment methods while ready to buy, so payment_friction beats trust; 4,150 MAD is at stake.",
+   "Highly recoverable: an alternative payment method or a call to his bank would likely close the booking."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"وملي دخلتو قال ليا transaction refusée 😤 جربت مرتين\",\"lost_revenue_mad\":4150,\"recoverability\":78,\"summary\":\"Payment friction: a customer ready to book had his Moroccan card refused twice at 3DS, and the bot offered no alternative such as bank transfer, cash or pay-at-hotel.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 5 nights, one room, and accepted 830 MAD per night.\",\"The trust concern was resolved: he checked the reviews and said he would book.\",\"His Moroccan card failed twice at 3DS with 'transaction refusée'.\",\"The bot ruled out cash and offered no transfer or pay-at-hotel option, so his last question went unanswered.\",\"He asked about payment methods while ready to buy, so payment_friction beats trust; 4,150 MAD is at stake.\",\"Highly recoverable: an alternative payment method or a call to his bank would likely close the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 746,
+  "out": 361,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.031514,
+ "latency_ms": 4169
+}

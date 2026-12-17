@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"kifach 2 chambres 2 nuits?? 9rit mzyan wla la\",\"lost_revenue_mad\":1200,\"recoverability\":65,\"summary\":\"The bot repeatedly misread a simple request for one room, one night in Dubai for three people, then pushed Abu Dhabi, so the customer left frustrated.\",\"reasoning_steps\":[\"Customer wanted one room for one night in Dubai on 14 Dec, for three people including a small child.\",\"Bot re-asked the nights, then wrongly proposed 2 rooms for 2 nights.\",\"After correction it offered a single room unsuitable for three and suggested Abu Dhabi unprompted.\",\"Bot misunderstanding beats language mismatch: French replies drew no complaint; the wrong details did.\",\"Pearl Boutique quoted at 1200 MAD for 1 night and 1 room, so 1200 MAD at stake.\",\"Moderately recoverable: intent is real; a correct Darija offer for a family room could close it.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "kifach 2 chambres 2 nuits?? 9rit mzyan wla la",
+  "lost_revenue_mad": 1200,
+  "recoverability": 65,
+  "summary": "The bot repeatedly misread a simple request for one room, one night in Dubai for three people, then pushed Abu Dhabi, so the customer left frustrated.",
+  "reasoning_steps": [
+   "Customer wanted one room for one night in Dubai on 14 Dec, for three people including a small child.",
+   "Bot re-asked the nights, then wrongly proposed 2 rooms for 2 nights.",
+   "After correction it offered a single room unsuitable for three and suggested Abu Dhabi unprompted.",
+   "Bot misunderstanding beats language mismatch: French replies drew no complaint; the wrong details did.",
+   "Pearl Boutique quoted at 1200 MAD for 1 night and 1 room, so 1200 MAD at stake.",
+   "Moderately recoverable: intent is real; a correct Darija offer for a family room could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSygsKEAgkGAI4AUIIdGhpbmtpbmcSDO8CuGH+FiTtRO9RARoMZ/LbGacOlHqfOUhQIjDy4dT12lic2PJbmfVRs2gDDQ7t6qAGVVAjlJVVc0Hlyg4CTkrODguSAxUCX/yudNYq5wofzCxyseKPZp0NRWBnQh8o9B4t9VmPIeAf48DC6SfNXHM01ucpWJiPxANruJfGaWleDtDA8L4BfUmaLhgjjnZELfkvN2XPakHofhc1cZqPIEsAAcdtWyEOFSs2gfBPYcCQ7SjqrZGB7NFHwkDcK3syDlb1Xs/v/3Wi60jA5pcQqdnQvysVBy2YncHUMMlTfSIeiuqhxjhYFcvIeoUOpGYU1KzNJdsZFZ4qldJmsYZwOjc93z8OLDdXeaPo/mSl7b/pGQNMhdkKOklUD3z/y8254OjDeo1JlisHgsRZoJHxVyNLUCJT7KHWoDOROR+NIk1xtgjGq7yD5LWrcGvm3shE1OGwBdozEuDNDdZaMbLiYWeb3cEMVNqeWk4LpjZA6QwW/1rRdyLVNFz2Vbb8s0E6CDf1sjNaJOoJWDHGbRE/+MO9WpGM5QHquKZU6AodXWfGxRB4tquvwjX24BB1q8UWSW8HnIGviNPvnyL0XxDsAcI1xReDCFOl65P8Ib2A9b2b/HXwXKEqCWAEc/5nFtXh9qZO5pV1XyaC0UMELwbXQTfRrivtlBCuGpQJWjeFFJpXfNdut8TimUk8tmtyDJ/XxOBgi8Z5jojJ4fGg2YmYDTHXwfnHPoltvOnfntyMJn41zIQI8oPk3WFcTDDq3ST/+ex9V3MP3o5efCLE88jFKX7DfWuyhKUWkByaAi74t0oP9QxvvryO+L8VAGwzUzT70imK7ytIGCjuPhIh2uSsm59PNbN0KYUzzlWpTZEzIIk2GPmuFxyJyl2wdWQTc4Yida5EM5j1XZPYBaeCCmTMGAY+ZygWRaHf3F/h1h2DaqMKNeLQlolG9oipbGkyP7I3ACgbGU+npR9gIBQWZqBOIEyXWLl2oPnMcARw4JttK5ZdbG1hsuevhWyALg+VAQ3AJlOG+Ir3XkWon+9UlEqIk/N4T9PsYVwWSr7Z9EZCZOcI4kVtPvEFFF+h+c+7oSvxPXZ3pOSWUc4sItCxTyp/aYR+lYf3DP/Cl7GY9/R9JtvbhES1XR7ygfA0/rTIoVoYjK+KFSrBOTiLUBCnexHk9d8JXeLmW8tUHA1Yc71R3YdoHig694sU+SzG7NZmaQALHX4X+pkiSlxWEEUBFA31rgHXSMBCfhzImVqhDuvdZ8jL/q02DTGmMmknk7nQkwWuau6xJmhu2aayskHyts1MICEOKhlPL7ECSJGdSdRJwYub44iPHRQUx0gW31f1ALlxUmVxXCGg5pZ3eWoSWwkuodnc5l4P1ClzHgQnqnNovtBd+qXH4ry4HehvUPFCwXW9sAhuiSjRQAhi39BJXaDGvEJBBrHHrHv2GW+XBPulVFBLTAAOAQY2JOSdpwoe+M/GyCVMlFLf8/l9LdOu6legfxjqNwT7LwC459bbGCt+OuYu4E6s9s46Tzv4KXhg4D05m4XRQb4Cvtifb0mPZylieMX0Y3hdB5a6P+/G7mNzYLWPfC1IW9EYeND2L2gqiZxp3OOauikZLVKwEfOP0QyiKMft7UznzsttyjWwPGfRP3IVvGGqKQ6WS7uaUfWtOKesg0CUZnixw4ovcqLspKJOErq9Ul6sU+gx7pJgBiZmZnCZnd4iYvrPCXloHOulrrvW7tcWFNJe1T7eIZ+O4ybmUvJz5L2VK7EsE5ENkPG6Tr7R/EQTUY9ZmdQjODnNX8UdjbZoir8832Nizf+S5ordDMgOef17gssTkn3Y9LwuBdI2TF/2sjYrAuKi+Y33gAyKXnZzSgkP2ezdAQaaIDE7dRaZgKJcxMzFlj38HJYZqZ/hfM8eko7q4xGCFRDDFr3Uji+xHpRaTRi4IJ76WNR6XdscpqswRWQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"kifach 2 chambres 2 nuits?? 9rit mzyan wla la\",\"lost_revenue_mad\":1200,\"recoverability\":65,\"summary\":\"The bot repeatedly misread a simple request for one room, one night in Dubai for three people, then pushed Abu Dhabi, so the customer left frustrated.\",\"reasoning_steps\":[\"Customer wanted one room for one night in Dubai on 14 Dec, for three people including a small child.\",\"Bot re-asked the nights, then wrongly proposed 2 rooms for 2 nights.\",\"After correction it offered a single room unsuitable for three and suggested Abu Dhabi unprompted.\",\"Bot misunderstanding beats language mismatch: French replies drew no complaint; the wrong details did.\",\"Pearl Boutique quoted at 1200 MAD for 1 night and 1 room, so 1200 MAD at stake.\",\"Moderately recoverable: intent is real; a correct Darija offer for a family room could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 502,
+  "out": 761,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.038538,
+ "latency_ms": 7887
+}

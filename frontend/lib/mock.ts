@@ -236,6 +236,9 @@ export function mockOverview(): Overview {
       n: 196, triage_abandoned_acc: 0.987, triage_language_acc: 0.973, root_cause_acc: 0.898, root_cause_macro_f1: 0.874,
       drop_turn_exact: 0.742, drop_turn_within1: 0.934, revenue_mae_mad: 212, confusion: cm, source: "model",
       note: "Measured on synthetic conversations with known ground truth (n=196). Production chats are noisier.",
+      hard_set: { n: 40, n_abandoned: 34, triage_abandoned_acc: 1, triage_language_acc: 0.725, root_cause_acc: 0.941, root_cause_macro_f1: 0.93,
+        drop_turn_exact: 0.88, drop_turn_within1: 0.97, revenue_mae_mad: 0, primary_or_secondary_acc: 1, misses: [],
+        note: "MOCK FIXTURE: 40 messy chats written by a second model from hidden labels." },
     },
     cost: mockCosts(), source: "model",
   };

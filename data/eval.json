@@ -98,5 +98,112 @@
   }
  },
  "source": "model",
- "note": "195 ground-truth-abandoned chats; chats triaged as booked count as misses. Revenue MAE is the model's own raw estimate vs ground truth (the stored figure is recomputed deterministically, MAE 0). Synthetic data: measures the pipeline on this distribution, not production."
+ "note": "195 ground-truth-abandoned chats; chats triaged as booked count as misses. Revenue MAE is the model's own raw estimate vs ground truth (the stored figure is recomputed deterministically, MAE 0). Synthetic data: measures the pipeline on this distribution, not production.",
+ "hard_set": {
+  "n": 40,
+  "triage_abandoned_acc": 1.0,
+  "triage_language_acc": 0.725,
+  "root_cause_acc": 1.0,
+  "root_cause_macro_f1": 1.0,
+  "drop_turn_exact": 1.0,
+  "drop_turn_within1": 1.0,
+  "revenue_mae_mad": 0.0,
+  "confusion": {
+   "price_too_high": {
+    "price_too_high": 5,
+    "slow_or_no_reply": 0,
+    "missing_info": 0,
+    "no_availability_or_poor_alternatives": 0,
+    "payment_friction": 0,
+    "trust_or_safety_concern": 0,
+    "language_mismatch": 0,
+    "bot_misunderstanding": 0,
+    "none": 0
+   },
+   "slow_or_no_reply": {
+    "price_too_high": 0,
+    "slow_or_no_reply": 5,
+    "missing_info": 0,
+    "no_availability_or_poor_alternatives": 0,
+    "payment_friction": 0,
+    "trust_or_safety_concern": 0,
+    "language_mismatch": 0,
+    "bot_misunderstanding": 0,
+    "none": 0
+   },
+   "missing_info": {
+    "price_too_high": 0,
+    "slow_or_no_reply": 0,
+    "missing_info": 4,
+    "no_availability_or_poor_alternatives": 0,
+    "payment_friction": 0,
+    "trust_or_safety_concern": 0,
+    "language_mismatch": 0,
+    "bot_misunderstanding": 0,
+    "none": 0
+   },
+   "no_availability_or_poor_alternatives": {
+    "price_too_high": 0,
+    "slow_or_no_reply": 0,
+    "missing_info": 0,
+    "no_availability_or_poor_alternatives": 4,
+    "payment_friction": 0,
+    "trust_or_safety_concern": 0,
+    "language_mismatch": 0,
+    "bot_misunderstanding": 0,
+    "none": 0
+   },
+   "payment_friction": {
+    "price_too_high": 0,
+    "slow_or_no_reply": 0,
+    "missing_info": 0,
+    "no_availability_or_poor_alternatives": 0,
+    "payment_friction": 4,
+    "trust_or_safety_concern": 0,
+    "language_mismatch": 0,
+    "bot_misunderstanding": 0,
+    "none": 0
+   },
+   "trust_or_safety_concern": {
+    "price_too_high": 0,
+    "slow_or_no_reply": 0,
+    "missing_info": 0,
+    "no_availability_or_poor_alternatives": 0,
+    "payment_friction": 0,
+    "trust_or_safety_concern": 4,
+    "language_mismatch": 0,
+    "bot_misunderstanding": 0,
+    "none": 0
+   },
+   "language_mismatch": {
+    "price_too_high": 0,
+    "slow_or_no_reply": 0,
+    "missing_info": 0,
+    "no_availability_or_poor_alternatives": 0,
+    "payment_friction": 0,
+    "trust_or_safety_concern": 0,
+    "language_mismatch": 4,
+    "bot_misunderstanding": 0,
+    "none": 0
+   },
+   "bot_misunderstanding": {
+    "price_too_high": 0,
+    "slow_or_no_reply": 0,
+    "missing_info": 0,
+    "no_availability_or_poor_alternatives": 0,
+    "payment_friction": 0,
+    "trust_or_safety_concern": 0,
+    "language_mismatch": 0,
+    "bot_misunderstanding": 4,
+    "none": 0
+   }
+  },
+  "source": "model",
+  "note": "40 messy chats written by claude-sonnet-5-5 from hidden labels (code-switching, typos, vague endings, ~2/3 with a competing secondary reason, 6 that end in a booking). The pipeline saw only the chat text. Primary reason = what the customer leaves over; language = dominant language, ambiguous for code-switched chats. LLM-written, same taxonomy as the autopsy: harder than the template set, still not real customer data.",
+  "hard_set": null,
+  "n_abandoned": 34,
+  "primary_or_secondary_acc": 1.0,
+  "misses": [],
+  "writer_model": "claude-sonnet-5-5"
+ }
 }

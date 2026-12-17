@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"ما جاوبتني على المسبح والحلال 😅 هذا اهم شي عندي\",\"lost_revenue_mad\":7260,\"recoverability\":78,\"summary\":\"The customer accepted the price but left because the bot dodged her questions about an indoor pool, halal restaurant and walking distance to the Corniche.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel near the Corniche, 6 nights, one room, travelling with children.\",\"She liked the 1210 MAD price but asked about an indoor pool and halal restaurant.\",\"The bot ignored the questions and repeated the price and a booking push.\",\"She chased the unanswered questions, then left to ask her husband. Missing info beats slow reply; the 3h delay was already resolved.\",\"Quoted 1210 MAD x 6 nights x 1 room = 7,260 MAD at stake.\",\"Highly recoverable: price was accepted, and clear answers on pool, halal and Corniche distance could close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "ما جاوبتني على المسبح والحلال 😅 هذا اهم شي عندي",
+  "lost_revenue_mad": 7260,
+  "recoverability": 78,
+  "summary": "The customer accepted the price but left because the bot dodged her questions about an indoor pool, halal restaurant and walking distance to the Corniche.",
+  "reasoning_steps": [
+   "Customer wanted a Casablanca hotel near the Corniche, 6 nights, one room, travelling with children.",
+   "She liked the 1210 MAD price but asked about an indoor pool and halal restaurant.",
+   "The bot ignored the questions and repeated the price and a booking push.",
+   "She chased the unanswered questions, then left to ask her husband. Missing info beats slow reply; the 3h delay was already resolved.",
+   "Quoted 1210 MAD x 6 nights x 1 room = 7,260 MAD at stake.",
+   "Highly recoverable: price was accepted, and clear answers on pool, halal and Corniche distance could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"ما جاوبتني على المسبح والحلال 😅 هذا اهم شي عندي\",\"lost_revenue_mad\":7260,\"recoverability\":78,\"summary\":\"The customer accepted the price but left because the bot dodged her questions about an indoor pool, halal restaurant and walking distance to the Corniche.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel near the Corniche, 6 nights, one room, travelling with children.\",\"She liked the 1210 MAD price but asked about an indoor pool and halal restaurant.\",\"The bot ignored the questions and repeated the price and a booking push.\",\"She chased the unanswered questions, then left to ask her husband. Missing info beats slow reply; the 3h delay was already resolved.\",\"Quoted 1210 MAD x 6 nights x 1 room = 7,260 MAD at stake.\",\"Highly recoverable: price was accepted, and clear answers on pool, halal and Corniche distance could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 476,
+  "out": 356,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009876,
+ "latency_ms": 4414
+}

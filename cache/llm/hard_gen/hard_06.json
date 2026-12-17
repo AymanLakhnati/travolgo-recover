@@ -1,0 +1,72 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"hi salam, im looking for a hotel in marrakech for 2 nights\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! 😊 Happy to help. Which dates, and how many rooms do you need?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"this coming friday till sunday. 1 room, me and my wife\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Perfect! I can offer Riad Atlas Resort & Spa (4 stars) at 780 MAD per night, so 1560 MAD for the 2 nights. Pool, spa and breakfast is available 🌴\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"780?? per night\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"wallah khoya i was thinking more like 450 max, its just a weekend trip not a honeymoon lol\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"I understand 😊 Riad Atlas is a 4-star with a spa and pool, that's why it's at that level. I can look for a simpler option if you like, just tell me your budget.\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"hmm. does 780 include breakfast at least\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Yes, breakfast is included for both of you, and the pool is free to use. The spa is extra.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok but still its way more than i planned. 1560 for 2 nights is alot, ill have to ask my wife first inchallah and see what she says\",\"gap_minutes\":6}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "hi salam, im looking for a hotel in marrakech for 2 nights",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Happy to help. Which dates, and how many rooms do you need?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "this coming friday till sunday. 1 room, me and my wife",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect! I can offer Riad Atlas Resort & Spa (4 stars) at 780 MAD per night, so 1560 MAD for the 2 nights. Pool, spa and breakfast is available 🌴",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "780?? per night",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wallah khoya i was thinking more like 450 max, its just a weekend trip not a honeymoon lol",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "I understand 😊 Riad Atlas is a 4-star with a spa and pool, that's why it's at that level. I can look for a simpler option if you like, just tell me your budget.",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "hmm. does 780 include breakfast at least",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Yes, breakfast is included for both of you, and the pool is free to use. The spa is extra.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok but still its way more than i planned. 1560 for 2 nights is alot, ill have to ask my wife first inchallah and see what she says",
+    "gap_minutes": 6
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"hi salam, im looking for a hotel in marrakech for 2 nights\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! 😊 Happy to help. Which dates, and how many rooms do you need?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"this coming friday till sunday. 1 room, me and my wife\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Perfect! I can offer Riad Atlas Resort & Spa (4 stars) at 780 MAD per night, so 1560 MAD for the 2 nights. Pool, spa and breakfast is available 🌴\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"780?? per night\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"wallah khoya i was thinking more like 450 max, its just a weekend trip not a honeymoon lol\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"I understand 😊 Riad Atlas is a 4-star with a spa and pool, that's why it's at that level. I can look for a simpler option if you like, just tell me your budget.\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"hmm. does 780 include breakfast at least\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Yes, breakfast is included for both of you, and the pool is free to use. The spa is extra.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ok but still its way more than i planned. 1560 for 2 nights is alot, ill have to ask my wife first inchallah and see what she says\",\"gap_minutes\":6}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 220,
+  "out": 564,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006157,
+ "latency_ms": 6280
+}

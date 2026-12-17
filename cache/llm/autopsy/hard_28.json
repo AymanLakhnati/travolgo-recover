@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":11,\"root_cause\":\"missing_info\",\"evidence_quote\":\"ok but halal wla la?\",\"lost_revenue_mad\":3020,\"recoverability\":78,\"summary\":\"The customer, otherwise happy with the hotel, twice asked if the restaurant was halal, and the bot dodged both times to push the booking, so they left.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 2 nights, 1 room, with a budget around 1500 MAD.\",\"Bot quoted Majlis Grand at 1510 MAD a night; the customer accepted with 'ok mzyan'.\",\"Customer asked twice whether the restaurant was halal, a dealbreaker for them; the bot dodged and pushed the booking.\",\"The language-switch request was also ignored, but the final complaint, 'mchi hadchi li sowelt 3lih', targets the unanswered halal question.\",\"At stake: 1510 MAD x 2 nights = 3020 MAD.\",\"Highly recoverable: the price was accepted, and one clear halal answer, ideally in Darija or French, could close it.\"]}",
+ "data": {
+  "drop_turn": 11,
+  "root_cause": "missing_info",
+  "evidence_quote": "ok but halal wla la?",
+  "lost_revenue_mad": 3020,
+  "recoverability": 78,
+  "summary": "The customer, otherwise happy with the hotel, twice asked if the restaurant was halal, and the bot dodged both times to push the booking, so they left.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai hotel for 2 nights, 1 room, with a budget around 1500 MAD.",
+   "Bot quoted Majlis Grand at 1510 MAD a night; the customer accepted with 'ok mzyan'.",
+   "Customer asked twice whether the restaurant was halal, a dealbreaker for them; the bot dodged and pushed the booking.",
+   "The language-switch request was also ignored, but the final complaint, 'mchi hadchi li sowelt 3lih', targets the unanswered halal question.",
+   "At stake: 1510 MAD x 2 nights = 3020 MAD.",
+   "Highly recoverable: the price was accepted, and one clear halal answer, ideally in Darija or French, could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSqQkKEAgkGAI4AUIIdGhpbmtpbmcSDKsYew9ssUcVQrJ7iBoMRz4Rlz01EKUvrue6IjBocVKNqVIR3BtixDqTY5h6HfFS9ViPFTMftGrDqzNZ8saDy1WrqdyOPuVZ7MNyZgAqxgj7NQpFpRes9LnRn1jBTRDi+Asp+v5dDec/BnUvaNK7Wt91/c19arFUAW/oDYN+qfddZXGE1T78tbTI/XDgvX/ahf2SK/9ZNXMnkqNWY3UXQ5DZMJjPRhnrIbrEU2s+7xu+wIvSYOuK8jI0wh3AGI8xcEcAo6xYS6t14DTFx8C4NjwXPnm0vYtORW8Ow8CAJWMNMbi/HrGdlptayfbniIEsGDwzN+zD+1yW5Pq9VFYpVpThCloiQTfvscLnQmbqMg3fq83FDJT7NdwyjC0F0jkGjdAktmXRjGjiS88caXNfzjNHqB8e+kVoAojydRnnzLeUgn6ql+yJjsjE1fR2ZDjns4c5N1SdFfXSIdU0zxXA4nYOKr12/mkZoKoLcsRRmepKwax7eIsNVSRKCZw9A1pfIP+g3Adv74Dy00nrGQcONjxhGqWVE2K8Eve7PIdaGZ0+clCHeGZliDTwpUF6ATWyf0Ce5u2lySg8+lfQQe9Tms0uKCrTodQrz1ulhJEw5bFRUbpvGUZtvxjMxUsiMEktGhQN+U9f+2h2Y5M80pL77HChbfTbVIWwfxGXCeFjPj3O0SxRvyZIdlkrhQNhzANT/pSQLaHTxkUwuTM6lpB1LiNVBH/Ch2T04LH7ae4Nu3Ja7YIvgtr/VxvLECv7GJL+l3rEPj2NDOi21slUKiYTSBIurxsk3EEftLMOM61NdofXUGnEeW541NhJRxIG2ZMGk2we07Q30AQLr0kCUDCuSdcsmOAeOf9/lmsbA7wGgSx+XPC/UrQqxQH+XNoFV/UkfJVeafwjRXKYfJRihJ+5nYgnIS1Ny7YtbJ6j1KKPUMBKrPEaZc+vsazz1Ag7rcgcSAeF7qYt6xVsa2pf1fvgmiynlbBG1gNnr82IZRjXPKy8ZqglawpXZbPVRgPk2YyPfwZ5wp8CunFJkGs0Voc0e1fHfY/qFKgeqUuczAmdmB4rAfhg9jqnjVfKbc+61MyWAMgQyTrexoQK29I65b2zvuYcUbuRj2gwdNe3Zg1vcinWu9rI6jvLFdad7mB+20e1KqnxZQfrM8LTfbJ6SfDcpKwhKehKGATEfrG5Y3JZR2uXSq2W3IgPfAYPQmsVAB976n8IsJAIUrKTau9lsclB0Z28/U6zQj8hd6pUg0Zpyv0v80rScK69eRw2Z5QO4W6Kp1OUue0pwEymPZe73CTjv5fLMEmk0YugIEz72f1yTGRGFfhrhpBLytIwZFrTuOIU4u0sH/RVBGGXr6OKXWH5OzfqD95puo4rIRuRYSpre6EjWCCqNA5sf/y7akParjadFaIwKsi82gUKdKtLbRGiY3udDlH7PVW3fivm963Xpdfk2rcgSdIc/d5RgdH7Evw7yoFJAcgpC+WraSIX3mX/mxqr2+uEtUAUYcLjPpVg3ytYNgaOmbb09m1DBEfZcfjOEyACXq8OHdsp+Soeyu6hy6Ss+TMKzxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":11,\"root_cause\":\"missing_info\",\"evidence_quote\":\"ok but halal wla la?\",\"lost_revenue_mad\":3020,\"recoverability\":78,\"summary\":\"The customer, otherwise happy with the hotel, twice asked if the restaurant was halal, and the bot dodged both times to push the booking, so they left.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 2 nights, 1 room, with a budget around 1500 MAD.\",\"Bot quoted Majlis Grand at 1510 MAD a night; the customer accepted with 'ok mzyan'.\",\"Customer asked twice whether the restaurant was halal, a dealbreaker for them; the bot dodged and pushed the booking.\",\"The language-switch request was also ignored, but the final complaint, 'mchi hadchi li sowelt 3lih', targets the unanswered halal question.\",\"At stake: 1510 MAD x 2 nights = 3020 MAD.\",\"Highly recoverable: the price was accepted, and one clear halal answer, ideally in Darija or French, could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 552,
+  "out": 593,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01492,
+ "latency_ms": 6075
+}

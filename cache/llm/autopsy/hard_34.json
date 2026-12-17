@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"jrabt 2 mrrat w mat9blch, kaydir erreur w ma jatnich ta code f tel.\",\"lost_revenue_mad\":2360,\"recoverability\":74,\"summary\":\"The customer was ready to pay, but their Moroccan bank card was rejected twice with no 3DS code, and the bot offered no fix or alternative payment method.\",\"reasoning_steps\":[\"Customer wanted one night in Istanbul near Sultanahmet on the 14th, writing in Darija.\",\"The bot dodged the halal food and alcohol question, but the customer moved on and asked for the payment link.\",\"Payment with the Moroccan card failed twice and no 3DS code arrived; the bot never replied or offered an alternative.\",\"Payment failure, not the earlier missing info, is the last unresolved blocker before the customer gave up.\",\"Sirkeci Residence was quoted at 2360 MAD for one night and one room, so 2360 MAD is lost.\",\"Highly recoverable: clear intent, and a working link or pay-at-hotel option plus a halal answer could close it.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "payment_friction",
+  "evidence_quote": "jrabt 2 mrrat w mat9blch, kaydir erreur w ma jatnich ta code f tel.",
+  "lost_revenue_mad": 2360,
+  "recoverability": 74,
+  "summary": "The customer was ready to pay, but their Moroccan bank card was rejected twice with no 3DS code, and the bot offered no fix or alternative payment method.",
+  "reasoning_steps": [
+   "Customer wanted one night in Istanbul near Sultanahmet on the 14th, writing in Darija.",
+   "The bot dodged the halal food and alcohol question, but the customer moved on and asked for the payment link.",
+   "Payment with the Moroccan card failed twice and no 3DS code arrived; the bot never replied or offered an alternative.",
+   "Payment failure, not the earlier missing info, is the last unresolved blocker before the customer gave up.",
+   "Sirkeci Residence was quoted at 2360 MAD for one night and one room, so 2360 MAD is lost.",
+   "Highly recoverable: clear intent, and a working link or pay-at-hotel option plus a halal answer could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSnggKEAgkGAI4AUIIdGhpbmtpbmcSDMlWpAfaUWhXBae2MRoMrQLMFey6cfXMYveVIjCE5+O/K2KF7u4+Ca5vq5mnuiOc1IUX7sXMbbfSuNN6L68ACMRnPqSodOlIWes8c8gquwfnknubs/yTtH00UnTTodK+NKn88hRg4vdsPtoewZWBQoqkXm1734E7DGAHx42QjNvgd+Q4tHBYDryQ8k6scu4hlBupF669TsfsNJvbexP3I0rNJdPn2agCTg7zVFLziFpvClVnxnhF0Evve2eDDozpgZKT1OYEgIVVuzQ/EL6qWBV18Zmhegck5mxiV0Yu8GQ2oJOVnqyT3Dn8+ue6O+Osnu9iGa+wn4n05+51qe6EwYlBpvnlW5290579iESElSlaUUWK434dXW0/LsSOkhB0Jec/dp0hwi2D4jPMTczJqV9x/7RnC6HGopCi1c3Bw/hmRrS0rypiS15B5prXLhr6zq+svVS/Us/hsIM8zOAUeaFXmqL4HQFNUK24Wf/Fn38Lob80Xdkn3KwUXB1HvtGNM9I8awM02ntgVJzNKkqzYmWWDsjycZgT5W8F+A9Vjh8WIz9yMj08y+K/o0/bSBUDqg+WjUTe0ARX8RKp9q58FlCI4FzbObGQwV2uEVjaVmjZtUVm5UrrtwoITA9WO/WovdFtijI709v7TnDruezM9iRW3xnNk856l/rYiRnVc+REYm/Do6YTAR2H/VvVm3ooQrEyuAGVNDkL6Ffv1SRX+z405o11fpSH5ILqkIgyq/tSOxG/RcKQz/k+6eRkYVMcctJQj69iFA0mM5mkxWCRqnSe+Qx3Ie9WitdSyHubSjHByZTFX7BoQuxLQrmf4gCOfl5Agb0o3OuzWiQMbKn4aqKGgRcaTib1Q0NLypWC9ecKBRApfHyTvr011HvoIcwgFF6CyHM/v1Gt3lILaZcRNzDFiE3gvflZTUwMY8b8YTuX7OS2rtUS3vWgmfa1gT4an8ZA6PQdffgy+nsyU7BdB1hY22yBdGtiz5j51nhCANO3QT+wCxAbqtH2kRq94o139QdAoncNyeDwxyIEpXCJddOwPd0M7c+zzizgniOWRARS/gI0P4COwoVmEShvszFkeuWw2XjyYdaW+Tom1k1mZVeZsu8rr6QmJXcZw8K4kSC6Tvl0itmrbOXdFdW80EcGoDXjaTh9bAWXr2QNTnnyHCl0kxcNUqvzAhUdodjbXjNDupaCI6xWiVBW6dfovUnttCJxyTo5RGMezQzss4Jp5Xw4l32oeLAK74+VaXK6gs39qZNo0CopA6+pw2YqbaElPvkhODfW1iFK+Q563zQ2r7KsP1ta0kj4eK+FmsiRpzB5WIZFS6UjFFYTCjMw7PKit2ItP1Xhcp9m2vSr3Q8AaoobuftFyF4uwOjiGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"jrabt 2 mrrat w mat9blch, kaydir erreur w ma jatnich ta code f tel.\",\"lost_revenue_mad\":2360,\"recoverability\":74,\"summary\":\"The customer was ready to pay, but their Moroccan bank card was rejected twice with no 3DS code, and the bot offered no fix or alternative payment method.\",\"reasoning_steps\":[\"Customer wanted one night in Istanbul near Sultanahmet on the 14th, writing in Darija.\",\"The bot dodged the halal food and alcohol question, but the customer moved on and asked for the payment link.\",\"Payment with the Moroccan card failed twice and no 3DS code arrived; the bot never replied or offered an alternative.\",\"Payment failure, not the earlier missing info, is the last unresolved blocker before the customer gave up.\",\"Sirkeci Residence was quoted at 2360 MAD for one night and one room, so 2360 MAD is lost.\",\"Highly recoverable: clear intent, and a working link or pay-at-hotel option plus a halal answer could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 734,
+  "out": 556,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014908,
+ "latency_ms": 5823
+}

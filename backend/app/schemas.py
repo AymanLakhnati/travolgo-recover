@@ -210,6 +210,7 @@ class EvalReport(BaseModel):
     confusion: dict[str, dict[str, int]]
     source: str = "model"
     note: str = ""
+    hard_set: Optional[dict] = None   # same metrics on the 40-chat messy set + n_abandoned, primary_or_secondary_acc, misses[]
 
 
 class CostSummary(BaseModel):

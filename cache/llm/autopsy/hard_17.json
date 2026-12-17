@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":11,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"t1 autre option ds la medina?\",\"lost_revenue_mad\":6600,\"recoverability\":50,\"summary\":\"The requested riad was full, and the bot's medina-area alternatives failed on room count or price, so it fell back to a Palmeraie resort the customer had already rejected for its location.\",\"reasoning_steps\":[\"Customer wanted Riad Jnane Tamsna or a place near the medina, 2 rooms, 6 nights, 5 people.\",\"The riad was full; the bot offered Jnane Resort in the Palmeraie, which the customer rejected as 20 minutes from the medina.\",\"Medina alternative had only 1 room and the Gueliz option was too expensive; the bot re-offered the rejected resort.\",\"This was poor alternatives, not price or slowness: the 550 MAD price wasn't refused, and the slow start was resolved.\",\"The last quote was 550 MAD x 2 rooms x 6 nights, so 6,600 MAD is at stake.\",\"Moderately recoverable: interest is real, and a 2-room medina riad within budget could win the customer back.\"]}",
+ "data": {
+  "drop_turn": 11,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "t1 autre option ds la medina?",
+  "lost_revenue_mad": 6600,
+  "recoverability": 50,
+  "summary": "The requested riad was full, and the bot's medina-area alternatives failed on room count or price, so it fell back to a Palmeraie resort the customer had already rejected for its location.",
+  "reasoning_steps": [
+   "Customer wanted Riad Jnane Tamsna or a place near the medina, 2 rooms, 6 nights, 5 people.",
+   "The riad was full; the bot offered Jnane Resort in the Palmeraie, which the customer rejected as 20 minutes from the medina.",
+   "Medina alternative had only 1 room and the Gueliz option was too expensive; the bot re-offered the rejected resort.",
+   "This was poor alternatives, not price or slowness: the 550 MAD price wasn't refused, and the slow start was resolved.",
+   "The last quote was 550 MAD x 2 rooms x 6 nights, so 6,600 MAD is at stake.",
+   "Moderately recoverable: interest is real, and a 2-room medina riad within budget could win the customer back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSkgsKEAgkGAI4AUIIdGhpbmtpbmcSDA0nPs1K5eLMYWYgBhoM/jxJczahh0w5TTYBIjCP978yLueVJvH/e7mhznd9cuNd7KHirfDzhMCvIUPWJsokehiiS5n3KVFxLMDqy9Yqrwq4VG64ofkbha0DmKBR+0fSjpL5yflDJnBs75hJ7leTgj1PmdeQ0M3u3rIigRsqvcu6cHJ53oinYxDCfS4mEjIK+zO6RE3tXsbuYyj05514nUyokv9ATdjAwjLFtyzza/ObMwCjdByjaXBoeY0Pl9zolABKHtQvKYF6DZ1wnkYNxtuOWPqlAqRAid0KxX2RZkKDxVly0QdBr+v8aMS/LGU2BUkARQxJXS4v3j7Cms1X34e/Yf+jp423CQmp3UeG0h6Cjk1ViPK5ceFcglpbhaTiKuq/j7f3EXCQ2OWeeA55LwY9H8qh27olw/A2/QJ5rqKdrH0yg7KWg9KoPxdFiC9+lg0B4nd4nO+LPvgTL2OAjh0UkKNbCOURJKFdyNVY34xZQG//inNOMwqVOfirJLMUndcWKzFeqScxBud02FIzuKlAzgZWTk9P8f17TuA1OAKIjx98vj4odD15PdW6+v7J8fPiFjNzsRfgXfu2aa0vNV98JdN3Je6fPn2gIF+KhYB24MS8RkFZxV9BUG9CAak9pgY+/djAcHZmdWFEVHQgELScZAn55jU8hH2JhjGvv6MUg3iDCwX4+CV7XP0x9DeWWhMfEOxD1VRRP5Lsml3y64bUk+Zs+3LK0vz0NHSe3zVfzoeTtLhAoCdfT2BpCFodez6ZdGfYhZ6pW2kFzeoNxW351SZ1XvWhP0DFa89NIugU5g/YyKp1fL9T3ebA5Z7PMiZii59G9wtKAD6WW4crIdiWAYgGRk7xA+qPuFMbbUcWEPOnH9n6EL48k7xmpDRshzn2Wlr9iLut/RxGvC6Fis9FbX8zH3NU9ybDGoL6OAwNtjwlCqgsQaZW8NM6MSGpKCchta+uvcM6lTPhlQ6Yrg4qKb81y+63xJudQuQ3fCSk7X215jLlUrtd+v+n0OUUnXIIoDDd8ZSv+UN1i4Frxy9OGI+HzHnDdTuh7+HSy9ApolwJ1I9wD3cv5IeKWrE51TsORujZW6B3BaQiOBpQjb4t6JfuVEprAwP9DzVaEn6GgjFAPtmtLjMIVfeQtAKs+s9L8kcNxoBFDhb4TQABwTFNgYvoVuTpOD0jQ+dE76gBoqTcLIP8RbOqqwMxSlxD3WcXGXlpcn3PA/fpzliwb+zJZJXRn0lEXosorL1IRhnLSaaCXwy0RM/SCxisu/mkf4ymm8kJpi4byCAOLeu+9yn1qY1sChgaklREmj57dMrTO0n0sc19VCd8Jd18VIe/HzolQmo32h2lk5Kw9yEXPL1M5wNXZV3fIq4ruxCYRZX1ejAtCt91P712lOIYmHjhUt0y5TgHvCqslUk9X4ipsL7npZr8JATaf3mXd5yq7NHUtrbfJpzoXEGnNT8B+rXeM9yGaCMO1+QXuUzlF9KqVhX+N3q4CdSHyeKJ5hKHew5LtC9eKhLt8xlyqFPIWV5k/VlyzdCIdQa6UtaFBUpi1CgfbiWo16U/ezpmrnirFpmhJpjUlzTW/bV4Klksi8HrYRncpoIOTG3YG7Z01LYSMyWEqYfCEEIBtSxe1sxN3z+pUS+ouJ0UgPGolnEEtEEFbOjC3OE15qaq/NzOnKTyYk4rbX6oWgSJqQkshUUuCwNMUzoeA8i+7CPjzRc1aiqM54wDfJwq2Snazsr/pCzHwPOvVDSQyWEU7H3zHwLZTqdSii3b5zrmD5u9sLOV6kvh2H4sIFstlthaAStSzWFhENpTNKavwxUSozXM8ihKpoHuzzuP55kA0A9uX7k0BlIHwDTqIpb9T3WdBPH14uJ8GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":11,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"t1 autre option ds la medina?\",\"lost_revenue_mad\":6600,\"recoverability\":50,\"summary\":\"The requested riad was full, and the bot's medina-area alternatives failed on room count or price, so it fell back to a Palmeraie resort the customer had already rejected for its location.\",\"reasoning_steps\":[\"Customer wanted Riad Jnane Tamsna or a place near the medina, 2 rooms, 6 nights, 5 people.\",\"The riad was full; the bot offered Jnane Resort in the Palmeraie, which the customer rejected as 20 minutes from the medina.\",\"Medina alternative had only 1 room and the Gueliz option was too expensive; the bot re-offered the rejected resort.\",\"This was poor alternatives, not price or slowness: the 550 MAD price wasn't refused, and the slow start was resolved.\",\"The last quote was 550 MAD x 2 rooms x 6 nights, so 6,600 MAD is at stake.\",\"Moderately recoverable: interest is real, and a 2-room medina riad within budget could win the customer back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 715,
+  "out": 728,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.018272,
+ "latency_ms": 8166
+}

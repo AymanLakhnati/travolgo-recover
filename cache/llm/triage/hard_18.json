@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"hotel in Dubai, 4-star, 2 nights, 14-16 next month, 1 room\",\"budget_mad\":1510}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "hotel in Dubai, 4-star, 2 nights, 14-16 next month, 1 room",
+  "budget_mad": 1510
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"hotel in Dubai, 4-star, 2 nights, 14-16 next month, 1 room\",\"budget_mad\":1510}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 668,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000108,
+ "latency_ms": 986
+}

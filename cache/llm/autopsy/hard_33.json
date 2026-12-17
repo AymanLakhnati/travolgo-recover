@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":13,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"jai attendu toute la journée la... je voulais reserver ce matin\",\"lost_revenue_mad\":1880,\"recoverability\":82,\"summary\":\"The bot took hours to answer a simple cancellation question and then 12 hours more after a voice note, so the ready-to-book customer's final 'ok' went unconverted.\",\"reasoning_steps\":[\"Customer wanted Majorelle Hotel, Marrakech, 14-18 March, 2 guests, one room, and was quoted 470 MAD/night.\",\"Customer asked about free cancellation, then chased with 'allo?' after a long silence.\",\"Bot replied over 4 hours later, and again 12 hours after the customer's voice note.\",\"Cause is latency, not missing info: the bot did answer the cancellation question, just far too late.\",\"Customer complained about waiting all day. At stake: 470 x 4 nights = 1880 MAD.\",\"Highly recoverable: the customer still said 'ok', so a prompt confirmation would likely close the booking.\"]}",
+ "data": {
+  "drop_turn": 13,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "jai attendu toute la journée la... je voulais reserver ce matin",
+  "lost_revenue_mad": 1880,
+  "recoverability": 82,
+  "summary": "The bot took hours to answer a simple cancellation question and then 12 hours more after a voice note, so the ready-to-book customer's final 'ok' went unconverted.",
+  "reasoning_steps": [
+   "Customer wanted Majorelle Hotel, Marrakech, 14-18 March, 2 guests, one room, and was quoted 470 MAD/night.",
+   "Customer asked about free cancellation, then chased with 'allo?' after a long silence.",
+   "Bot replied over 4 hours later, and again 12 hours after the customer's voice note.",
+   "Cause is latency, not missing info: the bot did answer the cancellation question, just far too late.",
+   "Customer complained about waiting all day. At stake: 470 x 4 nights = 1880 MAD.",
+   "Highly recoverable: the customer still said 'ok', so a prompt confirmation would likely close the booking."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":13,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"jai attendu toute la journée la... je voulais reserver ce matin\",\"lost_revenue_mad\":1880,\"recoverability\":82,\"summary\":\"The bot took hours to answer a simple cancellation question and then 12 hours more after a voice note, so the ready-to-book customer's final 'ok' went unconverted.\",\"reasoning_steps\":[\"Customer wanted Majorelle Hotel, Marrakech, 14-18 March, 2 guests, one room, and was quoted 470 MAD/night.\",\"Customer asked about free cancellation, then chased with 'allo?' after a long silence.\",\"Bot replied over 4 hours later, and again 12 hours after the customer's voice note.\",\"Cause is latency, not missing info: the bot did answer the cancellation question, just far too late.\",\"Customer complained about waiting all day. At stake: 470 x 4 nights = 1880 MAD.\",\"Highly recoverable: the customer still said 'ok', so a prompt confirmation would likely close the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 554,
+  "out": 366,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010388,
+ "latency_ms": 4115
+}

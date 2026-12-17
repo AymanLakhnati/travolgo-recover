@@ -1,0 +1,82 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, nheb hotel f Casablanca 5 nights, 1 room 🙏\",\"gap_minutes\":0},{\"sender\":\"customer\",\"text\":\"near corniche ila momkin\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Hello! Thanks for contacting TravolGo 😊 Could you share your check-in date?\",\"gap_minutes\":340},{\"sender\":\"customer\",\"text\":\"wa finaa kount, 3 sa3at w ana ntsenna lol. check in 14 mars\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Perfect. I recommend Corniche Plaza (3 stars), 510 MAD per night, for 5 nights. The hotel is a short walk from the seafront and includes breakfast, with free cancellation up to 48 hours before arrival.\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"ok 510 par nuit... wach fih breakfast? w kifach ndir paiement\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Yes, breakfast is included. Payment can be made via secure card link or at the property upon arrival, subject to the deposit policy outlined in our terms.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"deposit?? chnou hada 😅 3afak bDarija wla français, my english machi mzyan f had les termes\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Of course! To confirm the booking, please provide your full name as on your passport, along with an email for the confirmation voucher.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ana galt lik ma fhemtch deposit, chhal ndfa3 db? 🤦\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"No problem. The deposit is typically one night, refundable per the cancellation window, and the remaining balance is settled at check-in.\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"mashi mochkil ghadi nchouf wahd akhor li kaykhdem bl 3arbiya, hada ghir kay3ayyaf m3ana. b9a ghi\",\"gap_minutes\":4}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, nheb hotel f Casablanca 5 nights, 1 room 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "customer",
+    "text": "near corniche ila momkin",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! Thanks for contacting TravolGo 😊 Could you share your check-in date?",
+    "gap_minutes": 340
+   },
+   {
+    "sender": "customer",
+    "text": "wa finaa kount, 3 sa3at w ana ntsenna lol. check in 14 mars",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect. I recommend Corniche Plaza (3 stars), 510 MAD per night, for 5 nights. The hotel is a short walk from the seafront and includes breakfast, with free cancellation up to 48 hours before arrival.",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "ok 510 par nuit... wach fih breakfast? w kifach ndir paiement",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Yes, breakfast is included. Payment can be made via secure card link or at the property upon arrival, subject to the deposit policy outlined in our terms.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "deposit?? chnou hada 😅 3afak bDarija wla français, my english machi mzyan f had les termes",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! To confirm the booking, please provide your full name as on your passport, along with an email for the confirmation voucher.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ana galt lik ma fhemtch deposit, chhal ndfa3 db? 🤦",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "No problem. The deposit is typically one night, refundable per the cancellation window, and the remaining balance is settled at check-in.",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "mashi mochkil ghadi nchouf wahd akhor li kaykhdem bl 3arbiya, hada ghir kay3ayyaf m3ana. b9a ghi",
+    "gap_minutes": 4
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, nheb hotel f Casablanca 5 nights, 1 room 🙏\",\"gap_minutes\":0},{\"sender\":\"customer\",\"text\":\"near corniche ila momkin\",\"gap_minutes\":1},{\"sender\":\"bot\",\"text\":\"Hello! Thanks for contacting TravolGo 😊 Could you share your check-in date?\",\"gap_minutes\":340},{\"sender\":\"customer\",\"text\":\"wa finaa kount, 3 sa3at w ana ntsenna lol. check in 14 mars\",\"gap_minutes\":4},{\"sender\":\"bot\",\"text\":\"Perfect. I recommend Corniche Plaza (3 stars), 510 MAD per night, for 5 nights. The hotel is a short walk from the seafront and includes breakfast, with free cancellation up to 48 hours before arrival.\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"ok 510 par nuit... wach fih breakfast? w kifach ndir paiement\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Yes, breakfast is included. Payment can be made via secure card link or at the property upon arrival, subject to the deposit policy outlined in our terms.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"deposit?? chnou hada 😅 3afak bDarija wla français, my english machi mzyan f had les termes\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Of course! To confirm the booking, please provide your full name as on your passport, along with an email for the confirmation voucher.\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"ana galt lik ma fhemtch deposit, chhal ndfa3 db? 🤦\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"No problem. The deposit is typically one night, refundable per the cancellation window, and the remaining balance is settled at check-in.\",\"gap_minutes\":3},{\"sender\":\"customer\",\"text\":\"mashi mochkil ghadi nchouf wahd akhor li kaykhdem bl 3arbiya, hada ghir kay3ayyaf m3ana. b9a ghi\",\"gap_minutes\":4}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 271,
+  "out": 742,
+  "cache_read": 773,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008039,
+ "latency_ms": 9441
+}

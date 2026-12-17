@@ -1,0 +1,3327 @@
+[
+ {
+  "id": "hard_01",
+  "city": "Dubai",
+  "hotel_id": 7,
+  "hotel": "Skyline Palm Resort",
+  "stars": 3,
+  "nightly_mad": 990,
+  "nights": 2,
+  "rooms": 1,
+  "language": "fr",
+  "mix": "French with Darija words mixed in, Latin script",
+  "style": "light typos, some emoji",
+  "n_messages": 9,
+  "gt_abandoned": true,
+  "gt_reason": "bot_misunderstanding",
+  "secondary": "missing_info",
+  "ending": "the customer changes topic (asks something unrelated) and never comes back to the booking",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, nhtaj chambre a Dubai pour 2 nuits, ghadi nkoun wahed 😊",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Avec plaisir 🌴 Je vous propose le Skyline Palm Resort (3 étoiles) à 990 MAD la nuit. Pour quelles dates ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "du 14 au 16 mars. wach kayn restaurant halal f l'hotel ? ou la piscine ouverte?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Super, le Skyline Palm Resort est très bien situé et très apprécié de nos clients ✨ Souhaitez-vous que je réserve pour 14-16 mars ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmm je t'ai demandé pour le halal 😅 kayn wla la?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends! Le prix est de 990 MAD par nuit pour 2 nuits. Combien de personnes serez-vous ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wahed brit nqolik, 1 personne. et 2 nuits mashi 3 ... 14 l 16 hhh",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait, 3 nuits pour 2 personnes au Skyline Palm Resort à 990 MAD la nuit, je confirme la réservation ? 😊",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "lol non laisse tomber 😂 sinon tu sais a quelle heure ferme la poste a Casa le samedi ?",
+    "gap_minutes": 4
+   }
+  ],
+  "gt_drop_turn": 8,
+  "gt_lost_mad": 1980,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "bot_misunderstanding",
+   "drop_turn": 8
+  }
+ },
+ {
+  "id": "hard_02",
+  "city": "Dubai",
+  "hotel_id": 19,
+  "hotel": "Saffron Beach Hotel",
+  "stars": 3,
+  "nightly_mad": 830,
+  "nights": 5,
+  "rooms": 1,
+  "language": "darija",
+  "mix": "Moroccan Darija in Arabic script with some French words and Latin numerals",
+  "style": "light typos, some emoji",
+  "n_messages": 11,
+  "gt_abandoned": true,
+  "gt_reason": "payment_friction",
+  "secondary": "trust_or_safety_concern",
+  "ending": "the customer's last message is a half-typed fragment or a seen-but-unanswered question",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "سلام، بغيت شي أوطيل فدبي 5 ليالي، بيت وحدة 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "مرحبا بيك فـ TravolGo 🌴 عندي ليك Saffron Beach Hotel (3 نجوم) بـ 830 MAD للّيلة. 5 ليالي = 4150 MAD. نحجزو ليك؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "واخا ثمن مزيان. ولكن واش هاد الموقع ديالكم serieux؟ ما كاينش بزاف ديال les avis فكوكل 😅",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "سؤال معقول 😊 كنخدمو مع الفنادق مباشرة وكتوصلك confirmation على الواتساب والإيميل. الأوطيل عندو تقييمات على Booking وGoogle، وتقدر تشوف رقم الحجز مع الفندق مباشرة.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok تمام، شفت الريفيوات وخايب ما بغاش. نحجز",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "زوين 👌 صيفط ليا السمية كما فالباسپور وغادي نبعثو ليك رابط الخلاص بالكارط.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "Karim Benali. ولكن غير الكارط ديال البنك المغربي كاين؟ ما عنديش visa international",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "هاك الرابط 👇 كنقبلو Visa و Mastercard. إيلا كانت الكارط ديالك مفعلة للأنترنت خاصها تدوز.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "جربت جا ليا code 3DS فالسمس وملي دخلتو قال ليا transaction refusée 😤 جربت مرتين",
+    "gap_minutes": 9
+   },
+   {
+    "sender": "bot",
+    "text": "سمحلي على هاد المشكل 🙏 غالبا البنك ما فعلش الدفع فالخارج. تقدر تتصل بيه ولا نعاودو نصيفطو ليك رابط جديد؟ ما كاينش الخلاص cash للأسف.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "يعني ما كاين لا virement لا cash plus... نقدر نخلص عند الوصول ولا",
+    "gap_minutes": 14
+   }
+  ],
+  "gt_drop_turn": 10,
+  "gt_lost_mad": 4150,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "payment_friction",
+   "drop_turn": 10
+  }
+ },
+ {
+  "id": "hard_03",
+  "city": "Dubai",
+  "hotel_id": 24,
+  "hotel": "Pearl Boutique Hotel",
+  "stars": 4,
+  "nightly_mad": 1200,
+  "nights": 1,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi (Darija in Latin letters with 3/7/9 digits) mixed with French",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 8,
+  "gt_abandoned": true,
+  "gt_reason": "bot_misunderstanding",
+  "secondary": null,
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit chambre f dubai l lila wa7da ghir, nhar 14 dec",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Merci de nous contacter. Pour Dubai j'ai le Pearl Boutique Hotel (4★) à 1200 MAD la nuit. Vous voulez réserver pour combien de nuits?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mol nuit wa7da galiha lik 😅 w ana ghadi ntl9a m3a mra dyali w tfl sghir, 3 dyal nas",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait! Donc 2 chambres pour 2 nuits au Pearl Boutique Hotel, 1200 MAD par nuit 👍 Je confirme?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "la la la 😭 chambre w7da, lila w7da. kifach 2 chambres 2 nuits?? 9rit mzyan wla la",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Désolé! Pour Dubai, 1 chambre simple à 1200 MAD la nuit. Voulez-vous ajouter le petit-déjeuner? Je peux aussi vous proposer des hôtels à Abu Dhabi 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wallah ma fhemtouch, abu dhabi 3lach?? ana galt Dubai. bon khelli ana nsewl rajli w nrj3 lik, mchi dba 🙏",
+    "gap_minutes": 2
+   }
+  ],
+  "gt_drop_turn": 7,
+  "gt_lost_mad": 1200,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "bot_misunderstanding",
+   "drop_turn": 7
+  }
+ },
+ {
+  "id": "hard_04",
+  "city": "Istanbul",
+  "hotel_id": 92,
+  "hotel": "Besiktas Terrace Hotel",
+  "stars": 4,
+  "nightly_mad": 1430,
+  "nights": 1,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi mixed with English",
+  "style": "light typos, some emoji",
+  "n_messages": 10,
+  "gt_abandoned": true,
+  "gt_reason": "missing_info",
+  "secondary": "payment_friction",
+  "ending": "the customer's last message is a half-typed fragment or a seen-but-unanswered question",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, nheb chambre f Istanbul Besiktas, nuit wahda ghir 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Welcome to TravolGo. For 1 night in Besiktas I can offer Besiktas Terrace Hotel (4 stars) at 1430 MAD per night, 1 room. Want me to check your dates?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok looks good. wach kayen breakfast w wifi? w is it far from the ferry, i have early boat to the islands",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Great choice! The hotel is in the Besiktas area, a lovely neighbourhood. Shall I hold the room for you? 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "yeah but 3la breakfast? hadchi important lia",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "I can confirm the price of 1430 MAD per night for 1 room. To book I just need your name and a payment card 💳",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "jarabt carte dyali bghit ndfa3 mais makhdamach, kaytlob code 3DS w ma jatnich sms 😤",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Sorry about that! You can try again with the payment link, sometimes the code takes a few minutes 🙏",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mashi mochkil daba. sowelt 2 marat 3la breakfast w distance l ferry w ma jawbtini. 3ndk jawab wla la?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "bghit n3rf9 ila kayn shuttle wla n7taj taxi, wlla n7awl nchouf wa7ed akhor li",
+    "gap_minutes": 1
+   }
+  ],
+  "gt_drop_turn": 9,
+  "gt_lost_mad": 1430,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "missing_info",
+   "drop_turn": 9
+  }
+ },
+ {
+  "id": "hard_05",
+  "city": "Casablanca",
+  "hotel_id": 69,
+  "hotel": "Sindbad Suites",
+  "stars": 3,
+  "nightly_mad": 690,
+  "nights": 4,
+  "rooms": 1,
+  "language": "ar",
+  "mix": "Gulf Arabic in Arabic script with English hotel/place names and a few English words",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 14,
+  "gt_abandoned": true,
+  "gt_reason": "payment_friction",
+  "secondary": "missing_info",
+  "ending": "the customer's last message is only an emoji or 'ok'",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "هلا والله، ابي فندق في Casablanca لـ 4 ليالي، غرفه وحده",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "هلا وغلا! 😊 عندي Sindbad Suites (3 نجوم) في Casablanca بسعر 690 MAD لليلة. 4 ليالي = 2760 MAD. تبيني أكمل لك الحجز؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "طيب حلو. بس وين مكانه بالضبط؟ قريب من Corniche ولا من Casa Voyageurs؟",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "للأسف ما عندي الموقع الدقيق للفندق حاليا، بس أقدر أرسل لك رابط الحجز وتشوف الخريطة فيه 🙏",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "اوكي. وفيه فطور؟ وهل الغاء الحجز مجاني؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "ما أقدر أأكد لك الفطور وسياسة الإلغاء الحين، التفاصيل تظهر في صفحة الحجز. السعر 690 MAD لليلة.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmm طيب خلاص عادي، كمل الحجز ابي احجز",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "تمام! هذا رابط الدفع 👇 travolgo.example/pay/SS4821 المجموع 2760 MAD",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "دزيت الكرت بس ما يمشي يقول declined 😤",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "آسفة! جرب تتأكد من الرقم وتاريخ الانتهاء، أو جرب كرت ثاني 🙏",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "جربت كرتين الثاني يبي code 3DS وما وصلني شي ولا SMS. ما فيه كاش عند الوصول؟",
+    "gap_minutes": 8
+   },
+   {
+    "sender": "bot",
+    "text": "للأسف الدفع حاليا بالكرت أونلاين فقط، ما فيه كاش عند الوصول. تقدر تجرب الرابط مرة ثانية بعد شوي 🙏",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok",
+    "gap_minutes": 15
+   }
+  ],
+  "gt_drop_turn": 13,
+  "gt_lost_mad": 2760,
+  "_pred": {
+   "abandoned": true,
+   "language": "ar",
+   "root_cause": "payment_friction",
+   "drop_turn": 13
+  }
+ },
+ {
+  "id": "hard_06",
+  "city": "Marrakech",
+  "hotel_id": 32,
+  "hotel": "Riad Atlas Resort & Spa",
+  "stars": 4,
+  "nightly_mad": 780,
+  "nights": 2,
+  "rooms": 1,
+  "language": "en",
+  "mix": "English with Arabizi interjections (wallah, inchallah, khoya) and typos",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 11,
+  "gt_abandoned": true,
+  "gt_reason": "price_too_high",
+  "secondary": null,
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "hi salam, im looking for a hotel in marrakech for 2 nights",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Happy to help. Which dates, and how many rooms do you need?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "this coming friday till sunday. 1 room, me and my wife",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect! I can offer Riad Atlas Resort & Spa (4 stars) at 780 MAD per night, so 1560 MAD for the 2 nights. Pool, spa and breakfast is available 🌴",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "780?? per night",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wallah khoya i was thinking more like 450 max, its just a weekend trip not a honeymoon lol",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "I understand 😊 Riad Atlas is a 4-star with a spa and pool, that's why it's at that level. I can look for a simpler option if you like, just tell me your budget.",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "hmm. does 780 include breakfast at least",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Yes, breakfast is included for both of you, and the pool is free to use. The spa is extra.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok but still its way more than i planned. 1560 for 2 nights is alot, ill have to ask my wife first inchallah and see what she says",
+    "gap_minutes": 6
+   }
+  ],
+  "gt_drop_turn": 9,
+  "gt_lost_mad": 1560,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "price_too_high",
+   "drop_turn": 9
+  }
+ },
+ {
+  "id": "hard_07",
+  "city": "Casablanca",
+  "hotel_id": 64,
+  "hotel": "Corniche Hotel",
+  "stars": 4,
+  "nightly_mad": 750,
+  "nights": 3,
+  "rooms": 2,
+  "language": "fr",
+  "mix": "French with English words and heavy typos / SMS spelling",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 8,
+  "gt_abandoned": true,
+  "gt_reason": "trust_or_safety_concern",
+  "secondary": "price_too_high",
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut jvoulais reserver un hotel a casa pour 3 nuits, 2 chambres",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Avec plaisir 😊 Pour quelles dates ? Je vous propose le Corniche Hotel (4 étoiles) à 750 MAD la nuit par chambre, face à la mer.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 750 par nuit ct un peu cher pr moi jpensais genre 500 max 😅 tu na pa moins cher ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends! Pour 3 nuits x 2 chambres ça fait 4 500 MAD au total. Je peux regarder des 3 étoiles aussi si vous voulez. Sinon le Corniche reste très bien noté pour le rapport qualité/prix 👍",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok mé jvoi aucun avis ni photo la, cé koi ce site exactemnt?? jconnai pa travolgo",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "TravolGo est une agence de réservation d'hôtels. Pour confirmer il faut un acompte de 30% (1 350 MAD) et le reste se paye à l'hôtel.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ahh mais payer avant sur whatsapp sans rien vérifier jsui pa tro a l'aise la, jvé demander a mon mari dabord et jte dis aprè ok",
+    "gap_minutes": 1
+   }
+  ],
+  "gt_drop_turn": 7,
+  "gt_lost_mad": 4500,
+  "_pred": {
+   "abandoned": true,
+   "language": "fr",
+   "root_cause": "trust_or_safety_concern",
+   "drop_turn": 7
+  }
+ },
+ {
+  "id": "hard_08",
+  "city": "Casablanca",
+  "hotel_id": 54,
+  "hotel": "Corniche Plaza",
+  "stars": 3,
+  "nightly_mad": 510,
+  "nights": 2,
+  "rooms": 1,
+  "language": "darija",
+  "mix": "Darija in Arabic script, the customer switches to Arabizi midway",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 14,
+  "gt_abandoned": true,
+  "gt_reason": "language_mismatch",
+  "secondary": "no_availability_or_poor_alternatives",
+  "ending": "the customer simply stops replying after the bot's last message, no goodbye",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "سلام، بغيت شي أوطيل فكازا ليلتين، بيت وحدة",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! Welcome to TravolGo 😊 Which dates are you looking at in Casablanca, and do you have a preferred area or hotel?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "من 14 حتى 16 ديال هاد الشهر. كنت بغيت Hyatt Regency حداك الكورنيش ولا شي حاجة قريبة",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Unfortunately Hyatt Regency is fully booked for 14-16. Alternatives: Hotel Atlas Gare (2 stars) at 380 MAD per night, near the train station, or Ibis Casa Port at 620 MAD per night.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "لا Gare بعيد على البحر و Ibis غالي شوية. ما كاين والو خير منهم؟",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "I understand. Let me check further options for you, one moment please 🙏",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "I can offer Corniche Plaza (3 stars) at 510 MAD per night, 2 nights, 1 room. It is located on the Corniche with a sea view available upon request. Free cancellation until 48h before check-in. Would you like me to proceed with the reservation?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok هاد الأوطيل مزيان، فين بالضبط فالكورنيش؟ وواش الفطور داخل فالثمن",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Corniche Plaza is situated on Boulevard de la Corniche, Ain Diab. Breakfast is available as an optional supplement, subject to the rate plan selected. Please confirm your preferred rate plan: Room Only or Bed & Breakfast?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wach momkin tahder bdarija chwiya? mafhamtch mzyan chno ya3ni rate plan",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! The rate plan determines inclusions. Room Only (510 MAD/night) excludes meals, whereas Bed & Breakfast includes a buffet breakfast at a supplementary charge of 70 MAD per person per night. Which do you prefer?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm supplementary w subject to... 3afak 3awd b kalimat sahlin, ana ghir bghit n3raf wach lftour kayn wla la",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Certainly. To finalize, kindly provide your full name as per passport, along with your email address, and we will send the confirmation voucher with the payment link.",
+    "gap_minutes": 2
+   }
+  ],
+  "gt_drop_turn": 12,
+  "gt_lost_mad": 1020,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "language_mismatch",
+   "drop_turn": 12
+  }
+ },
+ {
+  "id": "hard_09",
+  "city": "Istanbul",
+  "hotel_id": 86,
+  "hotel": "Galata Palace Hotel",
+  "stars": 3,
+  "nightly_mad": 810,
+  "nights": 1,
+  "rooms": 1,
+  "language": "fr",
+  "mix": "French with Darija words mixed in, Latin script",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 12,
+  "gt_abandoned": true,
+  "gt_reason": "trust_or_safety_concern",
+  "secondary": null,
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, jvoudrais une chambre a istanbul pr 1 nuit stp",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Bienvenue chez TravolGo 😊 Avec plaisir. C'est pour quelle date, et combien de personnes?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "le 14 du mois prochain, moi seulemnt. 1 chambre",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait! Je vous propose le Galata Palace Hotel (3 étoiles), 810 MAD la nuit, bien situé près de la tour de Galata. Petit-déj en option. Je vous le réserve?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 810 cest pas mal. 🎤 (voice note 0:09)",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Je n'ai pas pu écouter la note vocale, pouvez-vous m'écrire votre question? 🙏",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "jdisais est ce que cest un vrai hotel?? jai pas trouvé bcp davis sur google lol",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Oui c'est un hôtel réel, le Galata Palace Hotel, partenaire de TravolGo. Votre réservation est confirmée par email avec un numéro de confirmation.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok mais pourkoi payer dabord avant darriver? wallah jai peur de me faire arnaker comme mon cousin sur insta 😅",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends 🙏 Le paiement sécurisé garantit la chambre, et vous recevez le justificatif tout de suite. Je peux aussi vous envoyer l'adresse exacte et le lien de l'hôtel.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mmm ok merci. jvé dabord demander a mon mari et ma copine hna, ils connaissent istanbul. jvous dis apres inchallah",
+    "gap_minutes": 4
+   }
+  ],
+  "gt_drop_turn": 10,
+  "gt_lost_mad": 810,
+  "_pred": {
+   "abandoned": true,
+   "language": "fr",
+   "root_cause": "trust_or_safety_concern",
+   "drop_turn": 10
+  }
+ },
+ {
+  "id": "hard_10",
+  "city": "Casablanca",
+  "hotel_id": 64,
+  "hotel": "Corniche Hotel",
+  "stars": 4,
+  "nightly_mad": 750,
+  "nights": 5,
+  "rooms": 2,
+  "language": "darija",
+  "mix": "Moroccan Darija in Arabic script with some French words and Latin numerals",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 8,
+  "gt_abandoned": true,
+  "gt_reason": "price_too_high",
+  "secondary": "no_availability_or_poor_alternatives",
+  "ending": "the customer changes topic (asks something unrelated) and never comes back to the booking",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "سلام، بغيت شي أوطيل فكازا من 12 حتى 17 يوليوز، 2 chambres",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "مرحبا بيك فـ TravolGo 🌸 واش عندك شي أوطيل معين فبالك؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "Hotel Atlas Sea View كان عجبني، واش خاوي؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "سمح ليا، Atlas Sea View ممعمرش فهاد التواريخ 😔 ولكن لقيت ليك Hotel Ghali 3 نجوم قريب من المدينة القديمة، 480 درهم للّيلة، ولا Corniche Hotel 4 نجوم 750 درهم للّيلة.",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "ghali هاداك بعيد على البحر ولا؟ والصور ديالو ماشي زوينين بزاف",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "عندك الحق، بعيد شوية على البحر (حوالي 15 دقيقة). Corniche قدام البحر مباشرة، فطور مشمول. 750 درهم للّيلة لكل غرفة، يعني 5 ليالي x 2 غرف = 7500 درهم 🌊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "7500؟؟ wa hadchi ghali bzaf 😅 أنا كنت ناوي مانزيدش فوق 4000 للكل",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "بالمناسبة واش تعرف شي طاكسي ولا نقل من مطار محمد الخامس لكازا بثمن معقول؟",
+    "gap_minutes": 5
+   }
+  ],
+  "gt_drop_turn": 7,
+  "gt_lost_mad": 7500,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "price_too_high",
+   "drop_turn": 7
+  }
+ },
+ {
+  "id": "hard_11",
+  "city": "Istanbul",
+  "hotel_id": 90,
+  "hotel": "Bebek Grand Hotel",
+  "stars": 3,
+  "nightly_mad": 700,
+  "nights": 6,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi (Darija in Latin letters with 3/7/9 digits) mixed with French",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 11,
+  "gt_abandoned": true,
+  "gt_reason": "price_too_high",
+  "secondary": "language_mismatch",
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit chambre f Istanbul 6 nuits, 1 chambre",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! Welcome to TravolGo 😊 Could you tell me your check-in date and how many guests?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wach tdiffer m3ak bl français? ana 3arbi/français, l'anglais shwiya sa3b 3liya",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Bien sûr! Pardon 🙏 Pour quelles dates, et combien de personnes ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "du 12 au 18 juin, 2 personnes moi w mart3i. 3tini chi hotel mzyan f Bebek ola Besiktas",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Je vous propose Bebek Grand Hotel (3 étoiles), vue sur le Bosphore, petit-déjeuner inclus. 700 MAD la nuit, soit 4200 MAD pour 6 nuits ✨",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 700 dirham la nuit?? 😅",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ana kont mfakkr 400 ola 450 max, 3 étoiles hadi ghalya chwia",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends! Bebek est un quartier plutôt chic, donc un peu plus cher. Je peux regarder des options moins centrales si vous voulez, mais avec 700 MAD vous avez le Bosphore et le petit-déj 😊 On réserve ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mchi mouchkil mais 4200 kamla hadchi kbir 3la 3andi, khasni nswl mart3i w shi sou7abat 9bel, ila 3jbathom nرجع lik",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "merci bzf 🙏 nchouf m3ahom w nkhabrek",
+    "gap_minutes": 1
+   }
+  ],
+  "gt_drop_turn": 10,
+  "gt_lost_mad": 4200,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "price_too_high",
+   "drop_turn": 10
+  }
+ },
+ {
+  "id": "hard_12",
+  "city": "Istanbul",
+  "hotel_id": 88,
+  "hotel": "Karakoy Grand Hotel",
+  "stars": 2,
+  "nightly_mad": 350,
+  "nights": 4,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi mixed with English",
+  "style": "light typos, some emoji",
+  "n_messages": 13,
+  "gt_abandoned": true,
+  "gt_reason": "language_mismatch",
+  "secondary": null,
+  "ending": "the customer's last message is a half-typed fragment or a seen-but-unanswered question",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit hotel f istanbul 😊 4 nights, ghir chambre wahda",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Hello and welcome to TravolGo! 😊 I'd be happy to help. Could you tell me your check-in date and how many guests will be staying?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "nchalah 12 april. ana w mrati ghir 2",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect, thank you! For 12 April, 4 nights, I recommend Karakoy Grand Hotel (2 stars) at 350 MAD per night. It's located near the Galata area, with breakfast available at the property.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok mzyan 350 per night? wach kayn breakfast included wla la",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Breakfast is offered on-site as an optional supplement. The rate of 350 MAD covers the room only, with free cancellation up to 48 hours prior to arrival.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmm supplement chhal? o cancellation 48 hours ya3ni chno exactement",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "The supplement is payable at the property upon check-in. Regarding cancellation, you may cancel without penalty provided the request is submitted at least 48 hours before the check-in time stated in your confirmation.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wallah ma fhmtch mzyan 😅 3afak tqder tkteb liya b darija wla français chwiya? my english is not that good",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! To proceed with the reservation, kindly provide the full name as it appears on your passport, along with a valid email address for the confirmation voucher.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ahh ok.. passport name o email. mais wach l'hotel hada9 9rib men taksim wla b3id? 🤔",
+    "gap_minutes": 5
+   },
+   {
+    "sender": "bot",
+    "text": "Karakoy Grand Hotel is approximately 15 minutes from Taksim Square by tram and funicular. Shall I proceed with the booking?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "tram w funi.. chno hada? ana ghadi nkhdem b",
+    "gap_minutes": 6
+   }
+  ],
+  "gt_drop_turn": 12,
+  "gt_lost_mad": 1400,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "language_mismatch",
+   "drop_turn": 12
+  }
+ },
+ {
+  "id": "hard_13",
+  "city": "Marrakech",
+  "hotel_id": 45,
+  "hotel": "Bahia Retreat",
+  "stars": 3,
+  "nightly_mad": 410,
+  "nights": 1,
+  "rooms": 2,
+  "language": "ar",
+  "mix": "Gulf Arabic in Arabic script with English hotel/place names and a few English words",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 9,
+  "gt_abandoned": true,
+  "gt_reason": "price_too_high",
+  "secondary": "trust_or_safety_concern",
+  "ending": "the customer simply stops replying after the bot's last message, no goodbye",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "السلام عليكم، ابي غرفتين في Marrakech ليلة وحدة بس، وين تنصحون؟",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "وعليكم السلام ورحمة الله 🌷 أهلاً فيك! أقترح عليك Bahia Retreat (3 نجوم) في مراكش، سعر الليلة 410 MAD للغرفة. غرفتين لليلة وحدة، تبي أحجز لك؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "sory ما قدرت اسمع زين، بس سؤال.. هل التطبيق هذا real؟ ماسمعت عنكم قبل، وليش تبون دفع قبل ما اوصل؟ مب scam صح؟ 😅",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "سؤال في محله 🙏 TravolGo مسجلة رسمياً وتجيك تأكيد حجز باسمك مع رقم مرجعي، وتقدر تتواصل مع الفندق مباشرة قبل الدفع إذا تبي.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "طيب ok. والفندق Bahia Retreat عنده reviews؟ ما لقيت شي في قوقل زين",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "عنده تقييمات من ضيوف حجزوا عن طريقنا، وهو في المدينة القديمة قريب من ساحة جامع الفنا. أرسل لك الصور والتقييمات إذا تحب 📸",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mmm 410 للغرفة يعني 820 لليلة وحدة؟؟ هاذا واجد والله، انا كنت ماشي على 250 300 max للغرفة 😬 ف3 نجوم كذا ماتسوى",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "أفهمك تماماً 🌷 410 MAD للغرفة هو أقل سعر متوفر الحين لـ Bahia Retreat في هالتاريخ. إذا تبي أشوف لك خيارات ثانية أرخص شوي في مراكش، قل لي وأدور لك 👍",
+    "gap_minutes": 2
+   }
+  ],
+  "gt_drop_turn": 8,
+  "gt_lost_mad": 820,
+  "_pred": {
+   "abandoned": true,
+   "language": "ar",
+   "root_cause": "price_too_high",
+   "drop_turn": 8
+  }
+ },
+ {
+  "id": "hard_14",
+  "city": "Casablanca",
+  "hotel_id": 64,
+  "hotel": "Corniche Hotel",
+  "stars": 4,
+  "nightly_mad": 750,
+  "nights": 1,
+  "rooms": 1,
+  "language": "en",
+  "mix": "English with Arabizi interjections (wallah, inchallah, khoya) and typos",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 9,
+  "gt_abandoned": true,
+  "gt_reason": "no_availability_or_poor_alternatives",
+  "secondary": "language_mismatch",
+  "ending": "a vague 'ok, I'll think about it' / 'we'll see' / 'inchallah' with no stated reason",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam khoya, need hotel in casa for 1 night, this fri. 1 room. wanna be close to the corniche inchallah",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Bonjour et bienvenue chez TravolGo ! 😊 Avec plaisir. Pour vendredi, une chambre, 1 nuit, c'est bien ça ? Je peux vous proposer des hôtels près de la Corniche.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "sorry my frensh is not good lol 😅 english pls. ye 1 night fri. wanted Sofitel or Hyatt if posible",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Of course, English it is! 😊 Sadly the Hyatt Regency and Sofitel are fully booked this Friday. I can offer Corniche Hotel (4 stars) at 750 MAD per night, right by the seafront. Shall I hold it?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Sorry, I can't play voice notes here 🙏 Could you type it? Do you want me to reserve Corniche Hotel at 750 MAD for Friday?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wallah no sofitel at all?? even for sat? and wat other ones u got, not the old looking ones pls",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Saturday is full too, unfortunately. Other options left for Friday are Corniche Hotel (750 MAD) or a 3-star in the city centre, Hotel Racine, around 480 MAD, though it's a bit far from the sea.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm ok ill think abt it, inchallah we will see 🙏",
+    "gap_minutes": 6
+   }
+  ],
+  "gt_drop_turn": 8,
+  "gt_lost_mad": 750,
+  "_pred": {
+   "abandoned": true,
+   "language": "en",
+   "root_cause": "no_availability_or_poor_alternatives",
+   "drop_turn": 8
+  }
+ },
+ {
+  "id": "hard_15",
+  "city": "Casablanca",
+  "hotel_id": 51,
+  "hotel": "Corniche Suites",
+  "stars": 3,
+  "nightly_mad": 470,
+  "nights": 4,
+  "rooms": 2,
+  "language": "fr",
+  "mix": "French with English words and heavy typos / SMS spelling",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 9,
+  "gt_abandoned": true,
+  "gt_reason": "bot_misunderstanding",
+  "secondary": null,
+  "ending": "the customer changes topic (asks something unrelated) and never comes back to the booking",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut jcherche 2 chambres a casa pour 4 nuits, du 14 au 18 mars",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salut ! 😊 Avec plaisir. Pour Casablanca je vous propose Corniche Suites (3 étoiles) à 470 MAD la nuit. C'est pour 1 chambre, c'est ça ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "non 2 chambres lol, on est 4 adultes. 2 par chambre",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait ! Corniche Suites à 470 MAD/nuit, pour 1 nuit du 14 mars. Je confirme ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "1 nuit?? jai dit 4 nuits, 14 au 18. et 2 chambres",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Merci pour la précision 🙏 Corniche Suites est à 470 MAD la nuit pour 2 personnes. Vous voulez que je réserve pour 2 personnes ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "bah non 4 personnes en 2 chambres... tu lis pas mes msg la",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Désolé ! Je vous recommande Corniche Suites, 470 MAD par nuit. Souhaitez-vous plus de détails sur la piscine ou le petit-déjeuner ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "laisse tomber. sinon tu sais a quelle heure ferme la gare casa voyageurs ? jdois chopper un train",
+    "gap_minutes": 4
+   }
+  ],
+  "gt_drop_turn": 8,
+  "gt_lost_mad": 3760,
+  "_pred": {
+   "abandoned": true,
+   "language": "fr",
+   "root_cause": "bot_misunderstanding",
+   "drop_turn": 8
+  }
+ },
+ {
+  "id": "hard_16",
+  "city": "Casablanca",
+  "hotel_id": 52,
+  "hotel": "Oasis Suites",
+  "stars": 3,
+  "nightly_mad": 610,
+  "nights": 5,
+  "rooms": 1,
+  "language": "darija",
+  "mix": "Darija in Arabic script, the customer switches to Arabizi midway",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 13,
+  "gt_abandoned": true,
+  "gt_reason": "bot_misunderstanding",
+  "secondary": "language_mismatch",
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "سلام بغيت نحجز أوطيل فالدار البيضاء 5 ليالي",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! Happy to help 😊 Could you share your check-in date and the number of guests?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "ممكن بالدارجة شوية؟ الانجليزية ديالي ضعيفة",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! What dates would you like to stay, and how many guests please?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "من 12 حتى 17 د الشهر الجاي. أنا ومرتي",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Great choice! In Marrakech I found Oasis Suites (3 stars) at 610 MAD per night for 1 guest 🌴",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "مراكش؟؟ قلت ليك الدار البيضاء 😅 وحنا جوج",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Sorry about that! For Casablanca, Oasis Suites is 610 MAD per night, so 3050 MAD for 5 nights. Shall I add 2 rooms?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "la ghorfa wahda a khouya, ana w mrati. w wach kayn petit dej?",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Breakfast is available! Would you like me to confirm check-in on the 5th?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "la mashi 5, men 12 l 17 !! kteb lik hadchi lfou9",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Thanks! Oasis Suites is 610 MAD per night for 5 nights. Shall I book it for 1 guest? 😊",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wllah ma fhmtini 😅 khalini nsewel mrati w sahbi lwl, ila bghina nrj3 lik",
+    "gap_minutes": 3
+   }
+  ],
+  "gt_drop_turn": 12,
+  "gt_lost_mad": 3050,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "bot_misunderstanding",
+   "drop_turn": 12
+  }
+ },
+ {
+  "id": "hard_17",
+  "city": "Marrakech",
+  "hotel_id": 36,
+  "hotel": "Jnane Resort & Spa",
+  "stars": 3,
+  "nightly_mad": 550,
+  "nights": 6,
+  "rooms": 2,
+  "language": "fr",
+  "mix": "French with Darija words mixed in, Latin script",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 13,
+  "gt_abandoned": true,
+  "gt_reason": "no_availability_or_poor_alternatives",
+  "secondary": "slow_or_no_reply",
+  "ending": "a vague 'ok, I'll think about it' / 'we'll see' / 'inchallah' with no stated reason",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, jcherche un hotel a marrakech 6 nuits, 2 chambres, du 14 au 20 avril. riad jnane tamsna si dispo",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "allo?? y a kelqu1 ?",
+    "gap_minutes": 190
+   },
+   {
+    "sender": "bot",
+    "text": "Salam et desolé pour l'attente 🙏 Pour ces dates, Jnane Tamsna est complet malheureusement. Je peux vous proposer Jnane Resort & Spa (3 étoiles) à 550 MAD la nuit, par chambre. Ça vous dit ?",
+    "gap_minutes": 245
+   },
+   {
+    "sender": "customer",
+    "text": "ah merci enfin lol. jnane resort cest ou exactement? jvoulais kelque chose pres de la medina pas loin",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "Il est un peu en dehors, vers la Palmeraie, environ 20 min en taxi de la medina. Navette payante disponible 🚕",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 20 min le matin kil y a le traffic ca fait bcp. t1 autre option ds la medina?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Pour le 14-20 avril j'ai Hotel Le Caravane (3 étoiles) en medina, mais il reste juste 1 chambre dispo. Sinon un hotel a Gueliz, Ibis Style, 2 chambres à 780 MAD la nuit.",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "1 chambre seulmnt c pas possible nous sommes 5 personnes 😅 et 780 ct trop cher pr gueliz wallah",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:07)",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends 🙏 Pour 2 chambres je peux vous garder Jnane Resort & Spa à 550 MAD/nuit, soit 6 600 MAD au total pour les 6 nuits. Je vous le bloque ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "ok mrc, jvais reflechir et on voit inchallah",
+    "gap_minutes": 8
+   }
+  ],
+  "gt_drop_turn": 11,
+  "gt_lost_mad": 6600,
+  "_pred": {
+   "abandoned": true,
+   "language": "fr",
+   "root_cause": "no_availability_or_poor_alternatives",
+   "drop_turn": 11
+  }
+ },
+ {
+  "id": "hard_18",
+  "city": "Dubai",
+  "hotel_id": 11,
+  "hotel": "Majlis Grand Hotel",
+  "stars": 4,
+  "nightly_mad": 1510,
+  "nights": 2,
+  "rooms": 1,
+  "language": "darija",
+  "mix": "Moroccan Darija in Arabic script with some French words and Latin numerals",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 10,
+  "gt_abandoned": true,
+  "gt_reason": "trust_or_safety_concern",
+  "secondary": null,
+  "ending": "the customer simply stops replying after the bot's last message, no goodbye",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam، بغيت نحجز أوتيل فدبي ليلتين، غرفة وحدة",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "وعليكم السلام! 😊 مرحبا بيك فـ TravolGo. شحال من نجمة كتفضل وأشمن تاريخ؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "4 نجوم تقريبا، من 14 حتى ل 16 الشهر الجاي",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "عندي Majlis Grand Hotel (4 نجوم) ب 1510 درهم للّيلة. يعني 3020 درهم للّيلتين، غرفة وحدة. نأكد ليك؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "mmm 1510 ماشي غالي. ولكن شكون انتوما بالضبط؟ أول مرة نسمع بيكم",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "TravolGo منصة ديال حجز الفنادق، كنعاونو الناس يحجزو فنادق فدبي وبزاف دالبلايص 🙏 تقدر تحجز غير فمحادثة واتساب بسهولة.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "و علاش خاصني نخلص دابا قبل ما نمشي؟ ما عنديش وين نشوف الريفيوهات ديالكم ولا شي موقع رسمي",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "سمعت بزاف د النصب فهاد الحجوزات على واتساب 😬",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "فهمتك، الاحتياط مزيان. الدفع كيتم عبر رابط آمن وكتوصلك confirmation ديال الحجز فMajlis Grand Hotel بالإيميل. نبعتلك الرابط؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok خليني نشوف",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "ما كاين مشكل! إلا بغيتي نبعتلك تفاصيل الحجز (1510 درهم/اللّيلة، ليلتين) باش تشوفها بهدوء، غير قولي 👍",
+    "gap_minutes": 2
+   }
+  ],
+  "gt_drop_turn": 10,
+  "gt_lost_mad": 3020,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "trust_or_safety_concern",
+   "drop_turn": 10
+  }
+ },
+ {
+  "id": "hard_19",
+  "city": "Casablanca",
+  "hotel_id": 63,
+  "hotel": "Racine Beach Hotel",
+  "stars": 4,
+  "nightly_mad": 1000,
+  "nights": 5,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi (Darija in Latin letters with 3/7/9 digits) mixed with French",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 11,
+  "gt_abandoned": true,
+  "gt_reason": "payment_friction",
+  "secondary": "price_too_high",
+  "ending": "a vague 'ok, I'll think about it' / 'we'll see' / 'inchallah' with no stated reason",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam khoya, bghit chambre f casa 5 nuits men nhar 12 l 17, wa7ed chambre brk",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Merhba bik f TravolGo. Kayn Racine Beach Hotel (4 étoiles) f Casablanca, 1000 MAD la nuit. 5 nuits = 5000 MAD. Nkemlo l7jz?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wow 1000 la nuit? chwiya ghalya no, kont m7addid 700 f rassi 😅",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "walakin 7it 9rib l plage w tsawer mzyan ok mrid, khlini nchof",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Mafhoum 🙏 Hada prix 3la wa7ed 4 étoiles 9bal l plage, w l'annulation gratuite tal 48h. Nb9a n7jzo lik?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "yallah 7ejzo, nkhlas b carte wla fash?",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Kheyer b carte bancaire 👍 Hak lien dyal paiement, ghadi tji 3ndk code 3DS f SMS.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "jrbt mshat 3DS mjatnich l code walo, 3awdt 2 marrat 😤",
+    "gap_minutes": 9
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Smah lik 🙏 Momkin tjrb carte okhra wla n3awdo n3tiwk lien jdid? Racine Beach 1000 MAD/nuit mazal mawjoud l 12-17.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mmm ok ghanchof, inchallah nrj3 lik 🙏",
+    "gap_minutes": 14
+   }
+  ],
+  "gt_drop_turn": 10,
+  "gt_lost_mad": 5000,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "payment_friction",
+   "drop_turn": 10
+  }
+ },
+ {
+  "id": "hard_20",
+  "city": "Casablanca",
+  "hotel_id": 54,
+  "hotel": "Corniche Plaza",
+  "stars": 3,
+  "nightly_mad": 510,
+  "nights": 5,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi mixed with English",
+  "style": "light typos, some emoji",
+  "n_messages": 12,
+  "gt_abandoned": true,
+  "gt_reason": "language_mismatch",
+  "secondary": "slow_or_no_reply",
+  "ending": "the customer's last message is a half-typed fragment or a seen-but-unanswered question",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, nheb hotel f Casablanca 5 nights, 1 room 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "customer",
+    "text": "near corniche ila momkin",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! Thanks for contacting TravolGo 😊 Could you share your check-in date?",
+    "gap_minutes": 340
+   },
+   {
+    "sender": "customer",
+    "text": "wa finaa kount, 3 sa3at w ana ntsenna lol. check in 14 mars",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect. I recommend Corniche Plaza (3 stars), 510 MAD per night, for 5 nights. The hotel is a short walk from the seafront and includes breakfast, with free cancellation up to 48 hours before arrival.",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "ok 510 par nuit... wach fih breakfast? w kifach ndir paiement",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Yes, breakfast is included. Payment can be made via secure card link or at the property upon arrival, subject to the deposit policy outlined in our terms.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "deposit?? chnou hada 😅 3afak bDarija wla français, my english machi mzyan f had les termes",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! To confirm the booking, please provide your full name as on your passport, along with an email for the confirmation voucher.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ana galt lik ma fhemtch deposit, chhal ndfa3 db? 🤦",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "No problem. The deposit is typically one night, refundable per the cancellation window, and the remaining balance is settled at check-in.",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "mashi mochkil ghadi nchouf wahd akhor li kaykhdem bl 3arbiya, hada ghir kay3ayyaf m3ana. b9a ghi",
+    "gap_minutes": 4
+   }
+  ],
+  "gt_drop_turn": 11,
+  "gt_lost_mad": 2550,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "language_mismatch",
+   "drop_turn": 11
+  }
+ },
+ {
+  "id": "hard_21",
+  "city": "Casablanca",
+  "hotel_id": 66,
+  "hotel": "Sindbad Beach Hotel",
+  "stars": 2,
+  "nightly_mad": 400,
+  "nights": 5,
+  "rooms": 1,
+  "language": "ar",
+  "mix": "Gulf Arabic in Arabic script with English hotel/place names and a few English words",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 13,
+  "gt_abandoned": true,
+  "gt_reason": "language_mismatch",
+  "secondary": null,
+  "ending": "the customer changes topic (asks something unrelated) and never comes back to the booking",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "السلام عليكم ابي غرفه في Casablanca 5 ليالي 🎤 (voice note 0:09)",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! Welcome to TravolGo 😊 Happy to help with Casablanca. What dates are you travelling and how many guests?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "شنو تواريخ؟ ابي من 12 لين 17 .. شخص واحد بس",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect, 12–17, 1 guest, 5 nights. I can offer Sindbad Beach Hotel (2 stars) at 400 MAD per night, so 2,000 MAD in total. Breakfast not included, free cancellation up to 48h before check-in.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "مب فاهم وايد 😅 كم السعر لليله؟ 400؟ والفطور يشمل ولا لا",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Yes, 400 MAD per night. Breakfast is not included, but there are cafés nearby. Shall I reserve it for you?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:12)",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "Sorry, I can't play voice notes here. Could you type your question please? 🙏",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "طيب الفندء قريب من البحر؟ beach؟ و cancelation شنو يعني",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "The hotel is about a 5-minute walk from the Corniche. Cancellation means you can cancel free of charge until 48 hours before check-in, after that the first night is charged. Would you like to proceed with the booking?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ههه ok ok .. شنو proceed 😂",
+    "gap_minutes": 5
+   },
+   {
+    "sender": "bot",
+    "text": "Proceed just means continue 😊 I only need your full name as on your passport and your email, and I'll hold the room.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "بالمره، سؤال ثاني .. تعرف كم سعر الدرهم المغربي مقابل الدرهم الاماراتي اليوم؟ ووين احسن صرافه 🙏",
+    "gap_minutes": 8
+   }
+  ],
+  "gt_drop_turn": 12,
+  "gt_lost_mad": 2000,
+  "_pred": {
+   "abandoned": true,
+   "language": "ar",
+   "root_cause": "language_mismatch",
+   "drop_turn": 12
+  }
+ },
+ {
+  "id": "hard_22",
+  "city": "Casablanca",
+  "hotel_id": 52,
+  "hotel": "Oasis Suites",
+  "stars": 3,
+  "nightly_mad": 610,
+  "nights": 4,
+  "rooms": 1,
+  "language": "en",
+  "mix": "English with Arabizi interjections (wallah, inchallah, khoya) and typos",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 13,
+  "gt_abandoned": true,
+  "gt_reason": "price_too_high",
+  "secondary": "slow_or_no_reply",
+  "ending": "a vague 'ok, I'll think about it' / 'we'll see' / 'inchallah' with no stated reason",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, need hotel in casa 4 nights, 1 room. wat u have?",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "customer",
+    "text": "hello?? anyone there",
+    "gap_minutes": 190
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Sorry for the wait 🙏 Happy to help. Which dates for the 4 nights in Casablanca?",
+    "gap_minutes": 45
+   },
+   {
+    "sender": "customer",
+    "text": "this fri to tuesday inchallah. nothing too fancy khoya, just clean n close to center",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect. I'd suggest Oasis Suites (3 stars), clean, central, breakfast available. It's 610 MAD per night, so 2,440 MAD for the 4 nights 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "customer",
+    "text": "sorry cant listen to this at work lol. 610 per nite?? wallah i was thinkin like 400 max",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "I understand! Let me check what else I can find around that range. Do you prefer to stay near the Corniche or the city center?",
+    "gap_minutes": 240
+   },
+   {
+    "sender": "customer",
+    "text": "i wrote u yesterday also and u took ages to ansr tbh",
+    "gap_minutes": 35
+   },
+   {
+    "sender": "bot",
+    "text": "Really sorry about that 🙏 We can also keep Oasis Suites at 610 MAD/night for you while I look at cheaper options. Want me to hold it?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 2440 for 4 nites its alot no? ok lemme see",
+    "gap_minutes": 5
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! Just tell me if you'd like me to hold the room or search other options 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok ill think about it, inchallah 🙏",
+    "gap_minutes": 12
+   }
+  ],
+  "gt_drop_turn": 12,
+  "gt_lost_mad": 2440,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "price_too_high",
+   "drop_turn": 12
+  }
+ },
+ {
+  "id": "hard_23",
+  "city": "Dubai",
+  "hotel_id": 9,
+  "hotel": "Desert Rose Beach Hotel",
+  "stars": 5,
+  "nightly_mad": 1930,
+  "nights": 2,
+  "rooms": 2,
+  "language": "fr",
+  "mix": "French with English words and heavy typos / SMS spelling",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 8,
+  "gt_abandoned": true,
+  "gt_reason": "trust_or_safety_concern",
+  "secondary": "missing_info",
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut, je cherche un hotel a dubai pour 2 nuits, 2 chambres svp",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam et bienvenue chez TravolGo 😊 Pour Dubai je vous propose le Desert Rose Beach Hotel (5 étoiles) à 1930 MAD la nuit par chambre. Vous voulez quelles dates ?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "ok pas mal. est ce que le petit dej est inclus et ya une piscine privée plage?? on est avec des amies hijabi donc faut que ce soit tranquille",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Merci pour votre message 🙏 Je n'ai pas le détail exact du petit déjeuner ni de l'accès plage pour cet hôtel pour le moment. Je peux bloquer les 2 chambres pour vous en attendant ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ah ok donc tu sais pas.. c'est un peu bizarre quand meme",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "et je paye comment? faut payer tt de suite avant?? je vois aucun avis nulle part sur ce Desert Rose, jamais entendu parler. cest bien réel ton site ou c'est une arnaque 😅 desolée mais jai peur",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends 🙏 Le paiement se fait en ligne pour confirmer la réservation : 2 nuits x 2 chambres, soit 7720 MAD au total au tarif de 1930 MAD/nuit. Voulez-vous que je vous envoie le lien ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm jvais en parler avec mon mari et mes copines dabord, je te redis si ils sont ok. merci",
+    "gap_minutes": 5
+   }
+  ],
+  "gt_drop_turn": 7,
+  "gt_lost_mad": 7720,
+  "_pred": {
+   "abandoned": true,
+   "language": "fr",
+   "root_cause": "trust_or_safety_concern",
+   "drop_turn": 7
+  }
+ },
+ {
+  "id": "hard_24",
+  "city": "Dubai",
+  "hotel_id": 7,
+  "hotel": "Skyline Palm Resort",
+  "stars": 3,
+  "nightly_mad": 990,
+  "nights": 1,
+  "rooms": 1,
+  "language": "darija",
+  "mix": "Darija in Arabic script, the customer switches to Arabizi midway",
+  "style": "light typos, some emoji",
+  "n_messages": 9,
+  "gt_abandoned": true,
+  "gt_reason": "missing_info",
+  "secondary": null,
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "سلام، بغيت شي أوطيل فدبي ليلة وحدة، غير بيت وحدة 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "مرحبا بيك! 😊 عندنا Skyline Palm Resort (3 نجوم) ب990 درهم للّيلة، بيت وحدة. شنو هي التواريخ ديالك؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "مزيان. واش الماكلة حلال فيه؟ وواش كاين الكحول فالمطعم ولا لا",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "الفطور كاين ضمن العرض 🍳 ولكن معنديش تفاصيل على المطعم دابا 🙏 بغيتي نكمل ليك الحجز؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "يعني ما عرفتيش واش حلال؟ 😅 وشحال بعيد على البلاج؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "للأسف ما عنديش معلومة دقيقة على المسافة. الثمن هو 990 درهم للّيلة، ونقدر نحجزو ليك دابا.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmm ana bghit n3rf had les details qbel ma ndfa3, rah 3a2ila m3aya w hadchi mohim",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "نفهمك 🙏 للأسف هاد التفاصيل ماشي متوفرة عندي دابا، ولكن البيت ب990 درهم للّيلة ومازال متاح.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wakha safi, khasni nsewl rajli qbel 😊 ila 9rrerna nrj3 lik",
+    "gap_minutes": 3
+   }
+  ],
+  "gt_drop_turn": 8,
+  "gt_lost_mad": 990,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "missing_info",
+   "drop_turn": 8
+  }
+ },
+ {
+  "id": "hard_25",
+  "city": "Dubai",
+  "hotel_id": 13,
+  "hotel": "Coral Boutique Hotel",
+  "stars": 4,
+  "nightly_mad": 1710,
+  "nights": 3,
+  "rooms": 1,
+  "language": "fr",
+  "mix": "French with Darija words mixed in, Latin script",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 10,
+  "gt_abandoned": true,
+  "gt_reason": "no_availability_or_poor_alternatives",
+  "secondary": "trust_or_safety_concern",
+  "ending": "the customer changes topic (asks something unrelated) and never comes back to the booking",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, nhebb chambre a Dubai 3 nuits, du 14 au 17 mars, hotel Rove Downtown ila kayn",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam 👋 merci de nous écrire! Malheureusement Rove Downtown est complet sur ces dates. Je peux vous proposer le Coral Boutique Hotel (4 étoiles) à 1710 MAD la nuit, 3 nuits pour 1 chambre. Ça vous va?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm Coral jamais entendu. c'est ou exactement? et vous etes une vraie agence ou quoi, j'ai vu bzaf d'arnaques sur insta",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends 🙏 TravolGo est une agence de réservation en ligne. Le Coral est à Deira, à environ 15 min du centre en taxi. Vous recevez une confirmation par mail avec le numéro de réservation.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "Deira c'est loin de Downtown non? je voulais pouvoir marcher vers Dubai Mall",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Oui un peu loin à pied. Autre option plus proche: Metro Inn Business Bay, 3 étoiles, 1450 MAD la nuit, à 10 min en taxi du Mall. Mais il n'y a que des chambres twin.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "3 etoiles twin... wallah machi hadchi li bghit. et les autres hotels downtown?",
+    "gap_minutes": 5
+   },
+   {
+    "sender": "bot",
+    "text": "Sur ces dates tout Downtown est complet à cause d'un gros événement 😕 Il me reste le Coral 1710 MAD/nuit ou le Metro Inn. Je peux vous bloquer l'un des deux?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "non khlass je vais voir ailleurs. au fait tu connais un bon resto marocain a Dubai? 😅",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "Avec plaisir! Al Fanar ou Almaz by Momo sont très appréciés. Vous voulez que je vous aide aussi pour l'hôtel plus tard?",
+    "gap_minutes": 2
+   }
+  ],
+  "gt_drop_turn": 9,
+  "gt_lost_mad": 5130,
+  "_pred": {
+   "abandoned": true,
+   "language": "fr",
+   "root_cause": "no_availability_or_poor_alternatives",
+   "drop_turn": 9
+  }
+ },
+ {
+  "id": "hard_26",
+  "city": "Dubai",
+  "hotel_id": 20,
+  "hotel": "Crescent Suites",
+  "stars": 5,
+  "nightly_mad": 3380,
+  "nights": 6,
+  "rooms": 1,
+  "language": "darija",
+  "mix": "Moroccan Darija in Arabic script with some French words and Latin numerals",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 12,
+  "gt_abandoned": true,
+  "gt_reason": "no_availability_or_poor_alternatives",
+  "secondary": "payment_friction",
+  "ending": "the customer simply stops replying after the bot's last message, no goodbye",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam khoya 🙏 bghit chambre f dubai men 12 l 18 dec, 6 lyali, 5 etoiles ila momkin",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Merhba bik 😊 3ndi Crescent Suites (5★) b 3380 MAD l-lila, 6 nuits = 20 280 MAD. Nbloki lik chambre?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wakha hadchi li bghit. kifach nkhelles",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Sifto lik lien dyal paiement, tkhelles b carte bancaire 👍",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "customer",
+    "text": "lien ma bghach yt7ell 3ndi w mn be3d carte dkhlt code 3DS ma wslnich walo 😤 3awd 3awd",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Smahli 🙏 sifto lik lien jdid. W 9bel, kan3awd nchouf disponibilité bach nkoun 3la yqin...",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Crescent Suites ba9i fih ghir 5 lyali, nhar 17 dec complet. Alternatives: Desert Palm Inn (3★) b 790 MAD, b3id 40 min mn metro, ola Marina Budget Hotel (4★) b 1450 MAD walakin ghir mn 12 l 15.",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "yak? 17 complet?? ana khassni 6 lyali kamline",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "w 3 etoiles b3ida 3la metro ma ykhdemnich, 3ndi rdv f centre kol nhar. mchi hadchi li tlebt wllh",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Fhemt 3lik. Nqder ndir lik 5 lyali f Crescent w lila lakhra f Desert Palm Inn, ola nzid lik f waitlist dyal 17 dec. Wach nb9a nsayb lik?",
+    "gap_minutes": 3
+   }
+  ],
+  "gt_drop_turn": 10,
+  "gt_lost_mad": 20280,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "no_availability_or_poor_alternatives",
+   "drop_turn": 10
+  }
+ },
+ {
+  "id": "hard_27",
+  "city": "Dubai",
+  "hotel_id": 15,
+  "hotel": "Marina Bay Grand Hotel",
+  "stars": 4,
+  "nightly_mad": 1610,
+  "nights": 4,
+  "rooms": 2,
+  "language": "arabizi",
+  "mix": "Arabizi (Darija in Latin letters with 3/7/9 digits) mixed with French",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 14,
+  "gt_abandoned": true,
+  "gt_reason": "slow_or_no_reply",
+  "secondary": null,
+  "ending": "the customer's last message is only an emoji or 'ok'",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit n7jez f Dubai 4 nuits, 2 chambres",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Bienvenue chez TravolGo 😊 Pour quelles dates exactement ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mn 12 l 16 du mois jay, 2 chambres, 4 persones en tt",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "bghit chi 7aja mzyana 9rib l marina ila momkin",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait! Je vous propose Marina Bay Grand Hotel (4 étoiles), à 1610 MAD la nuit par chambre, tout près de la Marina 🌊 Je vous le bloque ?",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "wow mzyan, wach lftour mdkhol m3a prix?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "w wach kayn annulation gratuite? 🎤 (voice note 0:09)",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "allo?",
+    "gap_minutes": 47
+   },
+   {
+    "sender": "customer",
+    "text": "mazal ka tsnna jawab dyalk frere, 7it ghadi nkhlss lyom",
+    "gap_minutes": 95
+   },
+   {
+    "sender": "bot",
+    "text": "Désolé pour l'attente! Oui petit-déj inclus et annulation gratuite jusqu'à 48h avant 🙏",
+    "gap_minutes": 280
+   },
+   {
+    "sender": "customer",
+    "text": "hadchi tan 3 sa3at w ana ntsnna... 3titi lblassa l chi 7ed akhor ghaleb",
+    "gap_minutes": 160
+   },
+   {
+    "sender": "bot",
+    "text": "Je peux encore vous garder les 2 chambres à 1610 MAD/nuit, on confirme ?",
+    "gap_minutes": 600
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:04)",
+    "gap_minutes": 420
+   },
+   {
+    "sender": "customer",
+    "text": "ok",
+    "gap_minutes": 3
+   }
+  ],
+  "gt_drop_turn": 13,
+  "gt_lost_mad": 12880,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "slow_or_no_reply",
+   "drop_turn": 13
+  }
+ },
+ {
+  "id": "hard_28",
+  "city": "Dubai",
+  "hotel_id": 11,
+  "hotel": "Majlis Grand Hotel",
+  "stars": 4,
+  "nightly_mad": 1510,
+  "nights": 2,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi mixed with English",
+  "style": "light typos, some emoji",
+  "n_messages": 12,
+  "gt_abandoned": true,
+  "gt_reason": "missing_info",
+  "secondary": "language_mismatch",
+  "ending": "the customer's last message is only an emoji or 'ok'",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit hotel f Dubai 2 nights, 1 room 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Hello and welcome to TravolGo! 😊 I'd be happy to help. What dates are you travelling, and what's your budget per night?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "ana kanhder b darija chwiya.. dates howa 14 l 16 next month, budget around 1500 mad",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect, thank you. I recommend Majlis Grand Hotel (4 stars) at 1510 MAD per night, 2 nights comes to 3020 MAD total. Breakfast and free Wi-Fi are available.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok mzyan 👍 wach kayn something b l3arabiya wla francais? hhh ghir bach nfhem mzyan",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Of course! The hotel offers a pool, a gym and a rooftop restaurant. Shall I proceed with the booking? 😊",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "ok ok. wach l restaurant dyalhom halal? ana makanakolch ila mashi halal",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "The rooftop restaurant serves international cuisine with a great view of the Dubai skyline! Would you like me to reserve the room for you?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hhh ok but halal wla la? sorry l'question wa7da 🙂",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "I understand! Majlis Grand Hotel is a very popular choice for travellers. I can hold the room at 1510 MAD per night for you now, just confirm your full name 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mchi hadchi li sowelt 3lih",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "👍",
+    "gap_minutes": 6
+   }
+  ],
+  "gt_drop_turn": 11,
+  "gt_lost_mad": 3020,
+  "_pred": {
+   "abandoned": true,
+   "language": "arabizi",
+   "root_cause": "missing_info",
+   "drop_turn": 11
+  }
+ },
+ {
+  "id": "hard_29",
+  "city": "Casablanca",
+  "hotel_id": 62,
+  "hotel": "Atlantic Grand Hotel",
+  "stars": 4,
+  "nightly_mad": 1210,
+  "nights": 6,
+  "rooms": 1,
+  "language": "ar",
+  "mix": "Gulf Arabic in Arabic script with English hotel/place names and a few English words",
+  "style": "light typos, some emoji",
+  "n_messages": 7,
+  "gt_abandoned": true,
+  "gt_reason": "missing_info",
+  "secondary": "slow_or_no_reply",
+  "ending": "the customer says they must ask their husband/wife/friends first",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "هلا، ابي حجز فندق في Casablanca ٦ ليالي، غرفة وحدة 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "customer",
+    "text": "اذا عندكم شي قريب من الكورنيش",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "هلا وغلا! 😊 عذراً على التأخير. عندي Atlantic Grand Hotel (4 نجوم) بسعر 1210 MAD لليلة، يعني ٦ ليالي لغرفة وحدة. تبيني أثبت لك؟",
+    "gap_minutes": 195
+   },
+   {
+    "sender": "customer",
+    "text": "اوكي حلو السعر. بس سؤال، الفندق فيه مسبح مغلق و مطعم حلال؟ لان معي العيال",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "يسعدني اساعدك 🌷 الفندق 4 نجوم وسعر الليلة 1210 MAD، والحجز متاح للتواريخ اللي تبيها. تبي اكمل الحجز؟",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "طيب بس ما جاوبتني على المسبح والحلال 😅 هذا اهم شي عندي، وبعد هل الكورنيش قريب مشي؟",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "خلاص مب فاضي اتفاهم، لازم اسال زوجي اول وبرجع لك ان شاء الله 🙏",
+    "gap_minutes": 5
+   }
+  ],
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 7260,
+  "_pred": {
+   "abandoned": true,
+   "language": "ar",
+   "root_cause": "missing_info",
+   "drop_turn": 6
+  }
+ },
+ {
+  "id": "hard_30",
+  "city": "Marrakech",
+  "hotel_id": 47,
+  "hotel": "Riad Yasmine Resort & Spa",
+  "stars": 4,
+  "nightly_mad": 920,
+  "nights": 2,
+  "rooms": 1,
+  "language": "en",
+  "mix": "English with Arabizi interjections (wallah, inchallah, khoya) and typos",
+  "style": "light typos, some emoji",
+  "n_messages": 11,
+  "gt_abandoned": true,
+  "gt_reason": "slow_or_no_reply",
+  "secondary": null,
+  "ending": "the customer's last message is a half-typed fragment or a seen-but-unanswered question",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "hi, looking for a hotel in marrakech 2 nights, me and my wife. 1 room",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam and welcome to TravolGo! 😊 Happy to help. What dates are you thinking?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "this friday to sunday inchallah. something nice, 4 stars maybe, with breakfast",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Perfect! I can offer Riad Yasmine Resort & Spa (4 stars) at 920 MAD per night, so 1840 MAD for the 2 nights. Pool, spa and breakfast is available. Shall I check your dates?",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "sounds good wallah 👌 is it close to jemaa el fna? we dont want taxi every time",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "and is breakfast included in the 920 or extra",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "hello?? 🙂",
+    "gap_minutes": 95
+   },
+   {
+    "sender": "customer",
+    "text": "khoya im still waiting, need to book today before the price change, other places are answering me",
+    "gap_minutes": 240
+   },
+   {
+    "sender": "bot",
+    "text": "Sorry for the delay! Yes, Riad Yasmine is about 10 min from Jemaa el Fna, and breakfast is included 🙏",
+    "gap_minutes": 380
+   },
+   {
+    "sender": "customer",
+    "text": "its been like 8 hours bro 😅 we already",
+    "gap_minutes": 45
+   }
+  ],
+  "gt_drop_turn": 9,
+  "gt_lost_mad": 1840,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "slow_or_no_reply",
+   "drop_turn": 9
+  }
+ },
+ {
+  "id": "hard_31",
+  "city": "Dubai",
+  "hotel_id": 12,
+  "hotel": "Mirage Creek Inn",
+  "stars": 5,
+  "nightly_mad": 2950,
+  "nights": 6,
+  "rooms": 1,
+  "language": "fr",
+  "mix": "French with English words and heavy typos / SMS spelling",
+  "style": "light typos, some emoji",
+  "n_messages": 12,
+  "gt_abandoned": true,
+  "gt_reason": "slow_or_no_reply",
+  "secondary": "missing_info",
+  "ending": "the customer's last message is only an emoji or 'ok'",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut, je cherche un hotel a Dubai pr 6 nuits, 1 chambre, du 14 au 20 mars jcrois",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salut ! 😊 Avec plaisir. Je vous propose le Mirage Creek Inn (5 étoiles) à 2950 MAD la nuit, soit 17 700 MAD pour 6 nuits. Je vous le réserve ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok sympa. il est ou exactement? proche du metro ou pas? et la piscine c ouvert toute l'année ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Merci pour votre question ! Je vérifie ces détails pour vous et je reviens vers vous très vite 🙏",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "ok",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "et le petit dej est inclus? c important pr moi, et aussi je veux savoir si c halal",
+    "gap_minutes": 12
+   },
+   {
+    "sender": "bot",
+    "text": "Je note vos questions 😊 Un instant, je reviens vers vous avec les infos.",
+    "gap_minutes": 185
+   },
+   {
+    "sender": "customer",
+    "text": "allo ?? 😅",
+    "gap_minutes": 20
+   },
+   {
+    "sender": "customer",
+    "text": "jvais booker sur booking si jai pas de rep ce soir",
+    "gap_minutes": 45
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (vocal 0:07)",
+    "gap_minutes": 300
+   },
+   {
+    "sender": "bot",
+    "text": "Bonjour ! Désolé pour l'attente. Le Mirage Creek Inn à 2950 MAD/nuit est toujours disponible, souhaitez-vous confirmer ?",
+    "gap_minutes": 780
+   },
+   {
+    "sender": "customer",
+    "text": "👍",
+    "gap_minutes": 240
+   }
+  ],
+  "gt_drop_turn": 11,
+  "gt_lost_mad": 17700,
+  "_pred": {
+   "abandoned": true,
+   "language": "fr",
+   "root_cause": "slow_or_no_reply",
+   "drop_turn": 11
+  }
+ },
+ {
+  "id": "hard_32",
+  "city": "Istanbul",
+  "hotel_id": 99,
+  "hotel": "Topkapi Boutique Hotel",
+  "stars": 3,
+  "nightly_mad": 810,
+  "nights": 2,
+  "rooms": 1,
+  "language": "darija",
+  "mix": "Darija in Arabic script, the customer switches to Arabizi midway",
+  "style": "light typos, some emoji",
+  "n_messages": 10,
+  "gt_abandoned": true,
+  "gt_reason": "slow_or_no_reply",
+  "secondary": "trust_or_safety_concern",
+  "ending": "a vague 'ok, I'll think about it' / 'we'll see' / 'inchallah' with no stated reason",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "سلام، بغيت نحجز أوطيل فإسطنبول ليلتين، غرفة وحدة",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "مرحبا بيك فـ TravolGo 🌸 عندي ليك Topkapi Boutique Hotel (3 نجوم) بـ 810 درهم للّيلة. لليلتين يعني 1620 درهم. نكمل ليك الحجز؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "واخا، ولكن واش هاد الموقع ديالكم safe؟ أول مرة نسمع بيه 😅",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "و علاش خاصني نخلص قبل ما نمشي؟ ماعنديش review ولا والو على الأوطيل",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "سؤال معقول 🙏 الحجز كيتأكد عندنا و كنصيفطو ليك voucher على الواتساب. و الأوطيل عندو تقييمات على Google Maps، نصيفطو ليك الرابط.",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "ok سيفطو الرابط و قولي واش فيه فطور",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "allo? 😅",
+    "gap_minutes": 47
+   },
+   {
+    "sender": "customer",
+    "text": "khouya wach kayn chi wahed? tlet sa3at w ana ntssana",
+    "gap_minutes": 190
+   },
+   {
+    "sender": "bot",
+    "text": "سمحلي على التأخير 🙏 الفطور داخل فـ 810 درهم للّيلة. هاك الرابط، واش نأكدو ليك الحجز؟",
+    "gap_minutes": 340
+   },
+   {
+    "sender": "customer",
+    "text": "mrhba, ok nchouf w ncontactikom inchallah",
+    "gap_minutes": 95
+   }
+  ],
+  "gt_drop_turn": 9,
+  "gt_lost_mad": 1620,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "slow_or_no_reply",
+   "drop_turn": 9
+  }
+ },
+ {
+  "id": "hard_33",
+  "city": "Marrakech",
+  "hotel_id": 31,
+  "hotel": "Majorelle Hotel",
+  "stars": 3,
+  "nightly_mad": 470,
+  "nights": 4,
+  "rooms": 1,
+  "language": "fr",
+  "mix": "French with Darija words mixed in, Latin script",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 14,
+  "gt_abandoned": true,
+  "gt_reason": "slow_or_no_reply",
+  "secondary": null,
+  "ending": "the customer's last message is only an emoji or 'ok'",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, je cherche un hotel a marrakech pour 4 nuits, 1 chambre",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Avec plaisir 😊 C'est pour quelles dates exactement ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "du 14 au 18 mars, on est 2 personnes",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait! Je vous propose le Majorelle Hotel (3 étoiles) a 470 MAD la nuit, petit dej en option. Ca vous dit ?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "ah pas mal, cest proche de la medina ?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Oui environ 10 min en taxi de Jemaa el-Fna, et quartier Gueliz tres vivant 👌",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "ok bien. et annulation gratuite? wach kayn?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "jusqua quand",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "allo?",
+    "gap_minutes": 95
+   },
+   {
+    "sender": "bot",
+    "text": "Desolé pour l'attente! Oui annulation gratuite jusqu'a 48h avant l'arrivée.",
+    "gap_minutes": 260
+   },
+   {
+    "sender": "customer",
+    "text": "jai attendu toute la journée la... je voulais reserver ce matin",
+    "gap_minutes": 310
+   },
+   {
+    "sender": "customer",
+    "text": "voice note 0:07",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Je suis la! Souhaitez-vous que je confirme la reservation pour le Majorelle Hotel ?",
+    "gap_minutes": 720
+   },
+   {
+    "sender": "customer",
+    "text": "ok",
+    "gap_minutes": 480
+   }
+  ],
+  "gt_drop_turn": 13,
+  "gt_lost_mad": 1880,
+  "_pred": {
+   "abandoned": true,
+   "language": "fr",
+   "root_cause": "slow_or_no_reply",
+   "drop_turn": 13
+  }
+ },
+ {
+  "id": "hard_34",
+  "city": "Istanbul",
+  "hotel_id": 94,
+  "hotel": "Sirkeci Residence",
+  "stars": 5,
+  "nightly_mad": 2360,
+  "nights": 1,
+  "rooms": 1,
+  "language": "darija",
+  "mix": "Moroccan Darija in Arabic script with some French words and Latin numerals",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 14,
+  "gt_abandoned": true,
+  "gt_reason": "payment_friction",
+  "secondary": "missing_info",
+  "ending": "a vague 'ok, I'll think about it' / 'we'll see' / 'inchallah' with no stated reason",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam khoya bghit chambre f Istanbul lila wahed brk, nhar 14 dyal chhar jay",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam alaykum! 😊 Ahlan bik f TravolGo. Ndir lik wahed chambre l lila wahda f Istanbul. Chno l budget dyalek w fin bghiti tkon, wast lmdina wla qrib l matar?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wast lmdina ila kan, sultanahmet wla chi haja qrib",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Kayn Sirkeci Residence (5 étoiles), qrib bzaf l Sultanahmet w Gare de Sirkeci, b 2360 MAD l lila, chambre wahda. Bghiti nchoufo ldétails?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wakha mzyan. wach kayn halal f lftour? ya3ni makayn hta khanzir wla l7ram f lmatbakh? w wach kayn lbar",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Lftour kayn f lfndo9 w kayna bzaf d les options 😊 w kayn restaurants qrib mnno.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ana swelt 3la halal w l alcool, jawbti 3la chi haja akhra 😅",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Smah liya, hadchi li 3ndi daba machi mfassal 3la had l point. Ila bghiti n3awnek tkmel lhjz, ghadi nsift lik rabt dyal lpaiement.",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wakha 3tini, ana 3ndi ghir carte dyal lbank lmaghribiya",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Hak rabt dyal lpaiement 👉 travolgo.example/pay/8841 . Dkhl ma3loumat dyal carte w ghadi tjik code 3DS.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "jrabt 2 mrrat w mat9blch, kaydir erreur w ma jatnich ta code f tel. rb7ti m3aya wla la",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "customer",
+    "text": "wakha khlliha, ghadi nchof mn b3d inchallah 👍",
+    "gap_minutes": 4
+   }
+  ],
+  "gt_drop_turn": 12,
+  "gt_lost_mad": 2360,
+  "_pred": {
+   "abandoned": true,
+   "language": "darija",
+   "root_cause": "payment_friction",
+   "drop_turn": 12
+  }
+ },
+ {
+  "id": "hard_35",
+  "city": "Istanbul",
+  "hotel_id": 89,
+  "hotel": "Topkapi Terrace Hotel",
+  "stars": 4,
+  "nightly_mad": 1050,
+  "nights": 5,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi (Darija in Latin letters with 3/7/9 digits) mixed with French",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 12,
+  "gt_abandoned": false,
+  "gt_reason": null,
+  "secondary": null,
+  "ending": "the customer hesitates (mention a worry about price or an unanswered detail) but then clearly books and pays; end with the bot's confirmation",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit hotel f istanbul 5 layali, wahed la chambre",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Merhba bik. Ch7al men nujum kat7ebb, w wach 3ndek dates mo7adada?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "4 etoiles mzyan, men 12 l 17 octobre. 9rib l sultanahmet ila momkin",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Mzyan! Kayn Topkapi Terrace Hotel (4★), f Sultanahmet, 9rib l Hagia Sophia w tram. 1050 MAD l lila, ya3ni 5250 MAD l 5 layali l chambre wa7da. Fiha terrasse b vue 3la Bosphore 🌅",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wow vue 3la lbahr?? 🎤 (voice note 0:09)",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "wach lftour m3ah inclus? w kayn wifi mzyan, 7it ana khdam chwiya",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Iyeh, terrasse fiha vue 3la Bosphore w Marmara. Wifi gratuit w rapide f kol les chambres, w lftour buffet inclus f les 1050 MAD 👍",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 5250 shy kbir chwiya wlh... walakin l'emplacement top. wach annulation gratuite?",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Iyeh, annulation gratuite 7ta 48h qbel l'arrivée. Ila bghiti n7bsslek had l prix daba 😊",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "ok yallah safi 7bsli. ana lmehdi benali, kanpayi b carte",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "khlast ✅ 3awnni tsift lia confirmation",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Mabrouk a Mehdi! 🎉 Réservation confirmée: Topkapi Terrace Hotel (4★), Istanbul, 12→17 octobre, 5 layali, 1 chambre, 1050 MAD/lila = 5250 MAD payés. Confirmation tsiftat lik 3la WhatsApp. Safar mabrouk! ✈️",
+    "gap_minutes": 2
+   }
+  ],
+  "gt_drop_turn": 11,
+  "gt_lost_mad": 0,
+  "_pred": {
+   "abandoned": false,
+   "language": "darija",
+   "root_cause": null,
+   "drop_turn": null
+  }
+ },
+ {
+  "id": "hard_36",
+  "city": "Marrakech",
+  "hotel_id": 47,
+  "hotel": "Riad Yasmine Resort & Spa",
+  "stars": 4,
+  "nightly_mad": 920,
+  "nights": 1,
+  "rooms": 1,
+  "language": "arabizi",
+  "mix": "Arabizi mixed with English",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 10,
+  "gt_abandoned": false,
+  "gt_reason": null,
+  "secondary": null,
+  "ending": "the customer hesitates (mention a worry about price or an unanswered detail) but then clearly books and pays; end with the bot's confirmation",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, kayn chi hotel f marrakech l lila dyal sbt? ghir 1 night",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Yes, for Saturday night I have Riad Yasmine Resort & Spa (4 stars) at 920 MAD per night, breakfast included. 1 room for 1 night, right?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "yes 1 room, 2 persons. hmm 920 chwia ghalya no? wach fiha piscine",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Yes there's a heated pool and the spa, plus it's 10 min from Jemaa el-Fna by taxi. 920 MAD is for the whole room, not per person 👍",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ah ok for the room. and check in wash men 2pm? bghit nwsl bkri chwia",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Check-in is from 2pm, but you can leave your bags at reception from the morning and use the pool 🙂",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "mzyan hhh. ok safi bghi nbooki. kifach ndir",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "Super! Send me the name on the booking and I'll send you the secure payment link: Riad Yasmine Resort & Spa, 1 night, 1 room, 920 MAD.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "Yassine El Amrani. sifet liya link",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "khlasst 👍 done",
+    "gap_minutes": 7
+   },
+   {
+    "sender": "bot",
+    "text": "Payment received, thank you Yassine! ✅ Your booking at Riad Yasmine Resort & Spa, Marrakech, 1 night, 1 room, 920 MAD is confirmed. Confirmation sent to your WhatsApp. Bsaha l-safar! 🌴",
+    "gap_minutes": 1
+   }
+  ],
+  "gt_drop_turn": 10,
+  "gt_lost_mad": 0,
+  "_pred": {
+   "abandoned": false,
+   "language": "arabizi",
+   "root_cause": null,
+   "drop_turn": null
+  }
+ },
+ {
+  "id": "hard_37",
+  "city": "Casablanca",
+  "hotel_id": 61,
+  "hotel": "Twin Center Residence",
+  "stars": 4,
+  "nightly_mad": 1100,
+  "nights": 2,
+  "rooms": 1,
+  "language": "ar",
+  "mix": "Gulf Arabic in Arabic script with English hotel/place names and a few English words",
+  "style": "moderate typos and dropped punctuation",
+  "n_messages": 14,
+  "gt_abandoned": false,
+  "gt_reason": null,
+  "secondary": null,
+  "ending": "the customer hesitates (mention a worry about price or an unanswered detail) but then clearly books and pays; end with the bot's confirmation",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "السلام عليكم، ابي فندق في Casablanca ليلتين، غرفة وحدة",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "وعليكم السلام وأهلاً فيك 🌷 أكيد! من أي تاريخ تبي الليلتين؟ وفي منطقة معينة؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "من 14 الى 16 هالشهر، يفضل قريب من وسط المدينه، Center",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "عندي Twin Center Residence (4 نجوم) في وسط الكازا، 1100 MAD لليلة. الغرفة فيها مطبخ صغير وwifi. يناسبك؟",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "mmm 1100 شوي غالي بصراحه 😅 كم الاجمالي؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "الاجمالي لليلتين 2200 MAD لغرفة وحدة. والالغاء مجاني قبل 48 ساعه من الوصول 👍",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "طيب الفطور داخل السعر؟",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "الفطور مو مشمول في 1100، بس تقدر تضيفه في الفندق. وفيه مقاهي ومطاعم قريبه جدا مشي",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "اوكي. وفيه مواقف سيارات؟ بجي بسيارة مستأجره",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "إي، فيه موقف مجاني للنزلاء 🚗 تبي أحجز لك؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "والله كنت ابي ارخص شوي بس الموقع ممتاز والالغاء مجاني فهذا يطمني. يلا احجز",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "تمام 🙌 هذا رابط الدفع الآمن: travolgo.com/pay/TC2291 . المبلغ 2200 MAD",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "دفعت خلاص ✅ وصلك؟",
+    "gap_minutes": 5
+   },
+   {
+    "sender": "bot",
+    "text": "وصلني الدفع، شكراً لك! تم تأكيد حجزك في Twin Center Residence من 14 الى 16، غرفة وحدة، 2200 MAD. رقم الحجز TC2291 وارسلت لك التفاصيل على الايميل. رحلة سعيدة 🌷",
+    "gap_minutes": 1
+   }
+  ],
+  "gt_drop_turn": 13,
+  "gt_lost_mad": 0,
+  "_pred": {
+   "abandoned": false,
+   "language": "ar",
+   "root_cause": null,
+   "drop_turn": null
+  }
+ },
+ {
+  "id": "hard_38",
+  "city": "Istanbul",
+  "hotel_id": 80,
+  "hotel": "Karakoy Suites",
+  "stars": 3,
+  "nightly_mad": 660,
+  "nights": 5,
+  "rooms": 1,
+  "language": "en",
+  "mix": "English with Arabizi interjections (wallah, inchallah, khoya) and typos",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 12,
+  "gt_abandoned": false,
+  "gt_reason": null,
+  "secondary": null,
+  "ending": "the customer hesitates (mention a worry about price or an unanswered detail) but then clearly books and pays; end with the bot's confirmation",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, i need hotel in istanbul 5 nights, 1 room. wat u have?",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Happy to help. For 5 nights in Istanbul I can offer Karakoy Suites (3 stars) at 660 MAD per night. Which dates are you thinking of?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "from 14 to 19 next month inchallah. is it near the sea or wat",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Yes, Karakoy is right by the Bosphorus, a few minutes walk to the Galata bridge and the tram. Rooms are suites with kitchenette and breakfast is available. 14 to 19 is free 👍",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "customer",
+    "text": "sry khoya cant talk loud, i asked if 660 is for the room or per person? wallah im bad at this stuf",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "No worries! 660 MAD is per night for the whole room, not per person. So 5 nights = 3,300 MAD total.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmmm 3300 its a bit much for me no? but location sounds gud... and is cancelation posible if my visa is late",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "Totally understand. Cancellation is free up to 3 days before arrival, so if the visa is late you won't lose anything. Want me to hold the room for you?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ok wallah thats fine then. lets do it, how i pay",
+    "gap_minutes": 5
+   },
+   {
+    "sender": "bot",
+    "text": "Great choice! 🙌 Here is your secure payment link: travolgo.com/pay/KS4471. You can pay by card.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "done paid ✅ shukran",
+    "gap_minutes": 7
+   },
+   {
+    "sender": "bot",
+    "text": "Payment received, you're all set! ✅ Karakoy Suites, Istanbul, 14 to 19 next month, 5 nights, 1 room, 660 MAD per night (3,300 MAD total). Confirmation sent to your WhatsApp. Have a wonderful trip! ✈️",
+    "gap_minutes": 1
+   }
+  ],
+  "gt_drop_turn": 12,
+  "gt_lost_mad": 0,
+  "_pred": {
+   "abandoned": false,
+   "language": "arabizi",
+   "root_cause": null,
+   "drop_turn": null
+  }
+ },
+ {
+  "id": "hard_39",
+  "city": "Istanbul",
+  "hotel_id": 83,
+  "hotel": "Pera Boutique Hotel",
+  "stars": 2,
+  "nightly_mad": 380,
+  "nights": 1,
+  "rooms": 1,
+  "language": "fr",
+  "mix": "French with English words and heavy typos / SMS spelling",
+  "style": "heavy typos, SMS spelling and voice-note stubs like '🎤 (voice note 0:09)'",
+  "n_messages": 10,
+  "gt_abandoned": false,
+  "gt_reason": null,
+  "secondary": null,
+  "ending": "the customer hesitates (mention a worry about price or an unanswered detail) but then clearly books and pays; end with the bot's confirmation",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salut jvoudrais une chambre a istanbul pr 1 nuit stp",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Avec plaisir. C'est pour quelle date et combien de personnes?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "pardon jsuis en voiture lol. Ce samedi, just moi, 1 room. Qqch pas trop cher et proche du centre",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "bot",
+    "text": "Pas de souci! Je vous propose le Pera Boutique Hotel (2 étoiles), dans le quartier de Beyoğlu, à 380 MAD la nuit. Petit-déjeuner dispo sur place. Je vous le réserve?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 380 mad ok ca va mais jai peur ke ce soit trop petit ou bruyan pr le prix 😅 g pa vu de photos",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Je comprends! Les chambres sont compactes mais propres, avec clim et wifi, et la rue est plutôt calme la nuit. Annulation gratuite jusqu'à 24h avant 👍",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "ah annulation gratuite cest bon alors. ok jle prends, jpaye comment?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Voici votre lien de paiement sécurisé: travolgo.com/pay/PB380 💳 Dites-moi quand c'est fait!",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "fait ✅ paiement passé",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait, c'est confirmé! ✅ Pera Boutique Hotel, Istanbul, 1 nuit, 1 chambre, samedi, 380 MAD. Votre confirmation arrive par message. Bon voyage! ✈️",
+    "gap_minutes": 1
+   }
+  ],
+  "gt_drop_turn": 10,
+  "gt_lost_mad": 0,
+  "_pred": {
+   "abandoned": false,
+   "language": "fr",
+   "root_cause": null,
+   "drop_turn": null
+  }
+ },
+ {
+  "id": "hard_40",
+  "city": "Casablanca",
+  "hotel_id": 62,
+  "hotel": "Atlantic Grand Hotel",
+  "stars": 4,
+  "nightly_mad": 1210,
+  "nights": 2,
+  "rooms": 2,
+  "language": "darija",
+  "mix": "Darija in Arabic script, the customer switches to Arabizi midway",
+  "style": "light typos, some emoji",
+  "n_messages": 12,
+  "gt_abandoned": false,
+  "gt_reason": null,
+  "secondary": null,
+  "ending": "the customer hesitates (mention a worry about price or an unanswered detail) but then clearly books and pays; end with the bot's confirmation",
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "سلام، بغيت شي أوطيل فالدار البيضاء ليلتين، 2 بيوت 🙏",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "مرحبا بيك فـ TravolGo 😊 شنو هي التواريخ ديالك؟ وشحال د الناس فكل بيت؟",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "من الجمعة الجاية حتى للأحد. حنا 4، زوج فكل بيت. بغيت شي حاجة مزيانة وقريبة للكورنيش",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "عندي Atlantic Grand Hotel (4 نجوم) قريب من الكورنيش، 1210 درهم للّيلة للبيت. يعني 2 بيوت x 2 ليالي. فيه فطور وwifi 👌",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "wakha mzyan, ach kayn fl fetour? w wach l'annulation free?",
+    "gap_minutes": 4
+   },
+   {
+    "sender": "bot",
+    "text": "الفطور بوفي مفتوح من 7 حتى 10:30 🥐 والإلغاء مجاني حتى 48 ساعة قبل الوصول.",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "hmm 1210 chwiya ghalya m3a 2 bytat, kheddam b 4840 lkol no?",
+    "gap_minutes": 6
+   },
+   {
+    "sender": "bot",
+    "text": "إيه، المجموع 4840 درهم للإقامة كاملة، والضريبة السياحية كتخلص فالأوطيل. وإلا بغيتي نشوف ليك شي حاجة أرخص نقدر نقترحها 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "la la bghit had l'hotel, l'emplacement howa li ahmm. 3titiha lbyoot m9abline wla la?",
+    "gap_minutes": 5
+   },
+   {
+    "sender": "bot",
+    "text": "نعم نطلب منهم بيوت متجاورة فنفس الطابق، ماشي مضمون 100% ولكن كيعطيوها غالبا 👍",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "safi yallah dakchi mzyan, kanbghi nkmmel. kifach ndfa3? bcarte?",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "هاك الرابط ديال الأداء الآمن 💳 https://pay.travolgo.example/AG4840 \n\nشكرا! الدفع توصل ✅ الحجز ديالك مأكد: Atlantic Grand Hotel، الدار البيضاء، ليلتين، 2 بيوت، 4840 درهم. الإيميل ديال التأكيد تصيفط 🎉",
+    "gap_minutes": 4
+   }
+  ],
+  "gt_drop_turn": 11,
+  "gt_lost_mad": 0,
+  "_pred": {
+   "abandoned": false,
+   "language": "arabizi",
+   "root_cause": null,
+   "drop_turn": null
+  }
+ }
+]

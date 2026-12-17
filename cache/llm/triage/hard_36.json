@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Marrakech hotel with pool, 1 night, 1 room for 2 persons, Saturday\",\"budget_mad\":920}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "Marrakech hotel with pool, 1 night, 1 room for 2 persons, Saturday",
+  "budget_mad": 920
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Marrakech hotel with pool, 1 night, 1 room for 2 persons, Saturday\",\"budget_mad\":920}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 550,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 1499
+}

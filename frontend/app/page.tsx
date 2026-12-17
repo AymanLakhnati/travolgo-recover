@@ -55,10 +55,18 @@ const ABBR: Record<string, string> = { price_too_high: "Pri", slow_or_no_reply: 
 function EvalCard({ ev }: { ev: EvalReport }) {
   const causes = ROOT_CAUSES.filter((c) => ev.confusion[c] || Object.values(ev.confusion).some((r) => r[c] !== undefined));
   const rowMax = (c: string) => Math.max(1, ...causes.map((p) => ev.confusion[c]?.[p] ?? 0));
-  const metric = (label: string, v: number, tid: string) => (
+  const hs = ev.hard_set;
+  const metric = (label: string, v: number, tid: string, hv?: number) => (
     <div className="rounded-lg border border-line bg-bg/50 p-3">
       <div className="text-[11px] uppercase tracking-wider text-muted">{label}</div>
       <div className="num mt-1 text-xl font-semibold" data-testid={tid}>{fmtPct(v, 1)}</div>
+      <div className="mt-0.5 text-[11px] text-muted">synthetic n={ev.n}</div>
+      {hv !== undefined && (
+        <div className="mt-1.5 border-t border-line pt-1.5">
+          <span className="num text-sm font-semibold text-amber-200" data-testid={`${tid}-hard`}>{fmtPct(hv, 1)}</span>
+          <span className="ms-1.5 text-[11px] text-muted">hard n={hs?.n}</span>
+        </div>
+      )}
     </div>
   );
   return (
@@ -66,15 +74,17 @@ function EvalCard({ ev }: { ev: EvalReport }) {
       <CardHeader title="Autopsy accuracy vs ground truth" sub={`n=${ev.n} on synthetic data`}
         right={<Badge tone={ev.source === "stub" ? "warn" : "info"}>source: {ev.source}</Badge>} />
       <div className="grid grid-cols-2 gap-2.5 px-5 pt-4 sm:grid-cols-4">
-        {metric("Root cause acc.", ev.root_cause_acc, "eval-acc")}
-        {metric("Macro-F1", ev.root_cause_macro_f1, "eval-f1")}
-        {metric("Drop turn exact", ev.drop_turn_exact, "eval-exact")}
-        {metric("Drop turn ±1", ev.drop_turn_within1, "eval-within1")}
+        {metric("Root cause acc.", ev.root_cause_acc, "eval-acc", hs?.root_cause_acc)}
+        {metric("Macro-F1", ev.root_cause_macro_f1, "eval-f1", hs?.root_cause_macro_f1)}
+        {metric("Drop turn exact", ev.drop_turn_exact, "eval-exact", hs?.drop_turn_exact)}
+        {metric("Drop turn ±1", ev.drop_turn_within1, "eval-within1", hs?.drop_turn_within1)}
       </div>
       <div className="grid gap-5 px-5 pb-4 pt-4 md:grid-cols-[1fr_auto]">
         <div className="text-xs leading-relaxed text-muted">
-          <p>Triage: abandoned detection <span className="num text-fg">{fmtPct(ev.triage_abandoned_acc, 1)}</span>, language <span className="num text-fg">{fmtPct(ev.triage_language_acc, 1)}</span>. Revenue MAE <span className="num text-fg">{fmtMAD(ev.revenue_mae_mad)}</span>.</p>
+          <p>Triage: abandoned detection <span className="num text-fg">{fmtPct(ev.triage_abandoned_acc, 1)}</span>, language <span className="num text-fg">{fmtPct(ev.triage_language_acc, 1)}</span>. Revenue MAE <span className="num text-fg">{fmtMAD(ev.revenue_mae_mad)}</span>.
+            {hs && <> On the hard set: abandoned detection <span className="num text-amber-200">{fmtPct(hs.triage_abandoned_acc, 1)}</span>, language <span className="num text-amber-200" data-testid="eval-hard-lang">{fmtPct(hs.triage_language_acc, 1)}</span> (Arabizi vs Darija and code-switching are genuinely ambiguous), root cause counted right if primary or competing reason <span className="num text-amber-200">{fmtPct(hs.primary_or_secondary_acc, 1)}</span>.</>}</p>
           <p className="mt-2 rounded-md border border-amber-300/20 bg-amber-300/[.05] p-2.5 text-amber-100/80" data-testid="eval-caveat">{ev.note || `Evaluated on n=${ev.n} synthetic chats. Real-world accuracy will differ.`}</p>
+          {hs && <p className="mt-2 rounded-md border border-amber-300/20 bg-amber-300/[.05] p-2.5 text-amber-100/80" data-testid="eval-hard-caveat">Hard set: {hs.note}</p>}
         </div>
         <div data-testid="confusion">
           <div className="mb-1 text-[10px] uppercase tracking-wider text-muted">Confusion (true rows, predicted cols)</div>

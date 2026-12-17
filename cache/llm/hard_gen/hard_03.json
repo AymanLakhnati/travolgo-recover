@@ -1,0 +1,62 @@
+{
+ "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, bghit chambre f dubai l lila wa7da ghir, nhar 14 dec\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! 😊 Merci de nous contacter. Pour Dubai j'ai le Pearl Boutique Hotel (4★) à 1200 MAD la nuit. Vous voulez réserver pour combien de nuits?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"mol nuit wa7da galiha lik 😅 w ana ghadi ntl9a m3a mra dyali w tfl sghir, 3 dyal nas\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Parfait! Donc 2 chambres pour 2 nuits au Pearl Boutique Hotel, 1200 MAD par nuit 👍 Je confirme?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"la la la 😭 chambre w7da, lila w7da. kifach 2 chambres 2 nuits?? 9rit mzyan wla la\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Désolé! Pour Dubai, 1 chambre simple à 1200 MAD la nuit. Voulez-vous ajouter le petit-déjeuner? Je peux aussi vous proposer des hôtels à Abu Dhabi 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"🎤 (voice note 0:09)\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"wallah ma fhemtouch, abu dhabi 3lach?? ana galt Dubai. bon khelli ana nsewl rajli w nrj3 lik, mchi dba 🙏\",\"gap_minutes\":2}]}",
+ "data": {
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit chambre f dubai l lila wa7da ghir, nhar 14 dec",
+    "gap_minutes": 0
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! 😊 Merci de nous contacter. Pour Dubai j'ai le Pearl Boutique Hotel (4★) à 1200 MAD la nuit. Vous voulez réserver pour combien de nuits?",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "mol nuit wa7da galiha lik 😅 w ana ghadi ntl9a m3a mra dyali w tfl sghir, 3 dyal nas",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait! Donc 2 chambres pour 2 nuits au Pearl Boutique Hotel, 1200 MAD par nuit 👍 Je confirme?",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "la la la 😭 chambre w7da, lila w7da. kifach 2 chambres 2 nuits?? 9rit mzyan wla la",
+    "gap_minutes": 3
+   },
+   {
+    "sender": "bot",
+    "text": "Désolé! Pour Dubai, 1 chambre simple à 1200 MAD la nuit. Voulez-vous ajouter le petit-déjeuner? Je peux aussi vous proposer des hôtels à Abu Dhabi 😊",
+    "gap_minutes": 2
+   },
+   {
+    "sender": "customer",
+    "text": "🎤 (voice note 0:09)",
+    "gap_minutes": 1
+   },
+   {
+    "sender": "customer",
+    "text": "wallah ma fhemtouch, abu dhabi 3lach?? ana galt Dubai. bon khelli ana nsewl rajli w nrj3 lik, mchi dba 🙏",
+    "gap_minutes": 2
+   }
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"messages\":[{\"sender\":\"customer\",\"text\":\"salam, bghit chambre f dubai l lila wa7da ghir, nhar 14 dec\",\"gap_minutes\":0},{\"sender\":\"bot\",\"text\":\"Salam! 😊 Merci de nous contacter. Pour Dubai j'ai le Pearl Boutique Hotel (4★) à 1200 MAD la nuit. Vous voulez réserver pour combien de nuits?\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"mol nuit wa7da galiha lik 😅 w ana ghadi ntl9a m3a mra dyali w tfl sghir, 3 dyal nas\",\"gap_minutes\":2},{\"sender\":\"bot\",\"text\":\"Parfait! Donc 2 chambres pour 2 nuits au Pearl Boutique Hotel, 1200 MAD par nuit 👍 Je confirme?\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"la la la 😭 chambre w7da, lila w7da. kifach 2 chambres 2 nuits?? 9rit mzyan wla la\",\"gap_minutes\":3},{\"sender\":\"bot\",\"text\":\"Désolé! Pour Dubai, 1 chambre simple à 1200 MAD la nuit. Voulez-vous ajouter le petit-déjeuner? Je peux aussi vous proposer des hôtels à Abu Dhabi 😊\",\"gap_minutes\":2},{\"sender\":\"customer\",\"text\":\"🎤 (voice note 0:09)\",\"gap_minutes\":1},{\"sender\":\"customer\",\"text\":\"wallah ma fhemtouch, abu dhabi 3lach?? ana galt Dubai. bon khelli ana nsewl rajli w nrj3 lik, mchi dba 🙏\",\"gap_minutes\":2}]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 616,
+  "cache_read": 0,
+  "cache_write": 773
+ },
+ "cost_usd": 0.008613,
+ "latency_ms": 9288
+}

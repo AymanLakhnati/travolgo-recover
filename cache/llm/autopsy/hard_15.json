@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"tu lis pas mes msg la\",\"lost_revenue_mad\":3760,\"recoverability\":55,\"summary\":\"The bot kept getting the booking wrong, saying 1 room, 1 night and 2 guests instead of 2 rooms, 4 nights and 4 adults, until the frustrated customer gave up.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Casablanca for 4 nights, 14-18 March, for 4 adults.\",\"The bot asked about 1 room, then quoted 1 night, then 2 people, despite repeated corrections.\",\"The customer corrected it three times, said 'tu lis pas mes msg la', then 'laisse tomber'.\",\"Price was never disputed; the bot's repeated misreading of rooms, nights and guests caused the exit.\",\"Corniche Suites was quoted at 470 MAD per night; 470 x 4 nights x 2 rooms = 3,760 MAD.\",\"Intent was real but frustration is high; a corrected 2-room, 4-night quote might win them back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "tu lis pas mes msg la",
+  "lost_revenue_mad": 3760,
+  "recoverability": 55,
+  "summary": "The bot kept getting the booking wrong, saying 1 room, 1 night and 2 guests instead of 2 rooms, 4 nights and 4 adults, until the frustrated customer gave up.",
+  "reasoning_steps": [
+   "Customer wanted 2 rooms in Casablanca for 4 nights, 14-18 March, for 4 adults.",
+   "The bot asked about 1 room, then quoted 1 night, then 2 people, despite repeated corrections.",
+   "The customer corrected it three times, said 'tu lis pas mes msg la', then 'laisse tomber'.",
+   "Price was never disputed; the bot's repeated misreading of rooms, nights and guests caused the exit.",
+   "Corniche Suites was quoted at 470 MAD per night; 470 x 4 nights x 2 rooms = 3,760 MAD.",
+   "Intent was real but frustration is high; a corrected 2-room, 4-night quote might win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS3gcKEAgkGAI4AUIIdGhpbmtpbmcSDMP3/UrBBG70rKisOxoMmx+608HgRjtWX+spIjCk4zDc8UAteiWHleoVCN10Si6tHswqwv7EzYvFuFRbpiYjSuL0jeB2PyqTs/f6tpwq+wYXPq9WPst72D9Uj0PmgJ8vBVHK2J5AjYKsLtvkQSfuNooTqBg3+bijJQh5fZzsvGC4O+sSk+GG1gglNkAkKsVf+Zifsb8eB+SzDaLoD2nmbtj+hDezIS7StSv+4Xi4iALzS6GeqEhA3awiE03XldnoadgUQlwDtQyW+bnsV3cbsxjFyS0HD4lAgXNpO33IwAS+taOhLO9TL5XqTaw/nYtABlva7bTSCgEk1yenQ70GDxv0T+W8cLy7tWISL3E3uR64nNY82uMFtj7zJ4JoJ2w1kqqfzM/of8hOaObbMg9kjlKFRA4tKDKYl2r+nSRtnBNARsYDNY8mtn7wXktC5+44t/JGMyJgoQgzCTvp322qtFhQAtN+/rEtRzDcAhdYURxA1H0TsH89sNiM0XHID9SB9ubmWGgb0BDzArUExrEmt0NWIkfqm6SgKpGuaUMTEr04GHlp46saQSkVNsh1aSdEY1Py9c6OC+AtA/YJ6ZhEVNnC2lcGSMIEu+rnjsIs1YXHOveWIn4L+odtakQBHllnYnlAqNaeoWTOBsUjAjNEzI8DoEcuDIIkakQL/5W5Rn0z73ZLZe8ECkMOboOCDUN8NeP3YUgGyQ/Iz68Ps7pKtGi/XcIJQ2g8BVWTFMeUV75tPE74GVQTjuf6pvRUryL+Xd2qD0xqIoCKV5h/hAk3S3+qUXD5fEkxHlSxqfSc5aMta5JMR6KbbPqX5w5GlhI3yKyYW2pweWvfUgQm1tsjMLHmXu1iulJPLUvg0uWI0NmSl9T2lZr5TInVqzqxueAHdaRuFxd3FxzWXf16qhzdJ9cBq/YjrX9nSNKjoQew78tMSjD/9ZDiL/b7dCvBuLpYt9NMeM6Hmpd4WwOICU0kbNGz7gb8bSDijTGY1PYbi2flTt/ivFLupHVj7WwNmmJN1N+xr7nZn0eSP+Dd3I7idfHEI73RNrRAGZ0HOMRtnuq57GqSy57HpECa6hNJGBFjEaJISKhUyiXsSJyNUPXc7Y3A3M+PsHat0w2bMKZY8L6X509bftWtb7eI+oHdAp9mdC4ABkxi+yQQM5R4E3e7D9WPSM3DJvMefRL177RPXx7xXvKzIe/NN24YqH3FZZN0ltr++gL6M+o1qsfcSMJ41Jj9zSlLf4hMe+PMl9Y/mIfoznomoiLKRnEQlWSAjWYn4lvz5CLV8YJC91YYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"tu lis pas mes msg la\",\"lost_revenue_mad\":3760,\"recoverability\":55,\"summary\":\"The bot kept getting the booking wrong, saying 1 room, 1 night and 2 guests instead of 2 rooms, 4 nights and 4 adults, until the frustrated customer gave up.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Casablanca for 4 nights, 14-18 March, for 4 adults.\",\"The bot asked about 1 room, then quoted 1 night, then 2 people, despite repeated corrections.\",\"The customer corrected it three times, said 'tu lis pas mes msg la', then 'laisse tomber'.\",\"Price was never disputed; the bot's repeated misreading of rooms, nights and guests caused the exit.\",\"Corniche Suites was quoted at 470 MAD per night; 470 x 4 nights x 2 rooms = 3,760 MAD.\",\"Intent was real but frustration is high; a corrected 2-room, 4-night quote might win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 492,
+  "out": 548,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01378,
+ "latency_ms": 5825
+}

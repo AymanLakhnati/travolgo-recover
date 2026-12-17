@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"Sultanahmet hotel in Istanbul, 5 nights, 1 room, 4-star\",\"budget_mad\":1050}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "Sultanahmet hotel in Istanbul, 5 nights, 1 room, 4-star",
+  "budget_mad": 1050
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"Sultanahmet hotel in Istanbul, 5 nights, 1 room, 4-star\",\"budget_mad\":1050}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 725,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 1018
+}
