@@ -5,7 +5,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#09090b",
+        bg: "#08080a",
         surface: "#0f0f12",
         raised: "#16161a",
         line: "#232328",
@@ -23,12 +23,16 @@ const config: Config = {
       },
       keyframes: {
         shimmer: { "100%": { transform: "translateX(100%)" } },
+        flagPulse: {
+          "0%": { boxShadow: "0 0 0 0 rgba(56,189,248,.6)" },
+          "100%": { boxShadow: "0 0 0 12px rgba(56,189,248,0)" },
+        },
         pulseRing: {
           "0%": { boxShadow: "0 0 0 0 rgba(244,63,94,.55)" },
           "100%": { boxShadow: "0 0 0 14px rgba(244,63,94,0)" },
         },
       },
-      animation: { shimmer: "shimmer 1.6s infinite", pulseRing: "pulseRing 1.8s infinite" },
+      animation: { shimmer: "shimmer 1.6s infinite", pulseRing: "pulseRing 1.8s infinite", flagPulse: "flagPulse 1.2s 2" },
     },
   },
   plugins: [],

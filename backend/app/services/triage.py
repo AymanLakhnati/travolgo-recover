@@ -43,3 +43,61 @@ def save_triage(session: Session, conv_id: int, data: dict, source: str = "model
     session.merge(Triage(conv_id=conv_id, abandoned=bool(data["abandoned"]), language=data["language"],
                          intent=data.get("intent", ""), budget_mad=data.get("budget_mad"), source=source))
     session.commit()
+
+
+# ---------------------------------------------------------------- hybrid: rules first, Claude when unsure
+HYBRID_TASK = "triage_hybrid"
+HYBRID_MAX_TOKENS = 3000
+SYSTEM_HYBRID = SYSTEM + """
+A deterministic rule engine has already looked at the customer's messages. Its evidence is appended after the
+transcript under "Rule engine evidence". It is reliable on script (Arabic letters vs Latin letters) and on marker
+words, but it is unsure about this chat, which is why you are asked. Use it as evidence, not as the answer:
+- darija means Moroccan Darija written in ARABIC script. Darija written in Latin letters (bghit, wach, 3afak, chhal) is arabizi.
+- ar means Arabic script that is not Moroccan (MSA, Gulf: ابي, وين, هل, كم, الحين, وايد).
+- Pan-Arabic interjections (wallah, inchallah, khoya, salam, yallah, shukran) do not make an English or French chat arabizi.
+- If the customer switches script mid-chat, pick the script/language that carries most of their words.
+"""
+
+
+def hybrid_request(messages: Sequence[Message], evidence: str) -> list[dict]:
+    return [{"role": "user", "content": render_transcript(list(messages)) + "\n\nRule engine evidence:\n" + evidence}]
+
+
+async def run_triage_hybrid(key: str, messages: Sequence[Message], use_cache: bool = True,
+                            threshold: float | None = None, rules: dict | None = None) -> tuple[dict, dict]:
+    """Rules decide the language when confident; otherwise Claude (Haiku) decides with the rule evidence attached.
+
+    Returns (triage_data, meta). meta = {source: rules|claude|claude+rules, rule_language, claude_label, rules}.
+    abandoned / intent / budget always come from Claude: from the plain `triage` call when the rules decide the
+    language (same cache as before, so DEMO_MODE replays keep working), from the `triage_hybrid` call otherwise.
+    If no `triage_hybrid` output exists (DEMO_MODE cache miss) it falls back to the plain Claude triage."""
+    from ..llm.service import CacheMiss
+    from ..rules import LANG_THRESHOLD, analyze, evidence_text
+    th = LANG_THRESHOLD if threshold is None else threshold
+    rules = rules or analyze(messages)
+    lg = rules["language"]
+    meta: dict = {"rule_language": lg, "rules": rules, "threshold": th}
+    if lg["label"] and lg["confidence"] >= th:
+        base, _ = await run_triage(key, messages, use_cache=use_cache)
+        data = dict(base, language=lg["label"])
+        meta.update(source="rules", claude_label=base.get("language"))
+        return data, meta
+    try:
+        req = hybrid_request(messages, evidence_text(rules, th))
+        # Haiku may think before answering on these ambiguous chats, so leave room beyond the JSON itself
+        kw = dict(task=HYBRID_TASK, key=key, model=settings.haiku_model, system=SYSTEM_HYBRID, messages=req,
+                  schema=TriageOut, max_tokens=HYBRID_MAX_TOKENS)
+        try:
+            r = await llm.complete(**kw, use_cache=use_cache)
+            if r.data is None:
+                raise ValueError("empty structured output")
+        except ValueError:      # truncated/empty structured output: retry once, uncached
+            r = await llm.complete(**kw, use_cache=False)
+            if r.data is None:
+                raise
+        meta.update(source="claude+rules", claude_label=r.data.get("language"))
+        return r.data, meta
+    except CacheMiss:
+        base, _ = await run_triage(key, messages, use_cache=use_cache)
+        meta.update(source="claude", claude_label=base.get("language"))
+        return base, meta

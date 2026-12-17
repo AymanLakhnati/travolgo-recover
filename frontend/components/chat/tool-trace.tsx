@@ -66,7 +66,7 @@ export function OfferCard({ offer, cap = 12 }: { offer: Offer; cap?: number }) {
           <div className="num text-xl font-semibold text-accent" data-testid="offer-total">{fmtMAD(offer.total_mad)}</div>
         </div>
       </div>
-      <div className="flex flex-wrap items-center gap-2 border-t border-line bg-bg/40 px-4 py-2.5 text-xs">
+      <div className="flex flex-wrap items-center gap-2 border-t border-white/[.07] bg-black/20 px-4 py-2.5 text-xs">
         <span className="text-muted">Requested <span className="num text-fg">{offer.discount_pct_requested}%</span></span>
         <span className="text-faint">→</span>
         <span className="text-muted">Applied <span className="num font-semibold text-fg" data-testid="discount-applied">{offer.discount_pct_applied}%</span></span>

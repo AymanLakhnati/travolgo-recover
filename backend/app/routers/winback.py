@@ -1,10 +1,11 @@
 from datetime import datetime
 from typing import Optional
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Request
 from sqlmodel import Session, select
 from ..config import settings
 from ..db import get_session
 from ..llm.service import CacheMiss
+from ..llm.live import client_ip, live_available, live_call, try_acquire
 from ..models import Autopsy, Conversation, WinbackDraft
 from ..schemas import SendResult, WinbackDraftOut, WinbackPatch
 from ..services import winback as W
@@ -32,14 +33,18 @@ def list_drafts(status: Optional[str] = None, s: Session = Depends(get_session))
 
 
 @router.post("/winback/{conv_id}/draft", response_model=WinbackDraftOut)
-async def regenerate(conv_id: int, s: Session = Depends(get_session)):
+async def regenerate(conv_id: int, request: Request, s: Session = Depends(get_session)):
     conv, a = s.get(Conversation, conv_id), s.get(Autopsy, conv_id)
     if not conv or not a:
         raise HTTPException(404, "conversation or autopsy not found")
     existing = s.exec(select(WinbackDraft).where(WinbackDraft.conv_id == conv_id)).first()
     try:
         # DEMO_MODE: replay from cache. Live: reuse cached steps unless a draft already exists (then truly regenerate).
-        gen = await W.generate(s, conv_id, use_cache=existing is None)
+        if settings.demo_mode and existing is not None and live_available() and try_acquire(client_ip(request))[0]:
+            with live_call():                       # public demo with live calls on: a real, fresh Claude draft
+                gen = await W.generate(s, conv_id, use_cache=False)
+        else:
+            gen = await W.generate(s, conv_id, use_cache=existing is None)
     except (CacheMiss, RuntimeError, Exception) as e:  # never a 500 for the demo
         if existing is not None:
             return _out(s, existing)

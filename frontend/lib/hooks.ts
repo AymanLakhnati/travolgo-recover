@@ -21,6 +21,7 @@ export function useAsync<T>(fn: () => Promise<T>, deps: unknown[] = []) {
 export function useCountUp(target: number, ms = 1100) {
   const [v, setV] = useState(0);
   useEffect(() => {
+    if (typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) { setV(target); return; }
     let raf = 0; const t0 = performance.now();
     const tick = (t: number) => {
       const p = Math.min(1, (t - t0) / ms);

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"890 f lila ghali bzaf. chfit wahed b7alha b 710 f Booking\",\"lost_revenue_mad\":5340,\"recoverability\":62,\"summary\":\"The customer rejected the 890 MAD/night quote as too expensive, citing 710 on Booking, and the bot neither offered a cheaper option nor matched the price.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Casablanca with a pool, 25-28 Dec, budget about 580 MAD per night.\",\"Bot quoted Corniche Residence at 890 MAD per night, 53% over the stated budget.\",\"Customer called it very expensive and cited a similar hotel at 710 MAD on Booking.\",\"Bot agreed prices were high but repeated the same hotel, with no cheaper option or price match.\",\"Price beats missing_info: the pool question was minor, and the price is what the customer rejected.\",\"5340 MAD lost; moderately recoverable via a price match or a cheaper pool hotel.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "890 f lila ghali bzaf. chfit wahed b7alha b 710 f Booking",
+  "lost_revenue_mad": 5340,
+  "recoverability": 62,
+  "summary": "The customer rejected the 890 MAD/night quote as too expensive, citing 710 on Booking, and the bot neither offered a cheaper option nor matched the price.",
+  "reasoning_steps": [
+   "Customer wanted 2 rooms in Casablanca with a pool, 25-28 Dec, budget about 580 MAD per night.",
+   "Bot quoted Corniche Residence at 890 MAD per night, 53% over the stated budget.",
+   "Customer called it very expensive and cited a similar hotel at 710 MAD on Booking.",
+   "Bot agreed prices were high but repeated the same hotel, with no cheaper option or price match.",
+   "Price beats missing_info: the pool question was minor, and the price is what the customer rejected.",
+   "5340 MAD lost; moderately recoverable via a price match or a cheaper pool hotel."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSkwcKEAgkGAI4AUIIdGhpbmtpbmcSDDDy3gJN3JVsJ7uDORoMzuUhTUyjYHTgoMb+IjCAW/SYdL3cETy2Rv94WTuaekE1FKUU7MrivFKunm68/L+3Yu3zyvUfq3rq6XfEhyUqsAbAYJknSRyJ8dO5CV48uCzvaBG02TLVaUOLsBykaJBupyCDETHvH5XX7AztGMx6CYy435Nhawjul1mLDE4uhh3BgTANfZAIR45hVZDSTqevS6RKATIPT+yWKj84uXJb/jeYKGCXZiTQvXpq8vz4ekOXt6HeTuiY/e1LHT5OeVvBNS/hvsjfNnCechxZZ/7iyQ4MLiEeKK5HacRfVnxL9hEN2XtRNw2TlcR+yw+p4JKb0FJ4SlltUgzINAQhwQcOm2NfZ4ieTQg08F0UMcDyoTD0zC8LcutzHayY8YcehfZxMzcpZjxh0CLBmKVBQlewpcgd/H64dOp9/hPtHrWnTbTYKJxh1xfzpSR0PxaQ79oLPyogSz0MfIsyNWkJO7iKpBSQ+dKJzsGqSfECBTF8260kcw9pxdYxJC8Oqq5nazckSTPFfPbOJD0e4/sD0CYtakbcPIZ6NDIvkHFOK04I/9Ds02/2sT4ei95TjLx1KF9RdEpIuz5qOMv0xB9vLo81s59hX2REQnBgfD6HO5Rl4oiJda0yflgVJJ+nZH++59RNUmRrNbGIcTU4WDoNt0a/fgbXmWQw5eJ8N7/CZLEKtGr/fzXU9vhF1iEuEnvmoAu75ul4ZGreqN8x5Ny98jZJg/lh+niiYxYmhLZ9tzKzdn/UDinKihxGjTQABYvuakgviUK/yHSQ/To1s4RupSsvC38OeRxE6wosI11OxJwGlXCjeyHQ8fKAobRTm9VFi0JXuVTjxgZ1pF9NfLMH1tJynzJzBDgEVFEG69NC0R4Lm0gMXZN7Ai4Rp18NzeYx5mCrXMzUwjqrQ8yFdKGcKGy5USpegJoW9R3A6AygMkIOU0fLDkVMGpWkXmZLMuuvr9ioybEhPNpLfsrFFImc8pyMSC1uxvXuIM8H9tdkMVQRjiF+aurvUG8TvJ/07OeXetPCmV6ZXacA24byKYJfxfgoU3sO5TZbpC7HS2nFMLFmihZ/66Xb20DxhTUjmTkVfYwOQPwLK3yW86kzKGHLgZQGl+61ERIazTR994oRsoYZpeURwvnY7iFpEILOaYt9kXT/CoV5s/Rv8IJTyXDmABoKZDgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"890 f lila ghali bzaf. chfit wahed b7alha b 710 f Booking\",\"lost_revenue_mad\":5340,\"recoverability\":62,\"summary\":\"The customer rejected the 890 MAD/night quote as too expensive, citing 710 on Booking, and the bot neither offered a cheaper option nor matched the price.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Casablanca with a pool, 25-28 Dec, budget about 580 MAD per night.\",\"Bot quoted Corniche Residence at 890 MAD per night, 53% over the stated budget.\",\"Customer called it very expensive and cited a similar hotel at 710 MAD on Booking.\",\"Bot agreed prices were high but repeated the same hotel, with no cheaper option or price match.\",\"Price beats missing_info: the pool question was minor, and the price is what the customer rejected.\",\"5340 MAD lost; moderately recoverable via a price match or a cheaper pool hotel.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 726,
+  "out": 494,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013636,
+ "latency_ms": 5296
+}

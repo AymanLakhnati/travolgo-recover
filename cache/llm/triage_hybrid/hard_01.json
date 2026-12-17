@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel room in Dubai, 2 nights (14-16 March), solo traveler, halal restaurant question\",\"budget_mad\":990}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel room in Dubai, 2 nights (14-16 March), solo traveler, halal restaurant question",
+  "budget_mad": 990
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel room in Dubai, 2 nights (14-16 March), solo traveler, halal restaurant question\",\"budget_mad\":990}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 757,
+  "out": 68,
+  "cache_read": 0,
+  "cache_write": 1260
+ },
+ "cost_usd": 0.000267,
+ "latency_ms": 2027
+}

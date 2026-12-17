@@ -19,6 +19,7 @@ from ..config import settings
 from ..db import engine
 from ..models import LLMCall
 from .pricing import cost_usd
+from .live import force_live
 
 
 class CacheMiss(Exception):
@@ -94,12 +95,21 @@ class LLMService:
 
     def _store(self, task: str, key: str, r: LLMResult) -> None:
         p = self._path(task, key)
-        p.parent.mkdir(parents=True, exist_ok=True)
         d = {k: v for k, v in r.__dict__.items() if k != "replay"}
-        p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+        try:
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+        except OSError:      # read-only filesystem (serverless deploy): the result is still returned, just not cached
+            pass
 
     def _log(self, task: str, model: str, r: LLMResult) -> None:
         u = r.usage
+        try:
+            self._log_row(task, model, r, u)
+        except Exception:    # logging must never break a model call
+            pass
+
+    def _log_row(self, task: str, model: str, r: LLMResult, u: dict) -> None:
         with Session(engine) as s:
             s.add(LLMCall(task=task, model=model, in_tok=u.get("in", 0), out_tok=u.get("out", 0),
                           cache_read_tok=u.get("cache_read", 0), cache_write_tok=u.get("cache_write", 0),
@@ -115,7 +125,7 @@ class LLMService:
     ) -> LLMResult:
         """use_cache=True: replay if a cache file exists (always, in DEMO_MODE; in live mode only when
         settings say so via `use_cache`). In live mode with use_cache=False we always call and re-record."""
-        if settings.demo_mode:
+        if settings.demo_mode and not force_live.get():
             r = self.load_cached(task, key)          # raises CacheMiss; callers decide on fallback
             self.replays += 1
             return r

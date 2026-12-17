@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Calendar, Check, Hotel, Loader2, MapPin, RotateCcw, Tag, UploadCloud, Banknote } from "lucide-react";
+import { Calendar, Check, Hotel, Loader2, MapPin, RotateCcw, Tag, UploadCloud, Banknote, Eye, Search, MessageSquareReply } from "lucide-react";
 import { api, assetUrl } from "@/lib/api";
 import { useAsync } from "@/lib/hooks";
 import type { PriceBeatResult } from "@/lib/types";
@@ -43,8 +43,16 @@ export default function PricePage() {
 
   return (
     <div data-testid="price">
-      <PageHeader title="Beat this price" sub="A customer sends a competitor screenshot. Claude vision reads it and we answer with a counter-offer from our own inventory." />
-      <div className="grid items-start gap-4 lg:grid-cols-[1fr_330px]">
+      <PageHeader eyebrow={<><Eye className="h-3.5 w-3.5" />Claude vision + tools</>} title="Beat this price" sub="A customer sends a competitor screenshot. Claude vision reads it and we answer with a counter-offer from our own inventory, within a discount cap enforced in code." />
+      <div className="mb-4 grid grid-cols-1 gap-2 sm:grid-cols-3" data-testid="price-steps">
+        {([[Eye, "Read", "Claude vision extracts hotel, dates and price"], [Search, "Match", "Agent searches our inventory and price drops"], [MessageSquareReply, "Counter", "Reply drafted in the customer's language"]] as const).map(([I, t, d], i) => (
+          <div key={t} className="flex items-center gap-3 rounded-xl border border-white/[.07] bg-white/[.02] px-3.5 py-2.5">
+            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-emerald-400/25 bg-emerald-400/10 text-emerald-300"><I className="h-3.5 w-3.5" /></span>
+            <div className="min-w-0 text-xs"><span className="num me-1.5 text-faint">0{i + 1}</span><span className="font-semibold text-fg">{t}</span><p className="truncate text-muted">{d}</p></div>
+          </div>
+        ))}
+      </div>
+      <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-[1fr_330px]">
         <div className="space-y-4">
           {!preview ? (
             <Card>
@@ -52,8 +60,8 @@ export default function PricePage() {
                 onClick={() => file.current?.click()} onKeyDown={(e) => e.key === "Enter" && file.current?.click()}
                 onDragOver={(e) => { e.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)}
                 onDrop={(e) => { e.preventDefault(); setDrag(false); onFile(e.dataTransfer.files[0]); }}
-                className={cn("m-4 flex cursor-pointer flex-col items-center justify-center rounded-xl border border-dashed py-14 transition-colors", drag ? "border-accent bg-accent/5" : "border-line-strong hover:border-[#3f3f48] hover:bg-raised/40")}>
-                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-full border border-line-strong bg-raised"><UploadCloud className="h-5 w-5 text-accent" /></div>
+                className={cn("group m-4 flex cursor-pointer flex-col items-center justify-center rounded-xl border border-dashed py-14 transition-colors", drag ? "border-accent bg-accent/5" : "border-white/[.12] hover:border-emerald-400/40 hover:bg-emerald-400/[.03]")} style={{ outline: "none" }}>
+                <div className="relative mb-4 flex h-12 w-12 items-center justify-center rounded-2xl border border-emerald-400/25 bg-emerald-400/10 shadow-[0_0_30px_-6px_rgba(52,211,153,.5)] transition-transform group-hover:scale-105"><UploadCloud className="h-5 w-5 text-accent" /></div>
                 <p className="text-sm font-medium">Drop a competitor screenshot</p>
                 <p className="mt-1 text-xs text-muted">PNG or JPG from Booking, Agoda, Expedia... or click to browse</p>
                 <input ref={file} type="file" accept="image/*" hidden data-testid="file-input" onChange={(e) => onFile(e.target.files?.[0])} />
@@ -61,11 +69,11 @@ export default function PricePage() {
               <div className="border-t border-line px-5 py-4">
                 <div className="mb-3 text-[11px] font-medium uppercase tracking-wider text-muted">Or try a sample</div>
                 {samples.error ? <p className="text-xs text-muted">Samples unavailable.</p> : (
-                  <div className="grid grid-cols-3 gap-3" data-testid="samples">
+                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-3" data-testid="samples">
                     {samples.loading && !samples.data ? [0, 1, 2].map((i) => <Skeleton key={i} className="h-28" />) : samples.data?.map((s) => (
-                      <button key={s.id} onClick={() => run({ sampleId: s.id }, assetUrl(s.url))} data-testid="sample" className="group overflow-hidden rounded-lg border border-line text-start transition-all hover:border-accent/50 hover:shadow-[0_0_24px_-8px_rgba(52,211,153,.4)]">
+                      <button key={s.id} onClick={() => run({ sampleId: s.id }, assetUrl(s.url))} data-testid="sample" className="group overflow-hidden rounded-xl border border-white/[.08] text-start transition-all hover:-translate-y-0.5 hover:border-accent/50 hover:shadow-[0_0_24px_-8px_rgba(52,211,153,.4)]">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={assetUrl(s.url)} alt={s.label} className="h-20 w-full bg-white object-cover object-top" />
+                        <img src={assetUrl(s.url)} alt={s.label} className="h-24 w-full bg-white object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]" />
                         <div className="truncate px-2.5 py-2 text-xs text-muted group-hover:text-fg">{s.label}</div>
                       </button>
                     ))}
@@ -108,7 +116,7 @@ export default function PricePage() {
                         ].map(([Ic, k, v]) => {
                           const I = Ic as React.ElementType;
                           return (
-                            <motion.div key={k as string} variants={{ hidden: { opacity: 0, x: -8 }, show: { opacity: 1, x: 0 } }} className="flex items-start gap-3 rounded-lg border border-line bg-bg/60 px-3 py-2">
+                            <motion.div key={k as string} variants={{ hidden: { opacity: 0, x: -8 }, show: { opacity: 1, x: 0 } }} className="flex items-start gap-3 rounded-lg border border-white/[.07] bg-black/20 px-3 py-2">
                               <I className="mt-0.5 h-4 w-4 text-accent" /><div><dt className="text-[11px] text-muted">{k as string}</dt><dd className="num text-sm font-medium" data-testid={`ex-${(k as string).toLowerCase()}`}>{v as string}</dd></div>
                             </motion.div>
                           );
@@ -139,7 +147,15 @@ export default function PricePage() {
         <div className="lg:sticky lg:top-20">
           <div className="mb-3 flex items-center gap-2 text-[11px] font-medium uppercase tracking-wider text-muted"><Tag className="h-3.5 w-3.5" />WhatsApp reply</div>
           {res && !running ? <PhoneFrame body={res.message} time="now" /> : (
-            <div className="mx-auto flex h-[420px] w-[300px] items-center justify-center rounded-[38px] border border-dashed border-line-strong text-center text-xs text-muted"><p className="max-w-[180px]">The counter-offer message appears here once the screenshot is read.</p></div>
+            <div className="mx-auto w-[300px] rounded-[38px] border border-white/[.08] bg-black/40 p-[10px]" data-testid="phone-placeholder">
+              <div className="flex h-[400px] flex-col overflow-hidden rounded-[30px] bg-wa-bg/70">
+                <div className="flex items-center gap-2.5 bg-[#202c33]/70 px-3 pb-2.5 pt-3.5"><Skeleton className="h-8 w-8 rounded-full" /><Skeleton className="h-3 w-24" /></div>
+                <div className="wa-pattern flex flex-1 flex-col justify-end gap-2 p-3 opacity-80">
+                  <Skeleton className="h-10 w-3/5 rounded-lg" /><div className="flex justify-end"><Skeleton className="h-16 w-4/5 rounded-lg" /></div>
+                  <p className="mx-auto mb-auto mt-6 max-w-[190px] -order-1 text-center text-xs leading-relaxed text-muted">{running ? "Drafting the counter-offer..." : "The counter-offer message appears here once the screenshot is read."}</p>
+                </div>
+              </div>
+            </div>
           )}
         </div>
       </div>

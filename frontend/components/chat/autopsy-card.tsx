@@ -28,7 +28,7 @@ export function AutopsyCard({ a, source, quoteVerified, gt, compact }: { a: Auto
         )}
       </div>
 
-      <div className="flex items-end justify-between gap-4 rounded-lg border border-line bg-bg/60 p-3.5">
+      <div className="flex items-end justify-between gap-4 rounded-lg border border-white/[.07] bg-black/20 p-3.5">
         <div>
           <div className="text-[11px] uppercase tracking-wider text-muted">Lost revenue</div>
           <div className="num mt-0.5 text-2xl font-semibold tracking-tight text-fg" data-testid="autopsy-lost">{fmtMAD(a.lost_revenue_mad)}</div>

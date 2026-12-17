@@ -2,6 +2,7 @@
 import type {
   AutopsyOut, CoachOut, ConvDetail, ConvList, ConvQuery, ConvSummary, CostSummary, Health, LiveEvent,
   MessageOut, Offer, Overview, PriceBeatResult, PriceSample, SendResult, WinbackDraftOut, WinbackPatch, Language, RootCause,
+  Signals, SignalFlag,
 } from "./types";
 
 type M = [("customer" | "bot"), string, number]; // sender, text, minutes offset
@@ -126,6 +127,46 @@ function toMessages(s: Seed): MessageOut[] {
   return s.msgs.map(([sender, text, off], idx) => ({ idx, sender, text, ts: t0(s.start, off) }));
 }
 
+// ---- rules engine signals (Claude + rules) ----
+const FLAG_LIB: Record<RootCause, Omit<SignalFlag, "evidence" | "turn" | "cause">> = {
+  price_too_high: { id: "budget_gap", label: "Quote above stated budget", severity: "high" },
+  slow_or_no_reply: { id: "reply_gap", label: "Bot reply gap over 10 min", severity: "high" },
+  missing_info: { id: "unanswered_q", label: "Question left unanswered", severity: "med" },
+  no_availability_or_poor_alternatives: { id: "no_alternative", label: "Sold out, no alternative offered", severity: "high" },
+  payment_friction: { id: "payment_objection", label: "Payment method objection", severity: "high" },
+  trust_or_safety_concern: { id: "trust_keyword", label: "Trust or scam keyword", severity: "med" },
+  language_mismatch: { id: "lang_switch", label: "Bot answered in another language", severity: "high" },
+  bot_misunderstanding: { id: "repeat_request", label: "Customer repeated the request", severity: "med" },
+};
+const LANG_SCORES: Record<Language, Pick<Signals["language"], "confidence" | "scores" | "source" | "claude_label">> = {
+  en: { confidence: 0.96, scores: { en: 0.96, fr: 0.03, arabizi: 0.01 }, source: "rules", claude_label: "en" },
+  fr: { confidence: 0.93, scores: { fr: 0.93, en: 0.05, arabizi: 0.02 }, source: "rules", claude_label: "fr" },
+  ar: { confidence: 0.88, scores: { ar: 0.88, darija: 0.12 }, source: "rules", claude_label: "ar" },
+  darija: { confidence: 0.71, scores: { darija: 0.58, ar: 0.34, arabizi: 0.08 }, source: "claude", claude_label: "darija" },
+  arabizi: { confidence: 0.83, scores: { arabizi: 0.64, darija: 0.21, fr: 0.15 }, source: "claude+rules", claude_label: "arabizi" },
+};
+const short = (t: string, n = 90) => (t.length > n ? t.slice(0, n - 1) + "…" : t);
+
+/** Deterministic-looking rules output for fixtures. Every 5th cloned chat has none, to exercise the null path. */
+function mockSignals(s: Seed, messages: MessageOut[]): Signals | null {
+  if (s.id >= 100 && s.id % 5 === 0) return null;
+  const language = { label: s.language as string, ...LANG_SCORES[s.language] };
+  if (s.booked || !s.cause) return { language, flags: [], rule_cause: null, claude_cause: null, agrees: null };
+  const qIdx = [...messages].reverse().find((m) => m.text.includes(s.quote))?.idx ?? s.drop ?? null;
+  const flags: SignalFlag[] = [{ ...FLAG_LIB[s.cause], cause: s.cause, evidence: s.quote, turn: qIdx }];
+  const botBefore = [...messages].reverse().find((m) => m.sender === "bot" && (qIdx == null || m.idx < qIdx));
+  if (botBefore && s.cause !== "slow_or_no_reply") {
+    flags.push({ id: "single_option", label: "Only one option offered", cause: "no_availability_or_poor_alternatives", severity: "low", evidence: short(botBefore.text), turn: botBefore.idx });
+  }
+  const last = messages[messages.length - 1];
+  if (last && last.sender === "customer") flags.push({ id: "customer_last", label: "Customer spoke last, no follow-up", cause: "slow_or_no_reply", severity: "low", evidence: short(last.text), turn: last.idx });
+  // Chat 41: rules and Claude disagree (rules see a price keyword, Claude sees an availability problem)
+  const disagree = s.id === 41;
+  const rule_cause = disagree ? "price_too_high" : s.cause;
+  if (disagree) flags.unshift({ id: "price_keyword", label: "Price keyword near drop", cause: "price_too_high", severity: "med", evidence: short(messages[Math.max(0, (s.drop ?? 1) - 1)].text), turn: Math.max(0, (s.drop ?? 1) - 1) });
+  return { language, flags, rule_cause, claude_cause: s.cause, agrees: rule_cause === s.cause };
+}
+
 function build(): { details: Map<number, ConvDetail>; list: ConvSummary[] } {
   const details = new Map<number, ConvDetail>();
   const cities = ["Dubai", "Marrakech", "Casablanca", "Istanbul"];
@@ -155,6 +196,7 @@ function build(): { details: Map<number, ConvDetail>; list: ConvSummary[] } {
       conv, messages,
       triage: { abandoned, language: s.language, intent: abandoned ? "hotel stay, budget-sensitive" : "family room near beach", budget_mad: s.id === 12 ? 900 : null },
       autopsy, autopsy_source: abandoned ? "model" : null, quote_verified: abandoned ? true : null,
+      signals: mockSignals(s, messages),
       gt: {
         abandoned, drop_turn: abandoned ? (mismatch ? (s.drop ?? 1) + 1 : s.drop) : null,
         reason: abandoned ? (mismatch ? "price_too_high" : s.cause) : null, lost_mad: s.lost,
@@ -195,6 +237,14 @@ export const mockConversation = (id: number): ConvDetail => {
     return {
       conv: { id, city: "Casablanca", language: "arabizi", started_at: now, n_messages: messages.length, booked: false, root_cause: LIVE_AUTOPSY.root_cause, recoverability: LIVE_AUTOPSY.recoverability, lost_mad: LIVE_AUTOPSY.lost_revenue_mad, is_live: true },
       messages, triage: { abandoned: true, language: "arabizi", intent: "hotel, 2 nights", budget_mad: 1000 }, autopsy: LIVE_AUTOPSY, autopsy_source: "model", quote_verified: true,
+      signals: {
+        language: { label: "arabizi", ...LANG_SCORES.arabizi },
+        flags: [
+          { id: "budget_gap", label: "Quote above stated budget", cause: "price_too_high", severity: "high", evidence: "ghali shwiya, 3ndi 1000 dh bzaf", turn: 2 },
+          { id: "single_option", label: "Only one option offered", cause: "no_availability_or_poor_alternatives", severity: "low", evidence: "Hadchi howa l-khayar l-mtawfer.", turn: 3 },
+        ],
+        rule_cause: "price_too_high", claude_cause: "price_too_high", agrees: true,
+      },
       gt: { abandoned: true, drop_turn: 4, reason: "price_too_high", lost_mad: 2900 },
     };
   }
@@ -238,6 +288,7 @@ export function mockOverview(): Overview {
       note: "Measured on synthetic conversations with known ground truth (n=196). Production chats are noisier.",
       hard_set: { n: 40, n_abandoned: 34, triage_abandoned_acc: 1, triage_language_acc: 0.725, root_cause_acc: 0.941, root_cause_macro_f1: 0.93,
         drop_turn_exact: 0.88, drop_turn_within1: 0.97, revenue_mae_mad: 0, primary_or_secondary_acc: 1, misses: [],
+        language_by_method: { claude: 0.725, rules: 0.65, hybrid: 0.85 },
         note: "MOCK FIXTURE: 40 messy chats written by a second model from hidden labels." },
     },
     cost: mockCosts(), source: "model",

@@ -26,9 +26,21 @@ export interface ConvSummary {
 }
 export interface MessageOut { idx: number; sender: "customer" | "bot"; text: string; ts: string }
 export interface GroundTruth { abandoned: boolean; drop_turn: number | null; reason: string | null; lost_mad: number }
+export type SignalSeverity = "low" | "med" | "high";
+export interface SignalFlag { id: string; label: string; cause: string; severity: SignalSeverity; evidence: string; turn: number | null }
+export interface LanguageSignal {
+  label: string; confidence: number; scores: Record<string, number>;
+  source: "rules" | "claude" | "claude+rules"; claude_label: string | null;
+}
+/** Deterministic rules engine output, reconciled with Claude's autopsy. Optional: older backends omit it. */
+export interface Signals {
+  language: LanguageSignal; flags: SignalFlag[];
+  rule_cause: string | null; claude_cause: string | null; agrees: boolean | null;
+}
 export interface ConvDetail {
   conv: ConvSummary; messages: MessageOut[]; triage: TriageOut | null; autopsy: AutopsyOut | null;
   autopsy_source: string | null; quote_verified: boolean | null; gt: GroundTruth;
+  signals?: Signals | null;
 }
 export interface ConvList { items: ConvSummary[]; total: number }
 export interface ToolStep { tool: string; input: Record<string, unknown>; output: Record<string, unknown> }
@@ -70,13 +82,15 @@ export interface HardSet {
   n: number; n_abandoned: number; triage_abandoned_acc: number; triage_language_acc: number; root_cause_acc: number;
   root_cause_macro_f1: number; drop_turn_exact: number; drop_turn_within1: number; revenue_mae_mad: number;
   primary_or_secondary_acc: number; misses: Record<string, unknown>[]; note: string; writer_model?: string;
+  /** Language accuracy on the hard set by method (0-1). Optional. */
+  language_by_method?: { claude?: number | null; rules?: number | null; hybrid?: number | null } | null;
 }
 export interface CostSummary { calls: number; total_usd: number; p50_ms: number; by_task: Record<string, Record<string, number>> }
 export interface Overview {
   kpis: Kpis; sankey_nodes: SankeyNode[]; sankey_links: SankeyLink[]; heatmap: HeatCell[];
   by_cause: Record<string, unknown>[]; eval: EvalReport | null; cost: CostSummary; source: string;
 }
-export interface Health { ok: boolean; demo_mode: boolean; has_key: boolean; cache_source: string }
+export interface Health { ok: boolean; demo_mode: boolean; has_key: boolean; cache_source: string; live_enabled?: boolean }
 export interface LiveStart { conv_id: number }
 export interface PriceSample { id: string; label: string; url: string }
 

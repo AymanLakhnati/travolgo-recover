@@ -1,26 +1,80 @@
 "use client";
+import Link from "next/link";
 import { motion } from "framer-motion";
-import { Activity, AlertOctagon, MessagesSquare, Target } from "lucide-react";
+import { Activity, AlertOctagon, ArrowRight, Cpu, FlaskConical, GitBranch, Languages, MessagesSquare, Play, Target, Workflow } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAsync, useCountUp } from "@/lib/hooks";
-import type { EvalReport, Overview, CostSummary } from "@/lib/types";
+import type { EvalReport, Overview, CostSummary, HardSet } from "@/lib/types";
 import { ROOT_CAUSES } from "@/lib/types";
-import { Card, CardHeader, ErrorState, PageHeader, Skeleton, Tip, Badge, fadeUp, stagger } from "@/components/ui";
+import { Button, Card, CardHeader, ErrorState, Skeleton, Tip, Badge, SectionLabel, fadeUp, stagger } from "@/components/ui";
 import { SankeyChart } from "@/components/charts/sankey-chart";
 import { Heatmap } from "@/components/charts/heatmap";
-import { causeLabel, fmtMAD, fmtNum, fmtPct, seq } from "@/lib/utils";
+import { Pipeline } from "@/components/overview/pipeline";
+import { useLive } from "@/components/layout/shell";
+import { causeLabel, cn, fmtMAD, fmtNum, fmtPct, seq } from "@/lib/utils";
 
 function Kpi({ icon: Icon, label, value, format, sub, tid, accent }: { icon: React.ElementType; label: string; value: number; format: (n: number) => string; sub?: string; tid: string; accent?: boolean }) {
   const v = useCountUp(value);
   return (
     <motion.div variants={fadeUp}>
-      <Card className="relative overflow-hidden p-5" data-testid={tid}>
-        <div className="flex items-center justify-between text-muted">
-          <span className="text-[12px] font-medium uppercase tracking-wider">{label}</span>
-          <Icon className={`h-4 w-4 ${accent ? "text-accent" : ""}`} />
+      <Card interactive className={cn("h-full overflow-hidden p-4 sm:p-5", accent && "border-emerald-400/20")} data-testid={tid}>
+        {accent && <div className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-emerald-400/10 blur-2xl" />}
+        <div className="relative flex items-center justify-between gap-2 text-muted">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.08em]">{label}</span>
+          <span className={cn("flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[.07] bg-white/[.03]", accent && "border-emerald-400/25 bg-emerald-400/10 text-accent")}><Icon className="h-3.5 w-3.5" /></span>
         </div>
-        <div className={`num mt-3 text-[28px] font-semibold leading-none tracking-tight ${accent ? "text-accent" : ""}`} data-testid={`${tid}-value`}>{format(v)}</div>
-        {sub && <div className="mt-2 text-xs text-muted">{sub}</div>}
+        <div className={cn("num relative mt-3 text-[22px] font-semibold leading-none tracking-[-0.02em] sm:text-[28px]", accent && "text-accent")} data-testid={`${tid}-value`}>{format(v)}</div>
+        {sub && <div className="relative mt-2 text-xs text-muted">{sub}</div>}
+      </Card>
+    </motion.div>
+  );
+}
+
+function Hero({ data }: { data: Overview }) {
+  const k = data.kpis;
+  const recov = useCountUp(k.recoverable_mad, 1400);
+  const { openLive } = useLive();
+  const ratio = k.lost_mad ? k.recoverable_mad / k.lost_mad : 0;
+  return (
+    <motion.div variants={fadeUp}>
+      <Card className="overflow-hidden border-white/[.09]" data-testid="hero">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(600px_260px_at_85%_0%,rgba(52,211,153,.14),transparent_70%),radial-gradient(500px_220px_at_0%_100%,rgba(56,189,248,.07),transparent_70%)]" />
+        <div className="grid-bg pointer-events-none absolute inset-0 opacity-60 [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+        <div className="relative grid grid-cols-1 gap-8 p-5 sm:p-8 lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-10">
+          <div>
+            <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-white/10 bg-white/[.04] py-1 pe-3 ps-1 text-[11.5px] text-muted">
+              <span className="whitespace-nowrap rounded-full bg-emerald-400/15 px-2 py-0.5 font-semibold text-emerald-300">Claude + rules</span>
+              <span className="truncate">Conversation intelligence for WhatsApp booking</span>
+            </div>
+            <h1 className="text-gradient text-[28px] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[40px]" data-testid="page-title">
+              Turn abandoned WhatsApp chats into <span className="text-gradient-accent">recovered bookings</span>
+            </h1>
+            <p className="mt-4 max-w-xl text-[14px] leading-relaxed text-muted sm:text-[15px]">
+              Every lost chat gets an autopsy: why the customer left, the exact turn, verbatim evidence and what it cost.
+              Then an agent drafts a win-back offer a human approves. Figures below are from <span className="text-fg">synthetic data</span>.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-2.5">
+              <Link href="/winback"><Button variant="primary" size="lg" data-testid="hero-winback">Open win-back inbox<ArrowRight className="h-4 w-4" /></Button></Link>
+              <Button size="lg" onClick={openLive} data-testid="hero-live"><Play className="h-4 w-4 text-accent" />Watch a live autopsy</Button>
+            </div>
+          </div>
+          <div className="relative rounded-2xl border border-emerald-400/20 bg-black/30 p-5 shadow-[0_0_60px_-20px_rgba(52,211,153,.45)] sm:p-6">
+            <SectionLabel className="flex items-center gap-1.5 text-emerald-300/90"><Target className="h-3.5 w-3.5" />Recoverable revenue</SectionLabel>
+            <div className="num text-gradient-accent mt-2 text-[34px] font-semibold leading-none tracking-[-0.03em] sm:text-[46px]" data-testid="hero-recoverable">
+              {fmtNum(recov)}<span className="ms-2 text-[18px] font-medium text-emerald-300/70 sm:text-[22px]">MAD</span>
+            </div>
+            <p className="mt-2 text-[13px] text-muted">of <span className="num text-fg">{fmtMAD(k.lost_mad)}</span> lost across <span className="num text-fg">{fmtNum(k.abandoned)}</span> abandoned chats</p>
+            <div className="mt-4 h-2 overflow-hidden rounded-full bg-white/[.06]">
+              <motion.div className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-300" initial={{ width: 0 }} animate={{ width: `${ratio * 100}%` }} transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }} />
+            </div>
+            <div className="mt-1.5 flex justify-between text-[11px] text-faint"><span>weighted by recoverability score</span><span className="num">{fmtPct(ratio)}</span></div>
+            <div className="mt-5 grid grid-cols-3 gap-2 border-t border-white/[.07] pt-4 text-center">
+              {[[fmtNum(k.total), "chats"], ["8", "root causes"], ["5", "languages"]].map(([v, l]) => (
+                <div key={l}><div className="num text-[17px] font-semibold">{v}</div><div className="text-[11px] text-muted">{l}</div></div>
+              ))}
+            </div>
+          </div>
+        </div>
       </Card>
     </motion.div>
   );
@@ -34,17 +88,17 @@ function CauseBars({ rows }: { rows: Record<string, unknown>[] }) {
   })).sort((a, b) => b.lost - a.lost);
   const max = Math.max(1, ...items.map((i) => i.lost));
   return (
-    <div className="space-y-3 px-5 pb-5 pt-4" data-testid="cause-bars">
+    <div className="space-y-3.5 px-5 pb-5 pt-4" data-testid="cause-bars">
       {items.map((it, i) => (
-        <div key={it.cause}>
-          <div className="mb-1 flex items-baseline justify-between text-[13px]">
-            <span>{causeLabel(it.cause)}</span>
-            <span className="num text-muted"><span className="text-fg">{fmtMAD(it.lost)}</span> · {it.count}</span>
+        <Link key={it.cause} href={`/conversations?reason=${it.cause}`} className="group block">
+          <div className="mb-1.5 flex items-baseline justify-between gap-3 text-[13px]">
+            <span className="truncate transition-colors group-hover:text-accent">{causeLabel(it.cause)}</span>
+            <span className="num shrink-0 text-muted"><span className="text-fg">{fmtMAD(it.lost)}</span> · {it.count}</span>
           </div>
-          <div className="h-1.5 overflow-hidden rounded-full bg-raised">
-            <motion.div className="h-full rounded-full bg-accent" initial={{ width: 0 }} animate={{ width: `${(it.lost / max) * 100}%` }} transition={{ duration: 0.9, delay: 0.1 + i * 0.05, ease: "easeOut" }} style={{ opacity: 0.35 + 0.65 * (it.lost / max) }} />
+          <div className="h-1.5 overflow-hidden rounded-full bg-white/[.05]">
+            <motion.div className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-emerald-300" initial={{ width: 0 }} animate={{ width: `${(it.lost / max) * 100}%` }} transition={{ duration: 0.6, delay: 0.1 + i * 0.04, ease: "easeOut" }} style={{ opacity: 0.35 + 0.65 * (it.lost / max) }} />
           </div>
-        </div>
+        </Link>
       ))}
     </div>
   );
@@ -52,17 +106,53 @@ function CauseBars({ rows }: { rows: Record<string, unknown>[] }) {
 
 const ABBR: Record<string, string> = { price_too_high: "Pri", slow_or_no_reply: "Slow", missing_info: "Info", no_availability_or_poor_alternatives: "Avail", payment_friction: "Pay", trust_or_safety_concern: "Trust", language_mismatch: "Lang", bot_misunderstanding: "Bot" };
 
+/** Claude-only vs rules vs hybrid language accuracy on the hard set. Renders nothing if the backend doesn't send it. */
+function LanguageByMethod({ hs }: { hs: HardSet }) {
+  const m = hs.language_by_method;
+  if (!m) return null;
+  const rows = ([
+    ["claude", "Claude only", "bg-zinc-400"],
+    ["rules", "Rules only", "bg-sky-400"],
+    ["hybrid", "Claude + rules", "bg-gradient-to-r from-emerald-500 to-teal-300"],
+  ] as const).filter(([k]) => typeof m[k] === "number");
+  if (!rows.length) return null;
+  const best = Math.max(...rows.map(([k]) => m[k] as number));
+  return (
+    <div className="mx-5 mt-4 rounded-xl border border-white/[.07] bg-black/20 p-3.5" data-testid="lang-by-method">
+      <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
+        <SectionLabel className="flex items-center gap-1.5"><Languages className="h-3.5 w-3.5" />Language accuracy on the hard set</SectionLabel>
+        <span className="text-[11px] text-faint">n={hs.n}, code-switching FR / Darija / Arabizi</span>
+      </div>
+      <div className="space-y-2">
+        {rows.map(([k, label, bar], i) => {
+          const v = m[k] as number;
+          const top = v === best && k === "hybrid";
+          return (
+            <div key={k} className="grid grid-cols-[104px_1fr_48px] items-center gap-3 text-xs">
+              <span className={cn("text-muted", top && "font-medium text-fg")}>{label}</span>
+              <div className="h-2 overflow-hidden rounded-full bg-white/[.05]">
+                <motion.div className={cn("h-full rounded-full", bar)} initial={{ width: 0 }} animate={{ width: `${v * 100}%` }} transition={{ duration: 0.6, delay: i * 0.08 }} />
+              </div>
+              <span className={cn("num text-right", top ? "font-semibold text-emerald-300" : "text-fg/80")} data-testid={`lang-method-${k}`}>{fmtPct(v, 1)}</span>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 function EvalCard({ ev }: { ev: EvalReport }) {
   const causes = ROOT_CAUSES.filter((c) => ev.confusion[c] || Object.values(ev.confusion).some((r) => r[c] !== undefined));
   const rowMax = (c: string) => Math.max(1, ...causes.map((p) => ev.confusion[c]?.[p] ?? 0));
   const hs = ev.hard_set;
   const metric = (label: string, v: number, tid: string, hv?: number) => (
-    <div className="rounded-lg border border-line bg-bg/50 p-3">
-      <div className="text-[11px] uppercase tracking-wider text-muted">{label}</div>
-      <div className="num mt-1 text-xl font-semibold" data-testid={tid}>{fmtPct(v, 1)}</div>
+    <div className="rounded-xl border border-white/[.07] bg-black/20 p-3">
+      <div className="text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted">{label}</div>
+      <div className="num mt-1 text-xl font-semibold tracking-tight" data-testid={tid}>{fmtPct(v, 1)}</div>
       <div className="mt-0.5 text-[11px] text-muted">synthetic n={ev.n}</div>
       {hv !== undefined && (
-        <div className="mt-1.5 border-t border-line pt-1.5">
+        <div className="mt-1.5 border-t border-white/[.07] pt-1.5">
           <span className="num text-sm font-semibold text-amber-200" data-testid={`${tid}-hard`}>{fmtPct(hv, 1)}</span>
           <span className="ms-1.5 text-[11px] text-muted">hard n={hs?.n}</span>
         </div>
@@ -70,8 +160,8 @@ function EvalCard({ ev }: { ev: EvalReport }) {
     </div>
   );
   return (
-    <Card data-testid="eval-card" className="col-span-1">
-      <CardHeader title="Autopsy accuracy vs ground truth" sub={`n=${ev.n} on synthetic data`}
+    <Card data-testid="eval-card" className="col-span-1 h-full">
+      <CardHeader icon={<FlaskConical />} title="Autopsy accuracy vs ground truth" sub={`n=${ev.n} on synthetic data`}
         right={<Badge tone={ev.source === "stub" ? "warn" : "info"}>source: {ev.source}</Badge>} />
       <div className="grid grid-cols-2 gap-2.5 px-5 pt-4 sm:grid-cols-4">
         {metric("Root cause acc.", ev.root_cause_acc, "eval-acc", hs?.root_cause_acc)}
@@ -79,14 +169,15 @@ function EvalCard({ ev }: { ev: EvalReport }) {
         {metric("Drop turn exact", ev.drop_turn_exact, "eval-exact", hs?.drop_turn_exact)}
         {metric("Drop turn ±1", ev.drop_turn_within1, "eval-within1", hs?.drop_turn_within1)}
       </div>
-      <div className="grid gap-5 px-5 pb-4 pt-4 md:grid-cols-[1fr_auto]">
+      {hs && <LanguageByMethod hs={hs} />}
+      <div className="grid gap-5 px-5 pb-5 pt-4 md:grid-cols-[1fr_auto]">
         <div className="text-xs leading-relaxed text-muted">
           <p>Triage: abandoned detection <span className="num text-fg">{fmtPct(ev.triage_abandoned_acc, 1)}</span>, language <span className="num text-fg">{fmtPct(ev.triage_language_acc, 1)}</span>. Revenue MAE <span className="num text-fg">{fmtMAD(ev.revenue_mae_mad)}</span>.
             {hs && <> On the hard set: abandoned detection <span className="num text-amber-200">{fmtPct(hs.triage_abandoned_acc, 1)}</span>, language <span className="num text-amber-200" data-testid="eval-hard-lang">{fmtPct(hs.triage_language_acc, 1)}</span> (Arabizi vs Darija and code-switching are genuinely ambiguous), root cause counted right if primary or competing reason <span className="num text-amber-200">{fmtPct(hs.primary_or_secondary_acc, 1)}</span>.</>}</p>
-          <p className="mt-2 rounded-md border border-amber-300/20 bg-amber-300/[.05] p-2.5 text-amber-100/80" data-testid="eval-caveat">{ev.note || `Evaluated on n=${ev.n} synthetic chats. Real-world accuracy will differ.`}</p>
-          {hs && <p className="mt-2 rounded-md border border-amber-300/20 bg-amber-300/[.05] p-2.5 text-amber-100/80" data-testid="eval-hard-caveat">Hard set: {hs.note}</p>}
+          <p className="mt-2 rounded-lg border border-amber-300/20 bg-amber-300/[.05] p-2.5 text-amber-100/80" data-testid="eval-caveat">{ev.note || `Evaluated on n=${ev.n} synthetic chats. Real-world accuracy will differ.`}</p>
+          {hs && <p className="mt-2 rounded-lg border border-amber-300/20 bg-amber-300/[.05] p-2.5 text-amber-100/80" data-testid="eval-hard-caveat">Hard set: {hs.note}</p>}
         </div>
-        <div data-testid="confusion">
+        <div data-testid="confusion" className="overflow-x-auto">
           <div className="mb-1 text-[10px] uppercase tracking-wider text-muted">Confusion (true rows, predicted cols)</div>
           <div className="grid gap-px" style={{ gridTemplateColumns: `34px repeat(${causes.length}, 20px)` }}>
             <div />
@@ -98,7 +189,7 @@ function EvalCard({ ev }: { ev: EvalReport }) {
                   const v = ev.confusion[t]?.[p] ?? 0;
                   return (
                     <Tip key={p} className="block" text={`${causeLabel(t)} → ${causeLabel(p)}: ${v}`}>
-                      <div className="h-5 w-5 rounded-[3px]" style={{ background: v ? (t === p ? seq(v / rowMax(t)) : `rgba(248,113,113,${0.25 + 0.55 * (v / rowMax(t))})`) : "#141418" }} />
+                      <div className="h-5 w-5 rounded-[3px]" style={{ background: v ? (t === p ? seq(v / rowMax(t)) : `rgba(248,113,113,${0.25 + 0.55 * (v / rowMax(t))})`) : "rgba(255,255,255,.03)" }} />
                     </Tip>
                   );
                 })}
@@ -115,20 +206,20 @@ function CostCard({ cost }: { cost: CostSummary }) {
   const tasks = Object.entries(cost.by_task);
   const maxUsd = Math.max(0.0001, ...tasks.map(([, t]) => Number(t.usd ?? t.cost_usd ?? 0)));
   return (
-    <Card data-testid="cost-card">
-      <CardHeader title="Model cost and latency" sub="Every call is logged by the LLM service" />
+    <Card data-testid="cost-card" className="h-full">
+      <CardHeader icon={<Cpu />} title="Model cost and latency" sub="Every call is logged by the LLM service" />
       <div className="grid grid-cols-3 gap-3 px-5 pt-4">
         {[["Total spend", `US$${cost.total_usd.toFixed(2)}`], ["Calls", fmtNum(cost.calls)], ["p50 latency", `${(cost.p50_ms / 1000).toFixed(1)}s`]].map(([l, v]) => (
-          <div key={l}><div className="text-[11px] uppercase tracking-wider text-muted">{l}</div><div className="num mt-1 text-lg font-semibold">{v}</div></div>
+          <div key={l} className="rounded-xl border border-white/[.07] bg-black/20 p-3"><div className="text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted">{l}</div><div className="num mt-1 text-lg font-semibold tracking-tight">{v}</div></div>
         ))}
       </div>
       <div className="space-y-2.5 px-5 pb-5 pt-4">
         {tasks.map(([name, t]) => {
           const usd = Number(t.usd ?? t.cost_usd ?? 0);
           return (
-            <div key={name} className="grid grid-cols-[72px_1fr_64px_52px] items-center gap-3 text-xs">
-              <span className="text-muted capitalize">{name}</span>
-              <div className="h-1.5 overflow-hidden rounded-full bg-raised"><div className="h-full rounded-full bg-zinc-400" style={{ width: `${(usd / maxUsd) * 100}%` }} /></div>
+            <div key={name} className="grid grid-cols-[84px_1fr_64px_44px] items-center gap-3 text-xs">
+              <span className="truncate capitalize text-muted">{name.replace(/_/g, " ")}</span>
+              <div className="h-1.5 overflow-hidden rounded-full bg-white/[.05]"><div className="h-full rounded-full bg-gradient-to-r from-zinc-500 to-zinc-300" style={{ width: `${(usd / maxUsd) * 100}%` }} /></div>
               <span className="num text-right">US${usd.toFixed(2)}</span>
               <span className="num text-right text-muted">{t.p50_ms != null ? `${(Number(t.p50_ms) / 1000).toFixed(1)}s` : `${t.calls ?? ""}`}</span>
             </div>
@@ -141,47 +232,59 @@ function CostCard({ cost }: { cost: CostSummary }) {
 
 function Loading() {
   return (
-    <div className="space-y-4">
-      <div className="grid grid-cols-4 gap-4">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="h-[112px]" />)}</div>
-      <Skeleton className="h-[420px]" /><div className="grid grid-cols-2 gap-4"><Skeleton className="h-72" /><Skeleton className="h-72" /></div>
+    <div className="space-y-4" data-testid="overview-loading">
+      <Skeleton className="h-[300px] rounded-2xl" />
+      <div className="grid grid-cols-2 gap-4 xl:grid-cols-4">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="h-[112px] rounded-2xl" />)}</div>
+      <Skeleton className="h-[160px] rounded-2xl" />
+      <Skeleton className="h-[420px] rounded-2xl" />
+      <div className="grid gap-4 lg:grid-cols-2"><Skeleton className="h-72 rounded-2xl" /><Skeleton className="h-72 rounded-2xl" /></div>
     </div>
   );
 }
 
 export default function OverviewPage() {
   const { data, error, loading, reload } = useAsync<Overview>(() => api.overview());
-  if (loading && !data) return <><PageHeader title="Overview" /><Loading /></>;
+  if (loading && !data) return <Loading />;
   if (error || !data) return <ErrorState error={error} onRetry={reload} />;
   const k = data.kpis;
   return (
-    <motion.div variants={stagger} initial="hidden" animate="show" data-testid="overview">
-      <PageHeader title="Revenue left on the table" sub={<>Abandoned WhatsApp booking chats, autopsied and priced. Figures are from <span className="text-fg">synthetic data</span>.</>} />
-      <div className="grid grid-cols-2 gap-4 xl:grid-cols-4">
+    <motion.div variants={stagger} initial="hidden" animate="show" data-testid="overview" className="space-y-4">
+      <Hero data={data} />
+      <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
         <Kpi tid="kpi-total" icon={MessagesSquare} label="Conversations" value={k.total} format={fmtNum} sub={`${fmtNum(k.abandoned)} abandoned`} />
-        <Kpi tid="kpi-rate" icon={Activity} label="Abandonment rate" value={k.abandon_rate * 100} format={(n) => `${n.toFixed(1)}%`} sub="of all booking chats" />
-        <Kpi tid="kpi-lost" icon={AlertOctagon} label="Lost revenue" value={k.lost_mad} format={(n) => fmtMAD(n)} sub="across all abandoned chats" />
-        <Kpi tid="kpi-recov" icon={Target} label="Recoverable" value={k.recoverable_mad} format={(n) => fmtMAD(n)} sub="weighted by recoverability score" accent />
+        <Kpi tid="kpi-rate" icon={Activity} label="Abandon rate" value={k.abandon_rate * 100} format={(n) => `${n.toFixed(1)}%`} sub="of all booking chats" />
+        <Kpi tid="kpi-lost" icon={AlertOctagon} label="Lost revenue" value={k.lost_mad} format={(n) => fmtMAD(n)} sub="across abandoned chats" />
+        <Kpi tid="kpi-recov" icon={Target} label="Recoverable" value={k.recoverable_mad} format={(n) => fmtMAD(n)} sub="weighted by recoverability" accent />
       </div>
 
-      <motion.div variants={fadeUp} className="mt-4">
+      <motion.div variants={fadeUp}>
         <Card>
-          <CardHeader title="Where the money leaks" sub="Lost MAD from abandoned chats, by root cause and recoverability band. Hover a flow to trace it." />
-          <div className="px-3 pb-3 pt-2"><SankeyChart nodes={data.sankey_nodes} links={data.sankey_links} /></div>
+          <CardHeader icon={<Workflow />} title="How it works" sub="Cheap deterministic rules first, Claude where judgement is needed, a human before anything is sent."
+            right={<Badge tone="neutral" className="hidden sm:inline-flex"><GitBranch className="h-3 w-3" />pipeline</Badge>} />
+          <div className="p-4 pt-4 sm:p-5 sm:pt-4"><Pipeline /></div>
         </Card>
       </motion.div>
 
-      <motion.div variants={fadeUp} className="mt-4 grid gap-4 lg:grid-cols-5">
+      <motion.div variants={fadeUp}>
+        <Card>
+          <CardHeader title="Where the money leaks" sub="Lost MAD from abandoned chats, by root cause and recoverability band. Hover a flow to trace it."
+            right={<span className="shrink-0 text-[11px] text-faint md:hidden">scroll →</span>} />
+          <div className="overflow-x-auto px-3 pb-3 pt-2"><SankeyChart nodes={data.sankey_nodes} links={data.sankey_links} /></div>
+        </Card>
+      </motion.div>
+
+      <motion.div variants={fadeUp} className="grid grid-cols-1 gap-4 lg:grid-cols-5">
         <Card className="lg:col-span-3">
-          <CardHeader title="City x language heatmap" sub="Lost revenue (thousand MAD). Darker means more." />
-          <div className="px-5 pb-5 pt-4"><Heatmap cells={data.heatmap} /></div>
+          <CardHeader title="City x language heatmap" sub="Lost revenue (thousand MAD). Brighter means more." />
+          <div className="overflow-x-auto px-5 pb-5 pt-4"><Heatmap cells={data.heatmap} /></div>
         </Card>
         <Card className="lg:col-span-2">
-          <CardHeader title="Root causes" sub="Lost MAD · abandoned chats" />
+          <CardHeader title="Root causes" sub="Lost MAD · abandoned chats. Click to filter." />
           <CauseBars rows={data.by_cause} />
         </Card>
       </motion.div>
 
-      <motion.div variants={fadeUp} className="mt-4 grid gap-4 lg:grid-cols-5">
+      <motion.div variants={fadeUp} className="grid grid-cols-1 gap-4 lg:grid-cols-5">
         <div className="lg:col-span-3">{data.eval ? <EvalCard ev={data.eval} /> : <Card className="p-6 text-sm text-muted">Eval report not available yet.</Card>}</div>
         <div className="lg:col-span-2"><CostCard cost={data.cost} /></div>
       </motion.div>

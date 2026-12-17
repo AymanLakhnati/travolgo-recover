@@ -13,6 +13,7 @@ from ..llm.service import llm, CacheMiss
 from ..models import Autopsy, Conversation, Message, Triage
 from . import autopsy as autopsy_svc
 from . import triage as triage_svc
+from ..rules import analyze, flags_summary
 
 SCENARIOS_PATH = ROOT / "data" / "live_scenarios.json"
 _rr = {"i": None}   # round-robin pointer
@@ -61,29 +62,38 @@ def _ev(event: str, data) -> dict:
     return {"event": event, "data": json.dumps(data, ensure_ascii=False, default=str)}
 
 
-async def _analyse(sc_id: Optional[str], conv: Conversation, msgs: list[Message]) -> tuple[Optional[dict], Optional[dict], str]:
-    """Returns (triage_data, autopsy_final, note). Never raises."""
+async def _analyse(sc_id: Optional[str], conv: Conversation, msgs: list[Message],
+                   rules: Optional[dict] = None) -> tuple[Optional[dict], Optional[dict], str, dict]:
+    """Returns (triage_data, autopsy_final, note, meta). Never raises.
+    Hybrid: rules first (language decided by rules when confident, rule flags handed to Claude as evidence)."""
     key = sc_id if sc_id else str(conv.id)   # sc_id is already "live_NN"
     demo = settings.demo_mode
     fresh = not demo
     tri = fin = None
     note = ""
+    meta: dict = {}
+    rules = rules or analyze(msgs)
     try:
-        tri, _ = await triage_svc.run_triage(key, msgs, use_cache=not fresh)
+        tri, meta = await triage_svc.run_triage_hybrid(key, msgs, use_cache=not fresh, rules=rules)
     except Exception as e:  # noqa: BLE001
         note = f"triage unavailable ({type(e).__name__})"
         if fresh and llm.has_cached("triage", key):
             tri = llm.load_cached("triage", key).data
     if tri is not None and not tri.get("abandoned", True):
-        return tri, None, "triage says booked"
+        return tri, None, "triage says booked", meta
+    # live (fresh) autopsies get the rule evidence; DEMO_MODE replays it if recorded, else the original autopsy
+    hybrid = fresh or llm.has_cached(autopsy_svc.HYBRID_TASK, key)
     try:
-        raw, _ = await autopsy_svc.run_autopsy(key, msgs, use_cache=not fresh)
+        raw, _ = await autopsy_svc.run_autopsy(key, msgs, use_cache=not fresh, rule_evidence=hybrid, rules=rules)
         fin = autopsy_svc.finalize(raw, msgs, autopsy_svc.expected_lost(conv))
+        meta["autopsy_source"] = "claude+rules" if hybrid else "claude"
     except Exception as e:  # noqa: BLE001
         note = f"autopsy unavailable ({type(e).__name__})"
-        if fresh and llm.has_cached("autopsy", key):
-            fin = autopsy_svc.finalize(llm.load_cached("autopsy", key).data, msgs, autopsy_svc.expected_lost(conv))
-    return tri, fin, note
+        for task in ((autopsy_svc.HYBRID_TASK, "autopsy") if hybrid else ("autopsy",)):
+            if llm.has_cached(task, key):
+                fin = autopsy_svc.finalize(llm.load_cached(task, key).data, msgs, autopsy_svc.expected_lost(conv))
+                break
+    return tri, fin, note, meta
 
 
 async def stream(conv_id: int) -> AsyncIterator[dict]:
@@ -109,23 +119,34 @@ async def stream(conv_id: int) -> AsyncIterator[dict]:
         step_i += 1
         return e
 
+    rules = analyze(msgs)
+    lg = rules["language"]
+    fl = rules["flags"]
+    yield step("Rules: " + (flags_summary(fl) if fl else "no friction signals")
+               + f"; language {lg['label']} ({lg['confidence']:.2f} confidence)"
+               + (f"; rule cause {rules['rule_cause']}" if rules.get("rule_cause") else ""))
+    await asyncio.sleep(0.4)
     yield step("Reading the transcript and running triage" + (" (Haiku)" if not settings.demo_mode else " (replayed)"))
     await asyncio.sleep(0.4)
-    task = asyncio.create_task(_analyse(sc_id, conv, msgs))
+    task = asyncio.create_task(_analyse(sc_id, conv, msgs, rules))
     while not task.done():          # keep the connection lively during the real model call
         await asyncio.wait({task}, timeout=2.0)
         if not task.done():
             yield {"comment": "working"}
-    tri, fin, note = task.result()
+    tri, fin, note, meta = task.result()
     if tri:
-        yield step(f"Triage: {'abandoned' if tri['abandoned'] else 'booked'}, language {tri['language']}, intent: {tri['intent']}"
+        src = meta.get("source")
+        yield step(f"Triage: {'abandoned' if tri['abandoned'] else 'booked'}, language {tri['language']}"
+                   + (f" [{src}]" if src else "") + f", intent: {tri['intent']}"
                    + (f", budget {tri['budget_mad']} MAD/night" if tri.get("budget_mad") else ""))
     await asyncio.sleep(0.5)
     if fin is None:
         yield step("Autopsy not available for this chat" + (f" ({note})" if note else ""))
         yield _ev("done", {})
         return
-    yield step("Deep autopsy (Opus)" + (" replayed from cache" if settings.demo_mode else " complete"))
+    yield step("Deep autopsy (Opus" + (" + rule evidence" if meta.get("autopsy_source") == "claude+rules" else "") + ")"
+               + (" replayed from cache" if settings.demo_mode else " complete")
+               + (f"; rules {'agree' if rules['rule_cause'] == fin['root_cause'] else 'disagree'} ({rules['rule_cause']})" if rules.get("rule_cause") else ""))
     for t in fin["reasoning_steps"]:
         await asyncio.sleep(rnd.uniform(0.5, 0.9))
         yield step(t)

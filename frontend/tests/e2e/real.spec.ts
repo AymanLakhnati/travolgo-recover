@@ -5,7 +5,7 @@ test.skip(!process.env.E2E_REAL, "needs the real backend on :8000");
 
 test("overview: real KPIs, sankey, heatmap, eval", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Revenue left on the table" })).toBeVisible();
+  await expect(page.getByTestId("page-title")).toContainText("recovered bookings"); await expect(page.getByTestId("hero")).toBeVisible();
   await expect(page.getByTestId("kpi-total-value")).toContainText("300");
   await expect(page.getByTestId("kpi-lost-value")).toContainText("1,057,485");
   await expect(page.getByTestId("sankey")).toBeVisible();

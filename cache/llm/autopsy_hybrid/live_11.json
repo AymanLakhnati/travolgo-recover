@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Does the htoel have a pool for kids\",\"lost_revenue_mad\":920,\"recoverability\":80,\"summary\":\"The customer left because the bot could not say whether Palmeraie Lodge has a kids' pool, a concrete question it never answered.\",\"reasoning_steps\":[\"Customer wanted 1 room for 3 adults in Marrakech, 12-14 Jan, max 540 MAD/night.\",\"Bot offered Palmeraie Lodge at 460 MAD/night, within budget, so price was not an issue.\",\"Customer asked whether the hotel has a pool for kids; bot admitted it lacked that detail.\",\"Missing info beats price or availability: the offer fit, only the unanswered pool question blocked the booking.\",\"Quoted total 920 MAD for 2 nights, 1 room, lost when the customer went to find listings.\",\"Highly recoverable: confirming the pool details, or offering a hotel with a kids' pool, likely closes it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "Does the htoel have a pool for kids",
+  "lost_revenue_mad": 920,
+  "recoverability": 80,
+  "summary": "The customer left because the bot could not say whether Palmeraie Lodge has a kids' pool, a concrete question it never answered.",
+  "reasoning_steps": [
+   "Customer wanted 1 room for 3 adults in Marrakech, 12-14 Jan, max 540 MAD/night.",
+   "Bot offered Palmeraie Lodge at 460 MAD/night, within budget, so price was not an issue.",
+   "Customer asked whether the hotel has a pool for kids; bot admitted it lacked that detail.",
+   "Missing info beats price or availability: the offer fit, only the unanswered pool question blocked the booking.",
+   "Quoted total 920 MAD for 2 nights, 1 room, lost when the customer went to find listings.",
+   "Highly recoverable: confirming the pool details, or offering a hotel with a kids' pool, likely closes it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Does the htoel have a pool for kids\",\"lost_revenue_mad\":920,\"recoverability\":80,\"summary\":\"The customer left because the bot could not say whether Palmeraie Lodge has a kids' pool, a concrete question it never answered.\",\"reasoning_steps\":[\"Customer wanted 1 room for 3 adults in Marrakech, 12-14 Jan, max 540 MAD/night.\",\"Bot offered Palmeraie Lodge at 460 MAD/night, within budget, so price was not an issue.\",\"Customer asked whether the hotel has a pool for kids; bot admitted it lacked that detail.\",\"Missing info beats price or availability: the offer fit, only the unanswered pool question blocked the booking.\",\"Quoted total 920 MAD for 2 nights, 1 room, lost when the customer went to find listings.\",\"Highly recoverable: confirming the pool details, or offering a hotel with a kids' pool, likely closes it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 389,
+  "out": 345,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009308,
+ "latency_ms": 4367
+}

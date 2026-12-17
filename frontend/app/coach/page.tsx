@@ -36,7 +36,7 @@ const Outcome = ({ o }: { o: string }) => {
 
 function PatchBlock({ text }: { text: string }) {
   return (
-    <pre className="overflow-x-auto rounded-lg border border-line bg-[#0b0b0e] py-2 font-mono text-[12px] leading-6" data-testid="patch-block">
+    <pre className="overflow-x-auto rounded-lg border border-line bg-black/40 py-2 font-mono text-[12px] leading-6" data-testid="patch-block">
       {text.split("\n").map((l, i) => {
         const add = l.startsWith("+") || l.startsWith("-"), del = false, hdr = l.startsWith("@@");
         const shown = l.startsWith("-") ? "+" + l.slice(1) : l;
@@ -62,7 +62,7 @@ function ClusterCard({ c }: { c: ClusterOut }) {
             <span className="num flex h-7 w-7 items-center justify-center rounded-lg border border-line-strong bg-raised text-sm font-semibold text-accent">{c.rank}</span>
             <div><h3 className="text-[15px] font-semibold">{c.label}</h3><p className="text-xs text-muted">{causeLabel(c.root_cause)}</p></div>
           </div>
-          <div className="flex items-center gap-5 text-xs text-muted">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted">
             <span><span className="num text-base font-semibold text-fg">{c.size}</span> chats</span>
             <span><span className="num text-base font-semibold text-fg">{fmtMAD(c.lost_mad)}</span> lost</span>
             <Badge tone={won > c.sims.filter((x) => x.before_outcome === "booked").length ? "accent" : "neutral"}>booked in sims: {c.sims.filter((x) => x.before_outcome === "booked").length}/{c.sims.length} before → {won}/{c.sims.length} after</Badge>
@@ -91,28 +91,29 @@ function ClusterCard({ c }: { c: ClusterOut }) {
 
 export default function CoachPage() {
   const { data, error, loading, reload } = useAsync(() => api.coach(), []);
-  if (loading && !data) return <><PageHeader title="Bot coach" /><Skeleton className="mb-4 h-32" /><Skeleton className="h-[480px]" /></>;
+  if (loading && !data) return <><PageHeader eyebrow="Close the loop" title="Bot coach" /><Skeleton className="mb-4 h-32 rounded-2xl" />{[0, 1].map((i) => <Skeleton key={i} className="mb-4 h-[420px] rounded-2xl" />)}</>;
   if (error || !data) return <ErrorState error={error} onRetry={reload} />;
   const n = data.n_sims || 10;
   return (
     <motion.div variants={stagger} initial="hidden" animate="show" data-testid="coach">
-      <PageHeader title="Bot coach" sub="Failure clusters, a concrete system-prompt patch for each, and a re-simulation of failed chats with the patch applied." />
+      <PageHeader eyebrow="Close the loop" title="Bot coach" sub="Failure clusters, a concrete system-prompt patch for each, and a re-simulation of failed chats with the patch applied." />
       <motion.div variants={fadeUp}>
         <Card className="mb-4 overflow-hidden border-emerald-400/20" data-testid="coach-summary">
-          <div className="flex flex-wrap items-center gap-8 p-6">
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(500px_200px_at_10%_0%,rgba(52,211,153,.1),transparent_70%)]" />
+          <div className="flex flex-col gap-5 p-5 sm:p-6 lg:flex-row lg:items-center lg:gap-8">
             <div className="flex items-center gap-4">
               <Wrench className="h-5 w-5 text-accent" />
-              <div className="num text-[34px] font-semibold leading-none tracking-tight">
+              <div className="num whitespace-nowrap text-[28px] font-semibold leading-none tracking-tight sm:text-[34px]">
                 <span className="text-muted" data-testid="before-count">{data.before_booked}/{n}</span>
-                <ArrowRight className="mx-3 inline h-6 w-6 text-faint" />
+                <ArrowRight className="mx-2 inline h-5 w-5 text-faint sm:mx-3 sm:h-6 sm:w-6" />
                 <span className="text-accent" data-testid="after-count">{data.after_booked}/{n}</span>
               </div>
               <span className="text-sm text-muted">booked after patching</span>
             </div>
-            <div className="min-w-[260px] flex-1">
-              <div className="relative h-2.5 overflow-hidden rounded-full bg-raised">
-                <motion.div className="absolute inset-y-0 start-0 rounded-full bg-zinc-500" initial={{ width: 0 }} animate={{ width: `${(data.before_booked / n) * 100}%` }} transition={{ duration: 0.8 }} />
-                <motion.div className="absolute inset-y-0 start-0 rounded-full bg-accent/90" initial={{ width: 0 }} animate={{ width: `${(data.after_booked / n) * 100}%` }} transition={{ duration: 1.1, delay: 0.3 }} style={{ mixBlendMode: "normal", opacity: 0.9 }} />
+            <div className="min-w-0 flex-1">
+              <div className="relative h-2.5 overflow-hidden rounded-full bg-white/[.06]">
+                <motion.div className="absolute inset-y-0 start-0 rounded-full bg-zinc-500" initial={{ width: 0 }} animate={{ width: `${(data.before_booked / n) * 100}%` }} transition={{ duration: 0.5 }} />
+                <motion.div className="absolute inset-y-0 start-0 rounded-full bg-accent/90" initial={{ width: 0 }} animate={{ width: `${(data.after_booked / n) * 100}%` }} transition={{ duration: 0.6, delay: 0.2 }} style={{ mixBlendMode: "normal", opacity: 0.9 }} />
               </div>
               <p className="mt-2 text-xs text-muted">{n} previously failed chats replayed against the old and the patched bot. Customer replies are simulated from the original chat; a judge model decides the outcome. Source: {data.source}. The simulated customer is lenient (the old bot already books about half), so a 1-chat difference is within noise: treat these patches as hypotheses to A/B test on live traffic, not proven lift.</p>
             </div>

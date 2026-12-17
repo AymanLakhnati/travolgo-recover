@@ -18,6 +18,12 @@ class Settings(BaseSettings):
     max_discount_pct: float = 12.0      # HARD cap, enforced in tools/offers.py
     min_margin_pct: float = 8.0         # never go below this margin on a hotel
     cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
+    cors_origin_regex: str = r"https?://(localhost|127\.0\.0\.1)(:\d+)?|https://[a-z0-9-]+\.vercel\.app"
+    # Public deployment: DEMO_MODE=1 replays cached outputs. LIVE_ENABLED=1 (plus a key) lets visitors trigger a few
+    # real Claude calls (screenshot price-beat, win-back regenerate), rate-limited server-side.
+    live_enabled: bool = False
+    live_per_ip_hour: int = 5
+    live_daily_cap: int = 60
 
 
 settings = Settings()

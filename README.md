@@ -2,6 +2,8 @@
 
 Conversation intelligence and win-back for abandoned WhatsApp booking chats. Built as a one-night prototype for TravolGo's hotel-booking assistant.
 
+**Live demo:** https://travolgo-recover.vercel.app (API: https://travolgo-recover-api.vercel.app/api/health). The public deployment runs in DEMO_MODE: it replays recorded Claude outputs, so it costs nothing to browse.
+
 ![Overview](docs/screenshots/overview.png)
 
 ## What it does
@@ -13,6 +15,19 @@ Conversation intelligence and win-back for abandoned WhatsApp booking chats. Bui
 | **Bot coach** | Clusters failure reasons (TF-IDF + KMeans), proposes a system-prompt patch for the top 3 clusters and re-simulates 10 failed chats before/after. |
 | **Live mode** | "Simulate new chat" streams a chat over SSE, then a live autopsy reasoning step by step. |
 | **DEMO_MODE=1** | Replays cached model outputs. Zero API calls, no key needed. |
+
+## Claude + rules (hybrid engine)
+Deterministic rules run first (`backend/app/rules/`): language ID per message (script, Darija/Arabizi/French/English lexicons, digit-letters like 3/7/9), and multilingual detectors for price shock vs stated budget, slow replies and chasers, payment failures, trust doubts, unanswered questions, language requests and mismatch, customer corrections and sold-out dates. When the rules are confident they decide the language; otherwise Claude Haiku decides with the rule evidence in its prompt. Claude Opus keeps the root-cause decision, and the conversation page shows rule flags, the language decision and whether rules and Claude agree.
+
+| Language accuracy | Claude only | Rules only | Claude + rules |
+|---|---|---|---|
+| Hard set (n=40) | 72.5% | 90.0% | 90.0% |
+| Synthetic (n=300) | 94.0% | 100% | 100% |
+
+Rules alone get root cause right on 76.5% of hard-set chats vs 100% for Opus, so Opus keeps that call. Caveat: the rules were written while looking at both sets, so these are not held-out numbers; 4 hard-set misses look like label noise (listed in `data/eval.json`). Reproduce: `python -m scripts.hybrid_eval`.
+
+## Deploy
+Two Vercel projects: the repo root (`api/index.py`, FastAPI as a Python function, DB copied to /tmp on cold start) and `frontend/` (Next.js, `NEXT_PUBLIC_API_URL` pointing at the API). `DEMO_MODE` defaults to 1 there. Optional: set `LIVE_ENABLED=1` and `ANTHROPIC_API_KEY` on the API project to let visitors run real Claude calls on uploaded screenshots and win-back regenerations, limited to 5 per IP per hour and 60 per day per instance (`backend/app/llm/live.py`).
 
 ## Run it
 ```

@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ممكن بالعربي لو سمحت 🙏\",\"lost_revenue_mad\":1380,\"recoverability\":70,\"summary\":\"The customer wrote in Arabic and explicitly asked for Arabic, but the bot kept replying in English, so they left saying they understood nothing.\",\"reasoning_steps\":[\"Customer wanted a sea-view room in Casablanca, 2 nights, 3 people, max 820 MAD/night.\",\"Bot answered in English and found Sindbad Suites at 690 MAD, within budget.\",\"Customer asked for Arabic at turn 4; bot ignored it and replied in English again.\",\"Not price or availability: the offer fit; the language barrier caused the exit.\",\"Quote: 'ممكن بالعربي لو سمحت'; 690 MAD x 2 nights = 1380 MAD at stake.\",\"Polite exit and in-budget offer; an Arabic follow-up should likely recover it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "ممكن بالعربي لو سمحت 🙏",
+  "lost_revenue_mad": 1380,
+  "recoverability": 70,
+  "summary": "The customer wrote in Arabic and explicitly asked for Arabic, but the bot kept replying in English, so they left saying they understood nothing.",
+  "reasoning_steps": [
+   "Customer wanted a sea-view room in Casablanca, 2 nights, 3 people, max 820 MAD/night.",
+   "Bot answered in English and found Sindbad Suites at 690 MAD, within budget.",
+   "Customer asked for Arabic at turn 4; bot ignored it and replied in English again.",
+   "Not price or availability: the offer fit; the language barrier caused the exit.",
+   "Quote: 'ممكن بالعربي لو سمحت'; 690 MAD x 2 nights = 1380 MAD at stake.",
+   "Polite exit and in-budget offer; an Arabic follow-up should likely recover it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ممكن بالعربي لو سمحت 🙏\",\"lost_revenue_mad\":1380,\"recoverability\":70,\"summary\":\"The customer wrote in Arabic and explicitly asked for Arabic, but the bot kept replying in English, so they left saying they understood nothing.\",\"reasoning_steps\":[\"Customer wanted a sea-view room in Casablanca, 2 nights, 3 people, max 820 MAD/night.\",\"Bot answered in English and found Sindbad Suites at 690 MAD, within budget.\",\"Customer asked for Arabic at turn 4; bot ignored it and replied in English again.\",\"Not price or availability: the offer fit; the language barrier caused the exit.\",\"Quote: 'ممكن بالعربي لو سمحت'; 690 MAD x 2 nights = 1380 MAD at stake.\",\"Polite exit and in-budget offer; an Arabic follow-up should likely recover it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 460,
+  "out": 342,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009532,
+ "latency_ms": 3885
+}

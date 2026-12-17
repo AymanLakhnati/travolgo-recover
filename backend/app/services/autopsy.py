@@ -160,13 +160,28 @@ def autopsy_request(messages: Sequence[Message]) -> list[dict]:
 
 
 AUTOPSY_MAX_TOKENS = 2048
+HYBRID_TASK = "autopsy_hybrid"
 
 
-async def run_autopsy(key: str, messages: Sequence[Message], use_cache: bool = True) -> tuple[dict, LLMResult]:
+def autopsy_request_hybrid(messages: Sequence[Message], rules: Optional[dict] = None) -> list[dict]:
+    """Same request plus a block of deterministic rule evidence (flags with turn + verbatim snippet)."""
+    from ..rules import analyze, evidence_text
+    rules = rules or analyze(messages)
+    req = autopsy_request(messages)
+    req[0]["content"] += ("\n\nRule engine evidence (deterministic detectors run before you; they can be incomplete or wrong, so "
+                          "verify every item against the transcript and choose the proximate cause yourself):\n"
+                          + evidence_text(rules, include_language=False))
+    return req
+
+
+async def run_autopsy(key: str, messages: Sequence[Message], use_cache: bool = True,
+                      rule_evidence: bool = False, rules: Optional[dict] = None) -> tuple[dict, LLMResult]:
+    """rule_evidence=True: hybrid autopsy (rule flags appended), cached under task `autopsy_hybrid` so the existing
+    `autopsy` replays stay valid. Default False keeps the original behaviour."""
     r = await llm.complete(
-        task="autopsy", key=key, model=settings.opus_model, system=SYSTEM,
-        messages=autopsy_request(messages), schema=AutopsyOut, effort="medium",
-        max_tokens=AUTOPSY_MAX_TOKENS, use_cache=use_cache,
+        task=HYBRID_TASK if rule_evidence else "autopsy", key=key, model=settings.opus_model, system=SYSTEM,
+        messages=autopsy_request_hybrid(messages, rules) if rule_evidence else autopsy_request(messages),
+        schema=AutopsyOut, effort="medium", max_tokens=AUTOPSY_MAX_TOKENS, use_cache=use_cache,
     )
     return r.data, r
 

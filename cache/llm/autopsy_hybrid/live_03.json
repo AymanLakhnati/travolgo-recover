@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"wach momkin b darija 3afak?\",\"lost_revenue_mad\":4160,\"recoverability\":65,\"summary\":\"The Darija-speaking customer asked the bot to reply in Darija, but it kept answering in English, so the customer left saying they understood nothing.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Marrakech hotel for 3 people, 4 nights, around 530 MAD per night.\",\"Bot replied only in English and offered Medina Garden Hotel at 520 MAD/night, 2 rooms, 4160 MAD total.\",\"Customer said they didn't understand and asked for Darija; the bot ignored this and pushed for name and email.\",\"Language beats price: the offer was within budget, and the exit line 'ma fhemt walo' is about comprehension.\",\"Quoted total was 4160 MAD for 4 nights and 2 rooms, all lost.\",\"Fairly recoverable: the offer fit the budget, so a Darija follow-up could restart the booking.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "wach momkin b darija 3afak?",
+  "lost_revenue_mad": 4160,
+  "recoverability": 65,
+  "summary": "The Darija-speaking customer asked the bot to reply in Darija, but it kept answering in English, so the customer left saying they understood nothing.",
+  "reasoning_steps": [
+   "Customer wanted a halal-friendly Marrakech hotel for 3 people, 4 nights, around 530 MAD per night.",
+   "Bot replied only in English and offered Medina Garden Hotel at 520 MAD/night, 2 rooms, 4160 MAD total.",
+   "Customer said they didn't understand and asked for Darija; the bot ignored this and pushed for name and email.",
+   "Language beats price: the offer was within budget, and the exit line 'ma fhemt walo' is about comprehension.",
+   "Quoted total was 4160 MAD for 4 nights and 2 rooms, all lost.",
+   "Fairly recoverable: the offer fit the budget, so a Darija follow-up could restart the booking."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"wach momkin b darija 3afak?\",\"lost_revenue_mad\":4160,\"recoverability\":65,\"summary\":\"The Darija-speaking customer asked the bot to reply in Darija, but it kept answering in English, so the customer left saying they understood nothing.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Marrakech hotel for 3 people, 4 nights, around 530 MAD per night.\",\"Bot replied only in English and offered Medina Garden Hotel at 520 MAD/night, 2 rooms, 4160 MAD total.\",\"Customer said they didn't understand and asked for Darija; the bot ignored this and pushed for name and email.\",\"Language beats price: the offer was within budget, and the exit line 'ma fhemt walo' is about comprehension.\",\"Quoted total was 4160 MAD for 4 nights and 2 rooms, all lost.\",\"Fairly recoverable: the offer fit the budget, so a Darija follow-up could restart the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 450,
+  "out": 363,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009912,
+ "latency_ms": 4957
+}

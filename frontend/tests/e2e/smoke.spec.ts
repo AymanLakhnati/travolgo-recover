@@ -4,7 +4,7 @@ test.skip(!!process.env.E2E_REAL, "mock-fixture assertions; real-data spec is re
 
 test("overview shows KPIs, sankey, heatmap, eval and cost", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByTestId("health-badge")).toContainText(/DEMO MODE|LIVE/);
+  await expect(page.getByTestId("health-badge")).toContainText(/Demo replay|Live Claude/);
   await expect(page.getByTestId("kpi-total-value")).toHaveText("300", { timeout: 5000 });
   await expect(page.getByTestId("kpi-rate-value")).toContainText("65.3%");
   await expect(page.getByTestId("kpi-lost-value")).toContainText("MAD");
@@ -101,4 +101,25 @@ test("live mode: simulate new chat streams chat, autopsy steps and card", async 
   await page.getByTestId("view-in-explorer").click();
   await expect(page).toHaveURL(/\/conversations\/1001/);
   await expect(page.getByTestId("autopsy-card")).toBeVisible();
+});
+
+test("signals panel: rule flags highlight their turn, verdict and language decision", async ({ page }) => {
+  await page.goto("/conversations/41");
+  await expect(page.getByTestId("signals-panel")).toBeVisible();
+  await expect(page.getByTestId("verdict-agree")).toContainText("disagree");
+  await expect(page.getByTestId("lang-source")).toContainText("rules");
+  await page.getByTestId("signal-flag").first().click();
+  await expect(page.getByTestId("flag-detail")).toBeVisible();
+  await expect(page.getByTestId("flag-highlight")).toBeVisible();
+  // chats without signals render no panel and do not crash
+  await page.goto("/conversations/100");
+  await expect(page.getByTestId("autopsy-card")).toBeVisible();
+  await expect(page.getByTestId("signals-panel")).toHaveCount(0);
+});
+
+test("overview: hero, pipeline and language-by-method bars", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByTestId("hero-recoverable")).toContainText("MAD");
+  await expect(page.getByTestId("pipeline-step")).toHaveCount(5);
+  await expect(page.getByTestId("lang-method-hybrid")).toContainText("85.0%");
 });

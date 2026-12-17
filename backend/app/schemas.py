@@ -72,6 +72,32 @@ class GroundTruth(BaseModel):
     lost_mad: int
 
 
+class SignalLanguage(BaseModel):
+    label: str
+    confidence: float
+    scores: dict[str, float]
+    source: Literal["rules", "claude", "claude+rules"]
+    claude_label: Optional[str] = None
+
+
+class SignalFlag(BaseModel):
+    id: str
+    label: str
+    cause: str
+    severity: Literal["low", "med", "high"]
+    evidence: str
+    turn: Optional[int] = None
+
+
+class Signals(BaseModel):
+    """Deterministic rule-engine output for one chat (computed live, no model call) next to Claude's verdicts."""
+    language: SignalLanguage
+    flags: list[SignalFlag]
+    rule_cause: Optional[str] = None
+    claude_cause: Optional[str] = None
+    agrees: Optional[bool] = None
+
+
 class ConvDetail(BaseModel):
     conv: ConvSummary
     messages: list[MessageOut]
@@ -80,6 +106,7 @@ class ConvDetail(BaseModel):
     autopsy_source: Optional[str] = None
     quote_verified: Optional[bool] = None
     gt: GroundTruth
+    signals: Optional[Signals] = None
 
 
 class ConvList(BaseModel):
@@ -211,6 +238,8 @@ class EvalReport(BaseModel):
     source: str = "model"
     note: str = ""
     hard_set: Optional[dict] = None   # same metrics on the 40-chat messy set + n_abandoned, primary_or_secondary_acc, misses[]
+    #                                   + language_by_method {claude, rules, hybrid}
+    hybrid: Optional[dict] = None     # Claude + rules engine eval: {hard_set, synthetic, threshold, n_rules_decided, n_claude_decided, note}
 
 
 class CostSummary(BaseModel):

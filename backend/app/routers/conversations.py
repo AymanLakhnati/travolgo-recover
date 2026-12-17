@@ -3,8 +3,11 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlmodel import Session, select
 from ..db import get_session
 from ..models import Autopsy, Conversation, Message, Triage
-from ..schemas import (AutopsyOut, ConvDetail, ConvList, ConvSummary, GroundTruth, MessageOut, TriageOut)
+from ..llm.service import llm
+from ..rules import LANG_THRESHOLD, analyze
+from ..schemas import (AutopsyOut, ConvDetail, ConvList, ConvSummary, GroundTruth, MessageOut, Signals, TriageOut)
 from ..services.revenue import lost_revenue
+from ..services.triage import HYBRID_TASK as TRIAGE_HYBRID_TASK
 
 router = APIRouter(tags=["conversations"])
 
@@ -19,6 +22,40 @@ def _summary(c: Conversation, t: Optional[Triage], a: Optional[Autopsy], n_msgs:
     return ConvSummary(id=c.id, city=c.city, language=c.language, started_at=c.started_at, n_messages=n_msgs,
                        booked=not ab, root_cause=a.root_cause if a else None,
                        recoverability=a.recoverability if a else None, lost_mad=lost, is_live=c.is_live)
+
+
+def build_signals(c: Conversation, msgs: list[Message], t: Optional[Triage], a: Optional[Autopsy]) -> Optional[Signals]:
+    """Rule engine on the stored messages (pure Python, no model call) + Claude's stored verdicts for comparison.
+    Language source: `rules` when the rules are confident; else the recorded hybrid triage (`claude+rules`) if one
+    exists; else the stored Claude triage (`claude`)."""
+    try:
+        r = analyze(msgs)
+    except Exception:  # noqa: BLE001  (signals are decoration; never break the detail view)
+        return None
+    lg = r["language"]
+    claude_label = t.language if t else None
+    label, source = lg["label"], "rules"
+    if not (lg["label"] and lg["confidence"] >= LANG_THRESHOLD):
+        key = c.persona if c.is_live and (c.persona or "").startswith("live_") else str(c.id)
+        hyb = None
+        try:
+            if llm.has_cached(TRIAGE_HYBRID_TASK, key):
+                hyb = (llm.load_cached(TRIAGE_HYBRID_TASK, key).data or {}).get("language")
+        except Exception:  # noqa: BLE001
+            hyb = None
+        if hyb:
+            label, source = hyb, "claude+rules"
+        elif claude_label:
+            label, source = claude_label, "claude"
+    if not label:
+        return None
+    claude_cause = a.root_cause if a else None
+    rule_cause = r["rule_cause"]
+    return Signals(
+        language={"label": label, "confidence": lg["confidence"], "scores": lg["scores"], "source": source, "claude_label": claude_label},
+        flags=r["flags"], rule_cause=rule_cause, claude_cause=claude_cause,
+        agrees=(rule_cause == claude_cause) if (rule_cause and claude_cause) else None,
+    )
 
 
 @router.get("/conversations", response_model=ConvList)
@@ -82,4 +119,5 @@ def conversation_detail(conv_id: int, session: Session = Depends(get_session)) -
                            reasoning_steps=a.reasoning_steps) if a else None,
         autopsy_source=a.source if a else None, quote_verified=a.quote_verified if a else None,
         gt=GroundTruth(abandoned=c.gt_abandoned, drop_turn=c.gt_drop_turn, reason=c.gt_reason, lost_mad=c.gt_lost_mad),
+        signals=build_signals(c, list(msgs), t, a),
     )

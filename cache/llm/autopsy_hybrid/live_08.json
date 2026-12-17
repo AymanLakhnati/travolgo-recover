@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"non, Marrakech ! Le même hôtel\",\"lost_revenue_mad\":1260,\"recoverability\":80,\"summary\":\"The bot misread a simple modification request, switching the booking to 1 night in Istanbul, and the frustrated customer gave up on an in-budget Marrakech hotel.\",\"reasoning_steps\":[\"Customer wanted Marrakech, 24-27 Dec, 3 nights, 2 adults + 1 child, max 470 MAD per night.\",\"Bot found Saffran Lodge at 420 MAD per night, within budget; customer asked to tweak the view and dates.\",\"Bot misread this as 1 night in Istanbul and asked for a budget the customer had already given.\",\"Customer corrected it, got no reply, and left. This is a misreading, not price or availability.\",\"Quoted 1260 MAD total for 3 nights in one room is the revenue at stake.\",\"Highly recoverable: the hotel fit the budget, and an apology plus the corrected Marrakech offer could close it.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "non, Marrakech ! Le même hôtel",
+  "lost_revenue_mad": 1260,
+  "recoverability": 80,
+  "summary": "The bot misread a simple modification request, switching the booking to 1 night in Istanbul, and the frustrated customer gave up on an in-budget Marrakech hotel.",
+  "reasoning_steps": [
+   "Customer wanted Marrakech, 24-27 Dec, 3 nights, 2 adults + 1 child, max 470 MAD per night.",
+   "Bot found Saffran Lodge at 420 MAD per night, within budget; customer asked to tweak the view and dates.",
+   "Bot misread this as 1 night in Istanbul and asked for a budget the customer had already given.",
+   "Customer corrected it, got no reply, and left. This is a misreading, not price or availability.",
+   "Quoted 1260 MAD total for 3 nights in one room is the revenue at stake.",
+   "Highly recoverable: the hotel fit the budget, and an apology plus the corrected Marrakech offer could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"non, Marrakech ! Le même hôtel\",\"lost_revenue_mad\":1260,\"recoverability\":80,\"summary\":\"The bot misread a simple modification request, switching the booking to 1 night in Istanbul, and the frustrated customer gave up on an in-budget Marrakech hotel.\",\"reasoning_steps\":[\"Customer wanted Marrakech, 24-27 Dec, 3 nights, 2 adults + 1 child, max 470 MAD per night.\",\"Bot found Saffran Lodge at 420 MAD per night, within budget; customer asked to tweak the view and dates.\",\"Bot misread this as 1 night in Istanbul and asked for a budget the customer had already given.\",\"Customer corrected it, got no reply, and left. This is a misreading, not price or availability.\",\"Quoted 1260 MAD total for 3 nights in one room is the revenue at stake.\",\"Highly recoverable: the hotel fit the budget, and an apology plus the corrected Marrakech offer could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 522,
+  "out": 369,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01032,
+ "latency_ms": 4226
+}

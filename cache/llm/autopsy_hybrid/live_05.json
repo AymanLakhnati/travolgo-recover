@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"متردد أدفع عبر الدردشة\",\"lost_revenue_mad\":4080,\"recoverability\":35,\"summary\":\"The customer distrusted paying through the chat and asked for reviews; the bot gave a bare reassurance without proof, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Customer wanted a halal hotel in Dubai for 2 nights, two rooms, budget around 1170 MAD per night.\",\"Bot offered Sapphire Beach Hotel at 1020 MAD per night, 4080 MAD total, within budget.\",\"Customer asked for reviews and said they hesitated to pay via chat.\",\"Bot only said the hotel is real and payment is safe, with no reviews, links or human contact.\",\"Trust beats payment_friction: no payment method failed; the customer doubted legitimacy. 4080 MAD total at stake.\",\"Low recoverability: customer explicitly chose to book directly with the hotel.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "trust_or_safety_concern",
+  "evidence_quote": "متردد أدفع عبر الدردشة",
+  "lost_revenue_mad": 4080,
+  "recoverability": 35,
+  "summary": "The customer distrusted paying through the chat and asked for reviews; the bot gave a bare reassurance without proof, so they chose to book directly with the hotel.",
+  "reasoning_steps": [
+   "Customer wanted a halal hotel in Dubai for 2 nights, two rooms, budget around 1170 MAD per night.",
+   "Bot offered Sapphire Beach Hotel at 1020 MAD per night, 4080 MAD total, within budget.",
+   "Customer asked for reviews and said they hesitated to pay via chat.",
+   "Bot only said the hotel is real and payment is safe, with no reviews, links or human contact.",
+   "Trust beats payment_friction: no payment method failed; the customer doubted legitimacy. 4080 MAD total at stake.",
+   "Low recoverability: customer explicitly chose to book directly with the hotel."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"متردد أدفع عبر الدردشة\",\"lost_revenue_mad\":4080,\"recoverability\":35,\"summary\":\"The customer distrusted paying through the chat and asked for reviews; the bot gave a bare reassurance without proof, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Customer wanted a halal hotel in Dubai for 2 nights, two rooms, budget around 1170 MAD per night.\",\"Bot offered Sapphire Beach Hotel at 1020 MAD per night, 4080 MAD total, within budget.\",\"Customer asked for reviews and said they hesitated to pay via chat.\",\"Bot only said the hotel is real and payment is safe, with no reviews, links or human contact.\",\"Trust beats payment_friction: no payment method failed; the customer doubted legitimacy. 4080 MAD total at stake.\",\"Low recoverability: customer explicitly chose to book directly with the hotel.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 433,
+  "out": 351,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009604,
+ "latency_ms": 3894
+}

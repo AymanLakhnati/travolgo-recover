@@ -2,7 +2,7 @@
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { Check, CheckCheck, ChevronDown, Loader2, Pencil, RefreshCw, Send, Inbox } from "lucide-react";
+import { Check, CheckCheck, ChevronDown, Loader2, Pencil, RefreshCw, Send, Inbox, Bot, ShieldCheck, Target, Clock } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAsync } from "@/lib/hooks";
 import type { WinbackDraftOut } from "@/lib/types";
@@ -20,7 +20,7 @@ function OriginalChat({ convId }: { convId: number }) {
   const { data, loading } = useAsync(() => (open ? api.conversation(convId) : Promise.resolve(null)), [open, convId]);
   return (
     <Card>
-      <button onClick={() => setOpen(!open)} className="flex w-full items-center justify-between px-5 py-3 text-[13px] font-medium" data-testid="toggle-chat">
+      <button onClick={() => setOpen(!open)} className="flex w-full items-center justify-between rounded-2xl px-5 py-3 text-[13px] font-medium transition-colors hover:bg-white/[.02]" data-testid="toggle-chat">
         Original chat context <ChevronDown className={cn("h-4 w-4 text-muted transition-transform", open && "rotate-180")} />
       </button>
       {open && <div className="px-4 pb-4">{loading && !data ? <Skeleton className="h-40" /> : data && <ChatReplay messages={data.messages} dropTurn={data.autopsy?.drop_turn} quote={data.autopsy?.evidence_quote} className="max-h-[320px]" />}</div>}
@@ -68,18 +68,18 @@ function Detail({ d, onChange, onRegen, regen }: { d: WinbackDraftOut; onChange:
   return (
     <div className="space-y-4" data-testid="winback-detail">
       <div className="flex flex-wrap items-center gap-2">
-        <h2 className="text-lg font-semibold">Chat <span className="num">#{d.conv_id}</span> · {d.city}</h2>
+        <h2 className="text-lg font-semibold tracking-tight">Chat <span className="num">#{d.conv_id}</span> · {d.city}</h2>
         <LangBadge lang={d.language} /><CauseBadge cause={d.root_cause} />
         <Badge tone={sent ? "accent" : d.status === "approved" ? "info" : "neutral"} data-testid="draft-status">{d.status}</Badge>
         <Badge tone={d.source === "stub" ? "warn" : "neutral"}>source: {d.source}</Badge>
-        <div className="ms-auto flex items-center gap-4 text-xs text-muted">
+        <div className="flex w-full items-center gap-4 text-xs text-muted sm:ms-auto sm:w-auto">
           <span>Lost <span className="num text-fg">{fmtMAD(d.lost_mad)}</span></span><RecovMeter value={d.recoverability} compact />
         </div>
       </div>
       <OriginalChat convId={d.conv_id} />
       <div className="grid gap-4 xl:grid-cols-[1fr_330px]">
         <div className="space-y-4">
-          <Card><CardHeader title="Agent tool trace" sub="Discount cap is enforced in code, not by the model" /><div className="p-5 pt-4"><ToolTrace steps={d.tool_trace} /></div></Card>
+          <Card><CardHeader icon={<Bot />} title="Agent tool trace" sub="Discount cap is enforced in code, not by the model" /><div className="p-5 pt-4"><ToolTrace steps={d.tool_trace} /></div></Card>
           {d.offer && <OfferCard offer={d.offer} />}
           <Card>
             <CardHeader title="Message draft" sub="Edit before sending. Language and tone match the customer." />
@@ -89,10 +89,10 @@ function Detail({ d, onChange, onRegen, regen }: { d: WinbackDraftOut; onChange:
               {err && <p className="text-xs text-rose-300" data-testid="winback-error">{err}</p>}
               <div className="flex flex-wrap items-center gap-2">
                 <Button onClick={approve} disabled={sent || d.status === "approved" || busy !== null} data-testid="approve-btn">
-                  {busy === "approve" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Check className="h-4 w-4" />}{d.status === "approved" ? "Approved" : "Approve"}<kbd className="ms-1 rounded border border-line-strong px-1 text-[10px] text-muted">A</kbd>
+                  {busy === "approve" ? <Loader2 className="h-4 w-4 animate-spin" /> : <Check className="h-4 w-4" />}{d.status === "approved" ? "Approved" : "Approve"}<kbd className="ms-1 hidden rounded md:inline border border-line-strong px-1 text-[10px] text-muted">A</kbd>
                 </Button>
-                <Button variant="ghost" onClick={() => ta.current?.focus()} disabled={sent} data-testid="edit-btn"><Pencil className="h-4 w-4" />Edit<kbd className="ms-1 rounded border border-line-strong px-1 text-[10px] text-muted">E</kbd></Button>
-                <Button variant="primary" onClick={send} disabled={sent || busy !== null} data-testid="send-btn"><Send className="h-4 w-4" />{sent ? "Sent" : "Send"}<kbd className="ms-1 rounded border border-accent-ink/30 px-1 text-[10px] text-accent-ink/70">S</kbd></Button>
+                <Button variant="ghost" onClick={() => ta.current?.focus()} disabled={sent} data-testid="edit-btn"><Pencil className="h-4 w-4" />Edit<kbd className="ms-1 hidden rounded md:inline border border-line-strong px-1 text-[10px] text-muted">E</kbd></Button>
+                <Button variant="primary" onClick={send} disabled={sent || busy !== null} data-testid="send-btn"><Send className="h-4 w-4" />{sent ? "Sent" : "Send"}<kbd className="ms-1 hidden rounded md:inline border border-accent-ink/30 px-1 text-[10px] text-accent-ink/70">S</kbd></Button>
                 <Button variant="ghost" className="ms-auto" onClick={onRegen} disabled={regen || sent} data-testid="regen-btn"><RefreshCw className={cn("h-4 w-4", regen && "animate-spin")} />Regenerate</Button>
               </div>
             </div>
@@ -153,19 +153,48 @@ function Inner() {
     try { upsert(await api.winbackDraft(cur.conv_id)); } catch { /* keep current */ } finally { setRegen(false); }
   };
 
-  if (loading && !data) return <><PageHeader title="Win-back inbox" /><div className="grid grid-cols-[320px_1fr] gap-4"><Skeleton className="h-[600px]" /><Skeleton className="h-[600px]" /></div></>;
+  if (loading && !data) return (
+    <div data-testid="winback-loading">
+      <PageHeader eyebrow="Agent + human in the loop" title="Win-back inbox" />
+      <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="h-[74px] rounded-2xl" />)}</div>
+      <div className="grid gap-4 lg:grid-cols-[320px_1fr]">
+        <div className="space-y-2">{[0, 1, 2, 3, 4].map((i) => <Skeleton key={i} className="h-[92px] rounded-xl" />)}</div>
+        <div className="space-y-4"><Skeleton className="h-10 w-2/3" /><Skeleton className="h-12 rounded-2xl" /><div className="grid gap-4 xl:grid-cols-[1fr_330px]"><Skeleton className="h-[420px] rounded-2xl" /><Skeleton className="h-[420px] rounded-[38px]" /></div></div>
+      </div>
+    </div>
+  );
   if (error || !data) return <ErrorState error={error} onRetry={reload} />;
   const pending = list.filter((d) => d.status !== "sent").length;
+  const sentN = list.filter((d) => d.status === "sent").length;
+  const expTotal = list.filter((d) => d.status !== "sent").reduce((a, d) => a + expected(d), 0);
+  const capped = list.filter((d) => d.offer?.capped).length;
+  const stats: [React.ElementType, string, string, string][] = [
+    [Clock, "Pending review", String(pending), "text-fg"],
+    [Target, "Expected", fmtMAD(expTotal), "text-accent"],
+    [ShieldCheck, "Capped in code", String(capped), "text-amber-200"],
+    [CheckCheck, "Sent", String(sentN), "text-fg"],
+  ];
   return (
     <div data-testid="winback">
-      <PageHeader title="Win-back inbox" sub={<><span className="num text-fg">{pending}</span> drafts awaiting review, sorted by expected recovery. <span className="text-faint">J/K to move · A approve · S send</span></>} />
+      <PageHeader eyebrow={<><Bot className="h-3.5 w-3.5" />Agent drafts, a human approves</>} title="Win-back inbox" sub={<><span className="num text-fg">{pending}</span> drafts awaiting review, sorted by expected recovery. <span className="hidden text-faint md:inline">J/K to move · A approve · S send</span></>} />
+      <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4" data-testid="winback-stats">
+        {stats.map(([I, l, v, c], i) => (
+          <motion.div key={l} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25, delay: i * 0.04 }}>
+            <Card className="flex items-center gap-3 p-3.5">
+              <span className="hidden h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-white/[.08] bg-white/[.03] text-muted sm:flex"><I className="h-4 w-4" /></span>
+              <div className="min-w-0"><div className="truncate text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted">{l}</div><div className={cn("num truncate text-[16px] font-semibold tracking-tight", c)}>{v}</div></div>
+            </Card>
+          </motion.div>
+        ))}
+      </div>
       {list.length === 0 && !genFor ? <Card><Empty icon={<Inbox className="h-6 w-6" />} title="Inbox zero" hint="No recoverable leads yet. Open a conversation and click Draft win-back." /></Card> : (
-        <div className="grid items-start gap-4 lg:grid-cols-[320px_1fr]">
-          <Card className="max-h-[calc(100vh-170px)] overflow-y-auto p-1.5" data-testid="lead-list">
+        <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-[320px_1fr]">
+          <Card className="no-scrollbar flex gap-1.5 overflow-x-auto p-1.5 lg:sticky lg:top-[76px] lg:block lg:max-h-[calc(100vh-100px)] lg:overflow-y-auto" data-testid="lead-list">
             {genFor && <div className="m-1 flex items-center gap-2 rounded-lg border border-emerald-400/25 bg-emerald-400/5 p-3 text-xs text-emerald-300"><Loader2 className="h-3.5 w-3.5 animate-spin" />Agent is drafting a win-back for #{genFor}...</div>}
             {list.map((d) => (
               <button key={d.id} onClick={() => setSel(d.id)} data-testid="lead-item"
-                className={cn("relative mb-0.5 w-full rounded-lg p-3 text-start transition-colors", sel === d.id ? "bg-raised ring-1 ring-line-strong" : "hover:bg-raised/50")}>
+                className={cn("relative w-[250px] shrink-0 rounded-xl p-3 text-start transition-colors lg:mb-0.5 lg:w-full", sel === d.id ? "bg-white/[.06] ring-1 ring-white/[.12]" : "hover:bg-white/[.03]")}>
+                {sel === d.id && <motion.span layoutId="lead-active" className="absolute inset-y-3 left-0 hidden w-[2px] rounded-full bg-accent shadow-[0_0_10px_rgba(52,211,153,.8)] lg:block" />}
                 <div className="flex items-center justify-between"><span className="text-[13px] font-medium">#{d.conv_id} · {d.city}</span><LangBadge lang={d.language} /></div>
                 <div className="mt-1.5 flex items-center justify-between"><CauseBadge cause={d.root_cause} />
                   {d.status === "sent" ? <Badge tone="accent"><CheckCheck className="h-3 w-3" />sent</Badge> : d.status === "approved" ? <Badge tone="info">approved</Badge> : null}</div>

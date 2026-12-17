@@ -34,11 +34,11 @@ function NodeEl({ x, y, width, height: h, index, payload }: NodeProps) {
     <g onMouseEnter={() => setHover({ kind: "node", i: index })} onMouseLeave={() => setHover(null)}
       opacity={related ? 1 : 0.3} style={{ transition: "opacity .15s" }} data-testid="sankey-node">
       <rect x={x} y={y} width={width} height={Math.max(h, 2)} rx={2} fill={band ?? (isSource && !isTarget ? "#a1a1aa" : "#34d399")} />
-      <text x={rightSide ? x + width + 10 : x - 10} y={y + h / 2} dy="0.34em" textAnchor={rightSide ? "start" : "end"} fill="#ededef" fontSize={12} fontWeight={500} stroke="#09090b" strokeWidth={3} paintOrder="stroke" strokeLinejoin="round">
+      <text x={rightSide ? x + width + 10 : x - 10} y={y + h / 2} dy="0.34em" textAnchor={rightSide ? "start" : "end"} fill="#ededef" fontSize={12} fontWeight={500} stroke="#0c0c0f" strokeWidth={3} paintOrder="stroke" strokeLinejoin="round">
         {payload.name}
       </text>
       {h > 26 && (
-        <text x={rightSide ? x + width + 10 : x - 10} y={y + h / 2 + 15} textAnchor={rightSide ? "start" : "end"} fill="#a1a1aa" fontSize={11} stroke="#09090b" strokeWidth={3} paintOrder="stroke" strokeLinejoin="round">
+        <text x={rightSide ? x + width + 10 : x - 10} y={y + h / 2 + 15} textAnchor={rightSide ? "start" : "end"} fill="#a1a1aa" fontSize={11} stroke="#0c0c0f" strokeWidth={3} paintOrder="stroke" strokeLinejoin="round">
           {fmtNum(payload.value / 1000)}k MAD
         </text>
       )}
@@ -67,12 +67,19 @@ export function SankeyChart({ nodes, links, height = 380 }: { nodes: SankeyNode[
   const [hover, setHover] = useState<Hover>(null);
   const data = useMemo(() => ({ nodes: nodes.map((n) => ({ name: CAUSE_LABEL[n.name] ?? n.name })), links }), [nodes, links]);
   const max = Math.max(1, ...links.map((l) => l.value));
+  // Size the side margins from the actual label lengths so first/last column labels never clip.
+  const { left, right } = useMemo(() => {
+    const srcs = data.nodes.filter((_, i) => links.some((l) => l.source === i) && !links.some((l) => l.target === i));
+    const sinks = data.nodes.filter((_, i) => links.some((l) => l.target === i) && !links.some((l) => l.source === i));
+    const w = (arr: { name: string }[]) => Math.max(0, ...arr.map((n) => n.name.length)) * 7.4 + 26;
+    return { left: Math.max(90, Math.ceil(w(srcs))), right: Math.max(110, Math.ceil(w(sinks))) };
+  }, [data.nodes, links]);
   const ctx = useMemo(() => ({ hover, setHover, links, max }), [hover, links, max]);
   return (
     <Ctx.Provider value={ctx}>
-      <div style={{ height }} data-testid="sankey" className="w-full">
+      <div style={{ height }} data-testid="sankey" className="w-full min-w-[760px]">
         <ResponsiveContainer width="100%" height="100%">
-          <Sankey data={data} nodePadding={14} nodeWidth={10} iterations={64} margin={{ top: 8, right: 130, bottom: 8, left: 110 }}
+          <Sankey data={data} nodePadding={14} nodeWidth={10} iterations={64} margin={{ top: 8, right, bottom: 8, left }}
             node={<NodeEl {...({} as NodeProps)} />} link={<LinkEl {...({} as LinkProps)} />} />
         </ResponsiveContainer>
       </div>

@@ -187,6 +187,8 @@ async def evaluate() -> None:
     rep["misses"] = misses
     rep["writer_model"] = WRITER
     ev = json.loads(EVAL_OUT.read_text(encoding="utf-8"))
+    if (ev.get("hard_set") or {}).get("language_by_method"):     # written by scripts.hybrid_eval; keep it
+        rep["language_by_method"] = ev["hard_set"]["language_by_method"]
     ev["hard_set"] = rep
     EVAL_OUT.write_text(json.dumps(ev, ensure_ascii=False, indent=1), encoding="utf-8")
     json.dump(data, open(HARD, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

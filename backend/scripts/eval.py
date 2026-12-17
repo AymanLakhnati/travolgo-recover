@@ -105,7 +105,10 @@ def main() -> int:
     rep = compute_report(load_rows())
     d = rep.model_dump()
     if OUT.exists():                                   # keep the hard set (written by scripts.hard_set)
-        old = json.loads(OUT.read_text(encoding="utf-8")).get("hard_set")
+        prev = json.loads(OUT.read_text(encoding="utf-8"))
+        if prev.get("hybrid"):                         # keep the Claude + rules eval (written by scripts.hybrid_eval)
+            d["hybrid"] = prev["hybrid"]
+        old = prev.get("hard_set")
         if old:
             d["hard_set"] = old
     OUT.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")

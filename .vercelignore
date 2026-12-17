@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv
+frontend
+docs
+**/__pycache__
+**/*.pyc
+data/_*
+data/*.done
+data/READY
+*.log

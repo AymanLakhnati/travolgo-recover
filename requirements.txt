@@ -1,0 +1,11 @@
+# Runtime deps for the Vercel serverless backend (api/index.py). Dev/test deps live in backend/requirements.txt.
+anthropic>=2.22
+fastapi
+sqlmodel
+pydantic>=2
+pydantic-settings
+python-multipart
+sse-starlette
+numpy
+httpx
+pillow

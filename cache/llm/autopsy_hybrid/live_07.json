@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"that's much worse than Topkapi Grand Hotel...\",\"lost_revenue_mad\":11350,\"recoverability\":62,\"summary\":\"The customer accepted Topkapi Grand Hotel, but it sold out, and the bot offered only a clearly inferior alternative, so the customer left to book elsewhere.\",\"reasoning_steps\":[\"Customer wanted a family-friendly Istanbul hotel, 5 nights, 3 adults, max 2310 MAD/night.\",\"Bot offered Topkapi Grand (5★, Galata) at 2270 MAD; customer accepted immediately.\",\"Bot then said the last room was taken and offered one much lower-tier alternative in Sisli.\",\"Price wasn't the issue; the customer rejected the alternative's quality, so poor alternatives beats price_too_high.\",\"Quoted 2270 MAD x 5 nights x 1 room = 11350 MAD at stake.\",\"Recoverable if a comparable 5-star Galata option is offered quickly; the customer has a clear budget and intent.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "that's much worse than Topkapi Grand Hotel...",
+  "lost_revenue_mad": 11350,
+  "recoverability": 62,
+  "summary": "The customer accepted Topkapi Grand Hotel, but it sold out, and the bot offered only a clearly inferior alternative, so the customer left to book elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted a family-friendly Istanbul hotel, 5 nights, 3 adults, max 2310 MAD/night.",
+   "Bot offered Topkapi Grand (5★, Galata) at 2270 MAD; customer accepted immediately.",
+   "Bot then said the last room was taken and offered one much lower-tier alternative in Sisli.",
+   "Price wasn't the issue; the customer rejected the alternative's quality, so poor alternatives beats price_too_high.",
+   "Quoted 2270 MAD x 5 nights x 1 room = 11350 MAD at stake.",
+   "Recoverable if a comparable 5-star Galata option is offered quickly; the customer has a clear budget and intent."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"that's much worse than Topkapi Grand Hotel...\",\"lost_revenue_mad\":11350,\"recoverability\":62,\"summary\":\"The customer accepted Topkapi Grand Hotel, but it sold out, and the bot offered only a clearly inferior alternative, so the customer left to book elsewhere.\",\"reasoning_steps\":[\"Customer wanted a family-friendly Istanbul hotel, 5 nights, 3 adults, max 2310 MAD/night.\",\"Bot offered Topkapi Grand (5★, Galata) at 2270 MAD; customer accepted immediately.\",\"Bot then said the last room was taken and offered one much lower-tier alternative in Sisli.\",\"Price wasn't the issue; the customer rejected the alternative's quality, so poor alternatives beats price_too_high.\",\"Quoted 2270 MAD x 5 nights x 1 room = 11350 MAD at stake.\",\"Recoverable if a comparable 5-star Galata option is offered quickly; the customer has a clear budget and intent.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 504,
+  "out": 385,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010568,
+ "latency_ms": 4861
+}
