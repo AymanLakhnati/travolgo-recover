@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Dubai hotel with airport shuttle, 5 nights, 2 rooms for 3 adults\",\"budget_mad\":2020}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Dubai hotel with airport shuttle, 5 nights, 2 rooms for 3 adults",
+  "budget_mad": 2020
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Dubai hotel with airport shuttle, 5 nights, 2 rooms for 3 adults\",\"budget_mad\":2020}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 1261
+}

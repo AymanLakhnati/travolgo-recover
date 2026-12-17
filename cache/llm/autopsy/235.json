@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"that's far from what I wanted. Nothing else in the center?\",\"lost_revenue_mad\":8100,\"recoverability\":55,\"summary\":\"The chosen hotel sold out just as the customer agreed to book, and the bot's only alternative missed their needs, so they left to search elsewhere.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel with a pool, 4 nights, 3 adults, about 2330 MAD per night.\",\"They accepted Desert Rose Beach Hotel at 2025 MAD per night, then it sold out.\",\"The bot offered only Falcon Residence at 480 MAD, far below their budget tier, with no pool confirmed.\",\"The customer rejected the fit, not the price, so this beats price_too_high.\",\"The lost booking was quoted at 8100 MAD in total for 4 nights.\",\"Recoverable only if a comparable central hotel with a pool appears. The customer is likely searching elsewhere now.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "that's far from what I wanted. Nothing else in the center?",
+  "lost_revenue_mad": 8100,
+  "recoverability": 55,
+  "summary": "The chosen hotel sold out just as the customer agreed to book, and the bot's only alternative missed their needs, so they left to search elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai hotel with a pool, 4 nights, 3 adults, about 2330 MAD per night.",
+   "They accepted Desert Rose Beach Hotel at 2025 MAD per night, then it sold out.",
+   "The bot offered only Falcon Residence at 480 MAD, far below their budget tier, with no pool confirmed.",
+   "The customer rejected the fit, not the price, so this beats price_too_high.",
+   "The lost booking was quoted at 8100 MAD in total for 4 nights.",
+   "Recoverable only if a comparable central hotel with a pool appears. The customer is likely searching elsewhere now."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"that's far from what I wanted. Nothing else in the center?\",\"lost_revenue_mad\":8100,\"recoverability\":55,\"summary\":\"The chosen hotel sold out just as the customer agreed to book, and the bot's only alternative missed their needs, so they left to search elsewhere.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel with a pool, 4 nights, 3 adults, about 2330 MAD per night.\",\"They accepted Desert Rose Beach Hotel at 2025 MAD per night, then it sold out.\",\"The bot offered only Falcon Residence at 480 MAD, far below their budget tier, with no pool confirmed.\",\"The customer rejected the fit, not the price, so this beats price_too_high.\",\"The lost booking was quoted at 8100 MAD in total for 4 nights.\",\"Recoverable only if a comparable central hotel with a pool appears. The customer is likely searching elsewhere now.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 348,
+  "out": 353,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009304,
+ "latency_ms": 4549
+}

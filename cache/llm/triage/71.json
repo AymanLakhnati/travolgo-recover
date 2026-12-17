@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Dubai, 4 nights 17/11-21/11, 2 persons, budget-conscious\",\"budget_mad\":720}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Dubai, 4 nights 17/11-21/11, 2 persons, budget-conscious",
+  "budget_mad": 720
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Dubai, 4 nights 17/11-21/11, 2 persons, budget-conscious\",\"budget_mad\":720}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 367,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 1438
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Dubai hotel, 2 nights 25-27 Dec, family of 4\",\"budget_mad\":1170}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "Dubai hotel, 2 nights 25-27 Dec, family of 4",
+  "budget_mad": 1170
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Dubai hotel, 2 nights 25-27 Dec, family of 4\",\"budget_mad\":1170}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 361,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 1363
+}

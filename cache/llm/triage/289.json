@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech room with spa, 5 nights Dec 29-Jan 3, family of 4\",\"budget_mad\":990}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Marrakech room with spa, 5 nights Dec 29-Jan 3, family of 4",
+  "budget_mad": 990
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech room with spa, 5 nights Dec 29-Jan 3, family of 4\",\"budget_mad\":990}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 401,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 1408
+}

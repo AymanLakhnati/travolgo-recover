@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Marrakech, 4 nights 08/01-12/01, 3 guests, halal\",\"budget_mad\":530}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel in Marrakech, 4 nights 08/01-12/01, 3 guests, halal",
+  "budget_mad": 530
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Marrakech, 4 nights 08/01-12/01, 3 guests, halal\",\"budget_mad\":530}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 297,
+  "out": 65,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000183,
+ "latency_ms": 1138
+}

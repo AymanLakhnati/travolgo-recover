@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 5 nights 1-6 Dec, 2 rooms, family-friendly\",\"budget_mad\":730}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Istanbul hotel, 5 nights 1-6 Dec, 2 rooms, family-friendly",
+  "budget_mad": 730
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 5 nights 1-6 Dec, 2 rooms, family-friendly\",\"budget_mad\":730}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 353,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 1079
+}

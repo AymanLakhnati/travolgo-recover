@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach-view hotel in Dubai, 6 nights, family of 4, 27/01-02/02\",\"budget_mad\":1730}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "beach-view hotel in Dubai, 6 nights, family of 4, 27/01-02/02",
+  "budget_mad": 1730
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach-view hotel in Dubai, 6 nights, family of 4, 27/01-02/02\",\"budget_mad\":1730}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 422,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 1415
+}

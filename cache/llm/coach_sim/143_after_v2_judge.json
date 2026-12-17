@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Dar Zitoun Retreat at 710 MAD/night (2,130 MAD total), said a small surcharge for the child would be fine, and asked the bot to confirm the booking and send the payment link.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted Dar Zitoun Retreat at 710 MAD/night (2,130 MAD total), said a small surcharge for the child would be fine, and asked the bot to confirm the booking and send the payment link."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Dar Zitoun Retreat at 710 MAD/night (2,130 MAD total), said a small surcharge for the child would be fine, and asked the bot to confirm the booking and send the payment link.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1817,
+  "out": 92,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009108,
+ "latency_ms": 1780
+}

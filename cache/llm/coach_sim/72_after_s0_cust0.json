@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok thanks for correcting the total but that hotel is gone anyway. do you actually have another hotel with a pool and spa for 13-17 Nov under 5170 mad/night? name and total price pls\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "ok thanks for correcting the total but that hotel is gone anyway. do you actually have another hotel with a pool and spa for 13-17 Nov under 5170 mad/night? name and total price pls",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok thanks for correcting the total but that hotel is gone anyway. do you actually have another hotel with a pool and spa for 13-17 Nov under 5170 mad/night? name and total price pls\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 416,
+  "out": 80,
+  "cache_read": 1066,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003477,
+ "latency_ms": 1803
+}

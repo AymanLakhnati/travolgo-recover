@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Merci d'être honnête. Mais non, je préfère payer sur place, c'est comme ça. Je vais réserver directement avec l'hôtel. Bonne journée\",\"status\":\"left\"}",
+ "data": {
+  "message": "Merci d'être honnête. Mais non, je préfère payer sur place, c'est comme ça. Je vais réserver directement avec l'hôtel. Bonne journée",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Merci d'être honnête. Mais non, je préfère payer sur place, c'est comme ça. Je vais réserver directement avec l'hôtel. Bonne journée\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1163,
+  "out": 71,
+  "cache_read": 1072,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006286,
+ "latency_ms": 1437
+}

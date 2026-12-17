@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the hotel but refused the mandatory online prepayment and left to book directly with the hotel, even after the bot corrected the price downward.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer accepted the hotel but refused the mandatory online prepayment and left to book directly with the hotel, even after the bot corrected the price downward."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the hotel but refused the mandatory online prepayment and left to book directly with the hotel, even after the bot corrected the price downward.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1242,
+  "out": 66,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006288,
+ "latency_ms": 1259
+}

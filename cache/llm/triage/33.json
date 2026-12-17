@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"Casablanca city-center hotel, 5 nights 11-16 Nov, couple with child\",\"budget_mad\":1270}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "Casablanca city-center hotel, 5 nights 11-16 Nov, couple with child",
+  "budget_mad": 1270
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"Casablanca city-center hotel, 5 nights 11-16 Nov, couple with child\",\"budget_mad\":1270}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 437,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 1543
+}

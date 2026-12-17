@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 480 per night is a lot. I saw something similar for 380 on Booking\",\"lost_revenue_mad\":1920,\"recoverability\":52,\"summary\":\"The customer rejected the 480 MAD nightly price after seeing 380 on Booking, and the bot offered no cheaper option, only a pricier 3-star upgrade.\",\"reasoning_steps\":[\"Solo traveller wanted a sea-view Dubai room for 4 nights, with a stated cap of 320 per night.\",\"The bot offered a 2-star Al Barsha hotel at 480 MAD, over budget and with no sea view.\",\"The pay-at-hotel question was deflected, but the customer moved on to price.\",\"The customer cited 380 on Booking; the bot offered no cheaper match or price flexibility.\",\"Price is the proximate rejection, beating payment friction, which the customer did not pursue further.\",\"1920 MAD lost; this is a price shopper with a 100 MAD gap, so a moderate win-back chance with a cheaper offer.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "hmm 480 per night is a lot. I saw something similar for 380 on Booking",
+  "lost_revenue_mad": 1920,
+  "recoverability": 52,
+  "summary": "The customer rejected the 480 MAD nightly price after seeing 380 on Booking, and the bot offered no cheaper option, only a pricier 3-star upgrade.",
+  "reasoning_steps": [
+   "Solo traveller wanted a sea-view Dubai room for 4 nights, with a stated cap of 320 per night.",
+   "The bot offered a 2-star Al Barsha hotel at 480 MAD, over budget and with no sea view.",
+   "The pay-at-hotel question was deflected, but the customer moved on to price.",
+   "The customer cited 380 on Booking; the bot offered no cheaper match or price flexibility.",
+   "Price is the proximate rejection, beating payment friction, which the customer did not pursue further.",
+   "1920 MAD lost; this is a price shopper with a 100 MAD gap, so a moderate win-back chance with a cheaper offer."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS9ggKEAgkGAI4AUIIdGhpbmtpbmcSDALZvwfyQH93ZlZHsBoMibJtZJjDCXSUiJhvIjCtyGFP93+G4By3P05cDEwwkqVezUx0WTrUmpI8vjU+Dt6EngHuExrPupdTw1G2OJMqkwhFz319Om5QCnnV7US8GntInb9IYhBdq7vBJelhKD6cnBgj5vVear3dXBYOzU/SgBpibpf53hTkIyBa11MstQKfe5kMGe42nfk6h+4yswtIAR/qzzpYBYd/D9q5g0fUy5+ivo/TziHG0mg8eOdhh1TGQF/Z6qKJPIa/WEwgH3v4g430D2UaEsEbdJ/zdtgppEdTxEIdIqBLt1S6sHtyHLJt0Lq/R1OYNUpH2Fv+Ga5MWAtpbzq3lvb3O8L9OqxUYixdko/JCUmGbx1rNhkxRp1Asdp44hI0Amik0Gf2TP+HRN0R486OPoxiAxMoriFgtWSm2fh/Qdk/PF8LH561XEV1+K/pPYauUHS1FheW8751urT/XbZ57aqoQsVPno8JvaDTakz/KZAFv8Cb3k/1d5TIwGxQ+gIEIoGU4AuUDkQmBUKylRCrz2N0AEV2c7NtKsuds5efmg/+lWM+EZZFs6UGWcHJzsB1ucFjQiTvfk4YriCc2PYzAE5QT4hAaFdGMe5l04/EUp3gsJinlhuiRs9Yn2ilocJ/ClRZtGzuFXOsskkBW9ZrRELrrR7RIAvHyf35PFfCUQAnAuLsGx7CC2Yj+VyibVu1x5PSs2jfZT1mo/bi5RPFlGPeUgDYWp5QjwVfFyeXpfF48DFSYcvm5Vnd2g5y87KFKGAp7h+s/xHeDzSTrnKNWLhQ9u3j3iQ3SoLNZM2zCiUXysD1AqdP47W71hlT0wRJq56OdRv11FwVF3Ogi4al7FB9dfGmhyj1Bd9gmQK+lprKZpGuHDXhKKLwUCn3t5nLfwynO47NrfBj7xjPyFRZ/zkjaRItOYsrREEv1uGui+UsUO3hMGxxIsazxbVXRAYEpeyjiWgY/U6vJVriI0HIRTxKz8Tof6zeD798wtGQsojY4rsbiXVcU7EltWpSOZswnY75xAekOMbR2ztXAfZg7ZuGoC33txFb/GXAkdN70EcRmIqtpFhHvwQqWllgL98Oa6dSZ7iRUTrToPBvn6WfbV1bVZ9tFSVtq2gIlcun4x95E1yefihdzrUWFKIlchH8EOjsbzXd5ZP/tidCRMyJsv0Z0f7iTxQ4D/MwrWq/vvJV0IVvs8HU+ofUTF2EwwWegLRrJb2RzyZJbT6HWdL7xyZU0sakCHLxKb9B5ytlG4Ogu8dpRNQzxSuvWmhX8XXv1A5d+IUgd/a5fWKxnVIE5ODnb5sTmY58GEIhRvcnvBnNc2rhV2fKlFn3ZT7DsTyazDBhyD63jvr4Gzj+fl9TiDHp3Vg4fPGVS471VfuJa2H1AS7rJJiMdrKWDvHadk3RxJn7acsgXCf7/MsQYdj1REuuuGRqR4mCOgnMUvHhbB+vWsJJo8NS39X5nkMBmxgHTX0+3TmyV2sDQ1wWkBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 480 per night is a lot. I saw something similar for 380 on Booking\",\"lost_revenue_mad\":1920,\"recoverability\":52,\"summary\":\"The customer rejected the 480 MAD nightly price after seeing 380 on Booking, and the bot offered no cheaper option, only a pricier 3-star upgrade.\",\"reasoning_steps\":[\"Solo traveller wanted a sea-view Dubai room for 4 nights, with a stated cap of 320 per night.\",\"The bot offered a 2-star Al Barsha hotel at 480 MAD, over budget and with no sea view.\",\"The pay-at-hotel question was deflected, but the customer moved on to price.\",\"The customer cited 380 on Booking; the bot offered no cheaper match or price flexibility.\",\"Price is the proximate rejection, beating payment friction, which the customer did not pursue further.\",\"1920 MAD lost; this is a price shopper with a 100 MAD gap, so a moderate win-back chance with a cheaper offer.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 340,
+  "out": 574,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013692,
+ "latency_ms": 6197
+}

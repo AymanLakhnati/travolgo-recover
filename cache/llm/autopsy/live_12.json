@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"khayf nkhlles 3bra chat\",\"lost_revenue_mad\":1620,\"recoverability\":30,\"summary\":\"The customer feared paying through the chat and asked for hotel reviews, but the bot only gave a bare assurance, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Family of 4 wanted a Medina hotel in Marrakech for 4 nights at about 420 MAD per night.\",\"The bot offered Menara Garden Hotel at 405 MAD per night, well within budget.\",\"The customer asked for reviews and said they were afraid to pay over chat.\",\"The bot gave no reviews or proof, only 'it's real and payment is safe'; it never raised payment methods.\",\"This is trust, not payment friction or price: the customer cited fear and chose direct booking. Total quoted was 1620 MAD.\",\"Low recoverability: the customer intends to book directly; reviews and a human contact might still help.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "trust_or_safety_concern",
+  "evidence_quote": "khayf nkhlles 3bra chat",
+  "lost_revenue_mad": 1620,
+  "recoverability": 30,
+  "summary": "The customer feared paying through the chat and asked for hotel reviews, but the bot only gave a bare assurance, so they chose to book directly with the hotel.",
+  "reasoning_steps": [
+   "Family of 4 wanted a Medina hotel in Marrakech for 4 nights at about 420 MAD per night.",
+   "The bot offered Menara Garden Hotel at 405 MAD per night, well within budget.",
+   "The customer asked for reviews and said they were afraid to pay over chat.",
+   "The bot gave no reviews or proof, only 'it's real and payment is safe'; it never raised payment methods.",
+   "This is trust, not payment friction or price: the customer cited fear and chose direct booking. Total quoted was 1620 MAD.",
+   "Low recoverability: the customer intends to book directly; reviews and a human contact might still help."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"khayf nkhlles 3bra chat\",\"lost_revenue_mad\":1620,\"recoverability\":30,\"summary\":\"The customer feared paying through the chat and asked for hotel reviews, but the bot only gave a bare assurance, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Family of 4 wanted a Medina hotel in Marrakech for 4 nights at about 420 MAD per night.\",\"The bot offered Menara Garden Hotel at 405 MAD per night, well within budget.\",\"The customer asked for reviews and said they were afraid to pay over chat.\",\"The bot gave no reviews or proof, only 'it's real and payment is safe'; it never raised payment methods.\",\"This is trust, not payment friction or price: the customer cited fear and chose direct booking. Total quoted was 1620 MAD.\",\"Low recoverability: the customer intends to book directly; reviews and a human contact might still help.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 364,
+  "out": 345,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009208,
+ "latency_ms": 3909
+}

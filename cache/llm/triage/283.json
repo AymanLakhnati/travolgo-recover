@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Casablanca, 07/01 to 13/01 (6 nights), couple, max 460 MAD/night\",\"budget_mad\":460}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel in Casablanca, 07/01 to 13/01 (6 nights), couple, max 460 MAD/night",
+  "budget_mad": 460
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Casablanca, 07/01 to 13/01 (6 nights), couple, max 460 MAD/night\",\"budget_mad\":460}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 468,
+  "out": 72,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 1439
+}

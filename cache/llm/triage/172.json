@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca hotel, 1 night, 2 adults + 1 child, 1 room, 27-28 Dec\",\"budget_mad\":460}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Casablanca hotel, 1 night, 2 adults + 1 child, 1 room, 27-28 Dec",
+  "budget_mad": 460
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca hotel, 1 night, 2 adults + 1 child, 1 room, 27-28 Dec\",\"budget_mad\":460}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 368,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 917
+}

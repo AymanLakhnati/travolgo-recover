@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"budget hotel room in Marrakech medina, 2 nights 19-21/11, solo, breakfast question\",\"budget_mad\":460}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "budget hotel room in Marrakech medina, 2 nights 19-21/11, solo, breakfast question",
+  "budget_mad": 460
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"budget hotel room in Marrakech medina, 2 nights 19-21/11, solo, breakfast question\",\"budget_mad\":460}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 361,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8e-05,
+ "latency_ms": 1050
+}

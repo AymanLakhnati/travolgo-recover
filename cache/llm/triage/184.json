@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"riad in Marrakech, 3 nights 10-13 Jan, family of 4\",\"budget_mad\":380}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "riad in Marrakech, 3 nights 10-13 Jan, family of 4",
+  "budget_mad": 380
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"riad in Marrakech, 3 nights 10-13 Jan, family of 4\",\"budget_mad\":380}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 1113
+}

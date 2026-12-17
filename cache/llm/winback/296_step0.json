@@ -1,0 +1,45 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSkQkKEAgkGAI4AUIIdGhpbmtpbmcSDGpVWUvQMTSwAkbYARoM2HvxFioEb2T2FnoAIjB4wyciygpIJZ4VWW4eqN3QoBR4UaG099AChgnzcX1taihw3riAWQcecoye4BvIXzYqrgi0BFGoejWDT70k5vdcx8HUMXN6RaNGpMdhpcLfKijQbkH5HdcKxYAACYxSWzrv/1BzkDEyMXukY9ng32DitkCgK+1a7kKGlqODxPp2Mwyq7KY4AhU9e8GUI6pwuFhuGUUlkKuBPDHryxlYWLm7U6A8kph1jAgdg64oUzIFLGlprVnv1wHpue91Dv7E6UAVANBKA7adQgHd5ToCUq08vvv9vwSeB7fOgdr3UGQ6SReH4IijTTY6S7Xe4uVvWTdUSxbm2OOLuQoUkwMpJAP5MllaYueK4WBp9gaF+s8JsG5p+S4Pz876zSKBlpaqCyuWsjCpDIKq55GrEqkSnKvjhZgEESIF4Ed91yK938a8gH4g8Z8UWTcUMrUYGNHnevEkatGK5TAr7tP5vk5i/flpmAcX8PEgUKCZA5x0igVh2xbaAovPQq+13JbRvfygtmEDVYffjNCAXiicdcV0mR5oHEmHTUVAaW+eJqIm6j/ARw+lte9/Eg8DT7Prrf3vkqnTwGSM/EJdDXMexC88qnxVjPe/BF/Wxpu1GZgZZ97jKxxAqlZQSnrv+1QyOnEn0uRF/cWNqHFAbf9XH7EWGfuFYfTzjOXvuUGSEaweYPA/O+j/88Je9GRqQSbMF2PmaKSkFsdqJXJQEnxqVJYipqtBKbllfhIQicOH9DMQ9MWBDp+MgO1gVzWpnEXvYTo06sG7/THLfXUiPXPwJ8DFzQCWnUFfGigF/gUpHRQuC++h4BS9c+vujI7M8l20wuUyolgPIl8QbVv8pPquZ16bBRajBHUX/26+BFDfFUSWQ1vsFj8DZi1jRxTCCn9Z+YHfEGj313bjzDe6zIWA8CHc/rvKVccP/SPYR71T7YGG0TSjw/BcjV/57ZcyFMkTNOx2QDewMRGGb7I7TR2ck+xyPhxewCmUL0C+SXGN7Z2GsgCkdDVdXo4kJmEIzDwEuvW49KGIFEmo5VfApKkRQDr81ugo4Skta+V0THGAUivV0YXFymux7khKqzKeiWAngzi8wbu1gyau0MzqwITzMZl7c3FoBxGqRFKkYLDsDN2DZFxkstynm62F6c8NH4+a3CH5f4SfVrJkRnRNnDLhV8Ry+EHx+s3paLpfJmDT0yQ5hNQjk7RGtuvNtyCOqXxey8MKleyOFXzjrlEkTB8poiuEGq+Snz2i7ScUsCs6THGFph14xgtzd5lk1Wb9Fj/KO8O9/R9dhHwyMnFdrELg4/Z60ZhD346kM3ojRNZ2zuRcU0ljUwB7JQ7KS3ToJa3XpGPf34L714NNBjabzl4I37QPinUtTLk/6Auq9h2fp/NXnp191thRDdcprKurjKUKV1h1vZ9JNFsTJPUBS+w+CwkCW75ufl4L7sS9iODwRlGquswQIt2cOaLjYsAGLaEOpokGhhjakxXH3e91WQ9NAJWG6CDAZRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01Jhmi19hwV4tNgquzvbnEqH",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 5,
+    "check_in": "2026-12-22",
+    "check_out": "2026-12-25"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01EUwQEqT6Yv5MX1JctBJrkg",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "name_contains": "Skyline Creek"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 639,
+  "out": 426,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011428,
+ "latency_ms": 4175
+}

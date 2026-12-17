@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Casablanca hotel, 4 nights Nov 11-15, 2 adults + 1 child, 1 room\",\"budget_mad\":710}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "Casablanca hotel, 4 nights Nov 11-15, 2 adults + 1 child, 1 room",
+  "budget_mad": 710
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Casablanca hotel, 4 nights Nov 11-15, 2 adults + 1 child, 1 room\",\"budget_mad\":710}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 413,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 1567
+}

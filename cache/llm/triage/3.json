@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"hotel in Marrakech, 2 nights 04/12-06/12, room for 2, halal-friendly\",\"budget_mad\":470}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "hotel in Marrakech, 2 nights 04/12-06/12, room for 2, halal-friendly",
+  "budget_mad": 470
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"hotel in Marrakech, 2 nights 04/12-06/12, room for 2, halal-friendly\",\"budget_mad\":470}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 543,
+  "out": 66,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000208,
+ "latency_ms": 1586
+}

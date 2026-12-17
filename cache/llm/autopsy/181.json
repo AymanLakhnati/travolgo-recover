@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"ma fihach piscine. ma kayn chi 7aja b7alha?\",\"lost_revenue_mad\":2040,\"recoverability\":55,\"summary\":\"The customer agreed to book, but the hotel turned out full; the only alternative had no pool, and the bot offered nothing similar.\",\"reasoning_steps\":[\"Customer wanted one room in Casablanca for 4 nights over New Year, budget about 1100 MAD a night.\",\"They accepted Mers Sultan Grand Hotel at 970 MAD, but the bot then said it was full.\",\"The bot offered only Corniche Plaza, which lacks the pool they wanted, then said nothing else was available.\",\"This is not a price problem: the replacement was cheaper. The failure was a poor alternative after a sold-out hotel.\",\"Last quoted price was 510 MAD x 4 nights, so about 2040 MAD lost.\",\"Moderately recoverable: intent was strong, but New Year availability is tight and 'wakha safi' signals resignation.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "ma fihach piscine. ma kayn chi 7aja b7alha?",
+  "lost_revenue_mad": 2040,
+  "recoverability": 55,
+  "summary": "The customer agreed to book, but the hotel turned out full; the only alternative had no pool, and the bot offered nothing similar.",
+  "reasoning_steps": [
+   "Customer wanted one room in Casablanca for 4 nights over New Year, budget about 1100 MAD a night.",
+   "They accepted Mers Sultan Grand Hotel at 970 MAD, but the bot then said it was full.",
+   "The bot offered only Corniche Plaza, which lacks the pool they wanted, then said nothing else was available.",
+   "This is not a price problem: the replacement was cheaper. The failure was a poor alternative after a sold-out hotel.",
+   "Last quoted price was 510 MAD x 4 nights, so about 2040 MAD lost.",
+   "Moderately recoverable: intent was strong, but New Year availability is tight and 'wakha safi' signals resignation."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSiQkKEAgkGAI4AUIIdGhpbmtpbmcSDGTiWY5/IPtC3Ou2hxoM3+kUx8g5vanKE3vNIjDZ1xro/jWpQS7gYKR4BKNynk+z8l1W68ctc5t3iBnYsS8MJnSXHZ/BjwFv52cEi8MqpginJRh7AcKe3mKB97kiq3zJBYLGntUn9JawRXo3iSSiWp0FenJunc4UXUMy5RRXoMKaatJ5nW7IgQnpSg1DfjztEPpx7MwvqZ1x3CyVvDb6UhrrM7ZairHObulgNrq9XZfRqW/bcSsomn/+B5PhuzCVSWeWiZpEFAjeY5uOwO7lDkr/wh96+xSnOo4hl1ddIuB1QNuqhEvUZVI01b3rihPfid23a+NHkXndyyRtnV+LjkcG5uhFxcc5qiboabvQbcVyRx59KzHOS0eXq3/jzh2t+r51zfPz//BAB+URMJ5TguLqUicuqeYUVqBGTU5qDx72ejmWOwOQICuR0IiTcSt0uEPEhVJfarObKx3hQzyQ/pM0NotauwUD031LYCGbqz34H8vJBGbYRZ+2tsqxoQAXzSbcgGDSjiz6LlDwEBsmj0ybcPCRC+56Xy/La8BXzXX5RVvIEgyUE7AdJvVtDqsENKiCNImXn7HlkfQwn17tCVA0E3YtaEUARl47Mqad0BG2tJ24i0QcHcDKFiTntuAGoQIJR17/oq5t9mWuUV1UhwvPQ+BWgKaILU5z1r9nnLn1zOTlIbn2N4SkVVkS1x8jlYajXEg0Yz5MIlK1MNzdWHn0vLW6+4OEK9G+2fE6msknfO7QvErIBEc/buOpNsJ4ZgosrttvVAMymBeXo05dC8vEBLa8pYk+cUyp6qT2dW797fdLRzjPkwhr22G/Ug9JgHsh7n9QlEWKkbGN8QD/DjQZJrhC3w1v49eR1SzMAugpXMFDswViJSGOeib8QXOa66Pm8siB6VGEUPGBtp6hSfFwBs11fYTuBND6snVIMWW0BS72U02rJ9yQB5mZLtjXtd2NiRnmH7uto9huIrJls8ik0rCtH+9d2Sy/D2GlHWDzWdB8sQWQCdb0MboAZkrrYk2IMgHV6flIERulRKjqDrBVdh9aNWw/gGCnZnel3f5XSgj4fdP5QiFrjjqCfVzFwUb5MU2B5l8t3c284wJ2H/A0gX029dOj5bt+91PvJngQ/hLKhinKpX4PHdYzGEB91TL2O0ZfCy8f4DgBc2iXVDPklHreAeHjj7oXCZNG7mcPLIQgYhgUhDNU+fLti6KB3L/dYPBFE8BIMrHMKV/CdlBOfCiTQG8hmON34Ex+qnqq028LaEET+Wg2TaFMyEzNONL1j2IIfzCGYwPUE4HS3F4Keod9kTWmJTMKjDkDRqUXKM98FE4Th/Lp3RCUoBtrs3rdH/QaVFcj9lGx6ugIwcrnc74N2nKpO8NH8ENaT+REBdlLn7543XhuNdyHYEMeCD/1mTXie7Bdc9I1HrE9MtuOEIWrAFsmJ3Kp2MGgdlM1gB2yS2MHXW11AwaLIPEcghno8PCBv2m19Zv/0aHCMEkR1caD1CbQ3HnfoOLZ5rMGd5GFkFoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"ma fihach piscine. ma kayn chi 7aja b7alha?\",\"lost_revenue_mad\":2040,\"recoverability\":55,\"summary\":\"The customer agreed to book, but the hotel turned out full; the only alternative had no pool, and the bot offered nothing similar.\",\"reasoning_steps\":[\"Customer wanted one room in Casablanca for 4 nights over New Year, budget about 1100 MAD a night.\",\"They accepted Mers Sultan Grand Hotel at 970 MAD, but the bot then said it was full.\",\"The bot offered only Corniche Plaza, which lacks the pool they wanted, then said nothing else was available.\",\"This is not a price problem: the replacement was cheaper. The failure was a poor alternative after a sold-out hotel.\",\"Last quoted price was 510 MAD x 4 nights, so about 2040 MAD lost.\",\"Moderately recoverable: intent was strong, but New Year availability is tight and 'wakha safi' signals resignation.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 492,
+  "out": 596,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01474,
+ "latency_ms": 6164
+}

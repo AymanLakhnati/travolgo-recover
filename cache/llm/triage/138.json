@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"family hotel with pool in Marrakech, 3 nights, 26/11-29/11\",\"budget_mad\":530}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "family hotel with pool in Marrakech, 3 nights, 26/11-29/11",
+  "budget_mad": 530
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"family hotel with pool in Marrakech, 3 nights, 26/11-29/11\",\"budget_mad\":530}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 450,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 866
+}

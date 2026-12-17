@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"Once the bot switched to Darija, the customer explicitly accepted Falcon Residence at 5760 MAD for 2 rooms from 21 to 27/12 and asked for the payment link to pay and confirm.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "Once the bot switched to Darija, the customer explicitly accepted Falcon Residence at 5760 MAD for 2 rooms from 21 to 27/12 and asked for the payment link to pay and confirm."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"Once the bot switched to Darija, the customer explicitly accepted Falcon Residence at 5760 MAD for 2 rooms from 21 to 27/12 and asked for the payment link to pay and confirm.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1666,
+  "out": 86,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008384,
+ "latency_ms": 1440
+}

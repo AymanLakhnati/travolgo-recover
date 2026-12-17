@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"beach-like hotel with pool in Dubai, 2 rooms, 4 nights 22-26 Dec\",\"budget_mad\":3080}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "beach-like hotel with pool in Dubai, 2 rooms, 4 nights 22-26 Dec",
+  "budget_mad": 3080
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"beach-like hotel with pool in Dubai, 2 rooms, 4 nights 22-26 Dec\",\"budget_mad\":3080}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 295,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.4e-05,
+ "latency_ms": 1410
+}

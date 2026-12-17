@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok envoyez le lien, je tente. mais si c'est pas dispo je suis remboursé direct hein ? confirmez moi ça svp\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "ok envoyez le lien, je tente. mais si c'est pas dispo je suis remboursé direct hein ? confirmez moi ça svp",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok envoyez le lien, je tente. mais si c'est pas dispo je suis remboursé direct hein ? confirmez moi ça svp\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1029,
+  "out": 64,
+  "cache_read": 1026,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005601,
+ "latency_ms": 1929
+}

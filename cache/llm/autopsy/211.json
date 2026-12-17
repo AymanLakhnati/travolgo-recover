@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"ألو؟؟ في أحد؟\",\"lost_revenue_mad\":2000,\"recoverability\":55,\"summary\":\"The customer asked to hold the room until tonight, chased twice, and the bot replied about 16 hours later, after the hold deadline had passed.\",\"reasoning_steps\":[\"Family of three wanted a family-friendly Casablanca hotel for 2 nights, about 1090 MAD per night.\",\"Bot quoted Anfa Beach Hotel at 1000 MAD per night; the customer accepted the vague pay-at-hotel answer.\",\"Customer asked to hold the room until tonight to check with family, then the bot went silent.\",\"Two chasers and gaps of about 16 hours overall show latency, not payment, as the proximate cause.\",\"The quote was 2000 MAD total for 2 nights and 1 room.\",\"Moderately recoverable: interest was real, but the requested hold deadline was missed and the family may have booked elsewhere.\"]}",
+ "data": {
+  "drop_turn": 9,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "ألو؟؟ في أحد؟",
+  "lost_revenue_mad": 2000,
+  "recoverability": 55,
+  "summary": "The customer asked to hold the room until tonight, chased twice, and the bot replied about 16 hours later, after the hold deadline had passed.",
+  "reasoning_steps": [
+   "Family of three wanted a family-friendly Casablanca hotel for 2 nights, about 1090 MAD per night.",
+   "Bot quoted Anfa Beach Hotel at 1000 MAD per night; the customer accepted the vague pay-at-hotel answer.",
+   "Customer asked to hold the room until tonight to check with family, then the bot went silent.",
+   "Two chasers and gaps of about 16 hours overall show latency, not payment, as the proximate cause.",
+   "The quote was 2000 MAD total for 2 nights and 1 room.",
+   "Moderately recoverable: interest was real, but the requested hold deadline was missed and the family may have booked elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS+QcKEAgkGAI4AUIIdGhpbmtpbmcSDBV6c+Ca/tScFg4SkRoM4Squvuk0eysn0UGiIjDSZY0J43xieLN1d47DrJ5SGqmXHW9k/e8zTVAJmrKOB6APu9xTzA9kbTFPerNRPi4qlgczql6/QusmWK6LUO1ycPSx7AGgfqTgM7Qp90gFLOowQlMWkQ3cU253/gloDrMYPS4PYW5uU71fqdYcXYRDZFqUkPAA6tgtxn5+gDcwhlayhiV6u5Kfff2z8sGI3swpdsHMNquqQBw+FD0j5iqS3vUDQerocSYA5VRXMVnS2FUVOb+zlUnNX48Q92IZqPPTtx5xvjUcjhP+iRahChs49rYTyvkKTjVrWXRItG8O3kbglGLs998wt6ON+CBJRENnuO2JLTcqSKTJut0IEvCHuXVq5s2pIZTBON9YQNJgGhdRvhYKok3W0WaH7DycmXHSTTkr1RVbOG6hXE/1u9xyh8Jvybp35jk04K6F3+zg0rNWD8hOzdPNjyiyckXrOK2CwSefQx27jaDLFNtu183T4mZFApCDKl8BeZqUj1ofmWc16PxoEeZnah7OGM8/ryPtD/mcCRA/FAPTQJIsPB+YwIAP76T1EiPIfLrZmKKoTPLtEC0VCTicuqNDReO87ZrbfHbOaslbjdnfinzW6nn9qFoO02OyXXhADxVAOpl0zFjJBFPOqtOZIbcX2Js1iRVMAcYLSrweYuHc3At0hF5Volj93526KIIQeTUfvxUP/6shLzSdd+RaYy7z5Lrxmno1BfDmH3G2RE6f4Wb65mj/toFvECt+jpM0jo/lw16WzKRMurA7ot2p45HcOBonReRNtQ4jut9pS7tViDjevfE2gLYZMseSrFfhzbtiLJdGRLLxpWtQBgcep11S0Vh+USvfoMaJjrx7K3nKnNYDCQIw5c7bXThGTAVsTvWNFzD+h9n8Flq+Hi3JOanoGCkBke3lw8zC36CqKZzgp/DVR0rvH2C9ZfvYZoJpu0PVAXcGbmdQGz8fBKRxdn0pGDF94KLV8wi/kUjAZpQRmdl+wbbYkVzOPhzIDIDuDRP+3G+HW+/HQ/VCTSrm2UiuZBdps8+XitSaSEffSlfBEI7tfbWXX5hVLbg9Dr0iSdJqXvPx1D/FprkdJmajG4CnJpzbCnRkvWL3gqRTT2naX0sKuoiFZf5eQn2wwNpIYN95QTmI5ZOykeZkcobOMtqFEPaC9MfQekU3TIAaFP9rEGCiGCZsCtuwMJxjtGRRRpN39UNJX3BP/8/3libG3wOS1jRFcAPDZD9xzHUtOlKDjxSJ13o/ef9MtrL9B/VCIVwMoJhWDtmTQWB3Us4Wgl/g+y9/ltggs85K/2+j0bEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"ألو؟؟ في أحد؟\",\"lost_revenue_mad\":2000,\"recoverability\":55,\"summary\":\"The customer asked to hold the room until tonight, chased twice, and the bot replied about 16 hours later, after the hold deadline had passed.\",\"reasoning_steps\":[\"Family of three wanted a family-friendly Casablanca hotel for 2 nights, about 1090 MAD per night.\",\"Bot quoted Anfa Beach Hotel at 1000 MAD per night; the customer accepted the vague pay-at-hotel answer.\",\"Customer asked to hold the room until tonight to check with family, then the bot went silent.\",\"Two chasers and gaps of about 16 hours overall show latency, not payment, as the proximate cause.\",\"The quote was 2000 MAD total for 2 nights and 1 room.\",\"Moderately recoverable: interest was real, but the requested hold deadline was missed and the family may have booked elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 545,
+  "out": 510,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013232,
+ "latency_ms": 5099
+}

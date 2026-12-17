@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Golden Dune Residence at 1070 MAD/night (8560 MAD total for two rooms over four nights) and asked for the payment link to proceed with the booking.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted Golden Dune Residence at 1070 MAD/night (8560 MAD total for two rooms over four nights) and asked for the payment link to proceed with the booking."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Golden Dune Residence at 1070 MAD/night (8560 MAD total for two rooms over four nights) and asked for the payment link to proceed with the booking.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1697,
+  "out": 80,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008388,
+ "latency_ms": 2266
+}

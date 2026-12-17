@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"Hmm 460 la nuit c'est cher. J'ai vu mieux pour 370 sur Booking\",\"lost_revenue_mad\":2760,\"recoverability\":62,\"summary\":\"The customer rejected Saffran Lodge at 460 MAD per night, well above their 340 MAD budget, and the bot offered no cheaper option or price match.\",\"reasoning_steps\":[\"Family of 4 wanted a halal-friendly Marrakech hotel for 6 nights, max 340 MAD per night.\",\"The bot offered Saffran Lodge at 460 MAD per night, about 35% over budget.\",\"The customer objected and cited a 370 MAD price on Booking; the bot just defended its offer.\",\"This is price, not availability: an option was found, and the customer rejected its cost.\",\"The 2760 MAD total quoted for 6 nights is lost.\",\"Moderately recoverable: polite exit, and a cheaper family room near 340-370 could win them back.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "Hmm 460 la nuit c'est cher. J'ai vu mieux pour 370 sur Booking",
+  "lost_revenue_mad": 2760,
+  "recoverability": 62,
+  "summary": "The customer rejected Saffran Lodge at 460 MAD per night, well above their 340 MAD budget, and the bot offered no cheaper option or price match.",
+  "reasoning_steps": [
+   "Family of 4 wanted a halal-friendly Marrakech hotel for 6 nights, max 340 MAD per night.",
+   "The bot offered Saffran Lodge at 460 MAD per night, about 35% over budget.",
+   "The customer objected and cited a 370 MAD price on Booking; the bot just defended its offer.",
+   "This is price, not availability: an option was found, and the customer rejected its cost.",
+   "The 2760 MAD total quoted for 6 nights is lost.",
+   "Moderately recoverable: polite exit, and a cheaper family room near 340-370 could win them back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"Hmm 460 la nuit c'est cher. J'ai vu mieux pour 370 sur Booking\",\"lost_revenue_mad\":2760,\"recoverability\":62,\"summary\":\"The customer rejected Saffran Lodge at 460 MAD per night, well above their 340 MAD budget, and the bot offered no cheaper option or price match.\",\"reasoning_steps\":[\"Family of 4 wanted a halal-friendly Marrakech hotel for 6 nights, max 340 MAD per night.\",\"The bot offered Saffran Lodge at 460 MAD per night, about 35% over budget.\",\"The customer objected and cited a 370 MAD price on Booking; the bot just defended its offer.\",\"This is price, not availability: an option was found, and the customer rejected its cost.\",\"The 2760 MAD total quoted for 6 nights is lost.\",\"Moderately recoverable: polite exit, and a cheaper family room near 340-370 could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 347,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009176,
+ "latency_ms": 3876
+}

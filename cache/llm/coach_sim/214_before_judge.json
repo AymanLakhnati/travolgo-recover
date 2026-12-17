@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer explicitly declined to pay because neither availability nor the refund policy could be confirmed, and said they would contact the hotel directly instead.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer explicitly declined to pay because neither availability nor the refund policy could be confirmed, and said they would contact the hotel directly instead."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer explicitly declined to pay because neither availability nor the refund policy could be confirmed, and said they would contact the hotel directly instead.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 2003,
+  "out": 64,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009292,
+ "latency_ms": 2250
+}

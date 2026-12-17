@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"family hotel in Casablanca, 2 nights 06/12-08/12, 2 adults and a child\",\"budget_mad\":1090}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "family hotel in Casablanca, 2 nights 06/12-08/12, 2 adults and a child",
+  "budget_mad": 1090
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"family hotel in Casablanca, 2 nights 06/12-08/12, 2 adults and a child\",\"budget_mad\":1090}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 468,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.9e-05,
+ "latency_ms": 1467
+}

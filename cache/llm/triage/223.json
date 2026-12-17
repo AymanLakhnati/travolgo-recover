@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"room in Marrakech, 2 nights 12/01-14/01, family of 3\",\"budget_mad\":730}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "room in Marrakech, 2 nights 12/01-14/01, family of 3",
+  "budget_mad": 730
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"room in Marrakech, 2 nights 12/01-14/01, family of 3\",\"budget_mad\":730}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 417,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 942
+}

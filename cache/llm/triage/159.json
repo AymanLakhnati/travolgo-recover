@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"family hotel in Marrakech, 11-14 Dec, 3 nights, 4 guests, chambre\",\"budget_mad\":800}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "family hotel in Marrakech, 11-14 Dec, 3 nights, 4 guests, chambre",
+  "budget_mad": 800
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"family hotel in Marrakech, 11-14 Dec, 3 nights, 4 guests, chambre\",\"budget_mad\":800}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 403,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 1161
+}

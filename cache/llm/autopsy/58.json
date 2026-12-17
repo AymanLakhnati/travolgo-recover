@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"460 f lila ghali bzaf. chfit wahed b7alha b 370 f Booking\",\"lost_revenue_mad\":3220,\"recoverability\":55,\"summary\":\"The customer rejected the 460 MAD/night price as too expensive versus a 370 MAD Booking listing, and the bot offered no cheaper option or flexibility.\",\"reasoning_steps\":[\"Customer wanted Marrakech, 7 nights for a family of 4, breakfast, budget around 320 MAD per night.\",\"Bot offered Palmeraie Lodge at 460 MAD per night, 3220 MAD total, well over budget.\",\"Customer called it very expensive and cited a similar hotel at 370 on Booking.\",\"Bot just agreed prices are high and repeated the same hotel; no cheaper alternative offered.\",\"Price beats poor alternatives: an option was found, and its price was explicitly rejected.\",\"3220 MAD at stake; moderate recoverability since a sub-400 offer or price match could win them back.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "460 f lila ghali bzaf. chfit wahed b7alha b 370 f Booking",
+  "lost_revenue_mad": 3220,
+  "recoverability": 55,
+  "summary": "The customer rejected the 460 MAD/night price as too expensive versus a 370 MAD Booking listing, and the bot offered no cheaper option or flexibility.",
+  "reasoning_steps": [
+   "Customer wanted Marrakech, 7 nights for a family of 4, breakfast, budget around 320 MAD per night.",
+   "Bot offered Palmeraie Lodge at 460 MAD per night, 3220 MAD total, well over budget.",
+   "Customer called it very expensive and cited a similar hotel at 370 on Booking.",
+   "Bot just agreed prices are high and repeated the same hotel; no cheaper alternative offered.",
+   "Price beats poor alternatives: an option was found, and its price was explicitly rejected.",
+   "3220 MAD at stake; moderate recoverability since a sub-400 offer or price match could win them back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"460 f lila ghali bzaf. chfit wahed b7alha b 370 f Booking\",\"lost_revenue_mad\":3220,\"recoverability\":55,\"summary\":\"The customer rejected the 460 MAD/night price as too expensive versus a 370 MAD Booking listing, and the bot offered no cheaper option or flexibility.\",\"reasoning_steps\":[\"Customer wanted Marrakech, 7 nights for a family of 4, breakfast, budget around 320 MAD per night.\",\"Bot offered Palmeraie Lodge at 460 MAD per night, 3220 MAD total, well over budget.\",\"Customer called it very expensive and cited a similar hotel at 370 on Booking.\",\"Bot just agreed prices are high and repeated the same hotel; no cheaper alternative offered.\",\"Price beats poor alternatives: an option was found, and its price was explicitly rejected.\",\"3220 MAD at stake; moderate recoverability since a sub-400 offer or price match could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 358,
+  "out": 363,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009544,
+ "latency_ms": 4812
+}

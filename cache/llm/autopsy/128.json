@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ممكن بالدارجة؟ ما فهمتش\",\"lost_revenue_mad\":2010,\"recoverability\":65,\"summary\":\"The customer wrote in Darija and explicitly asked for Darija, but the bot kept replying in English, so the customer left without understanding the offer.\",\"reasoning_steps\":[\"Customer wanted a halal room in Casablanca, 3 nights from 07/12, solo, about 780 MAD per night.\",\"Bot replied in English and offered Ain Diab Grand Hotel at 670 MAD, within budget.\",\"Customer asked for Darija and said they did not understand; the bot answered 'Sure!' but stayed in English.\",\"Language beats price or availability: the offer fit the budget, and the only stated problem was comprehension.\",\"Quote: 'ممكن بالدارجة؟ ما فهمتش'; at stake 670 x 3 = 2010 MAD.\",\"Fairly recoverable: an in-budget match already exists, so a Darija follow-up could close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "ممكن بالدارجة؟ ما فهمتش",
+  "lost_revenue_mad": 2010,
+  "recoverability": 65,
+  "summary": "The customer wrote in Darija and explicitly asked for Darija, but the bot kept replying in English, so the customer left without understanding the offer.",
+  "reasoning_steps": [
+   "Customer wanted a halal room in Casablanca, 3 nights from 07/12, solo, about 780 MAD per night.",
+   "Bot replied in English and offered Ain Diab Grand Hotel at 670 MAD, within budget.",
+   "Customer asked for Darija and said they did not understand; the bot answered 'Sure!' but stayed in English.",
+   "Language beats price or availability: the offer fit the budget, and the only stated problem was comprehension.",
+   "Quote: 'ممكن بالدارجة؟ ما فهمتش'; at stake 670 x 3 = 2010 MAD.",
+   "Fairly recoverable: an in-budget match already exists, so a Darija follow-up could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ممكن بالدارجة؟ ما فهمتش\",\"lost_revenue_mad\":2010,\"recoverability\":65,\"summary\":\"The customer wrote in Darija and explicitly asked for Darija, but the bot kept replying in English, so the customer left without understanding the offer.\",\"reasoning_steps\":[\"Customer wanted a halal room in Casablanca, 3 nights from 07/12, solo, about 780 MAD per night.\",\"Bot replied in English and offered Ain Diab Grand Hotel at 670 MAD, within budget.\",\"Customer asked for Darija and said they did not understand; the bot answered 'Sure!' but stayed in English.\",\"Language beats price or availability: the offer fit the budget, and the only stated problem was comprehension.\",\"Quote: 'ممكن بالدارجة؟ ما فهمتش'; at stake 670 x 3 = 2010 MAD.\",\"Fairly recoverable: an in-budget match already exists, so a Darija follow-up could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 319,
+  "out": 366,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009448,
+ "latency_ms": 4050
+}

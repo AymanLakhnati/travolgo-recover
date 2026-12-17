@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"hotel in Dubai, 3 nights 22-25/11, 2 guests, halal, budget-limited\", \"budget_mad\": 2640}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Dubai, 3 nights 22-25/11, 2 guests, halal, budget-limited",
+  "budget_mad": 2640
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"hotel in Dubai, 3 nights 22-25/11, 2 guests, halal, budget-limited\", \"budget_mad\": 2640}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 439,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.9e-05,
+ "latency_ms": 1230
+}

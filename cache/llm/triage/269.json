@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Casablanca, 3 nights 02/01-05/01, solo traveler, spa wanted\",\"budget_mad\":730}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Casablanca, 3 nights 02/01-05/01, solo traveler, spa wanted",
+  "budget_mad": 730
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Casablanca, 3 nights 02/01-05/01, solo traveler, spa wanted\",\"budget_mad\":730}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 432,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.6e-05,
+ "latency_ms": 984
+}

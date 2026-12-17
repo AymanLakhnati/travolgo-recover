@@ -1,0 +1,33 @@
+{
+ "text": "Desert Rose Beach Hotel 5★ halal at 1930, within budget.",
+ "data": null,
+ "content": [
+  {
+   "text": "Desert Rose Beach Hotel 5★ halal at 1930, within budget.",
+   "type": "text"
+  },
+  {
+   "id": "toolu_01RNabqWXksM2x9PU4nPC7si",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9,
+    "nights": 3,
+    "discount_pct": 0,
+    "rooms": 1
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1766,
+  "out": 151,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010436,
+ "latency_ms": 2224
+}

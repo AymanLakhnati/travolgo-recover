@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"واش كاين بيسين ديال الدراري؟\",\"lost_revenue_mad\":3040,\"recoverability\":78,\"summary\":\"The family was ready to book within budget, but the bot could not say whether the hotel had a kids' pool, so they left to find a clearer option.\",\"reasoning_steps\":[\"Family of 4 wanted two rooms in Casablanca for 2 nights, about 830 MAD/night, with airport shuttle.\",\"Bot found Gauthier Plaza at 760 MAD/night, within budget, and asked to confirm.\",\"Customer asked one concrete question: is there a kids' pool?\",\"Bot admitted it had no details, and the airport shuttle request also went unanswered.\",\"Price fit the budget, so missing information beats price as the cause; 3040 MAD total at stake.\",\"Highly recoverable: confirming pool and shuttle details or offering a hotel with a kids' pool should close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "واش كاين بيسين ديال الدراري؟",
+  "lost_revenue_mad": 3040,
+  "recoverability": 78,
+  "summary": "The family was ready to book within budget, but the bot could not say whether the hotel had a kids' pool, so they left to find a clearer option.",
+  "reasoning_steps": [
+   "Family of 4 wanted two rooms in Casablanca for 2 nights, about 830 MAD/night, with airport shuttle.",
+   "Bot found Gauthier Plaza at 760 MAD/night, within budget, and asked to confirm.",
+   "Customer asked one concrete question: is there a kids' pool?",
+   "Bot admitted it had no details, and the airport shuttle request also went unanswered.",
+   "Price fit the budget, so missing information beats price as the cause; 3040 MAD total at stake.",
+   "Highly recoverable: confirming pool and shuttle details or offering a hotel with a kids' pool should close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSvgcKEAgkGAI4AUIIdGhpbmtpbmcSDB+5ijdZ884fa96omRoMXpAlXawp+8ybKlnBIjArJcgS1AJzYv+VbOgyrpgqU2HnUePijZ5VNt+4Q0mkU0GiQsip8X3OmYDBQgv+6zwq2was22BAMKvNiSSQ1bUHusIK+ve/MtLATEQw24s0h1psO/Xjne4tpHp6wH3d4D3yFU16jacKjkLpKHB+3FwtBiIAgnGix981bQgFi4kLHdH6+eeHVfxhy1fQodKVkPBH+A5Kcjp1xkkOFTXI4sfEz5hF9BFEZ0uWHet1MgVGizYyMqj7DL4MS29ANMEfphM/VwXxQExlJMH6swAzXaSnIRPOM2Ykf/rfDP/uBZ2mtx/EiwkJiP2w09QdLUPXYWHITvBaHJlwhwEm76iDUM/Op3ZTKMBV3s5UGWLDiUZqHE8u7WakrVHnLe/KLXnAKwAOt5n/BnWsKUf/itc+ecAKGeYMa3HKCcLqL3OKiz4OEKMmTxwaKZRq+ErQGEqM8hx0Z7IaF5soO8iiThjImn6TbsGfHDo6TrhnL88nf+PBYqPQqPHWEDAxnL7a2G4/AlEPKmgjTLOwQql5F/xU85Caza1ObraYM/OLtHTUf/ldRIPIyc8SiZd6MB1rJH4thMv+CN7KnvvW+ea+wTrvab9lJXh4wBVQL3aMg7YhIwK1IaGMySS5NnYbhBlAI8sPBY0H7XEJIMETfMjMp56gD1BwET6pej4C6KVrfENa+fEAOn341tpP3Mn+HLTB84qOVsO38/JpL8EgNOgGn/8OZn3FIAVZ8ORnav95Yf0XAKGSfoB/eeR/ytWRDAFL+EwgNDYqfhz3+tGLZZfdbDjDnqfawFtesyQgmR/o8gIOvWRkaJV+eq/ohqp3ZNOnirFnQwardrOe7eBHZHZy8XpjnzFd/yof+fz555+i1NJ2UoJfb1gwOX0DAyAy2b9mX7bCmx+duiI8jHYtgWQ8ozdPUQtMk/JUFkRdciFvLWKi7UCyQBwfKOSxOyAR9Yn7vcrPFMR4bKBLwGqAw8W62TY/gYWU1xKSS8v0PBnSpEeWrFDfYmNAJF5TkBJ5t3lgKd0ZaAvGkO36Y74qvRGZJC0vbY1WNSvUi0s+//lfDi6YyYWNjwSz/d9S00NswAsePEIMKhcuhDRf0uOiagQTAnTV1vuY69QJJnP1gN+m1srE8XpyChLAvfX6Tx/do1glFw8pJQSdhSANhXTpFR9YbnseTAuyx0EBTFplS/zrg9VJEEuc/Gy69r+9RU//EO9CGLIEGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"واش كاين بيسين ديال الدراري؟\",\"lost_revenue_mad\":3040,\"recoverability\":78,\"summary\":\"The family was ready to book within budget, but the bot could not say whether the hotel had a kids' pool, so they left to find a clearer option.\",\"reasoning_steps\":[\"Family of 4 wanted two rooms in Casablanca for 2 nights, about 830 MAD/night, with airport shuttle.\",\"Bot found Gauthier Plaza at 760 MAD/night, within budget, and asked to confirm.\",\"Customer asked one concrete question: is there a kids' pool?\",\"Bot admitted it had no details, and the airport shuttle request also went unanswered.\",\"Price fit the budget, so missing information beats price as the cause; 3040 MAD total at stake.\",\"Highly recoverable: confirming pool and shuttle details or offering a hotel with a kids' pool should close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 371,
+  "out": 477,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011876,
+ "latency_ms": 4976
+}

@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked Coral Residence but made booking conditional on the hotel confirming the room setup and left to check, so they never explicitly agreed to proceed with booking or payment.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer liked Coral Residence but made booking conditional on the hotel confirming the room setup and left to check, so they never explicitly agreed to proceed with booking or payment."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked Coral Residence but made booking conditional on the hotel confirming the room setup and left to check, so they never explicitly agreed to proceed with booking or payment.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1830,
+  "out": 74,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0088,
+ "latency_ms": 1991
+}

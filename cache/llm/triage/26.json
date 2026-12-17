@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"arabizi\", \"intent\": \"hotel in Marrakech with pool, 22/11 to 27/11, 5 nights, solo traveler\", \"budget_mad\": 740}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel in Marrakech with pool, 22/11 to 27/11, 5 nights, solo traveler",
+  "budget_mad": 740
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"arabizi\", \"intent\": \"hotel in Marrakech with pool, 22/11 to 27/11, 5 nights, solo traveler\", \"budget_mad\": 740}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 438,
+  "out": 71,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.9e-05,
+ "latency_ms": 1510
+}

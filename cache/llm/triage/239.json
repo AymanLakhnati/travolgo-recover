@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Casablanca hotel, 5 nights Dec 25-30, family of 4\",\"budget_mad\":540}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "Casablanca hotel, 5 nights Dec 25-30, family of 4",
+  "budget_mad": 540
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Casablanca hotel, 5 nights Dec 25-30, family of 4\",\"budget_mad\":540}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 555,
+  "out": 57,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 980
+}

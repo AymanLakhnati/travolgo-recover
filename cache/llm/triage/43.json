@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Marrakech hotel with airport shuttle, 6 nights 4-10 Nov, solo traveler\",\"budget_mad\":590}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Marrakech hotel with airport shuttle, 6 nights 4-10 Nov, solo traveler",
+  "budget_mad": 590
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Marrakech hotel with airport shuttle, 6 nights 4-10 Nov, solo traveler\",\"budget_mad\":590}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 343,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.6e-05,
+ "latency_ms": 927
+}

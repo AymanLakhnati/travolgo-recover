@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok good that you fixed the price, but the problem is the payment page itself. a new link from the same system will probably break again. is there another way to pay? like pay at the hotel, or bank transfer? and is the 5280 final with taxes?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "ok good that you fixed the price, but the problem is the payment page itself. a new link from the same system will probably break again. is there another way to pay? like pay at the hotel, or bank transfer? and is the 5280 final with taxes?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok good that you fixed the price, but the problem is the payment page itself. a new link from the same system will probably break again. is there another way to pay? like pay at the hotel, or bank transfer? and is the 5280 final with taxes?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 673,
+  "out": 89,
+  "cache_read": 0,
+  "cache_write": 1057
+ },
+ "cost_usd": 0.009757,
+ "latency_ms": 1928
+}

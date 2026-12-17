@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, Istanbul! Same hotel, just change the rooms\",\"lost_revenue_mad\":8580,\"recoverability\":55,\"summary\":\"The bot misread a simple two-room request for the Istanbul hotel as a Dubai booking twice, and the frustrated customer gave up.\",\"reasoning_steps\":[\"Customer wanted an Istanbul hotel for 3 adults, 10-13 Jan, around 1640 MAD per night.\",\"The bot offered a fitting 4★ hotel at 1430 MAD per night; the customer asked to pay at the hotel.\",\"The customer asked for 2 rooms; the bot switched to Dubai, then offered Dubai deals after being corrected.\",\"Payment was only a passing question, not the final blocker; the misunderstanding loop directly caused the exit.\",\"The bot quoted 8580 MAD total, so that booking value is at stake.\",\"Moderately recoverable: intent was strong, but the frustrated exit and open pay-at-hotel question add risk.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "No, Istanbul! Same hotel, just change the rooms",
+  "lost_revenue_mad": 8580,
+  "recoverability": 55,
+  "summary": "The bot misread a simple two-room request for the Istanbul hotel as a Dubai booking twice, and the frustrated customer gave up.",
+  "reasoning_steps": [
+   "Customer wanted an Istanbul hotel for 3 adults, 10-13 Jan, around 1640 MAD per night.",
+   "The bot offered a fitting 4★ hotel at 1430 MAD per night; the customer asked to pay at the hotel.",
+   "The customer asked for 2 rooms; the bot switched to Dubai, then offered Dubai deals after being corrected.",
+   "Payment was only a passing question, not the final blocker; the misunderstanding loop directly caused the exit.",
+   "The bot quoted 8580 MAD total, so that booking value is at stake.",
+   "Moderately recoverable: intent was strong, but the frustrated exit and open pay-at-hotel question add risk."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS0AcKEAgkGAI4AUIIdGhpbmtpbmcSDNOf812u1KkLR0dq0hoML0eRllHcFIeF2jvBIjCsdtB+sLIqNXodTpI8tYfA0V/wlaW6HfqRI42dypzCdPnL8c29yRPOXZX+ZukzMNoq7QadES5n+B89fQ9z/Mocd+ABRYLHAFVbvMDGJIcTY/Z//Zp924ZXYOuoEl4k/jxJ9Po8WPNpo51n0lGlQQEv6k7g2pzsJ0zsuOFIXO6vE4oGyxrHZGl3MqO2yTHXA6h2YMfwg4ak+c7Z5dR2Mqgp+2/HA0ImowIsF3bKgQdZf3OMpWCJqeHOFMGPLdIEYRDQqlEDpaPNSLKSUbSnOrvwUrDdIX79lKo+bowMvMZIFbwPGwk5ExZLAizjF6igSn2u+AJLolPbdyEcFrCOM5nXRUIGa1cGHCEuiAMOq5tjnjmvvv1zEleXSyF4HsMiYZhikQ+KHq7nYQMVAZMn3/LY2DOa4qDEhWft847YBCsWGICFluwIY4DwAJpynqbIvErioCCei3EHZLwnW8MfwP1T5P/qo2YQIbAeaJtfJyqb9Z3eoxJRcQFgX2S8Jmju/mzsTd/iLpsDI2WQeFFdCtb8y4mbHiJrMJ3FdI0sEFTlL6EMxGNSTOI/2Qd+g009c5+mo4JJjZTrIW2OY5OsUtDd5fdFv+4vGB7Mg8VlfjpgZAP6jA06QpR6VXaaxcL0t2DtD/V6q+cUhrE4yKVo399hYZrXT1sMCSFkFX9GLf/h+D6HVgfKI9Nc5R/QVQ4LpIA1M4e73uz7/SvRyGfxymG2+gRtgYe2A0GeDRpHwzycVqwl4uqNxo4SrqqBp+MW1aky4c4fn/XtESPpiwQCaVfFsem/NysFx9m3YwqkhUZRNeWxDi7mUQ34YVd6gG/a3ECHyjXANre9/kDKr2LEXaNObmMhd8998tq0RB/Bm3IJYTduh1lkU+aJmBVu1j29QoP/+cPYBdlcUEvLdB2c9IrqekbLmfNYNO3GjlJn0wtGPGOTyEiE0crC0wrBmTUWL7+5As4yFssQCnwyofyrNpLQzbfHcmfK8XWzzl5EBAQIRWDehcR8qNZZ3e+aI4sGGShvSGiAdtk2LcK9EzK/yQG17woda6RLV1WD6Xur4F2Sd3tTjwmQVZuRBofqxdMaDYsZyhCQ8ZKEU9OtiC+fCOufFjM1c+f3CqxN7O84uJbzHme7eWDRqgQf2/SHTYfXdC0St2Q5yTp9+HIs3HxjbXc3oXyDrozZcM7Y3nQnWLqxzg5LqlIDCulWh98zI7uGnEocehxwWiwA0iCCBvR4SUGvGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, Istanbul! Same hotel, just change the rooms\",\"lost_revenue_mad\":8580,\"recoverability\":55,\"summary\":\"The bot misread a simple two-room request for the Istanbul hotel as a Dubai booking twice, and the frustrated customer gave up.\",\"reasoning_steps\":[\"Customer wanted an Istanbul hotel for 3 adults, 10-13 Jan, around 1640 MAD per night.\",\"The bot offered a fitting 4★ hotel at 1430 MAD per night; the customer asked to pay at the hotel.\",\"The customer asked for 2 rooms; the bot switched to Dubai, then offered Dubai deals after being corrected.\",\"Payment was only a passing question, not the final blocker; the misunderstanding loop directly caused the exit.\",\"The bot quoted 8580 MAD total, so that booking value is at stake.\",\"Moderately recoverable: intent was strong, but the frustrated exit and open pay-at-hotel question add risk.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 391,
+  "out": 533,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013076,
+ "latency_ms": 5822
+}

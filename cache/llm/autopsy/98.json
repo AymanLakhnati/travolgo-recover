@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 1710 per night is a lot. I saw something similar for 1370 on Booking\",\"lost_revenue_mad\":5130,\"recoverability\":58,\"summary\":\"The customer left to compare prices after the bot quoted 1710 MAD/night against a 1130 MAD budget and offered no discount or price match against a 1370 MAD Booking rate.\",\"reasoning_steps\":[\"Couple wanted a central Dubai hotel for 24-27 Dec, with a budget around 1130 MAD per night.\",\"Bot offered Coral Boutique in JBR at 1710 MAD, well over budget and outside the city centre.\",\"Bot also dodged the cancellation question, then the customer objected that 1710 was too much compared with 1370 on Booking.\",\"Bot offered only a downgrade to a 3-star; price was the proximate objection, and missing info was secondary.\",\"Quoted price was 1710 MAD x 3 nights x 1 room, so 5130 MAD lost.\",\"Moderately recoverable: matching the Booking rate and answering the cancellation question could close it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "hmm 1710 per night is a lot. I saw something similar for 1370 on Booking",
+  "lost_revenue_mad": 5130,
+  "recoverability": 58,
+  "summary": "The customer left to compare prices after the bot quoted 1710 MAD/night against a 1130 MAD budget and offered no discount or price match against a 1370 MAD Booking rate.",
+  "reasoning_steps": [
+   "Couple wanted a central Dubai hotel for 24-27 Dec, with a budget around 1130 MAD per night.",
+   "Bot offered Coral Boutique in JBR at 1710 MAD, well over budget and outside the city centre.",
+   "Bot also dodged the cancellation question, then the customer objected that 1710 was too much compared with 1370 on Booking.",
+   "Bot offered only a downgrade to a 3-star; price was the proximate objection, and missing info was secondary.",
+   "Quoted price was 1710 MAD x 3 nights x 1 room, so 5130 MAD lost.",
+   "Moderately recoverable: matching the Booking rate and answering the cancellation question could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS/AgKEAgkGAI4AUIIdGhpbmtpbmcSDGqMEIay8tHaWNAgyBoMQyko8leOXqrbK/vZIjDtTsoQSebIX7j2oeTSFM5wnW+ct0l6Gytw8FvKFoiZnrMrBhOwWpuYZvVziAGjwy0qmQi6EMa/mU5jpW7VT2pH86zHhfDk3xNzhE4RUWPNUMN5CMfANmlIYEnnGXVvs4VbBCgQDrRq5O2tuU8PEPW5LHM1h2W72WbzgzqV7iQ/iLP/do7ut8Zov+fCs/mxhZaqrxomx9aSySwczgqI1TUTTvJr+3UAT8DFYQQC95JI+Fv7azOBwla/PLcLDMEh4ZIGQB41fhUbV39Lj4zBZ52nKOVJNSrCjK00GpVveKl+MyHJ42UvlseeE0BiHkxEA71lxYRg4oAQE0GOJ/lmFilVN0SCkYUMQnZ8QwDpBk/OI4a3KOufpdQr9weUmDLZ0s8VP8ShIHrqCbtfaYTQHEdPxcnU/aX1AHuN/CEyYAu+HttninpbQnZjtItxMdpNiOU4RRn5Z2K02KnVICCCcShoE4FbybsNr2MKIYeFxXWm9qPLBzMVIStdbYAY/q4H3Ii0cV7CN+aCiXzyzOmLf6sDmZ1oqkSwBu6MvnoQ6/BqvVvE7LH7NpItqKNSL5If2J8B2A47T5Glv5VchpaeIwonJL3J543Zb5vFyko7VE2yJEBtze0f8U82ChjPLHNp2QJebf4EiMoFc8XlvQfJE06IKSS5watz6HzEddQjGVOs0+VBzsUS2bYMctw3vjSXN31Eh54hzsCQP7to1wf9bwOHhHpfgvexgqCNJaIi4oceBoHEf4hCwu+lcQZqs/xOQ6rPWOoEya1md663lnMep4IiFkKKeu8YO6Y2t1MdChZgGG0G5EgrlgIwsquBosNk9iYHFT3uTSMQvNbtchckmKZzaXrnN3UQdocCoCt8i1Zp+J0itjYXbQxrZ1aZqNhb8hGibgUxrUE04w/PewkahftHdq79XPf9UCUx0Jj3n/mWNLZLQPkbJ9jY0RzP2jnp6eilOBlAocrNFaZALbZketg08ln8KcoS3SxZSDTJJY04/wY5Fznl6LyTmEoYxWdfMK3j+v0TOagSw2APzLu9WZKko8G98bOXPGSGYlTxLCKq08mWhbGnQI+UQvTbju12GK03ZVYzMnkwSHpjn7+qwnPwQddcYX0uK1Yws0d+Dck2wguU0oZ88pIfDqmc6MA+4or8iZhssuet5M9TwgfUfZTzzIpf+cnKUa2/m2UuOsolnM/Z+KKo2Wks2Sio2z+9lQqQf1EAfPD3Wbk7itf9f18eKtP+WQkRMVIyRtkikWSA3FKwoSlsV8a6kl9jrJqk8kIYRtD7XyVBfhlPURQbpTHR/zeF1l3yhA6R0Mb7Pvc3zwWu/X6uRc/px4SvDs3wS8swYkPhXp3H1YDrEGzBKs7OhpOpJ88GevmZTKakTEwOm/WWqO5Dkt4ZU8zupvlAdRR1RKrK1nqfcBu+OgCJ+tO4yrCL5jW0wQ9TKxWI+Vxdx/PwlcyShiQdaryBUxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 1710 per night is a lot. I saw something similar for 1370 on Booking\",\"lost_revenue_mad\":5130,\"recoverability\":58,\"summary\":\"The customer left to compare prices after the bot quoted 1710 MAD/night against a 1130 MAD budget and offered no discount or price match against a 1370 MAD Booking rate.\",\"reasoning_steps\":[\"Couple wanted a central Dubai hotel for 24-27 Dec, with a budget around 1130 MAD per night.\",\"Bot offered Coral Boutique in JBR at 1710 MAD, well over budget and outside the city centre.\",\"Bot also dodged the cancellation question, then the customer objected that 1710 was too much compared with 1370 on Booking.\",\"Bot offered only a downgrade to a 3-star; price was the proximate objection, and missing info was secondary.\",\"Quoted price was 1710 MAD x 3 nights x 1 room, so 5130 MAD lost.\",\"Moderately recoverable: matching the Booking rate and answering the cancellation question could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 371,
+  "out": 579,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013916,
+ "latency_ms": 5614
+}

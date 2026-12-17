@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"kids are 7 and 11. ok please check and send me the final total with taxes for all 4 of us, shuttle cost and the cancellation policy. I won't book until I see that clearly\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "kids are 7 and 11. ok please check and send me the final total with taxes for all 4 of us, shuttle cost and the cancellation policy. I won't book until I see that clearly",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"kids are 7 and 11. ok please check and send me the final total with taxes for all 4 of us, shuttle cost and the cancellation policy. I won't book until I see that clearly\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 963,
+  "out": 74,
+  "cache_read": 1109,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005554,
+ "latency_ms": 1739
+}

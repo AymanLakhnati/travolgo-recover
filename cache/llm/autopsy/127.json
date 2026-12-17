@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هذا فوق ميزانيتي، أقصى شيء 1090\",\"lost_revenue_mad\":12240,\"recoverability\":55,\"summary\":\"The customer rejected the 1,530 MAD/night quote as over their 1,090 MAD budget, and the bot offered no cheaper alternative, repeating the same hotel instead.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Dubai stay, 4 nights, 2 rooms, about 1,090 MAD per night.\",\"Bot quoted Marina Bay Grand at 1,530 MAD per night, about 40% over budget.\",\"Customer objected to the price; the bot agreed prices are high but pushed the same hotel.\",\"Price, not availability, is the cause: an option was found and rejected for cost. The halal request was also ignored.\",\"Customer said 'هذا فوق ميزانيتي'; at stake is 1,530 x 4 nights x 2 rooms = 12,240 MAD.\",\"Moderately recoverable: a cheaper halal-friendly option near 1,090 MAD could win back a polite 'I'll think about it'.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "هذا فوق ميزانيتي، أقصى شيء 1090",
+  "lost_revenue_mad": 12240,
+  "recoverability": 55,
+  "summary": "The customer rejected the 1,530 MAD/night quote as over their 1,090 MAD budget, and the bot offered no cheaper alternative, repeating the same hotel instead.",
+  "reasoning_steps": [
+   "Customer wanted a halal-friendly Dubai stay, 4 nights, 2 rooms, about 1,090 MAD per night.",
+   "Bot quoted Marina Bay Grand at 1,530 MAD per night, about 40% over budget.",
+   "Customer objected to the price; the bot agreed prices are high but pushed the same hotel.",
+   "Price, not availability, is the cause: an option was found and rejected for cost. The halal request was also ignored.",
+   "Customer said 'هذا فوق ميزانيتي'; at stake is 1,530 x 4 nights x 2 rooms = 12,240 MAD.",
+   "Moderately recoverable: a cheaper halal-friendly option near 1,090 MAD could win back a polite 'I'll think about it'."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS8AYKEAgkGAI4AUIIdGhpbmtpbmcSDPkWsec28e+sAa91gRoM8fJceP+oBLOd5gDOIjAOY1i0hGMa685Nflo9ug8OLxu5+V6+5mT35IkYgD/OpT7vO/zHsiZIaMAVI8E/62kqjQZHRj41r17HV2PuqgdAzcXe3oOkbmqICP+45Y/2m4J0YZIdQ1wRfYR3FpTQCoDYRpWd1LhLr5A9CjzWfnBhqu23PAvQONuzdDv1TCh0fQ00omZTxUw6NUrbAWuFxIi4RY3KZJRTtN55WE1hNNS2b8tF5lirH3WhWOyPTaUFOh5XIkI49tKgpWoqnUs0UeBgU6jzFphWe3CcPJuQPvOnpLfVxmLd8ThUXXdCaC6kluA0yczZrzUeg42YuhjFex3pHhhYwu9jyvQE//G9JWQrZ5dFbCmcceNvcvqx2PouvobE05wWtxV7RLYQoZ4h0WRLrxPXgofLha9hpAniUv4Gfm5nWwOhTl0Cd66lCTlsTdZKobExHsBbjGITVfpQr72jPaL4qLdFTytD7QMVFwzdMcaKzfBapqt2c53SjOtyzl2ZBylBdw6xWxz6EJFN/Uic0FV7MbazW2zIx8sjSWYjb1OBUhMb0l6JHizmqgRnAlKlqu36cSaS8x8ICOCKRiXKhLG6NcgIlgzDfzWq9CakKS9Fjl7c5qp+4Y/CjYEY19XEk8LuKD5sWpdIn9gBWq24VL4jTmYVLryDmSMdCdBcQfT6HTMCP06p7PJ4dzEi4LcFavkKVf3RJvQuFIIKb/PqAZP0RdLsDFMhtK+CYHK+gEycHmHpy6o2551lZQyGLgoR4egSjTY4NadqpjsrNzrTahumpDVJMXxMnXa3MJRG5NWkggsGvqSgbSzw3sC62coqESIXjkciF+sVk6TgkENruYNzLPAdy5qvWIHkVTRqgVZFfad/L2v4+ANCcnDzlfmbaCoj/Nv6HgtQVALRPKbZB5JNHJgbuVte/tWjpWZxeXb0H8c0JIrHoXeaVEz8i3H1xb1+J/kkMxDhmplBRsjSlovUj7rWho3ZQzBbrKGQOmYXpwK8K/Vr6SnAgThLJEgorcTpbC2MpOfK+ARGVucBgztOwq2mq16Uy5DJ6vu7pzvj+QBmHg+57XtLTOvWQspI96L5UcvYFLo5ips7o9YKHu1L2bbIvW6tt5/HkUHrGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هذا فوق ميزانيتي، أقصى شيء 1090\",\"lost_revenue_mad\":12240,\"recoverability\":55,\"summary\":\"The customer rejected the 1,530 MAD/night quote as over their 1,090 MAD budget, and the bot offered no cheaper alternative, repeating the same hotel instead.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Dubai stay, 4 nights, 2 rooms, about 1,090 MAD per night.\",\"Bot quoted Marina Bay Grand at 1,530 MAD per night, about 40% over budget.\",\"Customer objected to the price; the bot agreed prices are high but pushed the same hotel.\",\"Price, not availability, is the cause: an option was found and rejected for cost. The halal request was also ignored.\",\"Customer said 'هذا فوق ميزانيتي'; at stake is 1,530 x 4 nights x 2 rooms = 12,240 MAD.\",\"Moderately recoverable: a cheaper halal-friendly option near 1,090 MAD could win back a polite 'I'll think about it'.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 395,
+  "out": 528,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012992,
+ "latency_ms": 5424
+}

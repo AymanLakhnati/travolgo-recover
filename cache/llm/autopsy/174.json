@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هذا فوق ميزانيتي، أقصى شيء 1000\",\"lost_revenue_mad\":5120,\"recoverability\":65,\"summary\":\"The customer capped their budget at 1000 MAD per night, but the bot pushed a 1280 MAD hotel and never presented a concrete cheaper option, so they left over price.\",\"reasoning_steps\":[\"Customer wanted a Marrakech room for 3 people, 26-30 Nov, max 1000 MAD per night.\",\"Bot re-asked the guest count, then quoted Koutoubia Hotel at 1280 MAD, 28% over budget.\",\"Customer repeated the 1000 cap; bot defended the price with free cancellation and only vaguely offered a 3-star search.\",\"Price rejection beats poor alternatives: the bot never actually searched, and the customer explicitly said 'غالي علي'.\",\"Quoted total was 5120 MAD for 4 nights in one room.\",\"Fairly recoverable: polite exit and a clear budget, so a concrete sub-1000 MAD offer could close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "هذا فوق ميزانيتي، أقصى شيء 1000",
+  "lost_revenue_mad": 5120,
+  "recoverability": 65,
+  "summary": "The customer capped their budget at 1000 MAD per night, but the bot pushed a 1280 MAD hotel and never presented a concrete cheaper option, so they left over price.",
+  "reasoning_steps": [
+   "Customer wanted a Marrakech room for 3 people, 26-30 Nov, max 1000 MAD per night.",
+   "Bot re-asked the guest count, then quoted Koutoubia Hotel at 1280 MAD, 28% over budget.",
+   "Customer repeated the 1000 cap; bot defended the price with free cancellation and only vaguely offered a 3-star search.",
+   "Price rejection beats poor alternatives: the bot never actually searched, and the customer explicitly said 'غالي علي'.",
+   "Quoted total was 5120 MAD for 4 nights in one room.",
+   "Fairly recoverable: polite exit and a clear budget, so a concrete sub-1000 MAD offer could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSwAkKEAgkGAI4AUIIdGhpbmtpbmcSDPOF+gmhpX0NuBwCoBoMsFBunaDMqN6tdf2BIjCmdqZw4RNiEjydNNQ+MiIo50RNxoH0t+gkU5b/ru8zySsj2gi0WI3uprdkHt5SYnoq3QjRJ5y922402QXKU454a74v68M0EtTsq0MZMmPzXpudaO673zveGrZVgSAxq+sRnjq3wRSOQG6OmI7lBQDouZkWVgnMIktv/zBnXyc7AlTCqss1HKb5UlGBFo0AP55uzuPB3FZwEZLdo6UNuQODnuv1y/coh5Q0Ro4o+pSDuqAj4z0pbzjkb+iiTCk1vBIOxlQMnFvGIm8r2lx1bMs8igzpPsh+frlqEx03SX+1TAquEwC+MxAgmHSGqSKrHtd1KTFh1To5kTVMm/WeVjXZGWMv62FxX7u7L6XOqVgeL/gmaVGKsTpFl350vkNMxf+ta9waRvweTUVt4x7czaodbXjXWjpV/iy3190Iq0GQ07oaAMSLoMcI0279MoramsBHll0uvU97m+W7oWbqIJbMCshkOsVSYa8yrfCJ0RJ0dRD4Xcf4/lJJqFYrAs/geB3LI2iA9MgVt61g2CEbztauLqNEqI3c6xBMwHiC/5x3fPjlj+iDUlmXlRdVIuQk3YinolRLg4z42mnNx0mhvV58Qb27JTbxrXCpLSCJx/GYPbtgPit5oRggV9xouvA4Bcvymwq+SPeOJzXOl3xv1y+f8AGIjhmTphW8GJVr/tqShBLjAw0xyaHCdUAU43XTgGzuI9bKaAEwQFs9pTNIitmC8qUZ4zjo/JVCymltUqTclUNrchu3u8adxJx17Ej2Z/u+YWFSSiD6qHeOq8OxiSYd1HYcsR2oq3l2y+0TTEqtHud9++EhpB+0eAfjQ9MiFGYtntZ+oHvYiIFTk4iFyANilnbA4Skww78FDU+OwD7Xo6CDurDQk5DClTm7vTYSYoXlKzr/ipHY0s3PrmYusiS8YEZcR3PktNyfoKbuPlHQNVwSeWjzsQGNl97ocWUARfbVVyYj4pxPmavNx4Y+PGpt4q1rVMAvgnavaKuoJPwpIbGw2naMJDXSKENRMesUHjszH+dMg4zjqVOobxf6N4Yw9BKDyrOU+JznTwpGjqddF4fBgo6BwpT6hXl5jflQMl9yBq41H2+hmA9XCAV33SeH457KRoz0Hh4nFG/exF7xVmAFIM6PUTgO/W8UcbhANmFalD8XtM6bEcTnWIGfLWuAECtPw32akrOaeRg/2e4MrC5bcaP1ckn3oeE7R2GoUjZHRxaWnkUBr1I8geU6Yyo/kClqzO8k/1RfmJEp2jH1G5dRT3pKqDI0on4rhyRuktWo0cG4FM+rFL0tgjw9cVzbZ/p/6gFn4hDIFm3Mcc+pxNXthjJLtK+zADnMhKYbmuZcZfAMWlZALWxbx9nHXCmzo8WVV6LHfAaLmUojaaICwOTkc2gQUReNwTF/kCMv7lwbkTBIHR5oQf5b429rcYJTZCgWzhMMlkTdSEocQa/cRwDnUqpa54a3ev8F19s08/A/FJ4GZ9n+jAHgiAxOaO4JAYSjethWTwn4G5Eg0h2LvWADW4BAa2Gx818JdEdW+A1bK2kz9TC4pDkrDEpCCgAlGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هذا فوق ميزانيتي، أقصى شيء 1000\",\"lost_revenue_mad\":5120,\"recoverability\":65,\"summary\":\"The customer capped their budget at 1000 MAD per night, but the bot pushed a 1280 MAD hotel and never presented a concrete cheaper option, so they left over price.\",\"reasoning_steps\":[\"Customer wanted a Marrakech room for 3 people, 26-30 Nov, max 1000 MAD per night.\",\"Bot re-asked the guest count, then quoted Koutoubia Hotel at 1280 MAD, 28% over budget.\",\"Customer repeated the 1000 cap; bot defended the price with free cancellation and only vaguely offered a 3-star search.\",\"Price rejection beats poor alternatives: the bot never actually searched, and the customer explicitly said 'غالي علي'.\",\"Quoted total was 5120 MAD for 4 nights in one room.\",\"Fairly recoverable: polite exit and a clear budget, so a concrete sub-1000 MAD offer could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 395,
+  "out": 626,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014952,
+ "latency_ms": 6214
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 4 nights 27-31 Dec, 2 rooms, solo traveller\",\"budget_mad\":760}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Istanbul hotel, 4 nights 27-31 Dec, 2 rooms, solo traveller",
+  "budget_mad": 760
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 4 nights 27-31 Dec, 2 rooms, solo traveller\",\"budget_mad\":760}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 317,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.4e-05,
+ "latency_ms": 1476
+}

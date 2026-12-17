@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"Marrakech hotel with pool, 2 nights, 16/11 to 18/11, solo traveler\",\"budget_mad\":1350}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "Marrakech hotel with pool, 2 nights, 16/11 to 18/11, solo traveler",
+  "budget_mad": 1350
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"Marrakech hotel with pool, 2 nights, 16/11 to 18/11, solo traveler\",\"budget_mad\":1350}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 533,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.6e-05,
+ "latency_ms": 1002
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"beach-area hotel in Dubai, 29 Oct-2 Nov, 4 nights, couple\",\"budget_mad\":680}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "beach-area hotel in Dubai, 29 Oct-2 Nov, 4 nights, couple",
+  "budget_mad": 680
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"beach-area hotel in Dubai, 29 Oct-2 Nov, 4 nights, couple\",\"budget_mad\":680}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 382,
+  "out": 64,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000191,
+ "latency_ms": 1741
+}

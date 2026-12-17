@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"family hotel in Marrakech, 4 nights 21-25 Jan, family of 4\",\"budget_mad\":910}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "family hotel in Marrakech, 4 nights 21-25 Jan, family of 4",
+  "budget_mad": 910
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"family hotel in Marrakech, 4 nights 21-25 Jan, family of 4\",\"budget_mad\":910}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 445,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 712
+}

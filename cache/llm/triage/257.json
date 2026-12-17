@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Istanbul, 4 nights Jan 12-16, solo traveler, spa\", \"budget_mad\": 1060}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Istanbul, 4 nights Jan 12-16, solo traveler, spa",
+  "budget_mad": 1060
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Istanbul, 4 nights Jan 12-16, solo traveler, spa\", \"budget_mad\": 1060}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 397,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 922
+}

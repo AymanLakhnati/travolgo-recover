@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 6 nights, 2 adults + 1 child, Jan 18-24\",\"budget_mad\":3230}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Marrakech hotel, 6 nights, 2 adults + 1 child, Jan 18-24",
+  "budget_mad": 3230
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 6 nights, 2 adults + 1 child, Jan 18-24\",\"budget_mad\":3230}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 402,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 1188
+}

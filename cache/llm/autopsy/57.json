@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"ma fihach piscine. ma kayn chi 7aja b7alha?\",\"lost_revenue_mad\":3360,\"recoverability\":70,\"summary\":\"The customer accepted Menara Palace, but the last room sold out; the only alternative lacked a pool, and the bot offered nothing similar, so the customer left.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Marrakech for 4 nights, max 460 MAD per night, with an airport shuttle.\",\"They accepted Menara Palace at 440 MAD, but the bot then said the last room had just sold out.\",\"The bot offered Saffran Lodge in the Medina without a pool, then said it had no other options.\",\"Price was within budget, so this is about poor alternatives, not price or a misunderstanding.\",\"Last quote was 420 MAD × 4 nights × 2 rooms = 3,360 MAD at stake.\",\"Recovery is likely: the customer was ready to book, and a similar hotel with a pool could close it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "ma fihach piscine. ma kayn chi 7aja b7alha?",
+  "lost_revenue_mad": 3360,
+  "recoverability": 70,
+  "summary": "The customer accepted Menara Palace, but the last room sold out; the only alternative lacked a pool, and the bot offered nothing similar, so the customer left.",
+  "reasoning_steps": [
+   "Customer wanted 2 rooms in Marrakech for 4 nights, max 460 MAD per night, with an airport shuttle.",
+   "They accepted Menara Palace at 440 MAD, but the bot then said the last room had just sold out.",
+   "The bot offered Saffran Lodge in the Medina without a pool, then said it had no other options.",
+   "Price was within budget, so this is about poor alternatives, not price or a misunderstanding.",
+   "Last quote was 420 MAD × 4 nights × 2 rooms = 3,360 MAD at stake.",
+   "Recovery is likely: the customer was ready to book, and a similar hotel with a pool could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSuAoKEAgkGAI4AUIIdGhpbmtpbmcSDGrOeQg1H7ZIhnD7hxoMDv1tp5l6eEBJujffIjCOtYv7gW42mP+EeHMaJbqby9RldSYXlKiN316zDVpsWcXI3gKGRqtiQJ6iWQq3djIq1Qm/QD1hh5dLOC5MCAszicMtdOHlIhh2ZpC+/+pFIy1lWc7o6FpGkvO7NhCy5YJzVu5tjxzmUMkvTBGHZdpYROLcHolz7ffcIGozlIa92PtaGTpnuRNfLrnqpOh/HsUJz9E8BXmB1vJ9XFmyB8S84o5aPkPgoIj4X93/ToRB63dIGZ/q6QiPfwHaB8dvPlii3LrPqr22s5qt+uclCCvziAJgqHs/gSlxDFL35KLrRDwb2bcO3Z2qoexRxHH7BomSqtHUHQDvMfnZpM4S6SxP/uw7BgC9WKBUP6Y+0cw1PJm04/PsObFcYbm1zv95hfbcJc2thPPclUGuHRAgQVE+pHLC4gbig+nBwDdHcgqnNdm6U8SOXL03Pwgk+tJMdPRTggUNXvVshnpqilHkxt3QtwSliHvgQetJw6RNV+Kfzh1xOcUrIca0RE5dkt3sXMAzks51E8NFgG+ahgF//UMmWdHN7jAanztxeO/a1OtK+BFEnEskgwnZjCRJ0PB6n7X6lPNKjagOmbEROKa38Ha7aAb5ZOFRzOJC4E/Q7Y8zFWp76X31acc2oxF8krXMR4oHBXJFNcOW4nGA/Jk3Qg8e485DCbznyR/pE8C35nN2o4DtTY+H+5hWBPwr8keODlEGbYmRA+ZURsDXrxAAKEvyxSSELZhA+ylk6RJ0QD/rKANupRycTL8fKcAFPhB/2enflNZVPtJF/UeJGlXL9e0BEuiO+hv0CqKnwH9gQ7Vdb8xTglwBuktxgqspiHSVMJEwcsc0eN+xVtgu7xMx+ZO7xNS3YlMN5VonkgOVA3Y4EupspG3vw1xUUaxdNILFTtISi8GvVFiA4+kWuALQzGX3AIPwWt7tfrHA2KA8AossjvSS3DHpBgoYAGu4uPZYBxg9e/JgQmPLbKr4aiz//7wkMEot7ulBm/nNA2Vvn4xbOa5QqaHlQXhmqG0JA2gOQFNNRtTLWtgRT268Iir0ftnJdwDuwfaAUjaIbK8gq59uBKP2Z40HziwaMC75bNZZml2BlBPszEkRqwHbt9bXnPNMIIExNEAm00bIgTHC8DgSUmRUzTBuSc0Nb/AQJx67SKnKwpDIM2zk7LlJFGrgdRlpOI+V+fwm2IT4+a40RHy1YJL+ql5U//oaVhM+PMtFIoAgVmrJi126mbOhb1/p2YJGZXGWGwn4JHcnOa1OfMFaDt4tSZt4RIHs+fPkfsqkEe3o8Y1K/4/SNwKN9GIbJRxNbQ+typ0HehjQQFVvlgc0EFFDCAqD/PZwi0PJv4KSpIuc8ka3Ns8P7St7PCc3s0SsE5ASruZhNJGeGDDVdI6xukK754CsehewO0vf7rSXjvvvRU9MsdkQF9C7f5m/xHSQdrQbAVLwmMIEgJgV+LxYY1jTf1Hzou7KAfamKZEbKoukaJkOegTQG9MDiT3pYfcWRE7gPbVRKDFBbUSZHfKVbQ+b0GbsMwrysAR2I1O5w0gPFu8SIGQD1aHz5VmhWxwl7PzZz6qdPfGYkNYovoj29LqyJfwGmyP04nl/L0C8QLzT5VZ2F4Chcjwv3TdNtTpUNGpMet+WaeIdnsGU8bRsy2jg9d3tbmjIMRwb1XAdCmPbwnN7WtAgM1lVC56mKuwgOJBj9lcc7fhdFWJAjq4M+8wdPgzoPq+1GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"ma fihach piscine. ma kayn chi 7aja b7alha?\",\"lost_revenue_mad\":3360,\"recoverability\":70,\"summary\":\"The customer accepted Menara Palace, but the last room sold out; the only alternative lacked a pool, and the bot offered nothing similar, so the customer left.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Marrakech for 4 nights, max 460 MAD per night, with an airport shuttle.\",\"They accepted Menara Palace at 440 MAD, but the bot then said the last room had just sold out.\",\"The bot offered Saffran Lodge in the Medina without a pool, then said it had no other options.\",\"Price was within budget, so this is about poor alternatives, not price or a misunderstanding.\",\"Last quote was 420 MAD × 4 nights × 2 rooms = 3,360 MAD at stake.\",\"Recovery is likely: the customer was ready to book, and a similar hotel with a pool could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 386,
+  "out": 685,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.016096,
+ "latency_ms": 7298
+}

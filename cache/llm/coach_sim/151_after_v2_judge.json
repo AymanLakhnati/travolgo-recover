@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the hotel at first but left to book directly with the hotel because only online prepayment was offered, and the bot's price changes eroded their trust further.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer accepted the hotel at first but left to book directly with the hotel because only online prepayment was offered, and the bot's price changes eroded their trust further."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the hotel at first but left to book directly with the hotel because only online prepayment was offered, and the bot's price changes eroded their trust further.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1066,
+  "out": 68,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005624,
+ "latency_ms": 1815
+}

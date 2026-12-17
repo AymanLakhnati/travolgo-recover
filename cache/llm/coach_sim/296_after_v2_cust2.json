@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"no answer... ok forget it, I'll book somewhere else\",\"status\":\"left\"}",
+ "data": {
+  "message": "no answer... ok forget it, I'll book somewhere else",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"no answer... ok forget it, I'll book somewhere else\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 576,
+  "out": 33,
+  "cache_read": 906,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003145,
+ "latency_ms": 1160
+}

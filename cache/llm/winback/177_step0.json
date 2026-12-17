@@ -1,0 +1,49 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQS9wUKEAgkGAI4AUIIdGhpbmtpbmcSDNaA37zxrs1tw/h4TxoMCiC917O/+O7eV/+DIjDnLu5nD+iLAeXLzBPHe/ND8fE0r9DB1sG6ksLDanIGJqFPmQnm3bL1jPtMHC/kXXgqlAUPrv3ReunyyBliB5azy66lBEQu17Tu+ctPuj3bAGrNaPm0SViaq3EDftzq+Uf5mJtTgkPQhX8dL49GnakEzOMmamvUHmBttjlo9KPMLEx+xv0OIKl4CNC85stbRpT4OCubCa4jQXmrFfwg1ItR+bhErzKuKQ+ADktLXuJ6JcNBJ1n1QE+JJgJcFOfSX4DIywC/AeAZ4VckmuCqnJWFpksIFf2r4tqAomAWjTnLBZ80qjFjJ96RCaOAaGGvXhQt0TWPu76OJ5WODefe6ZLNcdGVnsYFy19/IPsEFYqU2Y/XilvfQgsZv48XxsoHtYLmwjVSKlzCOLMY6h+8DdIrU1gZVoSrGhGlIk9RoZabLf9VR8ed0zxL5Du8rFo6w5iCQGjkDimCRq1IblMWV65ltiueQlzfwzg11gNnrdE4DGYLUfSqMG/xOanwpnoV7SinJXPMaMyzX2FPDoPjU4zQn8bLAxlTkULWDE5QonKu45ouClKBN8l8XAl9BGEseo9X89bYFIoRrPPua4vEml+bVJVEcJ2t6HJ3dkmkOQoMRg58O70pdNPBm7+smTvdwSGZKavKooFVJRfiz/toGv+cdAQUkE21F1njM4pKu5r7liwO7o1NbmEkQL4IrfnmXMTtssqNuF3f4FczbDYDqT5lTo/r5+XYe9E1LLx79US1MVvZ1cLSTXPTvwTvcHE6JZ14e8G79OGW+4ziRtDwslgrhoe/qBHO8U5O8YoPLR6FFLuuM43bXoxTGI4o1M2hz0hDf5K0mSfc3NoR4S6a3Q0Nel7ZMeNVkXOXp1sNtGaHzsaoAoHGJN0sNXEoohQ4nsn9Hq2caEZVttm75JaQ8/q5qD0OiTd/X7tA9bZ4FHjS5KMjQFJE7jYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_015CChVSfWoMoEnvSLGRxnT8",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "max_price": 1350,
+    "tags": [
+     "family"
+    ],
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_014gqbYH3echczsf8tzv25c4",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 5,
+    "check_in": "2026-12-09",
+    "check_out": "2026-12-16"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 682,
+  "out": 297,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00902,
+ "latency_ms": 3054
+}

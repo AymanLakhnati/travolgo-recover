@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Istanbul hotel with pool, 3 nights, 2 rooms for couple\",\"budget_mad\":2380}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Istanbul hotel with pool, 3 nights, 2 rooms for couple",
+  "budget_mad": 2380
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Istanbul hotel with pool, 3 nights, 2 rooms for couple\",\"budget_mad\":2380}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 406,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8e-05,
+ "latency_ms": 1211
+}

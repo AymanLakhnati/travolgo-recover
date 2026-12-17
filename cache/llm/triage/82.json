@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"family room with pool in Casablanca, 3 nights, 07/12 to 10/12\",\"budget_mad\":1155}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "family room with pool in Casablanca, 3 nights, 07/12 to 10/12",
+  "budget_mad": 1155
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"family room with pool in Casablanca, 3 nights, 07/12 to 10/12\",\"budget_mad\":1155}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 513,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 1141
+}

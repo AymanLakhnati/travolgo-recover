@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel, 7 nights 20-27 Jan, 2 adults + 1 kid\",\"budget_mad\":1250}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Istanbul hotel, 7 nights 20-27 Jan, 2 adults + 1 kid",
+  "budget_mad": 1250
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel, 7 nights 20-27 Jan, 2 adults + 1 kid\",\"budget_mad\":1250}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 426,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 1154
+}

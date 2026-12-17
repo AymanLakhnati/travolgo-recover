@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"Perfect, noting 4 nights in Istanbul.\",\"lost_revenue_mad\":3660,\"recoverability\":72,\"summary\":\"The bot misread a simple request to switch to 2 rooms as 4 nights in Istanbul, looped after being corrected, and the frustrated customer gave up.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Casablanca, near the beach, about 700 MAD per night.\",\"Bot offered Oasis Suites in Bouskoura (inland) at 610 MAD; customer then asked for 2 rooms.\",\"Bot misread this as 4 nights in Istanbul, then pushed Istanbul deals after a clear correction.\",\"This is misunderstanding, not language mismatch: the customer wrote clear English and the bot garbled the request.\",\"Quoted 610 MAD/night x 3 nights x 2 rooms = 3,660 MAD at stake.\",\"Fairly recoverable: intent and budget fit were real; a human-checked 2-room near-beach offer could win it back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "Perfect, noting 4 nights in Istanbul.",
+  "lost_revenue_mad": 3660,
+  "recoverability": 72,
+  "summary": "The bot misread a simple request to switch to 2 rooms as 4 nights in Istanbul, looped after being corrected, and the frustrated customer gave up.",
+  "reasoning_steps": [
+   "Customer wanted 3 nights in Casablanca, near the beach, about 700 MAD per night.",
+   "Bot offered Oasis Suites in Bouskoura (inland) at 610 MAD; customer then asked for 2 rooms.",
+   "Bot misread this as 4 nights in Istanbul, then pushed Istanbul deals after a clear correction.",
+   "This is misunderstanding, not language mismatch: the customer wrote clear English and the bot garbled the request.",
+   "Quoted 610 MAD/night x 3 nights x 2 rooms = 3,660 MAD at stake.",
+   "Fairly recoverable: intent and budget fit were real; a human-checked 2-room near-beach offer could win it back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSvgkKEAgkGAI4AUIIdGhpbmtpbmcSDME79bz5PqEc7VKpGRoM9s/+AjRLxVoVFpdUIjAV3MTjFYjm5075ibgSBZbmvWIWdVuOIS5QHc1MG3plsZlBJkt0P8SJ5cMqKlIAZSkq2wjKKn3J25tz3JK25zQKQWbqQyUoS4MM6yUgQ75OK8TolzkwfNPzuwlwyR/yQPs2jhERuzNJ2V7tU94kiDjzBBgB8QlpzYeesbJqDvrzWikrPGrGQcbQIsoSCuENf2zc+JkSlCLNSXJRlRpDvnTGuDjpKBx4QSBhDN2L8We4bRlmp9nEivy6DWJWrNdUycqA8bUS6wrqbF7hNVE4rjMzce9toLC1+emgciOmuhj+ivH8d+PNlJuC62spAtJi/PuUSciDSpLM9IrUCKXosaC1vS8FqmnP3pJ4TmbMaU8jLY9ucQFpoXloY11/7KWtcZjYvSFrC5jZEl4kCEpj6iF6EGjguSaUr4Gqn0EQcg7kAq8TZcGpIijZEesw0Zssq0r9f2eh3c7Odnt2boTJxykWDd87ZxhOS7nBaDsi3y8Jj2XP/T/RUDk+Iau5yAahz8DtnjIXz22iG6pIMreiLsbPWW6qzqRRe0JZF/x6T2opJE0JtqRFsPdA5mpAerW9Hbd0FgSJDuOKXNAv+YLsFwKuJblC2O4sEcBWBJC0xqbMwII1BzEY9L/OjieJbXZGesWmtDS3vmEcWnMgKxK7dC9FBhx5uRMguJOkeE1+cptQ/4d4KWNtC8v/CUw82W8A0UTRiMCdX76ct7/XIlflZI0OTptsxbRDyJOVqcLo0nbZQxgNX1pHypcLOYTKelihfNHn98/hBATIxWHFyJTrsPQK4Cd0zuUKQ83Ch7lmVF9pOORAzoHLJ2B9SNyBiZLXfxCbmyfjPLY2kID5fD0yEjEkLrv+FT9nyE6Y1Ux74+yy+9SlFdLYrPdsw91GY59NS5crytEM0TnxZTTnC4P0lpCQ5VscN/CDWNHKjScmPoOxTc1nW5pCNa8nVTo9o+l99JjTa+m5sqO1SL+QlljNPVCUFU6GNZEF2XbYLrgF00HTkcT7WAZbld7SRbIRMelvEnRAcF8QWSJBafGbuD8uWzDZONGihV5AXu3Z6bGyaUgY+6rV0rC16EHi5jDowOydWz35o5YLDyD10H2uTJ1aUb6zCYvePglnK78SXmbHERpFjOWvfDPTM14xnPbAKW9ALRnHdkEn62AXsGU6+6rhn83jTNBU0Jy1JNpVrqR8ZrqdV2wA6M8OhSkKiUHOilBuq9WZF4PL2FmB6koT0qBu6Y11HJcMZXqDDIEpPD9jW1uvdk1odclMtDuXRHIlmtb7QqXuTULCgLixOGdaDthoCrwErj38GjX/ojeWHAnAVf4So/OXJGSxuLCaVmXuc+72mHQgSwxLKutQG6n3VWi0qBbwuIDdTq528YFRWsFTrLYpMfXQpV82Kfn9ogYwQer3jg4HAStR8LmkHb8AI0l4lnUpZJg5lB+/H2Fy7tBtl6D7xjLFbJ8qdqwsHH2WBsHoi2dzG9AmcDrOdB/RNAJq25NRGXusv2x1phOEUoU2oNZtCGPLoXioxj0VrqfyoA+xmn2moV4R5WqTs+7Ji0cR/xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"Perfect, noting 4 nights in Istanbul.\",\"lost_revenue_mad\":3660,\"recoverability\":72,\"summary\":\"The bot misread a simple request to switch to 2 rooms as 4 nights in Istanbul, looped after being corrected, and the frustrated customer gave up.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Casablanca, near the beach, about 700 MAD per night.\",\"Bot offered Oasis Suites in Bouskoura (inland) at 610 MAD; customer then asked for 2 rooms.\",\"Bot misread this as 4 nights in Istanbul, then pushed Istanbul deals after a clear correction.\",\"This is misunderstanding, not language mismatch: the customer wrote clear English and the bot garbled the request.\",\"Quoted 610 MAD/night x 3 nights x 2 rooms = 3,660 MAD at stake.\",\"Fairly recoverable: intent and budget fit were real; a human-checked 2-room near-beach offer could win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 337,
+  "out": 642,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01504,
+ "latency_ms": 6534
+}

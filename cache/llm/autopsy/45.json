@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"2530 ف الليلة غالي بزاف. شفت شي حاجة بحالها ب 2020 ف Booking\",\"lost_revenue_mad\":7590,\"recoverability\":55,\"summary\":\"The customer rejected the 2530 MAD/night price, well above their 1760 budget and a cheaper Booking offer, and the bot refused any discount.\",\"reasoning_steps\":[\"Family of 4 wanted a halal-friendly Marrakech room, 26-29 Nov, max 1760 MAD per night.\",\"Bot ignored the budget and offered Kasbah Suites at 2530 MAD per night, 7590 MAD total.\",\"Customer called it too expensive and cited 2020 MAD on Booking; bot refused any discount.\",\"Price beats poor alternatives: options existed, and the customer rejected the price itself.\",\"At stake: 2530 x 3 nights = 7590 MAD.\",\"Moderately recoverable: the customer is comparing prices, so an in-budget offer could win them back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "price_too_high",
+  "evidence_quote": "2530 ف الليلة غالي بزاف. شفت شي حاجة بحالها ب 2020 ف Booking",
+  "lost_revenue_mad": 7590,
+  "recoverability": 55,
+  "summary": "The customer rejected the 2530 MAD/night price, well above their 1760 budget and a cheaper Booking offer, and the bot refused any discount.",
+  "reasoning_steps": [
+   "Family of 4 wanted a halal-friendly Marrakech room, 26-29 Nov, max 1760 MAD per night.",
+   "Bot ignored the budget and offered Kasbah Suites at 2530 MAD per night, 7590 MAD total.",
+   "Customer called it too expensive and cited 2020 MAD on Booking; bot refused any discount.",
+   "Price beats poor alternatives: options existed, and the customer rejected the price itself.",
+   "At stake: 2530 x 3 nights = 7590 MAD.",
+   "Moderately recoverable: the customer is comparing prices, so an in-budget offer could win them back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"2530 ف الليلة غالي بزاف. شفت شي حاجة بحالها ب 2020 ف Booking\",\"lost_revenue_mad\":7590,\"recoverability\":55,\"summary\":\"The customer rejected the 2530 MAD/night price, well above their 1760 budget and a cheaper Booking offer, and the bot refused any discount.\",\"reasoning_steps\":[\"Family of 4 wanted a halal-friendly Marrakech room, 26-29 Nov, max 1760 MAD per night.\",\"Bot ignored the budget and offered Kasbah Suites at 2530 MAD per night, 7590 MAD total.\",\"Customer called it too expensive and cited 2020 MAD on Booking; bot refused any discount.\",\"Price beats poor alternatives: options existed, and the customer rejected the price itself.\",\"At stake: 2530 x 3 nights = 7590 MAD.\",\"Moderately recoverable: the customer is comparing prices, so an in-budget offer could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 550,
+  "out": 364,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010332,
+ "latency_ms": 3981
+}

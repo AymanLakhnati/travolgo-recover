@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"family room in Marrakech, 4 nights 24-28/11, kids pool, budget 890 MAD/night\",\"budget_mad\":890}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "family room in Marrakech, 4 nights 24-28/11, kids pool, budget 890 MAD/night",
+  "budget_mad": 890
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"family room in Marrakech, 4 nights 24-28/11, kids pool, budget 890 MAD/night\",\"budget_mad\":890}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 331,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 949
+}

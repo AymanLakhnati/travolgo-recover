@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"ماشي دبي، أنا كنهضر على كازا!\",\"lost_revenue_mad\":4600,\"recoverability\":66,\"summary\":\"The bot misread a Casablanca booking as a 3-night Dubai stay, ignored the customer's correction, and the frustrated customer asked if it was a robot.\",\"reasoning_steps\":[\"Customer wanted a sea-view Casablanca stay, 15–17 Dec, for a couple at about 1240 MAD per night.\",\"The bot quoted Atlantic Grand Hotel at 1150 MAD/night, then the customer asked about two rooms.\",\"The bot answered with Dubai and 3 nights, then repeated Dubai after being corrected.\",\"This is bot_misunderstanding, not language_mismatch: the bot replied in Darija but got the city and nights wrong.\",\"Last quote was 1150 MAD × 2 nights × 2 rooms requested, so about 4600 MAD is at stake.\",\"Fairly recoverable: intent and budget fit, and a corrected Casablanca two-room offer could win it back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "ماشي دبي، أنا كنهضر على كازا!",
+  "lost_revenue_mad": 4600,
+  "recoverability": 66,
+  "summary": "The bot misread a Casablanca booking as a 3-night Dubai stay, ignored the customer's correction, and the frustrated customer asked if it was a robot.",
+  "reasoning_steps": [
+   "Customer wanted a sea-view Casablanca stay, 15–17 Dec, for a couple at about 1240 MAD per night.",
+   "The bot quoted Atlantic Grand Hotel at 1150 MAD/night, then the customer asked about two rooms.",
+   "The bot answered with Dubai and 3 nights, then repeated Dubai after being corrected.",
+   "This is bot_misunderstanding, not language_mismatch: the bot replied in Darija but got the city and nights wrong.",
+   "Last quote was 1150 MAD × 2 nights × 2 rooms requested, so about 4600 MAD is at stake.",
+   "Fairly recoverable: intent and budget fit, and a corrected Casablanca two-room offer could win it back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSgQoKEAgkGAI4AUIIdGhpbmtpbmcSDHmcWPieXWK6NVqsoRoM42k9NUhpKnL1gsUTIjAP030FIfyqfhRdX/NhcDPTK+gXcFbMYokziZrsGWDJ0kavT4vWM3zDhKoKXCCd5J4qnglYoCmHkzuURu7Nhj/p5RqNHg5FJZOSSSchj3gF0u+bPbIclLH4hchtD1lSUNlO5qOaAkuMAbGdY/lure1NskU0lqFgT3lVFVu2ByjofvtQJFBFhFd+R08fjAK1IL88/ype9gLPT9LDbxsUzz4s0Thzi+Ci5lJPA5ma00olPWBru1JXnVkcCMOAF180lBxNXRm9cM4L6P7q29fZk98XACVmSecfqxihMMVe7Bi32YjpPUk3OHI2+do580XC5Vz8TlJfKRgc6c/FL9yaVUrYo4mWbqUHivXidVEzt09OumqV51QBve05G3Q7FkCSupaKUjehAZvIyvt8MbYmi/pHfWSr9sMzah/WL6FxQTQuQfL/xXPqS0E2bXjq4ISQUSCmiDK5TcYsVNZbEvnBM2if2w4BaExRcjS4xd10AWciUfCf+po9Z/4fPnScC8/e+WdeNtBSeAWFO5LLXnKyZXv6q5CG5905s+u/iy6yiXt82cAbO9TmrJvvAREHIphED67YS8y/zLq+EMy08e4GFdaWe+GHTf1NoOvzclmf1Kp1zu+ggc6gRDCkx07NCKvE457YaaG9FiXfxKlB7tYELqm2eIwmRutUuGFP605oaIlMtl4uZukHgo+hKk70Iv8gcFJWiuRIHT/pV+XbZcgzkyKcGKmdi9i0qaYSYIVDhhsTz+1dUIckwWEtQgtFLpmedechHZesAyrl0oRZjZeibObRBMrHdAvvqlhKWudCVyg9aHJOvXEK+BweB13g416+otHzyp4w3BBQUsEusme5vBrfA1ykzxNG0BqpBe1nZesQaRsY1mWjzN5pMNNTWe99kxh5jNuA4kLpDxyF/e+7n5VtGrEUJLjhpu9fOYcyi4hI98EjOlv0xCCiXcCyjUk9itFQyopkiY5Sqia8Q3FEvDs6QVCxXiOLronDyL594Hs8DZGrnj706awyuGUzOTPRIJ8xL/yL6J70q/RFsNxpL2rTUdZ9vNMCohatDRJ4lYv+7bbztph5VHanM27+1z3KjriKwasCBgtI/ovfoI0PR4BYXhJRYZHi2KrfRjKxNTFdqVzXHR4T90drTat5dooBOBNJ4JEWh9hcY/70P2blm+t/UUWuxMIFYLk0Etz0a9IVQMRUWshkZui/6qYhfxntcwEcs7jRs01cLgPz6EJxS2AHXfYEC51N7oAZpjlIDPkVnnbTM8vXSnMhHO0VMf/V0vc5B7AgRxlQvswtL2myLxp7+KuGMWi4ml+jHHM9aa3ZPonlgnpn9eiOt3Bzmu6u7I4MzJ6sDkQJqB90rmeMS0akzAKA9OcEcFWgX1bUOsZ4Jc3HbHcgJ0SAtAuhJl9m/353PijdCPqvc+Alxtw12R5SoY18dnMWZPdQ9Yiz39pnGnEFiNlSfJv8pGBPTbvGVeyCtYkOwfDoSJbjIS+x8tFaf0vbP7ZtkIfPV1hQFbLprzO4K3dRAxyCc2nPiiGBe2YbBara00CRgEJJNQsXvrBx6wBSdqgogPsyPsfpgO53NVPwK6kc/T2+AS+/UPZcoT4YkiRhKyQ8Z+0P2P1xSN9ExGn49Rz+Nf2UhZ6sNC4yynYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"ماشي دبي، أنا كنهضر على كازا!\",\"lost_revenue_mad\":4600,\"recoverability\":66,\"summary\":\"The bot misread a Casablanca booking as a 3-night Dubai stay, ignored the customer's correction, and the frustrated customer asked if it was a robot.\",\"reasoning_steps\":[\"Customer wanted a sea-view Casablanca stay, 15–17 Dec, for a couple at about 1240 MAD per night.\",\"The bot quoted Atlantic Grand Hotel at 1150 MAD/night, then the customer asked about two rooms.\",\"The bot answered with Dubai and 3 nights, then repeated Dubai after being corrected.\",\"This is bot_misunderstanding, not language_mismatch: the bot replied in Darija but got the city and nights wrong.\",\"Last quote was 1150 MAD × 2 nights × 2 rooms requested, so about 4600 MAD is at stake.\",\"Fairly recoverable: intent and budget fit, and a corrected Casablanca two-room offer could win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 445,
+  "out": 682,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.016272,
+ "latency_ms": 6571
+}

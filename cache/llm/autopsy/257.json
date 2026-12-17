@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"hello ?? Quelqu'un ?\",\"lost_revenue_mad\":7840,\"recoverability\":10,\"summary\":\"The customer asked about breakfast and a room hold, but the bot never replied for about ten hours despite repeated chasers, so they booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a spa hotel in Istanbul, 12-16 January, 2 rooms, max 1060 MAD per night.\",\"Bot quoted Cihangir Boutique Hotel at 980 MAD per night, 7840 MAD total, within budget.\",\"Customer asked about breakfast and a room hold until tomorrow; the bot never answered.\",\"Chasers 'Allô ?' and 'hello ??' over 10 hours prove silence, not missing info, caused the loss.\",\"Quoted total of 7840 MAD (980 x 4 nights x 2 rooms) was lost.\",\"Very low recoverability: the customer explicitly says they already booked elsewhere.\"]}",
+ "data": {
+  "drop_turn": 9,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "hello ?? Quelqu'un ?",
+  "lost_revenue_mad": 7840,
+  "recoverability": 10,
+  "summary": "The customer asked about breakfast and a room hold, but the bot never replied for about ten hours despite repeated chasers, so they booked elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted a spa hotel in Istanbul, 12-16 January, 2 rooms, max 1060 MAD per night.",
+   "Bot quoted Cihangir Boutique Hotel at 980 MAD per night, 7840 MAD total, within budget.",
+   "Customer asked about breakfast and a room hold until tomorrow; the bot never answered.",
+   "Chasers 'Allô ?' and 'hello ??' over 10 hours prove silence, not missing info, caused the loss.",
+   "Quoted total of 7840 MAD (980 x 4 nights x 2 rooms) was lost.",
+   "Very low recoverability: the customer explicitly says they already booked elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS/AcKEAgkGAI4AUIIdGhpbmtpbmcSDEzDQfs+OY9rdJ/0MhoMMExgID10gEVkQExiIjBtjYTfDXlJa0lv6QmALy5SNdw/leirC1o8sbhpqdWx2zJDYkpysT9Z9i7ZLgcb1fAqmQcZXAavQ3cY7KE9XXtnYcG3FSTjV+FhRsItJNmEx3CBohCPfGgbW9xgJuxjgHDtzmMpHcEUI49J5A8krLKOXdJ7DXOiC6ASpkhLAbWiqsIGrRsIHfsT1QMDMuTgA6W8RKcUbQbHuCEUfNz1QNM0Hoop8VbJuWCDlpEHyoTrmy5paRL9ONHXEZM9gm1+XuQrsBxk9ReAW/1MOqNhAHqkdeB90t5AMMeoBHwuB9e9UVdY/T5HZcGpGpKQrbkuBWagYvty0ucQY4yo/SjiHQY7H+ytyJ31HnkOXS78Vn70RHaSwctFu4rwrrU3eG7ZhgUIvuSfEWzeUX/+vcb3oXYXDLyUXftK9Sewy2Pkqedv2KWLYl/XVly87S1ZKQNg4DVENLyqzwXbCCxDnNY7MA9r+jfklDgPHrx1YHPSJi7guVRds+U+mXq9/l+mlfCE9v2hmp+0rZEK6R9mAxcz7KzUHhrZx6a2BZZrf8DT3CujKl5c38nj8bfWgNRQZ4zytDXQg/XfXZ5vOa2xAvYZKhn/wxwaHWt5DN1dHPeHL9eZeD83ZiuE9qX0mYILFF4vGhLal38BFmAEp+6gzbT1I4rNkehinWMnTVk8O+ylUqqVuaEvfuFdY3eQSZSDZkcESaC1jm0C2fCuo4RGOsM9e9t3mMdyo3uW5A98hkrHm4BW3h1b4HpiAcqFBpEkPFUwpnzOL5eg4DuwfPDbfeiRkeZx0eLJShAvzpHTGLnLUN6cGA1xhEC6OZRLA/hHSiBhch5yNNw7kd8Zh0J5WdV9mDaLvlqm0w002f0UmmnBDb2V8tYUwLkNlra/6UKz8QiTElscmR8f3e4fz6wBfgFZuDhtzZBxEdlHlm7X3n+F4FUGllnksbic6A1jW5HKz5XRwYkQqK66BbZZwpqimFKjnPMVs9zP2h+MDBxLaY82rkNsJpCGaixfJGcm6u1BtMlbL9yR260xwmRvQOYVC2idLfVwr6lNLozhYG2Y4CnbxmxVA7c7dETvW7lO7myix78goX+X/0eMJFAh8fl3sVHlJ6TBGtW92axRLl/G6sepB2j0nr3HqFvJtOiAsYuYnb6TdGpwtarBVuwkGDCf58DILJa1vAAsxJmmc+lTQ2NgsFZHyTRYRlJVCurKNAVFlO+5eKbnJJfq9uZcdXO3tHRrfvsJQVL/onPCpMcg0PA5kybJ+YuRHeAI3louiva5QbrsY02RxrkNq4483s89YxEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"hello ?? Quelqu'un ?\",\"lost_revenue_mad\":7840,\"recoverability\":10,\"summary\":\"The customer asked about breakfast and a room hold, but the bot never replied for about ten hours despite repeated chasers, so they booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a spa hotel in Istanbul, 12-16 January, 2 rooms, max 1060 MAD per night.\",\"Bot quoted Cihangir Boutique Hotel at 980 MAD per night, 7840 MAD total, within budget.\",\"Customer asked about breakfast and a room hold until tomorrow; the bot never answered.\",\"Chasers 'Allô ?' and 'hello ??' over 10 hours prove silence, not missing info, caused the loss.\",\"Quoted total of 7840 MAD (980 x 4 nights x 2 rooms) was lost.\",\"Very low recoverability: the customer explicitly says they already booked elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 474,
+  "out": 530,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013348,
+ "latency_ms": 5102
+}

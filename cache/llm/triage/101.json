@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family of 4 hotel in Casablanca, 5 nights, 16-21 November\",\"budget_mad\":1010}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "family of 4 hotel in Casablanca, 5 nights, 16-21 November",
+  "budget_mad": 1010
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family of 4 hotel in Casablanca, 5 nights, 16-21 November\",\"budget_mad\":1010}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 302,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.9e-05,
+ "latency_ms": 785
+}

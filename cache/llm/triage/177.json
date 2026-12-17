@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"family hotel in Dubai city center, 7 nights, family of 4\",\"budget_mad\":1350}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "family hotel in Dubai city center, 7 nights, family of 4",
+  "budget_mad": 1350
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"family hotel in Dubai city center, 7 nights, family of 4\",\"budget_mad\":1350}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 339,
+  "out": 53,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7e-05,
+ "latency_ms": 694
+}

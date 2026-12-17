@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"ممكن أدفع كاش في الفندق؟ ما أحب الدفع أونلاين\",\"lost_revenue_mad\":6160,\"recoverability\":35,\"summary\":\"The customer agreed to book but wanted to pay cash at the hotel; the bot offered only online payment, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Family of 4 wanted two sea-view rooms in Istanbul, 18-22 Dec, budget about 850 MAD per night.\",\"Bot offered Besiktas Boutique Hotel at 770 MAD per night and the customer said 'book it'.\",\"After receiving the payment link, the customer asked to pay cash at the hotel and said they dislike paying online.\",\"Bot refused any alternative, so payment method, not price or trust, blocked a ready buyer.\",\"The total quoted was 6160 MAD for 4 nights, all of which was lost.\",\"Low-moderate recoverability: the customer said they will book on the hotel's own site, though a pay-at-hotel option might win them back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "payment_friction",
+  "evidence_quote": "ممكن أدفع كاش في الفندق؟ ما أحب الدفع أونلاين",
+  "lost_revenue_mad": 6160,
+  "recoverability": 35,
+  "summary": "The customer agreed to book but wanted to pay cash at the hotel; the bot offered only online payment, so they chose to book directly with the hotel.",
+  "reasoning_steps": [
+   "Family of 4 wanted two sea-view rooms in Istanbul, 18-22 Dec, budget about 850 MAD per night.",
+   "Bot offered Besiktas Boutique Hotel at 770 MAD per night and the customer said 'book it'.",
+   "After receiving the payment link, the customer asked to pay cash at the hotel and said they dislike paying online.",
+   "Bot refused any alternative, so payment method, not price or trust, blocked a ready buyer.",
+   "The total quoted was 6160 MAD for 4 nights, all of which was lost.",
+   "Low-moderate recoverability: the customer said they will book on the hotel's own site, though a pay-at-hotel option might win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSowcKEAgkGAI4AUIIdGhpbmtpbmcSDJkgvI0btUAQuCYL4RoM0f0NQquaSEzh6SMOIjCxXi5sJQMvXLoDFObwcgRKm23zCIKMFnGG75kzUwkXTDp11wFjOj7H0V9JuOVmRWwqwAZly8jAZxzwUE1cNGfiaoK15ro3Phm6FTEGA9BqIcEY5J3r5Ul71ibQazrW9LtrIu9ZgPx+NmWd9BihOaOtcPmFYFHdcrxB0172ADT9sgintSLu/+KM/qJJ+6miAlEH9P8PfE14jzbDE1qLqwlOubpKt1HvN7pD9/7+5stBqA+aKazYI80AacTXbi6Zt59brQBUK7yc/5oNjmuPLaU5wbbpou8MsLEPgjhXtQngg2pUvGVMbNlal/2MPDa21tK4r+4GdVU3iQA6k3jR2RCRTGMqobm99L2ODn63ClyFTibBeG1oAax0WBTNqJE6N09DIoiWUE2Ej7KD/4yiAPRK8q+bDq786N8r5C2Og9bNqOaa/ihFvr0uesRQf3nxW5Wz7FA7gFlfrBC2qemSzjsm2E8THbNQNETqj35GJEg6kMlcqC9z94i9WjKZ0R6ieWUI0QailMHKC7QGjQ9lq1LSl/YG6nsWWYj+uPM7TqNulXCMkH0DVKhowZ9S4uUXH/eUSvvYFh++dkc4OIayqr6irwwyhiiwOEpygxdb16sMbzmc7/GeUO1WqfbVAt/O6YcNFXE3nmAjVmhcHD50f33AF+eDOyfIQVMe63AZG03CLfSgXoaDF4iLw0mCXBqaXgiUmsgMWPzppdoRjSQhVx/Nl92JNXJAkMs3LAqObIJPR/Fs5JPncybqSL0ifDY+yrEVEi2sZry8tldeQoVSaiCEkLMw/F7gIFUWMj3juo/KPNVALttTiZ+TP342SkLWCBTqgp6OvG28habN3Fq1IatTVTVuHYZOI1waYvIF+jZVufELISEorWNDRAITvsL6mgPfgjARMObcaZJDFYKmDXQ8NWRpY/oWR19a40eMRIn/JtFsk4NXU/1PkTtci9E5W832/Ji9qUp6f1MFppuG9dVgDUbVd+xaGEMDst7TMYZbKEJdYYiF7QciztEcK9657m0NDLSOJaTTm/ubm84KHkSq6GYQogn653TyAuagmqileWeHQ8Kx1cVpzsAmxrPyVENa14LPZPbkwOchh0XKkJuzfW+G4jUeexpZjHusm0zh/iM3xG+dAjfM+snImjyRzKvQ88XLAB9j39+HPzWs17lq/pHFGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"ممكن أدفع كاش في الفندق؟ ما أحب الدفع أونلاين\",\"lost_revenue_mad\":6160,\"recoverability\":35,\"summary\":\"The customer agreed to book but wanted to pay cash at the hotel; the bot offered only online payment, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Family of 4 wanted two sea-view rooms in Istanbul, 18-22 Dec, budget about 850 MAD per night.\",\"Bot offered Besiktas Boutique Hotel at 770 MAD per night and the customer said 'book it'.\",\"After receiving the payment link, the customer asked to pay cash at the hotel and said they dislike paying online.\",\"Bot refused any alternative, so payment method, not price or trust, blocked a ready buyer.\",\"The total quoted was 6160 MAD for 4 nights, all of which was lost.\",\"Low-moderate recoverability: the customer said they will book on the hotel's own site, though a pay-at-hotel option might win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 493,
+  "out": 506,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012944,
+ "latency_ms": 5628
+}

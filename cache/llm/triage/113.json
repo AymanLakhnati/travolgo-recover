@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in Casablanca with pool, 2 nights 2-4 Dec, 3 adults, parking needed\",\"budget_mad\":770}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "hotel in Casablanca with pool, 2 nights 2-4 Dec, 3 adults, parking needed",
+  "budget_mad": 770
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in Casablanca with pool, 2 nights 2-4 Dec, 3 adults, parking needed\",\"budget_mad\":770}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 347,
+  "out": 67,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 1075
+}

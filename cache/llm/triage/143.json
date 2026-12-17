@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"spa hotel in Marrakech, 3 nights, couple with child\",\"budget_mad\":2390}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "spa hotel in Marrakech, 3 nights, couple with child",
+  "budget_mad": 2390
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"spa hotel in Marrakech, 3 nights, couple with child\",\"budget_mad\":2390}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 362,
+  "out": 54,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.3e-05,
+ "latency_ms": 1029
+}

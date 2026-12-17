@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"sea-view hotel in Casablanca, 5 nights from 04/12 to 09/12, solo\",\"budget_mad\":700}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "sea-view hotel in Casablanca, 5 nights from 04/12 to 09/12, solo",
+  "budget_mad": 700
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"sea-view hotel in Casablanca, 5 nights from 04/12 to 09/12, solo\",\"budget_mad\":700}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 355,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 987
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Dubai hotel, 1 night 15/12-16/12, 3 guests, halal, budget 770 MAD\",\"budget_mad\":770}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "Dubai hotel, 1 night 15/12-16/12, 3 guests, halal, budget 770 MAD",
+  "budget_mad": 770
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Dubai hotel, 1 night 15/12-16/12, 3 guests, halal, budget 770 MAD\",\"budget_mad\":770}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 463,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 1321
+}

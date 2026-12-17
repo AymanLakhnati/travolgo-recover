@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"no pool there. anything similar\",\"lost_revenue_mad\":6440,\"recoverability\":62,\"summary\":\"The customer's chosen hotel sold out, and the bot's only alternative lacked the pool they needed, so they left when it offered nothing else.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel with a spa for 4 nights, 2 adults, around 5170 MAD per night.\",\"They accepted Oasis Beach Hotel at 4480 MAD, but the bot then said the last room was taken.\",\"Bot offered one alternative, Marina Bay Grand at 1610 MAD; the customer rejected it for having no pool.\",\"Not a price issue: both options were within budget. The failure was no suitable alternative.\",\"Last quoted rate was 1610 MAD x 4 nights = 6440 MAD; the original pick would have been worth more.\",\"Fairly recoverable: the customer was ready to book, and a similar spa or pool hotel could win them back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "no pool there. anything similar",
+  "lost_revenue_mad": 6440,
+  "recoverability": 62,
+  "summary": "The customer's chosen hotel sold out, and the bot's only alternative lacked the pool they needed, so they left when it offered nothing else.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai hotel with a spa for 4 nights, 2 adults, around 5170 MAD per night.",
+   "They accepted Oasis Beach Hotel at 4480 MAD, but the bot then said the last room was taken.",
+   "Bot offered one alternative, Marina Bay Grand at 1610 MAD; the customer rejected it for having no pool.",
+   "Not a price issue: both options were within budget. The failure was no suitable alternative.",
+   "Last quoted rate was 1610 MAD x 4 nights = 6440 MAD; the original pick would have been worth more.",
+   "Fairly recoverable: the customer was ready to book, and a similar spa or pool hotel could win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"no pool there. anything similar\",\"lost_revenue_mad\":6440,\"recoverability\":62,\"summary\":\"The customer's chosen hotel sold out, and the bot's only alternative lacked the pool they needed, so they left when it offered nothing else.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel with a spa for 4 nights, 2 adults, around 5170 MAD per night.\",\"They accepted Oasis Beach Hotel at 4480 MAD, but the bot then said the last room was taken.\",\"Bot offered one alternative, Marina Bay Grand at 1610 MAD; the customer rejected it for having no pool.\",\"Not a price issue: both options were within budget. The failure was no suitable alternative.\",\"Last quoted rate was 1610 MAD x 4 nights = 6440 MAD; the original pick would have been worth more.\",\"Fairly recoverable: the customer was ready to book, and a similar spa or pool hotel could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 319,
+  "out": 725,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.016628,
+ "latency_ms": 7598
+}

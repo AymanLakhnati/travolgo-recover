@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"c'est loin de ce que je voulais. Rien d'autre en centre-ville ?\",\"lost_revenue_mad\":3200,\"recoverability\":55,\"summary\":\"The customer agreed to book Maarif Grand Hotel, but it sold out and the bot offered only one off-target alternative and said nothing else was available.\",\"reasoning_steps\":[\"Customer wanted a central Casablanca hotel for 3 adults, 25-29 Dec, around 650 MAD per night.\",\"They accepted Maarif Grand Hotel, but the bot then said the last room was taken.\",\"The bot offered only Sindbad Beach Hotel, which the customer said was far from what they wanted.\",\"Asked for anything central, the bot said nothing else was available; this is an availability gap, not a price objection.\",\"The 400 MAD alternative over 4 nights and 2 rooms (implied by the 5,040 MAD quote) puts about 3,200 MAD at stake.\",\"Moderately recoverable: intent was high, but it depends on finding a central room for those dates.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "c'est loin de ce que je voulais. Rien d'autre en centre-ville ?",
+  "lost_revenue_mad": 3200,
+  "recoverability": 55,
+  "summary": "The customer agreed to book Maarif Grand Hotel, but it sold out and the bot offered only one off-target alternative and said nothing else was available.",
+  "reasoning_steps": [
+   "Customer wanted a central Casablanca hotel for 3 adults, 25-29 Dec, around 650 MAD per night.",
+   "They accepted Maarif Grand Hotel, but the bot then said the last room was taken.",
+   "The bot offered only Sindbad Beach Hotel, which the customer said was far from what they wanted.",
+   "Asked for anything central, the bot said nothing else was available; this is an availability gap, not a price objection.",
+   "The 400 MAD alternative over 4 nights and 2 rooms (implied by the 5,040 MAD quote) puts about 3,200 MAD at stake.",
+   "Moderately recoverable: intent was high, but it depends on finding a central room for those dates."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSiwsKEAgkGAI4AUIIdGhpbmtpbmcSDOQg+A8UR79zZfR+KhoMH6g6VjQce4mNB0S7IjBVffr372E+fG0zjmEwtkyDg9k/F1t73wPG9BgwtmyVau6Ssw8z9CbSJBBe3CZhqJgqqArraIerxtH/AY4cC8mFN6V/kzNhhmzff8fX4UdJpO6e0+yquWyfz15n52HKA3HxH5adx6xnj5HcDGqe7o2weOEJBYxLRUJy19JOK3Gm/A77udH9BGoMzvsoQY/2X1wv7289e7XqcknhBcK53+2WcGpwX10fMarWHmfifojdWwR9xZujao5QjdefUfOQeKZhncBkbdTMAkqDPWLPXRXywySH4GVriwQfye2ZpLZtsqQeAdyMqU5nQL3peHwWfsFCpXR2kXhf7l93+eqChY5dYVXa/vCcmTS0t4CC+47wm9NszhtCmXiY9EjkkdT6k02hw//RotraN8gLY1H7RE8Iu9luDzvRLbKXNe2BGjkMQf6LbKLHbCsSlcngMH5XaqBPuNBhMFKjopFqcCbVwf+PgFmiqPXMXXxhdZ8ZKpvZ6R64sKhMbOgSPjT2J04p9WNsq/MvCQi3LfuO9c7FK5z/0xlOQZFG3nb87oGJ6qd1RjkT288zpRb8sU1rKTUqDirIj5Yi7gph3q4hjPlrWu7YUjaVAJwXuMrVj3jHQnI8HF/8/xVkEhipJkPj4JrMALU41IokwMhl2DCy7cpdnhAaAzqor5l/Tp1Uy/OgNikkSOxjs9HRyWA4iQh6shz4hnV3LE7hZSl0RJeJaxmygn/a9XwTZZXokaPIcCiQRSuwtR8hXmgE72hC6wJ5hDG4p/6/BR7xqotmV3moySGbyCkbC2C3fgiSU2BEwnia92wTwZNpHFN8eUPNV+orVvIFzoVX4AZTSUbSJBz9noHPyQr5+WWMbafb+B34BD8gepzC67xkUnpYzqrD/EvkHY/Lju7JHCF97calnRtqe8uBpaRRkpV83LZX3McLHQ+WkciwZgO7/ZR4hBp/yGOgpKoxdTbOVgUAJktRbJI7Z+dCkH9mjdwM3bvh+IrB+/A6S7/MeqwOQHK/01YnF4U0zq8nABZt+kkHnFpPZJ7pKJM5PC5gTRjRk+vV8oqSWkiVqGjwWl1xaVYYAgEnCyhYx8iPdBOqetS4rnYarUT2y9YCvZ3Q8s4MBGfLpTtcnp7Wjs6hL+JTNUufepKBexOV/OGr6QPp64AEvX2MwS7OH9xwldFDgU6GWwamqAkUYndyhQvmIrdVhcxYvSOGb4+qJqqqtSskfACiTpihyaFQNsAYA32dQpH1VSRKHPwZfJSmu/ThW0voPpaUdHclbQG09FDkQqS915XK/yJgfHz6hOOkpB/t+ukXUrvMslZt/Cjn0eOii4h7xOOvgFBbzxUgzyWSDL0RD706CCek8+EVt9tZVjYoNiklRw3GoBJu2+ci2GGdrCl5GrNw0hIVj4nGn1YLR0KeIy+d+zSFbxRrjvmqK3ZQw6+/aMR8h3yli2BqWiFL/jwsdcRRBxriOosgkn8l7JNQUGA3YMITQm53EvnhhSxOeXfo2GJ5kwala+NdjgGeI0aJMDJHYfHUA6YOG7IvglXzQKlm7ecdr/46WrWg+X2QDY8wzHZWeubFVqwa7zXHS4/dfwGzypB79WAV8Q4UMh9dIBYJ3tVUpQj3TVAO+yW/ZUY5sdhITpZRQ+M/s860+fQJlkogFjsS3CD9mkuZ7FBBHgO4QxL8HAYZ/DR7cAkAOTJzmf43kPbCcM2hvT5xhaAXQP1uxS1JL/zTp+gVlvEcYqIcRPeIC6ony+UDoCy47xOk1N0o4bzhKHTna+IalUCvT9tkGROsfI1DsWPdUOSpQYR/MEgj9N2R2gSK8JYet/sA0SWxjzZ9q7sYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"c'est loin de ce que je voulais. Rien d'autre en centre-ville ?\",\"lost_revenue_mad\":3200,\"recoverability\":55,\"summary\":\"The customer agreed to book Maarif Grand Hotel, but it sold out and the bot offered only one off-target alternative and said nothing else was available.\",\"reasoning_steps\":[\"Customer wanted a central Casablanca hotel for 3 adults, 25-29 Dec, around 650 MAD per night.\",\"They accepted Maarif Grand Hotel, but the bot then said the last room was taken.\",\"The bot offered only Sindbad Beach Hotel, which the customer said was far from what they wanted.\",\"Asked for anything central, the bot said nothing else was available; this is an availability gap, not a price objection.\",\"The 400 MAD alternative over 4 nights and 2 rooms (implied by the 5,040 MAD quote) puts about 3,200 MAD at stake.\",\"Moderately recoverable: intent was high, but it depends on finding a central room for those dates.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 395,
+  "out": 754,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.017512,
+ "latency_ms": 7716
+}

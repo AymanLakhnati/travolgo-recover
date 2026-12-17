@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ma kanfhemch l'anglais mzyan, wach kayn chi wahed kayhder darija?\",\"lost_revenue_mad\":2320,\"recoverability\":65,\"summary\":\"The customer repeatedly asked for Darija because they couldn't understand English, but the bot kept replying in English and lost an in-budget booking.\",\"reasoning_steps\":[\"Customer wanted a single room with a pool in Marrakech, 4 nights, max 660 MAD per night.\",\"Bot found an in-budget 580 MAD option; the customer asked about paying at the hotel instead of online.\",\"Bot gave a garbled answer, then repeated the same English message twice despite Darija requests.\",\"Language was the explicit complaint, so language mismatch beats payment friction or bot misunderstanding.\",\"Quoted 580 MAD x 4 nights = 2320 MAD lost.\",\"Recoverable: genuine in-budget interest; a Darija reply clarifying pay-at-hotel could close it.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "ma kanfhemch l'anglais mzyan, wach kayn chi wahed kayhder darija?",
+  "lost_revenue_mad": 2320,
+  "recoverability": 65,
+  "summary": "The customer repeatedly asked for Darija because they couldn't understand English, but the bot kept replying in English and lost an in-budget booking.",
+  "reasoning_steps": [
+   "Customer wanted a single room with a pool in Marrakech, 4 nights, max 660 MAD per night.",
+   "Bot found an in-budget 580 MAD option; the customer asked about paying at the hotel instead of online.",
+   "Bot gave a garbled answer, then repeated the same English message twice despite Darija requests.",
+   "Language was the explicit complaint, so language mismatch beats payment friction or bot misunderstanding.",
+   "Quoted 580 MAD x 4 nights = 2320 MAD lost.",
+   "Recoverable: genuine in-budget interest; a Darija reply clarifying pay-at-hotel could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ma kanfhemch l'anglais mzyan, wach kayn chi wahed kayhder darija?\",\"lost_revenue_mad\":2320,\"recoverability\":65,\"summary\":\"The customer repeatedly asked for Darija because they couldn't understand English, but the bot kept replying in English and lost an in-budget booking.\",\"reasoning_steps\":[\"Customer wanted a single room with a pool in Marrakech, 4 nights, max 660 MAD per night.\",\"Bot found an in-budget 580 MAD option; the customer asked about paying at the hotel instead of online.\",\"Bot gave a garbled answer, then repeated the same English message twice despite Darija requests.\",\"Language was the explicit complaint, so language mismatch beats payment friction or bot misunderstanding.\",\"Quoted 580 MAD x 4 nights = 2320 MAD lost.\",\"Recoverable: genuine in-budget interest; a Darija reply clarifying pay-at-hotel could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 424,
+  "out": 357,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009688,
+ "latency_ms": 3965
+}

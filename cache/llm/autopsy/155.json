@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"la, Marrakech! nafs l'otel ghir beddel chambres\",\"lost_revenue_mad\":12250,\"recoverability\":68,\"summary\":\"The bot misread a simple request to switch to 2 rooms at the same Marrakech riad as a Dubai search, repeated the error after correction, and the customer quit.\",\"reasoning_steps\":[\"Customer wanted a Marrakech hotel with pool, 12-17 Dec, 5 nights, budget about 1450 MAD per night.\",\"Bot quoted Riad Atlas Suites at 1225 MAD per night; customer then asked to make it 2 rooms.\",\"Bot jumped to Dubai hotels for 4 nights, then repeated the same mistake after a clear correction.\",\"Bot replied in Darija, so language was not the issue; the misreading caused the angry exit.\",\"Revenue at stake: 1225 MAD x 5 nights x 2 rooms = 12,250 MAD.\",\"Fairly recoverable: price fit the budget and intent was clear, but the customer is frustrated after two errors.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "la, Marrakech! nafs l'otel ghir beddel chambres",
+  "lost_revenue_mad": 12250,
+  "recoverability": 68,
+  "summary": "The bot misread a simple request to switch to 2 rooms at the same Marrakech riad as a Dubai search, repeated the error after correction, and the customer quit.",
+  "reasoning_steps": [
+   "Customer wanted a Marrakech hotel with pool, 12-17 Dec, 5 nights, budget about 1450 MAD per night.",
+   "Bot quoted Riad Atlas Suites at 1225 MAD per night; customer then asked to make it 2 rooms.",
+   "Bot jumped to Dubai hotels for 4 nights, then repeated the same mistake after a clear correction.",
+   "Bot replied in Darija, so language was not the issue; the misreading caused the angry exit.",
+   "Revenue at stake: 1225 MAD x 5 nights x 2 rooms = 12,250 MAD.",
+   "Fairly recoverable: price fit the budget and intent was clear, but the customer is frustrated after two errors."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSgwoKEAgkGAI4AUIIdGhpbmtpbmcSDI1m95gT1eEn/MZBYRoMsCqmA/53oGH6Fhz3IjBiluyrN/cC0YWY2YDubxG2cQE0/HLio0TMaKbR7UY5YGWYGz/0fjdfy01wg0kDr6MqoAmDJ3bxW3XITDSJedex73y7uV5gDD1KL6m4qn/yfFn2/NqKeQ+Onf0OuhF9C0IoQr4KzmgrvymAuWjHuyoSMwRSFXipQ6QNlUcC13Qllo/1v9Z4XKAFDJ7edh6g24rqCF0V666+3p7DnkMFzBHpzGTvkkcfiMFgkeyDmJj0IYpxmkdWWi2xuf9/VkYf7o3JClNdf28X9K/KnY4cC6a/uc+XIRzN8+6V41DLWvBHXQ+G2isgRFf9Pms+eKzI9SU8VAQEVHyDv1dPt/xzk8xIXi2dlx32e0Jx0wH+UtwgcHM/LufnZlUwoV3MUwtGdIFE7CsWWHN4dP7plfYwqCm64DFXB4saSVKOWMeBuQcAoh1/FgLOY01OE/v4q/05wxk5AC1Y60bcEeT8XYPj/8kLcf28/nuWJZCbFHgTrGn2+QfFrYn6Z7Rh/VlD8z0eYuujZ5vnh8n5blpsTqy0hiWm31qPsmORxRt9zRNyjHoHHgJYurW/OXnLcYZbuRnJAm0bMRm1rj0CvwgfCNrSvQH3F4GAnrSEHGWbD2IRRNe0Z1rPGJfJAUFO4HFa7G2tVrmvauUwnEsL9OqwHs7i28/tT2qEqW0WuXRMGZOvYGLAf8a9w7t0XQGMLChScp60wf8bSHDhqXz2viz2ZfvChKThFbiqmPNZiPY8+/sLMrXwPvflhKs71F5e9L+m68gCrAoYkZv/fE6ntiWzwzH5w76oxv5rMtwsRKfTxb4jsD+haWNQxkQ5XqzHa9WjDdQkGLOp/sDZXVbmFAm4arX+d/79g1Gg5S6giYof0n1pRF/DLWuaftqKQ+CJKRCBUosnHSqNmE9KaRreS5SFrNtx6qTiUw64v4HDu6h+ShBArkyEaTbNrfqS2AEBgQ/nvOGedDwUMq2uoSuYI2V8Z7HURWR+mACBXW9LdO5hNXxkdI0y6Y0zMYB1Yjf0rCa8YxtqKBShSqPGExNwFUDCQRo769LAIsiht2QrTnIXRyXkUngNybufYGt5GZUu5QxeWUfkT7Q3r3SRd7pHVtxt8w0AYZ8lSXhqfpbAjxlfFS3IYvEX+qv/sLOahPjr9FfM9INXsbzLxeZ1182xRfKpiHV2EJOv0Uq2lXV7Tr3dMVzFS9ShEoxYiCjF/myiAQLc4tq7k2wC+d9DmyZCc4IPRh2o/t5RmPuoZU7S3j51Rd0NERyqya0Rp3jqR2Jwv8hAIoyaUwtTODBFJ6t9sKGRhBpLhOTmNzbgejRQgdkCW2ewWfk+VGWXRJXb0v0hKvlUOrkp9FdzeZ/nTNL3fIkBy9RqK9lznJU7wRjTL0S5OQ2nf421QiNzZYLqmzLXZ52b/qOvpUKJhsIUaFRMJGENP4y/VcIcAvxpJovKhflMPASW6YaYicas709yE8vb2qtLDGzJbT/kh8sC6rEo7AHsg7LlssuDxInHaEyA9XjiUtZiaOtw/NO4vTYpsBc4k8pQYE7oCb74MC1jQLKw+DNfSiU9B7+qga/WuFfRVHp9WsIuIiXI0zx+e9H8tUaJQ2kKWxSdy1PyGOPOEZ+NnhPNCaqIfveWqT8wNq/78qnhR4SRmhkHoFE8ixgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"la, Marrakech! nafs l'otel ghir beddel chambres\",\"lost_revenue_mad\":12250,\"recoverability\":68,\"summary\":\"The bot misread a simple request to switch to 2 rooms at the same Marrakech riad as a Dubai search, repeated the error after correction, and the customer quit.\",\"reasoning_steps\":[\"Customer wanted a Marrakech hotel with pool, 12-17 Dec, 5 nights, budget about 1450 MAD per night.\",\"Bot quoted Riad Atlas Suites at 1225 MAD per night; customer then asked to make it 2 rooms.\",\"Bot jumped to Dubai hotels for 4 nights, then repeated the same mistake after a clear correction.\",\"Bot replied in Darija, so language was not the issue; the misreading caused the angry exit.\",\"Revenue at stake: 1225 MAD x 5 nights x 2 rooms = 12,250 MAD.\",\"Fairly recoverable: price fit the budget and intent was clear, but the customer is frustrated after two errors.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 398,
+  "out": 695,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.016344,
+ "latency_ms": 7137
+}

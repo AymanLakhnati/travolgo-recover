@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"hotel in Istanbul, 03/01 to 07/01, 4 nights, family of 3 with spa\",\"budget_mad\":1700}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "hotel in Istanbul, 03/01 to 07/01, 4 nights, family of 3 with spa",
+  "budget_mad": 1700
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"hotel in Istanbul, 03/01 to 07/01, 4 nights, family of 3 with spa\",\"budget_mad\":1700}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 444,
+  "out": 67,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.8e-05,
+ "latency_ms": 814
+}

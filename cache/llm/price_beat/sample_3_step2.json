@@ -1,0 +1,47 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSrAgKEAgkGAI4AUIIdGhpbmtpbmcSDBHP03UF5X20+Z5QeBoMwz/tU3gQS2nUk8USIjCuxuF6BPzELgxuE5WQhZKH/mD2YeoSOT5UG4ETyGrDKyEsEFpabNYOb4GToWwuVTkqyQecn5h9wX5DUWVrqubGFha9f6k+PZAhNSNJc/bzRKvZ7xRPI6GcrcKkq1HjMjmkY5qYIkIKzo36nZRTxQ4C+jKAOn+lTZbSg2ww7Wg2KNvmeeUO6duSLZJgWx6Odt/QvMF/VuHRIW+oC7YUxaQW/hIGMhWYvc94/7xbsVpYY80BDbS43TO4FfGwfwvlYrwwM5WW0YZ50eInseGyENKlznG9hagLWKuPDZmrC9ZyV48uM8q134ePvQMrP2ulXp+az4qruWVeePTYUTGBTAYFuEAyVXCivVXU+zL29LIQylm1xkmXkAud6HtXWC136LwVyU0O1EWoaNhxs5NIVXRVmVYTHnCpX3Kh9RWMOwo/d0qu3bDO5a7a2w/tezQWuOoUy+6PviU5+HrwB10tJ3Cp7exMSUoGnZ8MgE0hNX13SEF76iL88beWLyaYHH6GSLB/Z+6qMsuEZlBTQ7yYRPY/0P8X0WictsRQx1zaTtCvaSC7cgF7LtAM7AsVZr1R3mvyUBJZ8LwyMbtQgSMK8rW1kUhT05my/5I8whWKSxiuO8xScHJuuaW0iX6f99ZDpwo/G96S7cpMOzDMszpHVnCH+OfLmR7fXrzRFqGtWQg37auGAzFNFTKIxVFFLUHh83UWRvp0X5ojRj8shcBxAG3/dMRruV2IUXabaz77NdpoEI8GvsjbwsjJew6fhHmOIEKFvGCkvIl3hLrZKoSzIMveqlpWFn3jsY9mD3Cpyb4J4IOJ2xF00wYGJXcAr7W06lY9CVVq0TaHAjMBXKEgT4nGSxulxaSVs0KwQXRYKBoH0UI5i9iU3NZJLwqst/EEDYykOuYZe8o//Nrev5OnKJSjOV7QHX8Co6hSDdKT8Jazf2xlPUrC82G+OCpsgPLfSCEYfQSYUfGSsn9n6p/gj3bB6Z5abZn2ifxizKPrkZaO35LErqk5lsErj1NW4cjIXDXrAp8P5n/foyMM7G6/X5dUmQB83sOnM0YrvXrLF26jx5KDqxsQKtkbLv2A5MeiUyUoIO7TnaMx2vLW64B86sINB4Q0hMjb9ahew1mKmAsPkz3MEWQD4NdliVFfYj15E+Nk4D9ZDpXsLZFnXBaS0clpnxbNEa3hPP6cZ5Ua4aIkYplCjvkVNPH4/PSEYSU6LSPe5b6B0of+uWeJAz9UpHoS8ttWj34oYsiQx+CXIqgk4KZb2sFQPk3bq2Hw6oImxrxgGAmztOk9QcIr/0x/VFIBaj3af/2nUEHZRI1Xz7/jwt238FPj0cG7lrKE61H88dCD+vZS0fUu1cjo7E8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01EbsFU3GfmvqxRLrff8YaTm",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 89,
+    "check_in": "2027-04-02",
+    "check_out": "2027-04-04"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_018mFXsTV1xh8jSEK5D3gaih",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 92,
+    "nights": 2,
+    "discount_pct": 12,
+    "rooms": 1
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1372,
+  "out": 389,
+  "cache_read": 1309,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01353,
+ "latency_ms": 3555
+}

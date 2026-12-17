@@ -1,0 +1,60 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSmQcKEAgkGAI4AUIIdGhpbmtpbmcSDBqE6lCD2PTIHDm33hoMzAYobpztgNm0DdqtIjDAeGoPsxF6SCtBLhI6PkZNkf371wpkGe9yv6+WBGfPG3QO+ycsNWIDJf2v6m/k2c0qtgbmooI4NhfZCiDj5+7h1Wi+emCAum/U6An8OaCCHgstibpdDne/suG+k3M6GK336Z4fS6n60P34JcvBmg1Xup84wna0t4FlYlNopNrzGD+4S/AyGAezrMNRYxR1E9ujJ58gaOA3wGDlUYeptjxxxzCw0UUhMpIFOQxXKsrOcQ59A7xFLsvTC8JeTxBxvqjrKZjZKJSRoXjQy/Z6IKLaDESa6Bb4iIoVbBVFQs2UniYykoUm8Mc41CMh/49XrE6jMWYMiDM2PS7N30SbZcAn9NAAwooTukIgH+dAY6j/IwaIRKVjYHw2E3hVw2rXgA09WdPjzwjqOOtvlXlnIwtjB6Qblo7Vib7vVx0pjLJNNlieTyDRTavke+9GLsKt7whEQa2HmMryNfMRO3/CfAYqsC0202sS641FU27558VCfiu+clSWG8SOuFuaTbYKLHWKGyf1f/wq+zq5jKrpO3UjCjbO/pvRXB6WU8v99jm64HHOAThvaEGOUQff6ILq/aROrarrSLNIqY8+661ROuYXQre/Oa/3K2cKfZToGlxu9M1R3M50XAuHN7HgKUruqMUDeoucgmnBnl49d2PH+3ntY4wL2IepA8fi24tijKvR3Rz55VeQjfAFCP/1KqRUhoGCKhZMHokiNxbqsSCjZ+9EBXr5iIAxa4VMDbpe3vSMhHJFhVLe2SOdVAKvtr3LKCWyWKmrjxPZAMOiP0GyM8qpP5LEiq3vfajqrv4d3fJGJ0RiNxBjiaZSEbDgkGQi3NWydi8KbmRishC6pi6sAR0TVWYb0L7o/7sjjk3M4H9hPYRKieEglP043ZxWcB3UZvUXUS8pB2dDrPOXSWPpzSbDy9CUaitQf/OftqQHCRTq9YRXT1dj2JLCytAGDb3C7GBYOTAwtq8ahVDWirbBmXdFLKW9GGVit1Y55TrNqwBpz0ShMW+eciCEEKPnSxsE6Pl+do/ZGOEMTTcdCzPXKWI8HmPvJbIOzNdE8BYFNqEG7hRRJ/V6ATrxBIp2bvQmnSn3g5UFxNmb7rfICGDbHua+G5vSNoSHrRvwz85AcNqZ2x1vlMtb3uNBBtO7KSf2rfnubxpA1V8g46oYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_017ZRn7E5mZzPGeFdTZi2dhD",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Istanbul",
+    "name_contains": "Cihangir"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01BfxWaze23vkd9QcWLTD6Ve",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Istanbul",
+    "max_price": 1570,
+    "tags": [
+     "breakfast"
+    ]
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01X5LwmpzcHaXjN9wrJV2iuc",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 98,
+    "check_in": "2026-12-08",
+    "check_out": "2026-12-15"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 623,
+  "out": 435,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011544,
+ "latency_ms": 3933
+}

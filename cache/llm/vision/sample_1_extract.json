@@ -1,0 +1,28 @@
+{
+ "text": "{\"hotel\":\"Coral Boutique Hotel\",\"city\":\"Dubai\",\"check_in\":\"2027-02-12\",\"check_out\":\"2027-02-15\",\"nights\":3,\"price_total\":1755,\"price_per_night\":585,\"currency\":\"AED\"}",
+ "data": {
+  "hotel": "Coral Boutique Hotel",
+  "city": "Dubai",
+  "check_in": "2027-02-12",
+  "check_out": "2027-02-15",
+  "nights": 3,
+  "price_total": 1755.0,
+  "price_per_night": 585.0,
+  "currency": "AED"
+ },
+ "content": [
+  {
+   "text": "{\"hotel\":\"Coral Boutique Hotel\",\"city\":\"Dubai\",\"check_in\":\"2027-02-12\",\"check_out\":\"2027-02-15\",\"nights\":3,\"price_total\":1755,\"price_per_night\":585,\"currency\":\"AED\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 724,
+  "out": 84,
+  "cache_read": 0,
+  "cache_write": 614
+ },
+ "cost_usd": 0.007646,
+ "latency_ms": 2325
+}

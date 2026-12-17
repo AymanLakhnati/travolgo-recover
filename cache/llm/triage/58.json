@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"family hotel in Marrakech, 7 nights 4/12-11/12, 4 people, lift needed\",\"budget_mad\":320}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "family hotel in Marrakech, 7 nights 4/12-11/12, 4 people, lift needed",
+  "budget_mad": 320
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"family hotel in Marrakech, 7 nights 4/12-11/12, 4 people, lift needed\",\"budget_mad\":320}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 348,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 969
+}

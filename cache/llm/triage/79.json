@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"beach-area hotel in Dubai, 6 nights 10-16 Dec, couple\",\"budget_mad\":590}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "beach-area hotel in Dubai, 6 nights 10-16 Dec, couple",
+  "budget_mad": 590
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"beach-area hotel in Dubai, 6 nights 10-16 Dec, couple\",\"budget_mad\":590}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 271,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.6e-05,
+ "latency_ms": 1790
+}

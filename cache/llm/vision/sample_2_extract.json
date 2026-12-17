@@ -1,0 +1,28 @@
+{
+ "text": "{\"hotel\":\"Riad Yasmine Lodge\",\"city\":\"Marrakech\",\"check_in\":\"2027-03-05\",\"check_out\":\"2027-03-08\",\"nights\":3,\"price_total\":282,\"price_per_night\":94,\"currency\":\"EUR\"}",
+ "data": {
+  "hotel": "Riad Yasmine Lodge",
+  "city": "Marrakech",
+  "check_in": "2027-03-05",
+  "check_out": "2027-03-08",
+  "nights": 3,
+  "price_total": 282.0,
+  "price_per_night": 94.0,
+  "currency": "EUR"
+ },
+ "content": [
+  {
+   "text": "{\"hotel\":\"Riad Yasmine Lodge\",\"city\":\"Marrakech\",\"check_in\":\"2027-03-05\",\"check_out\":\"2027-03-08\",\"nights\":3,\"price_total\":282,\"price_per_night\":94,\"currency\":\"EUR\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 724,
+  "out": 86,
+  "cache_read": 0,
+  "cache_write": 614
+ },
+ "cost_usd": 0.007686,
+ "latency_ms": 3568
+}

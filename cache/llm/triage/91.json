@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach hotel in Dubai, 3 nights, couple\",\"budget_mad\":1140}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "beach hotel in Dubai, 3 nights, couple",
+  "budget_mad": 1140
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach hotel in Dubai, 3 nights, couple\",\"budget_mad\":1140}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 472,
+  "out": 51,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 1364
+}

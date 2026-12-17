@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Coral Residence at 1520 MAD/night and asked for the payment link for 19-25 Dec, though this was conditional on the room fitting 4 people.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted Coral Residence at 1520 MAD/night and asked for the payment link for 19-25 Dec, though this was conditional on the room fitting 4 people."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Coral Residence at 1520 MAD/night and asked for the payment link for 19-25 Dec, though this was conditional on the room fitting 4 people.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1079,
+  "out": 77,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005856,
+ "latency_ms": 1612
+}

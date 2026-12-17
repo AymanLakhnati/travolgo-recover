@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Marrakech, 4 nights 26/11-30/11, 3 guests\",\"budget_mad\":1000}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Marrakech, 4 nights 26/11-30/11, 3 guests",
+  "budget_mad": 1000
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Marrakech, 4 nights 26/11-30/11, 3 guests\",\"budget_mad\":1000}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 385,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 905
+}

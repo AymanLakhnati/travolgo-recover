@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family hotel in Marrakech, 4 nights, 2 adults, Jan 8-12\",\"budget_mad\":1590}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "family hotel in Marrakech, 4 nights, 2 adults, Jan 8-12",
+  "budget_mad": 1590
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family hotel in Marrakech, 4 nights, 2 adults, Jan 8-12\",\"budget_mad\":1590}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 376,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 843
+}

@@ -1,0 +1,50 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDHjRjTTBV1G9vP00CxoMZM1ot8hYQqpMIgeLIjB5PyuD6TinB78k3gO+ZBYdmCkrbDnKEW8gJP0DjMwRW+WKFm6WWDM1g29kV/4sgpQqqAZvcPW9OYg+KIFMF5KWs/wbr/R9nyolA4fFC3gVXEUdXC+3ziTIYYZytLcX7BGsSjB3FjO7RoLgd/RxYROkjPE74GewOwkDCDguedDZVBwq+Rv3tTtWf577G+TWB3zYH0zj75hnWc5OvqimcJDvInTAldHn2xuLkSqsm7+YxTEdihj+1LMIHoGipypB4lfQfXVHSvTDBRoxu4uB5AkVNiRd01X2s7TpVdOL2OXWNphscIqOW/oegF+eknc893qNgWh9M8ZtQWNZyzSh+41OhyjNk64kX73FUXw8u2GtMn1C/d9eVGURk+93OyHaYmr8d17UlXtvSM6vOdDTxC1ESNFtapPuRxipilFJ7SpsO/qSSFkX9YfySY2aGW1uTuCHY0FNM2gMUom1PvsK09YZkoIoHe6wLpp753M7POcNm3pe5wns5N2CFHMIjHyEaBIN9ufVJ7zIOOrXQ+QNVGaeqBPEVD2s5cX5kQzyP201QwgAkpxtFAhGcNi3+Iyfz+o7jzlAu5TXxuLFTMDkDssgjL2URERDPr2495kSUpai7LptyTtzmGtaiX5a2c+n11DgfXGdt8OCrt3plqf6Kt78zt1xwSVwTwTik+KdewBvX263CdLNVPHxNdo2vXLbjgfASl4BaRgOZitw2e6TBXRjDHsJtLgxCj0E6+qeYL8AyWHZOjIabQLybEm2UsO2kPTRM0cj64MvAYIJ0/vCODLKGe7JaO1NqZbn+JE44u6WpFRX64TPfYcb3ms1mEJ4nZitONxzl0uLshYr5F0Cai3MUKgCcE8pg63LfQZ8Ku+qvFeqNM8CKdiUXviOr6439AGWolKQrabyv2Ylf+1+woSTl5Iu5LRNAHXS1bcR7xxUZJliPSoplvQnbKYVKp5aYR7CVwp4XWWxpBknyUIBK6om8vHQVIjlVgkIGC444mQrEW+H8jBXl6b7LWNPGhkNUoThaBoB2uXiKDenLSGdD4mIL1iuUkKDfC5IhTh9Ur01tI+/vsEsJ91Cw5E9HybKQFZ9V/pR8rqodVwGa+Z4wySoOSL2wmo1//Tyesn2+n000wsM0dm6vPEQA1lPGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01SfQKooaKNti8wU9TRtiqJF",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 1,
+    "check_in": "2026-12-21",
+    "check_out": "2026-12-27"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01V7DN1gFyUG64TsrUbGdeiU",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "max_price": 1770,
+    "tags": [
+     "beach",
+     "family"
+    ],
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 635,
+  "out": 362,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010132,
+ "latency_ms": 3198
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel, 2 nights 6-8 Dec, couple, airport shuttle\",\"budget_mad\":770}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Dubai hotel, 2 nights 6-8 Dec, couple, airport shuttle",
+  "budget_mad": 770
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel, 2 nights 6-8 Dec, couple, airport shuttle\",\"budget_mad\":770}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.6e-05,
+ "latency_ms": 910
+}

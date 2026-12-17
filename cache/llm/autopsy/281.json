@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Is parking free?\",\"lost_revenue_mad\":1710,\"recoverability\":78,\"summary\":\"The customer asked whether parking was free at an in-budget Dubai hotel, the bot could not answer, and the customer left.\",\"reasoning_steps\":[\"Customer wanted 1 room in Dubai for 3 adults, 6-9 Jan, max 660 per night.\",\"Bot offered Oasis Suites at 570 MAD/night, within budget; customer asked about free parking.\",\"Bot admitted it lacked the parking detail and offered no follow-up or alternative.\",\"Price fit the budget, so missing_info beats price_too_high; customer left right after the non-answer.\",\"Quote: 'Is parking free?'; revenue at stake 570 x 3 nights = 1710 MAD.\",\"Highly recoverable: one missing fact blocked an in-budget booking; confirming parking could close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "Is parking free?",
+  "lost_revenue_mad": 1710,
+  "recoverability": 78,
+  "summary": "The customer asked whether parking was free at an in-budget Dubai hotel, the bot could not answer, and the customer left.",
+  "reasoning_steps": [
+   "Customer wanted 1 room in Dubai for 3 adults, 6-9 Jan, max 660 per night.",
+   "Bot offered Oasis Suites at 570 MAD/night, within budget; customer asked about free parking.",
+   "Bot admitted it lacked the parking detail and offered no follow-up or alternative.",
+   "Price fit the budget, so missing_info beats price_too_high; customer left right after the non-answer.",
+   "Quote: 'Is parking free?'; revenue at stake 570 x 3 nights = 1710 MAD.",
+   "Highly recoverable: one missing fact blocked an in-budget booking; confirming parking could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Is parking free?\",\"lost_revenue_mad\":1710,\"recoverability\":78,\"summary\":\"The customer asked whether parking was free at an in-budget Dubai hotel, the bot could not answer, and the customer left.\",\"reasoning_steps\":[\"Customer wanted 1 room in Dubai for 3 adults, 6-9 Jan, max 660 per night.\",\"Bot offered Oasis Suites at 570 MAD/night, within budget; customer asked about free parking.\",\"Bot admitted it lacked the parking detail and offered no follow-up or alternative.\",\"Price fit the budget, so missing_info beats price_too_high; customer left right after the non-answer.\",\"Quote: 'Is parking free?'; revenue at stake 570 x 3 nights = 1710 MAD.\",\"Highly recoverable: one missing fact blocked an in-budget booking; confirming parking could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 259,
+  "out": 325,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008388,
+ "latency_ms": 3910
+}

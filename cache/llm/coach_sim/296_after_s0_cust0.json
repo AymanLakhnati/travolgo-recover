@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok good that you fixed the price. but the payment page still doesn't work, that's the real problem. is there another way to pay that actually works? and is the room actually held for me or not?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "ok good that you fixed the price. but the payment page still doesn't work, that's the real problem. is there another way to pay that actually works? and is the room actually held for me or not?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok good that you fixed the price. but the payment page still doesn't work, that's the real problem. is there another way to pay that actually works? and is the room actually held for me or not?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 469,
+  "out": 70,
+  "cache_read": 1057,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003487,
+ "latency_ms": 1735
+}

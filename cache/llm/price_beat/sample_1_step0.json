@@ -1,0 +1,27 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01GatK5aYDb9w4kNkyKkxrzH",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "name_contains": "Coral Boutique"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 244,
+  "out": 83,
+  "cache_read": 1309,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002898,
+ "latency_ms": 1550
+}

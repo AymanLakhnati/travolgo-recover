@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 740 per night is a lot. I saw something similar for 590 on Booking\",\"lost_revenue_mad\":4440,\"recoverability\":62,\"summary\":\"The customer rejected the 740 MAD/night quote, which was well above their 590 MAD budget and a cheaper Booking rate, and the bot never offered a cheaper alternative.\",\"reasoning_steps\":[\"Customer wanted 6 nights in Dubai near the beach for two, budget around 590 MAD/night.\",\"Bot quoted Skyline Towers in Al Barsha at 740 MAD/night, 25% over budget and not beachfront.\",\"Customer objected and cited a 590 MAD price on Booking; bot defended the rate instead of offering options.\",\"Price was the explicit reason for leaving, so price_too_high beats poor_alternatives, since an option was found.\",\"Quoted total was 4440 MAD for 6 nights, one room.\",\"Moderately recoverable: interest was real and the gap is small, so a 590 MAD offer could win it back.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "hmm 740 per night is a lot. I saw something similar for 590 on Booking",
+  "lost_revenue_mad": 4440,
+  "recoverability": 62,
+  "summary": "The customer rejected the 740 MAD/night quote, which was well above their 590 MAD budget and a cheaper Booking rate, and the bot never offered a cheaper alternative.",
+  "reasoning_steps": [
+   "Customer wanted 6 nights in Dubai near the beach for two, budget around 590 MAD/night.",
+   "Bot quoted Skyline Towers in Al Barsha at 740 MAD/night, 25% over budget and not beachfront.",
+   "Customer objected and cited a 590 MAD price on Booking; bot defended the rate instead of offering options.",
+   "Price was the explicit reason for leaving, so price_too_high beats poor_alternatives, since an option was found.",
+   "Quoted total was 4440 MAD for 6 nights, one room.",
+   "Moderately recoverable: interest was real and the gap is small, so a 590 MAD offer could win it back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 740 per night is a lot. I saw something similar for 590 on Booking\",\"lost_revenue_mad\":4440,\"recoverability\":62,\"summary\":\"The customer rejected the 740 MAD/night quote, which was well above their 590 MAD budget and a cheaper Booking rate, and the bot never offered a cheaper alternative.\",\"reasoning_steps\":[\"Customer wanted 6 nights in Dubai near the beach for two, budget around 590 MAD/night.\",\"Bot quoted Skyline Towers in Al Barsha at 740 MAD/night, 25% over budget and not beachfront.\",\"Customer objected and cited a 590 MAD price on Booking; bot defended the rate instead of offering options.\",\"Price was the explicit reason for leaving, so price_too_high beats poor_alternatives, since an option was found.\",\"Quoted total was 4440 MAD for 6 nights, one room.\",\"Moderately recoverable: interest was real and the gap is small, so a 590 MAD offer could win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 281,
+  "out": 370,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009376,
+ "latency_ms": 3916
+}

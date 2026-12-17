@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"budget hotel in Dubai, 2 nights 20-22 Dec, solo traveler\",\"budget_mad\":620}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "budget hotel in Dubai, 2 nights 20-22 Dec, solo traveler",
+  "budget_mad": 620
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"budget hotel in Dubai, 2 nights 20-22 Dec, solo traveler\",\"budget_mad\":620}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 345,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.4e-05,
+ "latency_ms": 1217
+}

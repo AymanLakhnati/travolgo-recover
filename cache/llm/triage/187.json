@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Dubai, 3 nights 16/12-19/12, two adults and a child\",\"budget_mad\":970}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Dubai, 3 nights 16/12-19/12, two adults and a child",
+  "budget_mad": 970
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Dubai, 3 nights 16/12-19/12, two adults and a child\",\"budget_mad\":970}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 432,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 1369
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"sea-view hotel in Casablanca, 2 nights 12-14 Jan, 3 guests\",\"budget_mad\":820}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "sea-view hotel in Casablanca, 2 nights 12-14 Jan, 3 guests",
+  "budget_mad": 820
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"sea-view hotel in Casablanca, 2 nights 12-14 Jan, 3 guests\",\"budget_mad\":820}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 316,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.3e-05,
+ "latency_ms": 1497
+}

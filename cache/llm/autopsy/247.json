@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"trop cher 😬 vous n'avez rien de moins cher ?\",\"lost_revenue_mad\":1320,\"recoverability\":45,\"summary\":\"The customer rejected the 1320 MAD/night quote against a 930 MAD budget, and the bot refused to offer any cheaper option, so they left to compare elsewhere.\",\"reasoning_steps\":[\"Solo traveller wanted one night in Marrakech, 17–18 December, budgeting about 930 MAD per night.\",\"The bot quoted Noor Palace at 1320 MAD, wrongly for 2 rooms, about 40% over budget.\",\"Customer said 'trop cher' and asked for cheaper; the bot repeated the same hotel and offered no alternatives.\",\"Price beats bot_misunderstanding: the customer never complained about the room count, only the cost.\",\"One room at 1320 MAD for one night puts about 1320 MAD at stake.\",\"Moderate recoverability: they said they would come back, but the budget gap is large and they are comparing sites.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "trop cher 😬 vous n'avez rien de moins cher ?",
+  "lost_revenue_mad": 1320,
+  "recoverability": 45,
+  "summary": "The customer rejected the 1320 MAD/night quote against a 930 MAD budget, and the bot refused to offer any cheaper option, so they left to compare elsewhere.",
+  "reasoning_steps": [
+   "Solo traveller wanted one night in Marrakech, 17–18 December, budgeting about 930 MAD per night.",
+   "The bot quoted Noor Palace at 1320 MAD, wrongly for 2 rooms, about 40% over budget.",
+   "Customer said 'trop cher' and asked for cheaper; the bot repeated the same hotel and offered no alternatives.",
+   "Price beats bot_misunderstanding: the customer never complained about the room count, only the cost.",
+   "One room at 1320 MAD for one night puts about 1320 MAD at stake.",
+   "Moderate recoverability: they said they would come back, but the budget gap is large and they are comparing sites."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSpwoKEAgkGAI4AUIIdGhpbmtpbmcSDJkOUxQ73LsakMkq4BoM6ZBVlFBhYZBN7o42IjAlQ5lbC5g1CJc72P20imfjEgzAqomKG5l9G0PkrvyJfaZ41NH+1eW1qKurx2kZUL4qxAmsN9dfTyy9muPUwkqXjnru9adg/GNvlg5B4nZCr8DjFxE/qgITbCsIAdh+z05FoMNe16GFt6hyif/c9fJfhkdF+X9Ta87WEGdrxe6YT1q/XfQXpvecdbMBhVY1EgyOp5AHpzbT0YXOMwjfX6brA5QFLZyaq/SDt6EoOfBAabK8bcP1pnUxsABzJHB3KFABEL6eUS2JTNuS2KMHisYWL7NhvJb7nrBClsE6hiraEbDEjsEuQxgr6DegGYPao0vbM5hQvpwuNZvisO/p2futyDv4X20SCjpat3l65OCJxKMn07UIDnKz1LuQhTU57LiSUEWKQ3OVGk3R5u9fR+Pa2l+hjU+IHaFn8E1W/fetURLPzcnmOnGY2GaCABQuUzggRHhg7ifPLuFIlGkhc/FQ0lFTZ4z0kTeMiSfq155udKvCuo4rQWVI8KFZzWYjg4cKxBFyR07MK2aisTthTVG+53sKMEegPuHhdFPMyd6PYYbq2KIlCHNLBTtC8p1eeMrZ6B/uUvxvQrzXgJKXS/KgrpT6Ly1mi79c4/D7Mh9BD10ac0ES3vA0qlSVLw5sLWcqnuHiks8SJeg2BWTkqoggB6Bg2mYbNe60wUbko3IARRCZSNyaWkfYrIaDc8qcXSoEs6CPr9D0zodfv3PeHy+p7GU7G+HG04IWTKa2KQQtKl9KjXPhlmjES+ff9PpMb4nxEDEwkHiIleOndhjDp0x3+7LYpMQrl/M1WXnb71ERaBFLRC/GSI6tVWR3nYKv/sDxF2n0gPXpaQ5GT4N0QyVhR6DxlK4rVZRHCJfUSUexIAvXsMIN9f3u/0Dgy968/88elLQI1q3dYbCAd/M9QCWhn0BBfZfH62uw+leH49piuPAz66D0byvLcUEEWDPeZmZbvLoljudx1AJ2RsZ6sO6GROofI+tXPysucrzPSFohk47ZTJ9K2IX0ZrMJ7eJcD7jVrx/9ngFzGPddgsrpLImF/faSCsv7EkPXgWUrhZAXbPwRUJwQwg0gmaxOMYl2jl6RL20RU7nE3ziYeb4G8XRW9uUmXO1ninQmwCqL4q4xzx54PKk5xDWgbAIniWUkJ+PZhoUTqrq86zuLGGwzfQnUXZjOZ+ObUyHHwpjBdVsKqYIw4qEb8QYEMDFOHB4T3ZG4E9Q7Sd4dkIh2PxgIcQkN6uebEUCVGtkjjlbgLaUGmGoIDfjYw+iisOxfHv5klVaF2b5Q0ekKQaPsjipTN5pVCXWLamppuRa9Bi+nPcBr1tD6OGwvUxxg7APr8h0KfhS7cPK58Dvz6n4F9ZOy3OpeBCr4PNyLCMzV8ViHerfeUmNxEM4KQc+jb5vp8Ueu5ZU6OhqUZIMDqn3NH3x8fwJUNU8F9dan6zxIpHPOMjFETvTTVzSktzU3yLSpf8sNfZiHSFiW5J4f/qI7t9qOcxt8oyMC3zYT75Ft5IIuPJEybN+4QPiFDvpXnq1fKc4ybCiCK1e3OpGIzK7zWFyc6OxU8IZRDu75UJr6Cag6JAA/HzLVs5O7ZZwTmTPW6qXugoF68vWYGuFgY0oTCas4k56aofeE365ibqDqPEtZecpw6voIAAk9Cx/iKBJFTAEpWisqbuEpaNswm/wlEt84hktI/8lF0DCA/hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"trop cher 😬 vous n'avez rien de moins cher ?\",\"lost_revenue_mad\":1320,\"recoverability\":45,\"summary\":\"The customer rejected the 1320 MAD/night quote against a 930 MAD budget, and the bot refused to offer any cheaper option, so they left to compare elsewhere.\",\"reasoning_steps\":[\"Solo traveller wanted one night in Marrakech, 17–18 December, budgeting about 930 MAD per night.\",\"The bot quoted Noor Palace at 1320 MAD, wrongly for 2 rooms, about 40% over budget.\",\"Customer said 'trop cher' and asked for cheaper; the bot repeated the same hotel and offered no alternatives.\",\"Price beats bot_misunderstanding: the customer never complained about the room count, only the cost.\",\"One room at 1320 MAD for one night puts about 1320 MAD at stake.\",\"Moderate recoverability: they said they would come back, but the budget gap is large and they are comparing sites.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 394,
+  "out": 656,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015548,
+ "latency_ms": 6935
+}

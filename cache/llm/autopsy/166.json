@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, Istanbul! Same hotel, just change the rooms\",\"lost_revenue_mad\":5760,\"recoverability\":66,\"summary\":\"The bot misread a simple request for 2 rooms as 5 nights in Marrakech, then repeated the error after being corrected, so the customer gave up.\",\"reasoning_steps\":[\"Customer wanted Istanbul, 27-31 Dec, 4 nights, budget about 760 MAD per night.\",\"Bot found Pera Terrace at 720 MAD, within budget; the customer then asked for 2 rooms.\",\"Bot switched to Marrakech and 5 nights, then ignored the correction and pushed Marrakech deals.\",\"Not price or availability: the offer fit the budget, and the failure was misreading the request.\",\"Quoted 720 MAD x 4 nights x 2 rooms = 5,760 MAD at stake.\",\"Fairly recoverable: the customer had accepted the hotel, but the 'whatever. bye' exit shows frustration.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "No, Istanbul! Same hotel, just change the rooms",
+  "lost_revenue_mad": 5760,
+  "recoverability": 66,
+  "summary": "The bot misread a simple request for 2 rooms as 5 nights in Marrakech, then repeated the error after being corrected, so the customer gave up.",
+  "reasoning_steps": [
+   "Customer wanted Istanbul, 27-31 Dec, 4 nights, budget about 760 MAD per night.",
+   "Bot found Pera Terrace at 720 MAD, within budget; the customer then asked for 2 rooms.",
+   "Bot switched to Marrakech and 5 nights, then ignored the correction and pushed Marrakech deals.",
+   "Not price or availability: the offer fit the budget, and the failure was misreading the request.",
+   "Quoted 720 MAD x 4 nights x 2 rooms = 5,760 MAD at stake.",
+   "Fairly recoverable: the customer had accepted the hotel, but the 'whatever. bye' exit shows frustration."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS0QYKEAgkGAI4AUIIdGhpbmtpbmcSDBc9XSkUog44hh3yihoMjKMJHGLrTtrUv+/cIjAnbCUQAJnE7h+AdJ5jY5O9U5Ts3+lctnj8V70m/R+ypA4UGnX0biogNmSP6rYdreIq7gWmF1t8syH8QUfVGOCrKbAw1KOLCUaqPWcQB+MHlpREwV9BXJ9Gp5c+yqGTTa/n4ExXjXzJ1eVDz8aNUFyXd5nGA8N3U1lZ5aEj7zWb641LlDT+XrEktzfWCQyMJF0lFjT21Wu8ZvNpfAFbTVa2rKyKYrTZ8qfRBYqzdcQxqQHXIyqoCCyzX/48dituAtoWCb9Om82Mht15Ma/GELecl+JHccYMT8tY5JOkHkV5EDKSGNqx6I2sJvsg7UhtBlGgl6GGgTYmD9pYCOmzPmA7CZqGUU3YAiwh6FNpmXifAd/QOEkVyCPxqkVV3ZIL7C04jsOG+FXUjABm1ekWOAOi8+4/qu6+1TNFFBvD84T8An02YDoM6G7YC/V3xC92L1bZMf8yxgnPXbU4fM8kTVl2K3FdtJDvvUi2R0XERtS22czf0PXZSP+ZU+kCgVZ0ck2mKozkSSN6i3Ok4RWbKAC3N7PaAPxvZheSRSaZhA/nJNoMBMhDSLXDus/4xLcsO5ehtVUmyGeRTXvBgjSXG+ixTC9OiDNkwtlHNStYb3Qd6w/2qYPPw5nKd1Q07omSISyu8XNYXNWhB4Eg5VfRJJNp36v0g4s18kyflQWf4hDevklQR23of+qRzjMNVedtbuWovAbFp5EmXL+4HwIqK2vGbNYVfHpUULA6ibackwWMXXhNMsajZ3csHV9scvdb60h7UAnSRpy5Z2tmFY5r1eeLNdW4As38h4I4PdosvWY/todxYT1izYMce+HTLYBA4roytlVwouASScGP3lO8O3BKuz3SR/jU/XMEhuHgARVfjy0YDYM8/v8Vanue5Mm8dpND9ip0yMWighVtfTvl7bURfAn/mO86H/r759RSV/lRSqUDtURe9dg1JPBh/5/mdEUlu8LnULUtOwYzeiAYUH2TsU3OWhTGOyieUf0dDV5RlmkXjBwGy6hzkEApDdZRU3TZBayf5Qsnt8iaZwzrcovN6f7GxYuq0Bo7vhVhc274M0kYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, Istanbul! Same hotel, just change the rooms\",\"lost_revenue_mad\":5760,\"recoverability\":66,\"summary\":\"The bot misread a simple request for 2 rooms as 5 nights in Marrakech, then repeated the error after being corrected, so the customer gave up.\",\"reasoning_steps\":[\"Customer wanted Istanbul, 27-31 Dec, 4 nights, budget about 760 MAD per night.\",\"Bot found Pera Terrace at 720 MAD, within budget; the customer then asked for 2 rooms.\",\"Bot switched to Marrakech and 5 nights, then ignored the correction and pushed Marrakech deals.\",\"Not price or availability: the offer fit the budget, and the failure was misreading the request.\",\"Quoted 720 MAD x 4 nights x 2 rooms = 5,760 MAD at stake.\",\"Fairly recoverable: the customer had accepted the hotel, but the 'whatever. bye' exit shows frustration.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 327,
+  "out": 469,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01154,
+ "latency_ms": 4647
+}

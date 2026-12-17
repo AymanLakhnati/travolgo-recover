@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Dubai hotel near airport, 3 nights 01/11-04/11, family of 3\",\"budget_mad\":1150}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "Dubai hotel near airport, 3 nights 01/11-04/11, family of 3",
+  "budget_mad": 1150
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Dubai hotel near airport, 3 nights 01/11-04/11, family of 3\",\"budget_mad\":1150}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 435,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 943
+}

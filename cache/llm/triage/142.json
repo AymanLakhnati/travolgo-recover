@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"beach-side hotel in Dubai, 6 nights Dec 3-9, solo traveler\", \"budget_mad\": 840}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "beach-side hotel in Dubai, 6 nights Dec 3-9, solo traveler",
+  "budget_mad": 840
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"beach-side hotel in Dubai, 6 nights Dec 3-9, solo traveler\", \"budget_mad\": 840}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 361,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 1259
+}

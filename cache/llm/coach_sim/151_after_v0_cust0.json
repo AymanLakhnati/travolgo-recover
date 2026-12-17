@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok merci pour le prix corrigé. Mais pour le paiement vous dites que vous allez vérifier... j'attends pas indéfiniment. Si je peux payer à l'hôtel en espèces vous me dites maintenant, sinon je réserve directement chez eux\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "Ok merci pour le prix corrigé. Mais pour le paiement vous dites que vous allez vérifier... j'attends pas indéfiniment. Si je peux payer à l'hôtel en espèces vous me dites maintenant, sinon je réserve directement chez eux",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok merci pour le prix corrigé. Mais pour le paiement vous dites que vous allez vérifier... j'attends pas indéfiniment. Si je peux payer à l'hôtel en espèces vous me dites maintenant, sinon je réserve directement chez eux\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 806,
+  "out": 108,
+  "cache_read": 1072,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005598,
+ "latency_ms": 2077
+}

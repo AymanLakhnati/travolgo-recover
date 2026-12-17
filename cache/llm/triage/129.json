@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"halal-friendly hotel in Casablanca, 4 nights 13-17 Dec, 2 rooms, solo traveler\",\"budget_mad\":820}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "halal-friendly hotel in Casablanca, 4 nights 13-17 Dec, 2 rooms, solo traveler",
+  "budget_mad": 820
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"halal-friendly hotel in Casablanca, 4 nights 13-17 Dec, 2 rooms, solo traveler\",\"budget_mad\":820}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 72,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 1013
+}

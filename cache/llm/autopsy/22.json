@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"no pool there. anything similar?\",\"lost_revenue_mad\":23660,\"recoverability\":55,\"summary\":\"The customer agreed to book, but the hotel sold out and the bot's only alternative was far over budget with no pool, with nothing else offered.\",\"reasoning_steps\":[\"Couple wanted one room in Dubai for 7 nights, 29 Oct to 5 Nov, around 2060 MAD a night.\",\"They accepted Skyline Creek Inn at 1850 MAD a night despite finding it a bit pricey.\",\"The hotel then sold out, and the bot offered Crescent Suites at 3380 MAD, far over budget with no pool.\",\"The customer asked for anything similar; the bot said that was the only availability. Poor alternatives, not price.\",\"At stake: 3380 MAD x 7 nights = 23,660 MAD from the last quote; the original booking was 12,950 MAD.\",\"Moderately recoverable: intent was real, so a comparable 4-star with a pool near budget could win them back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "no pool there. anything similar?",
+  "lost_revenue_mad": 23660,
+  "recoverability": 55,
+  "summary": "The customer agreed to book, but the hotel sold out and the bot's only alternative was far over budget with no pool, with nothing else offered.",
+  "reasoning_steps": [
+   "Couple wanted one room in Dubai for 7 nights, 29 Oct to 5 Nov, around 2060 MAD a night.",
+   "They accepted Skyline Creek Inn at 1850 MAD a night despite finding it a bit pricey.",
+   "The hotel then sold out, and the bot offered Crescent Suites at 3380 MAD, far over budget with no pool.",
+   "The customer asked for anything similar; the bot said that was the only availability. Poor alternatives, not price.",
+   "At stake: 3380 MAD x 7 nights = 23,660 MAD from the last quote; the original booking was 12,950 MAD.",
+   "Moderately recoverable: intent was real, so a comparable 4-star with a pool near budget could win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS7AkKEAgkGAI4AUIIdGhpbmtpbmcSDB9DoOCDDN4hyeteABoMqsjX5wFjYXMF0aOeIjAdVB/+qvZspqBgNP5AWP25HsCPhdv2tLRZT0RzYEjIwsXKARTaT9qM6k2gAaJYQewqiQmlmfrEBAnt3PgECY5xoxc/CGHnHS4RwFgWKhG/AXVL4Z2WrY5/vi71M5YSodJIR0V9/B5NhhfjPvY8B8oAMcchw+z73p9beJESibeANn50dww1E1ac4c2SJE1QiAGJ1oELRdsNYu+/MabUbg5t90ZxEBkrM777IvRhNmUpbTrSxDE+DhdutQpqszIkZeLvsRWq4X+n1JnfYH/8Ho5mbleQ9ujnsy2A3nU4QykHDH+5ApAJpJm/L92Xtwi/c8URq9yUDfWBeOhBTGIYeYV2wNzdknRtzaSV69b6Vyp92QLCUcDIl73TEWNGTKg8qAl4FiUG/k8H+ZTza0WisAAVr4PP2tT+HYRM87eJsVkEWpIUxneECJN7pjgFyZ6FZQJ9zMeBNJnL/9AqgowmT56KuDmMVGLFK0rjKpAy1uKj1E9hifAvKkaYHfdLhnXUIt8F0aA2wiF6DgyJY3pqDJGkJWVKo/zKA4s1ZJB3Ysllo2hM+N3qNZR8wnIBV5c/qpP471nNo2zj/ZRkI0Pg0EDio0VtmJdBbAIF4N60p3AG+zXGzkLhThSgk/MEZnmONUx4I7suDOhcSO//jKvYpSNUzhK6A7O1TaN7guTbc8gOaHZbywnaTWe3P8Q2he0wxXheA3YL61K5vjMh6dSDeZMvIS4aNLuJQViW0/MRNQUogqmBA9/0U3hx2DhP1i6xzkgzgZuACQQW3WLBb9Rxfyj5L+U51uljmmP12VclkoD+e/ttlEccWVuh8CLvCW+V5mmIJ6ynbLPAUWh6459jis6W9hMCOtWsz2CPw3ZPSYOc6NDm94bQRBSsvh2XNBOveZrkuwn7GZpr001qbsLG+7K7uhdY+c4x+C5BX74I2nTXb5rsZZEKZ2BSYxjnpl1e/MBqDv2Yrtro4RwzXoNLDxrsw8FBJDGCo+LhZGXxpwG3RSUpw3lLvEbjpWY6EHuL1oSNqGNbL9lQQUxMiedQXzj7Nt9eLHSlxVgKj6EiVHp/1eycoVwFAqWcJx+P/GhW8FBJsBKGH7RjXTMfkT7xInUBYyZJMTRnGpUdflLqpB38xvqR0t+VOdhsy/Pik+SSpVW0ubmxRaxm43VlzHMH1uY2ct3aaP8JFK/IjCX+7w6EWPI7ZYFapF5rJx7k5MP4DekDbfJjRqLM7ATm25GgDbQRX+LMlqjUW8ZorgDsZdI+Qzb+MAltNesh77+WEJ/KE2EER8ORYckzbW1u3u+/u2DYpMmoOVrE/A4jVAVOQSWNZfWQKjk/AIm/2ewl6S97vTgnJfFS48/NwX6cOi0hlx/P71OfadsMrG7rdnhsiwM8B/s4KpoC3/rHBeB+8xiF4vjf9jeWkR9XtTNV+d4s0Wp1p/grUzOJp0ic4lwJrOGhKezqOx7W1umYYY6oP3C2QIY9qqpepHg1pHJ78nk0MnMZQE+DMtMpywchvBzB5tAx8y/gNIalZ2cSTry0q7Et8d5jrQX7GfAU/OogVi9j3ufTg74AkT2RhxK1ysD0kukX+OLHA1Pd00CGzmriwGaaEqilivwFjxkozeGkRmgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"no pool there. anything similar?\",\"lost_revenue_mad\":23660,\"recoverability\":55,\"summary\":\"The customer agreed to book, but the hotel sold out and the bot's only alternative was far over budget with no pool, with nothing else offered.\",\"reasoning_steps\":[\"Couple wanted one room in Dubai for 7 nights, 29 Oct to 5 Nov, around 2060 MAD a night.\",\"They accepted Skyline Creek Inn at 1850 MAD a night despite finding it a bit pricey.\",\"The hotel then sold out, and the bot offered Crescent Suites at 3380 MAD, far over budget with no pool.\",\"The customer asked for anything similar; the bot said that was the only availability. Poor alternatives, not price.\",\"At stake: 3380 MAD x 7 nights = 23,660 MAD from the last quote; the original booking was 12,950 MAD.\",\"Moderately recoverable: intent was real, so a comparable 4-star with a pool near budget could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 403,
+  "out": 616,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014784,
+ "latency_ms": 6439
+}

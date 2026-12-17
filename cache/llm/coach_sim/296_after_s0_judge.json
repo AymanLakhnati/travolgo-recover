@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer agreed to book, but after repeated payment link failures and no working alternative payment method, they said they would book somewhere else, so the booking was never completed.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer agreed to book, but after repeated payment link failures and no working alternative payment method, they said they would book somewhere else, so the booking was never completed."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer agreed to book, but after repeated payment link failures and no working alternative payment method, they said they would book somewhere else, so the booking was never completed.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1234,
+  "out": 67,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006276,
+ "latency_ms": 1371
+}

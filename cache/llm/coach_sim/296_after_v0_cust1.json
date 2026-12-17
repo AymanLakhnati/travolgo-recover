@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"it just spins for ages then says something like 'transaction could not be processed'. my card works fine on other sites tho so i dont think its my bank. can you actually check the pay at hotel thing now? if thats possible i'll book, otherwise idk\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "it just spins for ages then says something like 'transaction could not be processed'. my card works fine on other sites tho so i dont think its my bank. can you actually check the pay at hotel thing now? if thats possible i'll book, otherwise idk",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"it just spins for ages then says something like 'transaction could not be processed'. my card works fine on other sites tho so i dont think its my bank. can you actually check the pay at hotel thing now? if thats possible i'll book, otherwise idk\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 994,
+  "out": 92,
+  "cache_read": 906,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005997,
+ "latency_ms": 2317
+}

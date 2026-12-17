@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Dubai hotel, 6 nights, 25 Nov to 1 Dec, family of 4, breakfast included\",\"budget_mad\":1110}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "Dubai hotel, 6 nights, 25 Nov to 1 Dec, family of 4, breakfast included",
+  "budget_mad": 1110
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Dubai hotel, 6 nights, 25 Nov to 1 Dec, family of 4, breakfast included\",\"budget_mad\":1110}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 457,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 1790
+}

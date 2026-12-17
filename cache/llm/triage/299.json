@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"Casablanca hotel, 2 nights, 1 room for 2 adults, Jan 10-12\", \"budget_mad\": 260}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Casablanca hotel, 2 nights, 1 room for 2 adults, Jan 10-12",
+  "budget_mad": 260
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"Casablanca hotel, 2 nights, 1 room for 2 adults, Jan 10-12\", \"budget_mad\": 260}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 67,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 980
+}

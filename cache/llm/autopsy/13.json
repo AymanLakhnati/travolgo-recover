@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"had chi fouq budget dyali, 770 max\",\"lost_revenue_mad\":5250,\"recoverability\":55,\"summary\":\"The customer rejected a 1050 MAD/night offer against a 770 MAD budget, and the bot offered but never delivered a cheaper 3-star option, then said nothing cheaper existed.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca near the beach, 26-31 Oct, max 770 MAD per night.\",\"Bot quoted Anfa Beach Hotel at 1050 MAD per night, well over the stated budget.\",\"Customer objected; bot offered to search 3-star options but never presented any.\",\"Customer mentioned cheaper sites; bot said this was the best price, so price beats poor alternatives.\",\"Quoted 1050 MAD x 5 nights = 5250 MAD at stake.\",\"Moderately recoverable: real intent, and a 3-star beach hotel under 770 MAD could win them back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "price_too_high",
+  "evidence_quote": "had chi fouq budget dyali, 770 max",
+  "lost_revenue_mad": 5250,
+  "recoverability": 55,
+  "summary": "The customer rejected a 1050 MAD/night offer against a 770 MAD budget, and the bot offered but never delivered a cheaper 3-star option, then said nothing cheaper existed.",
+  "reasoning_steps": [
+   "Customer wanted a single room in Casablanca near the beach, 26-31 Oct, max 770 MAD per night.",
+   "Bot quoted Anfa Beach Hotel at 1050 MAD per night, well over the stated budget.",
+   "Customer objected; bot offered to search 3-star options but never presented any.",
+   "Customer mentioned cheaper sites; bot said this was the best price, so price beats poor alternatives.",
+   "Quoted 1050 MAD x 5 nights = 5250 MAD at stake.",
+   "Moderately recoverable: real intent, and a 3-star beach hotel under 770 MAD could win them back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"had chi fouq budget dyali, 770 max\",\"lost_revenue_mad\":5250,\"recoverability\":55,\"summary\":\"The customer rejected a 1050 MAD/night offer against a 770 MAD budget, and the bot offered but never delivered a cheaper 3-star option, then said nothing cheaper existed.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca near the beach, 26-31 Oct, max 770 MAD per night.\",\"Bot quoted Anfa Beach Hotel at 1050 MAD per night, well over the stated budget.\",\"Customer objected; bot offered to search 3-star options but never presented any.\",\"Customer mentioned cheaper sites; bot said this was the best price, so price beats poor alternatives.\",\"Quoted 1050 MAD x 5 nights = 5250 MAD at stake.\",\"Moderately recoverable: real intent, and a 3-star beach hotel under 770 MAD could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 453,
+  "out": 353,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009724,
+ "latency_ms": 5120
+}

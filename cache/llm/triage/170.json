@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"beach hotel in Casablanca, 5 nights 03/12-08/12, family of 4, airport shuttle\",\"budget_mad\":450}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "beach hotel in Casablanca, 5 nights 03/12-08/12, family of 4, airport shuttle",
+  "budget_mad": 450
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"beach hotel in Casablanca, 5 nights 03/12-08/12, family of 4, airport shuttle\",\"budget_mad\":450}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 429,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.8e-05,
+ "latency_ms": 765
+}

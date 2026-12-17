@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel with pool, 3 nights 27-30 Jan, couple, 1 room\",\"budget_mad\":1480}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Istanbul hotel with pool, 3 nights 27-30 Jan, couple, 1 room",
+  "budget_mad": 1480
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel with pool, 3 nights 27-30 Jan, couple, 1 room\",\"budget_mad\":1480}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 357,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 1111
+}

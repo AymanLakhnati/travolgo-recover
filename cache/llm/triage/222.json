@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Casablanca hotel, 3 nights 03/01-06/01, couple with 2 rooms, under 500 MAD per night\",\"budget_mad\":500}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "Casablanca hotel, 3 nights 03/01-06/01, couple with 2 rooms, under 500 MAD per night",
+  "budget_mad": 500
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Casablanca hotel, 3 nights 03/01-06/01, couple with 2 rooms, under 500 MAD per night\",\"budget_mad\":500}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 424,
+  "out": 73,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.9e-05,
+ "latency_ms": 1497
+}

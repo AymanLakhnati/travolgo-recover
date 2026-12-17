@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel, 5 nights 13-18 Nov, solo traveler, halal-friendly, 2 rooms\",\"budget_mad\":2640}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Istanbul hotel, 5 nights 13-18 Nov, solo traveler, halal-friendly, 2 rooms",
+  "budget_mad": 2640
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel, 5 nights 13-18 Nov, solo traveler, halal-friendly, 2 rooms\",\"budget_mad\":2640}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 357,
+  "out": 73,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 1005
+}

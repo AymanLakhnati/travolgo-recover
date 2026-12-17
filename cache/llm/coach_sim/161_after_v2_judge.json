@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Coral Residence at 1520 MAD/night (9120 MAD total), confirmed the room details on the payment page, and said they are paying now.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted Coral Residence at 1520 MAD/night (9120 MAD total), confirmed the room details on the payment page, and said they are paying now."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Coral Residence at 1520 MAD/night (9120 MAD total), confirmed the room details on the payment page, and said they are paying now.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1547,
+  "out": 72,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007628,
+ "latency_ms": 2135
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"family-friendly hotel in Marrakech, 25-29 Dec, 4 nights, 2 adults + 1 kid\",\"budget_mad\":1010}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "family-friendly hotel in Marrakech, 25-29 Dec, 4 nights, 2 adults + 1 kid",
+  "budget_mad": 1010
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"family-friendly hotel in Marrakech, 25-29 Dec, 4 nights, 2 adults + 1 kid\",\"budget_mad\":1010}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 356,
+  "out": 72,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 1428
+}

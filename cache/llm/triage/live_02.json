@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Casablanca with pool, 3 nights, 2 adults + 1 child\", \"budget_mad\": 480}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Casablanca with pool, 3 nights, 2 adults + 1 child",
+  "budget_mad": 480
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Casablanca with pool, 3 nights, 2 adults + 1 child\", \"budget_mad\": 480}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 381,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 1070
+}

@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"مازال كنتسنى الجواب...\",\"lost_revenue_mad\":2140,\"recoverability\":12,\"summary\":\"The bot never answered the customer's breakfast and hold questions; after over 10 hours of chasing, the customer booked elsewhere.\",\"reasoning_steps\":[\"Family of 4 wanted a halal-friendly Dubai room, 25-27 Dec, budget about 1170 MAD per night.\",\"Bot offered Sapphire Beach Hotel at 1070 MAD per night, within budget; the customer asked about breakfast and a hold.\",\"Bot went silent; the customer chased twice across more than 10 hours with no reply.\",\"Silence, not missing content, caused the loss, so slow_or_no_reply beats missing_info.\",\"Quoted 1070 MAD x 2 nights = 2140 MAD lost.\",\"Customer explicitly booked elsewhere ('حجزت ف بلاصة أخرى'), so recoverability is very low.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "مازال كنتسنى الجواب...",
+  "lost_revenue_mad": 2140,
+  "recoverability": 12,
+  "summary": "The bot never answered the customer's breakfast and hold questions; after over 10 hours of chasing, the customer booked elsewhere.",
+  "reasoning_steps": [
+   "Family of 4 wanted a halal-friendly Dubai room, 25-27 Dec, budget about 1170 MAD per night.",
+   "Bot offered Sapphire Beach Hotel at 1070 MAD per night, within budget; the customer asked about breakfast and a hold.",
+   "Bot went silent; the customer chased twice across more than 10 hours with no reply.",
+   "Silence, not missing content, caused the loss, so slow_or_no_reply beats missing_info.",
+   "Quoted 1070 MAD x 2 nights = 2140 MAD lost.",
+   "Customer explicitly booked elsewhere ('حجزت ف بلاصة أخرى'), so recoverability is very low."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"مازال كنتسنى الجواب...\",\"lost_revenue_mad\":2140,\"recoverability\":12,\"summary\":\"The bot never answered the customer's breakfast and hold questions; after over 10 hours of chasing, the customer booked elsewhere.\",\"reasoning_steps\":[\"Family of 4 wanted a halal-friendly Dubai room, 25-27 Dec, budget about 1170 MAD per night.\",\"Bot offered Sapphire Beach Hotel at 1070 MAD per night, within budget; the customer asked about breakfast and a hold.\",\"Bot went silent; the customer chased twice across more than 10 hours with no reply.\",\"Silence, not missing content, caused the loss, so slow_or_no_reply beats missing_info.\",\"Quoted 1070 MAD x 2 nights = 2140 MAD lost.\",\"Customer explicitly booked elsewhere ('حجزت ف بلاصة أخرى'), so recoverability is very low.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 438,
+  "out": 358,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009764,
+ "latency_ms": 3819
+}

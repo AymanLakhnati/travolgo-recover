@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ما أفهم إنجليزي كويس، فيه أحد يتكلم عربي؟\",\"lost_revenue_mad\":3200,\"recoverability\":62,\"summary\":\"The customer asked twice for Arabic and said they don't understand English well, but the bot kept replying in English until they left to ask elsewhere.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel with a pool, 4 nights, solo, around 890 per night.\",\"The bot found Majlis Towers at 800 MAD/night, within budget, but replied in English.\",\"Customer asked for Arabic twice; the bot said 'Sure!' and kept writing in English.\",\"Price was within budget, so language, not cost or availability, caused the exit.\",\"Quoted 800 MAD x 4 nights x 1 room = 3200 MAD at stake.\",\"Moderately recoverable: real intent and an in-budget option; an Arabic follow-up could restart it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "ما أفهم إنجليزي كويس، فيه أحد يتكلم عربي؟",
+  "lost_revenue_mad": 3200,
+  "recoverability": 62,
+  "summary": "The customer asked twice for Arabic and said they don't understand English well, but the bot kept replying in English until they left to ask elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai hotel with a pool, 4 nights, solo, around 890 per night.",
+   "The bot found Majlis Towers at 800 MAD/night, within budget, but replied in English.",
+   "Customer asked for Arabic twice; the bot said 'Sure!' and kept writing in English.",
+   "Price was within budget, so language, not cost or availability, caused the exit.",
+   "Quoted 800 MAD x 4 nights x 1 room = 3200 MAD at stake.",
+   "Moderately recoverable: real intent and an in-budget option; an Arabic follow-up could restart it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ما أفهم إنجليزي كويس، فيه أحد يتكلم عربي؟\",\"lost_revenue_mad\":3200,\"recoverability\":62,\"summary\":\"The customer asked twice for Arabic and said they don't understand English well, but the bot kept replying in English until they left to ask elsewhere.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel with a pool, 4 nights, solo, around 890 per night.\",\"The bot found Majlis Towers at 800 MAD/night, within budget, but replied in English.\",\"Customer asked for Arabic twice; the bot said 'Sure!' and kept writing in English.\",\"Price was within budget, so language, not cost or availability, caused the exit.\",\"Quoted 800 MAD x 4 nights x 1 room = 3200 MAD at stake.\",\"Moderately recoverable: real intent and an in-budget option; an Arabic follow-up could restart it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 372,
+  "out": 342,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00918,
+ "latency_ms": 3753
+}

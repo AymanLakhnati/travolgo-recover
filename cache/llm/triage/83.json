@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel room in Marrakech, 4 nights 17-21 Nov, 4 people, with lift and west-side location\",\"budget_mad\":470}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel room in Marrakech, 4 nights 17-21 Nov, 4 people, with lift and west-side location",
+  "budget_mad": 470
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel room in Marrakech, 4 nights 17-21 Nov, 4 people, with lift and west-side location\",\"budget_mad\":470}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 71,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 1130
+}

@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"bt2tou bzaf, khditt otel akhor\",\"lost_revenue_mad\":3280,\"recoverability\":10,\"summary\":\"The customer accepted the 820 MAD/night riad and asked for a hold, but the bot never replied for over 11 hours, so they booked another hotel.\",\"reasoning_steps\":[\"Customer wanted a Marrakech room for 2 adults plus a child, 4 nights, breakfast, budget 890 MAD/night.\",\"Bot found Riad Atlas at 820 MAD/night; customer said 'mzyan' and asked to hold it until evening.\",\"Bot went silent; customer chased with 'allo?' and '??' across more than 11 hours.\",\"Slow reply beats price or payment friction: the offer fit the budget and was accepted.\",\"Quote 'bt2tou bzaf, khditt otel akhor' proves it; 820 x 4 = 3280 MAD lost.\",\"Low recoverability: the customer explicitly booked another hotel elsewhere.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "bt2tou bzaf, khditt otel akhor",
+  "lost_revenue_mad": 3280,
+  "recoverability": 10,
+  "summary": "The customer accepted the 820 MAD/night riad and asked for a hold, but the bot never replied for over 11 hours, so they booked another hotel.",
+  "reasoning_steps": [
+   "Customer wanted a Marrakech room for 2 adults plus a child, 4 nights, breakfast, budget 890 MAD/night.",
+   "Bot found Riad Atlas at 820 MAD/night; customer said 'mzyan' and asked to hold it until evening.",
+   "Bot went silent; customer chased with 'allo?' and '??' across more than 11 hours.",
+   "Slow reply beats price or payment friction: the offer fit the budget and was accepted.",
+   "Quote 'bt2tou bzaf, khditt otel akhor' proves it; 820 x 4 = 3280 MAD lost.",
+   "Low recoverability: the customer explicitly booked another hotel elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"bt2tou bzaf, khditt otel akhor\",\"lost_revenue_mad\":3280,\"recoverability\":10,\"summary\":\"The customer accepted the 820 MAD/night riad and asked for a hold, but the bot never replied for over 11 hours, so they booked another hotel.\",\"reasoning_steps\":[\"Customer wanted a Marrakech room for 2 adults plus a child, 4 nights, breakfast, budget 890 MAD/night.\",\"Bot found Riad Atlas at 820 MAD/night; customer said 'mzyan' and asked to hold it until evening.\",\"Bot went silent; customer chased with 'allo?' and '??' across more than 11 hours.\",\"Slow reply beats price or payment friction: the offer fit the budget and was accepted.\",\"Quote 'bt2tou bzaf, khditt otel akhor' proves it; 820 x 4 = 3280 MAD lost.\",\"Low recoverability: the customer explicitly booked another hotel elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 408,
+  "out": 367,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009824,
+ "latency_ms": 3972
+}

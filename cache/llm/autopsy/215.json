@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? still waiting for an answer...\",\"lost_revenue_mad\":2120,\"recoverability\":55,\"summary\":\"The customer was ready to book but asked for a hold until tonight; the bot went silent for over 14 hours, missing the window and never answering the hold question.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel for 4 nights, 10-14 Jan, around 540 MAD per night.\",\"Bot found Sindbad Residence at 530 MAD; the customer accepted and asked for a hold until tonight.\",\"The bot went silent; the customer chased twice over five hours with no reply.\",\"The reply came 9h later and ignored the hold request; latency beats missing_info as the proximate cause.\",\"Quoted 530 MAD x 4 nights = 2120 MAD at stake.\",\"Moderately recoverable: real intent and price was fine, but the 'tonight' deadline passed and trust is dented.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "?? still waiting for an answer...",
+  "lost_revenue_mad": 2120,
+  "recoverability": 55,
+  "summary": "The customer was ready to book but asked for a hold until tonight; the bot went silent for over 14 hours, missing the window and never answering the hold question.",
+  "reasoning_steps": [
+   "Customer wanted a Casablanca hotel for 4 nights, 10-14 Jan, around 540 MAD per night.",
+   "Bot found Sindbad Residence at 530 MAD; the customer accepted and asked for a hold until tonight.",
+   "The bot went silent; the customer chased twice over five hours with no reply.",
+   "The reply came 9h later and ignored the hold request; latency beats missing_info as the proximate cause.",
+   "Quoted 530 MAD x 4 nights = 2120 MAD at stake.",
+   "Moderately recoverable: real intent and price was fine, but the 'tonight' deadline passed and trust is dented."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? still waiting for an answer...\",\"lost_revenue_mad\":2120,\"recoverability\":55,\"summary\":\"The customer was ready to book but asked for a hold until tonight; the bot went silent for over 14 hours, missing the window and never answering the hold question.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel for 4 nights, 10-14 Jan, around 540 MAD per night.\",\"Bot found Sindbad Residence at 530 MAD; the customer accepted and asked for a hold until tonight.\",\"The bot went silent; the customer chased twice over five hours with no reply.\",\"The reply came 9h later and ignored the hold request; latency beats missing_info as the proximate cause.\",\"Quoted 530 MAD x 4 nights = 2120 MAD at stake.\",\"Moderately recoverable: real intent and price was fine, but the 'tonight' deadline passed and trust is dented.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 356,
+  "out": 340,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009076,
+ "latency_ms": 3688
+}

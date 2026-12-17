@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Istanbul hotel, 1 night 25/11-26/11, 2 persons with breakfast, 2 rooms\",\"budget_mad\":1480}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "Istanbul hotel, 1 night 25/11-26/11, 2 persons with breakfast, 2 rooms",
+  "budget_mad": 1480
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"Istanbul hotel, 1 night 25/11-26/11, 2 persons with breakfast, 2 rooms\",\"budget_mad\":1480}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 451,
+  "out": 71,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 761
+}

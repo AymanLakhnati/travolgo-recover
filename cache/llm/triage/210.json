@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Casablanca hotel, 3 nights 8-11 December, 2 adults, 1 room\",\"budget_mad\":850}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "Casablanca hotel, 3 nights 8-11 December, 2 adults, 1 room",
+  "budget_mad": 850
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Casablanca hotel, 3 nights 8-11 December, 2 adults, 1 room\",\"budget_mad\":850}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 486,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.9e-05,
+ "latency_ms": 1122
+}

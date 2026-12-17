@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Dubai hotel for 2 people, 7 nights Dec 10-17, Crescent Suites booked and paid\",\"budget_mad\":3950}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "Dubai hotel for 2 people, 7 nights Dec 10-17, Crescent Suites booked and paid",
+  "budget_mad": 3950
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Dubai hotel for 2 people, 7 nights Dec 10-17, Crescent Suites booked and paid\",\"budget_mad\":3950}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 572,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1006
+}

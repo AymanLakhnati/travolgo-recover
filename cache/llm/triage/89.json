@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Casablanca, 7 nights Dec 5-12, family of 4, breakfast inquiry\",\"budget_mad\":1030}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Casablanca, 7 nights Dec 5-12, family of 4, breakfast inquiry",
+  "budget_mad": 1030
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Casablanca, 7 nights Dec 5-12, family of 4, breakfast inquiry\",\"budget_mad\":1030}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 340,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 933
+}

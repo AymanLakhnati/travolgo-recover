@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": false, \"language\": \"en\", \"intent\": \"city center hotel in Casablanca, 3 nights 29 Dec-1 Jan, 2 adults\", \"budget_mad\": 680}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "city center hotel in Casablanca, 3 nights 29 Dec-1 Jan, 2 adults",
+  "budget_mad": 680
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": false, \"language\": \"en\", \"intent\": \"city center hotel in Casablanca, 3 nights 29 Dec-1 Jan, 2 adults\", \"budget_mad\": 680}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 424,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.6e-05,
+ "latency_ms": 1141
+}

@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly chose Besiktas Terrace Hotel at 1430 MAD/night with the airport shuttle and asked for the payment link for 2 adults from 18 to 25 November.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly chose Besiktas Terrace Hotel at 1430 MAD/night with the airport shuttle and asked for the payment link for 2 adults from 18 to 25 November."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly chose Besiktas Terrace Hotel at 1430 MAD/night with the airport shuttle and asked for the payment link for 2 adults from 18 to 25 November.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1102,
+  "out": 80,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006008,
+ "latency_ms": 1504
+}

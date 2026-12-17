@@ -1,0 +1,33 @@
+{
+ "text": "Coral Residence fits: 4★, airport shuttle, family, 1520.",
+ "data": null,
+ "content": [
+  {
+   "text": "Coral Residence fits: 4★, airport shuttle, family, 1520.",
+   "type": "text"
+  },
+  {
+   "id": "toolu_01NaZqhVWsnX5R9nuTQ3Cj8d",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 23,
+    "nights": 6,
+    "discount_pct": 0,
+    "rooms": 1
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1761,
+  "out": 149,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010376,
+ "latency_ms": 1907
+}

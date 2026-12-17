@@ -1,0 +1,34 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSoAoKEAgkGAI4AUIIdGhpbmtpbmcSDKWlCNC4c/UWOwpvwxoM8+eeptGQFwU54U6BIjCyylM6sViY/9+X1xQ/4hjq3j5AFxmxk+V4GNjkPWujnCSaVakQxVs7wdGgzo5XTxoqvQn4JuVV5HSr5Ap1A7pP79TUw1HFTok8zeWIiIRVfQ3jWwF58WDC/s+miZ6gMCJQ/MxqkvzXTSoYKaGAph+oqSKesfYgwadXOK5i/inHK/RewRd1W1KRNGdjkk2vBcZxX9tWeDDpdjS6Jayt+RZWU83YTQXNtEzYmehR7f9a1dwQVaTxCoxlSth+27+vBIdDUhKoBsrrRTtyIQz1XrQoMn9sy/ov5yzxqRh7eICwaRgB72Z1xL+tICnO+et9zyANsRIc51AKrUXSqI11YhxuPMBEmhZkfrSbtU8H8k85bjkg4LNFYDInUSuQatpsGwZJCV1FPB1dNWTASxHySiGI5/w3T2k0Jex/XEtR362Ez3ygj51RdASvuy6d2y0dwAhdO1SjczamfYHTwqdePRbsOBYdxuD9WE0nC0OBOoNtL5UmymDwWxdtGzjSGz/C85a1R2YbH1RhkKXfXO8wYgs4WUwciCUKh5LPyMre2Ieffp9z2VBWlJIQGH97lj8fI05TDDu1b+EQZ3SWKUneDHcOHrJaQPqzz6luklLy1/ilBRBOeo2ttDaZeMUga27267+2VoBWIJ8T0V1MMlhEQ/JkABb5NOuehp7mKIdLXNeX3uqlyVycBNugNbPQ0DT2h5sX7Ui2LBdlIcfCcIWKF1nZNZRYTSbkP43joJYYZ/ct+mQD1mNhQSwcIvDfn5V+eLkIX1+Jz0aqeQX7oy4dMn0828lQZ4ndem4/JiyEKajyb7924quUYJdQy8q8IMAukZiha/DqQBge7SbNSr9CQbToexJYLP8tIP/Y5fQMs1NDCZAGRJW6IiO42qO8puRcxVSI+6A6L6u2jB3zCiRVUFwYJbeLye9eWtykA3dmg6bpLYMUBcFnYCLgCImaEGnOFGLQEPXN3U/0hBBAr4N+uHHEyZBdnTgZkr5/zYo0jkVJCHySxp/RnQ6VtZVZ+wp748lkreqUPjw7E8ktjLWGm0JM6pkyN3KUivkB9mvDGpYwi99wKoaI1QiWw6ufqNGvrLlPIVimlFyVRTsNRJ5ltXGaOKKzGNCKATp0G9ZB9b+3wArW3cZu4CXfNmA2kRP/vcYZ6gve2sLDum5z5e1zl6FugRnRuU0sE2940SFXBWuT53aSXyKYotKOZqvj0EiwJ1qWE/dvMDonBDg2wjlXynrr9fWm8wqYPbDwJqYmNNXgApvwC8cvOUUAGAHt+JCb2ctqxVYKgLBMBDFzKcPVnRv0Zcf/6GAlv364wXO4XzfmAVHNepIoSHMoVVRGuuSBeQc3joT/MTfJmPyfKRMnaxY5H4pTvEjHRos87SGuuvfnP6PrHAuxA7ICDncLtP6qVr4lhoNub5bLMHKEEYy28etyx/a58Rvkj5mTimriGaWALHophubHyta1DQzRLO1Jtq7AlcDPbQJhs9urGUd8XLTeSr5RiU+NZ1Lu7NzZ96uOIVxoJUFa8sPE31MoVZBiI8N/zq5ABonkf9ZgNEw1cF9DPaYtGte9zAm+rDvEd9BoXBwakxiZ8jjA4vMlYxfL0//50rrG+eSANphMnPCbIXHp97LIg8OolY2P1zIARMttqM9dfjMDVPlLErUGN7OLp4bA/XWaN3347D9hP/8Kc8uHGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01HjtXfC5eT98Yn5eHvqEry1",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 43,
+    "nights": 3,
+    "discount_pct": 0,
+    "rooms": 2
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1711,
+  "out": 380,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014796,
+ "latency_ms": 3961
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family hotel in Marrakech, 6 nights Jan 1-7, 4 guests, halal\",\"budget_mad\":340}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "family hotel in Marrakech, 6 nights Jan 1-7, 4 guests, halal",
+  "budget_mad": 340
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family hotel in Marrakech, 6 nights Jan 1-7, 4 guests, halal\",\"budget_mad\":340}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 910
+}

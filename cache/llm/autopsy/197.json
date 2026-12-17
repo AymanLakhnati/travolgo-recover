@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"3afak b l3arbiya wla darija, ma knafhemch l'anglais\",\"lost_revenue_mad\":4400,\"recoverability\":65,\"summary\":\"The customer asked to switch to Arabic or Darija because they don't understand English, but the bot kept replying in English and lost them.\",\"reasoning_steps\":[\"Customer wanted Marrakech, 5 nights, 2 rooms for a couple and child, with airport shuttle, around 510 MAD per night.\",\"The bot found an in-budget option: Menara Palace at 440 MAD per night.\",\"The customer then asked in Darija for Arabic or Darija, saying they don't understand English.\",\"The bot ignored the request and answered in English again; the customer said they understood nothing.\",\"Language beats bot_misunderstanding: the offer fit their needs, and language is the explicit complaint. 4,400 MAD at stake.\",\"Recoverable: the price fits the budget, so a Darija follow-up that confirms the shuttle could close the booking.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "3afak b l3arbiya wla darija, ma knafhemch l'anglais",
+  "lost_revenue_mad": 4400,
+  "recoverability": 65,
+  "summary": "The customer asked to switch to Arabic or Darija because they don't understand English, but the bot kept replying in English and lost them.",
+  "reasoning_steps": [
+   "Customer wanted Marrakech, 5 nights, 2 rooms for a couple and child, with airport shuttle, around 510 MAD per night.",
+   "The bot found an in-budget option: Menara Palace at 440 MAD per night.",
+   "The customer then asked in Darija for Arabic or Darija, saying they don't understand English.",
+   "The bot ignored the request and answered in English again; the customer said they understood nothing.",
+   "Language beats bot_misunderstanding: the offer fit their needs, and language is the explicit complaint. 4,400 MAD at stake.",
+   "Recoverable: the price fits the budget, so a Darija follow-up that confirms the shuttle could close the booking."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"3afak b l3arbiya wla darija, ma knafhemch l'anglais\",\"lost_revenue_mad\":4400,\"recoverability\":65,\"summary\":\"The customer asked to switch to Arabic or Darija because they don't understand English, but the bot kept replying in English and lost them.\",\"reasoning_steps\":[\"Customer wanted Marrakech, 5 nights, 2 rooms for a couple and child, with airport shuttle, around 510 MAD per night.\",\"The bot found an in-budget option: Menara Palace at 440 MAD per night.\",\"The customer then asked in Darija for Arabic or Darija, saying they don't understand English.\",\"The bot ignored the request and answered in English again; the customer said they understood nothing.\",\"Language beats bot_misunderstanding: the offer fit their needs, and language is the explicit complaint. 4,400 MAD at stake.\",\"Recoverable: the price fits the budget, so a Darija follow-up that confirms the shuttle could close the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 320,
+  "out": 360,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009332,
+ "latency_ms": 4223
+}

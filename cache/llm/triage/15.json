@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Casablanca hotel with pool, 2 nights 03/12-05/12, 3 people\",\"budget_mad\":1300}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "Casablanca hotel with pool, 2 nights 03/12-05/12, 3 people",
+  "budget_mad": 1300
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Casablanca hotel with pool, 2 nights 03/12-05/12, 3 people\",\"budget_mad\":1300}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 581,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 1151
+}

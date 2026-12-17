@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the hotel but then refused online payment, turned down the discounted offer, and left to book directly with the hotel because there was no pay-at-hotel option.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer accepted the hotel but then refused online payment, turned down the discounted offer, and left to book directly with the hotel because there was no pay-at-hotel option."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the hotel but then refused online payment, turned down the discounted offer, and left to book directly with the hotel because there was no pay-at-hotel option.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1307,
+  "out": 71,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006648,
+ "latency_ms": 1612
+}

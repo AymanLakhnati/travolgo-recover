@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"hotel in Istanbul, 4 nights Jan 8-12, couple, with pool\",\"budget_mad\":2460}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "hotel in Istanbul, 4 nights Jan 8-12, couple, with pool",
+  "budget_mad": 2460
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"hotel in Istanbul, 4 nights Jan 8-12, couple, with pool\",\"budget_mad\":2460}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 505,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.1e-05,
+ "latency_ms": 963
+}

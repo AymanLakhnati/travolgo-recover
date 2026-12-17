@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Marrakech hotel, 4 nights 12/11-16/11, couple with airport shuttle, halal\",\"budget_mad\":580}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "Marrakech hotel, 4 nights 12/11-16/11, couple with airport shuttle, halal",
+  "budget_mad": 580
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Marrakech hotel, 4 nights 12/11-16/11, couple with airport shuttle, halal\",\"budget_mad\":580}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 516,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 956
+}

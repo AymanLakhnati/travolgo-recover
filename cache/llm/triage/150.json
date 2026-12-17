@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"halal hotel in Marrakech, 7 nights Dec 6-13, 2 rooms for 2 adults\",\"budget_mad\":710}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "halal hotel in Marrakech, 7 nights Dec 6-13, 2 rooms for 2 adults",
+  "budget_mad": 710
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"halal hotel in Marrakech, 7 nights Dec 6-13, 2 rooms for 2 adults\",\"budget_mad\":710}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 298,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.3e-05,
+ "latency_ms": 949
+}

@@ -1,0 +1,49 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSvgYKEAgkGAI4AUIIdGhpbmtpbmcSDMB+tUUv+4QAI3tDRBoMmTvAXF4ymPmKQAg+IjDilAlIhVfMx5GfYIaiVZxEQrk+t80YH/lwoGETAkrqkgITc83lLWYcM9AIQswmCOkq2wWR3L3wA/ALG6PvZk8gCCTR6tWgPSx5sWlxIFOM0JHWa3yn1BIkTwTSAb12QqPrfJH6k6YPkH17CtuNphcYdfqTpkm8UY8VhNnONrw6FVRVUgiqrYjNjp4a7CJcB1Leo6ePflRRaMvw25M++/ZPLf3gjcY08eGWmw8XLDN8iBW02NAqaKZ1cKRahg2U4qucSaTiHXNXyLtTrFoItdfHxPtZR2ABIUCVGwnyje5Plc2vXShwq9puNNn73n7W2738grqM97aeS5YzZHGuLjWenBojTdkvGgUXtc+jn/gr3tjiTRKKfN+XPIW9Y+jl2ORp0y/F4ifpW22wx5IdV7Mg8NOVDLmrEFmY26MTidxgqoNADOwwbMuusm3ceZwRm523rZK8JB0G31GtgyoelIqiCgrc2nBjV2NrwUuh84YQ+3n+WRRFff/uB8PnfMeAii6/Z2M6bPSaHu64J8MXU3Kf9ev5b6z1P3/ATPbK6Oaehhn3ZHrCx/A5bxyjY0vQe8nzynVFezJYg+NjR+za5SDYqXXtMAQr8cz46fq7KMiLSUC2KcQ6dE4l5OmKuhOmeRBfFZU9Y+eLixrq76LaFqrwQIxaeQGzVzFL72uLA3Sbua+vmyt4zZrSVc/jr+lApuRmv9y9vz2peUl5HSGsXuAvOfzlSiGFELSmX3G1UWvUO6dHBOqY5/+vlLmP0GlvRY1v6bH7vL7mBydCOmoaUN8VybDX7rfuorElFPO2PPItvgbSwieJh/IAfoeLPjgwxPUqXE/7daN/x1VL76Szd529JFu8J9/Y9M12qrTB4rpTTS1+BsLKVP1FcoD9OXoHXnbRFqUdNve1maVasv7267RN56UZlRwUcImXFkZ6VPcK+xelR//w5bwB3Jgx+81MZ7LNiQsawYKme/Vs7QwSEyXRG9SkzLdm6CiQBkfkWNI7P/hBDHKd7hBH66RM3QSJR1qBD30WQRc2b5omADHSGBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01AGfmaT7rysrDRUYG3fzCuE",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 84,
+    "check_in": "2026-11-18",
+    "check_out": "2026-11-24"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01982UL2JpPNtc7TdcSPxMLg",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Istanbul",
+    "max_price": 2340,
+    "tags": [
+     "family"
+    ],
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 673,
+  "out": 310,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009244,
+ "latency_ms": 3553
+}

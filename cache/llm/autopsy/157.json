@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 1500 per night is a lot. I saw something similar for 1200 on Booking\",\"lost_revenue_mad\":12000,\"recoverability\":45,\"summary\":\"The customer rejected the 1500 MAD/night quote, far above their 990 MAD budget and a cheaper Booking price, and the bot never produced a cheaper concrete option.\",\"reasoning_steps\":[\"Family of 4 wanted 2 central Istanbul rooms for 27-31 Dec, budget about 990 MAD per night.\",\"Bot re-asked guest count, then quoted 1500 MAD/night, about 50% over the stated budget.\",\"Customer asked to pay at the hotel, then objected to the price and cited 1200 MAD on Booking.\",\"Bot only offered to check a 3★ hotel, with no actual quote; customer said 'too much' and left.\",\"Price, not payment, was the final stated objection. At stake: 12000 MAD total quoted for 4 nights, 2 rooms.\",\"Moderate recoverability: real intent, but a large budget gap and competing Booking price.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "hmm 1500 per night is a lot. I saw something similar for 1200 on Booking",
+  "lost_revenue_mad": 12000,
+  "recoverability": 45,
+  "summary": "The customer rejected the 1500 MAD/night quote, far above their 990 MAD budget and a cheaper Booking price, and the bot never produced a cheaper concrete option.",
+  "reasoning_steps": [
+   "Family of 4 wanted 2 central Istanbul rooms for 27-31 Dec, budget about 990 MAD per night.",
+   "Bot re-asked guest count, then quoted 1500 MAD/night, about 50% over the stated budget.",
+   "Customer asked to pay at the hotel, then objected to the price and cited 1200 MAD on Booking.",
+   "Bot only offered to check a 3★ hotel, with no actual quote; customer said 'too much' and left.",
+   "Price, not payment, was the final stated objection. At stake: 12000 MAD total quoted for 4 nights, 2 rooms.",
+   "Moderate recoverability: real intent, but a large budget gap and competing Booking price."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS9wcKEAgkGAI4AUIIdGhpbmtpbmcSDASGUOerkGFRgKdeXxoMKjTByENqYVNGMCf+IjAgWJw8dD6ac+LjzE7kiNQrMXotwiGtxTxB+BpnAkGeMhwxhW3eDk5VEDSWhG6z/iYqlAdF9XXiQDA4NvZC3nlTsNmRetbK2NoBA6dlYQCsfhITlLe1ZJLJEOWaUojZQAd39FsBguny3z9UIBA8Jxm0aakSzJlmejCggtej8w74zQbsLCYI9wfv+7A9gSi5/A4ioGcwlhRhMo7OahBRhd9j8xcWr8z6RtG1SvZAl+ulnaWA2sv2Xk9E4f/5YuCzNu5XcDoCJm3yvjdE1kTWGaljMsfmG5UMn2gUR2owMajaRu9be/T//KTte8otj9tjZAN8CO3HQ3twDjiEvQezUWkHW/5EhYO9RfyZzmqJjAc0qFScMuMqS3Lek2YMhrzUl3yqnpP2vzpT3Emocp2c9B0glRP/MbBUfj5nwEtJOqRCwt+RXZt9t5J0aJe6k2WcPjR6mnD+CnVj8MYyGr+VCrtuXfDYMg7w89I3zNhewdf0XmfGRO2dRABgV0ZElOuDTg0wOz9tZX15NUpfZ8kzeaKnsgAX8ZRWTgK8UuZiTn+08O4D9XIrTV3Iiz79XeVWPfdl8vCNZYGM9KnIEEVmE74/0UZVVhiPw9eAVZ74EATTYZFuAAIOYwfBdVe4PYwoi6WY7RTb3MoENfruwaB8ruR9jgvX77KiEdYLTnEIOAR51Mp6183UtuIbWywuRzBkQcl/HOi7taTlhCPbsmFxkmmP9sDIWkhsi9vfYZwg4+58PlNPfk8P7rRohcBXcWxo0XsJjbggKm0th8DoMrP/7W/eDLyPePeYkCCREduCEmfn3qLZWvdDoBeJZEQbm6ZzBhrV4qt0kPnW3/QQP/K11aLG8kEQB2Qnrb6z1WRzDcmt6h9niAw4iGTvd5ht56A2WkgfdZ1op2ZjCkWrthgleKykzG7i7W+Osj5eAFV07Q6apQ59BTO0kS6pZY36xsS2nr2eT/g9z38dweKc8uvR5ODArK+FCfaVZCyYsdS6r00nNQuGpEij+848WDPd96UsRp3LCCsoVtBjCNnTzwM6SX0YBEdV2JDgf9PXaYTr6v/R65/UoFrlCSVKZyKMhm2JV3oIudKtWs+pb2RJwW82Kf1xACjsqIRPz1I/MBKCNxKok465WgcSmLA2OBz9k/sn2XIgKJFG/DptVf4KutjPkvIh5ZqnmX+PL7oRnwI1KDpwQlJCGvG5knWSadBxR3xKau0S/AYLIePDPokKNuMMNRtwGK6kY2AudP1HW1OZlwDdSZPtyGZfEXmM+qGRbVADD2jsyB6XKE+yGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 1500 per night is a lot. I saw something similar for 1200 on Booking\",\"lost_revenue_mad\":12000,\"recoverability\":45,\"summary\":\"The customer rejected the 1500 MAD/night quote, far above their 990 MAD budget and a cheaper Booking price, and the bot never produced a cheaper concrete option.\",\"reasoning_steps\":[\"Family of 4 wanted 2 central Istanbul rooms for 27-31 Dec, budget about 990 MAD per night.\",\"Bot re-asked guest count, then quoted 1500 MAD/night, about 50% over the stated budget.\",\"Customer asked to pay at the hotel, then objected to the price and cited 1200 MAD on Booking.\",\"Bot only offered to check a 3★ hotel, with no actual quote; customer said 'too much' and left.\",\"Price, not payment, was the final stated objection. At stake: 12000 MAD total quoted for 4 nights, 2 rooms.\",\"Moderate recoverability: real intent, but a large budget gap and competing Booking price.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 533,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01306,
+ "latency_ms": 6096
+}

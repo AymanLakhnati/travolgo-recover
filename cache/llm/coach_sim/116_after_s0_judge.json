@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked the Besiktas Terrace at 1430 MAD/night but explicitly refused to pay until they knew about the shuttle cost and cancellation policy, and left to check directly with the hotel.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer liked the Besiktas Terrace at 1430 MAD/night but explicitly refused to pay until they knew about the shuttle cost and cancellation policy, and left to check directly with the hotel."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked the Besiktas Terrace at 1430 MAD/night but explicitly refused to pay until they knew about the shuttle cost and cancellation policy, and left to check directly with the hotel.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1796,
+  "out": 85,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008884,
+ "latency_ms": 1618
+}

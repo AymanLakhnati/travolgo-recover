@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Istanbul hotel with spa, 5 nights, 04/01 to 09/01, family\",\"budget_mad\":550}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "Istanbul hotel with spa, 5 nights, 04/01 to 09/01, family",
+  "budget_mad": 550
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Istanbul hotel with spa, 5 nights, 04/01 to 09/01, family\",\"budget_mad\":550}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 537,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 1488
+}

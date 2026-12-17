@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"coral residence has a pool and spa? ok that works. book it for 13-17 nov, 2 adults\",\"status\":\"booked\"}",
+ "data": {
+  "message": "coral residence has a pool and spa? ok that works. book it for 13-17 nov, 2 adults",
+  "status": "booked"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"coral residence has a pool and spa? ok that works. book it for 13-17 nov, 2 adults\",\"status\":\"booked\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 444,
+  "out": 48,
+  "cache_read": 915,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002919,
+ "latency_ms": 1896
+}

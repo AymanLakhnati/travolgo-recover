@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer turned down every option because none offered a guaranteed sea view with a full tax-inclusive price within their 1770/night budget, so they said goodbye without booking.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer turned down every option because none offered a guaranteed sea view with a full tax-inclusive price within their 1770/night budget, so they said goodbye without booking."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer turned down every option because none offered a guaranteed sea view with a full tax-inclusive price within their 1770/night budget, so they said goodbye without booking.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 2880,
+  "out": 71,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01294,
+ "latency_ms": 3684
+}

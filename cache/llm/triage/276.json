@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca hotel with pool, 3 nights Dec 16-19, 2 adults + 1 child, 2 rooms\",\"budget_mad\":290}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Casablanca hotel with pool, 3 nights Dec 16-19, 2 adults + 1 child, 2 rooms",
+  "budget_mad": 290
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca hotel with pool, 3 nights Dec 16-19, 2 adults + 1 child, 2 rooms\",\"budget_mad\":290}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 350,
+  "out": 73,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 1275
+}

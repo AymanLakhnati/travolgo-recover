@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"hotel in Casablanca, 1 night 21-22 Dec, family of 4 with pool, budget 790 MAD\",\"budget_mad\":790}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "hotel in Casablanca, 1 night 21-22 Dec, family of 4 with pool, budget 790 MAD",
+  "budget_mad": 790
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"hotel in Casablanca, 1 night 21-22 Dec, family of 4 with pool, budget 790 MAD\",\"budget_mad\":790}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 414,
+  "out": 71,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 940
+}

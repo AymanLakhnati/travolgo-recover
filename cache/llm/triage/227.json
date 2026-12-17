@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"halal-friendly hotel in Istanbul, 2 nights 28-30 Dec, solo traveler\",\"budget_mad\":330}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "halal-friendly hotel in Istanbul, 2 nights 28-30 Dec, solo traveler",
+  "budget_mad": 330
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"halal-friendly hotel in Istanbul, 2 nights 28-30 Dec, solo traveler\",\"budget_mad\":330}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 352,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 802
+}

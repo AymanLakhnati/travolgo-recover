@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Istanbul hotel, 4 nights 12-16 December, family of 4\",\"budget_mad\":1030}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Istanbul hotel, 4 nights 12-16 December, family of 4",
+  "budget_mad": 1030
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Istanbul hotel, 4 nights 12-16 December, family of 4\",\"budget_mad\":1030}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 449,
+  "out": 57,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 1093
+}

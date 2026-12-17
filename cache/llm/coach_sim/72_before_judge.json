@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"After the bot corrected its errors, the customer explicitly chose Marina Bay Grand Hotel at 1,610 MAD/night (6,440 MAD total) for 13–17 Nov and confirmed they would pay via the payment link.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "After the bot corrected its errors, the customer explicitly chose Marina Bay Grand Hotel at 1,610 MAD/night (6,440 MAD total) for 13–17 Nov and confirmed they would pay via the payment link."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"After the bot corrected its errors, the customer explicitly chose Marina Bay Grand Hotel at 1,610 MAD/night (6,440 MAD total) for 13–17 Nov and confirmed they would pay via the payment link.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1304,
+  "out": 94,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007096,
+ "latency_ms": 1706
+}

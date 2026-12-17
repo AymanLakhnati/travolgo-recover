@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"I saw something similar for 810 on Booking\",\"lost_revenue_mad\":4060,\"recoverability\":45,\"summary\":\"The customer left over price: the bot quoted 1015 MAD/night against a 680 budget, ignored a cheaper Booking comparison, and offered no lower-priced alternative.\",\"reasoning_steps\":[\"Customer wanted a beach-area Dubai hotel for 4 nights, 2 adults, max 680 per night.\",\"Bot offered a 3★ hotel in Al Barsha, not the beach, at 1015 MAD, far over budget.\",\"The bot dodged the breakfast question, then the customer objected to price, citing 810 on Booking.\",\"The bot refused to go lower, so price_too_high beats missing_info: price was the final objection.\",\"Quoted 1015 MAD x 4 nights = 4060 MAD lost.\",\"Lukewarm and price-shopping with a large budget gap; a cheaper beach option might win it back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "price_too_high",
+  "evidence_quote": "I saw something similar for 810 on Booking",
+  "lost_revenue_mad": 4060,
+  "recoverability": 45,
+  "summary": "The customer left over price: the bot quoted 1015 MAD/night against a 680 budget, ignored a cheaper Booking comparison, and offered no lower-priced alternative.",
+  "reasoning_steps": [
+   "Customer wanted a beach-area Dubai hotel for 4 nights, 2 adults, max 680 per night.",
+   "Bot offered a 3★ hotel in Al Barsha, not the beach, at 1015 MAD, far over budget.",
+   "The bot dodged the breakfast question, then the customer objected to price, citing 810 on Booking.",
+   "The bot refused to go lower, so price_too_high beats missing_info: price was the final objection.",
+   "Quoted 1015 MAD x 4 nights = 4060 MAD lost.",
+   "Lukewarm and price-shopping with a large budget gap; a cheaper beach option might win it back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS4wkKEAgkGAI4AUIIdGhpbmtpbmcSDHd+lSoWCU/Stvst4RoMFKg3na8XnRSA4CzhIjCcwb+guPb7PJnsBJ3mUxCvvYsOrDjseAMD4tOwyWKgwVzLExrlso9E94lTqCDPNVYqgAnlmxOzsAjL4tTpkti8m9gXKMEAWR0Lt559YzbuqOUdFFTju+YD+FuJdQG56DOnVeE5kRM0la8rVJYo/fqqphsgT9rg+aiYcBsqjmbUQtjTvlJPmhmhAGRI7fAmGYKvGXz5clVHHzYvN2gH+kv7SwLB+w8Jbm287MtkWV9Uim73wbpcgdlHaR8CWC6b8g6U63H+5ghxCLjATR+4Am64EZRTKYfs3Ox2ix0WAOYnVtyT7XXI8TUpUbnNs1DVjR54O5Djn4pm5A4hv4amuKaSUlNRvUx11NAzotJCTg4Na3Wpcf0hRKS6X4AQ92lWRaHS6am4jPDBbo78oe1vMpwIflkIIUhqNKkYmd5Thj/qBdilyXt8xz7dcWOUT5B7yUwWWLWFDEPG3T1HkRJyFOojSiaV3HSuj1pt6Q+HDGcVV0kyzoAk9NdxvPdTn5rt7BbDh4qoS753jQJVs6MrAy5VW0Ia1RGrj5IFhecGFkDgGdmkADufHTVuQS/YY6jjHNhiwD5gr793SMdMoEIWhHSz8g3ON8RxuGN7t80sDICE97OS0lJYMq/r/UR+Af6I3wF/N7hhLjixJLbCo6VvHRNv/tFUqLCK9efKCjNz9lZQ7HEw/zDGYP/zQEOu5aixcyo2WET8EqTme0nnWcqr6ZygDN3FPYBWd+ADbp891bxAoqbvgjusdNCc3/yRXYJSXJMFEGzfN1Pp27qWmd2HFDE8L4VuUXQVh1xDG1DI3I9U/ljGak77pD/eDgoW+G95VX+fYYVoODIOAUfeaM9W0Vi1WRMMBel8s05eALTnQ+ASnTGZFTqL0IOM+5wnb+GatjFzv+2wTheBbpq/z/Vc5F/m+5IKm2lMaPYiydyXyYD849U3AUXwp3ZzeR8kpe6q+LDVKcRuw8ms89EYR+ekO1XVJjmDdeyKHF6hO+jIkP245Sf6pGmGSbwq6Du2EdIsEGZfHW8kqIEiIc6e8/7y0VkYh/GstgJu7VL4gvFM/iotzLu5rnn8t8vH8Y+QukfTbrS0ahdYZyUtvyHpMDZI6fOt3LkYnuh/xbk6XMLq77bWaIYGvDjK7dBoFaCPcyTjnFxCACeVYpkNoIL2FDYnmPJ5Pxukii4LZfBFXqz5kodP6b3n/23KKmeTeePf7tWmmqBSLtEuoyfr0Cj6JqJsaivOg6DRFA0taPbgNEvfqGeIZd1XQOioqSZfvF39J4K5Q7RqEwNFaEROc0RlbXbcIrfj84jvOTClRkc249Mu51y7xvmwTNJfWiKVxif2b60weaCGsCLd0lnnotYxEErSBKy21gp33EmKhrukKYqn7Lx4RPIgv9gh5ALvNaHsbnRIcyMEahr3NRh1cSa6iymjAn6KLk94p0I3fAOzx6Lr+MQASmcy9brk7otDC8Rst92OwYHZiI4KqccbD3zEsY0qWPCzam4b1WyXFBmVkuGbhfZ8D/jBGFmeuEmhVbnkNUDMFDT1YBU/DEgcnST5MPd3d0Fk00tck+NpBhWbV5TLZ8e1HOrdXN9/9nwrYP+pdavoPy+eoGoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"I saw something similar for 810 on Booking\",\"lost_revenue_mad\":4060,\"recoverability\":45,\"summary\":\"The customer left over price: the bot quoted 1015 MAD/night against a 680 budget, ignored a cheaper Booking comparison, and offered no lower-priced alternative.\",\"reasoning_steps\":[\"Customer wanted a beach-area Dubai hotel for 4 nights, 2 adults, max 680 per night.\",\"Bot offered a 3★ hotel in Al Barsha, not the beach, at 1015 MAD, far over budget.\",\"The bot dodged the breakfast question, then the customer objected to price, citing 810 on Booking.\",\"The bot refused to go lower, so price_too_high beats missing_info: price was the final objection.\",\"Quoted 1015 MAD x 4 nights = 4060 MAD lost.\",\"Lukewarm and price-shopping with a large budget gap; a cheaper beach option might win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 392,
+  "out": 607,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.035018,
+ "latency_ms": 7588
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"ألو؟؟ في أحد؟\",\"lost_revenue_mad\":1320,\"recoverability\":55,\"summary\":\"The customer liked the hotel and asked for a hold until tonight, but the bot went silent for about 19 hours despite two chasers and replied too late.\",\"reasoning_steps\":[\"Family of 4 wanted a sea-view room in Casablanca for 2 nights, budget about 760 MAD per night.\",\"The bot offered Maarif Grand at 660 MAD; the customer liked it and asked for a hold until tonight.\",\"The bot went silent; the customer chased twice over 4.5 hours, then waited another 14h 43m.\",\"Price was accepted and nothing was misunderstood, so latency beats price or missing info as the cause.\",\"Quote shows the customer chasing; at stake is 660 MAD x 2 nights = 1320 MAD.\",\"Moderately recoverable: intent was real, but the hold deadline passed and the sea view was never confirmed.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "ألو؟؟ في أحد؟",
+  "lost_revenue_mad": 1320,
+  "recoverability": 55,
+  "summary": "The customer liked the hotel and asked for a hold until tonight, but the bot went silent for about 19 hours despite two chasers and replied too late.",
+  "reasoning_steps": [
+   "Family of 4 wanted a sea-view room in Casablanca for 2 nights, budget about 760 MAD per night.",
+   "The bot offered Maarif Grand at 660 MAD; the customer liked it and asked for a hold until tonight.",
+   "The bot went silent; the customer chased twice over 4.5 hours, then waited another 14h 43m.",
+   "Price was accepted and nothing was misunderstood, so latency beats price or missing info as the cause.",
+   "Quote shows the customer chasing; at stake is 660 MAD x 2 nights = 1320 MAD.",
+   "Moderately recoverable: intent was real, but the hold deadline passed and the sea view was never confirmed."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSpQcKEAgkGAI4AUIIdGhpbmtpbmcSDHT6gY/r+tophJijuRoMN2ZDzobxtFaDDAH+IjBDJQpksq1YU2L7y4qBlReqq17AdgoyXKoKe6MVHkvy6rpzCL7uB0ItlwjybCRSZtAqwgZ3zjvks8TliYoTL0NPWnubj9bh1rqnXf+EqYxDiuzPfuUpNyppVJHyOwwe7zhhFxSeET+gH0bDMbVtFhuVtdxX1hCczLMGZwf1OVEJ+9xdJnd8nu/vVVPzIF5aB6spIGYT6x0TAyMzw8cLzcOhm+Haz3vOKlwcGxB9qaUVRf0zKmjVPJOVp+F535YhHzkbR4QWHUdKViNaEdXM8/9yWhrHPZjrzUe6sjz4veqUiWl3ehAdg1E1FjIR5xAWQGqwrxQCsFwI5VnSwgS6ITimoBRr5KkL27D2SzYnPD3u3M1SZQh7yLk+sDpiTuPc3aHewL5OMXtVglvbgTBuDFiGeHUTOm6CxouVtjzrLch+IpBTKu2pWur3ZqjzX++d+O5SlznlyAKurjLvq8ulto2eC/20FVkKA1bneX/7BxVNsfClbnUFs6nGHmv+A307UQnlyLRWZnX8woSKKxQhCym/9jwbtmQVAx5nEynrSfE+2M81/mmGCLGH89fxNns43q+O3bg9DTWkfErg05NPd4Y7bazX+xxPFO1eUP8BbsDpHyLrzyShTBOeP8CuWvpo7LnBa83ScWCkz4Ijc6sGXjXR+DWHfQAu621GqAEeSPa9Gz/TwuR3oCbr0hshcoQpc/bJTr+JMkb+WWImjlH2AhGBsIMcVhIZcicIKF/0tiX5QflpoPJ4Z2mxst/M6NsM+4YGILwdatHeo3UcqzH2cu7b6+rfh3SRVDcW27Sk/mvo9mGDFwbBi2FP6x/EcLVaJRiQwhJGY218KCw5K20uMauPCHFzwXs6tYgIQ506k32MwUSOSvj6QkJeeMl2eUojoIm057ftS95iJGMfrmS1SjYukIZzVWwcOuBljU7T+6Gkf1HMnyrH97JweBvqNcVSKFmcMmPamIA4BPxpt0z3NrQHiJTcZskSYUH8oP5m0a5cZ1+JyUXWL3dRFJZTSTZD5Pj/b+0QVkuJlaKeK4EDNGEDi6ytJlBC5JFdAm4cDLLKyL7UA3Yd3b576GvUUhkauRTZjBoHif3m7jBHMkLduIvLIMWrvSw0BYX76s0g9MJI15SJDyEWWol5Z/urL/zKTcTFe0WGlfTKx9ZtUOgNhNTRKHEi/k4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"ألو؟؟ في أحد؟\",\"lost_revenue_mad\":1320,\"recoverability\":55,\"summary\":\"The customer liked the hotel and asked for a hold until tonight, but the bot went silent for about 19 hours despite two chasers and replied too late.\",\"reasoning_steps\":[\"Family of 4 wanted a sea-view room in Casablanca for 2 nights, budget about 760 MAD per night.\",\"The bot offered Maarif Grand at 660 MAD; the customer liked it and asked for a hold until tonight.\",\"The bot went silent; the customer chased twice over 4.5 hours, then waited another 14h 43m.\",\"Price was accepted and nothing was misunderstood, so latency beats price or missing info as the cause.\",\"Quote shows the customer chasing; at stake is 660 MAD x 2 nights = 1320 MAD.\",\"Moderately recoverable: intent was real, but the hold deadline passed and the sea view was never confirmed.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 495,
+  "out": 484,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012512,
+ "latency_ms": 5320
+}

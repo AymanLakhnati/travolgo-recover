@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"riad in Marrakech, 19/01-23/01, 4 nights, family of 4\",\"budget_mad\":1150}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "riad in Marrakech, 19/01-23/01, 4 nights, family of 4",
+  "budget_mad": 1150
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"riad in Marrakech, 19/01-23/01, 4 nights, family of 4\",\"budget_mad\":1150}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 408,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 834
+}

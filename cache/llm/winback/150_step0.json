@@ -1,0 +1,58 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSrAYKEAgkGAI4AUIIdGhpbmtpbmcSDC0fv8tbIIlBsbBpDRoMWx7A/uxuf7Tlf8ClIjCm9l/jTlLlKSAJHx1EZJQE1M3xqDqItzfu9PKdywhQaqAZnN/uQGJ8XU2nYcL6Ot4qyQWglHf8ltde5N6INoURDCbEWzoWGIScmVR1QUZ8UL6jfRTUzXIkcGCKFE/7EBOX+p3eI4RGvKQ2+k1MPphTlxcXWjbr0J0EGUNx40TQdtc1kE5CiI2HCyvUeRyAoU5Ajj8hMW26GbG6jJwNl18+axw8bgrcfpClzNpFaiTduVqAmqqBroLoDXOKT5kmu5C4FiYMoJWMNUhfcGlQZ+pA/NlCpAHiB66MEJzlcrMtHlbP8CiCk2qPJg2I6oUbMsZwlDHiVs4LzliO2N4RlbE6pwQ/cqDNIAlZvsybS4OPHaqwCmFJ49Kb4hyNVwX05tS3QQKLkg5CXgGk5asuQwtZXWAyi8Ta+KT5PPtYse3yS9NbXxVsP/EGaMRfb13IglSEZlzwavNwhu7nE/kGrYJj/eL3fZcv0IyT16APyQotJU/N6MOJqFzuFcmx0yLOPzIgW7JNXa5BOVNf/uI6GB7ld3B4h7iLEnb504ji26gqwGRWlVpX8Vz8MA5D+y9XJSmjyNzyS27NfRJjA4uEhLZue+7NCrY7cSYR0J/MwMRez4nf5lXD8sWLJZXDz5Y5MowpTC1D7iX6Ws+WLJTdYNaUHmzMrx8pvR3+12AEh1v526K9StiCiN+Y/upqmb7HDxvqJqp+bsV5Q4BXsMJN0+c6oM/rR8K2BQNkFxQZZ4S7ZEh2/3/swlmgJAuoaN6ARh5A16esAK6E6UgGMlMC3rnXMWxzlwCn8xFjygca0cY/a0/NA/hpfOh9m+SMUNyIJz7YrcfAD6UqPAHS59JKlxprMhhjZ8QAwI3Htv3X24qbXyDZmTd3t57YwZUqyV8y+tmnEXbPDC85uxpzLqwYwTagU9fe2BaUqDnCOflQF9NmHGwxiYjxK3bgJuqQJbGHrf3YtyXlt/jSqG7BWvlb+1CS5g2n7gQuEK6pTUXUdBx4cof4sJGOHXUBXpSqAxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01WL9eti4dx3JNBy58nj61MW",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Marrakech",
+    "name_contains": "Jnane"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_013fmyYgjQr1wV2GeyRcempC",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Marrakech",
+    "max_price": 710,
+    "limit": 10
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01UCnCAWdnvkHjzofSMwzRqa",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 49,
+    "check_in": "2026-12-06",
+    "check_out": "2026-12-13"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 627,
+  "out": 368,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01022,
+ "latency_ms": 3332
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Istanbul hotel, 2 nights, couple, Dec 3-5\",\"budget_mad\":2740}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Istanbul hotel, 2 nights, couple, Dec 3-5",
+  "budget_mad": 2740
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Istanbul hotel, 2 nights, couple, Dec 3-5\",\"budget_mad\":2740}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 294,
+  "out": 57,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.8e-05,
+ "latency_ms": 1629
+}

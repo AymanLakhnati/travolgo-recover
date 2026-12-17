@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"ghali bzaf 😬 ma3ndkomch chi 7aja rkhs?\",\"lost_revenue_mad\":1020,\"recoverability\":62,\"summary\":\"The customer rejected the 1020 MAD price against a 790 MAD budget, and the bot offered no cheaper option or discount, so they left.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel with a pool, 1 night, 2 guests, budget about 790 MAD.\",\"Bot offered Mers Sultan Grand Hotel at 1020 MAD, roughly 30% over budget.\",\"Customer said 'ghali bzaf' and asked for something cheaper, then asked about a discount.\",\"Bot repeated the same hotel and refused any price change; it found an option, but the price was rejected.\",\"One night at 1020 MAD means about 1020 MAD lost.\",\"Moderately recoverable: polite exit, real intent, and a cheaper pool hotel near 790 MAD could close it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "ghali bzaf 😬 ma3ndkomch chi 7aja rkhs?",
+  "lost_revenue_mad": 1020,
+  "recoverability": 62,
+  "summary": "The customer rejected the 1020 MAD price against a 790 MAD budget, and the bot offered no cheaper option or discount, so they left.",
+  "reasoning_steps": [
+   "Customer wanted a Casablanca hotel with a pool, 1 night, 2 guests, budget about 790 MAD.",
+   "Bot offered Mers Sultan Grand Hotel at 1020 MAD, roughly 30% over budget.",
+   "Customer said 'ghali bzaf' and asked for something cheaper, then asked about a discount.",
+   "Bot repeated the same hotel and refused any price change; it found an option, but the price was rejected.",
+   "One night at 1020 MAD means about 1020 MAD lost.",
+   "Moderately recoverable: polite exit, real intent, and a cheaper pool hotel near 790 MAD could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"ghali bzaf 😬 ma3ndkomch chi 7aja rkhs?\",\"lost_revenue_mad\":1020,\"recoverability\":62,\"summary\":\"The customer rejected the 1020 MAD price against a 790 MAD budget, and the bot offered no cheaper option or discount, so they left.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel with a pool, 1 night, 2 guests, budget about 790 MAD.\",\"Bot offered Mers Sultan Grand Hotel at 1020 MAD, roughly 30% over budget.\",\"Customer said 'ghali bzaf' and asked for something cheaper, then asked about a discount.\",\"Bot repeated the same hotel and refused any price change; it found an option, but the price was rejected.\",\"One night at 1020 MAD means about 1020 MAD lost.\",\"Moderately recoverable: polite exit, real intent, and a cheaper pool hotel near 790 MAD could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 424,
+  "out": 357,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009688,
+ "latency_ms": 4220
+}

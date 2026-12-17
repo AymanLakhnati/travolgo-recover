@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"هل الفندق مناسب للمسلمين (بدون كحول)؟\",\"lost_revenue_mad\":2200,\"recoverability\":62,\"summary\":\"The customer asked whether the hotel was alcohol-free and suitable for Muslim guests, the bot admitted it had no details, and the customer politely left.\",\"reasoning_steps\":[\"Customer wanted a sea-view Casablanca hotel for 2 nights, 2 people, around 1200 MAD per night.\",\"Bot offered Hassan II Suites in Habous at 1100 MAD per night, within budget but not clearly sea-view.\",\"Customer asked a concrete question: is the hotel alcohol-free and suitable for Muslim guests?\",\"Bot replied it had no details, offered no alternative, and the customer thanked it and left.\",\"Missing info beats price or availability: budget fit, and the exit followed the unanswered question. 2200 MAD lost.\",\"Moderately recoverable: polite exit; confirming alcohol policy or offering an alcohol-free sea-view hotel could win it back.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "هل الفندق مناسب للمسلمين (بدون كحول)؟",
+  "lost_revenue_mad": 2200,
+  "recoverability": 62,
+  "summary": "The customer asked whether the hotel was alcohol-free and suitable for Muslim guests, the bot admitted it had no details, and the customer politely left.",
+  "reasoning_steps": [
+   "Customer wanted a sea-view Casablanca hotel for 2 nights, 2 people, around 1200 MAD per night.",
+   "Bot offered Hassan II Suites in Habous at 1100 MAD per night, within budget but not clearly sea-view.",
+   "Customer asked a concrete question: is the hotel alcohol-free and suitable for Muslim guests?",
+   "Bot replied it had no details, offered no alternative, and the customer thanked it and left.",
+   "Missing info beats price or availability: budget fit, and the exit followed the unanswered question. 2200 MAD lost.",
+   "Moderately recoverable: polite exit; confirming alcohol policy or offering an alcohol-free sea-view hotel could win it back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS0QcKEAgkGAI4AUIIdGhpbmtpbmcSDIlTwV21Ha8PFq3dJRoMvjpSd9G5rnre68zuIjAPD7H6uEKm2R4Xrt67hJbfeZe1PKcPkfzEiOQpU9yHH8w5aoepuf/FWOzr0h19P+4q7gZOGSj8A6k9ILlEz3GKI4L21bbugr27ak40DwYL+jcW9jCaYtYn3VgQjaVA+k6c38GBn3EEGw3bNpSrEZATs0ERN54bZn6t8iXV7Mdloeg/Vmx630ye+my+n/TR5U/Y2BQW3bSLR6h+6fjzMwj146sJOMNbS6AU1mXd9OEPxCCsbWMcMou78+QeOJsLyDmADlW565nhIIRUjEi5lDHo+Lni4PYGdhDb5q6T5jkxpM1qZAPvZqASTX/4H8zMb/W3Y+b1g8GlYFEoZmDlzcNkPUzViMLp2AdN17iVTWTvRCfxl3cDCBNLTfoZPnH7m2KlepUHBsY/+7Sl9TW8RoFiYiMWyFAoCg4Z1Nkjo4nDCUmJvV/pRfpaqciZvuT7crovt4MC0FOpzaYs68PehRo3YUrP0WmVxTbauiBlGj7UIrLSNeEHRKTYxWjH1A32dpbgHiMbv4/KtZ1elR90b4rLzXksBn/uUwf7vtacJNtWfbstvofQkUD9LaCJGBuyhrYED0YLK15KBXR8NDUyelR9FBdn+fZI1nG4NCpu+CTVSQ+5xCif5B0nh5xka3+13Rc42tLFAMDL/5Byev406ZYt6cQ/ezVrDyoeY2EtcscUZkWSuNZR9KdvZ3MgqJg5V+nsqRKL+DTYQB8fA6KY+uiqwPT+uhMNcQU1F9rVmCnQ3VYS8EcS3FjlOa2NSyLlLqrncHwhLL/0qTE9dgaD11ScZyUosZnjfe0FHGW6uKjz6ChOKYrCgk7iTNKqDOYiws0DKZi5qBD2njiGMhE9KUFNSUir7z+VUDwRgkxe6K8eMHIB/SItqIcxHFBjcYxbNubfSImz1OPCdRg3itqQT31QYQUtzjQWqlqwsuwLj0utWvWcu/6mB82Dv9m7oHkFyBDczndBxCP+Gpbn+0My77PCSjEeDgyB/cB2pLV6Ip2RErrmyGTTg+RWCp9bfbf3viJbC+HYVLaPA8Yn9TUnO2OtgJjvLYJskCOyuePEu73o6IDMoWMJxLRU64MjZRUXHmHyWsmKXKlmj5CeH/KoKMrwX4QvC1qNyr7uAT+QyscLbn94xKj37+96JRFU4ndts4n1qaTq3/DMbwkcmgAhNR9l9hKo3+1//6CSRfJRtWYR0mg/HjsUD80aOYP8i/8bE72JinMG09Cjr+jNCVTLoYdxYBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"هل الفندق مناسب للمسلمين (بدون كحول)؟\",\"lost_revenue_mad\":2200,\"recoverability\":62,\"summary\":\"The customer asked whether the hotel was alcohol-free and suitable for Muslim guests, the bot admitted it had no details, and the customer politely left.\",\"reasoning_steps\":[\"Customer wanted a sea-view Casablanca hotel for 2 nights, 2 people, around 1200 MAD per night.\",\"Bot offered Hassan II Suites in Habous at 1100 MAD per night, within budget but not clearly sea-view.\",\"Customer asked a concrete question: is the hotel alcohol-free and suitable for Muslim guests?\",\"Bot replied it had no details, offered no alternative, and the customer thanked it and left.\",\"Missing info beats price or availability: budget fit, and the exit followed the unanswered question. 2200 MAD lost.\",\"Moderately recoverable: polite exit; confirming alcohol policy or offering an alcohol-free sea-view hotel could win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 348,
+  "out": 518,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012604,
+ "latency_ms": 5023
+}

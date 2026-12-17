@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"hotel in Casablanca, 7 nights 26/12-02/01, couple with pool\",\"budget_mad\":1190}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "hotel in Casablanca, 7 nights 26/12-02/01, couple with pool",
+  "budget_mad": 1190
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"hotel in Casablanca, 7 nights 26/12-02/01, couple with pool\",\"budget_mad\":1190}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 545,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 1000
+}

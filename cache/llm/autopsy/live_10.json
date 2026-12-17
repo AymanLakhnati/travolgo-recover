@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ممكن بالعربي لو سمحت 🙏\",\"lost_revenue_mad\":1380,\"recoverability\":75,\"summary\":\"The customer wrote in Arabic and explicitly asked for Arabic, but the bot kept replying in English, so they left saying they understood nothing.\",\"reasoning_steps\":[\"Customer wanted a sea-view room in Casablanca for 3 people, 2 nights, max 820 MAD/night, writing in Arabic.\",\"Bot replied in English, re-asked guest count, then offered Sindbad Suites at 690 MAD, within budget.\",\"Customer politely asked for Arabic; bot said 'No problem' but continued in English.\",\"Language beats misunderstanding: the customer explicitly complained, then said 'ما فهمت شي' (I understood nothing).\",\"Quoted 690 MAD x 2 nights x 1 room = 1380 MAD at stake.\",\"Highly recoverable: the offer fit their budget, and an Arabic follow-up should close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "ممكن بالعربي لو سمحت 🙏",
+  "lost_revenue_mad": 1380,
+  "recoverability": 75,
+  "summary": "The customer wrote in Arabic and explicitly asked for Arabic, but the bot kept replying in English, so they left saying they understood nothing.",
+  "reasoning_steps": [
+   "Customer wanted a sea-view room in Casablanca for 3 people, 2 nights, max 820 MAD/night, writing in Arabic.",
+   "Bot replied in English, re-asked guest count, then offered Sindbad Suites at 690 MAD, within budget.",
+   "Customer politely asked for Arabic; bot said 'No problem' but continued in English.",
+   "Language beats misunderstanding: the customer explicitly complained, then said 'ما فهمت شي' (I understood nothing).",
+   "Quoted 690 MAD x 2 nights x 1 room = 1380 MAD at stake.",
+   "Highly recoverable: the offer fit their budget, and an Arabic follow-up should close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"ممكن بالعربي لو سمحت 🙏\",\"lost_revenue_mad\":1380,\"recoverability\":75,\"summary\":\"The customer wrote in Arabic and explicitly asked for Arabic, but the bot kept replying in English, so they left saying they understood nothing.\",\"reasoning_steps\":[\"Customer wanted a sea-view room in Casablanca for 3 people, 2 nights, max 820 MAD/night, writing in Arabic.\",\"Bot replied in English, re-asked guest count, then offered Sindbad Suites at 690 MAD, within budget.\",\"Customer politely asked for Arabic; bot said 'No problem' but continued in English.\",\"Language beats misunderstanding: the customer explicitly complained, then said 'ما فهمت شي' (I understood nothing).\",\"Quoted 690 MAD x 2 nights x 1 room = 1380 MAD at stake.\",\"Highly recoverable: the offer fit their budget, and an Arabic follow-up should close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 326,
+  "out": 365,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009456,
+ "latency_ms": 4153
+}

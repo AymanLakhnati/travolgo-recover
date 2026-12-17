@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"J'hésite à payer par chat\",\"lost_revenue_mad\":3900,\"recoverability\":35,\"summary\":\"The customer distrusted paying through the chat and asked for reviews, but the bot gave only a generic reassurance, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Customer wanted Marrakech, 2 adults, 23-28 December, budget about 830 MAD per night.\",\"Bot found Riad Atlas at 780 MAD per night, within budget, but the customer then asked for reviews and hesitated to pay by chat.\",\"Bot gave no reviews or proof, only a vague 'it's real and secure' reply.\",\"This is trust, not payment friction: no method failed; the customer doubted the channel's legitimacy.\",\"Quoted 3900 MAD total for 5 nights is the revenue at stake.\",\"Low recoverability: the customer has decided to book directly with the hotel, though reviews and a human contact could help.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "trust_or_safety_concern",
+  "evidence_quote": "J'hésite à payer par chat",
+  "lost_revenue_mad": 3900,
+  "recoverability": 35,
+  "summary": "The customer distrusted paying through the chat and asked for reviews, but the bot gave only a generic reassurance, so they chose to book directly with the hotel.",
+  "reasoning_steps": [
+   "Customer wanted Marrakech, 2 adults, 23-28 December, budget about 830 MAD per night.",
+   "Bot found Riad Atlas at 780 MAD per night, within budget, but the customer then asked for reviews and hesitated to pay by chat.",
+   "Bot gave no reviews or proof, only a vague 'it's real and secure' reply.",
+   "This is trust, not payment friction: no method failed; the customer doubted the channel's legitimacy.",
+   "Quoted 3900 MAD total for 5 nights is the revenue at stake.",
+   "Low recoverability: the customer has decided to book directly with the hotel, though reviews and a human contact could help."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"J'hésite à payer par chat\",\"lost_revenue_mad\":3900,\"recoverability\":35,\"summary\":\"The customer distrusted paying through the chat and asked for reviews, but the bot gave only a generic reassurance, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Customer wanted Marrakech, 2 adults, 23-28 December, budget about 830 MAD per night.\",\"Bot found Riad Atlas at 780 MAD per night, within budget, but the customer then asked for reviews and hesitated to pay by chat.\",\"Bot gave no reviews or proof, only a vague 'it's real and secure' reply.\",\"This is trust, not payment friction: no method failed; the customer doubted the channel's legitimacy.\",\"Quoted 3900 MAD total for 5 nights is the revenue at stake.\",\"Low recoverability: the customer has decided to book directly with the hotel, though reviews and a human contact could help.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 343,
+  "out": 351,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009244,
+ "latency_ms": 3652
+}

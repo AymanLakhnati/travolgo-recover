@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"hmm je veux bien mais je paye pas avant d'être sûr que la chambre est ok pour l'enfant.. vous pouvez vérifier avec l'hôtel d'abord ?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "hmm je veux bien mais je paye pas avant d'être sûr que la chambre est ok pour l'enfant.. vous pouvez vérifier avec l'hôtel d'abord ?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"hmm je veux bien mais je paye pas avant d'être sûr que la chambre est ok pour l'enfant.. vous pouvez vérifier avec l'hôtel d'abord ?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1112,
+  "out": 80,
+  "cache_read": 1026,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006253,
+ "latency_ms": 2804
+}

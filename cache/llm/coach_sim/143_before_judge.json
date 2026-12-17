@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly asked to confirm the booking at Dar Zitoun Retreat for 03/12–06/12, two adults and a child, accepting the 2,130 MAD total.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly asked to confirm the booking at Dar Zitoun Retreat for 03/12–06/12, two adults and a child, accepting the 2,130 MAD total."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly asked to confirm the booking at Dar Zitoun Retreat for 03/12–06/12, two adults and a child, accepting the 2,130 MAD total.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1620,
+  "out": 76,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008,
+ "latency_ms": 1927
+}

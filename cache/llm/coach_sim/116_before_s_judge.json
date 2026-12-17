@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the price but explicitly declined to book without confirmation of the shuttle, breakfast and cancellation terms, saying they would check directly with the hotels.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer accepted the price but explicitly declined to book without confirmation of the shuttle, breakfast and cancellation terms, saying they would check directly with the hotels."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the price but explicitly declined to book without confirmation of the shuttle, breakfast and cancellation terms, saying they would check directly with the hotels.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1990,
+  "out": 72,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0094,
+ "latency_ms": 2032
+}

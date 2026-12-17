@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟\",\"lost_revenue_mad\":10695,\"recoverability\":60,\"summary\":\"The customer rejected a 3,565 MAD/night offer well above their 2,390 MAD budget, and the bot refused to suggest anything cheaper.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Marrakech for 2 adults and a child, ideally with a spa, around 2,390 MAD per night.\",\"The bot quoted Palmeraie Suites at 3,565 MAD per night, about 50% over budget, and gave an inconsistent total of 21,390 MAD.\",\"Customer said it was too expensive and asked for something cheaper; the bot agreed prices were high but offered no alternative.\",\"This is price, not availability: an option was found, and the customer rejected its price.\",\"Lost revenue is 3,565 × 3 nights = 10,695 MAD; the bot's doubled 21,390 total looks like an error.\",\"Moderately recoverable: the customer is comparing prices, so a 4★ spa hotel near 2,400 MAD could win them back.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟",
+  "lost_revenue_mad": 10695,
+  "recoverability": 60,
+  "summary": "The customer rejected a 3,565 MAD/night offer well above their 2,390 MAD budget, and the bot refused to suggest anything cheaper.",
+  "reasoning_steps": [
+   "Customer wanted 3 nights in Marrakech for 2 adults and a child, ideally with a spa, around 2,390 MAD per night.",
+   "The bot quoted Palmeraie Suites at 3,565 MAD per night, about 50% over budget, and gave an inconsistent total of 21,390 MAD.",
+   "Customer said it was too expensive and asked for something cheaper; the bot agreed prices were high but offered no alternative.",
+   "This is price, not availability: an option was found, and the customer rejected its price.",
+   "Lost revenue is 3,565 × 3 nights = 10,695 MAD; the bot's doubled 21,390 total looks like an error.",
+   "Moderately recoverable: the customer is comparing prices, so a 4★ spa hotel near 2,400 MAD could win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS0QsKEAgkGAI4AUIIdGhpbmtpbmcSDDeE0ED46AU8PGUZTRoMVMSmHRwebuZDJ82GIjCe1IamaOt7icO6fFHUgFdU3nNgePdgiHDTztWvW7lkHDmHni68t/gd96cCcaj5JAkq7gocLAcmFBT7NBUVL9hhAF9pq7mwTGE/nWrMwUKBH0lXa8vP/X412rogPxm6Mhw6PpgCJo3H+yz3A48fVjQ8llFa6NlgLKvpPwduoC9jjDlLYKiiB0UniQfGXVIEpiEZ73j3Y/4bR71mFId61o3rayoTZT/DT2qdKgiHuFjWuu8NJQgPDu17HhNbGZs6V1nyh04yPV8H7cXHOk2sRoudWu6KrEW+0sJ1S3jyJJTt2CNtaacMNBeDHUclkKzsmo6giwW/Wt7cz7kuUHUKkAiLH8g9CKvL62Ps1Pve4mT3MjhhQb41UnydrWlVoa0ASjxJpB6E6vhGLYuUFz6D4yjjOGIEfHVqDopmbU4Gv4O0qi5CdPAfYcIKuYrni3btvkoBmcS8zLMEuE5YffqeFXtxGCKRpEtO84s3CdlQKk1PElzg8Q7ck6cPP9rPMwLCHavYIhXM6cSrZ0ynOQSKWilrItLqbpiYuzuAVtQytsEx6qDmmlJmzydly9x/e6NBr8/2WE0WncQ524rGJ6MLmIDKkfiE1G2lLfLoPalVuJrNNNXaZoBxK2WdbBh/lNeKyC3kh244qtfrLBVFbd1f4U1lBwGA+4KSM4r9q6TsqKmxM9i/+zfv2qmiHEzensAWPH8ThmcUh/bw9rLHIf0DlE0x2kBHok6TeNJuf30wdGzPTLOPDnUKSKXuAtbhDh+D7weONyQxOVoAQwDb6/+QLj1Bihrn5oNscri4krKV/8mMf63/qH6rqHL+Is0U6ayTlOmxB5neVv+hz+fc5dUDJvdqjkmMZlSVXBElExt4R9VgzeotoUkNrhVH0ZRUmQUgrBTT6nGfoR3hu+GjrsfJTeJ0BbsRNkfWfumwChL6Rdj62d1uQnrk+ak8rhDdOEX+nBOk+Jr9DpO3pgeNUIgXw7p1pY2J0AvYOL1mmjGcSKjb1kH59c4RWoVWNLD0t+B7pcmNlA8iQ7KKqCg1ub1p/P9DxqoQqfk5kvhBOI8d3nbHi+fbryceucoOpxTNbYsCavr+c++ZD3TMySKmCWqC9qvxXxDa1BtfVwuniAlZdckFRbQnxYUue8Gt0wzS1jhSgBlXMcYUik+bAeFRaD8sQGet00PM6OFun0KvLp8jAqLLq8w/2SWXvfSjYOFV4NS2tZ7FHrMt4QpnllUCdheMzWXRD2hqyGWp1+BYCM3/Pnqh7afn3QgqozX23wNA6zt8Ib2H/8uLXd5ABkw6dpTwQtHoICwwvdBJTViu6dJo1v3k0PogvvISeJrqNLwuLjUNfOjO348mifqIIS3rr3d0d5cZ7EH0jvP28EmhnM1dWnJ5eePvMitLugDkL9qqivwHzwGSuYV0Xx2MqsRO0G93g7dy8F/ETLF7PAT1UTzdkaWETTeTa9VYY7wFmiETxCs8iiq2TIoqk5ehnPgEP7fRAU/DOaFovDsxA09qqzae3HWqVgYMY8qHX0yt/hzz9/txlIzTYy0/JeJ2NNp2fBecx9onrvR85qoVZx5DW7oubeZQlT+XvSI8ZNTMGDLblvF3/23bBF2YXQiLglI6Q6BC23KaZXTGQubGB/39c4oK6wHytQ/TJok+BeNDafDiXapwIukkcF4z1RxJmmW4czlGzIesZdAOfC/q5VU+K+qGOFs7QehJwUPpC+IBzy/G1Vs+gsNXsEqXpHzsn1b/2bKeas8gi3GcrKMM/bcsa+9UNkXG00vusftLaTT/a7+hWjo4rQHRfHAF1AJ8PuK+y6NZlZxmv33OPwkyB3zo+FID2LwmPshFv+TIq+r4pBjjjQk99i2/gHa1VFRgUeERbHFqKWlIhewrn0RCqd9wy5WnXEFMwIKk2sfwvMPo/wguHiLYi9jsGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟\",\"lost_revenue_mad\":10695,\"recoverability\":60,\"summary\":\"The customer rejected a 3,565 MAD/night offer well above their 2,390 MAD budget, and the bot refused to suggest anything cheaper.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Marrakech for 2 adults and a child, ideally with a spa, around 2,390 MAD per night.\",\"The bot quoted Palmeraie Suites at 3,565 MAD per night, about 50% over budget, and gave an inconsistent total of 21,390 MAD.\",\"Customer said it was too expensive and asked for something cheaper; the bot agreed prices were high but offered no alternative.\",\"This is price, not availability: an option was found, and the customer rejected its price.\",\"Lost revenue is 3,565 × 3 nights = 10,695 MAD; the bot's doubled 21,390 total looks like an error.\",\"Moderately recoverable: the customer is comparing prices, so a 4★ spa hotel near 2,400 MAD could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 372,
+  "out": 775,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01784,
+ "latency_ms": 7670
+}

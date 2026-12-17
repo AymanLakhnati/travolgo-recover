@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok merci pour la correction, c'est moins cher. Mais ça change rien pour moi, je veux pas payer en ligne. Vous avez une option paiement à l'hôtel ou pas ?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "Ok merci pour la correction, c'est moins cher. Mais ça change rien pour moi, je veux pas payer en ligne. Vous avez une option paiement à l'hôtel ou pas ?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok merci pour la correction, c'est moins cher. Mais ça change rien pour moi, je veux pas payer en ligne. Vous avez une option paiement à l'hôtel ou pas ?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 569,
+  "out": 83,
+  "cache_read": 1072,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00415,
+ "latency_ms": 1585
+}

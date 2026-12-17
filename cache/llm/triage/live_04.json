@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Casablanca hotel near airport, 2 nights 22-24 Dec, family of 4, kids pool\",\"budget_mad\":830}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "Casablanca hotel near airport, 2 nights 22-24 Dec, family of 4, kids pool",
+  "budget_mad": 830
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Casablanca hotel near airport, 2 nights 22-24 Dec, family of 4, kids pool\",\"budget_mad\":830}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 361,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 1132
+}

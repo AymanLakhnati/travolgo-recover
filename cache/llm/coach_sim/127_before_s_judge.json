@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer never agreed to book; they left to check taxes, fees and the alcohol policy themselves, since the bot could not confirm either.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer never agreed to book; they left to check taxes, fees and the alcohol policy themselves, since the bot could not confirm either."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer never agreed to book; they left to check taxes, fees and the alcohol policy themselves, since the bot could not confirm either.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 2196,
+  "out": 61,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010004,
+ "latency_ms": 1532
+}

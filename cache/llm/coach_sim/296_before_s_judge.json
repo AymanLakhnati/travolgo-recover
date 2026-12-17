@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer agreed to book at first, but payment kept failing, no alternative payment method or tax-inclusive final price was offered, and they ended by saying they'd pass and maybe book directly with the hotel.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer agreed to book at first, but payment kept failing, no alternative payment method or tax-inclusive final price was offered, and they ended by saying they'd pass and maybe book directly with the hotel."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer agreed to book at first, but payment kept failing, no alternative payment method or tax-inclusive final price was offered, and they ended by saying they'd pass and maybe book directly with the hotel.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1514,
+  "out": 83,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007716,
+ "latency_ms": 1588
+}

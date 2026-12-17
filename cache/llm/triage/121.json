@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"beach hotel in Dubai, 2 nights, couple with pool\",\"budget_mad\":2320}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "beach hotel in Dubai, 2 nights, couple with pool",
+  "budget_mad": 2320
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"beach hotel in Dubai, 2 nights, couple with pool\",\"budget_mad\":2320}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 496,
+  "out": 54,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.6e-05,
+ "latency_ms": 1449
+}

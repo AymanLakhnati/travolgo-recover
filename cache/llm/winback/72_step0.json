@@ -1,0 +1,50 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSrwgKEAgkGAI4AUIIdGhpbmtpbmcSDN5FZYulOz9zljN1JRoMF+uqz+/EZiWSBSmHIjAB7QIfQAqFtzgRRP6uWWy+Ijts2Du6T2KvO5rO4TT3tktB3XzHm08kYMwr/9VU0T0qzAcyLJ6UkJwFIeYisPXlhFzvSJUJXEGRdWMa102SVWddpTuW9dMBfD2EyzfVvk0O7q2SleGnpX3vz0sVx8oV7r0Of/P5bS0/e6CGA4d5yeyxqDyYODhokHZp45n4Eh4p/bCmjK9dn9+kiCnHR23Yot9Rfuu0jEksh7nnWtZmcy2XYWrtYCNahtc3S38Wo7FLVaustwr+hTpESujxG7YQmi4AvdD0AxrpTBm7FTQ99jl8trjPl9m0qF/cLB+UcljCs3yJTVvjLIzBcLu9NHgJbmnO+TrR+qbNXYm0tMBh30aFkdpqFezpic2Ix+GlA0DsmhS5s3r+L5FzwA/4lceg6zL0idl8Q5JTZVAVpaiQ9UCgpKAOFAC6VWaWMh6rLdp0NTJlhvqf7SBiKXnawa7/0L1W6oJK8U0dNpEpMg3ckEfdNAvvarlqFy4nxxhYhweB9kEynWwYHA0AvfnT0X0RF+PVlmvhNrh+qn4JfnMijo/d3BzGLTnhYnmjH3M+0O6aq0GdGpEpub3/g5k04SZbj4n9PJtOwK2txuXsLcBlnCbbxC8e+b3jhagt6qBF0816Lykthwqu9D8i0CJ9cD8Va1vBzRufyUiGUQRZeyVQ7ojiA9PRlNaTzPTdpHdUjh375rtUUqsoGXs9Jt04UxqVYex536JxWiUfJD70wwvbxSiGlYdmsUmQK9OoQoEu910p1+P4c5xpqQBwL7bWslQA4b869fsubQx6pKn1QBuBpJcbumsLnawOyNRbHcuMj8OggwixMtxhVFZYU15FHT0cp7FrG7Acpycj1VlDMJ0ynA0dfIKbM9bt/YjEAlCty3lfOoyXI1CaGEC9GAXSSK51TuZlxwoIDDF/9fCa+yOQOYmIX+rUCCzMxRTT0VRBPE0vnxW+YQiFO3ur1lfc/e2DX/mpSADaJx2//KtJ0Q5vWO++SIv3ICIl0WCGDp3zYMS6MFH5ZOe8JDg3q4+/vH6WQGdea7OgzpZZwceadvs7Rk4mTktf2jIZg7707SUmluCkgrgVHVBo5SspgPXls1kXWqUFHtebHKMXz6EfKJTwS0gnR0xNwSpDzUrk8g076asgBmhWZz8xEthF6e31W+ACWddpI8LsmgxIB3nZni86NMVC3EBLkWyZ1LtZ8cuDJ0doveHUTNvkRQ4h4/9hUikMJKcilcSDuvZtsS/KDMYo1tCZSu4PnOelJyZNhwcYq8fn0NItMuElFkuy4OTZy6F9LLLQ9IW8wd9+LCXCTCkfl/Z5fnyHci3AJHHyh2KsE2oW+4K5i7zpx9PQerUSL2oYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_016bgZhtMNDgCchRvDnhzPqC",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "max_price": 5170,
+    "tags": [
+     "pool",
+     "spa"
+    ],
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_018wJFjKWU6qjUCUfeJrtpH2",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 22,
+    "check_in": "2026-11-13",
+    "check_out": "2026-11-17"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 649,
+  "out": 441,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011768,
+ "latency_ms": 4690
+}

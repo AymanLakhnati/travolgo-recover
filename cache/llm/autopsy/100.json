@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"wach l'otel halal (bla alcool)?\",\"lost_revenue_mad\":3630,\"recoverability\":72,\"summary\":\"The customer was within budget and nearly ready to book, but left because the bot twice failed to say whether the hotel is alcohol-free.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Casablanca for a couple, sea view, around 1300 MAD per night.\",\"Bot offered Hassan II Suites at 1210 MAD per night, within budget; the customer then asked if it is halal (no alcohol).\",\"Bot admitted it had no details, then told the customer to contact the hotel directly.\",\"The price fit and there was no payment issue; the unanswered factual question caused the exit.\",\"Quoted total was 3630 MAD for 3 nights.\",\"Fairly recoverable: an answer on the alcohol policy, plus a sea-view option, could close it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "missing_info",
+  "evidence_quote": "wach l'otel halal (bla alcool)?",
+  "lost_revenue_mad": 3630,
+  "recoverability": 72,
+  "summary": "The customer was within budget and nearly ready to book, but left because the bot twice failed to say whether the hotel is alcohol-free.",
+  "reasoning_steps": [
+   "Customer wanted 3 nights in Casablanca for a couple, sea view, around 1300 MAD per night.",
+   "Bot offered Hassan II Suites at 1210 MAD per night, within budget; the customer then asked if it is halal (no alcohol).",
+   "Bot admitted it had no details, then told the customer to contact the hotel directly.",
+   "The price fit and there was no payment issue; the unanswered factual question caused the exit.",
+   "Quoted total was 3630 MAD for 3 nights.",
+   "Fairly recoverable: an answer on the alcohol policy, plus a sea-view option, could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSqAgKEAgkGAI4AUIIdGhpbmtpbmcSDMGv5xEWRiwLSyDwbhoMZzDDIabtjzMYBQsOIjAuFxhp8zuT+mphDMFEdnCVN6WopX0P5/GL0us0cmNQpuBA3OfVLPAd/KGQgCH3GwYqxQclJbx/G8DlN6g2Aby0DSC9VB7AjsjlNP60NMkv3zEBasiUqBgwLlgerxSF8vsKrGjManauPELXKd0xsb0/xVLkHXhm+/s6nvWuhHP/BaVsf1czJkTGPd8sIDkhWk4xjhXeIAwiesX87ExS9e4cpulbU3kkG3p0Tw/K1jkTcjVT+sHURkNjwZ50WJr9q/bMUMPRqtLCDDi/FHBL4n1WIUHAf4/n3/iCIR7iYns1pt6pn1yi4O4uA8NnZejuiGE+78uPrrs88rSJbAAHddZyqjhDi3fMz4AG6REiRANC/SnXJskB6L4zMK9aTvlWUNEMCY35D8tjo2ybTpR7XBHV9Z5K78qzQwBG8v8077bt7X7Q7QiecLHfBeY++YB9agrGGh4pllpvNoqnydLQ4OLq3bzxbv5JnXXDgKg9isfvjhCn2mnbpqebIH5olze1yi2/m4a0XUAoZ8pCXRAqoqaePVgt2fluiH6Dieq+pa1GWqvvv/8Lsa6hdNoLvKZpNX7q0Nr9ebm8wem5KTn/F8ehuNND23cPMSK06LyAZNiqloscfOSFBJ5yZmFIGHFKkMc31doDY7cnYsodXqP2clt6AYjpflW7Iif/oZZCla10QhGmqBNkyGamBFPW0x4X2o7XYWz4Nmu9cLInKTM8Lyu6m5vPwadTP7GatGdRbT5VQsOO2j55b3+N1QlEfYO8Pj3xUr30OoUM/jnrOilLktoTeioDu59k0BXe41U6OrrXqF8TeNidapn4EZv2k4Zsoxf5ytz0qf9Mhxbocw5lnMmv3Mq9UA7MaelSq71yEg9ExNz8uzjlIovCEags+aR2g6AGiEAGsA8VVrWONbHgQ9/1f8s/08X/ufuxUJM9nEGLplqm4joGS85B1jzmCqwKebsOwad+0vhDIrgxwczOhHGVXgErHIB3hRdcI45FlSgEl7cQI2R8ew8ASVCHlDNSr+F14T+zb7oFRQB8NCmin8bkdlanuMsr8MX2r/fFPf1oIwxprO9o1zEIOMCH4X8ZzaFDtwObHXIU9TL4iGft2IdeJLDRl04bKfNUratnXEkyaELjwB4EWTKC59+RkeLN/ZRvGOWjfUr3P5QgkPimB2B+bY4yzoMcBtJY2gJf8Yozs0th2mq9HwJG5zduemiAwECyXryt/Mof9QkHJxzKl0jKLN2JITbfRaLkcFmo2Qwu3Oh/NQqG1nYDkCdYPLzBLOdH2y+EEkOtdeg+qvP9O/zxfs0DaYaKlqPcTNJQmoxsZDdNUElH0ez9Czy947o/jEW4xWV+O34rfBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"wach l'otel halal (bla alcool)?\",\"lost_revenue_mad\":3630,\"recoverability\":72,\"summary\":\"The customer was within budget and nearly ready to book, but left because the bot twice failed to say whether the hotel is alcohol-free.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Casablanca for a couple, sea view, around 1300 MAD per night.\",\"Bot offered Hassan II Suites at 1210 MAD per night, within budget; the customer then asked if it is halal (no alcohol).\",\"Bot admitted it had no details, then told the customer to contact the hotel directly.\",\"The price fit and there was no payment issue; the unanswered factual question caused the exit.\",\"Quoted total was 3630 MAD for 3 nights.\",\"Fairly recoverable: an answer on the alcohol policy, plus a sea-view option, could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 379,
+  "out": 519,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012748,
+ "latency_ms": 5649
+}

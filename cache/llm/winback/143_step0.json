@@ -1,0 +1,49 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSpwYKEAgkGAI4AUIIdGhpbmtpbmcSDN7RVvwJEudFyRWf3BoM8yV1DPoSIW2R7xN3IjCCPnvIxnlQ8LRf55i/JPZFQht26Q/Hlev7+6w6V6rzNY2l/y2r9Hb8z7Ftyh8C+NQqxAXTEpX4SqOiYwvCcDuZgXut61ZlCEBtBB2WSPPptBBYNXAhvSvkTkeejNj8AGeiMvGk/ryUHmjX1Qv0V7No9YVuPJbMf7tREw+GQMSNj9avJXyf1QsZ/23KOsTX/PE60/h1XdD4bAfYWBHC40xrNrVXQawR2+2UWFJOSTVTIrhRqedlwpgluSEa2PppS7MmANojqIB2t6YeCDzYU/qfVQ8+NUaJFA3368S89Mxz3XFQvSOdC0op0K0Q1usTmI/IZZ0hCcn3GYixp/8l2nkRom8IYw9oVnp3Y4QsEQA5GGqsyUnXCI5SVQ0JrSvfR6qtRZUJbVkHOt/L7NMfhnMyKRdgQzB5HCTBWS7+BNF7rJXOondO65AtuHRohxK8pspQmw5Eb17aJa4pquaINWY8lFkoDJvUUpom0KFJ/AxuRtVU+GVistihIP6pLr0eDUOiNIdiXAiss+A8P3qMzvz7uii8rF1aHyFncxNqW9zRNQ1C2Dsh3Z+8yf/6vyrcEFsudeST1RZRYdSkszjAgZm5j4XSChGR1ye78veDt2wc1nLUodyku47ys7/9ViiHtrwviwZFcrFJ+r26Bwd6S/1vR4EBdU3CFhFvRPc2PQ/05YhPqKU8Vi0ZZfz2x5kYvEiLcS5tnfXKUOZewmQcsDGHO8Sb2RlZNQBB1OR6iEY/kgjpasErMJvHvaEPt8uF+nRXig4uRCaT+bsfkLr/AcAQ+MEsr1x2gqmdV6nKZP4FRRV2zKQiUOIVRnndskIGpBk/ezWrVlDQNPQIDo9bN51FruLxFOdJnShJPt8+91KhwRmLrIfg2EB0EDgNLfnccYpE/9061tir7zspfjrDLaj4f7AntQEOPgBYwadpoXoPBF3I2fKe3oMjE5rW6p9Yf2qsAKGqQ2v+YDr7E3s4OlylvSThY6cZ15BCfYlI301pvmaAx6sw4aEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01J9kkdeDiiakbnUaS8q1qo8",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Marrakech",
+    "max_price": 2390,
+    "tags": [
+     "spa"
+    ],
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_017QBP3g8uZTuEdibwVn1yhS",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 48,
+    "check_in": "2026-12-03",
+    "check_out": "2026-12-06"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 719,
+  "out": 327,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009768,
+ "latency_ms": 3538
+}

@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"السعر 1015 لليلة غالي شوي. شفت مثله بـ810 على Booking\",\"lost_revenue_mad\":1015,\"recoverability\":62,\"summary\":\"The customer found the 1015 MAD quote above their 770 MAD budget and cited 810 MAD on Booking, and the bot refused any discount without offering a concrete cheaper option.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Dubai room for 3 people, one night, budget about 770 MAD.\",\"Bot quoted Golden Dune Residence at 1015 MAD, well above the stated budget.\",\"Customer called it expensive, cited 810 on Booking, then asked for a discount.\",\"Bot refused to lower the price and never presented a cheaper hotel; price, not availability, drove the exit.\",\"Quoted 1015 MAD for 1 night and 1 room puts 1015 MAD at stake.\",\"The customer said they would think about it, a polite exit; a cheaper option or price match could recover it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "السعر 1015 لليلة غالي شوي. شفت مثله بـ810 على Booking",
+  "lost_revenue_mad": 1015,
+  "recoverability": 62,
+  "summary": "The customer found the 1015 MAD quote above their 770 MAD budget and cited 810 MAD on Booking, and the bot refused any discount without offering a concrete cheaper option.",
+  "reasoning_steps": [
+   "Customer wanted a halal-friendly Dubai room for 3 people, one night, budget about 770 MAD.",
+   "Bot quoted Golden Dune Residence at 1015 MAD, well above the stated budget.",
+   "Customer called it expensive, cited 810 on Booking, then asked for a discount.",
+   "Bot refused to lower the price and never presented a cheaper hotel; price, not availability, drove the exit.",
+   "Quoted 1015 MAD for 1 night and 1 room puts 1015 MAD at stake.",
+   "The customer said they would think about it, a polite exit; a cheaper option or price match could recover it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"السعر 1015 لليلة غالي شوي. شفت مثله بـ810 على Booking\",\"lost_revenue_mad\":1015,\"recoverability\":62,\"summary\":\"The customer found the 1015 MAD quote above their 770 MAD budget and cited 810 MAD on Booking, and the bot refused any discount without offering a concrete cheaper option.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Dubai room for 3 people, one night, budget about 770 MAD.\",\"Bot quoted Golden Dune Residence at 1015 MAD, well above the stated budget.\",\"Customer called it expensive, cited 810 on Booking, then asked for a discount.\",\"Bot refused to lower the price and never presented a cheaper hotel; price, not availability, drove the exit.\",\"Quoted 1015 MAD for 1 night and 1 room puts 1015 MAD at stake.\",\"The customer said they would think about it, a polite exit; a cheaper option or price match could recover it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 473,
+  "out": 365,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010044,
+ "latency_ms": 4116
+}

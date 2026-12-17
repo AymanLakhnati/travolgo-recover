@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"ألو؟؟ في أحد؟\",\"lost_revenue_mad\":3875,\"recoverability\":10,\"summary\":\"The customer liked the offer and asked to hold it until tonight, but the bot never replied to repeated chasers over 11 hours, so they booked elsewhere.\",\"reasoning_steps\":[\"Couple wanted 5 nights in Dubai near the beach, budget about 830 per night.\",\"Bot quoted Skyline Towers at 775 MAD per night; the customer said it was good and asked for a hold.\",\"The bot never answered the hold request or the two chasers over roughly 11 hours.\",\"Silence, not price or availability, is the cause: the customer had accepted the offer.\",\"Evidence is the chaser 'ألو؟؟ في أحد؟'; at stake is the 3,875 MAD quoted total for 5 nights.\",\"Recoverability is low because the customer explicitly booked elsewhere.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "ألو؟؟ في أحد؟",
+  "lost_revenue_mad": 3875,
+  "recoverability": 10,
+  "summary": "The customer liked the offer and asked to hold it until tonight, but the bot never replied to repeated chasers over 11 hours, so they booked elsewhere.",
+  "reasoning_steps": [
+   "Couple wanted 5 nights in Dubai near the beach, budget about 830 per night.",
+   "Bot quoted Skyline Towers at 775 MAD per night; the customer said it was good and asked for a hold.",
+   "The bot never answered the hold request or the two chasers over roughly 11 hours.",
+   "Silence, not price or availability, is the cause: the customer had accepted the offer.",
+   "Evidence is the chaser 'ألو؟؟ في أحد؟'; at stake is the 3,875 MAD quoted total for 5 nights.",
+   "Recoverability is low because the customer explicitly booked elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"ألو؟؟ في أحد؟\",\"lost_revenue_mad\":3875,\"recoverability\":10,\"summary\":\"The customer liked the offer and asked to hold it until tonight, but the bot never replied to repeated chasers over 11 hours, so they booked elsewhere.\",\"reasoning_steps\":[\"Couple wanted 5 nights in Dubai near the beach, budget about 830 per night.\",\"Bot quoted Skyline Towers at 775 MAD per night; the customer said it was good and asked for a hold.\",\"The bot never answered the hold request or the two chasers over roughly 11 hours.\",\"Silence, not price or availability, is the cause: the customer had accepted the offer.\",\"Evidence is the chaser 'ألو؟؟ في أحد؟'; at stake is the 3,875 MAD quoted total for 5 nights.\",\"Recoverability is low because the customer explicitly booked elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 446,
+  "out": 340,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009436,
+ "latency_ms": 3879
+}

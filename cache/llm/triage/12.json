@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca hotel, 7 nights Nov 23-30, family of 4, airport shuttle, halal\",\"budget_mad\":960}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Casablanca hotel, 7 nights Nov 23-30, family of 4, airport shuttle, halal",
+  "budget_mad": 960
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca hotel, 7 nights Nov 23-30, family of 4, airport shuttle, halal\",\"budget_mad\":960}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 394,
+  "out": 67,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 1714
+}

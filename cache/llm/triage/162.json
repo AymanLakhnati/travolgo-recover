@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"pool hotel in Marrakech, 5 nights, couple, 23-28 Dec\", \"budget_mad\": 960}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "pool hotel in Marrakech, 5 nights, couple, 23-28 Dec",
+  "budget_mad": 960
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"pool hotel in Marrakech, 5 nights, couple, 23-28 Dec\", \"budget_mad\": 960}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 433,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 849
+}

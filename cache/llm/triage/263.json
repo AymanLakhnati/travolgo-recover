@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca city-center hotel, 3 adults, 25-29 December\",\"budget_mad\":650}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Casablanca city-center hotel, 3 adults, 25-29 December",
+  "budget_mad": 650
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca city-center hotel, 3 adults, 25-29 December\",\"budget_mad\":650}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 385,
+  "out": 55,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.6e-05,
+ "latency_ms": 1443
+}

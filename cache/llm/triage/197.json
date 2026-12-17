@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"arabizi\", \"intent\": \"Marrakech hotel for 2 adults and a child, 5 nights 7-12 Jan, airport shuttle\", \"budget_mad\": 510}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "Marrakech hotel for 2 adults and a child, 5 nights 7-12 Jan, airport shuttle",
+  "budget_mad": 510
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"arabizi\", \"intent\": \"Marrakech hotel for 2 adults and a child, 5 nights 7-12 Jan, airport shuttle\", \"budget_mad\": 510}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 310,
+  "out": 74,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 1481
+}

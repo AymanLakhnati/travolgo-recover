@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel with pool, 5 nights from 4-9 Dec, solo traveler\",\"budget_mad\":1320}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Istanbul hotel with pool, 5 nights from 4-9 Dec, solo traveler",
+  "budget_mad": 1320
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel with pool, 5 nights from 4-9 Dec, solo traveler\",\"budget_mad\":1320}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 324,
+  "out": 63,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000185,
+ "latency_ms": 1789
+}

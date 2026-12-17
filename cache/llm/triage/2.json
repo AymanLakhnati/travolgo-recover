@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"family-friendly hotel in Casablanca, 6 nights, couple, Dec 5-11\",\"budget_mad\":590}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "family-friendly hotel in Casablanca, 6 nights, couple, Dec 5-11",
+  "budget_mad": 590
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"family-friendly hotel in Casablanca, 6 nights, couple, Dec 5-11\",\"budget_mad\":590}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 376,
+  "out": 62,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000189,
+ "latency_ms": 1437
+}

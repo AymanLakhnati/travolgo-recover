@@ -1,0 +1,28 @@
+{
+ "text": "{\"hotel\":\"Besiktas Terrace Hotel\",\"city\":\"Istanbul\",\"check_in\":\"2027-04-02\",\"check_out\":\"2027-04-04\",\"nights\":2,\"price_total\":228,\"price_per_night\":114,\"currency\":\"USD\"}",
+ "data": {
+  "hotel": "Besiktas Terrace Hotel",
+  "city": "Istanbul",
+  "check_in": "2027-04-02",
+  "check_out": "2027-04-04",
+  "nights": 2,
+  "price_total": 228.0,
+  "price_per_night": 114.0,
+  "currency": "USD"
+ },
+ "content": [
+  {
+   "text": "{\"hotel\":\"Besiktas Terrace Hotel\",\"city\":\"Istanbul\",\"check_in\":\"2027-04-02\",\"check_out\":\"2027-04-04\",\"nights\":2,\"price_total\":228,\"price_per_night\":114,\"currency\":\"USD\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 724,
+  "out": 86,
+  "cache_read": 614,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004739,
+ "latency_ms": 2101
+}

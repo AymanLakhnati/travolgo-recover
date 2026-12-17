@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"that's much wosre than Pera Grand Hotel...\",\"lost_revenue_mad\":7550,\"recoverability\":45,\"summary\":\"The chosen Pera Grand Hotel sold out after the customer agreed to book, and the bot offered only a far inferior Sisli hotel, so the customer gave up.\",\"reasoning_steps\":[\"Customer wanted a sea-view Istanbul room, 5 nights for 2 adults, budget about 1560 MAD per night.\",\"Bot offered Pera Grand at 1510 MAD per night; the customer accepted immediately.\",\"Bot then said the last room was gone and offered only a 380 MAD Sisli boutique hotel.\",\"Customer called it much worse; the bot offered nothing else. This is an availability failure, not a price issue.\",\"Pera Grand quote: 1510 MAD x 5 nights x 1 room = 7550 MAD lost.\",\"Moderately recoverable: intent and budget were clear, so a comparable 4-star sea-view option might win them back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "that's much wosre than Pera Grand Hotel...",
+  "lost_revenue_mad": 7550,
+  "recoverability": 45,
+  "summary": "The chosen Pera Grand Hotel sold out after the customer agreed to book, and the bot offered only a far inferior Sisli hotel, so the customer gave up.",
+  "reasoning_steps": [
+   "Customer wanted a sea-view Istanbul room, 5 nights for 2 adults, budget about 1560 MAD per night.",
+   "Bot offered Pera Grand at 1510 MAD per night; the customer accepted immediately.",
+   "Bot then said the last room was gone and offered only a 380 MAD Sisli boutique hotel.",
+   "Customer called it much worse; the bot offered nothing else. This is an availability failure, not a price issue.",
+   "Pera Grand quote: 1510 MAD x 5 nights x 1 room = 7550 MAD lost.",
+   "Moderately recoverable: intent and budget were clear, so a comparable 4-star sea-view option might win them back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"that's much wosre than Pera Grand Hotel...\",\"lost_revenue_mad\":7550,\"recoverability\":45,\"summary\":\"The chosen Pera Grand Hotel sold out after the customer agreed to book, and the bot offered only a far inferior Sisli hotel, so the customer gave up.\",\"reasoning_steps\":[\"Customer wanted a sea-view Istanbul room, 5 nights for 2 adults, budget about 1560 MAD per night.\",\"Bot offered Pera Grand at 1510 MAD per night; the customer accepted immediately.\",\"Bot then said the last room was gone and offered only a 380 MAD Sisli boutique hotel.\",\"Customer called it much worse; the bot offered nothing else. This is an availability failure, not a price issue.\",\"Pera Grand quote: 1510 MAD x 5 nights x 1 room = 7550 MAD lost.\",\"Moderately recoverable: intent and budget were clear, so a comparable 4-star sea-view option might win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 343,
+  "out": 375,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009724,
+ "latency_ms": 4650
+}

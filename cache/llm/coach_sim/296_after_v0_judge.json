@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked the corrected price but never completed payment, and after being told only to retry links or use another card, with no pay-at-hotel or bank-transfer option, they explicitly said they would book somewhere else.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer liked the corrected price but never completed payment, and after being told only to retry links or use another card, with no pay-at-hotel or bank-transfer option, they explicitly said they would book somewhere else."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked the corrected price but never completed payment, and after being told only to retry links or use another card, with no pay-at-hotel or bank-transfer option, they explicitly said they would book somewhere else.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1893,
+  "out": 83,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009232,
+ "latency_ms": 1705
+}

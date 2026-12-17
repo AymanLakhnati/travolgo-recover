@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 540 per night is a lot. I saw something similar for 430 on Booking\",\"lost_revenue_mad\":1620,\"recoverability\":55,\"summary\":\"The customer left over price: the bot quoted 540 MAD/night against a 340 MAD budget, refused a discount and never offered a cheaper alternative.\",\"reasoning_steps\":[\"Customer wanted a solo 3-night stay in central Marrakech, budget about 340 MAD/night.\",\"Bot quoted Majorelle Resort at 540 MAD/night, well above the stated budget.\",\"Customer objected and cited 430 MAD on Booking; bot offered no cheaper option and no discount.\",\"Price is what the customer rejected, so price_too_high beats poor alternatives.\",\"Quoted 1620 MAD total for 3 nights, 1 room.\",\"Moderately recoverable: price-shopping, but a cheaper hotel under 430 could win her back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "price_too_high",
+  "evidence_quote": "hmm 540 per night is a lot. I saw something similar for 430 on Booking",
+  "lost_revenue_mad": 1620,
+  "recoverability": 55,
+  "summary": "The customer left over price: the bot quoted 540 MAD/night against a 340 MAD budget, refused a discount and never offered a cheaper alternative.",
+  "reasoning_steps": [
+   "Customer wanted a solo 3-night stay in central Marrakech, budget about 340 MAD/night.",
+   "Bot quoted Majorelle Resort at 540 MAD/night, well above the stated budget.",
+   "Customer objected and cited 430 MAD on Booking; bot offered no cheaper option and no discount.",
+   "Price is what the customer rejected, so price_too_high beats poor alternatives.",
+   "Quoted 1620 MAD total for 3 nights, 1 room.",
+   "Moderately recoverable: price-shopping, but a cheaper hotel under 430 could win her back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"hmm 540 per night is a lot. I saw something similar for 430 on Booking\",\"lost_revenue_mad\":1620,\"recoverability\":55,\"summary\":\"The customer left over price: the bot quoted 540 MAD/night against a 340 MAD budget, refused a discount and never offered a cheaper alternative.\",\"reasoning_steps\":[\"Customer wanted a solo 3-night stay in central Marrakech, budget about 340 MAD/night.\",\"Bot quoted Majorelle Resort at 540 MAD/night, well above the stated budget.\",\"Customer objected and cited 430 MAD on Booking; bot offered no cheaper option and no discount.\",\"Price is what the customer rejected, so price_too_high beats poor alternatives.\",\"Quoted 1620 MAD total for 3 nights, 1 room.\",\"Moderately recoverable: price-shopping, but a cheaper hotel under 430 could win her back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 409,
+  "out": 338,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009248,
+ "latency_ms": 3952
+}

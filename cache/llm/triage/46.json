@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 3 nights 22-25 Nov, family of 3 with breakfast\",\"budget_mad\":3530}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "Marrakech hotel, 3 nights 22-25 Nov, family of 3 with breakfast",
+  "budget_mad": 3530
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 3 nights 22-25 Nov, family of 3 with breakfast\",\"budget_mad\":3530}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 512,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.3e-05,
+ "latency_ms": 921
+}

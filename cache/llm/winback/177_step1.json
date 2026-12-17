@@ -1,0 +1,33 @@
+{
+ "text": "Skyline Palm Resort, Downtown (city center), family, 990.",
+ "data": null,
+ "content": [
+  {
+   "text": "Skyline Palm Resort, Downtown (city center), family, 990.",
+   "type": "text"
+  },
+  {
+   "id": "toolu_013Y94urBQmmGvaDan2MNYuy",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 7,
+    "nights": 7,
+    "discount_pct": 0,
+    "rooms": 1
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1634,
+  "out": 147,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009828,
+ "latency_ms": 1677
+}

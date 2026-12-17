@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok thanks for being honest but i'm not paying anything without knowing the room is free and the final price. i'll check myself, maybe come back later\",\"status\":\"left\"}",
+ "data": {
+  "message": "ok thanks for being honest but i'm not paying anything without knowing the room is free and the final price. i'll check myself, maybe come back later",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok thanks for being honest but i'm not paying anything without knowing the room is free and the final price. i'll check myself, maybe come back later\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1355,
+  "out": 58,
+  "cache_read": 1066,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006793,
+ "latency_ms": 1915
+}

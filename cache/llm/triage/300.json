@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"family-friendly halal hotel in Istanbul, 3 nights, 3 adults\",\"budget_mad\":840}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "family-friendly halal hotel in Istanbul, 3 nights, 3 adults",
+  "budget_mad": 840
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"family-friendly halal hotel in Istanbul, 3 nights, 3 adults\",\"budget_mad\":840}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 446,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 875
+}

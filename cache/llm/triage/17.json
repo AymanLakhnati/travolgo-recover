@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Marrakech hotel with pool, 27/10-29/10, 2 adults, ~480 MAD/night\",\"budget_mad\":480}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "Marrakech hotel with pool, 27/10-29/10, 2 adults, ~480 MAD/night",
+  "budget_mad": 480
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Marrakech hotel with pool, 27/10-29/10, 2 adults, ~480 MAD/night\",\"budget_mad\":480}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 67,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 1550
+}

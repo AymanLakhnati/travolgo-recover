@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"sea-view hotel in Istanbul, 2 nights 13-15 Dec, family of 4\",\"budget_mad\":1090}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "sea-view hotel in Istanbul, 2 nights 13-15 Dec, family of 4",
+  "budget_mad": 1090
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"sea-view hotel in Istanbul, 2 nights 13-15 Dec, family of 4\",\"budget_mad\":1090}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 314,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.3e-05,
+ "latency_ms": 1165
+}

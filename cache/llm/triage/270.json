@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"family hotel in Casablanca, 2 nights 07/01-09/01, couple and child, pool\",\"budget_mad\":1250}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "family hotel in Casablanca, 2 nights 07/01-09/01, couple and child, pool",
+  "budget_mad": 1250
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"family hotel in Casablanca, 2 nights 07/01-09/01, couple and child, pool\",\"budget_mad\":1250}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 323,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.4e-05,
+ "latency_ms": 1253
+}

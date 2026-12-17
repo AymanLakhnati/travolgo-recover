@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هذا فوق ميزانيتي، أقصى شيء 2640\",\"lost_revenue_mad\":10140,\"recoverability\":58,\"summary\":\"The customer rejected the 3,380 MAD/night quote as over their 2,640 budget, and the bot offered no cheaper option, so they left to compare competitors.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Dubai hotel for 3 nights, 2 guests, at about 2,640 per night.\",\"The bot quoted Crescent Suites at 3,380 MAD per night, roughly 28% over the stated budget.\",\"The customer objected twice; the bot repeated the same hotel and refused any price flexibility.\",\"Hotels were available, so the cause is price_too_high rather than no availability; the price itself was rejected.\",\"The quote was 3,380 x 3 nights, giving 10,140 MAD at stake.\",\"Moderate recoverability: intent is real and they may return, but they are comparing cheaper competitors.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "هذا فوق ميزانيتي، أقصى شيء 2640",
+  "lost_revenue_mad": 10140,
+  "recoverability": 58,
+  "summary": "The customer rejected the 3,380 MAD/night quote as over their 2,640 budget, and the bot offered no cheaper option, so they left to compare competitors.",
+  "reasoning_steps": [
+   "Customer wanted a halal-friendly Dubai hotel for 3 nights, 2 guests, at about 2,640 per night.",
+   "The bot quoted Crescent Suites at 3,380 MAD per night, roughly 28% over the stated budget.",
+   "The customer objected twice; the bot repeated the same hotel and refused any price flexibility.",
+   "Hotels were available, so the cause is price_too_high rather than no availability; the price itself was rejected.",
+   "The quote was 3,380 x 3 nights, giving 10,140 MAD at stake.",
+   "Moderate recoverability: intent is real and they may return, but they are comparing cheaper competitors."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSyggKEAgkGAI4AUIIdGhpbmtpbmcSDLcVEUASPRM0nk8uuhoMy599WAZNvqhb7lhvIjAl+ltU2wVuhSoBZA8eUCO7DSzS3GzGrZDxYDNGwtPJGrTyWihOTdpb8QBP26ro2eYq5wcYmgIP9OO6QVtoBqexZdKmr+ruS6COxd9b/iXUskgjrMaLYNlAAppsEw/JCOjY8SU8PIt2+4pRWOVomTkWK/kDaK80xjQVbEH8NdU8iyiphBXEZ5fni5FECiGGN5MD2vx2FdfV+Mgh7gY9cXSvuNCTfSfB6oQEZ+35xEAbCn9D64BW1XuR3vhZy3glWy+7CZHvjYijJgKR3PQQbAg02oW+ufesP6Yw3xmEEFs2ZQJmPQ3FxWkdCQAbq8vDrKqGbOfC6CohK1Npn01t+U31rYkaY5qotBYc5peHi0/XoAO4vjR2jjYimGZAI00GqZQuan19jBJ8DPkALqna71MkKJ8gKIR0figs5vaRNylIXtIrtai5ZwJdT+0DHjPnSR20tulCJJD/qrKUNTBJ5DWgueZfhUI1plY82JP7phZqpPLix1L4uNz8r9qcoyTBVKfqGRfd747EfXy0W4t7ZNiNelqpLfdbU45K7lkFWrDSguEPxvtDlB056K+dAlpoj+cx0SRQSRf/m4vPmQgu/RlUc1n4G3TXEtDrGoZe65aPE+pb9l3Q3xqp9KHLIoaSHlEgd+OgA9BH/lInZxY21tdYQGG1dLvFxf8+6QGp/d6ozQFvG9cFbJhZld0iTOLpUDEHIQwnWBmEWWoW/5fsM/Z1KtJji49+uNhgI7tJgchfcfPjDoVffx0iVKqKDtkQuynhPOxggzEJfgoDVeD/clVGNPPI1eLBF7OxQY+T7BGdYNqItdEjFTsGAZVoWHj5rQ8gVvh8xrPj10MlF4XMZVPlv3dmEm3RXTVCAmq9lYego7KtWCqCV4VcMopFx7UYFu3w3t1JBF6CMUhgfqr1jwVwoOUaZcYb+hjM+Bg+hA0H4VADM43/IySRzxseq22fBjk5ij13eFO35291q159X0ZytVU1+MWXumSEN2fS+VksjtlRyWNkaporE0AWDJxcuO5AXTlHcDyb9hoTG354+xzKvrFF6uuWWDTaENMbsUReLvD1w7ZrO28hMC2dOzJ6hIwoTCsVENzTBr0cEgaWARAfj2V0+ZwJxyiByZhGCBmffjxINv1/8oePuoY8FVjbpa/WGdqP6+kINwLjqBMi1KQY4vuDrOVsTmn2q5CnvBdcxbIKGPX2BJ5a/UfM/ZhwJjlE4H6B8TyNxc6NkwhR21Ck2cRTbKtIjnjC+TSgSYBK4CPBTDWb6xvydFJFlZpLyWe/1zRK2u8gllAsMcJUseHaQfrHYcCsbjvSIb/m0xjyKXNfH7BQ/yerjEWh0SaW/SAyT124o9YSPRx0oVVunJi8H+krG2VakhmINFJT27A+BvHi+cuKEOepRpMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هذا فوق ميزانيتي، أقصى شيء 2640\",\"lost_revenue_mad\":10140,\"recoverability\":58,\"summary\":\"The customer rejected the 3,380 MAD/night quote as over their 2,640 budget, and the bot offered no cheaper option, so they left to compare competitors.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Dubai hotel for 3 nights, 2 guests, at about 2,640 per night.\",\"The bot quoted Crescent Suites at 3,380 MAD per night, roughly 28% over the stated budget.\",\"The customer objected twice; the bot repeated the same hotel and refused any price flexibility.\",\"Hotels were available, so the cause is price_too_high rather than no availability; the price itself was rejected.\",\"The quote was 3,380 x 3 nights, giving 10,140 MAD at stake.\",\"Moderate recoverability: intent is real and they may return, but they are comparing cheaper competitors.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 449,
+  "out": 572,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014088,
+ "latency_ms": 6176
+}

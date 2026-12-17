@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Business Bay hotel in Dubai, 31 Dec-5 Jan, 5 nights, couple with breakfast\",\"budget_mad\":990}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Business Bay hotel in Dubai, 31 Dec-5 Jan, 5 nights, couple with breakfast",
+  "budget_mad": 990
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Business Bay hotel in Dubai, 31 Dec-5 Jan, 5 nights, couple with breakfast\",\"budget_mad\":990}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 458,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 1480
+}

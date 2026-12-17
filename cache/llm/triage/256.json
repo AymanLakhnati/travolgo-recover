@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"family hotel in Marrakech with spa, 2 rooms, 12-13 Jan, family of 4\",\"budget_mad\":1260}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "family hotel in Marrakech with spa, 2 rooms, 12-13 Jan, family of 4",
+  "budget_mad": 1260
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"family hotel in Marrakech with spa, 2 rooms, 12-13 Jan, family of 4\",\"budget_mad\":1260}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 381,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 1820
+}

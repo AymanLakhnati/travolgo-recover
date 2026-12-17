@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok thanks for being honest but that's basically the same link again and you can't even tell me the final price. i'll pass for now, maybe i'll book directly with the hotel\",\"status\":\"left\"}",
+ "data": {
+  "message": "ok thanks for being honest but that's basically the same link again and you can't even tell me the final price. i'll pass for now, maybe i'll book directly with the hotel",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok thanks for being honest but that's basically the same link again and you can't even tell me the final price. i'll pass for now, maybe i'll book directly with the hotel\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1059,
+  "out": 66,
+  "cache_read": 1057,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005767,
+ "latency_ms": 1452
+}

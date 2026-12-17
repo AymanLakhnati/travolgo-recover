@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"wach kayn chi wahed?\",\"lost_revenue_mad\":4020,\"recoverability\":12,\"summary\":\"The customer accepted a 670 MAD/night offer and asked for a hold, but the bot never replied despite repeated chasers, so she booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca for 6 nights (21-27 Dec), max 790 MAD per night.\",\"Bot offered Ain Diab Grand Hotel at 670 MAD per night; customer said 'mzyan' and asked to hold it.\",\"Bot went silent for over 11 hours while the customer chased twice ('wach kayn chi wahed?', 'allo??').\",\"Price fit her budget and no info was missing, so the bot's silence, not content, caused the loss.\",\"Quoted total was 4020 MAD (670 x 6 nights, 1 room), all lost.\",\"Customer explicitly booked elsewhere, so a win-back is very unlikely.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "wach kayn chi wahed?",
+  "lost_revenue_mad": 4020,
+  "recoverability": 12,
+  "summary": "The customer accepted a 670 MAD/night offer and asked for a hold, but the bot never replied despite repeated chasers, so she booked elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted a single room in Casablanca for 6 nights (21-27 Dec), max 790 MAD per night.",
+   "Bot offered Ain Diab Grand Hotel at 670 MAD per night; customer said 'mzyan' and asked to hold it.",
+   "Bot went silent for over 11 hours while the customer chased twice ('wach kayn chi wahed?', 'allo??').",
+   "Price fit her budget and no info was missing, so the bot's silence, not content, caused the loss.",
+   "Quoted total was 4020 MAD (670 x 6 nights, 1 room), all lost.",
+   "Customer explicitly booked elsewhere, so a win-back is very unlikely."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"wach kayn chi wahed?\",\"lost_revenue_mad\":4020,\"recoverability\":12,\"summary\":\"The customer accepted a 670 MAD/night offer and asked for a hold, but the bot never replied despite repeated chasers, so she booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca for 6 nights (21-27 Dec), max 790 MAD per night.\",\"Bot offered Ain Diab Grand Hotel at 670 MAD per night; customer said 'mzyan' and asked to hold it.\",\"Bot went silent for over 11 hours while the customer chased twice ('wach kayn chi wahed?', 'allo??').\",\"Price fit her budget and no info was missing, so the bot's silence, not content, caused the loss.\",\"Quoted total was 4020 MAD (670 x 6 nights, 1 room), all lost.\",\"Customer explicitly booked elsewhere, so a win-back is very unlikely.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 408,
+  "out": 360,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009684,
+ "latency_ms": 4159
+}

@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"your message got cut off again. which are the options exactly? names, area, price per night, and do they have pool + spa?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "your message got cut off again. which are the options exactly? names, area, price per night, and do they have pool + spa?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"your message got cut off again. which are the options exactly? names, area, price per night, and do they have pool + spa?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 649,
+  "out": 50,
+  "cache_read": 915,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003779,
+ "latency_ms": 1831
+}

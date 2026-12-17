@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"allo ? votre message est vide. vous avez une autre option comparable ou pas ?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "allo ? votre message est vide. vous avez une autre option comparable ou pas ?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"allo ? votre message est vide. vous avez une autre option comparable ou pas ?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 526,
+  "out": 44,
+  "cache_read": 1026,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003189,
+ "latency_ms": 1334
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"Istanbul hotel, 2 nights 29-31 Jan, 2 rooms for family of 4, sea view\", \"budget_mad\": 1000}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "Istanbul hotel, 2 nights 29-31 Jan, 2 rooms for family of 4, sea view",
+  "budget_mad": 1000
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"Istanbul hotel, 2 nights 29-31 Jan, 2 rooms for family of 4, sea view\", \"budget_mad\": 1000}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 442,
+  "out": 73,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 1448
+}

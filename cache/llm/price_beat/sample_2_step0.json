@@ -1,0 +1,40 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01WvqTJn91ymr7nPnKpLxJ5R",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Marrakech",
+    "name_contains": "Riad Yasmine"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_019eJTVid26eCAvRrdVAbk6f",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Marrakech",
+    "max_price": 1015,
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 247,
+  "out": 182,
+  "cache_read": 0,
+  "cache_write": 1309
+ },
+ "cost_usd": 0.011173,
+ "latency_ms": 6146
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Marrakech with pool, 2 nights Jan 5-7, 2 adults\", \"budget_mad\": 580}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Marrakech with pool, 2 nights Jan 5-7, 2 adults",
+  "budget_mad": 580
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Marrakech with pool, 2 nights Jan 5-7, 2 adults\", \"budget_mad\": 580}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 375,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8e-05,
+ "latency_ms": 920
+}

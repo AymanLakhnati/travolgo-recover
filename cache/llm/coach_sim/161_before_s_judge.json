@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked Coral Residence's price but only conditionally, and left to confirm room capacity and cancellation policy with the hotel without agreeing to proceed with payment.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer liked Coral Residence's price but only conditionally, and left to confirm room capacity and cancellation policy with the hotel without agreeing to proceed with payment."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked Coral Residence's price but only conditionally, and left to confirm room capacity and cancellation policy with the hotel without agreeing to proceed with payment.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1893,
+  "out": 73,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009032,
+ "latency_ms": 1641
+}

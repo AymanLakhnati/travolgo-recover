@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel room in Istanbul with sea view, 3 nights, 2 persons\",\"budget_mad\":860}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel room in Istanbul with sea view, 3 nights, 2 persons",
+  "budget_mad": 860
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel room in Istanbul with sea view, 3 nights, 2 persons\",\"budget_mad\":860}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 471,
+  "out": 57,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 818
+}

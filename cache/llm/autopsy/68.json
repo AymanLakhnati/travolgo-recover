@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"je vais réserver directement avec l'hôtel, plus sûr\",\"lost_revenue_mad\":1680,\"recoverability\":35,\"summary\":\"The customer distrusted paying through the chat and asked for reviews, but the bot gave only a bare reassurance, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel with a pool for 3 nights, 2 adults, around 610 MAD per night.\",\"Bot offered Maarif Hotel at 560 MAD per night, under budget, but did not confirm it has a pool.\",\"Customer asked for reviews and said they were hesitant to pay through the chat.\",\"Bot gave a generic 'real and secure' reply with no reviews, links or human contact.\",\"Trust beats payment_friction: the issue was legitimacy, not the payment method. 1680 MAD lost.\",\"Low recoverability: the customer explicitly decided to book directly with the hotel.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "trust_or_safety_concern",
+  "evidence_quote": "je vais réserver directement avec l'hôtel, plus sûr",
+  "lost_revenue_mad": 1680,
+  "recoverability": 35,
+  "summary": "The customer distrusted paying through the chat and asked for reviews, but the bot gave only a bare reassurance, so they chose to book directly with the hotel.",
+  "reasoning_steps": [
+   "Customer wanted a Casablanca hotel with a pool for 3 nights, 2 adults, around 610 MAD per night.",
+   "Bot offered Maarif Hotel at 560 MAD per night, under budget, but did not confirm it has a pool.",
+   "Customer asked for reviews and said they were hesitant to pay through the chat.",
+   "Bot gave a generic 'real and secure' reply with no reviews, links or human contact.",
+   "Trust beats payment_friction: the issue was legitimacy, not the payment method. 1680 MAD lost.",
+   "Low recoverability: the customer explicitly decided to book directly with the hotel."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"je vais réserver directement avec l'hôtel, plus sûr\",\"lost_revenue_mad\":1680,\"recoverability\":35,\"summary\":\"The customer distrusted paying through the chat and asked for reviews, but the bot gave only a bare reassurance, so they chose to book directly with the hotel.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel with a pool for 3 nights, 2 adults, around 610 MAD per night.\",\"Bot offered Maarif Hotel at 560 MAD per night, under budget, but did not confirm it has a pool.\",\"Customer asked for reviews and said they were hesitant to pay through the chat.\",\"Bot gave a generic 'real and secure' reply with no reviews, links or human contact.\",\"Trust beats payment_friction: the issue was legitimacy, not the payment method. 1680 MAD lost.\",\"Low recoverability: the customer explicitly decided to book directly with the hotel.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 326,
+  "out": 352,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009196,
+ "latency_ms": 4153
+}

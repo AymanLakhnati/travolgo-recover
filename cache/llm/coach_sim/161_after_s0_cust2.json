@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok thanks for being honest at least. but I can't book without knowing the real total for 4 of us, taxes, shuttle and cancellation. I'll contact the hotel directly and compare elsewhere. bye\",\"status\":\"left\"}",
+ "data": {
+  "message": "ok thanks for being honest at least. but I can't book without knowing the real total for 4 of us, taxes, shuttle and cancellation. I'll contact the hotel directly and compare elsewhere. bye",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok thanks for being honest at least. but I can't book without knowing the real total for 4 of us, taxes, shuttle and cancellation. I'll contact the hotel directly and compare elsewhere. bye\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1345,
+  "out": 81,
+  "cache_read": 1109,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007222,
+ "latency_ms": 2232
+}

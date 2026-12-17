@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel for couple, 1 room, 11-14 December, 3 nights\",\"budget_mad\":1520}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Marrakech hotel for couple, 1 room, 11-14 December, 3 nights",
+  "budget_mad": 1520
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel for couple, 1 room, 11-14 December, 3 nights\",\"budget_mad\":1520}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 361,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.6e-05,
+ "latency_ms": 1458
+}

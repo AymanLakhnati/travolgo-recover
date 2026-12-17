@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"Casablanca hotel with pool, 4 nights (11-15 Dec), family of 3\",\"budget_mad\":980}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "Casablanca hotel with pool, 4 nights (11-15 Dec), family of 3",
+  "budget_mad": 980
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"Casablanca hotel with pool, 4 nights (11-15 Dec), family of 3\",\"budget_mad\":980}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 457,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.6e-05,
+ "latency_ms": 767
+}

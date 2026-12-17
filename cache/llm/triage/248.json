@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 30 Dec-2 Jan, 3 nights, family of 3 with kid, halal-friendly\",\"budget_mad\":210}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Istanbul hotel, 30 Dec-2 Jan, 3 nights, family of 3 with kid, halal-friendly",
+  "budget_mad": 210
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 30 Dec-2 Jan, 3 nights, family of 3 with kid, halal-friendly\",\"budget_mad\":210}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 389,
+  "out": 73,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 2743
+}

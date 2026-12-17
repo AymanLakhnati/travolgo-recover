@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family hotel room in Istanbul with pool, 6 nights, 4 people\",\"budget_mad\":2980}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "family hotel room in Istanbul with pool, 6 nights, 4 people",
+  "budget_mad": 2980
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family hotel room in Istanbul with pool, 6 nights, 4 people\",\"budget_mad\":2980}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 456,
+  "out": 57,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 1484
+}

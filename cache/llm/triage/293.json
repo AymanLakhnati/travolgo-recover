@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 2 adults, 2 rooms, 5 nights, 9-14 January\",\"budget_mad\":580}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "Marrakech hotel, 2 adults, 2 rooms, 5 nights, 9-14 January",
+  "budget_mad": 580
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 2 adults, 2 rooms, 5 nights, 9-14 January\",\"budget_mad\":580}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 491,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.1e-05,
+ "latency_ms": 862
+}

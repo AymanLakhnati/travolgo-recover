@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer asked to switch to Arabic or Darija, but the bot kept replying in English, so the customer never accepted Pearl Residence and left saying they understood nothing.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer asked to switch to Arabic or Darija, but the bot kept replying in English, so the customer never accepted Pearl Residence and left saying they understood nothing."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer asked to switch to Arabic or Darija, but the bot kept replying in English, so the customer never accepted Pearl Residence and left saying they understood nothing.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 713,
+  "out": 73,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004312,
+ "latency_ms": 1736
+}

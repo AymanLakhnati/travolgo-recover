@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok merci pour le prix. Mais pour le paiement c'est pas encore réglé, vous allez « vérifier ». Revenez vers moi quand vous savez si je peux payer à l'hôtel, oui ou non. Sinon je réserve directement chez eux\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "Ok merci pour le prix. Mais pour le paiement c'est pas encore réglé, vous allez « vérifier ». Revenez vers moi quand vous savez si je peux payer à l'hôtel, oui ou non. Sinon je réserve directement chez eux",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok merci pour le prix. Mais pour le paiement c'est pas encore réglé, vous allez « vérifier ». Revenez vers moi quand vous savez si je peux payer à l'hôtel, oui ou non. Sinon je réserve directement chez eux\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 773,
+  "out": 106,
+  "cache_read": 1223,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005457,
+ "latency_ms": 1983
+}

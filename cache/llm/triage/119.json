@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel, 2 nights 26-28 Dec, couple, halal-friendly\",\"budget_mad\":840}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Istanbul hotel, 2 nights 26-28 Dec, couple, halal-friendly",
+  "budget_mad": 840
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel, 2 nights 26-28 Dec, couple, halal-friendly\",\"budget_mad\":840}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 419,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 975
+}

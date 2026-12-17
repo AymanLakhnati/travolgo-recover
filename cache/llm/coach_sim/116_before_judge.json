@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted the Besiktas Terrace Hotel at 1430 MAD/night and asked for the payment link to confirm the booking.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted the Besiktas Terrace Hotel at 1430 MAD/night and asked for the payment link to confirm the booking."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted the Besiktas Terrace Hotel at 1430 MAD/night and asked for the payment link to confirm the booking.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1481,
+  "out": 66,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007244,
+ "latency_ms": 2482
+}

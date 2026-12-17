@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"كيطلب مني كود ما كيوصلنيش\",\"lost_revenue_mad\":11300,\"recoverability\":80,\"summary\":\"The customer confirmed the booking but got stuck on a payment verification code that never arrived, and the bot only told them to retry or use another card.\",\"reasoning_steps\":[\"Family of 4 wanted two rooms in Marrakech for 5 nights with a pool, max 1240 MAD per night.\",\"The bot found Riad Yasmine Lodge at 1130 MAD per night, and the customer confirmed immediately.\",\"At checkout, the customer said the OTP code never arrived, which blocked payment.\",\"The bot gave a generic 'retry or use another card' reply with no alternative payment method or human help.\",\"Payment friction beats trust or price: the customer was willing to book, and only 3D-secure blocked them. The quoted total was 11,300 MAD.\",\"Highly recoverable: the customer said they would retry later, so a fresh link or alternative payment option could close it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "payment_friction",
+  "evidence_quote": "كيطلب مني كود ما كيوصلنيش",
+  "lost_revenue_mad": 11300,
+  "recoverability": 80,
+  "summary": "The customer confirmed the booking but got stuck on a payment verification code that never arrived, and the bot only told them to retry or use another card.",
+  "reasoning_steps": [
+   "Family of 4 wanted two rooms in Marrakech for 5 nights with a pool, max 1240 MAD per night.",
+   "The bot found Riad Yasmine Lodge at 1130 MAD per night, and the customer confirmed immediately.",
+   "At checkout, the customer said the OTP code never arrived, which blocked payment.",
+   "The bot gave a generic 'retry or use another card' reply with no alternative payment method or human help.",
+   "Payment friction beats trust or price: the customer was willing to book, and only 3D-secure blocked them. The quoted total was 11,300 MAD.",
+   "Highly recoverable: the customer said they would retry later, so a fresh link or alternative payment option could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSiAcKEAgkGAI4AUIIdGhpbmtpbmcSDBtbDj6OXAv4qQgLjhoMw123aRDTzV1zawIpIjBZ5ZWNx4U5YWjHv86cExndGSAeUzqVcpdziJM7Ac11FmwBJfzHiSi+36QvsDzK+t4qpQYopV7VqI4wj3RZRHcl4WGChBKHs47uGJh6NKML4iTTE3SZONRx52Of0mfrLEmuNBU8WjYMtg0GmeSxMGMoKC6MwSFmOGbmQDWGo2IzmVkPZAgrNGJ4qtqJqFgD0aCOqENoh06PoXVRVFmDuxMGiolIkYYaMuTd3tO9XXiCRcRJ6qtmZ6QG9iJK0imHZuXjGim6gn7kby2U6lUBbn2m+d4TDsKHX/4vqE4fgAgqNGADQ52clC/+wd0RK2sDP4s6gplPxKj1ff3SlqbMVp9uPvJc/0J6OTe6+dKJ46+dw6/pYM4wrS9zwlasFS9Ztr58h8oowc0bu6aXEZZfiNGRPluWcVkeaZnQENmwbEDaDlz1e0DO6CuY5hjR74A1fMRV8IdGXhRN/vVBrw4H/uefVmFKmkyDV92jzEcB3xGNCA3tOE8/jpSr60r89Ni9xBRwzjPgAffohIsCgGG4RXe/yKamhp/F5ZEMyC/BuZYacmZHM3g+6JQRNeHko/jyDMQf3XK0i4vWT20Y3W3H4amhG4piqLwRVJXu+sMNcobmZdpia6YOb8uEZ6PI30O+sUkG4lownMt/yuAyn2cJyiSCv2B9BawLhaZvKM/9X8+mpWZbBfbR5cTJh2blhClXdbiYlr9c7S30TUvaVMIiH48oKYreDT2EGrQrdqT1rVBpkYg0uLSCjoKVnfhDhXpnn7BtEO6uTamt/+r7rza3Tfgkch+bqDS3dXtL37RGXr4ANGec6xZ+Qof5OkoXc9ko6D5DpTfsyppbPtZgJOkcOEe27uWo2oc1x9Lx4BnfHRSS1kxLGZYUpXnQfTltD9kvfETQpbpOykpF+4jewMW5ClGkB2dPc3FK3B8draYyiJvWVhTvMxXBDchd5f5XkuFhFZkrEGpx5OdfEx0MXtrAJNQ8K7xeqRw2iVpjDYvZ9k4QHZZK+7q0KrQtSSCr9lfFmbs6c1jeCQMz4zFP2UVPbvCF4QRaCqen14wNeHZSoHo7Udtod6fiB3Q24KHfQBJWUk0CrXdywubMDJrxW23tmSy+FGflIlP7bxfLtA+qunWJTKRcLviWfGxBGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"كيطلب مني كود ما كيوصلنيش\",\"lost_revenue_mad\":11300,\"recoverability\":80,\"summary\":\"The customer confirmed the booking but got stuck on a payment verification code that never arrived, and the bot only told them to retry or use another card.\",\"reasoning_steps\":[\"Family of 4 wanted two rooms in Marrakech for 5 nights with a pool, max 1240 MAD per night.\",\"The bot found Riad Yasmine Lodge at 1130 MAD per night, and the customer confirmed immediately.\",\"At checkout, the customer said the OTP code never arrived, which blocked payment.\",\"The bot gave a generic 'retry or use another card' reply with no alternative payment method or human help.\",\"Payment friction beats trust or price: the customer was willing to book, and only 3D-secure blocked them. The quoted total was 11,300 MAD.\",\"Highly recoverable: the customer said they would retry later, so a fresh link or alternative payment option could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 417,
+  "out": 496,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01244,
+ "latency_ms": 5173
+}

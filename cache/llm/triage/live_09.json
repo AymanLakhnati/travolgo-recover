@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"two rooms in Marrakech Agdal, 5 nights 07/01-12/01, family of 4, pool\",\"budget_mad\":1240}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "two rooms in Marrakech Agdal, 5 nights 07/01-12/01, family of 4, pool",
+  "budget_mad": 1240
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"two rooms in Marrakech Agdal, 5 nights 07/01-12/01, family of 4, pool\",\"budget_mad\":1240}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 407,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 1470
+}

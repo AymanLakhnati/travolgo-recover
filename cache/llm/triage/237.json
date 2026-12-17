@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel room, 5 nights 23-28 Dec, solo, airport shuttle\",\"budget_mad\":600}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "Marrakech hotel room, 5 nights 23-28 Dec, solo, airport shuttle",
+  "budget_mad": 600
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel room, 5 nights 23-28 Dec, solo, airport shuttle\",\"budget_mad\":600}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 391,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 759
+}

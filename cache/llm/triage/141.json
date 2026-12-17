@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Marrakech hotel, 4 nights 02/01-06/01, 2 rooms, family with child\",\"budget_mad\":420}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "Marrakech hotel, 4 nights 02/01-06/01, 2 rooms, family with child",
+  "budget_mad": 420
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"Marrakech hotel, 4 nights 02/01-06/01, 2 rooms, family with child\",\"budget_mad\":420}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 443,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 904
+}

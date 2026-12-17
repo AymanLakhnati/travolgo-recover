@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Marrakech, Jan 4-7, 3 nights, 2 adults 2 rooms, spa\",\"budget_mad\":1600}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Marrakech, Jan 4-7, 3 nights, 2 adults 2 rooms, spa",
+  "budget_mad": 1600
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Marrakech, Jan 4-7, 3 nights, 2 adults 2 rooms, spa\",\"budget_mad\":1600}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 344,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 867
+}

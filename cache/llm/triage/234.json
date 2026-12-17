@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"family hotel in Casablanca, 2 nights, 17/01 to 19/01\",\"budget_mad\":560}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "family hotel in Casablanca, 2 nights, 17/01 to 19/01",
+  "budget_mad": 560
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"family hotel in Casablanca, 2 nights, 17/01 to 19/01\",\"budget_mad\":560}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 451,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 875
+}

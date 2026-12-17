@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? still waiting for an answer... 🤔\",\"lost_revenue_mad\":6810,\"recoverability\":55,\"summary\":\"The customer asked the bot to hold an in-budget room until tonight, but the bot went silent for over 14 hours, so the hold deadline passed.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Istanbul, 2 adults, about 2360 MAD per night.\",\"Bot offered Topkapi Grand at 2270 MAD/night; customer accepted and asked for a hold until tonight.\",\"Customer chased twice; the bot replied after roughly 14h40m total, well past the requested deadline.\",\"The price fit the budget and nothing was misunderstood, so latency beats price or missing info.\",\"Quoted 2270 MAD x 3 nights = 6810 MAD at stake.\",\"Moderately recoverable: real intent existed, but the long silence likely pushed them to book elsewhere.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "?? still waiting for an answer... 🤔",
+  "lost_revenue_mad": 6810,
+  "recoverability": 55,
+  "summary": "The customer asked the bot to hold an in-budget room until tonight, but the bot went silent for over 14 hours, so the hold deadline passed.",
+  "reasoning_steps": [
+   "Customer wanted 3 nights in Istanbul, 2 adults, about 2360 MAD per night.",
+   "Bot offered Topkapi Grand at 2270 MAD/night; customer accepted and asked for a hold until tonight.",
+   "Customer chased twice; the bot replied after roughly 14h40m total, well past the requested deadline.",
+   "The price fit the budget and nothing was misunderstood, so latency beats price or missing info.",
+   "Quoted 2270 MAD x 3 nights = 6810 MAD at stake.",
+   "Moderately recoverable: real intent existed, but the long silence likely pushed them to book elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? still waiting for an answer... 🤔\",\"lost_revenue_mad\":6810,\"recoverability\":55,\"summary\":\"The customer asked the bot to hold an in-budget room until tonight, but the bot went silent for over 14 hours, so the hold deadline passed.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Istanbul, 2 adults, about 2360 MAD per night.\",\"Bot offered Topkapi Grand at 2270 MAD/night; customer accepted and asked for a hold until tonight.\",\"Customer chased twice; the bot replied after roughly 14h40m total, well past the requested deadline.\",\"The price fit the budget and nothing was misunderstood, so latency beats price or missing info.\",\"Quoted 2270 MAD x 3 nights = 6810 MAD at stake.\",\"Moderately recoverable: real intent existed, but the long silence likely pushed them to book elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 397,
+  "out": 344,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00932,
+ "latency_ms": 3732
+}

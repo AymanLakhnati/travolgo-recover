@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"After the bot corrected its errors, the customer explicitly chose Marina Bay Grand Hotel, confirmed the 6,440 MAD total for 13-17 Nov, and said 'book it'.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "After the bot corrected its errors, the customer explicitly chose Marina Bay Grand Hotel, confirmed the 6,440 MAD total for 13-17 Nov, and said 'book it'."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"After the bot corrected its errors, the customer explicitly chose Marina Bay Grand Hotel, confirmed the 6,440 MAD total for 13-17 Nov, and said 'book it'.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1191,
+  "out": 82,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006404,
+ "latency_ms": 2291
+}

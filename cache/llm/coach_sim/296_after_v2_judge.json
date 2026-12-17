@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the corrected 1760 MAD/night price, but the payment page failed before card entry, the bot never answered their requests for another way to pay, and they left saying they would book somewhere else.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer accepted the corrected 1760 MAD/night price, but the payment page failed before card entry, the bot never answered their requests for another way to pay, and they left saying they would book somewhere else."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the corrected 1760 MAD/night price, but the payment page failed before card entry, the bot never answered their requests for another way to pay, and they left saying they would book somewhere else.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1002,
+  "out": 81,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005628,
+ "latency_ms": 1667
+}

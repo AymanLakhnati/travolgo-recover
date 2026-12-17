@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the corrected 5,280 MAD price, but the bot couldn't send a working payment link and pointed them to support, so they explicitly said they would book elsewhere.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer accepted the corrected 5,280 MAD price, but the bot couldn't send a working payment link and pointed them to support, so they explicitly said they would book elsewhere."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the corrected 5,280 MAD price, but the bot couldn't send a working payment link and pointed them to support, so they explicitly said they would book elsewhere.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1618,
+  "out": 76,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007992,
+ "latency_ms": 1637
+}

@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok ça marche, le prix me va 👍 pour la navette je verrai avec l'hôtel. Envoyez le lien de paiement, je confirme la réservation\",\"status\":\"booked\"}",
+ "data": {
+  "message": "Ok ça marche, le prix me va 👍 pour la navette je verrai avec l'hôtel. Envoyez le lien de paiement, je confirme la réservation",
+  "status": "booked"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok ça marche, le prix me va 👍 pour la navette je verrai avec l'hôtel. Envoyez le lien de paiement, je confirme la réservation\",\"status\":\"booked\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1010,
+  "out": 71,
+  "cache_read": 964,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005653,
+ "latency_ms": 1540
+}

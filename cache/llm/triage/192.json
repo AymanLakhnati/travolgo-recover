@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"arabizi\", \"intent\": \"hotel in Marrakech, 07/12-08/12, 3 people in 2 rooms, pool\", \"budget_mad\": 1490}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel in Marrakech, 07/12-08/12, 3 people in 2 rooms, pool",
+  "budget_mad": 1490
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"arabizi\", \"intent\": \"hotel in Marrakech, 07/12-08/12, 3 people in 2 rooms, pool\", \"budget_mad\": 1490}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 356,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8e-05,
+ "latency_ms": 993
+}

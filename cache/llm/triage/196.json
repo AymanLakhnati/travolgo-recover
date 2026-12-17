@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 4 nights Dec 16-20, solo traveler, family-friendly, halal question\",\"budget_mad\":1300}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Marrakech hotel, 4 nights Dec 16-20, solo traveler, family-friendly, halal question",
+  "budget_mad": 1300
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 4 nights Dec 16-20, solo traveler, family-friendly, halal question\",\"budget_mad\":1300}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 367,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 1021
+}

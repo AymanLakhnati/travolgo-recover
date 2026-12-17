@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Istanbul hotel, 3 nights Nov 22-25, 2 adults + 1 child, airport shuttle\",\"budget_mad\":2460}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Istanbul hotel, 3 nights Nov 22-25, 2 adults + 1 child, airport shuttle",
+  "budget_mad": 2460
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Istanbul hotel, 3 nights Nov 22-25, 2 adults + 1 child, airport shuttle\",\"budget_mad\":2460}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 378,
+  "out": 71,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 1482
+}

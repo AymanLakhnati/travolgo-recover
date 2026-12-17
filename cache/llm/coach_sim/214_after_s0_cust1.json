@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"votre message est coupé... vous avez un autre hôtel ou pas ? donnez-moi le nom, la catégorie et le prix total pour les 6 nuits, 2 adultes + 1 enfant, max 3230 dh/nuit\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "votre message est coupé... vous avez un autre hôtel ou pas ? donnez-moi le nom, la catégorie et le prix total pour les 6 nuits, 2 adultes + 1 enfant, max 3230 dh/nuit",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"votre message est coupé... vous avez un autre hôtel ou pas ? donnez-moi le nom, la catégorie et le prix total pour les 6 nuits, 2 adultes + 1 enfant, max 3230 dh/nuit\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 600,
+  "out": 96,
+  "cache_read": 1177,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004555,
+ "latency_ms": 1860
+}

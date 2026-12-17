@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"family hotel in Marrakech, 2 nights, 09/12 to 11/12\",\"budget_mad\":1480}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "family hotel in Marrakech, 2 nights, 09/12 to 11/12",
+  "budget_mad": 1480
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"family hotel in Marrakech, 2 nights, 09/12 to 11/12\",\"budget_mad\":1480}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 433,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 836
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"family-friendly hotel in Casablanca, 6 nights, 2 rooms for 3 adults\",\"budget_mad\":540}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "family-friendly hotel in Casablanca, 6 nights, 2 rooms for 3 adults",
+  "budget_mad": 540
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"family-friendly hotel in Casablanca, 6 nights, 2 rooms for 3 adults\",\"budget_mad\":540}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 434,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 723
+}

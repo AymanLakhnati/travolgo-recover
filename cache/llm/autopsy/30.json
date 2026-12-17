@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"not Dubai, I'm talking aobut Casablanca!\",\"lost_revenue_mad\":6230,\"recoverability\":65,\"summary\":\"The bot twice switched the customer's Casablanca request to Dubai for 3 nights, ignoring their correction, and the frustrated customer gave up.\",\"reasoning_steps\":[\"Customer wanted Casablanca, 5-12 Dec, 7 nights, 3 adults, with an airport shuttle.\",\"Bot offered Corniche Residence at 890 MAD/night; customer hesitated mildly but asked for sea view and new dates.\",\"Bot replied with Dubai hotels for 3 nights, then repeated the error after being corrected.\",\"Price hesitation was not why they left; they kept engaging. The wrong city and loop ended the chat.\",\"At stake: 890 MAD x 7 nights = 6,230 MAD for the Casablanca quote.\",\"Fairly recoverable: intent was real. An apology with the correct sea-view Casablanca option could win them back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "not Dubai, I'm talking aobut Casablanca!",
+  "lost_revenue_mad": 6230,
+  "recoverability": 65,
+  "summary": "The bot twice switched the customer's Casablanca request to Dubai for 3 nights, ignoring their correction, and the frustrated customer gave up.",
+  "reasoning_steps": [
+   "Customer wanted Casablanca, 5-12 Dec, 7 nights, 3 adults, with an airport shuttle.",
+   "Bot offered Corniche Residence at 890 MAD/night; customer hesitated mildly but asked for sea view and new dates.",
+   "Bot replied with Dubai hotels for 3 nights, then repeated the error after being corrected.",
+   "Price hesitation was not why they left; they kept engaging. The wrong city and loop ended the chat.",
+   "At stake: 890 MAD x 7 nights = 6,230 MAD for the Casablanca quote.",
+   "Fairly recoverable: intent was real. An apology with the correct sea-view Casablanca option could win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSoAcKEAgkGAI4AUIIdGhpbmtpbmcSDGSv8jbR374+yTxNyxoMKPkiU51GDmXdc9hRIjBW4aDs6TUfwv5AYwiIMzD/7yIumG0oNBhC4cAWlwWOtpEd+nvishPlbAcG1HdGxukqvQbaAUp/mmi20U3p5QeAsk4rL52BlXPz8GCeH50hnN8qec2pBcWtRZivNvEyIOY/Av1TPzNzjHUsUYjrK5eHQ1RI6jvXqf1ryCy6SIhu3+SQ++MJV6ggSY2HIy40E/jgHB+dy0YrdzwxNDv69nuYk7AoY6PeTOP9iVrhs/CKiFIZNPEkHtpFKqScdlroBGJAQhSsWpHw6+tVeYNaGM33lSM6tI/Y+uf3dYHLRd6AekoaODPaOlDtMNyGA+UlgPNbJMXTde9UqTWbwA4324briuDS8zEQFn+umd3E/MTYjYlQhCv0p3LCaUcvXGPIZ7+KsbZd+V3grfsGydfYQxa/gUTOV4iQ0Gdu+BeV5VcpPgGqUdZ8g5JH7rxrQNbP1ld5hIyTXkA0G/4P9Jo6oUZcj+mYoEKMqP8t2bcVnJd1Udm64PzcDpREPjQ2ggoE1OE81VfHTohm4xxB1NOa9FvzMp3+jnePDzSzdMybWcZa9Hb1zuwu0mQbGNrXMR6AVyaMFZPHYpa85xfQTtg6zUaqBtOsIleBJkh/cJI5P+ifHC6l+NuvT8eZWx0bSCnn4xwXgSQi/N5G0U1Vo/Y7UUK/GEgvDPjxz1y8ACGAwPPOq5I5ozWxuVbhFc8g2qvDQ+GXJSp1cRljjDTnoEHgPZE3Gi+dXlsUj/QgDnpe1Dprdb4EUwZch7Abj5ihTnI5zmS78MbdpWf+/4zB+nJUcBO76n9F30hVIFI0aJpuii6rGi1Hn2URj8cbUKP5DrKSafD5yRXJQqFEccQOn7q6zCCwi7FI2WOhv0qC25QkneqtzpCFE72PIwVgtbOH9jzVTeWTI9+Ra5CuHoz7RPysKoUJRDU0CSji49Z4OxQcwm7a8nMPEjJUqPpaBVXU252u9trdbOSq6wj2s8h4M3fGzdVpalVXxEBMwNJQMMC6zV+mx4c8uaimlvf5JvSRV+e2hLKwHMm9ysZU8pYszGv+nRHMx7k7TskUZFzYv8qX8Z7kajPkXzJa9yKU5TpriLSejywggnqcqgxUw7eWaGN7PVZfEiQyD1Wvw75YKP7MSD8HvQBJV2/TqR428Y59kpFm4dZhGt8JkDmAwisdU+HOQPIrGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"not Dubai, I'm talking aobut Casablanca!\",\"lost_revenue_mad\":6230,\"recoverability\":65,\"summary\":\"The bot twice switched the customer's Casablanca request to Dubai for 3 nights, ignoring their correction, and the frustrated customer gave up.\",\"reasoning_steps\":[\"Customer wanted Casablanca, 5-12 Dec, 7 nights, 3 adults, with an airport shuttle.\",\"Bot offered Corniche Residence at 890 MAD/night; customer hesitated mildly but asked for sea view and new dates.\",\"Bot replied with Dubai hotels for 3 nights, then repeated the error after being corrected.\",\"Price hesitation was not why they left; they kept engaging. The wrong city and loop ended the chat.\",\"At stake: 890 MAD x 7 nights = 6,230 MAD for the Casablanca quote.\",\"Fairly recoverable: intent was real. An apology with the correct sea-view Casablanca option could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 376,
+  "out": 490,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012156,
+ "latency_ms": 5003
+}

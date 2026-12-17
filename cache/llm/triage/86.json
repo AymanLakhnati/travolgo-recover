@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 4 nights Dec 13-17, family of 3 with child\",\"budget_mad\":1460}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "Marrakech hotel, 4 nights Dec 13-17, family of 3 with child",
+  "budget_mad": 1460
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 4 nights Dec 13-17, family of 3 with child\",\"budget_mad\":1460}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 529,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.3e-05,
+ "latency_ms": 1365
+}

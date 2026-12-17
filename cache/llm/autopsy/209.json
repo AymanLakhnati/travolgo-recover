@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"Before I pay, is this a real hotel? I've never heard of TravolGo\",\"lost_revenue_mad\":1595,\"recoverability\":32,\"summary\":\"The customer doubted TravolGo's legitimacy, and the bot offered only generic reassurances with no proof, so the customer left uncomfortable.\",\"reasoning_steps\":[\"Customer wanted a family-friendly Dubai room for 3 adults, 1 night, budget about 1730 MAD.\",\"Bot found Coral Residence at 1595 MAD, within budget, so price was not the issue.\",\"Customer questioned whether the hotel and TravolGo were real before paying.\",\"Bot gave vague assurances, no proof, no hotel links, and no offer to connect a human.\",\"Trust beats payment_friction: the customer never raised a payment method, only legitimacy. At stake: 1595 MAD.\",\"Recoverability is low, since the customer said 'not comfortable. bye' and the distrust is strong.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "trust_or_safety_concern",
+  "evidence_quote": "Before I pay, is this a real hotel? I've never heard of TravolGo",
+  "lost_revenue_mad": 1595,
+  "recoverability": 32,
+  "summary": "The customer doubted TravolGo's legitimacy, and the bot offered only generic reassurances with no proof, so the customer left uncomfortable.",
+  "reasoning_steps": [
+   "Customer wanted a family-friendly Dubai room for 3 adults, 1 night, budget about 1730 MAD.",
+   "Bot found Coral Residence at 1595 MAD, within budget, so price was not the issue.",
+   "Customer questioned whether the hotel and TravolGo were real before paying.",
+   "Bot gave vague assurances, no proof, no hotel links, and no offer to connect a human.",
+   "Trust beats payment_friction: the customer never raised a payment method, only legitimacy. At stake: 1595 MAD.",
+   "Recoverability is low, since the customer said 'not comfortable. bye' and the distrust is strong."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"Before I pay, is this a real hotel? I've never heard of TravolGo\",\"lost_revenue_mad\":1595,\"recoverability\":32,\"summary\":\"The customer doubted TravolGo's legitimacy, and the bot offered only generic reassurances with no proof, so the customer left uncomfortable.\",\"reasoning_steps\":[\"Customer wanted a family-friendly Dubai room for 3 adults, 1 night, budget about 1730 MAD.\",\"Bot found Coral Residence at 1595 MAD, within budget, so price was not the issue.\",\"Customer questioned whether the hotel and TravolGo were real before paying.\",\"Bot gave vague assurances, no proof, no hotel links, and no offer to connect a human.\",\"Trust beats payment_friction: the customer never raised a payment method, only legitimacy. At stake: 1595 MAD.\",\"Recoverability is low, since the customer said 'not comfortable. bye' and the distrust is strong.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 340,
+  "out": 355,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009312,
+ "latency_ms": 4133
+}

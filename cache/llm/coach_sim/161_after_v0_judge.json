@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked Coral Residence at 1,520 MAD/night but chose to check room capacity and shuttle cost with the hotel first rather than agree to pay, so no booking was confirmed.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer liked Coral Residence at 1,520 MAD/night but chose to check room capacity and shuttle cost with the hotel first rather than agree to pay, so no booking was confirmed."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer liked Coral Residence at 1,520 MAD/night but chose to check room capacity and shuttle cost with the hotel first rather than agree to pay, so no booking was confirmed.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1709,
+  "out": 81,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008456,
+ "latency_ms": 1669
+}

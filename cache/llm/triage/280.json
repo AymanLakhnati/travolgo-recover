@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Casablanca hotel, 3 nights 25-28 Dec, solo traveler\",\"budget_mad\":600}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Casablanca hotel, 3 nights 25-28 Dec, solo traveler",
+  "budget_mad": 600
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Casablanca hotel, 3 nights 25-28 Dec, solo traveler\",\"budget_mad\":600}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 482,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 1404
+}

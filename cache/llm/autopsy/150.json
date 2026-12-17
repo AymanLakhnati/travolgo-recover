@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Le petit-déjeuner est inclus\",\"lost_revenue_mad\":9730,\"recoverability\":75,\"summary\":\"The customer asked whether breakfast was included at Jnane Suites, the bot said it had no details, and the customer politely left without booking.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Marrakech for 7 nights, ideally halal, under 710 MAD per night.\",\"Bot found Jnane Suites within budget at 695 MAD per night, 9,730 MAD total.\",\"Customer asked one concrete question: is breakfast included?\",\"Bot admitted it had no details, and the customer politely ended the chat.\",\"Missing info beats price: the offer fit the budget, and the only unanswered point was breakfast.\",\"9,730 MAD at stake; highly recoverable by confirming breakfast and halal details.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "Le petit-déjeuner est inclus",
+  "lost_revenue_mad": 9730,
+  "recoverability": 75,
+  "summary": "The customer asked whether breakfast was included at Jnane Suites, the bot said it had no details, and the customer politely left without booking.",
+  "reasoning_steps": [
+   "Customer wanted 2 rooms in Marrakech for 7 nights, ideally halal, under 710 MAD per night.",
+   "Bot found Jnane Suites within budget at 695 MAD per night, 9,730 MAD total.",
+   "Customer asked one concrete question: is breakfast included?",
+   "Bot admitted it had no details, and the customer politely ended the chat.",
+   "Missing info beats price: the offer fit the budget, and the only unanswered point was breakfast.",
+   "9,730 MAD at stake; highly recoverable by confirming breakfast and halal details."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Le petit-déjeuner est inclus\",\"lost_revenue_mad\":9730,\"recoverability\":75,\"summary\":\"The customer asked whether breakfast was included at Jnane Suites, the bot said it had no details, and the customer politely left without booking.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Marrakech for 7 nights, ideally halal, under 710 MAD per night.\",\"Bot found Jnane Suites within budget at 695 MAD per night, 9,730 MAD total.\",\"Customer asked one concrete question: is breakfast included?\",\"Bot admitted it had no details, and the customer politely ended the chat.\",\"Missing info beats price: the offer fit the budget, and the only unanswered point was breakfast.\",\"9,730 MAD at stake; highly recoverable by confirming breakfast and halal details.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 308,
+  "out": 309,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008264,
+ "latency_ms": 3516
+}

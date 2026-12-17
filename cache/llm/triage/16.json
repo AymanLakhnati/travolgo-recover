@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Casablanca hotel in west medina, 7 nights 30/11-07/12, family of 4\",\"budget_mad\":420}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "Casablanca hotel in west medina, 7 nights 30/11-07/12, family of 4",
+  "budget_mad": 420
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Casablanca hotel in west medina, 7 nights 30/11-07/12, family of 4\",\"budget_mad\":420}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 385,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 921
+}

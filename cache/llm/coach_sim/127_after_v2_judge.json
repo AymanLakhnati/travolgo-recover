@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Golden Dune Residence at 1,070 MAD/night, which is within their budget, and asked the bot to book two rooms for 30/11–04/12 and send the payment link.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted Golden Dune Residence at 1,070 MAD/night, which is within their budget, and asked the bot to book two rooms for 30/11–04/12 and send the payment link."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Golden Dune Residence at 1,070 MAD/night, which is within their budget, and asked the bot to book two rooms for 30/11–04/12 and send the payment link.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1393,
+  "out": 83,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007232,
+ "latency_ms": 1677
+}

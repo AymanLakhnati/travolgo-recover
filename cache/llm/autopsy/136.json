@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"3afak b l3arbiya wla darija, ma kanfhemch l'anglais\",\"lost_revenue_mad\":19560,\"recoverability\":65,\"summary\":\"The customer asked to switch to Arabic or Darija because they don't understand English, but the bot kept replying in English, so they left confused.\",\"reasoning_steps\":[\"Customer wanted 2 sea-view rooms in Dubai, 21-27 Dec, for a couple plus child, max 1770 MAD/night.\",\"Bot found a fitting option, Pearl Residence JBR, but wrote only in English.\",\"Customer explicitly asked for Arabic or Darija and said they don't understand English.\",\"Bot said 'Sure!' yet kept replying in English; customer said they understood nothing and left.\",\"Not price or availability: the offer fit the budget. Quoted total was 19,560 MAD for 6 nights, 2 rooms.\",\"Recoverable: intent and budget fit were clear, so a Darija follow-up could likely close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "3afak b l3arbiya wla darija, ma kanfhemch l'anglais",
+  "lost_revenue_mad": 19560,
+  "recoverability": 65,
+  "summary": "The customer asked to switch to Arabic or Darija because they don't understand English, but the bot kept replying in English, so they left confused.",
+  "reasoning_steps": [
+   "Customer wanted 2 sea-view rooms in Dubai, 21-27 Dec, for a couple plus child, max 1770 MAD/night.",
+   "Bot found a fitting option, Pearl Residence JBR, but wrote only in English.",
+   "Customer explicitly asked for Arabic or Darija and said they don't understand English.",
+   "Bot said 'Sure!' yet kept replying in English; customer said they understood nothing and left.",
+   "Not price or availability: the offer fit the budget. Quoted total was 19,560 MAD for 6 nights, 2 rooms.",
+   "Recoverable: intent and budget fit were clear, so a Darija follow-up could likely close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSsQYKEAgkGAI4AUIIdGhpbmtpbmcSDPVuV1SHlXtaqdPDPhoMWn0YZl8ygPRUKSMLIjCebuZ2iDlFDKsNKrlq5QHZHZPzGIqmTMhc1GwIh8bdCUG1K/b21KlruUO/EBW8+EgqzgUTJwffb0UnfiPnk9/SM9Wcu8prrcEi8ljSJb/SA2YLUW2rB9NMNgr623mc8XUUqztMhso6HDDAnwrWkiS1O47FzG9ARPmHDtKbe2RpHYY3hpEuuyQBAdnzm6mFMcg2gZzUbs0zEjFvD8v8D6WX16aSvXg8U26VVdEbtAqevT/FkMzUElK/fOUnmVWSLr5QmGZgTdrFPXFl/V3iYaVgND+ZSm+OfHP9ssxO01GM/ZUBTPMJ7jdDl1pcuSQt1l3w0Th+szoyeuOOtOb1xAiMTTbLXDlfGdOYv4eky70OusZPMa27DbJOmoe/sSKaRC15pLw0tkZBKgFkI/tvl3WngNHARGekOIlzZTZ55ZqOogaTOLUMlPrUhm3BpJLy6o6l5ydGt7XaIjvsSqzwkLKL164sK52+rpsB97sCCBXAYWz0xdWuszLv2EaO/aY5fLYzlOWYSQBAAWE9xE0HARzJPE7BmYXfU0MEdEr3httVUz45CZ41DarLlGZY4w+xwvhF0w3VHaKv4cTfrXHYi2Ypw/XyH4t+kQt2PPf6cOc/HdqAe36vOSnwe9SPZBDsCMPOuQxHhz+lAQERjWcXf+5hTSdwJeY5OWBNg6WYMxEwRULKIaWUnGeU4G8Y45tEBVkpUESQNJdOsVyKpt+UXgPdRJivE2d0Sm9oUxGvLCYqmdLtCB9gF8rBo7cHkEu3L9fvpX95/YuqOmomv6uaSX679mM7tpPomaGSCQ2SUy7DqDbtfx+m7lNn3edLqmQcV9aT9S2dvNQeSBMBp/oSdF9p+ef6ZPDNU5amDATlh0KOGkFsP7aXAEKgAJbiNoLg20q1SPibyi9GKjnKdtCJas0KAP/W6+LzT6lU4PbK45NOrK1ROtqbaA11cptEEfHv+iTPU48cmeibHC/UPG6t0U41R9OybECoPYDBC5ryQ4hnHJ2nJ4Oytl5/CnKIXMt8OlpQGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"3afak b l3arbiya wla darija, ma kanfhemch l'anglais\",\"lost_revenue_mad\":19560,\"recoverability\":65,\"summary\":\"The customer asked to switch to Arabic or Darija because they don't understand English, but the bot kept replying in English, so they left confused.\",\"reasoning_steps\":[\"Customer wanted 2 sea-view rooms in Dubai, 21-27 Dec, for a couple plus child, max 1770 MAD/night.\",\"Bot found a fitting option, Pearl Residence JBR, but wrote only in English.\",\"Customer explicitly asked for Arabic or Darija and said they don't understand English.\",\"Bot said 'Sure!' yet kept replying in English; customer said they understood nothing and left.\",\"Not price or availability: the offer fit the budget. Quoted total was 19,560 MAD for 6 nights, 2 rooms.\",\"Recoverable: intent and budget fit were clear, so a Darija follow-up could likely close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 298,
+  "out": 461,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011264,
+ "latency_ms": 5073
+}

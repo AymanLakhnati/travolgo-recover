@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer refused to pay without confirmed availability and a final all-in price, and left saying they would check on their own and maybe come back later.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer refused to pay without confirmed availability and a final all-in price, and left saying they would check on their own and maybe come back later."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer refused to pay without confirmed availability and a final all-in price, and left saying they would check on their own and maybe come back later.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1818,
+  "out": 59,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008452,
+ "latency_ms": 1872
+}

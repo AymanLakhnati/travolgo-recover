@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"halal hotel room in Marrakech, 7 nights 27/12-03/01, 2 people\", \"budget_mad\": 360}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "halal hotel room in Marrakech, 7 nights 27/12-03/01, 2 people",
+  "budget_mad": 360
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"halal hotel room in Marrakech, 7 nights 27/12-03/01, 2 people\", \"budget_mad\": 360}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 443,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.6e-05,
+ "latency_ms": 1488
+}

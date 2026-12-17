@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Casablanca, 28/12 to 01/01, 4 nights, family of 4, budget 1100 MAD\",\"budget_mad\":1100}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "hotel in Casablanca, 28/12 to 01/01, 4 nights, family of 4, budget 1100 MAD",
+  "budget_mad": 1100
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"hotel in Casablanca, 28/12 to 01/01, 4 nights, family of 4, budget 1100 MAD\",\"budget_mad\":1100}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 482,
+  "out": 75,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 1341
+}

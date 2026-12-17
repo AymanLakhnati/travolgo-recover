@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Marina Bay Creek Inn at 11520 dh for 2 rooms from 21/12 to 27/12, despite it exceeding their budget by 150 dh per night, and asked for the payment link.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted Marina Bay Creek Inn at 11520 dh for 2 rooms from 21/12 to 27/12, despite it exceeding their budget by 150 dh per night, and asked for the payment link."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted Marina Bay Creek Inn at 11520 dh for 2 rooms from 21/12 to 27/12, despite it exceeding their budget by 150 dh per night, and asked for the payment link.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 2057,
+  "out": 92,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010068,
+ "latency_ms": 1710
+}

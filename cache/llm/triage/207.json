@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"family-friendly hotel in Dubai, 4 nights, 2 adults, 1 room\",\"budget_mad\":500}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "family-friendly hotel in Dubai, 4 nights, 2 adults, 1 room",
+  "budget_mad": 500
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"family-friendly hotel in Dubai, 4 nights, 2 adults, 1 room\",\"budget_mad\":500}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 358,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 1399
+}

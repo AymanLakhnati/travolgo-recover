@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Marrakech with pool, 3 nights 01/02-04/02, two rooms for one person\",\"budget_mad\":1360}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Marrakech with pool, 3 nights 01/02-04/02, two rooms for one person",
+  "budget_mad": 1360
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Marrakech with pool, 3 nights 01/02-04/02, two rooms for one person\",\"budget_mad\":1360}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 383,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 1570
+}

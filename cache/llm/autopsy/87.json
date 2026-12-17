@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Does the hotel have a pool for kids?\",\"lost_revenue_mad\":2970,\"recoverability\":75,\"summary\":\"The customer was ready to book a within-budget hotel but left after the bot twice failed to answer whether it had a kids' pool.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Marrakech, 10-13 Dec, for two, around 510 MAD per night.\",\"Bot found Majorelle Hotel at 495 MAD per night, within budget, and offered to reserve it.\",\"Customer asked about a kids' pool and said they needed to know before paying.\",\"Bot said it had no information, then told the customer to contact the hotel directly.\",\"Missing info beats price: price was accepted; only the unanswered pool question blocked the booking. 2970 MAD total quoted.\",\"High recoverability: one fact is needed; confirming pool details should close the booking.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "missing_info",
+  "evidence_quote": "Does the hotel have a pool for kids?",
+  "lost_revenue_mad": 2970,
+  "recoverability": 75,
+  "summary": "The customer was ready to book a within-budget hotel but left after the bot twice failed to answer whether it had a kids' pool.",
+  "reasoning_steps": [
+   "Customer wanted 3 nights in Marrakech, 10-13 Dec, for two, around 510 MAD per night.",
+   "Bot found Majorelle Hotel at 495 MAD per night, within budget, and offered to reserve it.",
+   "Customer asked about a kids' pool and said they needed to know before paying.",
+   "Bot said it had no information, then told the customer to contact the hotel directly.",
+   "Missing info beats price: price was accepted; only the unanswered pool question blocked the booking. 2970 MAD total quoted.",
+   "High recoverability: one fact is needed; confirming pool details should close the booking."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSywcKEAgkGAI4AUIIdGhpbmtpbmcSDOZLBYd97ZApi3c6SBoM51sTBmWh68IuwrP3IjC1Oartz/Y/6XCGwyU7xTrJzoxX+tMDQ/nQcM2/r5iWR5pcD9tJiyfGjCC1j2h2hKMq6AZQ/Xa9Pfu5Kkhd5/Ep4B1mIZolzzIeesyDGYkl2XvgzpcekRNvcfwWoTBAaQdMWJsz3O5FW74LIngm3i/GBv5JY/zs471WBwI3Q+qH+k0srG26iEBcezIR/xMtYsS4X8HdD5jw+6XNtfeCHG9VTItkr1Dcjksbl6uoDPOT8YIjD+lBIDEq5dZs2TnC1JgFQVTKZ4+/nY0cbTCQkSErwPXPpcGUIfVblVVgLsGKWQnJs2KYmCrXlbLLeTCD4GmWusG3zHsDCrfCmKY6ybiCPksaLFnoiPBuN6QRMpvQR3hWwzx9yYlm0qnqC93p82KqhM+i0GpvlNnscGkYXiTaqQAtHDINnn26BF3c+0YPIriEsNF5f6OKpiMAWJ6kuVGmxJaR/BIm6GVeAkGD4odbhs/U2/eEIfoteChPL6/oYgpWDvkWw+hWjYG3P9AVrIayQJiGMu5oFLjbQagi5lr7j5NpdaFp3JlG4gmJakfwi89SySeqqB8GLsPCtdyWN1vWkeVyYSfXWxSYzQKOXh30daTLDdg+OpIycvsxaEzSgjT9HCx/XbD6BTDFMrmTfg1zqlToo1G9CR7jNl3fjfzXEif/uf6WmSPeABHBHTQChsCiYvDpmBOwmlWsHuImmBym0sUKcOvBRR+ixcl9iXUH6iFQKa1IV6uCn1aMzs6+AhJLAkgDPbWNm2eaDGZg+f/G/ObZ5THUaHQnrG8lAkBOiiDu4iJPUqVwypsqn1utsl6K1b7CxVdCeZamfzcuQoDqTYYsfjD7FkZ2p0yunzS5tk4kJ7nCFAo9QcsS7NGtHgzd7xCkaoBJdNBzp0rwb6ssC0gapuLF6JuVRSmeUdzi6FsWtTeBGfTIMpi5Hbx/LcGARPjwWmoErU0jPaHh2HZIq6PSYYICtbtEB+BTe8BeSDow7jXnZlRgR5Z46YgCwoDAqc9hQ5IsUlRuqqsxjg1l9nAPXiU5hhmflp7yuxo0lsOz3ruUj4ej+8Mf40ehS5Pv98bnTenBhcFocoWjc3VHFoA2PmPp0ZfaHILnfu1jzcSFfCKYFelt8lf64wKC12+mkHc9DUTqWZAorma8RwknX/AGP505onKvfAYYj/w+HyM093PMsisx9HMbyDB0uJQfwWJNm44npN/lAof7UxaTh9yMc7GjEdehcRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Does the hotel have a pool for kids?\",\"lost_revenue_mad\":2970,\"recoverability\":75,\"summary\":\"The customer was ready to book a within-budget hotel but left after the bot twice failed to answer whether it had a kids' pool.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Marrakech, 10-13 Dec, for two, around 510 MAD per night.\",\"Bot found Majorelle Hotel at 495 MAD per night, within budget, and offered to reserve it.\",\"Customer asked about a kids' pool and said they needed to know before paying.\",\"Bot said it had no information, then told the customer to contact the hotel directly.\",\"Missing info beats price: price was accepted; only the unanswered pool question blocked the booking. 2970 MAD total quoted.\",\"High recoverability: one fact is needed; confirming pool details should close the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 365,
+  "out": 470,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011712,
+ "latency_ms": 5181
+}

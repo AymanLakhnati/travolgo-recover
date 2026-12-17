@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel, 3 nights (5-8 Nov), family of 3 with a kid\",\"budget_mad\":1060}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Istanbul hotel, 3 nights (5-8 Nov), family of 3 with a kid",
+  "budget_mad": 1060
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Istanbul hotel, 3 nights (5-8 Nov), family of 3 with a kid\",\"budget_mad\":1060}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 1511
+}

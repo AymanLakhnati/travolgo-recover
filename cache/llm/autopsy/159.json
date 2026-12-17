@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"allo?? fin mchiti\",\"lost_revenue_mad\":2130,\"recoverability\":58,\"summary\":\"The bot went silent for about 17 hours while the family chased for answers on breakfast and a room hold, and its late reply still ignored their questions.\",\"reasoning_steps\":[\"Family of four wanted a Marrakech room for 3 nights, 11-14/12, at about 800 MAD per night.\",\"Bot found Dar Zitoun at 710 MAD per night but dodged the cancellation policy question.\",\"Customer asked about breakfast and a hold until tomorrow, then chased twice with 'allo?' over 5 hours.\",\"Bot replied 12h later with an apology but answered nothing; the delay outweighs missing_info as the proximate cause.\",\"Quote 'allo?? fin mchiti' shows the waiting; 710 MAD x 3 nights = 2130 MAD at stake.\",\"Moderately recoverable: strong intent and on-budget, but a long silence and unanswered questions hurt trust.\"]}",
+ "data": {
+  "drop_turn": 9,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "allo?? fin mchiti",
+  "lost_revenue_mad": 2130,
+  "recoverability": 58,
+  "summary": "The bot went silent for about 17 hours while the family chased for answers on breakfast and a room hold, and its late reply still ignored their questions.",
+  "reasoning_steps": [
+   "Family of four wanted a Marrakech room for 3 nights, 11-14/12, at about 800 MAD per night.",
+   "Bot found Dar Zitoun at 710 MAD per night but dodged the cancellation policy question.",
+   "Customer asked about breakfast and a hold until tomorrow, then chased twice with 'allo?' over 5 hours.",
+   "Bot replied 12h later with an apology but answered nothing; the delay outweighs missing_info as the proximate cause.",
+   "Quote 'allo?? fin mchiti' shows the waiting; 710 MAD x 3 nights = 2130 MAD at stake.",
+   "Moderately recoverable: strong intent and on-budget, but a long silence and unanswered questions hurt trust."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS4QoKEAgkGAI4AUIIdGhpbmtpbmcSDNSInmUCE/YU0wK2VBoM/XusE8YJTknk6KYSIjDpGA9WqxA5yaSGZC3cuzAgCCDE4WymmWNJhp2bSY/jV2U69C7CgKxeI/2Dvl/zlVkq/gk0kdPtn88iydST7Kxgf4xWsZuS7ZeY/mravc7m7+Q8THLe228TCTXzJ7i5ffdIYkbe+p5ABpAjZFROdWDPaKVyigmUMcLKSC6R3tHh+yj8yn6jc5Qz/FQyGI4o6SvE1sL/uLAg35fvT4seF4mFyrWQKk6fekxijqv+7bRWWKEoQXlEIysjgOCVigyDlLNiO93n9Cs4p9aE1ouRA8dzr4uT9kidY1domF1UrnLoyefl9jbUMMqa2RN+JEEYZIj9QHDdMCPxhaI2jL9cxbKNPy9Pz+FfT7POpCCWVvP39uQU9Xua8DnivBJftMsj6n9NCnfGorE5fCNyCCfn26VjFnKkjKFbGNbYU5+te5+OYXCT4zfjCMoGizX3eRrpWhXu/hRLtbDI/MiTlqqpO0nw5v3E4Mv26+7dvhCbuafCt9KRY2BmO6d3HWzzzmVC8ANKi0cR4CB22p/3T/RdjebMUEydxBHovFsrJzJMUn8XBBFPNBZKWsOfgxO4RR3Pvyt71Gew0pWDpafvf03uYv9j9i04WznVrjlxQc2uWiMnb4raln7lVMPDQOn3UMstHJu9UU1ksB5Lm8Qki0NSwuoHhM9HdcMRgp6yrj0d2g0ipCiaFlbIKoBs1OkxOkuAl44BmNTLAlxpbWf9Kg53JEx2NI+OSgimTEWAa4Z1CV0syrnHLbfrRGW5QQZT2nFPcFr8nHmuL4PtaOeKdK19lz+IyIaS9rMEyxDER9S0bje8RluaZZ8qeBP2b8r3o4FOAAUNxGVKUjLbZPDo0N3VPp7Ex7iYXMKJN2yGck+Ed5rHEib0a4f7H1inuBgmZHqrslj+4KaRpdcv7Dz6XNdr/MdfkbxiPs/JvSC5ayTt/TYR6cG3CeQUGaGQflsFuycsl58cNFmXD9cpCJGYgSdc0KxGMY5HjniP7kVrEDZbQAcR4FbjE9jpWEiRnU1tby6i3bV0udE+gcJiyNc9Ws+ZiQysS+2+6h71/pWTwNq8PrKkdYTHKPu9Z3yp2Ka4EPPDwXUnymDyMLq9KDXqfypVJlFpP2G3k4p4SK+MtQw1G+NWZofUourAK6qzyrzSW/HU8vmJqxn0bgG0pEk4O1f6nfXIXbFABMmRuxoSs4IGiZm5ZhZ4XurCOHFW1nhFFV2NXcdlqZSfkZF9KL3h15a6/jfRQkU3z9maD+5rF3Zk4IZ1MXd2ZGPl3bvVqOqdGkXNrgh0ugs/2dR66H0DqTTrwbg1d77OUJsmKoxPVzrjwcEt0IZLSag/AL4OzgZE4ZUfTyGsFL6NlOsaK1BM+6qU7lLBJPFnaNotNJJTrb+iuRrk9yjrc242T3tvtGLm2esixL2cOG6dHJYTCH2q3SJD9LQtI4jmZ1J4P04Irl41s0K9FSJAb/2UUTnqN1V0d56NFZU4Du7yW318V9ZrxNwWF/qvbf4C9H69yW+1Ny6FFd0vMex6QCheLoDRH8GeIgHK1bUO+yb8rCdxC8wm09LIUFpx0tM9c49zdXNvH6/pVRhhYYltvmXy2ltVz0zdRIGFRHdGt/cjMjGIs7nu3NdNxuOQUaF4uuWX4rQxZQGsAPjEoX/BfetwKHlpiUx3VQ+ZHlSQ8fYyWaLDWe4p82EGEBE7XW8VTGs9OmQDtHUBXhArlwh0abgYCJRiJLPwPU+7Ys5GKQ3OsgbwrTsOQJra7k8NCTOfwFc0hg5bn8TRuo32DF8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"allo?? fin mchiti\",\"lost_revenue_mad\":2130,\"recoverability\":58,\"summary\":\"The bot went silent for about 17 hours while the family chased for answers on breakfast and a room hold, and its late reply still ignored their questions.\",\"reasoning_steps\":[\"Family of four wanted a Marrakech room for 3 nights, 11-14/12, at about 800 MAD per night.\",\"Bot found Dar Zitoun at 710 MAD per night but dodged the cancellation policy question.\",\"Customer asked about breakfast and a hold until tomorrow, then chased twice with 'allo?' over 5 hours.\",\"Bot replied 12h later with an apology but answered nothing; the delay outweighs missing_info as the proximate cause.\",\"Quote 'allo?? fin mchiti' shows the waiting; 710 MAD x 3 nights = 2130 MAD at stake.\",\"Moderately recoverable: strong intent and on-budget, but a long silence and unanswered questions hurt trust.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 480,
+  "out": 658,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015932,
+ "latency_ms": 7277
+}

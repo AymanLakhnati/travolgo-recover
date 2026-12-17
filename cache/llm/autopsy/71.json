@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"غالي مرة 😬 ما عندكم أرخص؟\",\"lost_revenue_mad\":4560,\"recoverability\":58,\"summary\":\"The customer rejected the 1,140 MAD/night quote as too expensive, and the bot only offered to search for a cheaper option instead of presenting one, so the customer left to think it over.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 2 people, 4 nights, budget about 720 per night.\",\"The bot quoted Pearl Boutique at 1,140 MAD per night, well above the stated budget.\",\"Customer objected that it was too expensive and asked for something cheaper.\",\"The bot praised free cancellation and only offered to look for a 3-star, without showing any option.\",\"This is a price issue, not availability: an option was found and its price was rejected.\",\"At stake: 1,140 x 4 = 4,560 MAD. Recoverable with a concrete cheaper offer, though 'I'll think' signals lukewarm intent.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "غالي مرة 😬 ما عندكم أرخص؟",
+  "lost_revenue_mad": 4560,
+  "recoverability": 58,
+  "summary": "The customer rejected the 1,140 MAD/night quote as too expensive, and the bot only offered to search for a cheaper option instead of presenting one, so the customer left to think it over.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai hotel for 2 people, 4 nights, budget about 720 per night.",
+   "The bot quoted Pearl Boutique at 1,140 MAD per night, well above the stated budget.",
+   "Customer objected that it was too expensive and asked for something cheaper.",
+   "The bot praised free cancellation and only offered to look for a 3-star, without showing any option.",
+   "This is a price issue, not availability: an option was found and its price was rejected.",
+   "At stake: 1,140 x 4 = 4,560 MAD. Recoverable with a concrete cheaper offer, though 'I'll think' signals lukewarm intent."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS3AgKEAgkGAI4AUIIdGhpbmtpbmcSDKlScyLDB0S5w4HRYhoMFKmsTgtaXG98viyIIjA/fhc5hpLaZjlVJrkbD+auPU37IX5dpXtX3zfInbnxXfrm5hGRS6C9PXzkEnCsVvEq+QeiHby0S1c4c1vWRFNRUxQlle0cUeKD6FU2rGXz7/BYCeF6LxyN6qnpaDR8sVGp2WYNq46JLJ9DX3UoZ6KGqUSH2Tio0sUy6X79xNZjAAgMwARxxeSF2qPUnc1GZ3tokfHhC68ECHjHwgK3WZESJrkB7PNOP3FY2r6U5U5Jle6iUiFOL+zGwRHxfCrkODrlkq7cv6qsfkdIZLvLEwvfX9GSWwBduMGtz1r8pY1E5kPxIS6IMlJDCZF2lTDY+If83X3EXTxA3awCh+ZPnwkDIFP+zCZ9j5ek6HsQdyhRVkjz2IufJJm1U+KlK7nlRkrHOlFuqTa+tefOQeIiXkx/oXefeN/OqFpywKlQV5dV+Wb2LThtOr3jpGFvfOh6oT9f5ig1Hz3lTH3F0bKF87+6PQGqTO+ZGItGhMbHnW7ycAixvZB54Hasp4kG9r+YExWCt5aMi0xHfsB7uvT+B9Lci+O+bQmrE9zhpFJVdZ81dvt0MWXlBEkTo5LUnr6fKc3iFY1NUXCZv3sXk63tkpq4LDA6roRrI9LnOarCeeM7s37o8LU8dbE+aNJcET7TU+SsYvJcHvtxbNPabMxgyPdlWkY1sf98KPyElKoA3F6VvJHtJAEfjhOfpiqAmHoQWHXOoOUnxbC5faoa769QpPGjEQIWoA4Hp1/Lh4KogtOzZpC2jLkFRjPWnY3LIg96HLBR2gqWZm2Hi8ZVIMrXDNTYdNGka8WZZOipswG+xNDcbXc1AdTZcGExM0EKh+UPIeEBMIt4guLEJunFjW30Cg1QyJDvAlO7EM34e0303W5++lCukY/r4XJh7VD5F6Evfoi7S1w/wMKT/Pn7IPy4Q08AUIvnF8gLG3O7bZhcB59DruSniuB1fAsNYbZd7s4580b8oxMpFp1sTaP3Ec8zzAwHUAXnwMKZhmKiTCXKat/IrPjsGNsj11lzhjqtchXw0u6s2vhLbrPQ4eXDpFTNdNQW2ZJUxPThQ6jQycLb4NneJxgxvJ6V/R3g3rt5gjteqtzztFnh0u/MWNSsRLyT7Y8saHRgvCeTWX/x/Gv90UUziLrkQrtAAtqiY6uKint7ktdnluILCqpEuCVvr+lija1uTg39JbnqHbzr2u9DQGkFX+rvrU3m4UQjMkg5zkqCuuvWJbzU/CPOZ44rSlkFqVaVdt1zboLS5SJkXTFBgpih8ZFwX+55070fy/KE8frO5OXrigIjz/9DjaU+b8LHG4JBzXD4dccdnLA0yo7/eY+XGL/C//ef1gDeGTdwWU2ZTrF1IV0wo5tFcOE0oLnOMIbrCGFSdLosSqU0uRkMZJT3JDZnN5K0oHxGuJqMFDtqRk7ZF6CV2ebO5WWKQtQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"غالي مرة 😬 ما عندكم أرخص؟\",\"lost_revenue_mad\":4560,\"recoverability\":58,\"summary\":\"The customer rejected the 1,140 MAD/night quote as too expensive, and the bot only offered to search for a cheaper option instead of presenting one, so the customer left to think it over.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 2 people, 4 nights, budget about 720 per night.\",\"The bot quoted Pearl Boutique at 1,140 MAD per night, well above the stated budget.\",\"Customer objected that it was too expensive and asked for something cheaper.\",\"The bot praised free cancellation and only offered to look for a 3-star, without showing any option.\",\"This is a price issue, not availability: an option was found and its price was rejected.\",\"At stake: 1,140 x 4 = 4,560 MAD. Recoverable with a concrete cheaper offer, though 'I'll think' signals lukewarm intent.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 377,
+  "out": 553,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01342,
+ "latency_ms": 5918
+}

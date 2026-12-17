@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"واش كاين بيسين ديال الدراري؟\",\"lost_revenue_mad\":2100,\"recoverability\":72,\"summary\":\"The family asked whether the Casablanca hotel had a kids' pool, the bot said it had no details, and the customer left without the answer.\",\"reasoning_steps\":[\"Family of two adults and a child wanted Casablanca, 2 nights, budget about 1250 MAD per night.\",\"Bot found Anfa Beach Hotel at 1050 MAD per night, within budget, and asked to confirm.\",\"Customer asked one concrete question: is there a kids' pool?\",\"Bot admitted it had no details; customer replied 'hmm okay, bye' and left.\",\"Missing info beats price: the price was within budget and never questioned. At stake: 1050 x 2 = 2100 MAD.\",\"Fairly recoverable: one fact about the pool, or a similar hotel with a kids' pool, could close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "واش كاين بيسين ديال الدراري؟",
+  "lost_revenue_mad": 2100,
+  "recoverability": 72,
+  "summary": "The family asked whether the Casablanca hotel had a kids' pool, the bot said it had no details, and the customer left without the answer.",
+  "reasoning_steps": [
+   "Family of two adults and a child wanted Casablanca, 2 nights, budget about 1250 MAD per night.",
+   "Bot found Anfa Beach Hotel at 1050 MAD per night, within budget, and asked to confirm.",
+   "Customer asked one concrete question: is there a kids' pool?",
+   "Bot admitted it had no details; customer replied 'hmm okay, bye' and left.",
+   "Missing info beats price: the price was within budget and never questioned. At stake: 1050 x 2 = 2100 MAD.",
+   "Fairly recoverable: one fact about the pool, or a similar hotel with a kids' pool, could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"واش كاين بيسين ديال الدراري؟\",\"lost_revenue_mad\":2100,\"recoverability\":72,\"summary\":\"The family asked whether the Casablanca hotel had a kids' pool, the bot said it had no details, and the customer left without the answer.\",\"reasoning_steps\":[\"Family of two adults and a child wanted Casablanca, 2 nights, budget about 1250 MAD per night.\",\"Bot found Anfa Beach Hotel at 1050 MAD per night, within budget, and asked to confirm.\",\"Customer asked one concrete question: is there a kids' pool?\",\"Bot admitted it had no details; customer replied 'hmm okay, bye' and left.\",\"Missing info beats price: the price was within budget and never questioned. At stake: 1050 x 2 = 2100 MAD.\",\"Fairly recoverable: one fact about the pool, or a similar hotel with a kids' pool, could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 333,
+  "out": 337,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008924,
+ "latency_ms": 3871
+}

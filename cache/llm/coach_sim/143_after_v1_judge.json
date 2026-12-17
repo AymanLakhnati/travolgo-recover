@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly chose Dar Zitoun Retreat at the offered 710 MAD/night and asked the bot to confirm the 03/12–06/12 booking and send the payment link; the condition they attached (spa included and the child covered) matches what the bot's offer already stated.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly chose Dar Zitoun Retreat at the offered 710 MAD/night and asked the bot to confirm the 03/12–06/12 booking and send the payment link; the condition they attached (spa included and the child covered) matches what the bot's offer already stated."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly chose Dar Zitoun Retreat at the offered 710 MAD/night and asked the bot to confirm the 03/12–06/12 booking and send the payment link; the condition they attached (spa included and the child covered) matches what the bot's offer already stated.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1148,
+  "out": 107,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006732,
+ "latency_ms": 2402
+}

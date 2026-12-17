@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Dubai, 5 nights, couple, two rooms, alcohol-free\",\"budget_mad\":2060}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Dubai, 5 nights, couple, two rooms, alcohol-free",
+  "budget_mad": 2060
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Dubai, 5 nights, couple, two rooms, alcohol-free\",\"budget_mad\":2060}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 372,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 1377
+}

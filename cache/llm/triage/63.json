@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"halal-friendly hotel in Istanbul, 2 nights 1-3 Dec, 2 adults + 1 kid\",\"budget_mad\":800}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "halal-friendly hotel in Istanbul, 2 nights 1-3 Dec, 2 adults + 1 kid",
+  "budget_mad": 800
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"halal-friendly hotel in Istanbul, 2 nights 1-3 Dec, 2 adults + 1 kid\",\"budget_mad\":800}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 400,
+  "out": 71,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 999
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 2 rooms, family of 4, 20-24 December\",\"budget_mad\":1520}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "Marrakech hotel, 2 rooms, family of 4, 20-24 December",
+  "budget_mad": 1520
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 2 rooms, family of 4, 20-24 December\",\"budget_mad\":1520}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 480,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 781
+}

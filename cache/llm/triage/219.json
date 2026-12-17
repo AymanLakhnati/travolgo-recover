@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family hotel in Casablanca, 5 nights, Jan 19-24, family of 4\",\"budget_mad\":430}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "family hotel in Casablanca, 5 nights, Jan 19-24, family of 4",
+  "budget_mad": 430
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family hotel in Casablanca, 5 nights, Jan 19-24, family of 4\",\"budget_mad\":430}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 371,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 885
+}

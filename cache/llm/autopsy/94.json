@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? still waiting for an answer..\",\"lost_revenue_mad\":8715,\"recoverability\":62,\"summary\":\"The customer asked the bot to hold the room and chased twice, but the bot went silent for nearly 15 hours and replied after the hold deadline had passed.\",\"reasoning_steps\":[\"Customer wanted a 7-night solo Marrakech stay with a pool, around 1400 MAD/night.\",\"Bot quoted Riad Yasmine Lodge at 1245 MAD/night but deferred the breakfast question.\",\"Customer asked to hold the room until tonight, then chased twice over five hours.\",\"Bot replied after a 9h37m gap, past the hold deadline; latency, not content, lost the sale.\",\"Customer's quote: '?? still waiting for an answer..'; 8715 MAD total at stake.\",\"Moderately recoverable: price fit, breakfast now answered, but the wife's approval and goodwill are uncertain.\"]}",
+ "data": {
+  "drop_turn": 9,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "?? still waiting for an answer..",
+  "lost_revenue_mad": 8715,
+  "recoverability": 62,
+  "summary": "The customer asked the bot to hold the room and chased twice, but the bot went silent for nearly 15 hours and replied after the hold deadline had passed.",
+  "reasoning_steps": [
+   "Customer wanted a 7-night solo Marrakech stay with a pool, around 1400 MAD/night.",
+   "Bot quoted Riad Yasmine Lodge at 1245 MAD/night but deferred the breakfast question.",
+   "Customer asked to hold the room until tonight, then chased twice over five hours.",
+   "Bot replied after a 9h37m gap, past the hold deadline; latency, not content, lost the sale.",
+   "Customer's quote: '?? still waiting for an answer..'; 8715 MAD total at stake.",
+   "Moderately recoverable: price fit, breakfast now answered, but the wife's approval and goodwill are uncertain."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? still waiting for an answer..\",\"lost_revenue_mad\":8715,\"recoverability\":62,\"summary\":\"The customer asked the bot to hold the room and chased twice, but the bot went silent for nearly 15 hours and replied after the hold deadline had passed.\",\"reasoning_steps\":[\"Customer wanted a 7-night solo Marrakech stay with a pool, around 1400 MAD/night.\",\"Bot quoted Riad Yasmine Lodge at 1245 MAD/night but deferred the breakfast question.\",\"Customer asked to hold the room until tonight, then chased twice over five hours.\",\"Bot replied after a 9h37m gap, past the hold deadline; latency, not content, lost the sale.\",\"Customer's quote: '?? still waiting for an answer..'; 8715 MAD total at stake.\",\"Moderately recoverable: price fit, breakfast now answered, but the wife's approval and goodwill are uncertain.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 411,
+  "out": 348,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009456,
+ "latency_ms": 4133
+}

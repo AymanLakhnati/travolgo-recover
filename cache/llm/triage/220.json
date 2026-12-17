@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in Dubai, 1 night 20-21 Dec, solo traveler\",\"budget_mad\":610}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "hotel in Dubai, 1 night 20-21 Dec, solo traveler",
+  "budget_mad": 610
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in Dubai, 1 night 20-21 Dec, solo traveler\",\"budget_mad\":610}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 298,
+  "out": 57,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.8e-05,
+ "latency_ms": 935
+}

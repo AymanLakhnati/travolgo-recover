@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"family room with sea view in Istanbul, 4 nights, 18-22 Dec, 2 rooms\",\"budget_mad\":850}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "family room with sea view in Istanbul, 4 nights, 18-22 Dec, 2 rooms",
+  "budget_mad": 850
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"family room with sea view in Istanbul, 4 nights, 18-22 Dec, 2 rooms\",\"budget_mad\":850}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 483,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 969
+}

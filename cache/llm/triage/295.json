@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"pool house in Marrakech, 2 nights, couple with child\",\"budget_mad\":650}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "pool house in Marrakech, 2 nights, couple with child",
+  "budget_mad": 650
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"pool house in Marrakech, 2 nights, couple with child\",\"budget_mad\":650}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 467,
+  "out": 51,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 1366
+}

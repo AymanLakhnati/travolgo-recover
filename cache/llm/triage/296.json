@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel, 3 nights 22-25 Dec, 2 adults\",\"budget_mad\":2190}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Dubai hotel, 3 nights 22-25 Dec, 2 adults",
+  "budget_mad": 2190
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel, 3 nights 22-25 Dec, 2 adults\",\"budget_mad\":2190}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 310,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7e-05,
+ "latency_ms": 1472
+}

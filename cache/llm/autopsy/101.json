@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"Pouvez-vous répondre en français svp ? Je ne comprends pas bien l'anglais\",\"lost_revenue_mad\":4850,\"recoverability\":78,\"summary\":\"The French-speaking customer asked the bot to switch to French, the bot kept replying in English, and the customer left saying they understood nothing.\",\"reasoning_steps\":[\"Family of 4 wanted Casablanca, 16-21 November, about 1010 MAD per night, writing in French.\",\"The bot answered in English throughout and found an in-budget 4-star hotel.\",\"Customer explicitly asked for French; the bot replied 'Sure!' but continued in English.\",\"This is language_mismatch, not price: the offer fit the budget, and only language blocked them.\",\"Quoted 970 MAD per night x 5 nights = 4850 MAD at stake.\",\"Highly recoverable: a French follow-up with the same in-budget offer should close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "language_mismatch",
+  "evidence_quote": "Pouvez-vous répondre en français svp ? Je ne comprends pas bien l'anglais",
+  "lost_revenue_mad": 4850,
+  "recoverability": 78,
+  "summary": "The French-speaking customer asked the bot to switch to French, the bot kept replying in English, and the customer left saying they understood nothing.",
+  "reasoning_steps": [
+   "Family of 4 wanted Casablanca, 16-21 November, about 1010 MAD per night, writing in French.",
+   "The bot answered in English throughout and found an in-budget 4-star hotel.",
+   "Customer explicitly asked for French; the bot replied 'Sure!' but continued in English.",
+   "This is language_mismatch, not price: the offer fit the budget, and only language blocked them.",
+   "Quoted 970 MAD per night x 5 nights = 4850 MAD at stake.",
+   "Highly recoverable: a French follow-up with the same in-budget offer should close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"language_mismatch\",\"evidence_quote\":\"Pouvez-vous répondre en français svp ? Je ne comprends pas bien l'anglais\",\"lost_revenue_mad\":4850,\"recoverability\":78,\"summary\":\"The French-speaking customer asked the bot to switch to French, the bot kept replying in English, and the customer left saying they understood nothing.\",\"reasoning_steps\":[\"Family of 4 wanted Casablanca, 16-21 November, about 1010 MAD per night, writing in French.\",\"The bot answered in English throughout and found an in-budget 4-star hotel.\",\"Customer explicitly asked for French; the bot replied 'Sure!' but continued in English.\",\"This is language_mismatch, not price: the offer fit the budget, and only language blocked them.\",\"Quoted 970 MAD per night x 5 nights = 4850 MAD at stake.\",\"Highly recoverable: a French follow-up with the same in-budget offer should close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 312,
+  "out": 333,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00876,
+ "latency_ms": 3933
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel, 4 nights 8-12 Nov, solo traveler, 1 room\",\"budget_mad\":1770}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Dubai hotel, 4 nights 8-12 Nov, solo traveler, 1 room",
+  "budget_mad": 1770
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel, 4 nights 8-12 Nov, solo traveler, 1 room\",\"budget_mad\":1770}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 341,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 1403
+}

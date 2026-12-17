@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel, 3 nights (4-7 Jan), 1 room for family of 4, halal-friendly\",\"budget_mad\":1550}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Dubai hotel, 3 nights (4-7 Jan), 1 room for family of 4, halal-friendly",
+  "budget_mad": 1550
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel, 3 nights (4-7 Jan), 1 room for family of 4, halal-friendly\",\"budget_mad\":1550}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 304,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 952
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Hello?? anyone there\",\"lost_revenue_mad\":3840,\"recoverability\":62,\"summary\":\"The customer agreed to the hotel and asked for a hold until tonight, but the bot went silent for over 17 hours and missed their deadline.\",\"reasoning_steps\":[\"Customer wanted a sea-view Dubai room for 3 adults, 2 nights, at about 1090 MAD a night.\",\"Bot offered Marina Bay Creek Inn at 960 MAD a night, and the customer said it sounded good.\",\"The customer asked for a hold until tonight; the bot stayed silent through two chasers.\",\"The bot replied 12h 54m after the last chaser, past the deadline; slowness, not price, killed it.\",\"A 3840 MAD total was quoted, so that full amount is at stake.\",\"Moderately recoverable: intent was clear, but trust in responsiveness was damaged and the sea-view need is unaddressed.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "Hello?? anyone there",
+  "lost_revenue_mad": 3840,
+  "recoverability": 62,
+  "summary": "The customer agreed to the hotel and asked for a hold until tonight, but the bot went silent for over 17 hours and missed their deadline.",
+  "reasoning_steps": [
+   "Customer wanted a sea-view Dubai room for 3 adults, 2 nights, at about 1090 MAD a night.",
+   "Bot offered Marina Bay Creek Inn at 960 MAD a night, and the customer said it sounded good.",
+   "The customer asked for a hold until tonight; the bot stayed silent through two chasers.",
+   "The bot replied 12h 54m after the last chaser, past the deadline; slowness, not price, killed it.",
+   "A 3840 MAD total was quoted, so that full amount is at stake.",
+   "Moderately recoverable: intent was clear, but trust in responsiveness was damaged and the sea-view need is unaddressed."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSuQgKEAgkGAI4AUIIdGhpbmtpbmcSDCYKzE3vpSvExYyhFRoMistS2UUABGv0vyT5IjCbXXk5vx/4dFGjY2MBZbrrVCfG1azTwqYtvgbPrn3J31DCe29KLHoeYo3BWLo5H2Iq1gfNzkMCepF9paFhKm5W8r1B5x+XVgn/45vUuP5NzAfbJEo/Du0pOTENDjSttrVtu9bcpuZHLwgftsxIT2vAxCTPCwELFvwB0hhoEpRsahjLVw6eVPZWLNO0mh0+OUJz3HYvopgO2Ij78+bfO+tswwjqakMAn8fIvNl0Veso7sB+oA61V4Ta90CVV4tHQVzwZmran3w4qxA3774GXHNr+M9QHbZIzhKlRSP7S+uW3kdbN92ci+tSF21wcifxVDAA5/pfVwgE5O8SJWdWIdUiLbnQ9Jn3Lhj44lZKPSVS6maC7iC4tLQIIk3KCzlQ0ku0I3wJfOsxeRk5zp1DYfKDUcLWdVVQCoW/Os9fkLM56tMVTr77I5Yzx5dqj9kfTBlkvH/T55GQDf8R0kTfgZKmRXIWDsJb6ntrwHvE2H61cXDM0QC9t8V7HPAtZL9cXu4Z+857Q0G002OE2avycdpQOGjbOe8UAqsqtV70vAo91UUbDKmejVFuB37du3HMQnN/RFw5yb+fM57hznk3G1ALFkyPRtdYKdgehOJzci9PhwSlNy5PNMCxU2nrssi9Qt8VuDCXbNM522v/WPA2kBJ6wOIYx0Vhc5Qvr6AIJLgs+xisfwh/8sxat9EkImd6W3zKlrOpWKicOIg+c144Blj+EWuI4Pl0TbDrONW2nPgPX3DYe+261lz3BQqZjpUruPGTqHBsr6d10Vp1f+hWeYYTVIAAWyvo0terHvscp5wJhW9WdDhOSIgxjqmEytf0YU58vhiSGRTZl8j1ksGTIxzGDss2pumjkgyyj/uAqddJax6WzqJvIs+DFLmTRzcuoGidry+/D42+NjzeIvAFrVKOOOrPORiLbaf8OsBt9u8Vp1TJrA9ieSv2h677R+dInJKT+YMgML2UsJ9/vnyI3kYq+oXbFm2Re5yN+TY0ptgubHAcockqQw9HTessd5ZvMJQrzHt0m7lRCtdMhxUQSxDGAw4QFJY03uBk+OBpTDLAlWcXC3ZguDUMWPhpWKnpfyfGXUdf0JXYJbY21NTZauWY5V1QywCZUnWcA99jWXOiDPnFBy/n6LDnb9eLzbmKL3KVKhsTtcNK1+d3V7Y3UbH0icPQpG1fxtetOOzw4KT9koDTfDqbZmaRV5Co4HVRMZdY+n4AI0xW3TBmwQmzcViKB7SpzPus3/qVL9hAmPGLs+SdA1WKHhj0jOP2Hf29ERM7MWdOVXXqhWHwVbCpzAjZlvzW2NQ0bfoKfbz1akBHOmrESh8oTloWDwLyAg8i9FOqRN1ttivRoUGu3GyKABGG5FEWHfWipbnsGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Hello?? anyone there\",\"lost_revenue_mad\":3840,\"recoverability\":62,\"summary\":\"The customer agreed to the hotel and asked for a hold until tonight, but the bot went silent for over 17 hours and missed their deadline.\",\"reasoning_steps\":[\"Customer wanted a sea-view Dubai room for 3 adults, 2 nights, at about 1090 MAD a night.\",\"Bot offered Marina Bay Creek Inn at 960 MAD a night, and the customer said it sounded good.\",\"The customer asked for a hold until tonight; the bot stayed silent through two chasers.\",\"The bot replied 12h 54m after the last chaser, past the deadline; slowness, not price, killed it.\",\"A 3840 MAD total was quoted, so that full amount is at stake.\",\"Moderately recoverable: intent was clear, but trust in responsiveness was damaged and the sea-view need is unaddressed.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 355,
+  "out": 548,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013232,
+ "latency_ms": 5727
+}

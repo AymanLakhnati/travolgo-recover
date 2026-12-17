@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"en\", \"intent\": \"city center hotel in Marrakech, 3 nights 30 Nov-3 Dec, solo traveler\", \"budget_mad\": 340}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "city center hotel in Marrakech, 3 nights 30 Nov-3 Dec, solo traveler",
+  "budget_mad": 340
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"en\", \"intent\": \"city center hotel in Marrakech, 3 nights 30 Nov-3 Dec, solo traveler\", \"budget_mad\": 340}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 399,
+  "out": 68,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 1253
+}

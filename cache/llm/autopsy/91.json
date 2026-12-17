@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"هذا بعيد عن اللي أبيه. ما فيه شي ثاني في وسط المدينة؟\",\"lost_revenue_mad\":5130,\"recoverability\":50,\"summary\":\"The agreed in-budget hotel sold out mid-booking, and the bot's only alternative was 50% over budget, so the customer left to search elsewhere.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Dubai for two, near the beach, max 1140 MAD per night.\",\"Customer accepted Marina Bay Creek Inn at 1055 MAD, but the bot then said it had just sold out.\",\"The bot's only alternative was Coral Boutique at 1710 MAD, far over the stated budget.\",\"The customer rejected the mismatch and asked for other options; the bot said there were none, so it's availability, not price alone.\",\"The last quote was 1710 MAD x 3 nights = 5130 MAD at stake.\",\"Moderately recoverable: intent was strong and the exit polite, but the customer is already searching elsewhere.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "هذا بعيد عن اللي أبيه. ما فيه شي ثاني في وسط المدينة؟",
+  "lost_revenue_mad": 5130,
+  "recoverability": 50,
+  "summary": "The agreed in-budget hotel sold out mid-booking, and the bot's only alternative was 50% over budget, so the customer left to search elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted 3 nights in Dubai for two, near the beach, max 1140 MAD per night.",
+   "Customer accepted Marina Bay Creek Inn at 1055 MAD, but the bot then said it had just sold out.",
+   "The bot's only alternative was Coral Boutique at 1710 MAD, far over the stated budget.",
+   "The customer rejected the mismatch and asked for other options; the bot said there were none, so it's availability, not price alone.",
+   "The last quote was 1710 MAD x 3 nights = 5130 MAD at stake.",
+   "Moderately recoverable: intent was strong and the exit polite, but the customer is already searching elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQStAoKEAgkGAI4AUIIdGhpbmtpbmcSDAI0e6fnlW77bQostBoM9stQf1jj8DocDw6PIjAQMEnuDYdwYXKa/HZVFTgmWZPICQzecgFiD52XjvDr3yCELtalfdv+K8beDleMcB4q0QnSQ9LOnj2gZk/VLKcI8nnB4b7FaegsuRvDJXCy2UVW9EMS0F5zfleWBJnQ2ilCgRiYIGMAAS2mjiuybd4LzTh8hNOoqswoCeJs8WefMLpKYeAtP95isI1dVGqRcwTuqjByZ0OfEIqyr4fo3rAwBOLHBSiUdP0lUQQNf7/BWwSRrXGZ53DXVixEOjytHzz6bNmZUhGCPIEWC4tiujch50MMJRnNvYgH0J3uqPfSmiu5x2xd9HEUsyQp+nN3urOTuuwt+SRC7Vjmx3p09vkTOEJikSCJTlxWqlWwXecD8Kqrg/FNq0qCEm5I9fdg+/jzKhaxKkfPT8yp5QUb9yGBCuxIiy1ZZdSoNvkoQRgGROXqshMD1E9qp/clrX73DoeJF9uCtSj+vwrqpZ/Vti3Zl7NMfNdt7jrOWBwjANwHYCLyShZ5TjnU/DoGikV3DSfysEZoLEpzJ7Oj4nXkl0bcLV42Eo+mz0mOsR06u1OGsbKOkuhlPOURqWqAroLnhun2oq8464U/W92ygdtFXSIDvHfV0B8mI1fk47liDBhkL4lDT2fqp6mOsIvQmrtGQX519A+UEu0gl8Baq7LQUuiuRxPigLZfvBmQ1YQNIuW4qrAvqMRFcoVY6RHCENgz585TM32GnSzBOkvtrSqL/RMHWp9ToS9CCFQPwPo8BLOLcCN5XZZkbsGu5InZv+ou1kwivTXrYYeeW7w9kiH2W8x1LH00KP9a1zHU+kQDBUOQoOSvoAy2McLDu3xo8IP2oGBIPW+7fIcD4nH64HSXhQ8F28nJfAizMGK+2ElSmsjbagzUtjm8j0U5vIH/LRvuY5RDEsOH7+cME61iATRQW7HtygNt89o7dnLan0mbo6askMtJJt/au2fVx5NihMwPHd9gdUHsAqa8ezPchrmLptQb7QSF5S1oxEAEfR32iMSlhWFX6ocPGDcnS/4vrWyOpZKzem52n18bVdbFS7jELF2tS23Yt71UA8+cEun061kaYhYZUq+5L4TbcxtX3g1w170XSbXKdTmbmLSTExNSDenS8q2VRdltW5n5FYx4syTrh9snUW8IZrvIz5uWQZ1qAE/B0h1rsGE2LAiM5W1IuYrypzn0L2AOfQg0WeWX7r8XAdycXCADobHA6Hq75x4claNw5hVptuI9j0aXQvcrW76Lt71cOoQWggnxkDtsP1VeTxbku+NvccaOp1BRpOQlv+X3kjDcpx3gGVxGOaECqBwHJ6vk6w3qpdCfty3qw2EKfP93hTHLmAQ6XNWfurXlDQExZ+jTNG0lQ9sWKJkiDolRTcMd/i0oBcQOOQx44VfkOE/A5ycCE6Pmp8Fyh+jiOa1VgL20Jx91/s6sBreKt7QnptLfRLMvBrJBhUFL4IatvoEobD6dC+9cJQtRoPMKLahjAU5KeHWwzTBlZSvpAe4/UrIj5L4WlQt8oEP7cxpFtjODqiX7qOsRYAIIYVIBvwYLvlxDLjropRECGXcdxiflvFDfhiVXWzv9GZ15DlW6M2lNfaHrfrhbMNn1awZco1wRV8WBbnhjVNPkpJW43Gb8+8f/ywK+cj+hX9KvJEbR4xDyB12cJOQNX3R8Ss8wD32lrSZltBWys2EEUWNpujRXAuB3BqPZY6fNaptyr7NM/3g5fHMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"هذا بعيد عن اللي أبيه. ما فيه شي ثاني في وسط المدينة؟\",\"lost_revenue_mad\":5130,\"recoverability\":50,\"summary\":\"The agreed in-budget hotel sold out mid-booking, and the bot's only alternative was 50% over budget, so the customer left to search elsewhere.\",\"reasoning_steps\":[\"Customer wanted 3 nights in Dubai for two, near the beach, max 1140 MAD per night.\",\"Customer accepted Marina Bay Creek Inn at 1055 MAD, but the bot then said it had just sold out.\",\"The bot's only alternative was Coral Boutique at 1710 MAD, far over the stated budget.\",\"The customer rejected the mismatch and asked for other options; the bot said there were none, so it's availability, not price alone.\",\"The last quote was 1710 MAD x 3 nights = 5130 MAD at stake.\",\"Moderately recoverable: intent was strong and the exit polite, but the customer is already searching elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 482,
+  "out": 660,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01598,
+ "latency_ms": 6465
+}

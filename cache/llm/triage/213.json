@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in Istanbul, 19-22 Dec, 3 nights, 3 adults, 1 room\",\"budget_mad\":810}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "hotel in Istanbul, 19-22 Dec, 3 nights, 3 adults, 1 room",
+  "budget_mad": 810
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in Istanbul, 19-22 Dec, 3 nights, 3 adults, 1 room\",\"budget_mad\":810}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 351,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 1175
+}

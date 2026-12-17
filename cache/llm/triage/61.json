@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 5 nights late November, family of 3, airport shuttle\",\"budget_mad\":480}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Marrakech hotel, 5 nights late November, family of 3, airport shuttle",
+  "budget_mad": 480
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 5 nights late November, family of 3, airport shuttle\",\"budget_mad\":480}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 408,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8e-05,
+ "latency_ms": 898
+}

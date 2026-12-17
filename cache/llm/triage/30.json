@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Casablanca hotel, 7 nights 5-12 Dec, 3 adults, airport shuttle, sea view\",\"budget_mad\":1070}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Casablanca hotel, 7 nights 5-12 Dec, 3 adults, airport shuttle, sea view",
+  "budget_mad": 1070
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Casablanca hotel, 7 nights 5-12 Dec, 3 adults, airport shuttle, sea view\",\"budget_mad\":1070}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 1005
+}

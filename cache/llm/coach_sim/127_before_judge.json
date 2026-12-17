@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly asked to book Golden Dune Residence for 30/11–04/12 (two rooms, 8560 MAD total) and requested the payment link, which is a clear acceptance of a specific hotel and price.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly asked to book Golden Dune Residence for 30/11–04/12 (two rooms, 8560 MAD total) and requested the payment link, which is a clear acceptance of a specific hotel and price."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly asked to book Golden Dune Residence for 30/11–04/12 (two rooms, 8560 MAD total) and requested the payment link, which is a clear acceptance of a specific hotel and price.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1603,
+  "out": 88,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008172,
+ "latency_ms": 2113
+}

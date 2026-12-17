@@ -1,0 +1,33 @@
+{
+ "text": "Breakfast is tagged for hotel 91. Make offer with no discount.",
+ "data": null,
+ "content": [
+  {
+   "text": "Breakfast is tagged for hotel 91. Make offer with no discount.",
+   "type": "text"
+  },
+  {
+   "id": "toolu_01LdNkX9BRM7QspVtN8p9GE8",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 91,
+    "nights": 2,
+    "discount_pct": 0,
+    "rooms": 2
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1887,
+  "out": 148,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01086,
+ "latency_ms": 1820
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"pool hotel in Dubai, 3 nights 25-28 Nov, family of 4\",\"budget_mad\":1730}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "pool hotel in Dubai, 3 nights 25-28 Nov, family of 4",
+  "budget_mad": 1730
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"pool hotel in Dubai, 3 nights 25-28 Nov, family of 4\",\"budget_mad\":1730}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 430,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 1429
+}

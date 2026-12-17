@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"beach hotel in Dubai, 31 Dec-3 Jan, 3 nights, family of 4\",\"budget_mad\":670}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "beach hotel in Dubai, 31 Dec-3 Jan, 3 nights, family of 4",
+  "budget_mad": 670
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"beach hotel in Dubai, 31 Dec-3 Jan, 3 nights, family of 4\",\"budget_mad\":670}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 385,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8e-05,
+ "latency_ms": 967
+}

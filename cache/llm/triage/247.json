@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"solo hotel stay in Marrakech, 17-18 December, budget-conscious\",\"budget_mad\":930}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "solo hotel stay in Marrakech, 17-18 December, budget-conscious",
+  "budget_mad": 930
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"solo hotel stay in Marrakech, 17-18 December, budget-conscious\",\"budget_mad\":930}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 384,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 1241
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"hotel in Casablanca, 18-23 Dec, 2 guests, airport transfer question\", \"budget_mad\": 490}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Casablanca, 18-23 Dec, 2 guests, airport transfer question",
+  "budget_mad": 490
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"ar\", \"intent\": \"hotel in Casablanca, 18-23 Dec, 2 guests, airport transfer question\", \"budget_mad\": 490}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 411,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 1444
+}

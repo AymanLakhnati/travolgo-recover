@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer had agreed to book Skyline Creek Inn at the corrected 5280 MAD total, but the bot could only resend the same failing link, which had been created at the wrong price, so the customer explicitly quit to book elsewhere.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer had agreed to book Skyline Creek Inn at the corrected 5280 MAD total, but the bot could only resend the same failing link, which had been created at the wrong price, so the customer explicitly quit to book elsewhere."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer had agreed to book Skyline Creek Inn at the corrected 5280 MAD total, but the bot could only resend the same failing link, which had been created at the wrong price, so the customer explicitly quit to book elsewhere.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1354,
+  "out": 94,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007296,
+ "latency_ms": 1422
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Hello ?? Quelqu'un ?\",\"lost_revenue_mad\":6990,\"recoverability\":62,\"summary\":\"The customer asked about breakfast and a room hold, then waited over 11 hours while chasing twice; the late reply still ignored both questions.\",\"reasoning_steps\":[\"Family of three wanted an Istanbul hotel for 3 nights, 22-25 Nov, with an airport shuttle and a budget near 2460 MAD.\",\"The bot quoted Karakoy Residence at 2330 MAD per night, within budget, and the customer engaged with follow-up questions.\",\"The customer asked about breakfast and a hold, then chased twice ('Allô ?', 'Quelqu'un ?') across gaps of nearly 4.5 hours.\",\"The bot replied 6h53m later and never answered the breakfast or hold question; latency beats missing_info as the dominant failure.\",\"The quoted total was 6990 MAD for 3 nights in 1 room, all lost.\",\"Recovery is moderately likely: the price fit, but the customer may have booked elsewhere during the long silence.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "Hello ?? Quelqu'un ?",
+  "lost_revenue_mad": 6990,
+  "recoverability": 62,
+  "summary": "The customer asked about breakfast and a room hold, then waited over 11 hours while chasing twice; the late reply still ignored both questions.",
+  "reasoning_steps": [
+   "Family of three wanted an Istanbul hotel for 3 nights, 22-25 Nov, with an airport shuttle and a budget near 2460 MAD.",
+   "The bot quoted Karakoy Residence at 2330 MAD per night, within budget, and the customer engaged with follow-up questions.",
+   "The customer asked about breakfast and a hold, then chased twice ('Allô ?', 'Quelqu'un ?') across gaps of nearly 4.5 hours.",
+   "The bot replied 6h53m later and never answered the breakfast or hold question; latency beats missing_info as the dominant failure.",
+   "The quoted total was 6990 MAD for 3 nights in 1 room, all lost.",
+   "Recovery is moderately likely: the price fit, but the customer may have booked elsewhere during the long silence."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSxwkKEAgkGAI4AUIIdGhpbmtpbmcSDIGOLSvRoejp6TwHMBoMfCIlJJmhlygHJVLoIjDojqVRYfJ5Cb2iIti04phaWyn9mWXFpK3aEvRgDKC4YesdVSD30e/T07SoqKCVQQcq5Ai1DmvTTJvsrQX7V3VH7KV/O+4kAFUy57uA2J8gAHXeljbL04S+TjDau2ZpPITYIAVQxz01GzsocY4jEuQzHR4Nz4sPRL95KhS+ez/T+vt/dcQELM3+IiS0vWH35rNC+VNoGIgi4paSFFCpeD9eGnwrnSkX2Qy8r1iAtqMIEQkS6jGmfCZdoY9MTSke1QmzJSRlGU0aWnTc9WBLelZzqJ2bdGVb+tgHIwDUzxPFvBjEnUPbwid3iNamIdyB6EUoh1sdd1OHI2px3lAji2d7em71p7wpuaml5Ffwp0RJ7WOp4yi7ExAAohW2157yspulg64odLFGY5HDU5upuOprvT+tsGs/ftwYIVd7jzDpeSEZmtSRJCWTII/nBP2utQJLgbXKPu4fAQi0mkJOJs/cpaIaXvFh1m+lry+9jUPrzR2YEFrezEI+Zt6MgJgNsxwblXZEZFrpeCQuP5JiRYKn7JK2APb+SRw0H5JC034bLe8pFxl1wZlZctKxOjOV0qL4TGtNT+RNCvUkFxLvE28Tv8wBIM88mc4cWlbRQHeJELzaRojZvDg8qImjVI/0hfDnTDx2y9W3xsnR03+P3qUJrO/NJBMztzb0ykPQBNLSBbpI+vcDQMh8UKxI7V1w3TU7SvBjr4FJGIs0LUPR2LM+HzB/q8khAixOelFYmlUusIPYfboigSA0nMkk7zvjKPbOY7/FVqDG4BjPkFoUdxQePU/v8oS2Yo7fG1IuAm8IqlHS+IJ8Ea5UvVAJ9s+nMQ4huUGj+0XcLLg7TDDQPtMIIN7OOv7JasHAqtMbhBUc3DlW4hw8gfW/K0L07qDlb7mMFzIdRyju+uz8C0x1jrm9DBFHnnFsWws6Hn3kRSk8mVcf6gkFGzoxG6tGzsQwfcGcMm2kxlK3XIcQA5OJmNiktgPcwCsxxIwQNfsFt4f8zFuEjMVi4xlLRpcCnmQovixm8Tc4LltQWIC+HXDryotfHuEaEO7eIh4J0Z+M7+WpkNnLDexh46MvynxH0TDg/H2ihlZPFRWMd9Qzj3zcgCu51asfmbScxHmzBqfF08tEWwTPb9Z11RdJiRfSruIOTf0SrpE5aPIUK4GPIBqJZPsWMfd0laHn8LOxCN2HK3TJg2pX03Yw75dJQJbwUlt87QvhOnBvVBR2RteN25xP0OoGgvzYadGYzqdfFHBnFCTW7OYiGJprtt1xKd3DI4v+EQqe/v1PL0x59tNA35QZEK9jKXXJhAqcN1oQojIygF5yX6BLMrB4bV/XwD4fn+e1z7lSksoPy9cDxRhFz8shxxkKcFb93uXYD1qWw8uG3vfzQTqTTQdHsb0HPnE6Jb0a71TfTYy6nHDq2Y3VbvcvteDhNfffAn0NSV/AKEqsG4mkQGxXA8eZfrjggLYooy/sWRUNeNUIc/gvUqSB6RLKXpqXtU9bBiWBbi+eeFtQ/Lm6c5SFq1URf7NA6D58krUABDwGcjHW7n8es+fMvVNmi1tpsnFOzqBvLBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Hello ?? Quelqu'un ?\",\"lost_revenue_mad\":6990,\"recoverability\":62,\"summary\":\"The customer asked about breakfast and a room hold, then waited over 11 hours while chasing twice; the late reply still ignored both questions.\",\"reasoning_steps\":[\"Family of three wanted an Istanbul hotel for 3 nights, 22-25 Nov, with an airport shuttle and a budget near 2460 MAD.\",\"The bot quoted Karakoy Residence at 2330 MAD per night, within budget, and the customer engaged with follow-up questions.\",\"The customer asked about breakfast and a hold, then chased twice ('Allô ?', 'Quelqu'un ?') across gaps of nearly 4.5 hours.\",\"The bot replied 6h53m later and never answered the breakfast or hold question; latency beats missing_info as the dominant failure.\",\"The quoted total was 6990 MAD for 3 nights in 1 room, all lost.\",\"Recovery is moderately likely: the price fit, but the customer may have booked elsewhere during the long silence.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 455,
+  "out": 640,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015472,
+ "latency_ms": 6710
+}

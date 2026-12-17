@@ -1,0 +1,49 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQShwcKEAgkGAI4AUIIdGhpbmtpbmcSDHglfrVeFokZflsaJxoMkEz1WQ8Ladh9r8FkIjCFvn29RBks3IkggOOLAr0n08BcK1ZY1mk205hzsFlt5hl6WAdkHf4I9IBNSRE+dMcqpAYHR3jWd7IxRI7hEAiWKIiRWH1d+Bz30mhql3P16yaN+I8ZqvnRYFTniW/SZ/hIp8NUVdF559pWIq3buhErRFlowuNHkAAUAiAA7FuyCff4khYuJs+Nn1H/nLYp48F28k18u6ygLea171TpfyaIvml07hL6MY/B3i5hdImBE0MIze2evy8GvP9xPr77uBYfoWaSzYrjT3iLK+rFi2V4g2vmhhaoBr2A9Us5bLPIid7RyoFVfKylcTOmiDehneHpFhLreaa3R1ypBA/3t7OmNC93SJIOYQtSF7pC38i9Ey98erreeTLVRp+irSZW1Thr21gTL0Twio/5pQ3c6O5d/Lw7/lZjXVC/QXw2FkQ+/nSxx0jFGUok1E4nx1gJSRomGZUgzhfXoZe1pNjlWm25tQ6bLnBWbf/ymrLfI7HxWUcWqycSE5lQULFcij+JQVoAa2yzoLMm0UDOmndSDxNA2MAZZokl35qAVoFiva/1UJYDdU2/TV7zV/8OjG+ujmxSS/NTMZz6Tz/v6TyyE4LIMUYgMlu1EvHnZtSOiUilccCxj71qz+V3k99++EdjGxMURgpLs3uYbiUq3fgz/AwQI5a3tTExRfU82cIKFVbRCKFIUAGsbZLQsi/7nxq65SWThu5BatsdJxxO/mvrfG6hsfkw/8lHrXZCwL3oa/kMYI987KqgKS1DlazY3ZSi2t/DglCJINtz0XdMvhiMNwLnB2JybvFbtZCCXAjQGyE/jXti2J1C5OYQ/47uGkenG+8usbNezb1/sMyyfDlur95LW3EfUTC+vICgVHGnvORgCbDn8P+ApDULKW2zLH4dVvQ9RRf9rTFm35glqtBLed3zp5/d8XdWo4YBY1Xl6ATbUPQMm2qX9VPdFNM9u8oLozAMuKcmKh+bj/RDBXLVqBtW6boscUeAwGiRvIKYJZ9nzFHmCoSpEWoMr0JaA7frG6sZmlbGBi5kKQFlDcwllgPiVY7e49bkb7yXHz9DBxUAeXfB58a1aDrvkoUQmAh9pMvVeuYnmoB/rfYDQh+4ooenogd0qPZ64lV1Rv5aOx9SO1vy3uf7acsYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_012R5Ei55Xpff1m8TSwszcf3",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Marrakech",
+    "max_price": 3230,
+    "limit": 10
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01QpXYfMQ1n68zkwy11NVzUs",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Marrakech",
+    "max_price": 3230,
+    "tags": [
+     "family"
+    ],
+    "limit": 10
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 758,
+  "out": 351,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010404,
+ "latency_ms": 3969
+}

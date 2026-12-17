@@ -1,0 +1,48 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQS/gUKEAgkGAI4AUIIdGhpbmtpbmcSDESd6/AycwfL+JqBERoMKEKLQtscZmmtGY1hIjAVLnM44zJhncD6Q6LuXzpMDADKGLb+RAklIAmilQZjMR7JaLuQlZK3SSYevUwD/D8qmwV7j0qxg8VxYNazqax4iePlXrRoOl9dCWBWOA8EwyqrVPrZzu9yTzDWgkD0M8Z7lm80dObbbcBtkqWDB0KccaS6SoxplTIi3Vkr3Gf5bCuqkofQ7MwX7mt90hhkz23IfYmIgN32751uhTPqDZnrb7ebI5VAI5Z3kH14ZPjEKQ5LjBOSoRoyhQHYVK7LLAhq6V/cYVhgpG+BdNY7iPLwKzJheYjZ+C8GO2RPyME+pD8yRpx38pGL8ijlUnRh2hg4349ZyfhJAgtL6/3gnfGXWqnuLbh1vFx7DWhw1waF5ux0h6/4oQo/Om5BxtKuy0wwGLuo/ZGy15YhcKoD56EznpqsL6TmRB5fEcgW5bINvvheA7CFZpspJTl6BCmHjNDEMXGWs+7BGdH+qVoThRp8FhBkkZBcmYzQGf5eWPaq2w5Vgjow8l/v//0uSkB/vtkHYJLohHMmVCjiWR/0Qa2oJBVkJcd4z6eSebPsOxQNYagcQCNdxjYRcfx9+rPyzm0k8aOdpYadsogbL/9Vyfnut6oYZIK0QHDmPYc/XeWEmyyK9aDeey+SUcmIOmgG/MfUsmO22QCGbhzM5mYbV9WHbTZ0QouyyxIYusWsti9r1beE/7jcULPxlqRF5YtflR7oFQLaHrpowESJHRAdUnAgSXHjkdj5Qp5/dBE74694EZ8v4ebwMr6z5uyLkQhKCjQdQRH3OPue7dq+bGcztkKdbxjD4J1cScR//y91xX15cG6tz9iX9nbEg7ovaYWEn2X+NGBE/eTTrxuYNGO6rTFziPjKEcl/pWntOH49aMLUoCC250rQJU9mCRH7F8cZuLQz2McB4jlqpWQqVTlpdTWasc7dlwiu0j2CO5rgz/UzwDXOICDrBDbRACmV7eCCGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01C6ru9DgrPoDVfbHcCwpJF6",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "tags": [
+     "halal",
+     "pool"
+    ],
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01SFZR3YgKg6guTCLmCh9g5Q",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "name_contains": "Oasis Beach"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 732,
+  "out": 254,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00836,
+ "latency_ms": 2842
+}

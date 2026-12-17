@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca hotel with pool, 3 nights 24-27 Dec, 2 rooms for one person\",\"budget_mad\":940}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Casablanca hotel with pool, 3 nights 24-27 Dec, 2 rooms for one person",
+  "budget_mad": 940
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Casablanca hotel with pool, 3 nights 24-27 Dec, 2 rooms for one person\",\"budget_mad\":940}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 363,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 1104
+}

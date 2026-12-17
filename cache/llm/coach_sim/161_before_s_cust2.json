@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok but that's a lot of running around for me 😅 if you can't confirm room for 4 or cancellation I can't book yet. I'll ask the hotel myself and maybe come back, thanks anyway\",\"status\":\"left\"}",
+ "data": {
+  "message": "ok but that's a lot of running around for me 😅 if you can't confirm room for 4 or cancellation I can't book yet. I'll ask the hotel myself and maybe come back, thanks anyway",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok but that's a lot of running around for me 😅 if you can't confirm room for 4 or cancellation I can't book yet. I'll ask the hotel myself and maybe come back, thanks anyway\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1403,
+  "out": 79,
+  "cache_read": 1109,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007414,
+ "latency_ms": 1833
+}

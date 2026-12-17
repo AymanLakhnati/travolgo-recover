@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"spa hotel in Istanbul, 3 nights 05/11-08/11, 3 guests\",\"budget_mad\":330}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "spa hotel in Istanbul, 3 nights 05/11-08/11, 3 guests",
+  "budget_mad": 330
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"spa hotel in Istanbul, 3 nights 05/11-08/11, 3 guests\",\"budget_mad\":330}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 1338
+}

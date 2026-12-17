@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"family room in Casablanca, 10-13 Dec, 3 nights, adult and child\",\"budget_mad\":750}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "family room in Casablanca, 10-13 Dec, 3 nights, adult and child",
+  "budget_mad": 750
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"family room in Casablanca, 10-13 Dec, 3 nights, adult and child\",\"budget_mad\":750}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.3e-05,
+ "latency_ms": 1434
+}

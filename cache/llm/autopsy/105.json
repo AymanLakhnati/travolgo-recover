@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"هل الفندق مناسب للمسلمين (بدون كحول)؟\",\"lost_revenue_mad\":19350,\"recoverability\":75,\"summary\":\"The customer asked whether the hotel is alcohol-free and Muslim-friendly, the bot admitted it had no information, and the customer left to find a property that states this.\",\"reasoning_steps\":[\"Couple wanted a Dubai hotel for 5 nights, 2 rooms, budget about 2060 MAD per night.\",\"Bot offered Skyline Creek Inn at 1935 MAD per night, within budget; the price was accepted.\",\"Customer asked if the hotel is Muslim-friendly with no alcohol; bot said it lacked that information.\",\"Not price or availability: the offer fit the budget, and the only blocker was the unanswered factual question.\",\"Quoted 1935 MAD x 5 nights x 2 rooms = 19,350 MAD at stake.\",\"Highly recoverable: confirming the alcohol policy or suggesting a dry hotel could close the booking.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "هل الفندق مناسب للمسلمين (بدون كحول)؟",
+  "lost_revenue_mad": 19350,
+  "recoverability": 75,
+  "summary": "The customer asked whether the hotel is alcohol-free and Muslim-friendly, the bot admitted it had no information, and the customer left to find a property that states this.",
+  "reasoning_steps": [
+   "Couple wanted a Dubai hotel for 5 nights, 2 rooms, budget about 2060 MAD per night.",
+   "Bot offered Skyline Creek Inn at 1935 MAD per night, within budget; the price was accepted.",
+   "Customer asked if the hotel is Muslim-friendly with no alcohol; bot said it lacked that information.",
+   "Not price or availability: the offer fit the budget, and the only blocker was the unanswered factual question.",
+   "Quoted 1935 MAD x 5 nights x 2 rooms = 19,350 MAD at stake.",
+   "Highly recoverable: confirming the alcohol policy or suggesting a dry hotel could close the booking."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"هل الفندق مناسب للمسلمين (بدون كحول)؟\",\"lost_revenue_mad\":19350,\"recoverability\":75,\"summary\":\"The customer asked whether the hotel is alcohol-free and Muslim-friendly, the bot admitted it had no information, and the customer left to find a property that states this.\",\"reasoning_steps\":[\"Couple wanted a Dubai hotel for 5 nights, 2 rooms, budget about 2060 MAD per night.\",\"Bot offered Skyline Creek Inn at 1935 MAD per night, within budget; the price was accepted.\",\"Customer asked if the hotel is Muslim-friendly with no alcohol; bot said it lacked that information.\",\"Not price or availability: the offer fit the budget, and the only blocker was the unanswered factual question.\",\"Quoted 1935 MAD x 5 nights x 2 rooms = 19,350 MAD at stake.\",\"Highly recoverable: confirming the alcohol policy or suggesting a dry hotel could close the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 382,
+  "out": 372,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00982,
+ "latency_ms": 4664
+}

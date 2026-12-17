@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach-area room in Dubai, 3 nights, couple, max 1280 MAD/night\",\"budget_mad\":1280}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "beach-area room in Dubai, 3 nights, couple, max 1280 MAD/night",
+  "budget_mad": 1280
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach-area room in Dubai, 3 nights, couple, max 1280 MAD/night\",\"budget_mad\":1280}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 392,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8e-05,
+ "latency_ms": 1205
+}

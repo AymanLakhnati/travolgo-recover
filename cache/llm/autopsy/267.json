@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"485 f lila ghali bzaf. chfit wahed b7alha b 390 f Booking\",\"lost_revenue_mad\":2425,\"recoverability\":50,\"summary\":\"The customer rejected the 485 MAD/night offer as too expensive, cited a cheaper Booking price, and left after the bot defended the rate instead of offering a cheaper option.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca with a pool for 5 nights, budget about 310 MAD/night.\",\"Bot offered Maarif Hotel at 485 MAD/night, well over budget, and never confirmed the pool.\",\"Customer called it too expensive and cited a 390 MAD rate on Booking; the bot defended free cancellation.\",\"Price beats poor alternatives: an option was found, and the customer rejected its price explicitly.\",\"At stake: 485 MAD x 5 nights = 2,425 MAD; the bot only vaguely offered another hotel.\",\"Moderately recoverable: a pool hotel near 390 MAD or matching Booking could win back this price-shopper.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "485 f lila ghali bzaf. chfit wahed b7alha b 390 f Booking",
+  "lost_revenue_mad": 2425,
+  "recoverability": 50,
+  "summary": "The customer rejected the 485 MAD/night offer as too expensive, cited a cheaper Booking price, and left after the bot defended the rate instead of offering a cheaper option.",
+  "reasoning_steps": [
+   "Customer wanted a single room in Casablanca with a pool for 5 nights, budget about 310 MAD/night.",
+   "Bot offered Maarif Hotel at 485 MAD/night, well over budget, and never confirmed the pool.",
+   "Customer called it too expensive and cited a 390 MAD rate on Booking; the bot defended free cancellation.",
+   "Price beats poor alternatives: an option was found, and the customer rejected its price explicitly.",
+   "At stake: 485 MAD x 5 nights = 2,425 MAD; the bot only vaguely offered another hotel.",
+   "Moderately recoverable: a pool hotel near 390 MAD or matching Booking could win back this price-shopper."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSowcKEAgkGAI4AUIIdGhpbmtpbmcSDL69oL+rXjy537jYkRoM7DMn1pQVVbSSOHY7IjDVRHyyl7FQzhn/Hhfg7M1Axqtya+LUBAUOOP0hVEd7Em7M4IP5aNlOFyd3+5Nx15gqwAaTxYLwwNS8nxFpvx7ORHRq2eOQmmccbruKx5biFy6l+1ZTMr8bm8i5qmKFI8E/YyUBOgIx0hFL/So7aIOAcuCXqfy9l3imWNme0njBE7OYWf8cX+UuilSdZsDxp2mdHsux7HTxoC5AzCHuYB7brHSt5y0sfeqRU4sNkg6pLdly00wtD9IzFNpgJ7NBFB2tEuG+lg+nnSEeaiRs49/KlIqJkgwj30Xqz1292K89dfAygbwO0fDgUe8LQcE4dE/M4X3/VS2Ejr/DYYYOFlGv8mWiSJDzDeD3qHL4NwlAQtG/0dQVxU5PiJozvNwuxY/0YJoZEYVnw+y5rCM4XToCBP2GhqIv8cRyLXUjb7nlY10GKGNq0JXfTBdn77HcPfahkjIt6mKCUaQ6j0JCTcbrdPfc2VkF4HWV/c0DDsQlPp5nM7FA8xrDa/eQOMriDRUTHyvz3QECFxa1U/8NFQQ7nYaoCa8kvlV5q541g6gTcqXR4ebmLZuK7FTrXzqGCUpt74vrXYJsJMKxcsqlI0YzpHRHWl1jZhPxenYQhxOBymyORmD5+HFKdzJTTmHgjQHnICMvMlkPU5VMNP9YDbgcs3jl374+m/iS60EojnypPNANkLrs0dOg/q90HLK+miL+fJm7tA/1TQRW9+UkuWL7OdXAQ8NBjLpb0MGWaQQlNu5xt/VEBqEDj/rLV3F27L56tRxorAxfrwhdCMIAcrlNcYeqfBmHs91cdLuyj7Iz6uOGgAY+buv0UKma09ISbWEnAbsFUM9kOggF/R0NoaA13gce1qWqOeFIFOIQ9lBNnLErlFiAbnJp67MgjAZUPDBOZOGYU3cJM2g/ES2/13pEVB7zqhpOtWHv2PuOYmWZz1064glMvk4QWLkk9SDhlhnvKQk0pJ/YfmgF+xASpauyc5v1eO2T0MT9rFjs6hXgO191G1kKM5JTWUD4XON1NjCMtZJ764m86Bnu5r0YH7nKB+Fq5j6UA7Ua7RgG/JTFdOh2WODt3rhUzu20tiAARjJZbglemly7s05Nuc5UwvAfSMd5e9cG+KS+iYGHqFVEmOTrVpA5n2mZ6GaspMZf8qMDhd5ruIw7mtSQm912KVUtrFE+GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"485 f lila ghali bzaf. chfit wahed b7alha b 390 f Booking\",\"lost_revenue_mad\":2425,\"recoverability\":50,\"summary\":\"The customer rejected the 485 MAD/night offer as too expensive, cited a cheaper Booking price, and left after the bot defended the rate instead of offering a cheaper option.\",\"reasoning_steps\":[\"Customer wanted a single room in Casablanca with a pool for 5 nights, budget about 310 MAD/night.\",\"Bot offered Maarif Hotel at 485 MAD/night, well over budget, and never confirmed the pool.\",\"Customer called it too expensive and cited a 390 MAD rate on Booking; the bot defended free cancellation.\",\"Price beats poor alternatives: an option was found, and the customer rejected its price explicitly.\",\"At stake: 485 MAD x 5 nights = 2,425 MAD; the bot only vaguely offered another hotel.\",\"Moderately recoverable: a pool hotel near 390 MAD or matching Booking could win back this price-shopper.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 383,
+  "out": 524,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012864,
+ "latency_ms": 5352
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"family-friendly hotel in Istanbul, 26-31 Dec, 5 nights, 3 adults\",\"budget_mad\":2310}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "family-friendly hotel in Istanbul, 26-31 Dec, 5 nights, 3 adults",
+  "budget_mad": 2310
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"family-friendly hotel in Istanbul, 26-31 Dec, 5 nights, 3 adults\",\"budget_mad\":2310}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 314,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.4e-05,
+ "latency_ms": 850
+}

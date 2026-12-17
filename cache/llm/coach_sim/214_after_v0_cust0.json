@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok, vous avez quoi d'autre alors ? quelque chose de comparable à Kasbah Suites, dans mon budget ?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "ok, vous avez quoi d'autre alors ? quelque chose de comparable à Kasbah Suites, dans mon budget ?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok, vous avez quoi d'autre alors ? quelque chose de comparable à Kasbah Suites, dans mon budget ?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 470,
+  "out": 61,
+  "cache_read": 1026,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003305,
+ "latency_ms": 1372
+}

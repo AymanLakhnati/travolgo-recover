@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"beach hotel in Casablanca with pool, 4 nights 20/11-24/11, family of 4\",\"budget_mad\":880}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "beach hotel in Casablanca with pool, 4 nights 20/11-24/11, family of 4",
+  "budget_mad": 880
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"beach hotel in Casablanca with pool, 4 nights 20/11-24/11, family of 4\",\"budget_mad\":880}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 391,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 989
+}

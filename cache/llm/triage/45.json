@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"family house in Marrakech, 26/11-29/11, 3 nights, family of 4, halal\",\"budget_mad\":1760}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "family house in Marrakech, 26/11-29/11, 3 nights, family of 4, halal",
+  "budget_mad": 1760
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"family house in Marrakech, 26/11-29/11, 3 nights, family of 4, halal\",\"budget_mad\":1760}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 540,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 986
+}

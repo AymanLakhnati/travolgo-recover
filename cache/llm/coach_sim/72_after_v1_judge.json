@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"After the original hotel sold out, the customer explicitly agreed to book Coral Residence at the listed 1520 MAD/night for 13-17 Nov for 2 adults, which counts as accepting both the hotel and the price.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "After the original hotel sold out, the customer explicitly agreed to book Coral Residence at the listed 1520 MAD/night for 13-17 Nov for 2 adults, which counts as accepting both the hotel and the price."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"After the original hotel sold out, the customer explicitly agreed to book Coral Residence at the listed 1520 MAD/night for 13-17 Nov for 2 adults, which counts as accepting both the hotel and the price.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 888,
+  "out": 89,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005332,
+ "latency_ms": 2180
+}

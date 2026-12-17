@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Casablanca, 3 nights 12-15 November, couple\",\"budget_mad\":1120}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Casablanca, 3 nights 12-15 November, couple",
+  "budget_mad": 1120
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Casablanca, 3 nights 12-15 November, couple\",\"budget_mad\":1120}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 333,
+  "out": 56,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.1e-05,
+ "latency_ms": 741
+}

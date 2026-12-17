@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"spa hotel in Marrakech, 1 night, 21-22 Dec, 3 adults\",\"budget_mad\":810}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "spa hotel in Marrakech, 1 night, 21-22 Dec, 3 adults",
+  "budget_mad": 810
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"spa hotel in Marrakech, 1 night, 21-22 Dec, 3 adults\",\"budget_mad\":810}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 347,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 870
+}

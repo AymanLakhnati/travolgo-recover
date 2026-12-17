@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer first agreed to Kasbah Suites, but after the bot's contradictory availability claims and its inability to confirm availability or whether the child was included in the price, they explicitly declined to book and left to look elsewhere.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer first agreed to Kasbah Suites, but after the bot's contradictory availability claims and its inability to confirm availability or whether the child was included in the price, they explicitly declined to book and left to look elsewhere."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer first agreed to Kasbah Suites, but after the bot's contradictory availability claims and its inability to confirm availability or whether the child was included in the price, they explicitly declined to book and left to look elsewhere.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 2051,
+  "out": 89,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009984,
+ "latency_ms": 1699
+}

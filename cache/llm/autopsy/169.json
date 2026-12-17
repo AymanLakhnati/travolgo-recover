@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"that's way over my budget tbh, 700 was my max\",\"lost_revenue_mad\":5460,\"recoverability\":62,\"summary\":\"The customer rejected the 910 MAD/night quote against a 700 MAD max, and the bot refused a discount without offering a cheaper alternative.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel with a spa, 3 nights, 2 adults plus a kid, at about 700 MAD per night.\",\"The bot quoted Habous Beach Hotel at 910 MAD per night, 30% over the stated budget.\",\"The customer objected and asked for a discount; the bot said no and never sent cheaper options.\",\"Options were found and their price was rejected, so this is price_too_high, not no_availability.\",\"Quoted total was 5460 MAD (910 x 3 nights x 2 rooms), all of it lost.\",\"Moderately recoverable: interest is real, and a spa hotel under 700 MAD could win it back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "that's way over my budget tbh, 700 was my max",
+  "lost_revenue_mad": 5460,
+  "recoverability": 62,
+  "summary": "The customer rejected the 910 MAD/night quote against a 700 MAD max, and the bot refused a discount without offering a cheaper alternative.",
+  "reasoning_steps": [
+   "Customer wanted a Casablanca hotel with a spa, 3 nights, 2 adults plus a kid, at about 700 MAD per night.",
+   "The bot quoted Habous Beach Hotel at 910 MAD per night, 30% over the stated budget.",
+   "The customer objected and asked for a discount; the bot said no and never sent cheaper options.",
+   "Options were found and their price was rejected, so this is price_too_high, not no_availability.",
+   "Quoted total was 5460 MAD (910 x 3 nights x 2 rooms), all of it lost.",
+   "Moderately recoverable: interest is real, and a spa hotel under 700 MAD could win it back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"that's way over my budget tbh, 700 was my max\",\"lost_revenue_mad\":5460,\"recoverability\":62,\"summary\":\"The customer rejected the 910 MAD/night quote against a 700 MAD max, and the bot refused a discount without offering a cheaper alternative.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel with a spa, 3 nights, 2 adults plus a kid, at about 700 MAD per night.\",\"The bot quoted Habous Beach Hotel at 910 MAD per night, 30% over the stated budget.\",\"The customer objected and asked for a discount; the bot said no and never sent cheaper options.\",\"Options were found and their price was rejected, so this is price_too_high, not no_availability.\",\"Quoted total was 5460 MAD (910 x 3 nights x 2 rooms), all of it lost.\",\"Moderately recoverable: interest is real, and a spa hotel under 700 MAD could win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 350,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009248,
+ "latency_ms": 3806
+}

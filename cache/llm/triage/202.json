@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"sea-view room in Dubai, 1 night, 2 adults and a child, halal-friendly hotel\",\"budget_mad\":1650}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "sea-view room in Dubai, 1 night, 2 adults and a child, halal-friendly hotel",
+  "budget_mad": 1650
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"sea-view room in Dubai, 1 night, 2 adults and a child, halal-friendly hotel\",\"budget_mad\":1650}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 557,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.8e-05,
+ "latency_ms": 1447
+}

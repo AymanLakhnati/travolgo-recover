@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok the new price is better thanks. but the page errors before I even get to put card details, so it's not my card. is there another way to pay? like paying at the hotel or a different link?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "ok the new price is better thanks. but the page errors before I even get to put card details, so it's not my card. is there another way to pay? like paying at the hotel or a different link?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok the new price is better thanks. but the page errors before I even get to put card details, so it's not my card. is there another way to pay? like paying at the hotel or a different link?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 467,
+  "out": 69,
+  "cache_read": 906,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003429,
+ "latency_ms": 1905
+}

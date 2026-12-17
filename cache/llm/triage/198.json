@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"two rooms in central Dubai, 2 nights, 2 adults and a child\",\"budget_mad\":1710}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "two rooms in central Dubai, 2 nights, 2 adults and a child",
+  "budget_mad": 1710
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"two rooms in central Dubai, 2 nights, 2 adults and a child\",\"budget_mad\":1710}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 546,
+  "out": 57,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.3e-05,
+ "latency_ms": 952
+}

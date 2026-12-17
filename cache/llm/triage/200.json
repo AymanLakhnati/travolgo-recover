@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Casablanca, 3 nights Dec 2-5, family with child, halal\",\"budget_mad\":710}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Casablanca, 3 nights Dec 2-5, family with child, halal",
+  "budget_mad": 710
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Casablanca, 3 nights Dec 2-5, family with child, halal\",\"budget_mad\":710}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.6e-05,
+ "latency_ms": 1141
+}

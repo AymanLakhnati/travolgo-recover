@@ -1,0 +1,45 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSmAYKEAgkGAI4AUIIdGhpbmtpbmcSDDQshHDoPZ403+sTORoMl7uhRnuQPdDgAnnHIjC0H4VlSYNI36q4xNgsmCAB/4fWutJMVsWkjuhqZnU+TSuVfJ01o63HvHf9Y/mOqaEqtQXG5DkdS4KLsxrURSdiEvlswBnhbRIW7JIJoGkmRpelwiFlEkZbRH9vnm8xcaHd0A3pKQEtvHyVF1RoRPY8etMZ6Yf/xI6wroYdGb1fU9z8/Eta9OnqwOxQed5rWJ/oKO7+XBkhxPPyiRmuJlfJ0JQne87dmxEZJauSXTXEBxXshUEYTrebb/IJwhaZCBnpCArOXmtrdPLKq+GPf96x4NR7xL3zboJQDqfbRUGS4ntmFFudMWlF8cYdP1q4uEfFcObrQNOwzHGn95SEPrEjvTNkMggWQv2DixBXen25bsFfAw0KTOvjISeIQVKKlqa5UdYH9YG6lDAXcCUE9w4Ps1BU8GXiPGgEU9iDwrJ19UeK9MX1Ol9MZxJRwPu16Asd7ht8/NOmQo5R+f5bSB257DfI+7xVEZnQ54ZgQnrbKfFkEyBhzBku3T0EyBZYH2AguPn/SyQGItobR6g2+fo4KTRTkGw6F12Eu4m1JDPN++PnX6fEz5Dt6i5vVxWUdmQ0hSYT+S2zG2I3NFLVj7KLbPOwp6AqpHMkyG5Osk05dIiVpaP+6+6ga9Z8DcH3uiattT6ucbWLk9aB+AKRdO3LFn1rYkLQ/Jt0tUQ7dkBcQyh+QL/X+jf+kNOZoJWEpyYCNNfkQgOOpRxaEgiFDmeR+1DuBJqKT0eDIU7u9gSQ8h5Ls3UtcdKj4slWD3+nnmE4haOZI6V1nbMoP9knjNb4fqmQ03W5WW0gRSS0TbGQ19dPT93lN+SKMDGB4EVTPgNpCaJkP+5cVLRtXfS93qizzpQEzn5DpmnN3ZUBfDVB3oOi60LPeOmNVwxJn4HTsKWmMzO/DnRWPxQAfiVKyPt3kEF+L2hA3+71mrdmTrXEbICwsFRlCEzLsNlSxgU9KT0jPhs+3g5DcpAtm/o7qUMrkiUFf802SqwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01ABYkHBCfRGWmHfRdAzfxTY",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 84,
+    "check_in": "2027-01-09",
+    "check_out": "2027-01-12"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01F98NGreuPQh8UwDVynZqtJ",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Istanbul",
+    "name_contains": "Topkapi"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 749,
+  "out": 268,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008708,
+ "latency_ms": 2832
+}

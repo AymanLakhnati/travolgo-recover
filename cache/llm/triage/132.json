@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"darija\", \"intent\": \"hotel in Casablanca, 22-25 Dec, 3 nights, solo traveler with breakfast\", \"budget_mad\": 410}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "hotel in Casablanca, 22-25 Dec, 3 nights, solo traveler with breakfast",
+  "budget_mad": 410
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"darija\", \"intent\": \"hotel in Casablanca, 22-25 Dec, 3 nights, solo traveler with breakfast\", \"budget_mad\": 410}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 402,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 879
+}

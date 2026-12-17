@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟\",\"lost_revenue_mad\":1740,\"recoverability\":50,\"summary\":\"The customer's budget was 410 MAD per night, but the bot offered only a 580 MAD hotel and refused every request for something cheaper, so the customer left over price.\",\"reasoning_steps\":[\"Solo traveller wanted Casablanca, 22-25 Dec, 3 nights, breakfast included, budget about 410 MAD per night.\",\"Bot offered Oasis Suites in Bouskoura at 580 MAD per night, roughly 40% over budget.\",\"Bot also misstated the total as 3480 MAD instead of 1740 MAD, inflating the sticker shock.\",\"Customer twice asked for a cheaper option or a discount; the bot gave no alternatives. This is price, not availability, since the bot found an option.\",\"Customer rejected the 580 MAD nightly rate; about 1740 MAD is at stake (580 × 3 nights, 1 room).\",\"Moderately recoverable: a cheaper hotel with breakfast near 410 MAD could win back this price-sensitive customer.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟",
+  "lost_revenue_mad": 1740,
+  "recoverability": 50,
+  "summary": "The customer's budget was 410 MAD per night, but the bot offered only a 580 MAD hotel and refused every request for something cheaper, so the customer left over price.",
+  "reasoning_steps": [
+   "Solo traveller wanted Casablanca, 22-25 Dec, 3 nights, breakfast included, budget about 410 MAD per night.",
+   "Bot offered Oasis Suites in Bouskoura at 580 MAD per night, roughly 40% over budget.",
+   "Bot also misstated the total as 3480 MAD instead of 1740 MAD, inflating the sticker shock.",
+   "Customer twice asked for a cheaper option or a discount; the bot gave no alternatives. This is price, not availability, since the bot found an option.",
+   "Customer rejected the 580 MAD nightly rate; about 1740 MAD is at stake (580 × 3 nights, 1 room).",
+   "Moderately recoverable: a cheaper hotel with breakfast near 410 MAD could win back this price-sensitive customer."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSoAoKEAgkGAI4AUIIdGhpbmtpbmcSDOEJFIoqKU+k4yYUJhoMFNHasWkzHzB451meIjCq6CEVwohJYBfTUqt+YhJFlgIm6oGPx9vtWjMGnwMEFo+W9UL3MsGm8IBlVXJxTxgqvQmY5XlUNCPO7J4H3AvN59KWiw08VORUnr914wAXRBS819g4a+y2IyxVC91W9lsby+x/SkJcoKwRF78k74twD9xKIItSeWKIrbJ4WDFzMByUblOqhNUkSarXWtpDA5rD8HscbhSlAeqP4+hPooudgl4xCEyuqMSkeqgdqGBAyG8rIakdbIfJ4h5x1XDRZqpU+a0gN/yYxImiKsaEFfSN1gZwHDusLeoJ+aO8yAS+UxPcqdyRemd7k+Ib0MTCveg79dF/C3ayrSqSfWz50KuItHd5Rn6pzZN9foFkAZtAnln7sGO97I9I+B6UuygZDAgCrUoRnv8w3audZyqKA1wVuEmPtl5N8nnPe30RtYo6BUJzHwy2nsq0CzJWCMLrjSxElPUVqFMeFjEk7L/GOFNnvz+cwWix9SvCA3EXAyNMqv4fImoBfZ6yWNCiQwTRxhv9iO1yydbZa4sIiPBzzWfLpgQGB5wuDktALzbofNFNVpMKWG0YrIeD6JpwvaifBx0H5m6aboEdJAadugTfHUNJe/SN/ADXKh5BQQlRLPSsnAjbqpcE1w4V6k8i36mAmOAa4SLNN1RzyW52NbqQriLHDYQug2kEJtyC8Ms46H5JKbWy102Kyjb7MRGjqryAFN70HPMjk4PZeMcFHLPLuiUvFU0kWss+P3auEbaiWCwWJ+SOYku/p+DSE9OTdvVznUHjAvkmKOthHlSidqozVIzsEOqF/i5UeJfGi3n1aLla0TLUEtN7vQwnkm6fgVq2HdBGCbhZ75artXFUkVIx44urrRT30fytQn8FODYtdRMiC1mZiD7BXVV3fTBWf0LnENOchiKkxrBFayEfo+hO3dBXY3bsiPRLslZPNKXpsy9OrCNsxywBsWoaz7Ogm/Sas+9Vf4XYVAIkff/YR+MZO1NyL1Ww2AuJ4fqjtz25gTLExsQpFEi7Y2AYDEDuDDqEDes/w/XizAlA3qMRXC2TUYPZoHTRwCEM2GDEWKh1Ok1v/pyfBOGyIGPTeQdeoFhgnhztbB6fVeqAuTNAQs/+vySw+mKRg3hYYo1Fo9Pv/H2CjxLkVDJJfFs+xMoYCSnxnwWlQ9RLYRgR6gN8+uD6GzTd4CMIIbqK9PuFej3S37p4JbEHj3rxwTr9n3EjYn3oKR8Cz4cr840YdJgQ8RS/IJLcQxBhjZIzYDHXmBQ2Fc2fqxTFjO+xrDKsVIXN8fVatmFvFeGF4V1sYrRLO6HDKOtN+9ETEsjusmcbiSTPtGlk/2ssQ4ndeD4YF2Sa57kzRbE/7dvus2DikCuN23H3CYXSPtL838sKMUdUoPwyzMORst7l2Kbos5kCKGOCZRxWsrN5eppfUBmraThg2VA0Uk9uXvLTn7OsvX6KyoDQKHTCZREq1NNeNwvX9cpa/jQoBRSDLGv1NjTII1eyiyTT5LWLnPP2W/xoqu4P2izP/ClCQoGvuC2cpyZkJbzAiQHZ4A5Q2MBVxFdDvPjcI+4+SwzmYI6SWjhpTMHM6lmdq6eUEQYkzD3jp5WL+eddfH5nu/seEClj2CFXZNtZ82mrgn4a50RcP4nMsrQJ8jDWruUCguILVk0ruAKHsfeX6ZLmjYNNv8gSOJrbr45la6PkEhwTGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟\",\"lost_revenue_mad\":1740,\"recoverability\":50,\"summary\":\"The customer's budget was 410 MAD per night, but the bot offered only a 580 MAD hotel and refused every request for something cheaper, so the customer left over price.\",\"reasoning_steps\":[\"Solo traveller wanted Casablanca, 22-25 Dec, 3 nights, breakfast included, budget about 410 MAD per night.\",\"Bot offered Oasis Suites in Bouskoura at 580 MAD per night, roughly 40% over budget.\",\"Bot also misstated the total as 3480 MAD instead of 1740 MAD, inflating the sticker shock.\",\"Customer twice asked for a cheaper option or a discount; the bot gave no alternatives. This is price, not availability, since the bot found an option.\",\"Customer rejected the 580 MAD nightly rate; about 1740 MAD is at stake (580 × 3 nights, 1 room).\",\"Moderately recoverable: a cheaper hotel with breakfast near 410 MAD could win back this price-sensitive customer.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 412,
+  "out": 715,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0168,
+ "latency_ms": 7483
+}

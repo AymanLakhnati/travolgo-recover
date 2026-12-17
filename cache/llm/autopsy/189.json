@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? mazal kan-tsenna jawab... 🤔\",\"lost_revenue_mad\":1740,\"recoverability\":10,\"summary\":\"The customer asked whether breakfast was included and whether the room could be held, got no reply for over seven hours despite chasing, and booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a beach-near Casablanca room for 2 nights for 2 adults and a child, budget about 1030 MAD per night.\",\"Bot offered Ain Diab Suites at 870 MAD per night, within budget.\",\"Customer asked about breakfast and a hold until tomorrow, then the bot went silent.\",\"Customer chased twice over about 7 hours with no answer; the cause is silence, not missing_info content.\",\"Quote shows them still waiting. At 870 x 2 nights that is about 1740 MAD; the bot's 3480 total looks wrong.\",\"Very low recoverability: the customer explicitly booked elsewhere.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "?? mazal kan-tsenna jawab... 🤔",
+  "lost_revenue_mad": 1740,
+  "recoverability": 10,
+  "summary": "The customer asked whether breakfast was included and whether the room could be held, got no reply for over seven hours despite chasing, and booked elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted a beach-near Casablanca room for 2 nights for 2 adults and a child, budget about 1030 MAD per night.",
+   "Bot offered Ain Diab Suites at 870 MAD per night, within budget.",
+   "Customer asked about breakfast and a hold until tomorrow, then the bot went silent.",
+   "Customer chased twice over about 7 hours with no answer; the cause is silence, not missing_info content.",
+   "Quote shows them still waiting. At 870 x 2 nights that is about 1740 MAD; the bot's 3480 total looks wrong.",
+   "Very low recoverability: the customer explicitly booked elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSzQsKEAgkGAI4AUIIdGhpbmtpbmcSDO1+5DYf8VMhX71CxBoMg2Nnjx9L29jHKWZ4IjCPM1PfSMd0v0zLUTF0Tu4VEX1qXEzwMTY5T5ZRDa4FvZswPLJ2bdyvY6rW07kPMm0q6gpq2w6T0tx8trXzO4IIkN67eZ39TJPz7C79CNa54DU9GhnHiVhm10KrTZ5dQa1PVKzcP5TnffTQb/uSYszVL2UTm/gHXkS4TVT5mPst7I7wAYJRGwp1U/0TS0kutW3xe9Ny079ZQgRoNzDCT20tgU2IOU4hmECWWLmpIcJbyA9Zhv4IJRgTft9QsPzLAueFYJCYwMT5bBNHGOrEl8TEo7LawfI3qGleMQ9TqqXOOTCWimEnr/vxiTpXsqL/wrDeoAVcRrALeJBuv6bvQ0ZnO6S4oBIelyPOXaZh8vUnHu2i+gZJXdPtBmja7cCUHl8WWiI7n119Twfneerwi9SH2gV0m26oJhkfLOyUQBxZzJLuxDx92nAw9Byek2khFVnCKjiIMQYgTLAlY0mT+MSnctaCsIwiBITEa5l3FFc8w7BFDB2l+n4RTZXkjXpyFGhKaZRGRQno0sd7H1FQvNhLgnnE1C5GL9XPPH91IQdebQEPm0URWtfwtPQKJ4qE5/2WwtWTvV5LS2zO+84fskmgqcyCAJrLdzsuPN5t40ojaIwyM+aPfS3KlYAWqkGQmcXmQycbAy7xUp6iyVSmuLpoKxFAdblkjHKADhJaZTAIrZJ0807R7HDmYNWRgzrExRFrZK/a4dSqjir2S3OJIw6xV7uKtgBXplc/uilOzYQ3o/f8CgZ6cias1/O0ao9Aw6cBWy3QtxXRnw2qJUGt+F8quDiEjKSfS3ClxS5RATyH7yt6o3lKWQ9Gj/NfHlEeCe8Uc0byLg6oY5kTiGBcImQjv94QqJq/C+OHzIcx/Hgb+9WJcNJ0hFKixWiFZEbzXvt5Ovo2ZYBbLJq/J/2BStavmiJ060X1HSy6yZoDKDGiniqKkdUe6kaziJS2AW48L7Yi5j+DlRGMFcfG6nx+IH5Bn4L2ZjEUwSTkcYXFBuKELbxwz9xfKWUoBxT2iUDXaq2rzm9UDAg3H4ApVRogBl+awSTY0Xk3Q1yYFs0eCpHytc++4XK5cacRmjkA6HUOVCWuTtqdSGRFL0chMB6uXWd44vnAZbNQfb1ZuqhDrlqJWsMxzSIYY6Ta3pwNSKSoVO6D1d1YgOQ1qfiqLeQrliM0DPrwqelsAqA/f5qzxqoPsnwmXvMYUSzc8fimgEsuo+jOMwkM1gufUdfzCxozjNWfE24rusjzCXlI+RUaa5AtvhYhiknSwtt/XftcRIvh+yjebGRfB7QqMnpUQ9mvk35ERrYFRTInQ6TKwKKd72Uhs0dnSw9Xh4OkycsofvTS+TSyZrSWPMGFwMjNpR2HlvKjYeG7lYjE9BcDiSn9/PtZGW+Mj09IJK8cbJzXks68rHfJE3VdFZPHzcY8/3wIDHC8DqPBD4tBeIJKDudRrkYkIYEXVcLucLjJ/8xgbJW45/IEdIku8aAaXoMmbzDI7LlrIl40VQi0R80Dd+kOOPmjpaNsHswf68Kastbhc7r/TnnJCb4TyBng1eKVG3SP8GCuJGbupNZuZXz0tkRBhR+zVq7pjXZJ579Xq1MTcX/UNohqCv9wRibULFqQkvpSHuGoWrax5SerQJA8OnnZZvIGA3ScG4hHEdmPLJNOR5FqTTidM7Ov8aSdQUiB/EZ2MG4O1KxLrmQhgfojH9mFWsvdFQqvuV7Uj8t5xrhTdWHhY8OSl+A/ouIJ9F/Z1KRihgWRRNlPAL5AFxwzILFama/BR/U9zmBReDBPRKHLRon5vSHNyu6/7JNBQAmxy5bnoHdsYE+40T3L/WV/cEwPKjXqspQmyiZUHqisV3uMu8xBN7BMqinsBVja1qq6sCLCyupweY6HdrMbWymuzhexyCtahCQLwuD8E91sn0FdzJYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? mazal kan-tsenna jawab... 🤔\",\"lost_revenue_mad\":1740,\"recoverability\":10,\"summary\":\"The customer asked whether breakfast was included and whether the room could be held, got no reply for over seven hours despite chasing, and booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a beach-near Casablanca room for 2 nights for 2 adults and a child, budget about 1030 MAD per night.\",\"Bot offered Ain Diab Suites at 870 MAD per night, within budget.\",\"Customer asked about breakfast and a hold until tomorrow, then the bot went silent.\",\"Customer chased twice over about 7 hours with no answer; the cause is silence, not missing_info content.\",\"Quote shows them still waiting. At 870 x 2 nights that is about 1740 MAD; the bot's 3480 total looks wrong.\",\"Very low recoverability: the customer explicitly booked elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 393,
+  "out": 704,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.016504,
+ "latency_ms": 6854
+}

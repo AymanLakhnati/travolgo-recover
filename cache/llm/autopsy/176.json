@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"allo?? fin mchiti\",\"lost_revenue_mad\":3150,\"recoverability\":52,\"summary\":\"The customer accepted the offer and asked for a hold until evening, but the bot stayed silent for about 16 hours despite two chasers, then replied too late.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel for 5 nights, 4-9 Dec, solo, sea view, about 700 MAD per night.\",\"Bot offered Maarif Grand Hotel at 630 MAD per night; the customer said 'mzyan' and asked to hold it until tonight.\",\"Bot then went silent for about 16 hours while the customer chased twice ('wach kayn chi wahed?', 'allo??').\",\"The late reply mentioned breakfast, which nobody asked about. The real failure was latency, not content, so slow_or_no_reply beats missing_info.\",\"The quoted total of 3150 MAD for 5 nights is at stake. The hold deadline the customer asked for had already passed.\",\"Recovery is moderate: interest was real and the price fit, but the long silence and the unmet sea-view wish hurt trust.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "allo?? fin mchiti",
+  "lost_revenue_mad": 3150,
+  "recoverability": 52,
+  "summary": "The customer accepted the offer and asked for a hold until evening, but the bot stayed silent for about 16 hours despite two chasers, then replied too late.",
+  "reasoning_steps": [
+   "Customer wanted a Casablanca hotel for 5 nights, 4-9 Dec, solo, sea view, about 700 MAD per night.",
+   "Bot offered Maarif Grand Hotel at 630 MAD per night; the customer said 'mzyan' and asked to hold it until tonight.",
+   "Bot then went silent for about 16 hours while the customer chased twice ('wach kayn chi wahed?', 'allo??').",
+   "The late reply mentioned breakfast, which nobody asked about. The real failure was latency, not content, so slow_or_no_reply beats missing_info.",
+   "The quoted total of 3150 MAD for 5 nights is at stake. The hold deadline the customer asked for had already passed.",
+   "Recovery is moderate: interest was real and the price fit, but the long silence and the unmet sea-view wish hurt trust."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQShQgKEAgkGAI4AUIIdGhpbmtpbmcSDDssQoFgR80JRO3AORoMjQD2BShoXAz0n5teIjDwqcbwAjtc49t9SUgdUmgOGv8YdWUstjY664yNX9Ds7es/s2SuO9CWVAVHQdBF/wcqogfOpjXOWCoNvQsk99a3IVqwudanB1VXSD4tL6EsA5hOxNL1O0487eSDXFBhByhAUfSNzh5Z7v4eUD/BOxNX376O345Xiba6XYujplj07bf3Frlr+3uBYlRTGfJnmFZtOkxdDn1TyL7Wgyi3WjEB6glRS1hRSFkhH0o6w+eXuAssqrb7tiiQ6KsZsvKp1xqKnTgVRByTv4jSwGP4mUt5CUjvrktR82iIGWMAgPvhWOma8qgeio1/T3G7tORrv/tdDQwXCVnsqy42y6l1H34pP43BzKpKvlMkJM074e9nBxwFuXLH9OqK9hZkCKbm75D+g7TM9aLO6z0wSnIozYLBZBk0nd+kPtAYUJs5wI0WxanATyvNK+GMm7fMxrG/JBNwwJJFiJNt2KKMCJxxCRuAzCIAh6z7UNdIJ6QMLjgLxNRmRr1aBmFMdAHGCuj8bRE7kfI627J4R8XlYZPB3GZnRasw4qA8NBhrw53rQYxkmdOg0Dr7m+0dU6vcmr4SikpTeIX1o1M82YKZMVl3tiGdMKN+VvQr5Wt+YmZxvu8L7VuXJ2l3SIwh3MLAjpGNWOeL++gA8uA15hlX0sVoa4F8jHekgi2cRfYhxLDH4Z3ep5XzpOm+MDl20jPje2tvaY7ZMbv0EeZAA2iSwWL05C4riOhPJLtE3/99UD+zZVh/Y5JOD7cLtfZKYQTdH+BwMxSc5vqIksAcVgz25/n5xhn67nzb8hP+9r0pDM2HzDumqhybvvcdzdQLodLk8iof5h/5vNZJPxHbipeu0pZ9Gsu7a9ugxvp8jMgVNOpjNYIKTRMcqdMOT+5XsRDkkLjvVmW/PNu/rJ+/wmxaSzyel9Mbn3D29CUMm4/vPQrezMGiPIXdpGdYx44lkMBlIVcSImmKiKPLYsil3/Z4r0Wtueg0loG4rvN7WnM44mdLdjlQTwXvo5LWppMsyYnIR59Xsiw2ff54qv4RU0StL9Li+qLGgmXWd9pqtIREMw//8dpkoPs+NJnRGlrcDAExcjA4pqKZAj7SAgyCjKIITEL+aRXJ+Od+x+AbpiOMbM2b2d08kc4D4v0AZnXY75RzzZtBgYAd12F58D6vevL66Xy1pkxLo3uol+Lc/J3a/w0hTWMGYW/7GAYQ5b/kpxvHQvMyWFzBbFdPGPKAw333fBMVyMdgZ9UHdJFI/O8xfNtUm3koc4y77DVmufRc7tWqjAXb9l/TPT8Iv7Ur1syPIiEDSDgx1SDoFakYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"allo?? fin mchiti\",\"lost_revenue_mad\":3150,\"recoverability\":52,\"summary\":\"The customer accepted the offer and asked for a hold until evening, but the bot stayed silent for about 16 hours despite two chasers, then replied too late.\",\"reasoning_steps\":[\"Customer wanted a Casablanca hotel for 5 nights, 4-9 Dec, solo, sea view, about 700 MAD per night.\",\"Bot offered Maarif Grand Hotel at 630 MAD per night; the customer said 'mzyan' and asked to hold it until tonight.\",\"Bot then went silent for about 16 hours while the customer chased twice ('wach kayn chi wahed?', 'allo??').\",\"The late reply mentioned breakfast, which nobody asked about. The real failure was latency, not content, so slow_or_no_reply beats missing_info.\",\"The quoted total of 3150 MAD for 5 nights is at stake. The hold deadline the customer asked for had already passed.\",\"Recovery is moderate: interest was real and the price fit, but the long silence and the unmet sea-view wish hurt trust.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 432,
+  "out": 573,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01404,
+ "latency_ms": 6421
+}

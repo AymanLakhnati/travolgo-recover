@@ -1,0 +1,36 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQS3wYKEAgkGAI4AUIIdGhpbmtpbmcSDBWsTUyyJaaijIbdpRoMbbhoguSZphK4NzHzIjDN6KG7aMqbNhMv8NeuitEhjv8CJEfNS/ZFDQ8NVqTwTz8IKqn7qkRN8daDlpkJ+7Aq/AVLHt9H0KgA20ZgGfcaoaGt2P7z8H5Exx066ddbQriPB5ETBAdeCq5oMXc1gLwO1h7vQxUbiDfvbFeCXtItuDU3VM+nilOU55fkgHJsw/vUwv2MGCI+rjvR3qjl52kr+loQl+ZcEHyXnDxs6E8FhBysAaLf518+Az9jupd5DerKj8zJc+rq5ZzLpbPhawrJ6paOgv3eMmgeEfo9lOpIRHbPAUiQTOIPEw1KtOJTTEqTkuq9Cs+/qTFPZaJPEDN/0ljpXERWSeHklM2u4Ii4AgWAnNGyMnnm76x7ch4A4A0mG89MzP/uAqPbJnFoHLSlwvurgM9Vowdd3GX5oTzu8zvMI2JREA5rXe1MJICwF+tLcAesMqF2pBOAbAJPY69gl0ryfC3pTL2tt5PKzkmLHrgbV4ghCxV6tJ6yXPQc62rBWnv+DfRpYZd+DarfJlyex8e9oxIRhIQDx7HnkHOLfkKgiNSN+OuIjRYO99QYzStu2aWXpGAyl4TDDakrL5p/H7DLAXCx4iQkSm+in3ySNzXmYJeYpu7q1Ax3KGlv5R4wmrI8pcKk2opaLiZKHOPbn2ThsJHCM5VrWO9MuavO2V4vIWasJ/nZb1JnByhj0NJNPEAwMRZ/LUiewqHtDhU+ASHRxJpTwtD7BLhVMoBC6hPEaq5RGZOrE6kDl9sLSbuWvffGbXGeQrmfU/cZyunYwb5xFaKGJNoyvHAsVVMudd/NuOTXtQM5w3KnNbgseqH4DqYXpBN9c/jgAUMWNAxE7Aa012psS8R6OJXKnVJ8Qixou8nF3eAiMSxBLhyypO0avPP062QY3YIEyzH72CPRmTeUJ0RgTLFiMX6ui/IClpaIuT4j2sKMxwUheqsGfLiFuvamHXaQqCrmT6zG3aj/z0Z9pV3YpNGKfSyHSupoK3uq8/1ugmSST1co7O5JYAQ8dlIWdMW0rZcKVaVB0RV/L2zoV6cR0wioMzNf6z5u1ova8S+hfUkGbzEqb+WitB3VFqI7hNVtLtqrjYAR/RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01MwV4mXZGt4km7S2nQ8qYbJ",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Marrakech",
+    "max_price": 710,
+    "tags": [
+     "breakfast",
+     "halal"
+    ]
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 2372,
+  "out": 172,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01328,
+ "latency_ms": 2041
+}

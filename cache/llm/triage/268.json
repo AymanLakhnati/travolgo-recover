@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"hotel in Marrakech, 18-25 Jan, 3 people, breakfast included\",\"budget_mad\":1330}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "hotel in Marrakech, 18-25 Jan, 3 people, breakfast included",
+  "budget_mad": 1330
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"hotel in Marrakech, 18-25 Jan, 3 people, breakfast included\",\"budget_mad\":1330}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 447,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 1454
+}

@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the hotel and the corrected price, but refused online prepayment and left to book directly with the hotel because no pay-at-hotel option was offered.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer accepted the hotel and the corrected price, but refused online prepayment and left to book directly with the hotel because no pay-at-hotel option was offered."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer accepted the hotel and the corrected price, but refused online prepayment and left to book directly with the hotel because no pay-at-hotel option was offered.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1620,
+  "out": 69,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00786,
+ "latency_ms": 2740
+}

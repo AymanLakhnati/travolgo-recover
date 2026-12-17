@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"en\", \"intent\": \"family-friendly hotel in Istanbul, 2 nights 23-25 Nov, 1 room for 4\", \"budget_mad\": 740}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "family-friendly hotel in Istanbul, 2 nights 23-25 Nov, 1 room for 4",
+  "budget_mad": 740
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"en\", \"intent\": \"family-friendly hotel in Istanbul, 2 nights 23-25 Nov, 1 room for 4\", \"budget_mad\": 740}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 340,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 1062
+}

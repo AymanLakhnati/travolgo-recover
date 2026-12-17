@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Quelle est la politique d'annulation ?\",\"lost_revenue_mad\":4290,\"recoverability\":80,\"summary\":\"The customer left because the bot could not answer a concrete question about the cancellation policy for an in-budget hotel they were considering.\",\"reasoning_steps\":[\"Customer wanted a Marrakech room for 2 adults, 16-19 December, budget around 1610 MAD per night.\",\"Bot offered Koutoubia Suites at 1430 MAD per night, within budget, for 4290 MAD total.\",\"Customer asked about the cancellation policy; the bot admitted it had no details.\",\"Price was under budget and there was no payment step, so missing info beats price or payment.\",\"Quoted total of 4290 MAD for 3 nights in 1 room is at stake.\",\"Highly recoverable: the customer left politely, and sending the cancellation policy could close the booking.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "Quelle est la politique d'annulation ?",
+  "lost_revenue_mad": 4290,
+  "recoverability": 80,
+  "summary": "The customer left because the bot could not answer a concrete question about the cancellation policy for an in-budget hotel they were considering.",
+  "reasoning_steps": [
+   "Customer wanted a Marrakech room for 2 adults, 16-19 December, budget around 1610 MAD per night.",
+   "Bot offered Koutoubia Suites at 1430 MAD per night, within budget, for 4290 MAD total.",
+   "Customer asked about the cancellation policy; the bot admitted it had no details.",
+   "Price was under budget and there was no payment step, so missing info beats price or payment.",
+   "Quoted total of 4290 MAD for 3 nights in 1 room is at stake.",
+   "Highly recoverable: the customer left politely, and sending the cancellation policy could close the booking."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Quelle est la politique d'annulation ?\",\"lost_revenue_mad\":4290,\"recoverability\":80,\"summary\":\"The customer left because the bot could not answer a concrete question about the cancellation policy for an in-budget hotel they were considering.\",\"reasoning_steps\":[\"Customer wanted a Marrakech room for 2 adults, 16-19 December, budget around 1610 MAD per night.\",\"Bot offered Koutoubia Suites at 1430 MAD per night, within budget, for 4290 MAD total.\",\"Customer asked about the cancellation policy; the bot admitted it had no details.\",\"Price was under budget and there was no payment step, so missing info beats price or payment.\",\"Quoted total of 4290 MAD for 3 nights in 1 room is at stake.\",\"Highly recoverable: the customer left politely, and sending the cancellation policy could close the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 317,
+  "out": 319,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0085,
+ "latency_ms": 4006
+}

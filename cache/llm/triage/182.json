@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 7 nights 14-21 Dec, couple\",\"budget_mad\":740}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Istanbul hotel, 7 nights 14-21 Dec, couple",
+  "budget_mad": 740
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 7 nights 14-21 Dec, couple\",\"budget_mad\":740}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 314,
+  "out": 55,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.9e-05,
+ "latency_ms": 917
+}

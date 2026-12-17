@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? mazal kan-tsenna jawab...\",\"lost_revenue_mad\":6050,\"recoverability\":12,\"summary\":\"The bot never answered the customer's breakfast and hold questions, so after nearly ten hours of chasing they booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a Casablanca room for 3 people, 5 nights, with a pool, max 1290 MAD per night.\",\"Bot offered Atlantic Grand at 1210 MAD per night, within budget; the customer asked about breakfast and a hold until tomorrow.\",\"Bot went silent; the customer chased twice over about 9h 40m with no reply.\",\"Slow reply beats missing_info: the bot gave no answer at all, not a vague one.\",\"Quoted 6050 MAD total for 5 nights and one room, now lost.\",\"Customer says they already booked elsewhere, so a win-back is very unlikely.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "?? mazal kan-tsenna jawab...",
+  "lost_revenue_mad": 6050,
+  "recoverability": 12,
+  "summary": "The bot never answered the customer's breakfast and hold questions, so after nearly ten hours of chasing they booked elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted a Casablanca room for 3 people, 5 nights, with a pool, max 1290 MAD per night.",
+   "Bot offered Atlantic Grand at 1210 MAD per night, within budget; the customer asked about breakfast and a hold until tomorrow.",
+   "Bot went silent; the customer chased twice over about 9h 40m with no reply.",
+   "Slow reply beats missing_info: the bot gave no answer at all, not a vague one.",
+   "Quoted 6050 MAD total for 5 nights and one room, now lost.",
+   "Customer says they already booked elsewhere, so a win-back is very unlikely."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? mazal kan-tsenna jawab...\",\"lost_revenue_mad\":6050,\"recoverability\":12,\"summary\":\"The bot never answered the customer's breakfast and hold questions, so after nearly ten hours of chasing they booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a Casablanca room for 3 people, 5 nights, with a pool, max 1290 MAD per night.\",\"Bot offered Atlantic Grand at 1210 MAD per night, within budget; the customer asked about breakfast and a hold until tomorrow.\",\"Bot went silent; the customer chased twice over about 9h 40m with no reply.\",\"Slow reply beats missing_info: the bot gave no answer at all, not a vague one.\",\"Quoted 6050 MAD total for 5 nights and one room, now lost.\",\"Customer says they already booked elsewhere, so a win-back is very unlikely.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 407,
+  "out": 337,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00922,
+ "latency_ms": 4272
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"sea-view hotel in Casablanca, 7 nights Nov 6-13, couple\",\"budget_mad\":610}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "sea-view hotel in Casablanca, 7 nights Nov 6-13, couple",
+  "budget_mad": 610
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"sea-view hotel in Casablanca, 7 nights Nov 6-13, couple\",\"budget_mad\":610}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 449,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 1905
+}

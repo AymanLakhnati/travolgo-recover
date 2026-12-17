@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? mazal kan-tsenna jawab...\",\"lost_revenue_mad\":2970,\"recoverability\":62,\"summary\":\"The customer asked about breakfast and a hold until tomorrow, chased twice, and the bot took about 18 hours to reply without answering either question.\",\"reasoning_steps\":[\"Customer wanted a family room for four in Marrakech, 3 nights, max 1140 MAD per night.\",\"Bot offered Majorelle Suites at 990 MAD per night, which was within budget, so price was not the problem.\",\"Customer asked about breakfast and a hold until tomorrow, then chased with 'allo?' and '?? mazal kan-tsenna jawab'.\",\"The bot stayed silent for about 18 hours, then apologised but ignored both questions. Latency beats missing_info as the proximate cause.\",\"Quoted 990 MAD x 3 nights x 1 room = 2970 MAD at stake.\",\"Recoverable: the offer fit the budget and interest was real, but the long silence likely pushed them to look elsewhere.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "?? mazal kan-tsenna jawab...",
+  "lost_revenue_mad": 2970,
+  "recoverability": 62,
+  "summary": "The customer asked about breakfast and a hold until tomorrow, chased twice, and the bot took about 18 hours to reply without answering either question.",
+  "reasoning_steps": [
+   "Customer wanted a family room for four in Marrakech, 3 nights, max 1140 MAD per night.",
+   "Bot offered Majorelle Suites at 990 MAD per night, which was within budget, so price was not the problem.",
+   "Customer asked about breakfast and a hold until tomorrow, then chased with 'allo?' and '?? mazal kan-tsenna jawab'.",
+   "The bot stayed silent for about 18 hours, then apologised but ignored both questions. Latency beats missing_info as the proximate cause.",
+   "Quoted 990 MAD x 3 nights x 1 room = 2970 MAD at stake.",
+   "Recoverable: the offer fit the budget and interest was real, but the long silence likely pushed them to look elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQShAgKEAgkGAI4AUIIdGhpbmtpbmcSDNFkCw7vcGI/B0OHxBoMA5wNWmIZHhLOdyfNIjBvKlRQ/ytgzj5exS+BmJjT6cixsbzUfXkjd63ZfplvJEoayrmCXGZjfNisHcUvFQoqoQcedpMzhtfNayHjTjEUz8gceWX640Ly7o9GilkqEoH2qSFD3tTFfNw//ugKZrGKqm+rYBfyjTswFdutF7tcbWfuMBoqJNK3IdaNpfmqxZDR5LHMsC0+tCTib0SSJ3F/bpVjfKnpjVarnuDuHCG6Tjn3TFudSkco+qKOMD0kXTOFtrgNFAPdLtoy3NShOcQawlUQTx4P8GkTSIpYDjGOw5RajeCpePDEuGapXja+3aMj7dYOG4qfRkAtD8ifEGXUP0tiXNYT86sDjhFVpOmR1dDZpobANMH54QODfNwGQC0TsPPVY1YUHu4XDBwm31sZTqZIxiQlZS6c4cVAewbS+2HnfvzmckIOHSW6uUcZOVH9qNs9WGn9jtv9eycMWY0DixhkknTbmgSbjJ2VUyg5F+RUWnF7TinaEyswjLYuYN1jZWMWd6J2v72QY9U1v9DxUHcTOBD1H+Tiz1l9S+urUzNli5u+q+C1Aus0iiqFJzOEoCONNBmCHYLa7OMFIFfLGhaefN8LGbkqp9jgoeJK2VRsvGUcJk5asCTyaJVOMUiKVXt4xMtQCPaE6ok2CsAp77DL9iBZqBcbVPeazLxMO8D1q1XSf/cLMvmFJK9YPMaUw6741UZb95PsSf/ccuCFNJI/O/qBEvV1siJc3F7AmADZ5KEDo1RYyuG8FOps3F8WAmFRalZGDlfKfOgSPiVWwNLhirQzadN8+3PEB7GWhATMelkevlZaaTeOYP3yaOBLq8sN8NIENMWLZf2gkd+f7gjonhrYtFBji5j9OncVUzdlIAV1p/CHeG7RJMSRD3D2KGC0RDr3TvOtnjkDYScK13LNMVougS2s5IJbEu7MuvfIa4HPwLUz49tcGBT9bWPGn95bpKW1ahu3i69vx9nx9gn50OjR3MIVuWidkIu+SXG5vNZwwsaiG0TPLVxCnEGVpz0EIroKJ2EI9dC9mGtAL8KEuDIFscokIWfOCxDA2CAcuCCNYyVsikdHC3xYkhwvWFIY86q0IDP4PkNlVifiz1W8bJ8rvEPxvhOKVozHxTols718p39gsxizTbyXw1pqEVM8Vy88PHgT+Ip92hxooxCfsVzRZ7Nzwm/Sfp/ClkNvhTMUTNuxGKVIbIPvNOW5xQQYgXpxjpWKcskdyAOhmiiHRy+f6VE8tb/2aw4ow/gfW8gDVJ9XMWjdNMx+go2YHS4Jy8/YfX2NH666akxWshsNuHDmDJ0kpl+EuP4pE+sDXxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? mazal kan-tsenna jawab...\",\"lost_revenue_mad\":2970,\"recoverability\":62,\"summary\":\"The customer asked about breakfast and a hold until tomorrow, chased twice, and the bot took about 18 hours to reply without answering either question.\",\"reasoning_steps\":[\"Customer wanted a family room for four in Marrakech, 3 nights, max 1140 MAD per night.\",\"Bot offered Majorelle Suites at 990 MAD per night, which was within budget, so price was not the problem.\",\"Customer asked about breakfast and a hold until tomorrow, then chased with 'allo?' and '?? mazal kan-tsenna jawab'.\",\"The bot stayed silent for about 18 hours, then apologised but ignored both questions. Latency beats missing_info as the proximate cause.\",\"Quoted 990 MAD x 3 nights x 1 room = 2970 MAD at stake.\",\"Recoverable: the offer fit the budget and interest was real, but the long silence likely pushed them to look elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 431,
+  "out": 552,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013616,
+ "latency_ms": 5945
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"the page keeps loading and then errors\",\"lost_revenue_mad\":11610,\"recoverability\":72,\"summary\":\"The customer agreed to book, but the payment link kept failing, and the bot's only fix was to retry or use another card, so they gave up.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 22-25 Dec, 2 adults, about 2190 MAD per night.\",\"Bot offered Skyline Creek Inn at 1935 MAD per night, and the customer immediately said 'let's book it'.\",\"The payment link loaded and then errored. The bot only said to retry or try another card.\",\"Payment friction beats bot misunderstanding: the bot quoted 2 rooms, but the customer accepted and left only over the broken link.\",\"Quoted total was 11610 MAD (1935 x 3 nights x 2 rooms), all of it lost at checkout.\",\"Fairly recoverable: intent was clear, so a working link or pay-at-hotel option could close it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "payment_friction",
+  "evidence_quote": "the page keeps loading and then errors",
+  "lost_revenue_mad": 11610,
+  "recoverability": 72,
+  "summary": "The customer agreed to book, but the payment link kept failing, and the bot's only fix was to retry or use another card, so they gave up.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai hotel for 22-25 Dec, 2 adults, about 2190 MAD per night.",
+   "Bot offered Skyline Creek Inn at 1935 MAD per night, and the customer immediately said 'let's book it'.",
+   "The payment link loaded and then errored. The bot only said to retry or try another card.",
+   "Payment friction beats bot misunderstanding: the bot quoted 2 rooms, but the customer accepted and left only over the broken link.",
+   "Quoted total was 11610 MAD (1935 x 3 nights x 2 rooms), all of it lost at checkout.",
+   "Fairly recoverable: intent was clear, so a working link or pay-at-hotel option could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSiQgKEAgkGAI4AUIIdGhpbmtpbmcSDGBdYarBtCBxvsc1CRoMy1VENt5h/VKmLhDgIjAsQPamfvHTN5WzM4cCNMRPOtiBCCqwQphX2FnUM33uTS7ME6V57ZH2yhUMzjIw2vQqpgf5SrTV1emBRxguvIVwYzMhMwmhoIvZDTEUemNGIYJ+pm/ZSzxM6rhX8kjl3CdGtYQO1yIgusDWKMiVklUGfp4VbfwQEfFPxrhsHZV2GtxinKVIBCNEbayQls07kXqty88EOi3eIZzthVYX+UwEfar3qc4celYASA6RmHoVJ7JQ9OaT4vT/NHlEdB6xDxZ7xkyNESzQAm4n7dE7k7NkrdNYE2DfONJT1r3r6m/1P+LZf8Au6WISdCE3+NluGTF6WUdSebnK+G7T2mqWuJHIT2uIfE+hAlDbdPbCFPYOwuI7p4BkbDUwDwukn3KUBVyVPXq5v/HFtWMyX63mgj1F/ycMXRoZFqCOzVCTGYkhoXbIL4WNVJEoYHiKuaKSqfK21Dj8Bw9hK4JJ7+fDedM/fU42vvCqKayWhuRjjEscBq2ehFhXO3IJtFZ7ZtGPYrSlru96EHcTwK7VkQRVsc7FdMRx1HtxsS0w0Wsi73MTp6d/qBuN26t54XKTvWDZ/hP1XFGZF3C6hQDdVlKtnLOiRShaZOhNIFHloIFM81p+yyUUnN2xylsrUlmUQuec0y63D0/QgHXV96QAlkvx45nDy+YQ5tTKbnw49Rz/uCD5LvdnqQ6A/F+mnBrwl/BY9pQm+Z044pfI+6UyIB1AWGs+Hm10vsSmB/Z0SMKJkShNmbIr3i++jhGFXk6DPsT6TA5sfPTkKvo6kWxYorpyed4CMWhjHi6cTNYhOQUFu8FZLkUOoFD1jTWRrnfWop+7SFbcz6RoZf4epzT9G805dCPDtpSVJLmRSSpoLfFZsT/IK9TeIXYNtHfrBFeRZltYZxG+ZjUCCcTN/S6lWMZ2iJtQnDiyGqnqmpFhadSCTrxcA7U2wQY7WV41Yj3Ahd+ZrnvH5z7yZmsyoNOsM594tdJBw862+maFdR0JzOqy8rT4C7+GmuwO4i9wM5loJXS3YFpWvfhsU3CUxYgX4LG0oYIxP0QK2DyGAPn57HTKtSrZ3M7hwaVxHxeSjLesn6LmonTfUxNauqXzL0it46h46wQNmYzRFpVyxrq+q9wfsoXM3oiOh28LRC3nB7DYtEz63lRe+/D4Jvh3u/FbiTYMgjOrfo+lMaZP/oXQaGSkDUH3dCH0asZqD8dilYJ3+WzuC+kLZ7WfxujqMvJGRsEj98e1sZMG5zo6KcWid7CnMkFob6aOr4HFUR641s7oE7kv1bRUXaUMRtWz95n+xyDz2f1iHuVuEs/W75ZrGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"the page keeps loading and then errors\",\"lost_revenue_mad\":11610,\"recoverability\":72,\"summary\":\"The customer agreed to book, but the payment link kept failing, and the bot's only fix was to retry or use another card, so they gave up.\",\"reasoning_steps\":[\"Customer wanted a Dubai hotel for 22-25 Dec, 2 adults, about 2190 MAD per night.\",\"Bot offered Skyline Creek Inn at 1935 MAD per night, and the customer immediately said 'let's book it'.\",\"The payment link loaded and then errored. The bot only said to retry or try another card.\",\"Payment friction beats bot misunderstanding: the bot quoted 2 rooms, but the customer accepted and left only over the broken link.\",\"Quoted total was 11610 MAD (1935 x 3 nights x 2 rooms), all of it lost at checkout.\",\"Fairly recoverable: intent was clear, so a working link or pay-at-hotel option could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 320,
+  "out": 524,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012612,
+ "latency_ms": 6061
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"pool hotel in Casablanca, 6 nights, 2 guests, Dec 1-7\",\"budget_mad\":660}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "pool hotel in Casablanca, 6 nights, 2 guests, Dec 1-7",
+  "budget_mad": 660
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"pool hotel in Casablanca, 6 nights, 2 guests, Dec 1-7\",\"budget_mad\":660}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 458,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.6e-05,
+ "latency_ms": 965
+}

@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"ghali bzaf 😬 ma3ndkomch chi 7aja rkhs?\",\"lost_revenue_mad\":4020,\"recoverability\":48,\"summary\":\"The customer rejected the 670 MAD/night offer as too expensive versus their 460 MAD budget, and the bot refused to offer anything cheaper or adjust the price.\",\"reasoning_steps\":[\"Couple wanted a halal-friendly Casablanca hotel for 6 nights, max 460 MAD per night.\",\"Bot offered Mers Sultan Residence at 670 MAD, well above budget, and dodged the cancellation question.\",\"Customer said it was too expensive and asked for something cheaper; bot offered no alternative.\",\"Price beats missing_info: the customer's final objection was cost, and they left to compare prices elsewhere.\",\"Quoted 670 MAD x 6 nights = 4020 MAD lost.\",\"Moderately recoverable: a sub-460 MAD option plus the cancellation terms could win them back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "price_too_high",
+  "evidence_quote": "ghali bzaf 😬 ma3ndkomch chi 7aja rkhs?",
+  "lost_revenue_mad": 4020,
+  "recoverability": 48,
+  "summary": "The customer rejected the 670 MAD/night offer as too expensive versus their 460 MAD budget, and the bot refused to offer anything cheaper or adjust the price.",
+  "reasoning_steps": [
+   "Couple wanted a halal-friendly Casablanca hotel for 6 nights, max 460 MAD per night.",
+   "Bot offered Mers Sultan Residence at 670 MAD, well above budget, and dodged the cancellation question.",
+   "Customer said it was too expensive and asked for something cheaper; bot offered no alternative.",
+   "Price beats missing_info: the customer's final objection was cost, and they left to compare prices elsewhere.",
+   "Quoted 670 MAD x 6 nights = 4020 MAD lost.",
+   "Moderately recoverable: a sub-460 MAD option plus the cancellation terms could win them back."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"ghali bzaf 😬 ma3ndkomch chi 7aja rkhs?\",\"lost_revenue_mad\":4020,\"recoverability\":48,\"summary\":\"The customer rejected the 670 MAD/night offer as too expensive versus their 460 MAD budget, and the bot refused to offer anything cheaper or adjust the price.\",\"reasoning_steps\":[\"Couple wanted a halal-friendly Casablanca hotel for 6 nights, max 460 MAD per night.\",\"Bot offered Mers Sultan Residence at 670 MAD, well above budget, and dodged the cancellation question.\",\"Customer said it was too expensive and asked for something cheaper; bot offered no alternative.\",\"Price beats missing_info: the customer's final objection was cost, and they left to compare prices elsewhere.\",\"Quoted 670 MAD x 6 nights = 4020 MAD lost.\",\"Moderately recoverable: a sub-460 MAD option plus the cancellation terms could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 478,
+  "out": 363,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010024,
+ "latency_ms": 3780
+}

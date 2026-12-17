@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"ma carte est refusée, j'ai essayé deux fois\",\"lost_revenue_mad\":2690,\"recoverability\":80,\"summary\":\"The customer confirmed Koutoubia Hotel but his card was refused twice, and the bot only suggested retrying or using another card instead of offering an alternative payment method.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Marrakech for 1 night, 28-29 November, max 1350 MAD per night.\",\"Bot found Koutoubia Hotel at 1345 MAD within budget; customer immediately accepted.\",\"Card was refused twice on the payment link; bot just said retry or use another card.\",\"Payment friction beats price: the price was accepted, and only the payment step blocked the booking.\",\"Quoted 1345 MAD x 2 rooms x 1 night = 2690 MAD at stake.\",\"Highly recoverable: customer was ready to book; an alternative payment method or pay-at-hotel option should close it.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "payment_friction",
+  "evidence_quote": "ma carte est refusée, j'ai essayé deux fois",
+  "lost_revenue_mad": 2690,
+  "recoverability": 80,
+  "summary": "The customer confirmed Koutoubia Hotel but his card was refused twice, and the bot only suggested retrying or using another card instead of offering an alternative payment method.",
+  "reasoning_steps": [
+   "Customer wanted 2 rooms in Marrakech for 1 night, 28-29 November, max 1350 MAD per night.",
+   "Bot found Koutoubia Hotel at 1345 MAD within budget; customer immediately accepted.",
+   "Card was refused twice on the payment link; bot just said retry or use another card.",
+   "Payment friction beats price: the price was accepted, and only the payment step blocked the booking.",
+   "Quoted 1345 MAD x 2 rooms x 1 night = 2690 MAD at stake.",
+   "Highly recoverable: customer was ready to book; an alternative payment method or pay-at-hotel option should close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS9AYKEAgkGAI4AUIIdGhpbmtpbmcSDJKcKBehJb8GQGnm7RoM/Wb4jJxuMthmWCV2IjBiavSGXQijj/UhpZjjOcDs10AbA7e6sevwQ5y6ZDFZHuYz7kDySX1ssewUhzcJdIkqkQYh3DZ32KEYy+GnddOuASQ9gcXbeSvuNr9O9UPHU/hQ59H8SGL/nL448Dd7PMshneEPrkKiezvcVA9eFHhchZjCvzkcc/oQlrgkqVRAtAKO4P5Lij24xJPRQGZXfUuML5jiHb2WSBk+0mt9g3xQPGHlByJV7caKp93EyaCO8DIke/iOCN5e5vgxfgNS7PIT3oDmBmg/ju9PZUW6pnaNQ/7WwggkpvhZYBLliGvOCqM2jpPXkseGhuV4jlyibE9QXyV3GrlTYSHaA/zsUru0D2C8gRarsjjRSRkrc+SPqjzISijNyguz71Ikp4ma/pD9eK3KaDOAK9gqZCsGOCPThdvQiAktVIrwYwTUfCGh9rErnoUyDA4zAkHnGaoH5ayktlQycDbpEOcTNhhBWiW06psvraXtE3sqT5bW6OY8nEDo46+V8y+ITmeaERYRpGvFpj2QDdaTtrahf5PL7C/l7iGYeRM3WpN8Fpu5LnCplb3hkjLrKwfZYpmQzr3yxsxTkKoQtyeDOej+4sSXjEHZc3YTSBVK6G0a9MsBJFVhzjVCULIYJhhsQAC/BiQdbCFcBXDIb2rkHITrcCiSeTEW5FAOuXYy+kasE+xkWHh30XoeJAcoKH2dZTzysNdyoHR5aDLTFVd0CpYI174oSuGBnv570D2cR2WSMU0gnJRaDdzvYZIAM7W4bwNXQeBFGsMXmpIeOrcAV0AwiBe4VGiYq8AG1GLQHdbmum14s44Iku0KiveEgyGZpow9F/ALG8fSdwVHKFCSfmK0EDEf4DQfVURU5+QXoSLFCJZH4OfMpcahXK4ZX9N+iLlveV+xf4y/3P6a5Iyqtupd+RblHnIYwsy7L2zquA7bfMOkw1Sqa/AL6Jy7KDzl9Gr/9pvT3DfR4fqMvJH0xNeHVujAYrlXwTRwXpIMAHfCTXleOlY1CRbUi+nMGQGICZSRK1ZjKDKyLfURq7d2uWOX5mEre/7lAd2jkxP7dayFmiNegMFzZ4ksO4lRZIlaLct6Y6cC0PEZ/vpxJwyDz84sn5RdzNZtPsekJBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"ma carte est refusée, j'ai essayé deux fois\",\"lost_revenue_mad\":2690,\"recoverability\":80,\"summary\":\"The customer confirmed Koutoubia Hotel but his card was refused twice, and the bot only suggested retrying or using another card instead of offering an alternative payment method.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Marrakech for 1 night, 28-29 November, max 1350 MAD per night.\",\"Bot found Koutoubia Hotel at 1345 MAD within budget; customer immediately accepted.\",\"Card was refused twice on the payment link; bot just said retry or use another card.\",\"Payment friction beats price: the price was accepted, and only the payment step blocked the booking.\",\"Quoted 1345 MAD x 2 rooms x 1 night = 2690 MAD at stake.\",\"Highly recoverable: customer was ready to book; an alternative payment method or pay-at-hotel option should close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 422,
+  "out": 478,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0121,
+ "latency_ms": 5039
+}

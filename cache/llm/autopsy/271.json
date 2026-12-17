@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"Trop cher 😬 vous n'avez rien de moins cher ?\",\"lost_revenue_mad\":2040,\"recoverability\":65,\"summary\":\"The customer rejected the 680 MAD/night quote as too expensive against a 510 MAD budget, and the bot justified the price instead of offering a cheaper option.\",\"reasoning_steps\":[\"Customer wanted a central Casablanca room for 3 nights, couple, budget about 510 MAD/night.\",\"Bot ignored the budget and the centre-ville request, quoting a Corniche 3★ at 680 MAD.\",\"Customer said 'Trop cher' and asked for something cheaper; bot defended the price and offered nothing concrete.\",\"Price is the explicit objection; options existed, so this is price_too_high rather than no availability.\",\"Quoted total was 2040 MAD for 3 nights, 1 room.\",\"Moderately recoverable: real dates and intent, so a central hotel near 510 MAD could close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "Trop cher 😬 vous n'avez rien de moins cher ?",
+  "lost_revenue_mad": 2040,
+  "recoverability": 65,
+  "summary": "The customer rejected the 680 MAD/night quote as too expensive against a 510 MAD budget, and the bot justified the price instead of offering a cheaper option.",
+  "reasoning_steps": [
+   "Customer wanted a central Casablanca room for 3 nights, couple, budget about 510 MAD/night.",
+   "Bot ignored the budget and the centre-ville request, quoting a Corniche 3★ at 680 MAD.",
+   "Customer said 'Trop cher' and asked for something cheaper; bot defended the price and offered nothing concrete.",
+   "Price is the explicit objection; options existed, so this is price_too_high rather than no availability.",
+   "Quoted total was 2040 MAD for 3 nights, 1 room.",
+   "Moderately recoverable: real dates and intent, so a central hotel near 510 MAD could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"Trop cher 😬 vous n'avez rien de moins cher ?\",\"lost_revenue_mad\":2040,\"recoverability\":65,\"summary\":\"The customer rejected the 680 MAD/night quote as too expensive against a 510 MAD budget, and the bot justified the price instead of offering a cheaper option.\",\"reasoning_steps\":[\"Customer wanted a central Casablanca room for 3 nights, couple, budget about 510 MAD/night.\",\"Bot ignored the budget and the centre-ville request, quoting a Corniche 3★ at 680 MAD.\",\"Customer said 'Trop cher' and asked for something cheaper; bot defended the price and offered nothing concrete.\",\"Price is the explicit objection; options existed, so this is price_too_high rather than no availability.\",\"Quoted total was 2040 MAD for 3 nights, 1 room.\",\"Moderately recoverable: real dates and intent, so a central hotel near 510 MAD could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 337,
+  "out": 353,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00926,
+ "latency_ms": 4298
+}

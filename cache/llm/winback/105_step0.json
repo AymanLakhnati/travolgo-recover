@@ -1,0 +1,47 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSvwcKEAgkGAI4AUIIdGhpbmtpbmcSDA8RYvrwdHNfjJWO8BoMeJsE3BA4npOnn19lIjBQEbrHP/2tsqCvVnqleTvzJP+GP4a2i1dI6Euw5efBCvEDhKtA1YFIeVJ6cYM3Gtkq3AYlp8uBwo/jQZj8MmdZZdNI9N9diVanis3WS72N7/oWb4g9fLsKQ76TUvG2qBZy2OMCZTzxcKhp+7buD8tvnjeBQkzt67JUr39y3uKsRjeqf5v8jLNFvbQ3ujVFSHURPyFhiUSrlSjxFy3zJMHm5cmqs0VQRYE5BecwcVWhuFCBI+qdAHSeyuv3rGSYbsEoGeWfvo7iEArJwlq2AWdDOTJp+lYbQE8DqUrjGe9xSqRh3SX/nwTDgjC20f3s4ohLTTHvYL366p0tpk0AtqgzsHia422NZsuToeakkPegb6b8AE89MdIHhaw29ymU3SRh4Tuw+561DSrpv1QbkFi+RjIE+1L9rFrSt6gQ+TV8fifv7Cgs7eIQdo+DUC7jvlqRyRcJ9X4pD8z32WDufxfuu1UAq2JfTkvWTvJ/iDGN9mWzzw0bxdO8pjNYp5/FMl1Fiz11QMtP3mTR5IhmHFoU8bHPv+FkOAqXG4r+Rz4ZNoTHPuq45+kAs+VY68ke6TvUE9Sac6pefzwctQkqmC+6lafB9IVwHCJ1Jxd8gDfzT4auFkWEauqLoVp57o9QAakqEQIPn2z9ZDNYTZSxFhTeVWqxdI4jjTh1rybrAybfuf+eLpSrv3T9QrCbng/fvX8roAU4Rr3xTNmkjAropMwjKmyN+fmAhH12LZY35YQRpR8Fhrn0QdCnWp49LmpKV87cR4ju0PYIEVKBquN6KehyjPR9DS9xoGsvV5NWePjSR53w1RzG3RDQbsDiL79fCkoozXRAE6pKWUt2PieH4ReAsygagm8O63jq+qV/o3OQHsvj6u1wvnRPhbBDgFPkU1jt9jlSpQu64jsqukcavcOBhI+qrRohoJNSKnXwdMr3GEQ1Z/FCdjLQatOKMUYH8HgX80wUOykgbsBjAgmwj2gasiL1eHHc9nmlnEeZh66lSwJAJBZm8CadfWHzYtKjbt8prp9yXx/mR1ozV5Bl0wyxPZes8Rh+Pbw2+8wboeRM2cQCgu3L4nmRYYZ8h0OclTkbE3hd798qfWJmTeKd0FEivS35XHtVOVGYHO6IOcwzl9jQEz6yRUy//Ecq1obwgHVP2MgZ5osOdSDsMcNL34p7TNXTUb7p+mlIs1t+KQaCLD3y/IM6ByYpkAd0TZD8WhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01WfcMjQDHS3MDGqySX7vtjY",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "tags": [
+     "halal"
+    ],
+    "limit": 10
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01UqohgcDJ27EUqHZJ7pf8D9",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "name_contains": "Skyline Creek"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 726,
+  "out": 340,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010056,
+ "latency_ms": 3743
+}

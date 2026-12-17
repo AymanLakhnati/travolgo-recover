@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هادشي فوق الميزانية ديالي، 1150 ماكسيموم\",\"lost_revenue_mad\":9300,\"recoverability\":62,\"summary\":\"The customer rejected the 1550 MAD/night quote as over their 1150 MAD budget, and the bot offered no cheaper option, repeating the same hotel.\",\"reasoning_steps\":[\"Customer wanted a Dubai stay, 3 nights, 3 people, with airport shuttle, around 1150 MAD per night.\",\"Bot quoted Pearl Residence at 1550 MAD/night, two rooms, 9300 MAD total, well over budget.\",\"Customer objected that it exceeded their 1150 maximum; bot agreed prices were high but re-pushed the same hotel.\",\"Price objection beats poor alternatives: an option was found, but its price was rejected and nothing cheaper offered.\",\"Total quoted was 9300 MAD for 3 nights and two rooms, all lost when customer left to compare.\",\"Moderately recoverable: clear budget and dates, so a cheaper single-room or triple option could win it back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "هادشي فوق الميزانية ديالي، 1150 ماكسيموم",
+  "lost_revenue_mad": 9300,
+  "recoverability": 62,
+  "summary": "The customer rejected the 1550 MAD/night quote as over their 1150 MAD budget, and the bot offered no cheaper option, repeating the same hotel.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai stay, 3 nights, 3 people, with airport shuttle, around 1150 MAD per night.",
+   "Bot quoted Pearl Residence at 1550 MAD/night, two rooms, 9300 MAD total, well over budget.",
+   "Customer objected that it exceeded their 1150 maximum; bot agreed prices were high but re-pushed the same hotel.",
+   "Price objection beats poor alternatives: an option was found, but its price was rejected and nothing cheaper offered.",
+   "Total quoted was 9300 MAD for 3 nights and two rooms, all lost when customer left to compare.",
+   "Moderately recoverable: clear budget and dates, so a cheaper single-room or triple option could win it back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSkQgKEAgkGAI4AUIIdGhpbmtpbmcSDO5OkCaue7cuwX1XkBoMhYQ0DvfN9DU91xD9IjBvYQKsLn+6YoQdyFVbTudC1vfj6J9Tg5SoAQVh7+yuQHAi6MCbasmEjUMfwANHBZQqrgfFmxcNFV0ghd7dYsQL6790udPVHn3Inf4sxrZcHpm2QxN3V3+itVB/ZIFzgicBpOhePoDyEd9+xXugqh2TrIJZ/PozKGZx8JmqG2SS9bvSdKLacFzv4TiXI5MhML8hJyJYhfnL74Ttc5EYbyCa+QDfXj+prpIaG4KEQt+kT8kr4BiR+QByjpJkP4cfFfQWfxNHq3drCLyBET9zq4aprv0i110gRPOisanga1QR4TXzWVTvIxtshN/do+1U6R2IsrdUkhEbJrbiDXIAOgxyZGoHICt5ZgGS7H00e6EjFLDrJUMvIHIUrPV0HLtR8W3gPyAjmdcmWuzGuR9kEyWiHPx51QPANNRRx2hTRVel/IHpv90uU0jN/HLJVLWVSNEl4jov4pX89HNmHN4K+ug8Zr3+akkawTV4CxnwnVkId/qQ1XsOwmzJcDchbl8ArEQXODbmMPmv0y4Er7bvp25GKSixJEepolI08xhJz2jZCvQtUvXUGkPWC2fdPlQJBRR80ZxuodJOufIOJf/K7gVtzEmkq8JX3x9Updi505q/K0mEx6b6hSJT1ugH9WtqnGVJRKWaA+rFxym+ZW56B08evpxloBrRJ/JLGyeAd9nd4kLERRD+qGhO/GVX0/zU3+stABP0Fh1fVbdH1agnVsH7DUhEvAcw/HzRFSghIXilL4i+AK77Sn2bnkjRtRlXPiXWwLOChyqVTE3BONxnRgx50ETSdB7wX3/Vy9uiQske1FHZjLi71PJUXvGsqaZKYn0uEr4KOlh7y6qHVxkufBUwL3xINRM6k8wD0iTMwO6ru1B/0MrZa4rdrygrk+F+2B6c/2OutOqBkvDN5P5T/OEDFZnYs2+iPyzIYwaifP41bZtWv7rFliJhEqhHl3OmWdClbrEJ5kGLjaZ5CDEF+1POUy7fRNN8uoi86LcWx8VcKtY1xYjgAYrWmab8YI9H6XvUndFYQqSH4xMBdpkgXdunehEbCWZSyq+DLxdqQKb861PN9EBVZ0fhDcwDQfCY23E+pJ5d9GZj15FdED3hYvlbepDEggygvyXDm62KWfLJ4k7Pnh7qkiV0OQYKKTLPgGUGjEQK/C01RIxGQz5BhRZ850/IplOQ4EyUCmtKy8DY9IgNwK1QWtSpjWwGsOVksI8opxHDIcQ8kN1Qohlwz00OSbuNEdab9Ir54kTcCnvRocPLglBxoRm8NrPsi5STofGRTsCvfnzpuFv+2cIb29W9xBQuvPPEdV2rsoffT+iGJnAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"هادشي فوق الميزانية ديالي، 1150 ماكسيموم\",\"lost_revenue_mad\":9300,\"recoverability\":62,\"summary\":\"The customer rejected the 1550 MAD/night quote as over their 1150 MAD budget, and the bot offered no cheaper option, repeating the same hotel.\",\"reasoning_steps\":[\"Customer wanted a Dubai stay, 3 nights, 3 people, with airport shuttle, around 1150 MAD per night.\",\"Bot quoted Pearl Residence at 1550 MAD/night, two rooms, 9300 MAD total, well over budget.\",\"Customer objected that it exceeded their 1150 maximum; bot agreed prices were high but re-pushed the same hotel.\",\"Price objection beats poor alternatives: an option was found, but its price was rejected and nothing cheaper offered.\",\"Total quoted was 9300 MAD for 3 nights and two rooms, all lost when customer left to compare.\",\"Moderately recoverable: clear budget and dates, so a cheaper single-room or triple option could win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 445,
+  "out": 570,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014032,
+ "latency_ms": 5898
+}

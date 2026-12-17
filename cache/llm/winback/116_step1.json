@@ -1,0 +1,34 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQS0gYKEAgkGAI4AUIIdGhpbmtpbmcSDMU4R0dw2BNVkQSbjxoMkNsSgdPyTCSOrqzQIjDCLujAxfwZDf3HSAm441309BFOC39WhYsE3JaP1oR4YeMLiPC/fsKP4p/+Sl9n3moq7wWw7DZD03eQSNtszN5byhrwiNjJusTjMsWElg5j+rNSLd5jWTXFJK4j9ZBLjWSAEYnF7upAE23b8LlgWccLF/aAG7RAsS3Uz/nPaCZI+1s8Q3HYQK2vwil4XkWtIXJ3aAKRE8XtWeNQDApZGZv9B1RpmiduEVn0CYgns0zS0pqY9RtkU9nGZvpvkBR8/60AWwUWvQuOjg5EU4ZPAFHzKp5yLZLxwdYhlTAcVs2BVXZNIejhjurG7uh3CmZdiT0mA8jCeXPT1N45/l48+gwfsMAzX3z2Gyjx89WW8HBoPby6OHDWrblTOZiVfYs6sDKILV1UDnGDzdLGMMLLZbYGXky1goKAaNblaEHhlv2iRS0l1BRlk9u2BdC9TYomF+JjuM5VJ2djFYP7ALMXkb9VCIKN8IeRcPCNjf7Lsj0ciFd7BKX0Twtgv/J2nnT+eZvKcl2edYj/F1CEaLSK7rRQfHlhQtCQ9q0fipX65dVuMFviapBMtZFbgEWb3e0d19hPwrM9Os/ADwXlW75rKvos8E9tX53uUV2qvESLkoJ5xi3FFQOA5tzyAaah3omHAfEmFll5pQHljGbzSfz3YtkpyEaUglYd6xoQiRquT/2HqpLuqCoXIwO/8szRO9urTjNRae86wXl5N4ys3vl6oZG5e6Fbw2DmxPx1iz08PrJUpe6ki60+rAnVq818nwTExQEfBKWDIpCEN2qFseGlOHBTQeXOBnBpSpDT1y1tSgSPemCStNZnZ5eoK57/zAZJigW8gZpGHA7B8542AUptoq+f6WSJbSgw9pZ87uqhQHysvG+MGMfjCAGBtsluOs3SjteeDxyYqqNJgwKgIbhgB+DvK3IVoL3krLnQE/kc4lqO+vGbpCvARRE4Ii7P1flUHDK0GKz/N6iEvr/addV+fe/7WtMrMxqYIGGLAOXBj7/v/RKrVr7pc2LQ76JG8fEF1QK49vpQmSWYe8bVOfGMMygd0D59dmrvOs5evktHxf+eLMm8GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01YJjTXq8wbPUawFdoZXWeiX",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 92,
+    "nights": 7,
+    "discount_pct": 0,
+    "rooms": 1
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1981,
+  "out": 197,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012216,
+ "latency_ms": 2239
+}

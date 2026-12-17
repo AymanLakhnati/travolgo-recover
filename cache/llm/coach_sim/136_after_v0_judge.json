@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"After the bot switched to Darija, the customer explicitly accepted Pearl Residence at 1630 MAD per room per night and asked the bot to reserve two rooms for 21/12–27/12 and send the payment link.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "After the bot switched to Darija, the customer explicitly accepted Pearl Residence at 1630 MAD per room per night and asked the bot to reserve two rooms for 21/12–27/12 and send the payment link."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"After the bot switched to Darija, the customer explicitly accepted Pearl Residence at 1630 MAD per room per night and asked the bot to reserve two rooms for 21/12–27/12 and send the payment link.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1074,
+  "out": 87,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006036,
+ "latency_ms": 1456
+}

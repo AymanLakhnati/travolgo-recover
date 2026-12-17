@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"تأخرتوا مرة، أخذت فندق ثاني\",\"lost_revenue_mad\":3210,\"recoverability\":12,\"summary\":\"The bot never answered the customer's breakfast and hold questions; after two chasers and over eight hours of silence, the customer booked another hotel.\",\"reasoning_steps\":[\"Customer wanted a Dubai room near the beach for 3 nights, 2 adults, max 1280 MAD per night.\",\"Bot offered Golden Dune Residence at 1070 MAD per night; the customer asked about breakfast and a hold.\",\"The bot never replied; the customer chased twice across gaps of 1h27m, 3h18m and 3h32m.\",\"Silence, not unanswered content, caused the loss, so slow_or_no_reply beats missing_info.\",\"The quoted total was 3210 MAD for 3 nights in one room.\",\"Very low recoverability: the customer explicitly says they already booked another hotel.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "تأخرتوا مرة، أخذت فندق ثاني",
+  "lost_revenue_mad": 3210,
+  "recoverability": 12,
+  "summary": "The bot never answered the customer's breakfast and hold questions; after two chasers and over eight hours of silence, the customer booked another hotel.",
+  "reasoning_steps": [
+   "Customer wanted a Dubai room near the beach for 3 nights, 2 adults, max 1280 MAD per night.",
+   "Bot offered Golden Dune Residence at 1070 MAD per night; the customer asked about breakfast and a hold.",
+   "The bot never replied; the customer chased twice across gaps of 1h27m, 3h18m and 3h32m.",
+   "Silence, not unanswered content, caused the loss, so slow_or_no_reply beats missing_info.",
+   "The quoted total was 3210 MAD for 3 nights in one room.",
+   "Very low recoverability: the customer explicitly says they already booked another hotel."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"تأخرتوا مرة، أخذت فندق ثاني\",\"lost_revenue_mad\":3210,\"recoverability\":12,\"summary\":\"The bot never answered the customer's breakfast and hold questions; after two chasers and over eight hours of silence, the customer booked another hotel.\",\"reasoning_steps\":[\"Customer wanted a Dubai room near the beach for 3 nights, 2 adults, max 1280 MAD per night.\",\"Bot offered Golden Dune Residence at 1070 MAD per night; the customer asked about breakfast and a hold.\",\"The bot never replied; the customer chased twice across gaps of 1h27m, 3h18m and 3h32m.\",\"Silence, not unanswered content, caused the loss, so slow_or_no_reply beats missing_info.\",\"The quoted total was 3210 MAD for 3 nights in one room.\",\"Very low recoverability: the customer explicitly says they already booked another hotel.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 469,
+  "out": 347,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009668,
+ "latency_ms": 3812
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"Trop cher 😬 vous n'avez rien de moins cher ?\",\"lost_revenue_mad\":2670,\"recoverability\":66,\"summary\":\"The family rejected the 890 MAD/night quote against their 600 MAD budget, and the bot only offered to look for a 3★ hotel without presenting a cheaper option.\",\"reasoning_steps\":[\"Family of 4 wanted a Casablanca hotel with a pool, 14–17 December, around 600 MAD per night.\",\"Bot quoted Corniche Residence at 890 MAD per night, about 48% over the stated budget.\",\"Customer said it was too expensive; bot defended the rate and only vaguely offered a 3★ hotel.\",\"Price was rejected despite options existing, so this beats no_availability; the earlier repeated guest-count question was minor.\",\"Lost booking: 890 MAD × 3 nights = 2,670 MAD.\",\"Moderately recoverable: real intent, and a pool hotel near 600–700 MAD could close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "Trop cher 😬 vous n'avez rien de moins cher ?",
+  "lost_revenue_mad": 2670,
+  "recoverability": 66,
+  "summary": "The family rejected the 890 MAD/night quote against their 600 MAD budget, and the bot only offered to look for a 3★ hotel without presenting a cheaper option.",
+  "reasoning_steps": [
+   "Family of 4 wanted a Casablanca hotel with a pool, 14–17 December, around 600 MAD per night.",
+   "Bot quoted Corniche Residence at 890 MAD per night, about 48% over the stated budget.",
+   "Customer said it was too expensive; bot defended the rate and only vaguely offered a 3★ hotel.",
+   "Price was rejected despite options existing, so this beats no_availability; the earlier repeated guest-count question was minor.",
+   "Lost booking: 890 MAD × 3 nights = 2,670 MAD.",
+   "Moderately recoverable: real intent, and a pool hotel near 600–700 MAD could close it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS+QYKEAgkGAI4AUIIdGhpbmtpbmcSDGzKQSJVZ1yYzX1bvxoMOMMWftf80ospJIfLIjAniG2ErSBMee4SB377/Eiq3p+20OuLq5+r9C3D7nlaGgEA2gCLojcX5wP6E2pUdUkqlgZ5EeYFxwHl83e9fzkj6y9NabUGBk/QHvH1BpTxjK2VJeZpxrPPKhjPdnYSeTu/h9PoGpaxie0Ql6hlVuIz40iLervNVlxwJbPNoERd8dYsobk4AOCqwV1T80rLYO1wVFQjoFvGffESgO53l39VIf0HB/cK2hlbMKMrgHTXGsN6LpCRxyR8sWzwXNFQF2POKj0BFczwmxyagLgD9XQ4qO2z+RmADl4UMaf1ELqaOVXLDEwRS0Hr2DCcICAEzExrD/UDrxFWdJcer2k4ijLym+4AkxdGN5t+9sJOG+N4iXiO6hbbszUAt0e1nAXm95QrLTn1f8GhvHivJhpgkU6VIenROyIbg+iHfew50+IKXAll8gBCoKzqAMfYGNkf0erkAd7Y7N4JphfxX35EwTvNVEM2qgSEz+N7QUF8G4mbqSyhPKo05yFjvgUMbRAQTyoiIre751Avk5nHzxGu2Y4r+zLnjrFWUWvR5bs4+MpbXhG0Mbw30rgIUx7y6a1mDpRA0IKm1mBa6HfY4JEQD7RwzoNxQqrfZQjzLk/MDOn89G3gd6wYNoRVzlSKOdYpH6+eyXfAWhoDFJRithoiel4yAakqAUF6iU98jjNvq6S/2k9HBEN+24Ge2JhbeXIg87ehHdZnTSDYRHKtvOITPbYZZEnHSVcptytPoANLOXU/tustRrzKfcsOsDLVE5OzVGGsxS4q7VYBFHS9Fs7xU6j4KwYZznI2kJJwk3F2eEii1CfMwRLeH/uyTg6NUu7N9AgHqMFoiDhWFa5x9UuG4p+9KrPEwYbq5HhDmFYd/0PBLyJty9RTIVZnH5b5Ob1MPepbGt6TM58kLRdDrUKWKPJbWLVn1pNDi8JZVc/UBd3y7PSbUrYMriF8LWULkx6GW2HJR9PEeXy6xf+iWkLDk27swcMoUwJH4pg55vx7QBcSpcKQ68D2ouCzVkuzq7JQx84A8c6UGJRPYiyxA38pkCoaR74zWPXpE+tyM3ZwVwjFQLQchMCvSgZ4vgKmiJ+W3O61lpvUAJOBk06ReOB5D8HHf9yqoCnXVqIJGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"Trop cher 😬 vous n'avez rien de moins cher ?\",\"lost_revenue_mad\":2670,\"recoverability\":66,\"summary\":\"The family rejected the 890 MAD/night quote against their 600 MAD budget, and the bot only offered to look for a 3★ hotel without presenting a cheaper option.\",\"reasoning_steps\":[\"Family of 4 wanted a Casablanca hotel with a pool, 14–17 December, around 600 MAD per night.\",\"Bot quoted Corniche Residence at 890 MAD per night, about 48% over the stated budget.\",\"Customer said it was too expensive; bot defended the rate and only vaguely offered a 3★ hotel.\",\"Price was rejected despite options existing, so this beats no_availability; the earlier repeated guest-count question was minor.\",\"Lost booking: 890 MAD × 3 nights = 2,670 MAD.\",\"Moderately recoverable: real intent, and a pool hotel near 600–700 MAD could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 324,
+  "out": 471,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011568,
+ "latency_ms": 5306
+}

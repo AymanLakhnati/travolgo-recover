@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family room in Casablanca, 7 nights Dec 21-28, 3 adults\",\"budget_mad\":830}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "family room in Casablanca, 7 nights Dec 21-28, 3 adults",
+  "budget_mad": 830
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family room in Casablanca, 7 nights Dec 21-28, 3 adults\",\"budget_mad\":830}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 335,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.2e-05,
+ "latency_ms": 1075
+}

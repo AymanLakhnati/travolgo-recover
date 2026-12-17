@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel with spa, 4 nights 4-8 Nov, family of 4\",\"budget_mad\":2370}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Dubai hotel with spa, 4 nights 4-8 Nov, family of 4",
+  "budget_mad": 2370
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Dubai hotel with spa, 4 nights 4-8 Nov, family of 4\",\"budget_mad\":2370}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 396,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 912
+}

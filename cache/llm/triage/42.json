@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Marrakech hotel, 2 nights from 04/11 to 06/11, family, budget 590 MAD\",\"budget_mad\":590}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "Marrakech hotel, 2 nights from 04/11 to 06/11, family, budget 590 MAD",
+  "budget_mad": 590
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"Marrakech hotel, 2 nights from 04/11 to 06/11, family, budget 590 MAD\",\"budget_mad\":590}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 415,
+  "out": 67,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 1249
+}

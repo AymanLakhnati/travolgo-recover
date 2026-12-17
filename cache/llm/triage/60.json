@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family-friendly hotel in Istanbul, 6 nights, 3 adults, Nov 18-24\",\"budget_mad\":2340}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "family-friendly hotel in Istanbul, 6 nights, 3 adults, Nov 18-24",
+  "budget_mad": 2340
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"family-friendly hotel in Istanbul, 6 nights, 3 adults, Nov 18-24\",\"budget_mad\":2340}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 341,
+  "out": 66,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 1407
+}

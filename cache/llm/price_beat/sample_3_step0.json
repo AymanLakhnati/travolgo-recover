@@ -1,0 +1,40 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01YBpo7chHTMJE9oFta5oJTR",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Istanbul",
+    "name_contains": "Besiktas Terrace"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_011Pw9BVdJHPHszRs78v56KD",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Istanbul",
+    "max_price": 1300,
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 247,
+  "out": 183,
+  "cache_read": 1309,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00491,
+ "latency_ms": 2359
+}

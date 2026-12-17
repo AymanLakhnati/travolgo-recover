@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"spa hotel in Istanbul, 7 nights 7-14 Jan, 2 adults\",\"budget_mad\":1120}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "spa hotel in Istanbul, 7 nights 7-14 Jan, 2 adults",
+  "budget_mad": 1120
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"spa hotel in Istanbul, 7 nights 7-14 Jan, 2 adults\",\"budget_mad\":1120}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 293,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7e-05,
+ "latency_ms": 1503
+}

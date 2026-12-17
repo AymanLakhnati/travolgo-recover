@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"halal-friendly hotel in Dubai, 4 nights 27-31 Dec, 2 adults\",\"budget_mad\":1040}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "halal-friendly hotel in Dubai, 4 nights 27-31 Dec, 2 adults",
+  "budget_mad": 1040
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"halal-friendly hotel in Dubai, 4 nights 27-31 Dec, 2 adults\",\"budget_mad\":1040}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 344,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 1421
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"hotel room in Marrakech with pool, 4 nights, 4-8 November, solo traveler\",\"budget_mad\":1210}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "hotel room in Marrakech with pool, 4 nights, 4-8 November, solo traveler",
+  "budget_mad": 1210
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"hotel room in Marrakech with pool, 4 nights, 4-8 November, solo traveler\",\"budget_mad\":1210}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 528,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 872
+}

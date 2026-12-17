@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"central Marrakech hotel, 3 nights 17-20 Dec, couple\",\"budget_mad\":930}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "central Marrakech hotel, 3 nights 17-20 Dec, couple",
+  "budget_mad": 930
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"central Marrakech hotel, 3 nights 17-20 Dec, couple\",\"budget_mad\":930}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 484,
+  "out": 57,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 781
+}

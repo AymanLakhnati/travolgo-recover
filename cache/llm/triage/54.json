@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Dubai hotel, 4 nights 13/12-17/12, 2 adults and a child\",\"budget_mad\":2070}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "Dubai hotel, 4 nights 13/12-17/12, 2 adults and a child",
+  "budget_mad": 2070
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Dubai hotel, 4 nights 13/12-17/12, 2 adults and a child\",\"budget_mad\":2070}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 517,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 980
+}

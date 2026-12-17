@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 3 nights 14-17 Dec, solo traveler, breakfast included\",\"budget_mad\":460}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Marrakech hotel, 3 nights 14-17 Dec, solo traveler, breakfast included",
+  "budget_mad": 460
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 3 nights 14-17 Dec, solo traveler, breakfast included\",\"budget_mad\":460}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 416,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.4e-05,
+ "latency_ms": 1314
+}

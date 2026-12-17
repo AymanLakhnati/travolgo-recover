@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"hotel in Casablanca with pool, 3 nights, couple, Dec 8-11\",\"budget_mad\":810}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "hotel in Casablanca with pool, 3 nights, couple, Dec 8-11",
+  "budget_mad": 810
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"hotel in Casablanca with pool, 3 nights, couple, Dec 8-11\",\"budget_mad\":810}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 576,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 962
+}

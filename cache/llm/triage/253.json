@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Dubai hotel, 4 nights 15/12-19/12, couple, halal\",\"budget_mad\":1630}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "Dubai hotel, 4 nights 15/12-19/12, couple, halal",
+  "budget_mad": 1630
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Dubai hotel, 4 nights 15/12-19/12, couple, halal\",\"budget_mad\":1630}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 473,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.6e-05,
+ "latency_ms": 1011
+}

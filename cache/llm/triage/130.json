@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Casablanca with pool, 3 nights Dec 14-17, family of 4\", \"budget_mad\": 600}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Casablanca with pool, 3 nights Dec 14-17, family of 4",
+  "budget_mad": 600
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"hotel in Casablanca with pool, 3 nights Dec 14-17, family of 4\", \"budget_mad\": 600}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 314,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.3e-05,
+ "latency_ms": 967
+}

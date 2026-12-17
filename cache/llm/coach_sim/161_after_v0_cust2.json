@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok I'll ask the hotel directly about the room for 4 and the shuttle, then come back to you if it works 👍 thanks\",\"status\":\"left\"}",
+ "data": {
+  "message": "ok I'll ask the hotel directly about the room for 4 and the shuttle, then come back to you if it works 👍 thanks",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok I'll ask the hotel directly about the room for 4 and the shuttle, then come back to you if it works 👍 thanks\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1242,
+  "out": 56,
+  "cache_read": 958,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00628,
+ "latency_ms": 1549
+}

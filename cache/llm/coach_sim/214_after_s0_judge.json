@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer first accepted Kasbah Suites, which turned out to be full, then declined to book Riad Yasmine Lodge blind because the bot could not confirm availability or room capacity, and said they would look elsewhere.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer first accepted Kasbah Suites, which turned out to be full, then declined to book Riad Yasmine Lodge blind because the bot could not confirm availability or room capacity, and said they would look elsewhere."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer first accepted Kasbah Suites, which turned out to be full, then declined to book Riad Yasmine Lodge blind because the bot could not confirm availability or room capacity, and said they would look elsewhere.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 2078,
+  "out": 89,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010092,
+ "latency_ms": 1930
+}

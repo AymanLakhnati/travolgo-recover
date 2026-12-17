@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"family hotel in Casablanca with spa, 3 nights 18-21/11, 4 people\",\"budget_mad\":540}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "family hotel in Casablanca with spa, 3 nights 18-21/11, 4 people",
+  "budget_mad": 540
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"family hotel in Casablanca with spa, 3 nights 18-21/11, 4 people\",\"budget_mad\":540}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 522,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 1571
+}

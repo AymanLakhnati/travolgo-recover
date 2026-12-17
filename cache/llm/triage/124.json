@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"beach hotel in Dubai, 15-21 Dec, 6 nights, family of 4\",\"budget_mad\":2560}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "beach hotel in Dubai, 15-21 Dec, 6 nights, family of 4",
+  "budget_mad": 2560
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"beach hotel in Dubai, 15-21 Dec, 6 nights, family of 4\",\"budget_mad\":2560}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 350,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 726
+}

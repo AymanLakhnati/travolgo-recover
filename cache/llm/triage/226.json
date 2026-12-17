@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 5 nights 23-28 Dec, 2 adults, Palmeraie 4-star\",\"budget_mad\":830}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Marrakech hotel, 5 nights 23-28 Dec, 2 adults, Palmeraie 4-star",
+  "budget_mad": 830
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"Marrakech hotel, 5 nights 23-28 Dec, 2 adults, Palmeraie 4-star\",\"budget_mad\":830}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 333,
+  "out": 70,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.8e-05,
+ "latency_ms": 762
+}

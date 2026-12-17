@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in Dubai with spa, 4 nights, 2 adults, 13-17 Nov\",\"budget_mad\":5170}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "hotel in Dubai with spa, 4 nights, 2 adults, 13-17 Nov",
+  "budget_mad": 5170
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in Dubai with spa, 4 nights, 2 adults, 13-17 Nov\",\"budget_mad\":5170}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 309,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.2e-05,
+ "latency_ms": 1379
+}

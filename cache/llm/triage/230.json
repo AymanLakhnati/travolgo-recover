@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": false, \"language\": \"ar\", \"intent\": \"Dubai hotel for 1 night, 16/01 to 17/01, 2 rooms, solo traveler\", \"budget_mad\": 1460}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "Dubai hotel for 1 night, 16/01 to 17/01, 2 rooms, solo traveler",
+  "budget_mad": 1460
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": false, \"language\": \"ar\", \"intent\": \"Dubai hotel for 1 night, 16/01 to 17/01, 2 rooms, solo traveler\", \"budget_mad\": 1460}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 453,
+  "out": 71,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 824
+}

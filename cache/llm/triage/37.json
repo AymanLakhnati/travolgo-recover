@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"hotel in Marrakech, 3 nights 21-24 November, couple\",\"budget_mad\":1000}",
+ "data": {
+  "abandoned": false,
+  "language": "fr",
+  "intent": "hotel in Marrakech, 3 nights 21-24 November, couple",
+  "budget_mad": 1000
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"fr\",\"intent\":\"hotel in Marrakech, 3 nights 21-24 November, couple\",\"budget_mad\":1000}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 494,
+  "out": 56,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 1155
+}

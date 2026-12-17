@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted the Besiktas Terrace Hotel at 1430 MAD/night (10010 MAD for 7 nights) and asked for the payment link, though they want the shuttle fee and cancellation policy checked before paying.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted the Besiktas Terrace Hotel at 1430 MAD/night (10010 MAD for 7 nights) and asked for the payment link, though they want the shuttle fee and cancellation policy checked before paying."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted the Besiktas Terrace Hotel at 1430 MAD/night (10010 MAD for 7 nights) and asked for the payment link, though they want the shuttle fee and cancellation policy checked before paying.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1415,
+  "out": 96,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00758,
+ "latency_ms": 1808
+}

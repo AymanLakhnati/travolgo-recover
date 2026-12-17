@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"Marrakech hotel with pool, 12/12 to 17/12, 5 nights, 2 rooms\",\"budget_mad\":1450}",
+ "data": {
+  "abandoned": true,
+  "language": "arabizi",
+  "intent": "Marrakech hotel with pool, 12/12 to 17/12, 5 nights, 2 rooms",
+  "budget_mad": 1450
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"arabizi\",\"intent\":\"Marrakech hotel with pool, 12/12 to 17/12, 5 nights, 2 rooms\",\"budget_mad\":1450}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 388,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 940
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Dubai with pool, 4 nights Nov 13-17, family of 4\",\"budget_mad\":1210}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "hotel in Dubai with pool, 4 nights Nov 13-17, family of 4",
+  "budget_mad": 1210
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"hotel in Dubai with pool, 4 nights Nov 13-17, family of 4\",\"budget_mad\":1210}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 347,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 1158
+}

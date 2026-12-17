@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟\",\"lost_revenue_mad\":1440,\"recoverability\":48,\"summary\":\"The customer rejected a 480 MAD/night offer against a 330 MAD budget, and the bot defended the price instead of offering anything cheaper, so they left to compare.\",\"reasoning_steps\":[\"Customer wanted an Istanbul hotel with a spa for 3 people, 3 nights, at most 330 per night.\",\"Bot offered a 2-star Sisli hotel at 480 MAD/night, well above budget and with no spa mentioned.\",\"Customer said it was too expensive; the bot cited free cancellation and suggested a pricier 3-star.\",\"This is price_too_high, not no-availability: an option was found, but the customer rejected its price.\",\"Quoted 480 MAD × 3 nights = 1,440 MAD at stake.\",\"Moderately recoverable: the customer is comparison-shopping, but an in-budget offer with a spa could win them back.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟",
+  "lost_revenue_mad": 1440,
+  "recoverability": 48,
+  "summary": "The customer rejected a 480 MAD/night offer against a 330 MAD budget, and the bot defended the price instead of offering anything cheaper, so they left to compare.",
+  "reasoning_steps": [
+   "Customer wanted an Istanbul hotel with a spa for 3 people, 3 nights, at most 330 per night.",
+   "Bot offered a 2-star Sisli hotel at 480 MAD/night, well above budget and with no spa mentioned.",
+   "Customer said it was too expensive; the bot cited free cancellation and suggested a pricier 3-star.",
+   "This is price_too_high, not no-availability: an option was found, but the customer rejected its price.",
+   "Quoted 480 MAD × 3 nights = 1,440 MAD at stake.",
+   "Moderately recoverable: the customer is comparison-shopping, but an in-budget offer with a spa could win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS+AgKEAgkGAI4AUIIdGhpbmtpbmcSDJleELdHmjZn3+WRqxoMBROC9oxEmfbDijkLIjCCBLPwvAx668sXYlJh8lNjqY6OHnzNjLZVOOukR8jg7H4p2xTSkLDFNXnX9Cm+OvIqlQjfplmxdkPApCHD3EvM7mSIuJV+G6ja3oZCTNQvUCKOiRwJX9Umgt/UTSMG8hERxpklYAapDMtfT/42so5KcFFH/ZSFAE8T1uufOxXJBHy7okfqAjL+Ch2IReRNAFI+UxHQLa+GwyMchZVZXzQjDL80Y4CX+pjEevSSa37wDI8BzqHhRSeTBuPW3j2XGT0IZOHS064swljlvlA4XtJsZQwAZJx7CCWcQTcGaUJvVmbQcqgYhk2qtgzPvlKmfMspvVrlel/HTAyDljlmgIB7UY8C45/3fRHbMpR/JrgRUkg6WYEhRokWAwPc365GTAVuIxVq16/tFEfgeEguhj//E2WAxAHONmZjhPTjh21l1DhiZPVmagV/S09GRl920u057v7dT6OM7w832hRJRr2Y1U0zVFMgHxRJzJwgcaWGdgfmeuv3ZIwpVWyJJ8O6LBHfu0kyDHk4nhtaZIKAL/CSP86KjmxB8NcDkbrjBENnYjjryn6JECqZNO6ffarc3b9e2BzvvUQ+NtOM5jqMiSTzAQoek5X6n19hl2PyAnlBrMD6Cu0MKuyjpBqiMSH5ZIPrBsQhvoEwG0WT0CedNnEcGZbVoArrYKHK1FbL642Txvf8FTd2i4yOFXb1p1sXAG8AKsR/MLuysQMKJawhIWc+CwGLXJujh7ZDQDW6ve31pDRJQKllp/KX+kC0O3WFMw76GBJGcBL9gsPiGbHM0yg3hXT6MOfzgegYu9Ljeas9fb/k25zgH0VwHeIX5tttwgT2fcaHeV+4njwRN1SMt+HtBuWV8gPT371uI4cbcbRtKGlOKXPb3OC7uadak3rgmQbtmlDcJpMbeHykW8/uKcA91XFU5i9pAPx2H37R7o0UCmp4MRQBbLOJk7STPAiLkKSbuO4Ll0cXUjp4oKUIxG0rSZBKgnwXc71mYyuM7NwPpum6jVppeyVshfctH1W07UAMsB2QwORZV088n2MrGDQEtTcAY0J5tNwTlC4r90KbP27vjOkAQ1XF+6nX0UAX5LTWDvOzIc4L641JW2be4y8AQ2HzFOYc4pEx2Ko8QlWEGoN/69+xHQsmHTUvLECu0M2Am9HWqAwTGL7fJpD22u5OhFMbOgunoe5D51NiV1H73p3GWqa1jLfGt/zExmp8SRLnN4M2z8jjvjg6yAM1/tI1nYgDjwsm3bWYyOKsr0cutYrAm07KwUrOXrHP2yJBwxTkwiPNhT/F/WCN9MWIcB1i09NAYvrNnoEJuzvh3cgUXIURSI9q5Oe6w0JWx2vzaOnLqgwKgmc+FhCW2gQ0p5alGG5C8LZhmocqPoHoP4VZI0oHvsEhLbRRgzVX3C2Egy9vT0U/sYfVdG9l76vOecMg07CEH7SqEilCR2RbCtAtpDLV75CFmrclGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"غالي بزاف 😬 ما عندكمش شي حاجة أرخص؟\",\"lost_revenue_mad\":1440,\"recoverability\":48,\"summary\":\"The customer rejected a 480 MAD/night offer against a 330 MAD budget, and the bot defended the price instead of offering anything cheaper, so they left to compare.\",\"reasoning_steps\":[\"Customer wanted an Istanbul hotel with a spa for 3 people, 3 nights, at most 330 per night.\",\"Bot offered a 2-star Sisli hotel at 480 MAD/night, well above budget and with no spa mentioned.\",\"Customer said it was too expensive; the bot cited free cancellation and suggested a pricier 3-star.\",\"This is price_too_high, not no-availability: an option was found, but the customer rejected its price.\",\"Quoted 480 MAD × 3 nights = 1,440 MAD at stake.\",\"Moderately recoverable: the customer is comparison-shopping, but an in-budget offer with a spa could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 397,
+  "out": 607,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01458,
+ "latency_ms": 6731
+}

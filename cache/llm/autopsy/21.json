@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"can I pay in cash at the hotel? I don't like paying online with this\",\"lost_revenue_mad\":8920,\"recoverability\":35,\"summary\":\"The customer accepted the hotel but left to book directly after the bot refused a pay-at-hotel cash option and insisted on online payment only.\",\"reasoning_steps\":[\"Customer wanted a 5★ Dubai hotel with a spa, 4 nights, family of 4, around 2370 MAD/night.\",\"Bot found Golden Dune at 2230 MAD/night; customer immediately said 'Perfect, I'll take it'.\",\"At checkout, customer asked to pay cash at the hotel and refused to pay online.\",\"Bot rigidly repeated online-only payment, which is payment friction, not price or trust in the hotel.\",\"Total quoted was 8920 MAD for 4 nights, all lost.\",\"Recovery is hard: the customer said they would book on the hotel's website, likely already booked.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "payment_friction",
+  "evidence_quote": "can I pay in cash at the hotel? I don't like paying online with this",
+  "lost_revenue_mad": 8920,
+  "recoverability": 35,
+  "summary": "The customer accepted the hotel but left to book directly after the bot refused a pay-at-hotel cash option and insisted on online payment only.",
+  "reasoning_steps": [
+   "Customer wanted a 5★ Dubai hotel with a spa, 4 nights, family of 4, around 2370 MAD/night.",
+   "Bot found Golden Dune at 2230 MAD/night; customer immediately said 'Perfect, I'll take it'.",
+   "At checkout, customer asked to pay cash at the hotel and refused to pay online.",
+   "Bot rigidly repeated online-only payment, which is payment friction, not price or trust in the hotel.",
+   "Total quoted was 8920 MAD for 4 nights, all lost.",
+   "Recovery is hard: the customer said they would book on the hotel's website, likely already booked."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"can I pay in cash at the hotel? I don't like paying online with this\",\"lost_revenue_mad\":8920,\"recoverability\":35,\"summary\":\"The customer accepted the hotel but left to book directly after the bot refused a pay-at-hotel cash option and insisted on online payment only.\",\"reasoning_steps\":[\"Customer wanted a 5★ Dubai hotel with a spa, 4 nights, family of 4, around 2370 MAD/night.\",\"Bot found Golden Dune at 2230 MAD/night; customer immediately said 'Perfect, I'll take it'.\",\"At checkout, customer asked to pay cash at the hotel and refused to pay online.\",\"Bot rigidly repeated online-only payment, which is payment friction, not price or trust in the hotel.\",\"Total quoted was 8920 MAD for 4 nights, all lost.\",\"Recovery is hard: the customer said they would book on the hotel's website, likely already booked.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 406,
+  "out": 343,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009336,
+ "latency_ms": 4616
+}

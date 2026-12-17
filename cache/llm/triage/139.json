@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Istanbul hotel room with spa, 1 night 09/12-10/12, 2 adults and child\",\"budget_mad\":990}",
+ "data": {
+  "abandoned": false,
+  "language": "ar",
+  "intent": "Istanbul hotel room with spa, 1 night 09/12-10/12, 2 adults and child",
+  "budget_mad": 990
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"ar\",\"intent\":\"Istanbul hotel room with spa, 1 night 09/12-10/12, 2 adults and child\",\"budget_mad\":990}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 574,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 913
+}

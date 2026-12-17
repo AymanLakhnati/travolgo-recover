@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"is this a real hotel? I've never heard of TravolGo\",\"lost_revenue_mad\":760,\"recoverability\":30,\"summary\":\"The customer doubted TravolGo's legitimacy, and the bot's generic reassurance offered no proof, so they left uncomfortable.\",\"reasoning_steps\":[\"Customer wanted 1 room in Istanbul for 3 adults, 1 night, with airport shuttle, about 810 MAD.\",\"Bot found Pera Terrace Hotel at 760 MAD, within budget; price was never the issue.\",\"Customer questioned whether the hotel and TravolGo were real before paying.\",\"Bot gave a vague assurance with no proof: no reviews, registration link or human contact.\",\"Trust beats missing_info: the shuttle went unanswered, but the customer left over legitimacy. 760 MAD lost.\",\"Recoverability is low: explicit discomfort and a goodbye, though verifiable proof might reopen the chat.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "trust_or_safety_concern",
+  "evidence_quote": "is this a real hotel? I've never heard of TravolGo",
+  "lost_revenue_mad": 760,
+  "recoverability": 30,
+  "summary": "The customer doubted TravolGo's legitimacy, and the bot's generic reassurance offered no proof, so they left uncomfortable.",
+  "reasoning_steps": [
+   "Customer wanted 1 room in Istanbul for 3 adults, 1 night, with airport shuttle, about 810 MAD.",
+   "Bot found Pera Terrace Hotel at 760 MAD, within budget; price was never the issue.",
+   "Customer questioned whether the hotel and TravolGo were real before paying.",
+   "Bot gave a vague assurance with no proof: no reviews, registration link or human contact.",
+   "Trust beats missing_info: the shuttle went unanswered, but the customer left over legitimacy. 760 MAD lost.",
+   "Recoverability is low: explicit discomfort and a goodbye, though verifiable proof might reopen the chat."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"is this a real hotel? I've never heard of TravolGo\",\"lost_revenue_mad\":760,\"recoverability\":30,\"summary\":\"The customer doubted TravolGo's legitimacy, and the bot's generic reassurance offered no proof, so they left uncomfortable.\",\"reasoning_steps\":[\"Customer wanted 1 room in Istanbul for 3 adults, 1 night, with airport shuttle, about 810 MAD.\",\"Bot found Pera Terrace Hotel at 760 MAD, within budget; price was never the issue.\",\"Customer questioned whether the hotel and TravolGo were real before paying.\",\"Bot gave a vague assurance with no proof: no reviews, registration link or human contact.\",\"Trust beats missing_info: the shuttle went unanswered, but the customer left over legitimacy. 760 MAD lost.\",\"Recoverability is low: explicit discomfort and a goodbye, though verifiable proof might reopen the chat.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 290,
+  "out": 355,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009112,
+ "latency_ms": 4031
+}

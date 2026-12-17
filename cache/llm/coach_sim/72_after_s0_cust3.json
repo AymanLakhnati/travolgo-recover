@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"ok but thats basically asking me to go to payment before you can confirm anything. i asked for availability and final price first. i'll look elsewhere, thanks\",\"status\":\"left\"}",
+ "data": {
+  "message": "ok but thats basically asking me to go to payment before you can confirm anything. i asked for availability and final price first. i'll look elsewhere, thanks",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"ok but thats basically asking me to go to payment before you can confirm anything. i asked for availability and final price first. i'll look elsewhere, thanks\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1527,
+  "out": 62,
+  "cache_read": 1066,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007561,
+ "latency_ms": 1741
+}

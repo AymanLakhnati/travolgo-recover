@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Marrakech hotel, 19-23 Nov, 4 nights, 2 adults + 1 kid, halal-friendly\",\"budget_mad\":700}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Marrakech hotel, 19-23 Nov, 4 nights, 2 adults + 1 kid, halal-friendly",
+  "budget_mad": 700
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Marrakech hotel, 19-23 Nov, 4 nights, 2 adults + 1 kid, halal-friendly\",\"budget_mad\":700}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 512,
+  "out": 72,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 1785
+}

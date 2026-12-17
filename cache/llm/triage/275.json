@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"Marrakech hotel, 4 nights Dec 25-29, solo traveler, city center\", \"budget_mad\": 470}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "Marrakech hotel, 4 nights Dec 25-29, solo traveler, city center",
+  "budget_mad": 470
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": true, \"language\": \"fr\", \"intent\": \"Marrakech hotel, 4 nights Dec 25-29, solo traveler, city center\", \"budget_mad\": 470}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 400,
+  "out": 64,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 796
+}

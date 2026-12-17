@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"central Marrakech house, 3 guests, 5 nights 14-19 Dec\",\"budget_mad\":300}",
+ "data": {
+  "abandoned": true,
+  "language": "darija",
+  "intent": "central Marrakech house, 3 guests, 5 nights 14-19 Dec",
+  "budget_mad": 300
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"darija\",\"intent\":\"central Marrakech house, 3 guests, 5 nights 14-19 Dec\",\"budget_mad\":300}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 423,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.1e-05,
+ "latency_ms": 1096
+}

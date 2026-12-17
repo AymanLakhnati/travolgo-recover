@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Trop long, j'ai pris un autre hôtel.\",\"lost_revenue_mad\":740,\"recoverability\":12,\"summary\":\"The bot never answered the customer's breakfast and room-hold questions, and after seven hours of chasers the customer booked another hotel.\",\"reasoning_steps\":[\"Couple wanted a sea-view Istanbul hotel for 2 nights, about 420 MAD per night.\",\"Bot offered Karakoy Grand at 370 MAD per night; customer asked about breakfast and a hold.\",\"Bot went silent; customer chased with 'Allô ?' and '?? j'attends toujours' over about seven hours.\",\"Slow reply beats missing_info: the bot never answered at all, and the customer cited the wait.\",\"Quoted 740 MAD total for 2 nights, which is the revenue lost.\",\"Low recoverability: the customer explicitly booked another hotel elsewhere.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "Trop long, j'ai pris un autre hôtel.",
+  "lost_revenue_mad": 740,
+  "recoverability": 12,
+  "summary": "The bot never answered the customer's breakfast and room-hold questions, and after seven hours of chasers the customer booked another hotel.",
+  "reasoning_steps": [
+   "Couple wanted a sea-view Istanbul hotel for 2 nights, about 420 MAD per night.",
+   "Bot offered Karakoy Grand at 370 MAD per night; customer asked about breakfast and a hold.",
+   "Bot went silent; customer chased with 'Allô ?' and '?? j'attends toujours' over about seven hours.",
+   "Slow reply beats missing_info: the bot never answered at all, and the customer cited the wait.",
+   "Quoted 740 MAD total for 2 nights, which is the revenue lost.",
+   "Low recoverability: the customer explicitly booked another hotel elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Trop long, j'ai pris un autre hôtel.\",\"lost_revenue_mad\":740,\"recoverability\":12,\"summary\":\"The bot never answered the customer's breakfast and room-hold questions, and after seven hours of chasers the customer booked another hotel.\",\"reasoning_steps\":[\"Couple wanted a sea-view Istanbul hotel for 2 nights, about 420 MAD per night.\",\"Bot offered Karakoy Grand at 370 MAD per night; customer asked about breakfast and a hold.\",\"Bot went silent; customer chased with 'Allô ?' and '?? j'attends toujours' over about seven hours.\",\"Slow reply beats missing_info: the bot never answered at all, and the customer cited the wait.\",\"Quoted 740 MAD total for 2 nights, which is the revenue lost.\",\"Low recoverability: the customer explicitly booked another hotel elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 406,
+  "out": 337,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009216,
+ "latency_ms": 3988
+}

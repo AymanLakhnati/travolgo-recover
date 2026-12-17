@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"halal hotel room in Dubai, 2 rooms, 4 nights, solo traveler\",\"budget_mad\":1090}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "halal hotel room in Dubai, 2 rooms, 4 nights, solo traveler",
+  "budget_mad": 1090
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"halal hotel room in Dubai, 2 rooms, 4 nights, solo traveler\",\"budget_mad\":1090}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 385,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.9e-05,
+ "latency_ms": 1344
+}

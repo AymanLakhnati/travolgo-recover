@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"sea-view room in Dubai, 4 nights 19-23 Dec, single traveler\",\"budget_mad\":320}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "sea-view room in Dubai, 4 nights 19-23 Dec, single traveler",
+  "budget_mad": 320
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"sea-view room in Dubai, 4 nights 19-23 Dec, single traveler\",\"budget_mad\":320}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 330,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.2e-05,
+ "latency_ms": 829
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"ممكن أدفع كاش في الفندق؟ ما أحب الدفع أونلاين\",\"lost_revenue_mad\":2040,\"recoverability\":35,\"summary\":\"The customer agreed to book but wanted to pay cash at the hotel; the bot required online payment only, so they left to book directly with the hotel.\",\"reasoning_steps\":[\"Couple wanted one beach-area night in Dubai, about 1070 per night.\",\"Bot offered Sapphire Beach Hotel and the customer confirmed the booking right away.\",\"At the payment link the customer asked to pay cash at the hotel; they dislike paying online.\",\"Bot refused any alternative. This beats the bot's wrong two-room quote, which the customer never raised.\",\"Bot quoted a total of 2040 MAD for two rooms, though the couple likely needed one.\",\"Recoverability is low to moderate: the customer said they will book on the hotel site, but a pay-at-hotel offer might win them back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "payment_friction",
+  "evidence_quote": "ممكن أدفع كاش في الفندق؟ ما أحب الدفع أونلاين",
+  "lost_revenue_mad": 2040,
+  "recoverability": 35,
+  "summary": "The customer agreed to book but wanted to pay cash at the hotel; the bot required online payment only, so they left to book directly with the hotel.",
+  "reasoning_steps": [
+   "Couple wanted one beach-area night in Dubai, about 1070 per night.",
+   "Bot offered Sapphire Beach Hotel and the customer confirmed the booking right away.",
+   "At the payment link the customer asked to pay cash at the hotel; they dislike paying online.",
+   "Bot refused any alternative. This beats the bot's wrong two-room quote, which the customer never raised.",
+   "Bot quoted a total of 2040 MAD for two rooms, though the couple likely needed one.",
+   "Recoverability is low to moderate: the customer said they will book on the hotel site, but a pay-at-hotel offer might win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS5AoKEAgkGAI4AUIIdGhpbmtpbmcSDAfg2GjsTZpf0KCoHRoMWiUCPHXcTbbC4SXbIjA4fnLPE6lyY2gzj1Kl9j6aYSx3u++JQ+bptq7/Sg3qk3NTLWAAaGPHhLW0qs9TwK8qgQrFWurO5mas0T46s20O4EeJ1yChCr0NFgZ5LXhzOpSuHBIlC3x4MVnv5I+Pt1v8Z6R69ggznS3g2sZUXoZlPNnhvUZE7uxkessk8c6h24a8OK2ZpuwW3evtQ6teUnLmrov8b/zGyWF8WdRQfy7yw/NfhRVeaMd+rU7btl8DkT2ngAIQ37StTPA2G6x9unXM0+ODEi3UkV37YlP1f+TrJj5Hw64UFZoPwJ47H1dqUj1RU34nSYwQNciBjA9I1Qt3vAyZKbsf16LqE9iCv+tZf2wVhZjThyGEP8mZln9epAz5akGekT9h3VSWi0BuudfVX71bT1ouZvuiqzHoEAYskTwewKjKqMdQPLkNMZ0Mw64zg3WNtivnwQpQI/Qw5anrErM4a80QRIeiDjVXAWbO6YjDOZL6NceK64GwUmF3h/0bLXPlJXUrwQFKV33SPxeP29HnNQtbz/8/ntNwTUPj7pYCLoyHbfVKr0VtD+lIiSu/i1vk4o82GZHdlrz7doiimRmCUqgtqo0Un8mx5M65ifk+B6bgnhNSX1grX0n4kxTIM6NugNGxZo+CweiJLp9CkUAErn2N5foasKIS1kiC99h65A2BhcJBlwWuF9RX7emLIAB95PfocOtI9krImBGGwq2Iko9oHTs2UJ9JIaMKRCMwSv+MUQeI0M+9GX1VQ5XfsK3JXi+ubI46ucBs+gd//Y4Pkex3PQfSW7YczemYvSo2RfOLTL9k1u+VwCiWOu94srO5mLy9lLU6rAoSNY7pmjZPB79i/peYn1p7w5jnnFIyE1+TgzLypANGhKSiRhv3NYxkgf7u3wtcmxN2TuHzMpU2mz4mLxS7qMTGq790Iw7b5+TXo5FzRbKPb9DiWlz8f+lI9U7/Q+P3kFm6Mq2GluXMkJBhw27CB8h4jkSnnVzOLV+4cgBeIyc2UcH6OMA4OJk7aeyRSqO8nvTJAxi/6dFWe6s2wNZ7lhEhJFQ8+gErn/xF3A424d2c9YU6Sa0mFpm8Ne2SrTz17Z1kwGqD7c+bCSPIjCj+ftnan4MxcBnLQDroNSBUUkXEG8gZObu2wFisB6/UMe8M/FFNNGW+HQJACZH40+qBNM69tVfwZ1bz/RwP7kYUHhBpo5jjIe1RT3A3FEOVTbAKLte2VF48qPbtq2t2UAASqkXzgoa6g46b7zHiHg0wSxNvLre9jQ6+Oa7yM1mZNcgCY8wK2irdwwqD1X3MI2FCPF/GYo3ibRYni3b13PrREEVozSEalGlgM9ww3N36WVQ0wjNWZlQVAQiBpJHoGpbyNBuhXPnlaTd4KZGyllSXvwFRRb1Z+4xGtnP7RH2PqzwOFamVqKo2kCJLzPFa8p7BKEnYJDzaioTsHe7Osl5cQ0zvCGsugaW4F9PeDwZ6zCQOiBe8G/Y92xglC8u62qGla415M3oGGkMq3cFulrBnfE5muBC8UqtCr0c0fqT1pGECVItHFWzhPkFLXh9LwoY9mHV8r07eaOt+nRQYQatIxk81fPf2rXOoNebMs/YT+u0Cpj1dIPLb+Azk4gOzR8hIEUYxGohp3wSAbETZS/Chfe5oXD+VZUHW9ny3TudujYz+S5FnLFjABIYLHqqnA3+EU6GPqJiyhT/T2GR2jzphFvQi/LozDYDYgI2YP/M0X39vgnTdesSn39X9pDUArr7q32ZTLUicqh/ecekhnH5hIh8Vf9JhNyBVtg8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"payment_friction\",\"evidence_quote\":\"ممكن أدفع كاش في الفندق؟ ما أحب الدفع أونلاين\",\"lost_revenue_mad\":2040,\"recoverability\":35,\"summary\":\"The customer agreed to book but wanted to pay cash at the hotel; the bot required online payment only, so they left to book directly with the hotel.\",\"reasoning_steps\":[\"Couple wanted one beach-area night in Dubai, about 1070 per night.\",\"Bot offered Sapphire Beach Hotel and the customer confirmed the booking right away.\",\"At the payment link the customer asked to pay cash at the hotel; they dislike paying online.\",\"Bot refused any alternative. This beats the bot's wrong two-room quote, which the customer never raised.\",\"Bot quoted a total of 2040 MAD for two rooms, though the couple likely needed one.\",\"Recoverability is low to moderate: the customer said they will book on the hotel site, but a pay-at-hotel offer might win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 494,
+  "out": 648,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015788,
+ "latency_ms": 6616
+}

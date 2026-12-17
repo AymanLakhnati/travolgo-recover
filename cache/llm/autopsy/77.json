@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"660 per night is a lot. I saw something similar for 530 on Booking\",\"lost_revenue_mad\":5280,\"recoverability\":50,\"summary\":\"The customer left because the bot quoted 660 MAD per night against a 410 budget, offered no discount, and never presented the cheaper alternative it mentioned.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Istanbul for 3 adults, 18-22 Dec, max 410 per night.\",\"Bot re-asked the guest count, then quoted Karakoy Suites at 660 MAD, well over budget.\",\"Customer objected and cited a 530 price on Booking; bot only vaguely offered another 3-star.\",\"Customer asked for a discount and was refused. Price, not availability, drove the exit.\",\"Bot quoted a total of 5280 MAD for 4 nights and 2 rooms.\",\"Lukewarm 'think about it' exit with a big budget gap; a cheaper option near 530 might win it back.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "price_too_high",
+  "evidence_quote": "660 per night is a lot. I saw something similar for 530 on Booking",
+  "lost_revenue_mad": 5280,
+  "recoverability": 50,
+  "summary": "The customer left because the bot quoted 660 MAD per night against a 410 budget, offered no discount, and never presented the cheaper alternative it mentioned.",
+  "reasoning_steps": [
+   "Customer wanted 2 rooms in Istanbul for 3 adults, 18-22 Dec, max 410 per night.",
+   "Bot re-asked the guest count, then quoted Karakoy Suites at 660 MAD, well over budget.",
+   "Customer objected and cited a 530 price on Booking; bot only vaguely offered another 3-star.",
+   "Customer asked for a discount and was refused. Price, not availability, drove the exit.",
+   "Bot quoted a total of 5280 MAD for 4 nights and 2 rooms.",
+   "Lukewarm 'think about it' exit with a big budget gap; a cheaper option near 530 might win it back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS5woKEAgkGAI4AUIIdGhpbmtpbmcSDD8qLMGC/2aH8T6xLBoM6W4BmIz71MPfFy3NIjDNo4t4No2r/vgBIUMGntyNWOMkPmQACCwxT3/HS3UOOwQjE2DilG6ef+Cq+HpUzVwqhArilXSFxghzQgNEECXTEDq6qBsVidyZY0kK3tpnRrMFlFlgzAvhIDS02GfGRi6nRKBlX/8N5aOJ5xnGaaIpKCHsg3kUmMCXn2GsQ6zNlD7AQSnAenTLmmOjslQnCe9AMWc5+GKMwCGAxlzeljj15a1WISeMqgeVzaSoO60d2LU361lz6eD4f9FD/ZvRvtIEMTWZfnQp2o+hoCdgpbMpu1Er1MaqVZTSueLiXkGtoDZbweevhLo8Uor1CTQGJI30OEGvhepNxMacmCeIcGQDHY8+SY5bVMLeZEXotiW2qbr8qqjIJCTnlau2gLo1Y2QmmQuVRITDT2FIpOxrWhW2fq5uLYzy1Ur51wph29apjDPInWrBj6KGGakT1RfxC34Cw23VqiMCSJRdiPulL6szkng4Xg59NrZd8P9H+ZIPs5tF2bZgrakZ1jXtokXXrYz+YIXfxMRW7/xDIpipHyp5UVBQzpNUiSCnr7xubQH0s/ZVrd0NFFfNwNnDW4jW/H39BDnxlVvsiJpDOdK6D/YhoARZEANCuAAU2p2m6cWHpXHqCFyFj/SPGsEjIgLVFoIIMA46tuEbTXeAiosrK7Jc7OHBB9SBFNHYAM7aiOxSx3aDkOS0xtDV3CePfuIdAKPFgbLLDyDUWW+RObThoTWxO+kjHfi0TW3UyTCOPvwYnfIstsKnxyGVvtWtfjdBPEjx1IhUjPXHJdQ5B+sLqwICfEitCyJSfiMTu9I2tWcpHKr0veaUPj5id+1hlf4h5CR+Z2YA5404DXnryFj+n6Diz00Bbfbqaszz88NO9X0mLuZ/P4eGmBpSmkj9PT12h+cl7HmjnJaZEarIeLB0MYu5KL6wtgYV30Mskb3mLvHl2BWwNfSJAK9wbxiXs6gGGcmLL7XNbv5SzSgXzbAJkSkv8GysbcDG7ZuV4oK+jnc3wXlQTv9fbWXBymLkiJAxqsA4SAqaLGKqzxCyc2eVpJ0TwHp/M85ZuvVAwDMdyzqjG/QyqJcm6GfC43jhxcs0vjCnHWa5ntdtJG8kTue/ltr69ufILB2Q7fTqSDeQq7XQc687P9F//z+M3fpDSM1GM2ghVuVxPFk6w6tIIgnP484eJZINrRC2obCMqEXgjn50CSQ77Br7+bxJPAob4ZhbN9dpU45AiNwvsAQz/TmRfR2Cy1nDoPntI22HyiM8Ws0gjMvWeX6BUHGTFF0n3jGBJsvrXyRUolI3j8I87FWKNzW0Mjzvz8SefcYv6+JdT/PWkpTs3ZY207BvpKnPnv8zzg8eHNV9nu0ag5DUJoTd4zrrikLLsjr1fcX7mQbnEqKFfok2HdVs5iTNWNDXAb6gZ7V8krHAbhLBm53Rtm8wr3Y/XHbXEby8k/tgThZ6ph7ZuctYcFrdaKqZQAx7FtR0za7YtwjrSZLTzvmhw0P6tBLQeLh8q2ZMprVvMtMFU6oHnwbEzFyYo61MtuIszNYPHof6PXSMPsTgDlF5d+MyZoWq+075kM090ZLJUHWgeiJIOt5LNneUBYG5hRG6Ij7iF+jxDdppywM30EIS9bX413v+w8yRoPKf3+AitscoO/169zcdfkhyD5IitQBT5OyNKwnEv0frYZ5j5N3g0ScZwgG2GT2od/uGR1Yb74XMlPkzXddzvN3O5oQ85t8ekab7Mt1yByuBm/L6E0pB+6YzrzcVMMSe3xsMpDq1JPrr5yS4OTQYA61wukYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"660 per night is a lot. I saw something similar for 530 on Booking\",\"lost_revenue_mad\":5280,\"recoverability\":50,\"summary\":\"The customer left because the bot quoted 660 MAD per night against a 410 budget, offered no discount, and never presented the cheaper alternative it mentioned.\",\"reasoning_steps\":[\"Customer wanted 2 rooms in Istanbul for 3 adults, 18-22 Dec, max 410 per night.\",\"Bot re-asked the guest count, then quoted Karakoy Suites at 660 MAD, well over budget.\",\"Customer objected and cited a 530 price on Booking; bot only vaguely offered another 3-star.\",\"Customer asked for a discount and was refused. Price, not availability, drove the exit.\",\"Bot quoted a total of 5280 MAD for 4 nights and 2 rooms.\",\"Lukewarm 'think about it' exit with a big budget gap; a cheaper option near 530 might win it back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 660,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015404,
+ "latency_ms": 6637
+}

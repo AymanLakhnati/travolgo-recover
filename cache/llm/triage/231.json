@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"hotel in Marrakech, 1 night 12/01-13/01, couple\",\"budget_mad\":710}",
+ "data": {
+  "abandoned": false,
+  "language": "arabizi",
+  "intent": "hotel in Marrakech, 1 night 12/01-13/01, couple",
+  "budget_mad": 710
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"arabizi\",\"intent\":\"hotel in Marrakech, 1 night 12/01-13/01, couple\",\"budget_mad\":710}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 413,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8e-05,
+ "latency_ms": 901
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"hotel in Casablanca, 4 nights 15/11-19/11, family of 4\",\"budget_mad\":630}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "hotel in Casablanca, 4 nights 15/11-19/11, family of 4",
+  "budget_mad": 630
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"hotel in Casablanca, 4 nights 15/11-19/11, family of 4\",\"budget_mad\":630}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 524,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 1810
+}

@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"Trop cher 😬 vous n'avez rien de monis cher\",\"lost_revenue_mad\":15820,\"recoverability\":62,\"summary\":\"The customer rejected a 2260 MAD/night quote against a 1700 MAD budget, and the bot defended the price and offered a 3★ instead of presenting cheaper options.\",\"reasoning_steps\":[\"Couple wanted one room in Istanbul for 7 nights, budget about 1700 MAD/night, airport shuttle preferred.\",\"Bot quoted a 5★ hotel at 2260 MAD/night, about 33% over the stated budget.\",\"Customer said it was too expensive; the bot justified the price and only vaguely offered a 3★.\",\"Price was the explicit objection, not availability, so price_too_high beats poor alternatives.\",\"Quote was 15820 MAD for 7 nights; the shuttle request was never addressed.\",\"Moderately recoverable: real dates and budget, so an in-budget 4★ with a shuttle could close it.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "price_too_high",
+  "evidence_quote": "Trop cher 😬 vous n'avez rien de monis cher",
+  "lost_revenue_mad": 15820,
+  "recoverability": 62,
+  "summary": "The customer rejected a 2260 MAD/night quote against a 1700 MAD budget, and the bot defended the price and offered a 3★ instead of presenting cheaper options.",
+  "reasoning_steps": [
+   "Couple wanted one room in Istanbul for 7 nights, budget about 1700 MAD/night, airport shuttle preferred.",
+   "Bot quoted a 5★ hotel at 2260 MAD/night, about 33% over the stated budget.",
+   "Customer said it was too expensive; the bot justified the price and only vaguely offered a 3★.",
+   "Price was the explicit objection, not availability, so price_too_high beats poor alternatives.",
+   "Quote was 15820 MAD for 7 nights; the shuttle request was never addressed.",
+   "Moderately recoverable: real dates and budget, so an in-budget 4★ with a shuttle could close it."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"price_too_high\",\"evidence_quote\":\"Trop cher 😬 vous n'avez rien de monis cher\",\"lost_revenue_mad\":15820,\"recoverability\":62,\"summary\":\"The customer rejected a 2260 MAD/night quote against a 1700 MAD budget, and the bot defended the price and offered a 3★ instead of presenting cheaper options.\",\"reasoning_steps\":[\"Couple wanted one room in Istanbul for 7 nights, budget about 1700 MAD/night, airport shuttle preferred.\",\"Bot quoted a 5★ hotel at 2260 MAD/night, about 33% over the stated budget.\",\"Customer said it was too expensive; the bot justified the price and only vaguely offered a 3★.\",\"Price was the explicit objection, not availability, so price_too_high beats poor alternatives.\",\"Quote was 15820 MAD for 7 nights; the shuttle request was never addressed.\",\"Moderately recoverable: real dates and budget, so an in-budget 4★ with a shuttle could close it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 350,
+  "out": 363,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009512,
+ "latency_ms": 4405
+}

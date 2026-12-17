@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach hotel in Dubai, 1 night, couple, 13/12 to 14/12\",\"budget_mad\":1070}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "beach hotel in Dubai, 1 night, couple, 13/12 to 14/12",
+  "budget_mad": 1070
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach hotel in Dubai, 1 night, couple, 13/12 to 14/12\",\"budget_mad\":1070}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 484,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.9e-05,
+ "latency_ms": 1418
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"family hotel in Casablanca west medina, 4 nights, 3 guests\",\"budget_mad\":730}",
+ "data": {
+  "abandoned": false,
+  "language": "darija",
+  "intent": "family hotel in Casablanca west medina, 4 nights, 3 guests",
+  "budget_mad": 730
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"darija\",\"intent\":\"family hotel in Casablanca west medina, 4 nights, 3 guests\",\"budget_mad\":730}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 443,
+  "out": 56,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.2e-05,
+ "latency_ms": 880
+}

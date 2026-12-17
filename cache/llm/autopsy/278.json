@@ -1,0 +1,34 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Hello ?? Quelqu'un ?\",\"lost_revenue_mad\":9000,\"recoverability\":10,\"summary\":\"The customer accepted the 9000 MAD offer and asked for a hold, but the bot never replied for over eight hours, so he booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a 5-star spa hotel in Marrakech, 3 nights, 2 rooms, around 1600 MAD per night.\",\"Bot offered Koutoubia Suites at 1500 MAD per night; customer accepted and asked to hold it until evening.\",\"Bot went silent; customer chased twice over 8+ hours with no answer.\",\"Price was accepted and no payment step was reached, so silence beats price or payment friction.\",\"Quoted total was 9000 MAD for 3 nights and 2 rooms, all lost.\",\"Barely recoverable: customer explicitly says he already booked elsewhere.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "Hello ?? Quelqu'un ?",
+  "lost_revenue_mad": 9000,
+  "recoverability": 10,
+  "summary": "The customer accepted the 9000 MAD offer and asked for a hold, but the bot never replied for over eight hours, so he booked elsewhere.",
+  "reasoning_steps": [
+   "Customer wanted a 5-star spa hotel in Marrakech, 3 nights, 2 rooms, around 1600 MAD per night.",
+   "Bot offered Koutoubia Suites at 1500 MAD per night; customer accepted and asked to hold it until evening.",
+   "Bot went silent; customer chased twice over 8+ hours with no answer.",
+   "Price was accepted and no payment step was reached, so silence beats price or payment friction.",
+   "Quoted total was 9000 MAD for 3 nights and 2 rooms, all lost.",
+   "Barely recoverable: customer explicitly says he already booked elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Hello ?? Quelqu'un ?\",\"lost_revenue_mad\":9000,\"recoverability\":10,\"summary\":\"The customer accepted the 9000 MAD offer and asked for a hold, but the bot never replied for over eight hours, so he booked elsewhere.\",\"reasoning_steps\":[\"Customer wanted a 5-star spa hotel in Marrakech, 3 nights, 2 rooms, around 1600 MAD per night.\",\"Bot offered Koutoubia Suites at 1500 MAD per night; customer accepted and asked to hold it until evening.\",\"Bot went silent; customer chased twice over 8+ hours with no answer.\",\"Price was accepted and no payment step was reached, so silence beats price or payment friction.\",\"Quoted total was 9000 MAD for 3 nights and 2 rooms, all lost.\",\"Barely recoverable: customer explicitly says he already booked elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 421,
+  "out": 340,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009336,
+ "latency_ms": 3689
+}

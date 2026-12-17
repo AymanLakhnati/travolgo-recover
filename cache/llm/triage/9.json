@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"sea-view hotel in Istanbul, 2 nights Oct 23-25, couple\",\"budget_mad\":420}",
+ "data": {
+  "abandoned": true,
+  "language": "fr",
+  "intent": "sea-view hotel in Istanbul, 2 nights Oct 23-25, couple",
+  "budget_mad": 420
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"fr\",\"intent\":\"sea-view hotel in Istanbul, 2 nights Oct 23-25, couple\",\"budget_mad\":420}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 329,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.3e-05,
+ "latency_ms": 1834
+}

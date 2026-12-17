@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 7 nights 10-17 Dec, solo traveler\",\"budget_mad\":1050}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "Istanbul hotel, 7 nights 10-17 Dec, solo traveler",
+  "budget_mad": 1050
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"Istanbul hotel, 7 nights 10-17 Dec, solo traveler\",\"budget_mad\":1050}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 293,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.8e-05,
+ "latency_ms": 1020
+}

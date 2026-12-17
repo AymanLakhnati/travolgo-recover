@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? j'attends toujours une réponse...\",\"lost_revenue_mad\":4775,\"recoverability\":66,\"summary\":\"The customer chased twice and waited over 11 hours for a reply; the bot's late, generic answer still skipped her breakfast, room-hold and cash-payment questions.\",\"reasoning_steps\":[\"Customer wanted 5 nights in Casablanca near the beach, 3 adults, one room, max 1140 MAD/night.\",\"The bot found Ain Diab Suites at 955 MAD/night, within budget, so price was not the issue.\",\"She asked about cash on arrival, breakfast and a room hold; the bot deflected, then went silent.\",\"She chased twice ('Allô ?', 'j'attends toujours'); the reply came over 11 hours later, ignoring her questions.\",\"Latency beats missing_info or payment_friction because the chasers show waiting was the visible breaking point.\",\"4775 MAD at stake; an engaged, in-budget lead, recoverable with a fast, complete answer.\"]}",
+ "data": {
+  "drop_turn": 9,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "?? j'attends toujours une réponse...",
+  "lost_revenue_mad": 4775,
+  "recoverability": 66,
+  "summary": "The customer chased twice and waited over 11 hours for a reply; the bot's late, generic answer still skipped her breakfast, room-hold and cash-payment questions.",
+  "reasoning_steps": [
+   "Customer wanted 5 nights in Casablanca near the beach, 3 adults, one room, max 1140 MAD/night.",
+   "The bot found Ain Diab Suites at 955 MAD/night, within budget, so price was not the issue.",
+   "She asked about cash on arrival, breakfast and a room hold; the bot deflected, then went silent.",
+   "She chased twice ('Allô ?', 'j'attends toujours'); the reply came over 11 hours later, ignoring her questions.",
+   "Latency beats missing_info or payment_friction because the chasers show waiting was the visible breaking point.",
+   "4775 MAD at stake; an engaged, in-budget lead, recoverable with a fast, complete answer."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS8wgKEAgkGAI4AUIIdGhpbmtpbmcSDGXYQSM8LH3chwnc2xoMKfQsfSv7bLqVs7+yIjAXZeUbtkLp83ZYUwZB4P6rW9sFIpdyFqhyun0ha1gLiCEuGbisP04WPm8/3b2YjpwqkAjrS1NLJjd95zzC/stn53Ly88mGwr87oytHr1KUpn0DvlZfBZo7NsEtSxOXn9Hn736FyPqAono4wHV6J5taEEZyg43jNQR4mhFW11uLbNdYhwXgROx6Uuv2sri4HhlkI+pHKl2Y/32I2fndJQIErLjY4tjjdyxp3ggvp8rCVI1OUaqd9QLAuBeHfCXpclZsqsNVf6TYgFr5LbN/eBl0RubGxz/JO4tP7fSG3DN5uG/4ICjzk1EidmZk8pmJV/2cVzd7pVqtmEESliNBR6QcNec06IoJtCZb0HoOdGGSQfcr3WYEe5DYiRM/dyrONshO0YlnTmcVCXfnadDWgQh0TEbz7soGN1m7OZK664Iq87Q1Iv3S0a376ik3Pd0Lb2rzHstJixvi6kFrMj8VFnL8hpfWkAAP3gViUX9lZ6kQqcM+Guz2xsb+H55RkBzUGW3Zri0rCkZhBrYg56MfERaIrCuUEMN1ctH7+VGqT04Ei5s4nsNZpWQX2Oj6I5eMlSQpki2zwAGJNOmwKSBRRiTekt4N8sf4wehmPd4BUzm8vdHTwJF9aToZ/1hSa1jMl2cdo/V1rACST66ASANLtigkLUipR1l887w+lVkEDfM837WdveB+Zv9TbC8U0bRTqkoLQt3IzeutAE5NjD0Df3D0tZd2Y7/6HCAKK/oKj9kooqlLGFgvAeW2XxZZCI2dRc8r1RbeZyF19uYFJ/YESjgTO4JUtEEnXbUPU0ADBnIs9wdbKgYi1yk6lRMMNEFrAn3/N8EH4gNwaNKsr5W+Tbd1KtjjE7XDmM11plyzaV0A6c/lGCktYOrRrg0RoKSwCG5xSVVOjbhbrtl6SIqc6agPRQM6D8s+9zH1V+Taoerog0iLs31WY0ODCsO4CZFILYOljEDSx85uEYHigAOvBhubCsLVfy3V9WVo+WcYfyhAyrXnfDMKmmke422YAL8l5xrn4Z8eUrbnsCIUBUTtqLY2lbKu55k+cuppYfife+JtQlEIe6ZbxyV3iLiepUShR1NBOEYszeA/itrXtmIJhEVURvg8qNhBA3jvBBykravYT7ZjwEwCnnuljP870b4uyBJSSIACij+yA0w1AQ9IgZBEKf/eSUKvAu4r0L5gLmAP3TFOYycvC66yvC1nr6lWTDE5xIucLjDv42fuMhrBdwzQMhuqXvSEY0NpGh5kIVQ+ACz6rfkakefURkLwjkDmb/zvKjWcflvc4bZH5jpSiMLBjGPZEuGow8wuiD/6EjDdcF2ceCBM739cMNACN6AVJjx9QXuUQbfGsXmKOU3qW1NHDGtUCKINBeXIyOloyBmdGEpCSXtzaqUg948KQXqJl8a+k1K6SJwqEc/XkNcVkxTzU1JouGVPi93LFtxmYSEV6B23sxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":9,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"?? j'attends toujours une réponse...\",\"lost_revenue_mad\":4775,\"recoverability\":66,\"summary\":\"The customer chased twice and waited over 11 hours for a reply; the bot's late, generic answer still skipped her breakfast, room-hold and cash-payment questions.\",\"reasoning_steps\":[\"Customer wanted 5 nights in Casablanca near the beach, 3 adults, one room, max 1140 MAD/night.\",\"The bot found Ain Diab Suites at 955 MAD/night, within budget, so price was not the issue.\",\"She asked about cash on arrival, breakfast and a room hold; the bot deflected, then went silent.\",\"She chased twice ('Allô ?', 'j'attends toujours'); the reply came over 11 hours later, ignoring her questions.\",\"Latency beats missing_info or payment_friction because the chasers show waiting was the visible breaking point.\",\"4775 MAD at stake; an engaged, in-budget lead, recoverable with a fast, complete answer.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 499,
+  "out": 574,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014328,
+ "latency_ms": 6467
+}

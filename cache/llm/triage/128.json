@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Casablanca, 3 nights 07/12-10/12, solo traveler\",\"budget_mad\":780}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "hotel in Casablanca, 3 nights 07/12-10/12, solo traveler",
+  "budget_mad": 780
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"hotel in Casablanca, 3 nights 07/12-10/12, solo traveler\",\"budget_mad\":780}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 309,
+  "out": 60,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.1e-05,
+ "latency_ms": 1419
+}

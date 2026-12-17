@@ -1,0 +1,61 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDAKwRIA4Q2QHRD2LjhoM2z5oL3zLlIvZgJpiIjDxaSi9bq8T9Ug8BRvcRuHZeOX7mYtq1DnooLE1Dw7j5RhivzFpI4xMYMToZ1n4AVoqqAaq5ponzHVonmHdz91yCS6oTvRNs/J2M8Y3rlMRIy5Jw0zvKCTWtu8g1kxFmK2uOPH1slVYmLX+ZlK9/doa932jiYS0dHVkX3wCz9tHmZxdmv/I+ZYhWGgsCzPJpZ3/kkjYHs402TZvrM27IwjKU/NBJ/RP5mb2x3oK++nCA8dNDABqowK4bOc+xSowlINRR3dy1mf1tYbIhkF8fF82GCgopT8UgJcvuobr9rhPklloQqug08GQDoPgYrcrIBIEYAB+bK63xVQfjbe0icl/BqZ9pqqF0IZaQZLKhWAGL+dhGZ00mc/l6/xMCuWhnIs16s3Z5dOSIXnApxMZSUq+SWerk/uYTpk7vxYHMtWGLxOqhlMQAGe4e9+ASyX6KrnqdO8xB84QjgL5MIoiaFAXmwNRvUYi3+YwUtJfY814wCSv2VPp42ndY1Sg6xVHXbnJmoy0BorIUecQLj4xVFZVDu8MZq6eW790RQUQqQsxS9f8WKmcjtS7qTSl80wiDbZdRTf08rfkP8HvJR7yBI//iogoJocIEsFWMdVoVILEf+L4gzFexwMQ/2nz+MWByBMpTK8+0KPeSCLxpV4ZkDGvWIFTIMrh/pqT1iu9fpvw3PntrWE2fkma7ybQBKEoUNHUz7N4VbHJfZGUzAJaXE7NrUkhjk9cItW36R+wFWBOLyXi3akfH5XTcj42r9ak4cMb/kIPL7/kRBZ5hb00W93cvl2UXnA7ZoD7U03T6QPM5bpE/eqxNmogY1ZJ1joIRSBivpaECkEkeO6hHMWOSpcTOLHEUgh4l47H6mljtDs4g/RG0AyXniqkBF7NbkUkC824ukwleS3k9ZNFQ5k8fjQg/1XxRCYgdrW5vDs8c2z7a5kVoF450oDtzaHjmVYPDZuEXhsfw6jxOpvCl0J0otDnc5qK4qv6y8VVRZsASCx2Kqo/hX4aU0U4X2zsNaEt1r3y4LUilNaq/RWSRxWVqaq8BxRlrkCOnj9+PS6kt6Hcmxug75s3QzuQQseO91iiUKBI5hZhdt6nuY4dWyjG/9j1TXwtW5lPKaY1TQtc1Db944U2LoDtI4IsfRFfGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01JW73j9FYEN3yUESdKh1ZMn",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "name_contains": "Crescent"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01NgYuBk2ei1tcQqaFYvLeLk",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 20,
+    "check_in": "2026-11-18",
+    "check_out": "2026-11-20"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_013zn5xA9VQ9yPsQmVKYkyQg",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Dubai",
+    "max_price": 3510,
+    "tags": [
+     "pool",
+     "family"
+    ]
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 644,
+  "out": 399,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010908,
+ "latency_ms": 3522
+}

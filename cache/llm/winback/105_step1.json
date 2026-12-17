@@ -1,0 +1,33 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSiQgKEAgkGAI4AUIIdGhpbmtpbmcSDN3Q1KxHMscgemDkGBoMnfphIaR7pMBjLMFeIjCBWM6sJYXX2O0R10MC4DCvG84r6QWeX8higZgIS4qgZ9F7DNeKTLVOeOB2tBkOpWwqpgep6J6S7KfKvVH0tJ17NgsnlZ1rvJFDAHYXXSEgb8RyHcOkmTb0WvUKpqMOPuOaIpcGmEufByMT4RaStxrsq0QGbc8WcQpVUxHiqYGt1hQUCW8LAxnzuy0y3+V5koeh3Z6WtSymd+iHnh9wO7Zv5zplnKklloPijNBWlckRY/X+L8URD5ule4l9BxCgZgBJFOsc9YQOE5/ByFKirvtU983/KYPT52bEBv7vpVNG3ca4lxskqAu9pLhhLB5cKlg64F5ysikcScbDMZxWV97UTFJ5I5XtqGhKvrFPtoo1Dv3KR6WP9S+8EanNTWJ1RhubBn6W4FRTljdsZ7bAMftrCvjmKx0ODOLXHYF8v0PR0qZwWIcXOWttYQldjkZ4Gky+yLlcVY6jaEMSfstF++GgfWxiuQHaSnTKtNpY7W08m90mMana5qosg6Yom1gk2I8AcYNLD6DjaWO80BdYHrlJYakAeHTUtclf2/SnnIKInm+tMQ02d16K5guVwgLJdchQOyZJGMTqIllcXJjVyveefhIFpksDv/LJeEVxWL1D/IMJ9a/blEHQ8775tmfZlB1QkIg38rChvSDqqkby37e4mdHDcYW/8i26Vl+X13TLTg7KptroAdt6IsejrQvH+G6i43vsHDqEO4XNxW7/BkbtacuAeXLFyD7hopQzvK63BtVLeWxhkqLxrZiCOGSIvIElkaGv6GXXjPZro2rjgsWk5nqqUSsXL6XyyM/+9MhuUwB3bAGIrjNfUg+10neFR5soxkAACyVP7MeruoPoH7Rvc6i/NXKx24lAjWkkHoRelkUsO0/s8crSpWZJG4U2w58R8CoNKGsFWKUlDd2DlN+GyfZZiyz+R8qrCCxwhkW7KafUl0M7RoYaB019A6h1qjZFVsjfFQWShDlL4Z2PNFXl3I1rkN1oIndHqAWjFRZT1sikaUKACvMvs/PPOXSw5eXo/zaOCIyzfjX0yWGFL0AQ3E8x9l2icO+nJeRNW4WXYHAtzWDpxD0+Fzor3lUs3TI+OaEBEldyciMx1UkDMPjnK6q1ubMKtlbgkLk+fiD0LAhe1f7KeXinPYBQSchIpoGbxMLggKaXp4xQb6rBD9P1/wTZzmksSRYu4VILnq0nR7sEkyoz1Jw7RAjUzom+Ii02fnV1EdCFuju1ViMKJn+Tl4r3kX9LjLeSFcyiigcZJ434kFb1/gUPzZc3nEC+pvKSkF05HYcQigoG1JRcCoOsUspfoturCHeXGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01VS4bspwiWjTzzbRsYVjBXE",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9,
+    "check_in": "2026-12-21",
+    "check_out": "2026-12-26"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1974,
+  "out": 249,
+  "cache_read": 1762,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013228,
+ "latency_ms": 2786
+}

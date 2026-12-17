@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"pool hotel in Dubai, 4 nights 20-24 Dec, 3 adults\",\"budget_mad\":2330}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "pool hotel in Dubai, 4 nights 20-24 Dec, 3 adults",
+  "budget_mad": 2330
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"pool hotel in Dubai, 4 nights 20-24 Dec, 3 adults\",\"budget_mad\":2330}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 61,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.4e-05,
+ "latency_ms": 993
+}

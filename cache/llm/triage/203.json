@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"budget hotel in Dubai, 2 nights, solo traveler, breakfast included\",\"budget_mad\":870}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "budget hotel in Dubai, 2 nights, solo traveler, breakfast included",
+  "budget_mad": 870
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"budget hotel in Dubai, 2 nights, solo traveler, breakfast included\",\"budget_mad\":870}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 332,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.2e-05,
+ "latency_ms": 1343
+}

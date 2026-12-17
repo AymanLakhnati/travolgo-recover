@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach hotel in Dubai, 5 nights, couple, Jan 5-10\",\"budget_mad\":830}",
+ "data": {
+  "abandoned": true,
+  "language": "ar",
+  "intent": "beach hotel in Dubai, 5 nights, couple, Jan 5-10",
+  "budget_mad": 830
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"ar\",\"intent\":\"beach hotel in Dubai, 5 nights, couple, Jan 5-10\",\"budget_mad\":830}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 369,
+  "out": 58,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.6e-05,
+ "latency_ms": 750
+}

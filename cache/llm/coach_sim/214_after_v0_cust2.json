@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"votre message est coupé encore... je vais pas attendre toute la soirée. si vous avez pas d'hôtel comparable dispo, tant pis, je regarde ailleurs\",\"status\":\"left\"}",
+ "data": {
+  "message": "votre message est coupé encore... je vais pas attendre toute la soirée. si vous avez pas d'hôtel comparable dispo, tant pis, je regarde ailleurs",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"votre message est coupé encore... je vais pas attendre toute la soirée. si vous avez pas d'hôtel comparable dispo, tant pis, je regarde ailleurs\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 613,
+  "out": 73,
+  "cache_read": 1026,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004117,
+ "latency_ms": 3011
+}

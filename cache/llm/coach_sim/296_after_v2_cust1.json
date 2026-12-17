@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"hello? still there? I need another way to pay, the link doesn't even load. pay at hotel or a new link?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "hello? still there? I need another way to pay, the link doesn't even load. pay at hotel or a new link?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"hello? still there? I need another way to pay, the link doesn't even load. pay at hotel or a new link?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 531,
+  "out": 50,
+  "cache_read": 906,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003305,
+ "latency_ms": 1596
+}

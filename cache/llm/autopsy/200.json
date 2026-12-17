@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Hello ?? Quelqu'un ?\",\"lost_revenue_mad\":2040,\"recoverability\":60,\"summary\":\"The customer asked about breakfast and a room hold, then waited over 12 hours while chasing twice; the late bot reply still ignored both questions.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Casablanca hotel, 3 nights, 2 adults plus 1 child, around 710 MAD per night.\",\"Bot quoted Oasis Beach Hotel at 680 MAD, and the customer asked about breakfast and a room hold.\",\"The bot went silent for over 12 hours while the customer chased with 'Allô ?' and 'Quelqu'un ?'.\",\"Slowness beats missing_info: the repeated chasers and long gaps are the dominant failure; the unanswered questions came second.\",\"Quoted 680 MAD x 3 nights = 2,040 MAD at stake.\",\"Moderately recoverable: price fits the budget, and a quick reply with breakfast and hold details could revive it.\"]}",
+ "data": {
+  "drop_turn": 7,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "Hello ?? Quelqu'un ?",
+  "lost_revenue_mad": 2040,
+  "recoverability": 60,
+  "summary": "The customer asked about breakfast and a room hold, then waited over 12 hours while chasing twice; the late bot reply still ignored both questions.",
+  "reasoning_steps": [
+   "Customer wanted a halal-friendly Casablanca hotel, 3 nights, 2 adults plus 1 child, around 710 MAD per night.",
+   "Bot quoted Oasis Beach Hotel at 680 MAD, and the customer asked about breakfast and a room hold.",
+   "The bot went silent for over 12 hours while the customer chased with 'Allô ?' and 'Quelqu'un ?'.",
+   "Slowness beats missing_info: the repeated chasers and long gaps are the dominant failure; the unanswered questions came second.",
+   "Quoted 680 MAD x 3 nights = 2,040 MAD at stake.",
+   "Moderately recoverable: price fits the budget, and a quick reply with breakfast and hold details could revive it."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS5gcKEAgkGAI4AUIIdGhpbmtpbmcSDHW8/4HUqrkC9MUMCBoMVDGNffXXXGItLOYiIjCcOICwYa1OIaG7jDpiQ51zskVLc5Swv0eaNMTWEbawmB+ZR4SL3jYDg8VEohqHaqIqgweacJTyhGvh7RYOfb6TwQzHw13pkOryQlAwXHd0BXKrjZMhTZJbm4uMCLwjLdx3ym6uNtBv3QSoiaLXcKAfyF3qPkckwh5jXpEO+k7OWYtf0+n/mPIsb2a1mweQrYJRN0SbWjKF6iuYNDFanldM9HfKGa7PYUHkhQg7ch1f5a6FlYUNKwD88Z+jsO79O7O7sUjtjfwuyTm6FO4OS7NFqDspEBCvWg3b1K14UssmQyUvrKydzKjDxUHXJHergL7oDFuB3sPsm+qyLZ2jwU1H3s8xc4Tk0ySOAJV0bc2pdrZSdULSGs6Zv8rVKKr6CMRZ27MpXamePceX+ongYd2kzCv5ATApkWxSZGRcK8bfShpPVhTHgWsaTkQ9l5CsVHaHdIsZljINXxFIGr3QN7QarOy+FcquJMb0J5clFRM4ZdCFQTkeclliOF0ViBC8Wta2zkN1mYvdvvBT0mFgQnsUA5waNBSYS0Ps8C/D+04hjG0b68LGGLjjEW0hoBW/rS3ipHwvtTmaIDxryOksz8QBEzbfxzYBV5FnHvDWctNxaEXZAB3Mn3xSjbPfAJxMdlngT4MmU4cewrX31S/4Hz19gNmkZbCmDYrYKZRt3gkpmtaGkkRLfliP6kdhDjsjLGKyxaiRLuQ3NRXlXYaQ1bE8SVCL4Hdm/9EfXIVESecWdmCr/z+6sqM7RWzv6Q7qiAFzNdSA778JKv1VgxUlttNzV4P7Dswui/GS54n3SMSsNAUSwlAElYf0FmOGczdoPee/VDRN4DdIModjSPMwX1eW1pwPS5Wc9bFEjLMeEwR8hgzC95mPJ8/N2BA/3/f0tW6X4hnNXvmmtfvyQQ7XBjRuJXObBb0HwgavsMy1/AVrg5NQTOvYC15gN5aqZ7W/nIP3qQ5TyQqQWITf+X851MgVP8V6LI9vOfwwdadQabEPgj2syhNKqdumyOW0zf+cBc0Yzm/YnbbVuYNfqkEi7kcnbZ1C+0mJ/nFbA2V3Ru494xI0QdbCpl1d7qk6A4zW9Zhqv16/LmV3Y822ntW+fkDIRakQkZ6E6LEEqQFn+pjl4zS5yHxCiBxg+O+A3sV7Kc5n6nzpQViLwWPDbi9ta/I4d1YniIZTLllpCX+G7K8jRwsV1+kuqCY2vRB/cyb6tdUud7hs/kl3zLJycfAkM569JGcSJrfioak0wRH9pGC3xsJ3AEYOWRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":7,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"Hello ?? Quelqu'un ?\",\"lost_revenue_mad\":2040,\"recoverability\":60,\"summary\":\"The customer asked about breakfast and a room hold, then waited over 12 hours while chasing twice; the late bot reply still ignored both questions.\",\"reasoning_steps\":[\"Customer wanted a halal-friendly Casablanca hotel, 3 nights, 2 adults plus 1 child, around 710 MAD per night.\",\"Bot quoted Oasis Beach Hotel at 680 MAD, and the customer asked about breakfast and a room hold.\",\"The bot went silent for over 12 hours while the customer chased with 'Allô ?' and 'Quelqu'un ?'.\",\"Slowness beats missing_info: the repeated chasers and long gaps are the dominant failure; the unanswered questions came second.\",\"Quoted 680 MAD x 3 nights = 2,040 MAD at stake.\",\"Moderately recoverable: price fits the budget, and a quick reply with breakfast and hold details could revive it.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 443,
+  "out": 535,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013324,
+ "latency_ms": 5878
+}
