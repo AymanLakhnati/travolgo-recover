@@ -1,0 +1,530 @@
+[
+ {
+  "id": "live_01",
+  "city": "Dubai",
+  "language": "en",
+  "hotel_id": 21,
+  "nights": 4,
+  "rooms": 1,
+  "quoted_nightly_mad": 1020,
+  "gt_reason": "price_too_high",
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 4080,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "Hey, can you help me book something in Dubai? 8-12 Jan (4 nights), 2 adults + 1 kid"
+   },
+   {
+    "sender": "bot",
+    "text": "Hi, welcome to TravolGo! 😊 Happy to help. What's your budget per night, and how many guests?"
+   },
+   {
+    "sender": "customer",
+    "text": "2 adults + 1 kid, 1 room, budget aorund 810 MAD a night 🙂"
+   },
+   {
+    "sender": "bot",
+    "text": "I found Sapphire Beach Hotel in Deira (3★) for 1020 MAD per night, 4080 MAD in total for 4 nights. Want me to reserve it?"
+   },
+   {
+    "sender": "customer",
+    "text": "too expensive 😬 any cheaper option?"
+   },
+   {
+    "sender": "bot",
+    "text": "I understand! Our rate includes free cancellation. I can look at cheaper options, but this one is the best fit for what you asked."
+   },
+   {
+    "sender": "customer",
+    "text": "too much for me, thanks anyway 🙏"
+   }
+  ]
+ },
+ {
+  "id": "live_02",
+  "city": "Casablanca",
+  "language": "fr",
+  "hotel_id": 51,
+  "nights": 3,
+  "rooms": 1,
+  "quoted_nightly_mad": 470,
+  "gt_reason": "payment_friction",
+  "gt_drop_turn": 8,
+  "gt_lost_mad": 1410,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "Bonjour, je cherche un hôtel à Casablanca du 10 au 13 janvier, 3 nuits. 2 adultes + 1 enfant, avec piscine"
+   },
+   {
+    "sender": "bot",
+    "text": "Bonjour ! Je suis l'assistant de réservation TravolGo. Quel budget par nuit et quel quartier préférez-vous ?"
+   },
+   {
+    "sender": "customer",
+    "text": "environ 480 dh/nuit, 2 adultes + 1 enfant"
+   },
+   {
+    "sender": "bot",
+    "text": "J'ai trouvé Corniche Suites à Ain Diab (3★) : 470 MAD la nuit, soit 1410 MAD pour 3 nuits. On confirme ?"
+   },
+   {
+    "sender": "customer",
+    "text": "Ok on le prend"
+   },
+   {
+    "sender": "bot",
+    "text": "C'est noté ! Merci de régler ici : pay.travolgo.com/TGNKB8OE 💳"
+   },
+   {
+    "sender": "customer",
+    "text": "il demande un code 3D Secure que je ne reçois jamais"
+   },
+   {
+    "sender": "bot",
+    "text": "Désolé pour ça ! Réessayez le lien. Si ça échoue encore, essayez une autre carte."
+   },
+   {
+    "sender": "customer",
+    "text": "Toujours pas. Laissez tomebr"
+   }
+  ]
+ },
+ {
+  "id": "live_03",
+  "city": "Marrakech",
+  "language": "arabizi",
+  "hotel_id": 26,
+  "nights": 4,
+  "rooms": 2,
+  "quoted_nightly_mad": 520,
+  "gt_reason": "language_mismatch",
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 4160,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit shi otel f Marrakech mn 08/01 7ta 12/01, 4 lyali. 3 dyal nas, 7alal"
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! I'm TravolGo's booking assistant. Could you tell me your budget per night and preferred area?"
+   },
+   {
+    "sender": "customer",
+    "text": "tqriban 530 dh/lila, 3 dyal nas"
+   },
+   {
+    "sender": "bot",
+    "text": "Great pick for you: Medina Garden Hotel (3★, Palmeraie) at 520 MAD/night. 4 nights, 2 rooms = 4160 MAD total. Shall I hold it for you?"
+   },
+   {
+    "sender": "customer",
+    "text": "ma fehmtch mzyan, wach momkin b darija 3afak? 👍"
+   },
+   {
+    "sender": "bot",
+    "text": "No problem, would you like to proceed with the booking? I just need your full name and email."
+   },
+   {
+    "sender": "customer",
+    "text": "ma fhemt walo, shukran"
+   }
+  ]
+ },
+ {
+  "id": "live_04",
+  "city": "Casablanca",
+  "language": "darija",
+  "hotel_id": 59,
+  "nights": 2,
+  "rooms": 2,
+  "quoted_nightly_mad": 760,
+  "gt_reason": "missing_info",
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 3040,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "مرحبا عافاك بغيت نحجز فكازا من 22/12 حتى 24/12، جوج د الليالي. فيه نافيت ديال المطار"
+   },
+   {
+    "sender": "bot",
+    "text": "السلام! أنا المساعد ديال الحجز ف TravolGo. شحال بغيتي تخلص ف الليلة وف أي حي؟"
+   },
+   {
+    "sender": "customer",
+    "text": "عائلة د 4، جوج بيوت، الميزانية تقريبا 830 درهم ف الليلة"
+   },
+   {
+    "sender": "bot",
+    "text": "لقيت ليك Gauthier Plaza ف Bouskoura (4★) ب 760 MAD ف الليلة، يعني 3040 MAD لجوج د الليالي. نأكد ليك الحجز؟"
+   },
+   {
+    "sender": "customer",
+    "text": "سؤال صغير: واش كاين بيسين ديال الدراري؟"
+   },
+   {
+    "sender": "bot",
+    "text": "سمح ليا، ما عنديش تفاصيل على هادشي ف هاد الأوطيل."
+   },
+   {
+    "sender": "customer",
+    "text": "غادي نقلب على بلاصة كتوضح هادشي"
+   }
+  ]
+ },
+ {
+  "id": "live_05",
+  "city": "Dubai",
+  "language": "ar",
+  "hotel_id": 21,
+  "nights": 2,
+  "rooms": 2,
+  "quoted_nightly_mad": 1020,
+  "gt_reason": "trust_or_safety_concern",
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 4080,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "السلام عليكم، أبي أحجز فندق في دبي من 04/01 إلى 06/01، ليلتين. أنا بس، يكون حلال"
+   },
+   {
+    "sender": "bot",
+    "text": "أهلاً وسهلاً بك في TravolGo! 😊 كم ميزانيتك لليلة الواحدة وكم عدد الأشخاص؟"
+   },
+   {
+    "sender": "customer",
+    "text": "أنا بس، غرفتين، الميزانية حوالي 1170 MAD لليلة"
+   },
+   {
+    "sender": "bot",
+    "text": "وجدت لك Sapphire Beach Hotel في Deira (3★) بسعر 1020 MAD لليلة، والمجموع 4080 MAD لـليلتين. هل أؤكد الحجز؟"
+   },
+   {
+    "sender": "customer",
+    "text": "في تقييمات لـSapphire Beach Hotel؟ متردد أدفع عبر الدردشة"
+   },
+   {
+    "sender": "bot",
+    "text": "نعم، Sapphire Beach Hotel فندق حقيقي والدفع آمن."
+   },
+   {
+    "sender": "customer",
+    "text": "بحجز مع الفندق مباشرة أضمن"
+   }
+  ]
+ },
+ {
+  "id": "live_06",
+  "city": "Casablanca",
+  "language": "arabizi",
+  "hotel_id": 55,
+  "nights": 3,
+  "rooms": 2,
+  "quoted_nightly_mad": 890,
+  "gt_reason": "price_too_high",
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 5340,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "slm kayn chi chambre f Casa? mn 25/12 7ta 28/12 (3 lyali) jouj + tfl fih piscine 3afak 🙂"
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Ana l'assistant dyal l7ejz f TravolGo. Chhal bghiti tkhlles f lila w f ina quartier?"
+   },
+   {
+    "sender": "customer",
+    "text": "jouj + tfl, 2 chambres, budget 7dod 580 dh f lila"
+   },
+   {
+    "sender": "bot",
+    "text": "Kan-nsa7ek b Corniche Residence (4★, Ain Diab) b 890 MAD f lila. 3 lyali, 2 chambres = 5340 MAD l'total. N7bsoha lik?"
+   },
+   {
+    "sender": "customer",
+    "text": "890 f lila ghali bzaf. chfit wahed b7alha b 710 f Booking 🙂"
+   },
+   {
+    "sender": "bot",
+    "text": "M3ak l7a9, l'at-man ghalyin f had les dates. Corniche Residence howa l'anseb l talabek."
+   },
+   {
+    "sender": "customer",
+    "text": "la shukran, ghadi n9arn shwiya w nerje3 lik"
+   }
+  ]
+ },
+ {
+  "id": "live_07",
+  "city": "Istanbul",
+  "language": "en",
+  "hotel_id": 84,
+  "nights": 5,
+  "rooms": 1,
+  "quoted_nightly_mad": 2270,
+  "gt_reason": "no_availability_or_poor_alternatives",
+  "gt_drop_turn": 7,
+  "gt_lost_mad": 11350,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "Hi! Looking for a hotel in Istanbul, 26-31 Dec, 5 nights. 3 adults, family-friendly"
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! I'm TravolGo's booking assistant. Could you tell me your budget per night and preferred area?"
+   },
+   {
+    "sender": "customer",
+    "text": "1 room for 3 adults. Max 2310 per night"
+   },
+   {
+    "sender": "bot",
+    "text": "Great pick for you: Topkapi Grand Hotel (5★, Galata) at 2270 MAD/night. 5 nights, 1 room = 11350 MAD total. Shall I hold it for you?"
+   },
+   {
+    "sender": "customer",
+    "text": "perfect, I'll take it"
+   },
+   {
+    "sender": "bot",
+    "text": "Unfortunately the last room was taken. Alternatively there's Ortakoy Residence (Sisli), 970 MAD/night."
+   },
+   {
+    "sender": "customer",
+    "text": "that's much worse than Topkapi Grand Hotel..."
+   },
+   {
+    "sender": "customer",
+    "text": "I'll try elsewhere, thanks"
+   }
+  ]
+ },
+ {
+  "id": "live_08",
+  "city": "Marrakech",
+  "language": "fr",
+  "hotel_id": 46,
+  "nights": 3,
+  "rooms": 1,
+  "quoted_nightly_mad": 420,
+  "gt_reason": "bot_misunderstanding",
+  "gt_drop_turn": 7,
+  "gt_lost_mad": 1260,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "Bonjour, je cherche un hôtel à Marrakech du 24 au 27 décembre, 3 nuits. 2 adultes + 1 enfant, hlaal"
+   },
+   {
+    "sender": "bot",
+    "text": "Bonjour ! Je suis l'assistant de réservation TravolGo. Quel budget par nuit et quel quartier préférez-vous ?"
+   },
+   {
+    "sender": "customer",
+    "text": "1 chambre pour 2 adultes + 1 enfant. Max 470 par nuit"
+   },
+   {
+    "sender": "bot",
+    "text": "J'ai trouvé Saffran Lodge à Medina (3★) : 420 MAD la nuit, soit 1260 MAD pour 3 nuits. On confirme ?"
+   },
+   {
+    "sender": "customer",
+    "text": "Est-ce que je peux ajouter une vue mer et décaler d'un jour "
+   },
+   {
+    "sender": "bot",
+    "text": "Parfait, je note 1 nuit à Istanbul. Quel est votre budget ?"
+   },
+   {
+    "sender": "customer",
+    "text": "non, Marrakech ! Le même hôtel, juste changer les chambres"
+   },
+   {
+    "sender": "customer",
+    "text": "Bon, tant pis. Au revoir"
+   }
+  ]
+ },
+ {
+  "id": "live_09",
+  "city": "Marrakech",
+  "language": "darija",
+  "hotel_id": 35,
+  "nights": 5,
+  "rooms": 2,
+  "quoted_nightly_mad": 1130,
+  "gt_reason": "payment_friction",
+  "gt_drop_turn": 8,
+  "gt_lost_mad": 11300,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "مرحبا عافاك بغيت نحجز فمراكش من 07/01 حتى 12/01، 5 د الليالي. فيه بيسين"
+   },
+   {
+    "sender": "bot",
+    "text": "السلام! أنا المساعد ديال الحجز ف TravolGo. شحال بغيتي تخلص ف الليلة وف أي حي؟"
+   },
+   {
+    "sender": "customer",
+    "text": "جوج بيوت لعائلة د 4. ماكسيموم 1240 ف الليلة"
+   },
+   {
+    "sender": "bot",
+    "text": "لقيت ليك Riad Yasmine Lodge ف Agdal (4★) ب 1130 MAD ف الليلة، يعني 11300 MAD ل5 د الليالي. نأكد ليك الحجز؟"
+   },
+   {
+    "sender": "customer",
+    "text": "إيه كمل الحجز ف Riad Yasmine Lodge"
+   },
+   {
+    "sender": "bot",
+    "text": "تم! عفاك كمل الأداء من هنا: pay.travolgo.com/TG6WLE0R 💳"
+   },
+   {
+    "sender": "customer",
+    "text": "كيطلب مني كود ما كيوصلنيش"
+   },
+   {
+    "sender": "bot",
+    "text": "عافاك عاود جرب الرابط، ولا بكارط أخرى."
+   },
+   {
+    "sender": "customer",
+    "text": "واخا غادي نجرب من بعد"
+   }
+  ]
+ },
+ {
+  "id": "live_10",
+  "city": "Casablanca",
+  "language": "ar",
+  "hotel_id": 69,
+  "nights": 2,
+  "rooms": 1,
+  "quoted_nightly_mad": 690,
+  "gt_reason": "language_mismatch",
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 1380,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "السلام عليكم، أبي أحجز فندق في الدار البيضاء من 12/01 إلى 14/01، ليلتين. 3 أشخاص، مع إطلالة بحرية"
+   },
+   {
+    "sender": "bot",
+    "text": "Hi, welcome to TravolGo! 😊 Happy to help. What's your budget per night, and how many guests?"
+   },
+   {
+    "sender": "customer",
+    "text": "غرفة لـ3 أشخاص. الحد الأقصى 820 لليلة"
+   },
+   {
+    "sender": "bot",
+    "text": "Great pick for you: Sindbad Suites (3★, Ain Diab) at 690 MAD/night. 2 nights, 1 room = 1380 MAD total. Shall I hold it for you?"
+   },
+   {
+    "sender": "customer",
+    "text": "ممكن بالعربي لو سمحت 🙏"
+   },
+   {
+    "sender": "bot",
+    "text": "No problem, would you like to proceed with the booking? I just need your full name and email."
+   },
+   {
+    "sender": "customer",
+    "text": "ما فهمت شي، شكراً 🙂"
+   }
+  ]
+ },
+ {
+  "id": "live_11",
+  "city": "Marrakech",
+  "language": "en",
+  "hotel_id": 40,
+  "nights": 2,
+  "rooms": 1,
+  "quoted_nightly_mad": 460,
+  "gt_reason": "missing_info",
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 920,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "Hey, can you help me book something in Marrakech? 12-14 Jan (2 nights), 3 adults"
+   },
+   {
+    "sender": "bot",
+    "text": "Hello! I'm TravolGo's booking assistant. Could you tell me your budget per night and preferred area?"
+   },
+   {
+    "sender": "customer",
+    "text": "1 room for 3 adults. Max 540 per night"
+   },
+   {
+    "sender": "bot",
+    "text": "Great pick for you: Palmeraie Lodge (3★, Palmeraie) at 460 MAD/night. 2 nights, 1 room = 920 MAD total. Shall I hold it for you?"
+   },
+   {
+    "sender": "customer",
+    "text": "Quick question: Does the htoel have a pool for kids"
+   },
+   {
+    "sender": "bot",
+    "text": "Good question! I don't have that detail on my side right now."
+   },
+   {
+    "sender": "customer",
+    "text": "i'll look for a place that lists this then"
+   }
+  ]
+ },
+ {
+  "id": "live_12",
+  "city": "Marrakech",
+  "language": "arabizi",
+  "hotel_id": 30,
+  "nights": 4,
+  "rooms": 1,
+  "quoted_nightly_mad": 405,
+  "gt_reason": "trust_or_safety_concern",
+  "gt_drop_turn": 6,
+  "gt_lost_mad": 1620,
+  "messages": [
+   {
+    "sender": "customer",
+    "text": "salam, bghit shi otel f Marrakech mn 03/01 7ta 07/01, 4 lyali. 3a2ila dyal 4, f west lmdina"
+   },
+   {
+    "sender": "bot",
+    "text": "Salam! Ana l'assistant dyal l7ejz f TravolGo. Chhal bghiti tkhlles f lila w f ina quartier?"
+   },
+   {
+    "sender": "customer",
+    "text": "tqriban 420 dh/lila, 3a2ila dyal 4"
+   },
+   {
+    "sender": "bot",
+    "text": "Kan-nsa7ek b Menara Garden Hotel (2★, Medina) b 405 MAD f lila. 4 lyali, chambre = 1620 MAD l'total. N7bsoha lik?"
+   },
+   {
+    "sender": "customer",
+    "text": "wach kayn tqyiamt dyal Menara Garden Hotel? khayf nkhlles 3bra chat"
+   },
+   {
+    "sender": "bot",
+    "text": "Iyeh, Menara Garden Hotel otel 7a9i9i w l'ada2 amin."
+   },
+   {
+    "sender": "customer",
+    "text": "ghadi n7jez m3a l'otel direct, adman 🤔"
+   }
+  ]
+ }
+]
