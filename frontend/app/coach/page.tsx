@@ -35,18 +35,27 @@ const Outcome = ({ o }: { o: string }) => {
 };
 
 function PatchBlock({ text }: { text: string }) {
+  // The patch is a list of rules to ADD to the system prompt. Render it as a readable diff: "+" gutter, normal text.
+  const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
   return (
-    <pre className="overflow-x-auto rounded-lg border border-line bg-black/40 py-2 font-mono text-[12px] leading-6" data-testid="patch-block">
-      {text.split("\n").map((l, i) => {
-        const add = l.startsWith("+") || l.startsWith("-"), del = false, hdr = l.startsWith("@@");
-        const shown = l.startsWith("-") ? "+" + l.slice(1) : l;
-        return (
-          <div key={i} className={cn("whitespace-pre-wrap px-4", add && "bg-emerald-400/10 text-emerald-300", del && "bg-rose-400/10 text-rose-300", hdr && "text-faint", !add && !del && !hdr && "text-muted")}>
-            {shown || " "}
-          </div>
-        );
-      })}
-    </pre>
+    <div className="overflow-hidden rounded-xl border border-emerald-400/20 bg-black/30" data-testid="patch-block">
+      <div className="flex items-center gap-2 border-b border-white/[.06] bg-emerald-400/[.04] px-3.5 py-2 font-mono text-[11px] text-muted">
+        <span className="h-2 w-2 rounded-full bg-emerald-400" />system_prompt.md
+        <span className="ms-auto text-emerald-300">+{lines.filter((l) => !l.startsWith("@@")).length} rules</span>
+      </div>
+      <ol className="divide-y divide-white/[.04]">
+        {lines.map((l, i) => {
+          if (l.startsWith("@@")) return <li key={i} className="px-3.5 py-1.5 font-mono text-[11px] text-faint">{l}</li>;
+          const body = l.replace(/^[-+*•]\s*/, "");
+          return (
+            <li key={i} className="grid grid-cols-[28px_1fr] bg-emerald-400/[.035]">
+              <span className="select-none border-r border-emerald-400/15 pt-2 text-center font-mono text-[12px] font-semibold text-emerald-400">+</span>
+              <p dir="auto" className="px-3.5 py-2 text-[13px] leading-relaxed text-fg/90">{body}</p>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
   );
 }
 

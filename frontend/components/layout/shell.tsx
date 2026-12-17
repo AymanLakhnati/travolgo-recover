@@ -1,14 +1,17 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { createContext, useContext, useEffect, useState } from "react";
-import { LayoutDashboard, MessagesSquare, Send, Tag, Wrench, Zap, ChevronRight, ShieldCheck } from "lucide-react";
+import { createContext, useCallback, useContext, useEffect, useState } from "react";
+import { LayoutDashboard, MessagesSquare, Send, Tag, Wrench, Zap, ChevronRight, ShieldCheck, Info, Search, Compass } from "lucide-react";
 import { MotionConfig, motion } from "framer-motion";
 import { api, MOCK } from "@/lib/api";
 import type { Health } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { Badge, Button, Tip } from "@/components/ui";
 import { LivePanel } from "./live-panel";
+import { CommandPalette } from "./command-palette";
+import { ToastProvider } from "@/components/ui/toast";
+import { TourProvider, useTour } from "@/components/tour/tour";
 
 const NAV = [
   { href: "/", label: "Overview", short: "Overview", icon: LayoutDashboard },
@@ -79,14 +82,40 @@ function Logo({ compact }: { compact?: boolean }) {
   );
 }
 
+function PaletteHost({ open, setOpen, openLive }: { open: boolean; setOpen: (v: boolean) => void; openLive: () => void }) {
+  const { start } = useTour();
+  return <CommandPalette open={open} onClose={() => setOpen(false)} startTour={start} openLive={openLive} />;
+}
+
+function SidebarTourButton() {
+  const { start } = useTour();
+  return (
+    <button onClick={start} data-testid="sidebar-tour" className="flex w-full items-center gap-2 rounded-xl border border-emerald-400/20 bg-emerald-400/[.06] px-3 py-2 text-[12.5px] font-medium text-emerald-200 transition-colors hover:bg-emerald-400/10">
+      <Compass className="h-3.5 w-3.5" />Take the 60-second tour
+    </button>
+  );
+}
+
 export function Shell({ children }: { children: React.ReactNode }) {
+  return <ToastProvider><ShellInner>{children}</ShellInner></ToastProvider>;
+}
+
+function ShellInner({ children }: { children: React.ReactNode }) {
   const path = usePathname();
   const [live, setLive] = useState(false);
+  const [palette, setPalette] = useState(false);
+  useEffect(() => {
+    const h = (e: KeyboardEvent) => { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); setPalette((v) => !v); } };
+    window.addEventListener("keydown", h); return () => window.removeEventListener("keydown", h);
+  }, []);
+  const openLive = useCallback(() => setLive(true), []);
+  const closeLive = useCallback(() => setLive(false), []);
   const current = NAV.find((n) => isActive(path, n.href));
   const isDetail = /^\/conversations\/.+/.test(path);
   return (
     <MotionConfig reducedMotion="user">
-      <LiveCtx.Provider value={{ openLive: () => setLive(true) }}>
+      <LiveCtx.Provider value={{ openLive }}>
+      <TourProvider openLive={openLive} closeLive={closeLive}>
         <div className="app-glow" aria-hidden />
         <div className="app-noise" aria-hidden />
         <div className="relative z-10 flex min-h-screen">
@@ -107,7 +136,15 @@ export function Shell({ children }: { children: React.ReactNode }) {
                 );
               })}
             </nav>
+            <div className="mb-2 mt-6 px-2.5 text-[10.5px] font-semibold uppercase tracking-[0.1em] text-faint">Prototype</div>
+            <Link href="/about" data-testid="nav-about" className={cn("relative flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-[13.5px] transition-colors", path === "/about" ? "bg-white/[.06] text-fg ring-1 ring-white/[.09]" : "text-muted hover:bg-white/[.04] hover:text-fg")}>
+              <Info className={cn("h-4 w-4", path === "/about" && "text-accent")} />About this prototype
+            </Link>
+            <button onClick={() => setPalette(true)} className="mt-0.5 flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-[13.5px] text-muted transition-colors hover:bg-white/[.04] hover:text-fg" data-testid="sidebar-search">
+              <Search className="h-4 w-4" />Search<kbd className="ms-auto rounded border border-white/10 px-1.5 text-[10px] text-faint">Ctrl K</kbd>
+            </button>
             <div className="mt-auto space-y-2">
+              <SidebarTourButton />
               <div className="rounded-xl border border-white/[.07] bg-white/[.02] p-3 text-xs text-muted">
                 <p className="flex items-center gap-1.5 font-medium text-fg"><ShieldCheck className="h-3.5 w-3.5 text-amber-300" />Synthetic data</p>
                 <p className="mt-1 leading-relaxed">300 generated WhatsApp chats across 4 cities and 5 language registers. No real customer data.</p>
@@ -124,10 +161,16 @@ export function Shell({ children }: { children: React.ReactNode }) {
                   <span>TravolGo</span><ChevronRight className="h-3.5 w-3.5 shrink-0 text-faint" />
                   {isDetail ? (
                     <><Link href="/conversations" className="hover:text-fg">Conversations</Link><ChevronRight className="h-3.5 w-3.5 shrink-0 text-faint" /><span className="truncate text-fg">Chat #{path.split("/").pop()}</span></>
-                  ) : <span className="truncate text-fg">{current?.label ?? "Overview"}</span>}
+                  ) : <span className="truncate text-fg">{path === "/about" ? "About" : current?.label ?? "Overview"}</span>}
                 </div>
               </div>
               <div className="flex items-center gap-2 sm:gap-3">
+                <button onClick={() => setPalette(true)} aria-label="Open command palette" data-testid="palette-btn"
+                  className="hidden h-8 items-center gap-2 rounded-lg border border-white/[.09] bg-white/[.03] px-2.5 text-[12.5px] text-muted transition-colors hover:border-white/[.16] hover:text-fg lg:flex">
+                  <Search className="h-3.5 w-3.5" />Jump to...<kbd className="rounded border border-white/10 px-1 text-[10px] text-faint">Ctrl K</kbd>
+                </button>
+                <button onClick={() => setPalette(true)} aria-label="Search" className="flex h-8 w-8 items-center justify-center rounded-lg text-muted hover:bg-white/[.05] hover:text-fg lg:hidden"><Search className="h-4 w-4" /></button>
+                <Link href="/about" aria-label="About this prototype" className="flex h-8 w-8 items-center justify-center rounded-lg text-muted hover:bg-white/[.05] hover:text-fg md:hidden"><Info className="h-4 w-4" /></Link>
                 <HealthBadges />
                 <Button variant="primary" size="sm" onClick={() => setLive(true)} data-testid="simulate-btn" aria-label="Simulate new chat">
                   <span className="relative flex h-2 w-2"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-ink/60" /><span className="relative inline-flex h-2 w-2 rounded-full bg-accent-ink" /></span>
@@ -158,7 +201,9 @@ export function Shell({ children }: { children: React.ReactNode }) {
             })}
           </div>
         </nav>
-        <LivePanel open={live} onClose={() => setLive(false)} />
+        <LivePanel open={live} onClose={closeLive} />
+        <PaletteHost open={palette} setOpen={setPalette} openLive={openLive} />
+      </TourProvider>
       </LiveCtx.Provider>
     </MotionConfig>
   );

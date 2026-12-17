@@ -53,7 +53,7 @@ export default function PricePage() {
         ))}
       </div>
       <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-[1fr_330px]">
-        <div className="space-y-4">
+        <div className="space-y-4" data-testid="price-stage">
           {!preview ? (
             <Card>
               <div role="button" tabIndex={0} data-testid="dropzone"

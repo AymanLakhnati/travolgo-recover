@@ -1,5 +1,7 @@
 "use client";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { useToast } from "@/components/ui/toast";
 import { useSearchParams } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { Check, CheckCheck, ChevronDown, Loader2, Pencil, RefreshCw, Send, Inbox, Bot, ShieldCheck, Target, Clock } from "lucide-react";
@@ -48,12 +50,23 @@ function Detail({ d, onChange, onRegen, regen }: { d: WinbackDraftOut; onChange:
     try { onChange(await save("approved")); } catch (e) { onChange(prev); setErr(e instanceof Error ? e.message : "Approve failed"); } finally { setBusy(null); }
   }, [d, sent, text, save, onChange]);
 
+  const { toast } = useToast();
+  const [flight, setFlight] = useState<{ from: DOMRect; to: DOMRect; text: string } | null>(null);
   const send = useCallback(async () => {
     if (sent) return; setBusy("send"); setErr(null);
     const prev = d;
+    // "Fly" the message from the editor into the phone preview (<600ms), then mark it sent.
+    const from = ta.current?.getBoundingClientRect();
+    const to = document.querySelector('[data-testid="phone-bubble"]')?.getBoundingClientRect();
+    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (from && to && !reduce && to.top < window.innerHeight && to.bottom > 0) setFlight({ from, to, text });
     onChange({ ...d, status: "sent", edited_body: text !== d.body ? text : null }); // optimistic
-    try { if (dirty) await save(); await api.winbackSend(d.id); } catch (e) { onChange(prev); setErr(e instanceof Error ? e.message : "Send failed"); } finally { setBusy(null); }
-  }, [d, sent, dirty, save, text, onChange]);
+    try {
+      if (dirty) await save();
+      const r = await api.winbackSend(d.id);
+      setTimeout(() => toast({ tone: "success", icon: <CheckCheck className="h-4 w-4" />, title: `Sent to ${r.to}`, description: `Win-back for chat #${d.conv_id} delivered on WhatsApp (simulated).`, testid: "sent-toast" }), 650);
+    } catch (e) { onChange(prev); setErr(e instanceof Error ? e.message : "Send failed"); } finally { setBusy(null); }
+  }, [d, sent, dirty, save, text, onChange, toast]);
 
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
@@ -67,6 +80,15 @@ function Detail({ d, onChange, onRegen, regen }: { d: WinbackDraftOut; onChange:
   const rtl = hasArabic(text) || isRtlLang(d.language);
   return (
     <div className="space-y-4" data-testid="winback-detail">
+      {flight && typeof document !== "undefined" && createPortal(
+        <motion.div aria-hidden dir="auto" data-testid="send-flight"
+          className={cn("pointer-events-none fixed z-[90] overflow-hidden rounded-lg rounded-tr-sm bg-wa-out px-2.5 py-1.5 text-[13px] leading-relaxed text-[#e9edef] shadow-[0_20px_50px_-10px_rgba(0,0,0,.8),0_0_30px_-6px_rgba(52,211,153,.6)]", rtl && "font-arabic")}
+          initial={{ left: flight.from.left + 12, top: flight.from.top + 8, width: Math.min(flight.from.width - 24, 420), height: Math.min(flight.from.height - 16, 120), opacity: 0.95, scale: 1 }}
+          animate={{ left: flight.to.left, top: flight.to.top, width: flight.to.width, height: Math.min(flight.to.height, 160), opacity: [0.95, 1, 0], scale: [1, 0.92, 1] }}
+          transition={{ duration: 0.55, ease: [0.65, 0, 0.35, 1], opacity: { duration: 0.55, times: [0, 0.8, 1] } }}
+          onAnimationComplete={() => setFlight(null)}>
+          <span className="line-clamp-4 whitespace-pre-wrap">{flight.text}</span>
+        </motion.div>, document.body)}
       <div className="flex flex-wrap items-center gap-2">
         <h2 className="text-lg font-semibold tracking-tight">Chat <span className="num">#{d.conv_id}</span> · {d.city}</h2>
         <LangBadge lang={d.language} /><CauseBadge cause={d.root_cause} />

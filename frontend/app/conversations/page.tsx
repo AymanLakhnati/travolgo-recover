@@ -58,6 +58,17 @@ function Inner() {
         )}
       </Card>
 
+      <div className="no-scrollbar -mx-4 mb-4 flex gap-1.5 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0" data-testid="cause-pills">
+        {[undefined, ...ROOT_CAUSES].map((c) => {
+          const on = (f.reason ?? undefined) === c;
+          return (
+            <button key={c ?? "all"} onClick={() => setF((p) => ({ ...p, reason: c }))}
+              className={cn("shrink-0 rounded-full border px-3 py-1 text-[12px] font-medium transition-all", on ? "border-emerald-400/40 bg-emerald-400/10 text-emerald-200 shadow-[0_0_16px_-6px_rgba(52,211,153,.6)]" : "border-white/[.08] bg-white/[.02] text-muted hover:border-white/[.16] hover:text-fg")}>
+              {c ? causeLabel(c) : "All causes"}
+            </button>
+          );
+        })}
+      </div>
       {error ? <ErrorState error={error} onRetry={reload} /> : (
         <Card className="overflow-hidden">
           <div className="hidden grid-cols-[56px_1.1fr_70px_1.6fr_130px_130px_24px] items-center gap-3 border-b border-white/[.07] bg-white/[.015] px-4 py-2.5 text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted md:grid">
@@ -89,7 +100,7 @@ function Inner() {
                       </span>
                       <span className="contents max-md:hidden">
                       <span className="num text-muted">#{c.id}</span>
-                      <span className="flex flex-col"><span>{c.city}</span><span className="text-[11px] text-faint">{fmtDay(c.started_at)} · {c.n_messages} msgs</span></span>
+                      <span className="flex flex-col"><span className="font-medium">{c.city}</span><span className="text-[11px] text-faint">{fmtDay(c.started_at)} · {c.n_messages} msgs</span></span>
                       <LangBadge lang={c.language} />
                       <span>{c.booked ? <Badge tone="accent">Booked</Badge> : <CauseBadge cause={c.root_cause} />}{c.is_live && <Badge tone="info" className="ms-1.5">live</Badge>}</span>
                       <span className="num text-right font-medium">{c.booked ? <span className="text-faint">-</span> : fmtMAD(c.lost_mad)}</span>

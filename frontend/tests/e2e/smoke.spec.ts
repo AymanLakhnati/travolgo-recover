@@ -123,3 +123,20 @@ test("overview: hero, pipeline and language-by-method bars", async ({ page }) =>
   await expect(page.getByTestId("pipeline-step")).toHaveCount(5);
   await expect(page.getByTestId("lang-method-hybrid")).toContainText("85.0%");
 });
+
+test("command palette opens a conversation by id; tour walks six steps", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByTestId("hero")).toBeVisible();
+  await page.keyboard.press("Control+k");
+  await page.getByTestId("palette-input").fill("33");
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL(/\/conversations\/33/);
+  await page.goto("/");
+  await page.getByTestId("hero-tour").click();
+  await expect(page.getByTestId("tour-card")).toContainText("step 1 of 6");
+  await page.keyboard.press("ArrowRight");
+  await expect(page).toHaveURL(/\/conversations\/143/);
+  await expect(page.getByTestId("tour-card")).toContainText("step 2 of 6");
+  await page.getByTestId("tour-exit").click();
+  await expect(page.getByTestId("tour-card")).toHaveCount(0);
+});

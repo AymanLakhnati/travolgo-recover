@@ -43,6 +43,9 @@ body { font-family: var(--font-sans), var(--font-arabic), system-ui, sans-serif;
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
 
+.tour-target { position: relative; z-index: 5; outline: 2px solid rgba(52,211,153,.85); outline-offset: 5px; box-shadow: 0 0 0 8px rgba(52,211,153,.08), 0 0 60px -10px rgba(52,211,153,.55); transition: outline-color .2s, box-shadow .2s; }
+[data-testid="phone-frame"].tour-target { border-radius: 38px; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
   .flow-dot, .flow-dot-y { display: none; }

@@ -55,7 +55,7 @@ export function LivePanel({ open, onClose }: { open: boolean; onClose: () => voi
       <span className="flex items-center gap-2"><Radio className="h-4 w-4 text-accent" />Live conversation
         {streaming && <span className="flex items-center gap-1 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-2 py-0.5 text-[11px] text-emerald-300"><span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />streaming</span>}
       </span>}>
-      <div ref={scroller} className="h-full overflow-y-auto px-5 py-5" data-testid="live-panel">
+      <div ref={scroller} className="h-full overflow-y-auto px-3 py-4 sm:px-5 sm:py-5" data-testid="live-panel">
         {phase === "starting" && <div className="flex items-center gap-2 text-sm text-muted"><Loader2 className="h-4 w-4 animate-spin" />Opening a new WhatsApp chat...</div>}
 
         <div className="wa-pattern flex flex-col gap-1.5 rounded-xl border border-line p-4" data-testid="live-chat" hidden={messages.length === 0}>

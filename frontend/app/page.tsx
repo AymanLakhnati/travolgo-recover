@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Activity, AlertOctagon, ArrowRight, Cpu, FlaskConical, GitBranch, Languages, MessagesSquare, Play, Target, Workflow } from "lucide-react";
+import { Activity, AlertOctagon, ArrowRight, Compass, Cpu, FlaskConical, GitBranch, Languages, MessagesSquare, Play, Target, Workflow } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAsync, useCountUp } from "@/lib/hooks";
 import type { EvalReport, Overview, CostSummary, HardSet } from "@/lib/types";
@@ -11,7 +11,8 @@ import { SankeyChart } from "@/components/charts/sankey-chart";
 import { Heatmap } from "@/components/charts/heatmap";
 import { Pipeline } from "@/components/overview/pipeline";
 import { useLive } from "@/components/layout/shell";
-import { causeLabel, cn, fmtMAD, fmtNum, fmtPct, seq } from "@/lib/utils";
+import { useTour } from "@/components/tour/tour";
+import { causeLabel, cn, fmtMAD, fmtNum, fmtPct, langLabel, seq } from "@/lib/utils";
 
 function Kpi({ icon: Icon, label, value, format, sub, tid, accent }: { icon: React.ElementType; label: string; value: number; format: (n: number) => string; sub?: string; tid: string; accent?: boolean }) {
   const v = useCountUp(value);
@@ -34,6 +35,7 @@ function Hero({ data }: { data: Overview }) {
   const k = data.kpis;
   const recov = useCountUp(k.recoverable_mad, 1400);
   const { openLive } = useLive();
+  const { start: startTour } = useTour();
   const ratio = k.lost_mad ? k.recoverable_mad / k.lost_mad : 0;
   return (
     <motion.div variants={fadeUp}>
@@ -54,8 +56,12 @@ function Hero({ data }: { data: Overview }) {
               Then an agent drafts a win-back offer a human approves. Figures below are from <span className="text-fg">synthetic data</span>.
             </p>
             <div className="mt-6 flex flex-wrap gap-2.5">
-              <Link href="/winback"><Button variant="primary" size="lg" data-testid="hero-winback">Open win-back inbox<ArrowRight className="h-4 w-4" /></Button></Link>
-              <Button size="lg" onClick={openLive} data-testid="hero-live"><Play className="h-4 w-4 text-accent" />Watch a live autopsy</Button>
+              <Button variant="primary" size="lg" onClick={startTour} data-testid="hero-tour"><Compass className="h-4 w-4" />Take the 60-second tour</Button>
+              <Link href="/winback"><Button size="lg" data-testid="hero-winback">Win-back inbox<ArrowRight className="h-4 w-4" /></Button></Link>
+            </div>
+            <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-muted">
+              <button onClick={openLive} data-testid="hero-live" className="inline-flex items-center gap-1.5 hover:text-fg"><Play className="h-3.5 w-3.5 text-accent" />Watch a live autopsy</button>
+              <span className="hidden items-center gap-1.5 sm:inline-flex">or press <kbd className="rounded border border-white/10 px-1 text-[10px]">Ctrl K</kbd> to jump anywhere</span>
             </div>
           </div>
           <div className="relative rounded-2xl border border-emerald-400/20 bg-black/30 p-5 shadow-[0_0_60px_-20px_rgba(52,211,153,.45)] sm:p-6">
@@ -77,6 +83,30 @@ function Hero({ data }: { data: Overview }) {
         </div>
       </Card>
     </motion.div>
+  );
+}
+
+function HeatInsights({ cells }: { cells: Overview["heatmap"] }) {
+  if (!cells.length) return null;
+  const total = cells.reduce((a, c) => a + c.lost_mad, 0) || 1;
+  const top = cells.slice().sort((a, b) => b.lost_mad - a.lost_mad)[0];
+  const nonEn = cells.filter((c) => c.language !== "en").reduce((a, c) => a + c.lost_mad, 0) / total;
+  const byCity = Object.entries(cells.reduce<Record<string, number>>((a, c) => ((a[c.city] = (a[c.city] ?? 0) + c.lost_mad), a), {})).sort((a, b) => b[1] - a[1])[0];
+  const items: [string, React.ReactNode, string][] = [
+    ["Hottest cell", <>{top.city} · {langLabel(top.language)}</>, `${fmtMAD(top.lost_mad)} lost in ${top.count} chats`],
+    ["Non-English share", fmtPct(nonEn), "of lost MAD is in FR, AR, Darija or Arabizi"],
+    ["Top city", byCity[0], `${fmtPct(byCity[1] / total)} of all lost revenue`],
+  ];
+  return (
+    <div className="mt-auto grid grid-cols-1 gap-2.5 p-5 pt-5 sm:grid-cols-3" data-testid="heat-insights">
+      {items.map(([l, v, sub]) => (
+        <div key={l} className="rounded-xl border border-white/[.07] bg-black/20 p-3">
+          <div className="text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted">{l}</div>
+          <div className="num mt-1 truncate text-[15px] font-semibold tracking-tight">{v}</div>
+          <div className="mt-0.5 text-[11px] leading-snug text-muted">{sub}</div>
+        </div>
+      ))}
+    </div>
   );
 }
 
@@ -274,9 +304,10 @@ export default function OverviewPage() {
       </motion.div>
 
       <motion.div variants={fadeUp} className="grid grid-cols-1 gap-4 lg:grid-cols-5">
-        <Card className="lg:col-span-3">
+        <Card className="flex flex-col lg:col-span-3">
           <CardHeader title="City x language heatmap" sub="Lost revenue (thousand MAD). Brighter means more." />
-          <div className="overflow-x-auto px-5 pb-5 pt-4"><Heatmap cells={data.heatmap} /></div>
+          <div className="overflow-x-auto px-5 pt-4"><Heatmap cells={data.heatmap} /></div>
+          <HeatInsights cells={data.heatmap} />
         </Card>
         <Card className="lg:col-span-2">
           <CardHeader title="Root causes" sub="Lost MAD · abandoned chats. Click to filter." />
