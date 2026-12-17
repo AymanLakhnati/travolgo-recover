@@ -1,0 +1,53 @@
+[
+ {
+  "id": "sample_1",
+  "label": "Coral Boutique Hotel · Dubai (AED, EN)",
+  "url": "/api/price/samples/sample_1.png",
+  "hotel_id": 13,
+  "hotel": "Coral Boutique Hotel",
+  "city": "Dubai",
+  "currency": "AED",
+  "per_night": 585,
+  "nights": 3,
+  "check_in": "2027-02-12",
+  "check_out": "2027-02-15",
+  "competitor_nightly_mad": 1591,
+  "our_list_mad": 1710,
+  "gap_pct": 7.0,
+  "beatable_at_cap": true
+ },
+ {
+  "id": "sample_2",
+  "label": "Riad Yasmine Lodge · Marrakech (EUR, FR)",
+  "url": "/api/price/samples/sample_2.png",
+  "hotel_id": 35,
+  "hotel": "Riad Yasmine Lodge",
+  "city": "Marrakech",
+  "currency": "EUR",
+  "per_night": 94,
+  "nights": 3,
+  "check_in": "2027-03-05",
+  "check_out": "2027-03-08",
+  "competitor_nightly_mad": 1015,
+  "our_list_mad": 1130,
+  "gap_pct": 10.2,
+  "beatable_at_cap": true
+ },
+ {
+  "id": "sample_3",
+  "label": "Besiktas Terrace Hotel · Istanbul (USD, EN)",
+  "url": "/api/price/samples/sample_3.png",
+  "hotel_id": 92,
+  "hotel": "Besiktas Terrace Hotel",
+  "city": "Istanbul",
+  "currency": "USD",
+  "per_night": 114,
+  "nights": 2,
+  "check_in": "2027-04-02",
+  "check_out": "2027-04-04",
+  "competitor_nightly_mad": 1140,
+  "our_list_mad": 1430,
+  "gap_pct": 20.3,
+  "beatable_at_cap": false
+ }
+]
