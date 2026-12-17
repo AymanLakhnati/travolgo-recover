@@ -9,3 +9,9 @@ node_modules/
 *.log
 test-results/
 playwright-report/
+
+.next-e2e/
+*.tsbuildinfo
+next-env.d.ts
+.env.off
+data/_*
