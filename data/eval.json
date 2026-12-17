@@ -1,0 +1,102 @@
+{
+ "n": 300,
+ "triage_abandoned_acc": 1.0,
+ "triage_language_acc": 0.94,
+ "root_cause_acc": 1.0,
+ "root_cause_macro_f1": 1.0,
+ "drop_turn_exact": 1.0,
+ "drop_turn_within1": 1.0,
+ "revenue_mae_mad": 534.3,
+ "confusion": {
+  "price_too_high": {
+   "price_too_high": 54,
+   "slow_or_no_reply": 0,
+   "missing_info": 0,
+   "no_availability_or_poor_alternatives": 0,
+   "payment_friction": 0,
+   "trust_or_safety_concern": 0,
+   "language_mismatch": 0,
+   "bot_misunderstanding": 0,
+   "none": 0
+  },
+  "slow_or_no_reply": {
+   "price_too_high": 0,
+   "slow_or_no_reply": 31,
+   "missing_info": 0,
+   "no_availability_or_poor_alternatives": 0,
+   "payment_friction": 0,
+   "trust_or_safety_concern": 0,
+   "language_mismatch": 0,
+   "bot_misunderstanding": 0,
+   "none": 0
+  },
+  "missing_info": {
+   "price_too_high": 0,
+   "slow_or_no_reply": 0,
+   "missing_info": 27,
+   "no_availability_or_poor_alternatives": 0,
+   "payment_friction": 0,
+   "trust_or_safety_concern": 0,
+   "language_mismatch": 0,
+   "bot_misunderstanding": 0,
+   "none": 0
+  },
+  "no_availability_or_poor_alternatives": {
+   "price_too_high": 0,
+   "slow_or_no_reply": 0,
+   "missing_info": 0,
+   "no_availability_or_poor_alternatives": 23,
+   "payment_friction": 0,
+   "trust_or_safety_concern": 0,
+   "language_mismatch": 0,
+   "bot_misunderstanding": 0,
+   "none": 0
+  },
+  "payment_friction": {
+   "price_too_high": 0,
+   "slow_or_no_reply": 0,
+   "missing_info": 0,
+   "no_availability_or_poor_alternatives": 0,
+   "payment_friction": 20,
+   "trust_or_safety_concern": 0,
+   "language_mismatch": 0,
+   "bot_misunderstanding": 0,
+   "none": 0
+  },
+  "trust_or_safety_concern": {
+   "price_too_high": 0,
+   "slow_or_no_reply": 0,
+   "missing_info": 0,
+   "no_availability_or_poor_alternatives": 0,
+   "payment_friction": 0,
+   "trust_or_safety_concern": 16,
+   "language_mismatch": 0,
+   "bot_misunderstanding": 0,
+   "none": 0
+  },
+  "language_mismatch": {
+   "price_too_high": 0,
+   "slow_or_no_reply": 0,
+   "missing_info": 0,
+   "no_availability_or_poor_alternatives": 0,
+   "payment_friction": 0,
+   "trust_or_safety_concern": 0,
+   "language_mismatch": 12,
+   "bot_misunderstanding": 0,
+   "none": 0
+  },
+  "bot_misunderstanding": {
+   "price_too_high": 0,
+   "slow_or_no_reply": 0,
+   "missing_info": 0,
+   "no_availability_or_poor_alternatives": 0,
+   "payment_friction": 0,
+   "trust_or_safety_concern": 0,
+   "language_mismatch": 0,
+   "bot_misunderstanding": 12,
+   "none": 0
+  }
+ },
+ "source": "model",
+ "note": "195 ground-truth-abandoned chats; chats triaged as booked count as misses. Revenue MAE is the model's own raw estimate vs ground truth (the stored figure is recomputed deterministically, MAE 0). Synthetic data: measures the pipeline on this distribution, not production."
+}
