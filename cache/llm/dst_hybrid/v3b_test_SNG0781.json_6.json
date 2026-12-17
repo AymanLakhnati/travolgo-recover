@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Warkworth House, so name is set by the user. Later turns only ask price range, which is system-volunteered info, not a user constraint. Rule state kept.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 names Warkworth House, so name is set by the user. Later turns only ask price range, which is system-volunteered info, not a user constraint. Rule state kept.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Warkworth House, so name is set by the user. Later turns only ask price range, which is system-volunteered info, not a user constraint. Rule state kept.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 274,
+  "out": 135,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000122,
+ "latency_ms": 5797
+}

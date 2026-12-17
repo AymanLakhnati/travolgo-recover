@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets area east. Turn 2 sets type guesthouse and pricerange expensive. Turn 3 changes pricerange to cheap; its generic 'a hotel' keeps type guesthouse. Turn 4 adds nothing new, and no hotel is chosen.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets area east. Turn 2 sets type guesthouse and pricerange expensive. Turn 3 changes pricerange to cheap; its generic 'a hotel' keeps type guesthouse. Turn 4 adds nothing new, and no hotel is chosen.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShgkKEAgkGAI4AUIIdGhpbmtpbmcSDHIQRhxCV+lJOaDKehoMsLw86tGQHt6ucM3IIjCPqNDB3zwcvn1qfpjPHx4tL4rqDgJESEhU8I65P8bqU11c03U02qL6pI8K8j/F8UMqowijpV/6e+SWX2JHnWsmPJ6TXO9c965BLp+pgX7yQ4gHUMaAbss/pIkqKCctbBk4CydPFKtQPWJ1clkfaguwE+5s8X8E09+JYCXdrYbVzVDgyxdRlQeCDAuA5KaK9mMoP6Ux4ekDpewz8d8hIO2/IK0gsOeqazpiNOXWRbL4jDXUBlyyfQ6XO5qZOjWgz4a0AlsgHc2ExGsC6ciILVMzRNI3vst0Mn5zRgUuqI88JcYWgqS97VANVmxlErsEhTGWsZbT63zWttE/+MtHC9GsemZpSAVQXKS8RdgBxZPAXj4BMQubDq/ZXRN/QEfjKkIN3qE2CkGcW0/Ibqt2FXlmbnVokGAd6ZxZ121lqJzS9m/33xRSWGS2AloHWpyh3UgYhdawBdXkbKbR8PjcNhAr7byDMl0Db/KC63sEgIWEA6XEsoEHKoaypecX+3FFRLfj7JLPvZ8XKoXSgVawhThV1CV8DDK/OhHgQNAlTeTPr29TNLkXdLF55bb5ZjQxeYhI3xFksIT/GaWRu586xgZN8HNeuZKBySGOdEJGy2ZG2x3CZPdQZdS1bB3eYbrH3Et6N8bqUUyBfNqhWgmvtwMi7g4ertekwDHBhSDWUiTgxGBG4g98VpB9Pv1yjAptviZQ3VWNWaTeuw2F08LvwsQM0em5kUHQy80gEpyNKSajLjCcWpl2DAZt5FAaLDsQTE63V8gmrXeaivVJbjvU7IK4Ya5QKKQ4xJS7CIWoLUISIYykg/+0Fz4IkLUFUUKu6Pc2nevQ2NylH3nV5dtOu+e3WCDNpRXpXBe70fngd0PWCip+AYSkQwA1dpmXyBJtY0FYSRopPx4dSFVgU6Fg9kpRsNG0D5+Z9h1stNtk0uWHYdnBYdEXEFKifzcOQMrpZGqcBqyaaIal8EgH+ynz4zU4+2HVuE402IBWin/xv4Nmve+rT7xPHhvYnO67EAdIIHFU1v4W15aIgXzN9ORW29w4tUowZZVXVmQPT3SufsL6M+S0MzdeeLyKgwsFMrsvMGouaZfa3cf5IR6IRe74RSUhVjbTekaKowRqLFWXybXaoJwlpqf+SXBQSRQgMyVc1EKnpMUNEPg2C+EVvUJ0YbT3pQy90molBS+C9F87MNlHyn4/ihYPkQ8m9Unw+BbFepquqLi/Gkui2wzbgsaXKxVToW2o9ETvM7NcSsSu/1YZRWQ9F73pOk8vI4XoS86ZSHZ5PT2Pzv/A3vG6k5n1XLJeGljTkrwn0KUrHJyOXXnP+VPnBV6eZ1VJ4rq18mBdVOXMck4OI45AB3HdGWiDY+CLJLmUhEfjiTq/QPNvt/Ra/vWsrFJeCO1BPoarnCUzBOU9hIC5rMDAUp2JSHaeWe1NhtG/cgfmiL/mpmodhc79HAiFFYm72QCp2iVzVz+XOt7Cb9C/WdYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets area east. Turn 2 sets type guesthouse and pricerange expensive. Turn 3 changes pricerange to cheap; its generic 'a hotel' keeps type guesthouse. Turn 4 adds nothing new, and no hotel is chosen.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 248,
+  "out": 386,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000243,
+ "latency_ms": 2364
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes, pricerange moderate, and type hotel from 'looking for a hotel'. Turn 2 changed type to guesthouse and set area centre. Name not given.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes, pricerange moderate, and type hotel from 'looking for a hotel'. Turn 2 changed type to guesthouse and set area centre. Name not given.",
+  "area": "centre",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSoggKEAgkGAI4AUIIdGhpbmtpbmcSDH5UTcHbaiiq75QcSBoMrncv2L2fqdGCFfLbIjC/Jil3Sr9i50Xe8dJmmFXMNBAwmXikt3GyGA826EgkZkTl2rmdVCuMLKox3wB9UxkqvwcrQcrqkj8Sg8pXRFTYUyD4FIOOxS+2gmsihmt0YWkJ0/FvbZyOdfelAmtGHE969dDnlrnYLGPyBpOS8PZqvoNPVq74czFLVexHygEuPiJdySMK9X/iWXk3HbLlCGktU9hbxwWdDkljWyOZ0REkKMgphKd47yI+Q5JBYSLmG4PJ3QVpKwQwtt1dL8gexmG8JmjUG+F5NO2Xp2og5m9Q1+iKt9WgWF7yBlJl86MNvqlZ0rJyetPVbeWriPoMrkjuKsLKV87VVvzMOAfg2gXu0RbZb4xWTqRlpLIfr3PQs97uAkNStoKRymQDuWxM0mh2rzWCs9wiuz5QjCBP34YfUt/Km3U1k06YZcPFxsXFJXtP//pPeVCmoE9zUdDf/QmhgbJCeRIu8gJ/XhHzezPnfb15B+ScWGcTaO6TMHYu7WAaO3okw9Zott4YL0bZYeXZnd3SH8g3OWKRRvoPGburqLOZFp/X+QPa4YKJ/RjfulcIj2g4MmTduEDaizL+FKDtDvM56XpKjcRVFHlyN1NlgnBR+Mrn7Bql6KhJjQEn+etCej2lCumVxm00O7A+GmKz+AoY0m6WWPGZ12r2jlLAKi2Y5DwtlVZ8QF545BnGrmsZKpcx0JHfZYt348ievMid0Luz9nxCJLF2WNlt9KSCj+pn7ja9vxaKRu8swnPkFRgEfVTOyt2lOnc9OQubKiqB8mReOMkEgf1O7Z7fe2TGOozDdpf6J0c+iPSFJKNHMfOBQR3Vr2X/r3ydHuK2p4ASMc5B1CzqHLZNTqhQdVXzWojJCqyRKkvK+Z76IXTF1KCsu+asZOks7a1kifN6qPiwmjLef2twzH0uz9AKWUEtmmvIV6YBUa7OF0qCxXcMQ/sw8PKJUrZzB1wd6+jO5XidHDc6stHn3zeJAZjlbuX6Id8m+2/ErzGa80NnfoioItSaC+BSkgdZ05u04tLzZ9P50dBH5VPdNXloCdmbLM9t9REJLOBfezqKw5ClJLUvjkiIgt0u80uwpcFfx/JuG6EVfNs/oimn9lLpXKX9OFb5pHF3afsPQyFENH4S3qPChzUUiVSOHmWT2IJOI1QxW22A4k6JkPZK6/tDm4zukCMHewgJ2xXWT9SVOfr4PYq4U9axe2Vsnwq2Y2m5KApnYCps3WkZdajZkjvJvJlynUbvAmDMK/moshOhG+Ex8XxLrD9Kb4EAfqRKbS63JukZcnvf85EiEoBjoBnW4j+0Pgc8NzLFt6/fVpLjFxZCdEiogq9sVdFGsGK8iBQfD6APmHBxQBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes, pricerange moderate, and type hotel from 'looking for a hotel'. Turn 2 changed type to guesthouse and set area centre. Name not given.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 105,
+  "out": 311,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00019,
+ "latency_ms": 2532
+}

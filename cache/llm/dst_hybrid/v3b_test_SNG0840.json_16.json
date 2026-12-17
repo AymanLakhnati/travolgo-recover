@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 gave internet yes; turn 2 gave stars 4 and expensive price. Turn 14 restated Saturday, 3 people, and 3 nights. 'Five star hotel' is generic, so type is removed. Huntingdon Marriott was the booked hotel.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 gave internet yes; turn 2 gave stars 4 and expensive price. Turn 14 restated Saturday, 3 people, and 3 nights. 'Five star hotel' is generic, so type is removed. Huntingdon Marriott was the booked hotel.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSxwgKEAgkGAI4AUIIdGhpbmtpbmcSDNvgJkFMP1zIYEcGPhoMibtOHvaxdK1TaPhnIjAaLfETtkrTZtsaNf5oJg2la+JiU9ES2HCojTVNR5AGOlmcHL42mPlEPuthIHBItV0q5Adthp4dY4fT5Ht68La8Zs0YPFIvsC1WzYho6JSD0ZHd/45teIvCLfLtoYMPfoVyAJG3kI/Z6mVgOn1RFM+Mhhy0mFw3NpDikmnYs2qLu373iTE9tbrH1mMRgTR9oPL9hhGHB6cb8Q6yJelKYR8aO4zynCdnV3bK6FEXsh0Q9Dx/r7k7esea7rnnYLPM6wdFrAZZLFKiU2XfOy3afntF4U8gC4DYp4hbkH4UNPnJ5XacS5ksPxU7Vo7KRv0yEfU/lxeNgTeDFhY2ELSpLHCItwQ72fj7JkJNJNnyheR+A4EoDdisHeoHPTCG/Tv7nfLAYass1/DpnbGE1YH0K/iMSeNgIqRzBk1f57BntdJAP584Gl/Dgv3wriQ/K/t08ZT2BKoelx1pSisksHmkeFYaKbAAA7R5s/To2M6tiYlLxjztgmlplV1pGlbrZE2AdMhavQwQkcNJmKm57pEwdC7qZpgr4SfgC+l42GbhzhPByqDAtI7ffsD987PvBAn/nijQn1D3kFAicjBvCjtnW6CjPVaUi+ziGu+DpznTTmCSiyg83d2tU7G5GbbpVfYXLzAKMXjtUDb+gxgDRtIWICSw8+ztOJJ1kfQxMUQb45wZ7w+I7L3MQJSoI17mTv+AmPN0X6gpdfh1+okTW3qPqYnQFOysfht8Hy7ff32XaOENeSd59hpCK5QJAj868X1HiHDKlu+2eTYIFHhwz1caCaavWz5CN0NfwTAUmSGrIxjPO5zZ9Z3VoeKdqqjZVAGJv8Q2sq6mxNEvtv3MaKV1kkCTUPa9PqAST4jtQCVYchofYDWuugFoP3elQhp3nXAQeoqsnaPnrXZ86Sb3JRKSgl8TAQVqlkD4mWttxft4A1Pf8MBNw58ex8VSaTOJc/Ltxk4bsTRLLUNp3uT5wt1Dl8LTIoNaW4UxybRbQ8cgyGO+5AZ5k1/We2u68ZkXKEToUYZo6DdrRgNrHy/dcrrgPH7OGwDruOPenO/iKbQMxRJD7Jv8m1rDR0lMkACujRW4nJUctC8l3so3gOupcRT75330KjPvf70MRKgyF+Fd250sGcWBfBbaTEVT9hBY2/9KnUcvvNeQkhfPURsAWOj1KMXhggpHSgvG9znVrg3gf5J2+846tWSl5u5aPKgu4awswsrF52REp16hgNpDT21cHflpffVS9Ze5Ivt2z5MeE/nDPrqiLPtYE4Ss4TUSqozTMBuBTV9nPGqeJK6x8aVc7gCKwR99gS7xYY4LfRzAWLdIw7B21Z/hUwGpPf0wB2xlRbgm1RlWQUT0S8dqe5bOq5Q7iEYJZUOVvDkKdFmaQ26O5JWs0vjEoewYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 gave internet yes; turn 2 gave stars 4 and expensive price. Turn 14 restated Saturday, 3 people, and 3 nights. 'Five star hotel' is generic, so type is removed. Huntingdon Marriott was the booked hotel.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 970,
+  "out": 368,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000308,
+ "latency_ms": 3284
+}

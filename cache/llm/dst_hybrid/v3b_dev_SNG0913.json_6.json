@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 gave stars 2 and 'in town' gives area centre (rules missed it). Turn 2 asked for free wifi and parking. Turn 4 set booking day, people and stay. Latest turn asks for another hotel, so name is null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 gave stars 2 and 'in town' gives area centre (rules missed it). Turn 2 asked for free wifi and parking. Turn 4 set booking day, people and stay. Latest turn asks for another hotel, so name is null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS0gkKEAgkGAI4AUIIdGhpbmtpbmcSDATVP/lXijDhObGxRxoMWGLLt3hDkmEYKg3VIjB8Uu8Q59jH7jDsdKbxz1j+VJmCXzjQNbekg3Ts6bwqrWlYQWMnasHc0JWmpKwtqBQq7wiMTGEnTsecaLVsx1kNJ+aZu7H+4Kqg/ZDhPrdbMUP+T+yV9kTNrYnF4A6ACvEBfU8KjkAJ/+WAXqQ12T/vkvllNCCzSDMdcAfAUqAWgcqtR5VMoMFurRmKADirXy9vsjnmYZKkiJ9o5Jy3BJTihONmILGSSN14uyMVjkXt5s4PctpE7s5YA7b2CXnC2kdzOkfw6tkdbcA+Sez6gp+aVpdA43UYmtcbAivPNAoYnwc8WAIPOrao19Z9j2zMKhXNSgjEygO4bzhoULWTAbVeFrRaQrPNiPuVT79IY3PvC48rKq/isXPf1v8FcbuXBVKsHncATt1KLQN6s6QSeYpxFrCvElGdgsc1/YWaHgZVuunmod0goeMp+wPYDw+5pXjU4hKuVkp9YSuHyEZnLF3WYH6nP11nN88tFWico2a5TbfpRp5JcnROYI3wkpvEnYJNSpoo2Bjkd3tDeJUn8qqS5/52U0b1stoPe2cBjgqrSxqZEt9xy9aw2y9bvQm7t8xaX3BoJhSthk2N5mbOFeGNDZnGdietPcNsjWbqCWmOPoPHvk9CF/nBwmTzso1FyYxQ3+ikhTTML9VPB42vgnJZ7fdWxNRWeU0BINyOqYv7EJZrqQtwgnf2GJeVhXlY0SatHXo4vUWQth3li9jmgzqZChM8nxvsSvlr9zAmICRUmEVqbaYm9VFHHI8wNYD2Jl78g/QGqsnJYd+wtmnCDf5h9FbBSz8A6GWHaFT1yaD+WFqvOfbWaOlpla2T+04TrDKxcG7FKK+5OG984kVa0wuHDbZ0j+0CEu1vfm1c2YBsoopnMN1RiTD1ZgpOGCRbUE3z417gchJ/9YzCmu95ZqNgIo1vNzJD5bAszvcQS8wBZKB04jzEpwV4uCCfcP5qdvwfnuCTpG8uyfh1NIn9J4kxTCRaDlTUJNbCKe99KVsjIxVhRRT6iN7xjCq4eOLFCtIRREVPa7iHccEW4ScktVr9GT2Kiim0rT40FmIgkup52R6jrSdks+4FO4zeL/H4+Vu+1rSKwztv4+sKXCApn/yJHaclZKC/cNGNDK2CDjuo7+rCpyO73uzr4tm+OvAfU4J/fcjNXyyaHdw/Pw7NFs6fmjrahcWMcINNU2iS6HTW2X1LjfVZuM5RvRES9WmldcWIIeT2sZjylHg3X72+g8pKE+t5QhFpMzYJrEOcsIAMIyAwA1jy69C3FbSW+nKVNaYboNRGbvl4oHRpn31/4CingqqRHnuyzoMcQFjyHtWFg9TMWw59h7siSoTrMepfH5KYnmrhieiqOhmF1zocO1c4XyJUXJJAcySgXbCv6wTvWaK+1hjetPYbSnR38Z55wjPY3MPhUP1zeBugfYBlp06uJwcYSoElADjq3q/9gTPk59JrYbtUl4hvTJGL0ssHxbjxsaIVjCnDqvtTpFR0C/TIgHGgZZvXPMEOarp2WNyTqEN72uOagsZhjj/wSWwDMZNO1zMGiGWab2DXovycmq9pqNrBE0aWBswkkcECXWHYkSGqGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 gave stars 2 and 'in town' gives area centre (rules missed it). Turn 2 asked for free wifi and parking. Turn 4 set booking day, people and stay. Latest turn asks for another hotel, so name is null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 458,
+  "out": 379,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000263,
+ "latency_ms": 2560
+}

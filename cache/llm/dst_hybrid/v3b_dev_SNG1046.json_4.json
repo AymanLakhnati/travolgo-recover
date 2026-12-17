@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3 and internet yes (free wifi). Turn 2 explicitly insists on hotel, so type hotel is valid. Turn 4 gives bookday monday, bookpeople 3, bookstay 2. No area or price preference given ('No preference' doesn't name a slot). No hotel name chosen yet.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3 and internet yes (free wifi). Turn 2 explicitly insists on hotel, so type hotel is valid. Turn 4 gives bookday monday, bookpeople 3, bookstay 2. No area or price preference given ('No preference' doesn't name a slot). No hotel name chosen yet.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "monday",
+  "bookpeople": "3",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3 and internet yes (free wifi). Turn 2 explicitly insists on hotel, so type hotel is valid. Turn 4 gives bookday monday, bookpeople 3, bookstay 2. No area or price preference given ('No preference' doesn't name a slot). No hotel name chosen yet.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 449,
+  "out": 192,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000168,
+ "latency_ms": 1783
+}

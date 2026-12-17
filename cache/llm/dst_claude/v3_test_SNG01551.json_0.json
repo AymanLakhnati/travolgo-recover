@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks about 3-star lodging options; sets stars to 3. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks about 3-star lodging options; sets stars to 3. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks about 3-star lodging options; sets stars to 3. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 52,
+  "out": 105,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 8.3e-05,
+ "latency_ms": 1278
+}

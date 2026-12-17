@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Single user turn asks for 1-star hotels with free parking; stars=1 and parking=yes are stated by the user and supported by the rule engine's cited spans. No other constraints or names expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Single user turn asks for 1-star hotels with free parking; stars=1 and parking=yes are stated by the user and supported by the rule engine's cited spans. No other constraints or names expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "1",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Single user turn asks for 1-star hotels with free parking; stars=1 and parking=yes are stated by the user and supported by the rule engine's cited spans. No other constraints or names expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 116,
+  "out": 139,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000108,
+ "latency_ms": 1597
+}

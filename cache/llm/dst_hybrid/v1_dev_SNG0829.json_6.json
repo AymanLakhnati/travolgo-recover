@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: area west, internet yes. Turn2: pricerange dontcare, parking yes. Turn4: user specifically wants a hotel, so type hotel is valid. Turn6: user accepts Huntingdon Marriott Hotel, name set. Rule engine values all supported.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0: area west, internet yes. Turn2: pricerange dontcare, parking yes. Turn4: user specifically wants a hotel, so type hotel is valid. Turn6: user accepts Huntingdon Marriott Hotel, name set. Rule engine values all supported.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: area west, internet yes. Turn2: pricerange dontcare, parking yes. Turn4: user specifically wants a hotel, so type hotel is valid. Turn6: user accepts Huntingdon Marriott Hotel, name set. Rule engine values all supported.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 447,
+  "out": 186,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000163,
+ "latency_ms": 1380
+}

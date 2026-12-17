@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 named the Huntingdon Marriott Hotel and asked to book it, setting name. Turn 2 set bookpeople 6, bookstay 5, bookday saturday. Latest turn changes bookstay to 1; other slots kept.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1 named the Huntingdon Marriott Hotel and asked to book it, setting name. Turn 2 set bookpeople 6, bookstay 5, bookday saturday. Latest turn changes bookstay to 1; other slots kept.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSzQYKEAgkGAI4AUIIdGhpbmtpbmcSDPomhadRSJwRSwR9FhoM1FxFa6CFaxaj+JpCIjC5ZX0k5vG3AsGzQ+AnWW1H91IjINjHaMTTRXjxWQlbJsw/DL963XEPl5jqgmDd42Iq6gW6s+3ZRo0ldzquqbCTbsdFv7vlfgIOmasdrZVMZ6qGMcmDiXeKbG/wm+2px0H4mY/WetT6bOHl2/gAsitHohOfpMezuY1Mrcf9ngaHh4BzlAN+FlxwMLgmX5ymBnugBcEsjeI+Y94XZVtxnXG5vRGt68dZOuL7r++Ghiw8VRVGIjAAzAJWD3c+Mak9xBzklBgb2pxqlJpZGlYsaJ+J5NkA2Op5+snu/jQ8kZQIDDGheiI8fVmKCs6AdHI4gviGalH1vXxNYMd+tMStsXG8uHp/m1T2LlevNvjg8aFvFNJsCmPTNxqFoTbiHVY6PzjF++wZHSvMCYcf0xz4wl/8Qjhyb6veWMZYU1U9A2gQmIK/qzcv/+WelozFnlWVuqZtQfXy/XaqQyvpfTG/sMvNWxWPhZUE8qAcugAdCE4o0HEGrD4tLY+ySPAbhBXPgFv5GsNqKNycKl9YS4gOv0CgF4PzaTyjvXiynVLMeKgCL54dXrOeTeE/mvDwGhSExNq8kbklIIMeJTtVMRkTYuDtaeXWGLCdKQ1DLqlnl0xhGjKiXX2oALwYxCh6E5vY44swZioPq4LIHDSFn2KRfjD6XhFUeU/RUYAK63iAhVhrIqjSWwSTPniZclHBe07g665M3ZosveCxY0+/WAC6Gp77aGwRiyazS11UX2JbwebxGeVWfRldH+amfEtuu9iwWpTAP0kIU0siMf7QvKkXFRZWNBCJSUBrHtZsoruuv+xBw36uDHsQXa1ccrAjp8wAR05aXGuojd2X864/vDccVEtE/4P8GQvMMMmvYJcQYDD6YupSa0vQ9YXXZ4cohRTFf6BpjcUHFCdDdIpiSlzSaI7HcA6ej+TkvCJmSiitQejQkaOJzQQ2RuZGeInGg63SGWK85k9u03DUVwxkn47TVf6/7iVUGz+kXW2aoeXdLWP/oyvGrNv76FuVrRupWFVWIn8zwAdF82EiLMMCrxjoHJ4ocuJQpz12e2bElB8dnBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 named the Huntingdon Marriott Hotel and asked to book it, setting name. Turn 2 set bookpeople 6, bookstay 5, bookday saturday. Latest turn changes bookstay to 1; other slots kept.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 224,
+  "out": 264,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000179,
+ "latency_ms": 1955
+}

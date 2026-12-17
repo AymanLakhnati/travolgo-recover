@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars=2, parking=yes, and a casual hotel mention is not a type constraint. Turn 2 sets pricerange=moderate. The system asked about area and the user said no preference, so area=dontcare is correct. Name not set.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars=2, parking=yes, and a casual hotel mention is not a type constraint. Turn 2 sets pricerange=moderate. The system asked about area and the user said no preference, so area=dontcare is correct. Name not set.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars=2, parking=yes, and a casual hotel mention is not a type constraint. Turn 2 sets pricerange=moderate. The system asked about area and the user said no preference, so area=dontcare is correct. Name not set.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 235,
+  "out": 164,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1501
+}

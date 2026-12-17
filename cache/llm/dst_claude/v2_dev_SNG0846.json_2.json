@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 names Lovell Lodge, so name is set to lovell lodge. Area, price, and stars were volunteered by the system, not user constraints. Latest turn only asks for contact info, no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 names Lovell Lodge, so name is set to lovell lodge. Area, price, and stars were volunteered by the system, not user constraints. Latest turn only asks for contact info, no new constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 names Lovell Lodge, so name is set to lovell lodge. Area, price, and stars were volunteered by the system, not user constraints. Latest turn only asks for contact info, no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 118,
+  "out": 150,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 1466
+}

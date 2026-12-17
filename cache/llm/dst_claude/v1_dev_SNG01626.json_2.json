@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type=guesthouse and parking=yes. Turn 2 gave dates 4/5/2018 to 4/10/2018, which implies a 5-night stay. No weekday, party size, or hotel acceptance was given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set type=guesthouse and parking=yes. Turn 2 gave dates 4/5/2018 to 4/10/2018, which implies a 5-night stay. No weekday, party size, or hotel acceptance was given.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSmgkKEAgkGAI4AUIIdGhpbmtpbmcSDEmADk7wLBQCNpkk8BoMufPMcCs+GS3v2F41IjDLNqd9kcH7TgqqKEEkkZXN0/PwKYL8nqB1AD9KVri+aO+S/02nqhABzkljUQvOfSAqtwjTVWNcHXFNwX55dTqwg3gmNKqC1fa7zYbQ4eoOvQgAirk8qowoavVnW4OKLyzj/i2PbWY2QmdcIsx3vMBH65KOYMfuXTUHciAQp/wPRrKM3JskioH45id8y2rE3Da3oH7GQVYKxPfl+3MbUdTTudrCSU6ADHUyRy9Y+kIa+thhN6BhfBh1XqGNd/vXEFEEOs8lmcH9r8GBz1NHIUlKFxJtjvY3DpLKljVzU9FN0HORMf0KWOCRT2lke3vjiaStQkaUMvUcEkXC0waq+7P1aqdrtCs3JYw6jPTR2F0+Tm3DoTGeEsmKbGIDSKa/8688SHdEXmJUxC8Yhax4zssBzql1UUTEl1K/V8sx2/3sNgDOdinre1imAxxsljMzmDjZcz0/Q99mY64WNG71oVmg/mFHUHu6MPM3f/JLFxo8+ZZWae7kyRcFXU8PMDJHjSwmgyGNaK6d12IZcm9yIAcENyCQ8017SMwuijPQVM8Bg6sQKiV0VALHzN8/pKn1yzLn6Z3Qr1duKgC4zTA4G7p+14OMjRPIAHRh7hhF/YTVeGkehz94Y5FUAQu0qqlepjpUsIkyWgahKSQRUfnjZzWQebLuNcmzG4v3S/Nupr99EU37nzTciMNYIm2z3vqVo4qN9c3H2Xl+/myftLoMMoCWZL/z3L+/k1rZ3B2cfi1h0/mMwr23/ErgxtZGHxKbu02sOLcemTWESypSdbxVeEyJ0vCs6k1Nh6Vcua8HSPcR0AzPe1lzWuSoY8+Y2UfnSzokQ608AwXimE42REDUeDuc/Vagf1SFeVGx6fxfEpLvGr3oBOZVzld3L4t/yTCuHoc8ozxx7gD0Zq04PKvSsnwS3+ChhOdtdy3nsDRuYtfA4pOmRyK7aWxv4FWXu2dJPAQqP6x0om3Zdv/sA+Gxl9UacggZG11LOqWRvN1OLyXhCqmXv5kDgrKOMG7RqDLsZwCQf0vidEUDKUKX6GulCLX4Hr53hB+hdqoFV3FfhYO5qSZz735BS6fFRpss3aLqBprJQC5C+1lFgER6B3ocLgQFltrqXd3PUssuEYQj428HBjkc7EXpqLC1XBMHPUXWK0Vj5RQWNwJNiDRgJQr4DPcoVM2lFsPX3cD11W3qJCFqXXJR4fFmyNdWn84ZjBOazNwSEVM+xj+Npv3JSWWWNmXd1AmRNra9PSJ7ycV6kVJVmMg6/XSmJ7YF3MvA4d3GpwyjQcPFIavIuKvh4jl/u/F5grOCLvQBHfkF5B//VNKGgwW+Gbkqk1zD0Pm6bilPxVXBCtTHvY7xIw3nGrwsDaeiHey3S6GNOJO85ykUNnURRz3UXEM0AxWKf1LxAUHUVYl5vlzC33qejJUGByFk5NxYcbvOHEzClNYv+9zgb4Z7vgSTEDIrWeYhHjB4AAg+2aP5qeBfskEMmQQ2rWHGPzH4nsX8cs+PBuBI4RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type=guesthouse and parking=yes. Turn 2 gave dates 4/5/2018 to 4/10/2018, which implies a 5-night stay. No weekday, party size, or hotel acceptance was given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 112,
+  "out": 400,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000235,
+ "latency_ms": 2870
+}

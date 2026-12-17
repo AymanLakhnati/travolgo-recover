@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Only USER turn 0 is a greeting asking for help finding a hotel. The word 'hotel' is generic, not an insistence, so the rule engine's type=hotel is removed. No other slots are stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Only USER turn 0 is a greeting asking for help finding a hotel. The word 'hotel' is generic, not an insistence, so the rule engine's type=hotel is removed. No other slots are stated.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvAYKEAgkGAI4AUIIdGhpbmtpbmcSDCWWboFG1F8tqpJaphoMRLybkWCrk4rFanWgIjBo7vR7Y+u+Uce6YPs1HZwwiuuqOcni1JVjZf1+xJJXYyOx18vjB5/GUODgjPqWOeEq2QVGtUEXg5g6p/LgX4bSkq7id3uqqFtVF9jbYdayCbtNCYcXWWxHo0N2xV/uMBbQp24RapUiiGwRLOGOaPsjyIFYOlq31SGAqZIDYR/w4roF5YzaP3lwGa03wswB+zFrR8sd9S/UC1NiYOohpVRP81j8k1wRWOvCRnHckDjN+9LqBjWomyda2Srw3NPj5OuAFmHMIzMSDLrCsZtwdP885YCesAyTKtr0ieXARJdLqkwBjhRBOKkcpI9ZvwrNG/gBSRQpdw+SmXcWSH/UEMGDMTpy6lH4+v1B/bV68+/6aWqRe8okIm9nJkWO4UZ7y1oAcWktU/P1tKq5Sx2aIvSJFQWheS0u1rfjguRaMtqUbKnsAMoaIU+hEKIh8SnI1NT5d8ozbxFh788KJnis7T1gFFSb123raAw3a0Vq/L2QHQH3dOWm3LktGbPzOxoxym2HDZMRT+8oLzyq5RagqdF906tY92Ck13Vo5mddyIdqyuTG2t6tl/AqR0VIeZY1sQx0ZwHtfO6qrpyO6SipDpbzHl/bynXLdUgjuLIPgWd7UbA9yXRWS/qr7Z+QjS8iZ1DM8a4IPvX1oEVcHOccFqm7sltQ/LWmOxBOTGokgY6GhAF6Pwc3ywqW8n/W0nUOSLqBI0hN7O5J0OVw8Y+hJ/xywTd6+WnTg6/l88nu4Yr2zpJt6l0XJ/X6jSoHV+dlAcFEj8NMPfdQoZsG8R36o0qYy4SnB8fKV8UKNGnkPm5D9LL3Q3HYgv3rEUjvlOfMZQjM0S1DAbF8ghc4tXYEiLfo8dAhiWxl1in1f1eYCEg0NDhZ5BDRkjJniVl8NdxkEOy5DHrwh0/wZ5rJXfDYM+qf0QF/emVURg0pjgtbq2Wc0PiWtxw5gvH+/3OXRE5YlSs+2iyMMsnOnfGBBBsTPbXTphXQqAWut8mnEg8hjEgNE0R3X1DXpLqaNAWEQpYrnDwiMHbgG7Ku1GgGa8YYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Only USER turn 0 is a greeting asking for help finding a hotel. The word 'hotel' is generic, not an insistence, so the rule engine's type=hotel is removed. No other slots are stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 84,
+  "out": 211,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1532
+}

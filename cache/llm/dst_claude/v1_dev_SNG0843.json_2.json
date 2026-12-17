@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type to guesthouse; 'for the weekend' gives no specific weekday. Turn 2 only asks whether acorn guest house has WiFi, a question rather than a constraint, so internet and name stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type to guesthouse; 'for the weekend' gives no specific weekday. Turn 2 only asks whether acorn guest house has WiFi, a question rather than a constraint, so internet and name stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1QcKEAgkGAI4AUIIdGhpbmtpbmcSDGiNwIbEh7ia0RbbfRoMKDAeFzVNVcjOW6zWIjAVtVEYzPQ/sZjFMJHCuaREya44CqnO/xT3tr7M18Y6VjD2kX5RuUA+JdXyQAYadeMq8gbP9jl2wIi+4uXQdr7nmmaVlybEdCYSGirPcYjRnnluwGxV3HQxtS3/M+aG/k3wlUnZLGxMrRHswfrMVuS3sQuQzLyQq7whBmhvkSVe0YuPBwgqHqOe5bIT6n9gB5b9ZP1NDNa0uIMqchVtifcfLxMgjy/5f4dgULwORkqUxxJMu4pM+LAG1uu9ddYo4gXNopT77QiskXNxJkzEjn8e7Eqx8dUX70T18ABsnfw7h8teDADjFuUKMdSHLfg29AzuV7YxHdLWfUILAa7J8aFtBfLeIXkCuL3QiTfp9OZxDm7MzDjx6O+JFbmPig6N0qO2QaOs9KelDvYdjkbWCtIn2oW1J2kJk3D4ha7s5/gGQS36/peHtKtny+jPiTxJLv7U4ew+JltskzznU2Cq8eLmLZLYXas08MKO1IiksnwjTfVIV97oUBaUshkSzmHlQCdFcwxtZWhIXHIV0MuDehRnFisuxnx3Ys7rRszck1GpZb7QWwrfxXh/CbVR53n/bpcO9yQDHjD9bz2V+aeaZ/xowZ5iNZvesME3o6Gh0OMqmWyRAZRWB3NMuEc7+xtjpRPJSjkCC7pDW0d1n3oOmyySl72+PIqKaAiBpTkYqscfUrCaoCtTroL/YQhs/L+8bIA/SC4CLNQprYBddRBOvAkZv54yYYXI+4Xou58WpTOZHnMa23fNc+ymuCPv6dzePSZvmlGjf3IEQlfp+i6YChML89Ml+O2Ch5bPx3qXUa4x2y/OwGPQPXlvlpKuTgIviDvBl18rEOGE0ruEB56TmkmBB/RZIUClFh1uewNFaydPai3bY40cpkkda2P089+cmhPAqfISoRVXn+9ovnNdJTdePOSTjJK8//DSWwqo+Qy8tktrE4KPIVJaeO2ZZ9vp8W/0rWbXeHQcnEqgtftKcat45v7hvflOPtUEp6ilO2yPiwCIYtKz5+a7/owGIVNwr6/ZLJXvVTnQJLhi87BIt4vEP9+L0x/+yZxQCYAyYNw+99tDS6DWGnNw2MFQ0tJV2UM7hB/7IavaLaQXRRXydzWpJCmChz9yQV0QwcEZYwpl6gqWJCf8e3R3B9LjmskAJ57OPrIwk2HJ/EMmlElR7/MmOcezUf3RmN7GrpgVH1Ji3HKejHyG0OaJ3yiob5LmBCI9Dzk/LEU7qhZuy17KnuZVEzHlp6gYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type to guesthouse; 'for the weekend' gives no specific weekday. Turn 2 only asks whether acorn guest house has WiFi, a question rather than a constraint, so internet and name stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 102,
+  "out": 285,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000176,
+ "latency_ms": 2073
+}

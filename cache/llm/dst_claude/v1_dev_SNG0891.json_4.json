@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and internet yes. Turn 2: area dontcare (not really), stars 2. Turn 3: booking for 7 people, 5 nights, starting Friday. No single hotel accepted yet, so name stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange moderate and internet yes. Turn 2: area dontcare (not really), stars 2. Turn 3: booking for 7 people, 5 nights, starting Friday. No single hotel accepted yet, so name stays null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and internet yes. Turn 2: area dontcare (not really), stars 2. Turn 3: booking for 7 people, 5 nights, starting Friday. No single hotel accepted yet, so name stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 190,
+  "out": 167,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000126,
+ "latency_ms": 1481
+}

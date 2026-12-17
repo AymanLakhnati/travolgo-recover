@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and type guesthouse. Turn 2 set stars 4 and pricerange moderate; area stays unset. Turn 3 set parking no. No hotel name was mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and type guesthouse. Turn 2 set stars 4 and pricerange moderate; area stays unset. Turn 3 set parking no. No hotel name was mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "no",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsAYKEAgkGAI4AUIIdGhpbmtpbmcSDO3nXAzjwPzqrmguFBoM1y2KkHHhAU3vpHKNIjDFiE3aDW4kVPOPIYU/eDaoXTWw7IDzIqCJQL63v0yeMsZFJka8RuIbdfHzQA5xelEqzQU9Khih0/U0PuH0NBM7PvS4RUi4mKMZgZGI3Ex88LKyeSUMPBvE6m7yDE9bR+S8oUDKU7ELntTSORigqEhabiZlB/Ka4EoakGuU5uWaC4SS1rBvwqiJUFU6bsNpNTjO5jaKAZGRWAclwPKUDltM0jME03J5YvN4xEWTVZ9xjyvvg5OYpyyjAJbOoSxPH6x5iDtVtaSK2gDHuEw9wu1k0d5J+tZG09wEGBDRAZE8QhfKfpzLvB4awlJaYvN0gHLfN9JiwZ6XEDkol0UvI0azwMkzx5ep7S4oZzXyCERt+ijlRbgZS3zNRSo9ampW5V1I7+nUwiwf6LEmVPJDMmZR67oskxTcAE76/Yj6Tt+z4lBfUbQk8HhoV+OheGugdi68kBUvC6tLoatbJCudpseWAwVUJY2T0C0sqGt0oP+2DhhY6S11Yc7FJH1TpCnld2v/8seUbTYwgKO50DJGQF1rhfcxgKgJk/L8SaQauVq2tam5VvDGlNwQTkCa41o93hq93POcSTzP7FEqUcuTF/LmMelNeLUe+E3g+s2CpamlUAaWActFfPildtnWvF6TaMaPi7kAdt2hPDERwhMJjzzFOWsJEh40WHjR33TXa388lrwE7+2YCkyk+E2vXl/1cqUA+LVOE4rcBiTV4sJYZ8QYQ39b+TG8HNabbkoUl475jylvgb582U9oIWrONj8KqayWZEWEW29t21BLG8l4UuSIn3bxGsj61pdu6eLqT8XF/9J8RRCI/WUK+DwW0A6+lYIwaXktulUHeH1c6RdcDjDqj9Xt/xz03rqeboWEyIIRiLBLTKeWTAXOBd8iCoDKOiAos63w5s2eYz8Mg+DWPQwxj3AV4ZMCT+h7YMk9mxe3TbGG7PoWP/TfXZyp9qyGDR7FyKKdNfYM5OSg3DywZikqeibkBOoqvMSNZdy82b1Ch0MsGJjFF9T7Yi9RxE4WHJMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and type guesthouse. Turn 2 set stars 4 and pricerange moderate; area stays unset. Turn 3 set parking no. No hotel name was mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 183,
+  "out": 234,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00016,
+ "latency_ms": 1951
+}

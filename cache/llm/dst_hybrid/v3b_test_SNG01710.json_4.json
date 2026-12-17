@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names warkworth house (name set). Turn 2 sets bookpeople 3 and bookstay 5. Turn 4 changes bookday from thursday to friday, newest value wins. No area, price, type, stars, parking or internet stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names warkworth house (name set). Turn 2 sets bookpeople 3 and bookstay 5. Turn 4 changes bookday from thursday to friday, newest value wins. No area, price, type, stars, parking or internet stated.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "friday",
+  "bookpeople": "3",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names warkworth house (name set). Turn 2 sets bookpeople 3 and bookstay 5. Turn 4 changes bookday from thursday to friday, newest value wins. No area, price, type, stars, parking or internet stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 293,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 1337
+}

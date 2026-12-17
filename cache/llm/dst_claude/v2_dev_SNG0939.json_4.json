@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and type guesthouse. Turn 2 set pricerange moderate; area not given. Turn 3 'that doesn't matter' about parking/wifi is optional, so both parking and internet are dontcare.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and type guesthouse. Turn 2 set pricerange moderate; area not given. Turn 3 'that doesn't matter' about parking/wifi is optional, so both parking and internet are dontcare.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "dontcare",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and type guesthouse. Turn 2 set pricerange moderate; area not given. Turn 3 'that doesn't matter' about parking/wifi is optional, so both parking and internet are dontcare.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 152,
+  "out": 165,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000122,
+ "latency_ms": 1604
+}

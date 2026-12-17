@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"guest house reservation, 8 people, 5 nights starting Thursday\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "guest house reservation, 8 people, 5 nights starting Thursday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"guest house reservation, 8 people, 5 nights starting Thursday\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 245,
+  "out": 53,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.1e-05,
+ "latency_ms": 1619
+}

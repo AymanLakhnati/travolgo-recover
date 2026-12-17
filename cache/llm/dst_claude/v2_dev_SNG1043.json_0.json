@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets area south and type hotel (asks for a hotel). Parking: user says free parking is optional, so parking dontcare. Other slots null.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets area south and type hotel (asks for a hotel). Parking: user says free parking is optional, so parking dontcare. Other slots null.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets area south and type hotel (asks for a hotel). Parking: user says free parking is optional, so parking dontcare. Other slots null.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 60,
+  "out": 131,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.6e-05,
+ "latency_ms": 1182
+}

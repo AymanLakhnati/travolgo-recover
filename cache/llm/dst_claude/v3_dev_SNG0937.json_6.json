@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange expensive, parking dontcare. Turn2: internet yes. Turn3: stars dontcare. Turn4: accepts Huntingdon Marriott (name), books 5 people, 3 nights, Sunday.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: pricerange expensive, parking dontcare. Turn2: internet yes. Turn3: stars dontcare. Turn4: accepts Huntingdon Marriott (name), books 5 people, 3 nights, Sunday.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSnwkKEAgkGAI4AUIIdGhpbmtpbmcSDAFmY4/3ynnvpMzC8xoMC9P6wsdUt+MKZNRfIjB4blbj0F9BOsvIpjM41AnaLA3ZBzIEJfdYnHEA+urP4ho0J260IgFhg+eWVlcUH1IqvAgCtvh+FJVfF54NwkYxJpLwIYQ6pBdc0PvwYGyxX9B49M1KjJE7+t82iH+kDw32iKvfMEQ5FsuBaZ1AZ9c2MJEceZ5KbiKWUXJKo0rCd51cTz+rkbnRe7nYDmjLhMuQlQzEyFxnGBM+HSO63UrESETRJKK7IxsLQzhA8m9hfKp+IABqPg/LDwyVJ46R0W4nbbrppLE+QvhQenO28b6TFYZMzzlseRse/8aNFHMqveJGQTJYyf/9sycns+vtH39ptf5MkJ12VmEF5B3Wlvf7K8ULp5/akKXnOIRk4HQd3gvGYKoTIgRAGfaj3okqBkOMSXFZOQFVnEFKvJ6WNq0hNYOVvLEEGbJGqp43qCWqaEsJivyWhLiKbppOwrpK0XB9QLXWkX78BI+UDS6DmdfWcPbmQML54s7dW8oY2OMD4iMZte3+1QCkUT1Y7a/YOyHI1y1StVat31GTGH+y2/s/2VmqFB4RcTNbPDjvUixblkRzTVAg+POQa4xWh/KWnW64Vd2/K9aL3CyjvjsT+9bTYahX7UZBVlAq3jxJ7quxOYfR/SaB6XmK0SL6JPX+TzkUTn4caNoIhWMh6NucBO2mUEHoUv5rZ4FZyPXzM/Md1AbitpE8gbutTK0LP8UDK8cOUPJCffQi1Ps7Ns8OSCFQZN3OvtfD5S9u/kDfDBYSRf6ix1Gij+67m5hyWGZSel6LUm5nFA2kjoZ1iebrMTFiSy5WEsaEUi8A+ArbCV/h/fVmpLuk2Jqvdkg3727+w/pOvdOzHTlz/P7z36gsBKCM2iTrVajswXbdGYa+V7DhV951gN+G1Xnukdn14jAX3EqKAWvkdNXFwh3C9cdwzG/ujyKiAh61QAMGHnJ+VeGtexEdfDS+q+UrpIfLXoqojNyWVxW7wp1pPsDzXIZI1jPLuCjk+0hWqn4cpdf9pOEzIUsRpDN/+vPW/n/SgCs53WHqREgZA08nOaZROZmG7zW0jJBdMk50BCP8l5uE5kRjoBTXRiiiXazc085BYoT1v6uXqSq+X97bVmjS/+DwL/kHgQrMPJiMqeIwe7ivnPXDRImycG78gKaoqcfLY1uGQaW4mgWlJYDB7/Tax1YrjVVsx6Hv00dsV8c/0h49y4vC7CROZ5JrkVPiwzWCBiT0cXUfMG3JGBzmvdDOu1SDyrd9josujdvIBNJuh9aIpL/1d1vsK+0KiI6yhkfHGeKGeSRGYWYkKj6NR6k9eoRXOMJsFElyRaAZ6odxu2bq2gaLe79Fphy0XjwihxCJEKOnI+8kEnXjJBlfvY9iLtNfPWyq+67Gw/mHH+8AO00IH9vyNaJb9F8uMeb7prkyjztgmTJBZ2JqV7qRocFzvdQywDwD9ScemYsvQhO4ucsu3Ee5JAovXXAc2cNhQhRimuQUd+Ogq0VnBAmdqe1hn4VGUF9ChJhV7BBwlugK+h5qP9/XGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange expensive, parking dontcare. Turn2: internet yes. Turn3: stars dontcare. Turn4: accepts Huntingdon Marriott (name), books 5 people, 3 nights, Sunday.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 290,
+  "out": 405,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000257,
+ "latency_ms": 2957
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user names Huntingdon Marriott Hotel, name set. Turn 2: 6 people, 5 nights, Saturday set. Turn 3: stay changed to 1 night. Booking confirmed for the named hotel; other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1: user names Huntingdon Marriott Hotel, name set. Turn 2: 6 people, 5 nights, Saturday set. Turn 3: stay changed to 1 night. Booking confirmed for the named hotel; other slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user names Huntingdon Marriott Hotel, name set. Turn 2: 6 people, 5 nights, Saturday set. Turn 3: stay changed to 1 night. Booking confirmed for the named hotel; other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 272,
+  "out": 175,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 1515
+}

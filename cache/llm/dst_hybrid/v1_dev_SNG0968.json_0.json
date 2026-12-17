@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants a hotel that includes free wifi, matching the 'hotel should include' pattern, so type=hotel and internet=yes are kept. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants a hotel that includes free wifi, matching the 'hotel should include' pattern, so type=hotel and internet=yes are kept. No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS7wYKEAgkGAI4AUIIdGhpbmtpbmcSDEw5XslzshOj808I4BoMtxghmHfBJkfWt/PNIjBW5ZvkyTCS9naB/ieNIEtj8D73l742YaVOFcUXU4Ndp3BPjBi06fPCQUtRYSz+wXEqjAYuvmwxcniCxKUgDCGiTMJoVGst55wJO/Jm/iym3JDLVmrBZsF6L5xxvTRef6iYkOl6VSMz70zQYdD224l432ZiLEE/EsNhWE8HK3xoYkZS6N/LpPvx6uiJHdp5U5c2IJP0Cix58fZtZrBLYM6wAHTYW2NERBcYRUMzM8l5fGeiy7UDApp2U9TPk+re6mAjHxgxz+X5EY/uFhln1atvSNcaW4vwDTBd4ZNxxTSHstRwP2KVfhlVuL7tZUfbdV+GVBEOK986REjGpe2vvvRAVpXc9T27Tr/a4W8EBStva6BTuCQu7ProooKLip/iNxvLG6Wy90y0GXe+Le4byh5JssMnNLxjtcF+Jwo105Ceu4lHoX3WLR9++EHRmzGy4/DaV9qlqxrPM8JiTLrxH4dK3fjQc2jM97zmHOM0YIQcp9R9hwTW0Aw+ikQgC8w3m9KvTn//R0vTrJR2JpFh/TolpWmqgi3ee6PTzeDu7ImPTY8reCZ1KevQsK/wEad2Ivw+ozlCkHn2HU4ftNGiQBBzIv9hgFiblpn4+gnGEE3D4Qzdc7lC8H/WreoPQ+EwEsAcRzBJoWf/WhyJhjNN/2aQLgKHxj7BcKlh+jQi9BfoW0M/pRNhVu/Q28g1k5EzGUeRPNc1vLyYmdMxWMO6XoKtPf3VCnfC1qNK74K7XBzb+6bzOvjg40SxYxMwuYF9cgZoSP3ErWmaa1yfnDDwVFRNZ2OGIf6dhRT/yGvwcJ+7KJKMp+EFmQFZ5ILBCuiTLDSTGLV62nxpv/BXMRSZlLNMCN+kpOWrIdbbOPHq/XC2lTItp7mIzvdKhyZ9FRLYGvRNFlxiPQxG3JMqnMgfq6FIz1UMTK+5GVkNvvLACaZtPw/Y2IlFvqGyWnfwLxQWhAb2Ih+AHHJBWfs1bx5TSNBmJNR2MOh9mzYrEgjH2eyFoaGCGvZhRZN9RCdhndz9pWQ+AQ1EXlSxwQTuJ/URiprsEojN41O9etPasGEXjVFMzui9FuTnjn3YOgQ/t1NqGAywZlcIn3Wr93G6TmyGproYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants a hotel that includes free wifi, matching the 'hotel should include' pattern, so type=hotel and internet=yes are kept. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 226,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000151,
+ "latency_ms": 1920
+}

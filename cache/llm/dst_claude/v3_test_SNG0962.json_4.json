@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area centre, parking yes. Turn2: pricerange cheap, type guesthouse. Turn3: accepts Alexander B&B -> name alexander bed and breakfast. Turn4: bookpeople 2, bookday tuesday, bookstay 5.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: area centre, parking yes. Turn2: pricerange cheap, type guesthouse. Turn3: accepts Alexander B&B -> name alexander bed and breakfast. Turn4: bookpeople 2, bookday tuesday, bookstay 5.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "alexander bed and breakfast",
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: area centre, parking yes. Turn2: pricerange cheap, type guesthouse. Turn3: accepts Alexander B&B -> name alexander bed and breakfast. Turn4: bookpeople 2, bookday tuesday, bookstay 5.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 230,
+  "out": 188,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000142,
+ "latency_ms": 1530
+}

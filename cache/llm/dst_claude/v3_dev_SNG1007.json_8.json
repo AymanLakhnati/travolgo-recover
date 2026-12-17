@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set pricerange cheap and stars 4; turn 3 set parking yes; turn 4 set bookday tuesday, bookstay 5, bookpeople 2 and booked the hotel, which the system confirmed as Autumn House. Final turn only thanks.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 2 set pricerange cheap and stars 4; turn 3 set parking yes; turn 4 set bookday tuesday, bookstay 5, bookpeople 2 and booked the hotel, which the system confirmed as Autumn House. Final turn only thanks.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS+QgKEAgkGAI4AUIIdGhpbmtpbmcSDOu1Cli/5VS9B2/nYBoMKKrKIF56w4EVpFAZIjBKXP1zzofd+vukg7qZgZFlbOemOThNyply6c9GutEx0bMG8VKJn6Gz9K8rI/2k7dEqlggplQLi0v/2KYUjes17qnIa/LeYbvz/2Wg7zNhGVLaw8/HeqOmv8RFYrTMK93PYJgrT/lHDD+N4ehXjI2KVUZX9sU8Heud91QvDhaHVJSpFwEou5s+Tk9lp6aH2Pe7FAPQkTnsQbY4tyNI+T/NIejB/rilSJC/FseWxUm9ucHSN+J+mF2fg3HBia8BM+M6Ky2p7ZXxWhcOZQyrcpsIIrSbgrDxyOIaQ94mp9rDrQeQEqKfR5HAGgk3fGyFzBQ6e96zyDlNv/LGAZniHYR755G8A7U5pfEtRDxqt5KO+iyvVWYZoYf0ldFOrFMHRTaBQJZxpH9I7xEd9QTgeLYyywrbC7102sCoKoF4idPZvMBB+zo8b0Assj/5C2VD3WLQ3pKPmB/AlXLqyvkuxL5k6w/DhnHk60ZDcLI8f9FMNHAhKjVvMH3JRnQJJxFvV+Px1gOSHH9oDkZb1qAjU/EFI4karKeJfVFo9ErJzwr98Sglp/lNUL2WL1HlTnGBIMUD0gbyMIzESCaE12FJfMeQOggNboGN3Acr76ov1K7gsKD/AVGzHuekmVbJKShqQYtrnMu5YHv+ivD0RjHyuKD6bzIsD+8T2ct4UgxuGij6Tx9viUFTwYXOpkzgYSzRbEm+5X+TWDhIQKqD7Yf12Mo6sdx6oC4XTGPBC+pgx0QDa1f01jcS72srJnSaNjUcD8YrCXheT46JTYYduq9vMfwx9SMcxrMThybfbB6qWsGRrn+Oh1OQ/g5tSLDIja9rT1yuU0FFp3JXP01xMaEA7E6kYExHlDhlOzXNmiX2iWYvryYXh9GshiSjNXIXXhcoio9/tC/B5fPzfknVzd3W9UxwS1gFIQI/XV3O8Fyuj/MyrwL9+r9+W/ysbaL4Mftqb7Hs45wBF+pp364SFNeXATWYWiCvkOxbapa3xxdRELu6P1ZeepELEp0KLINFRXu5jqvg3rqsDgq43g8Zs6jPA69UOqKUW/asBm9jeMRu4jOQ6SharsfcvdwABaY76WAo5U4nFqtmhzD55CF2tIbzyRcXVBclPp1ljr5g553dxJgZb6Uw7iwdUOeb0CErS31rGxTIySUEoH5AR5fF6dghEUQEalMbrqRfuH35CKm2o2vbgPsZi/t3eYnwsTHRz+hrJ+9BeCaqFc7JhfvG3uHZP9Pxbxr42SN75cWX1L6N6rGEVBG/ZZQ0vXHENnrBLTo4PHaP9B29G7I4m/u3+xfA4G854REPd1bzUiF2vpQXej4MNTBDhXMxHTWi5nVEzKdW3rze6ixvPT2NKI0EU+npM0+TN5pvTnqvjRIdYuXmKyLTbugku9nWHZlUMrLj5WniGkvIen+VGaCbdSYYOYSxzNlTIkPo5VEKX2gp9F9ttiod4Iewvb5LRJOPsphgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set pricerange cheap and stars 4; turn 3 set parking yes; turn 4 set bookday tuesday, bookstay 5, bookpeople 2 and booked the hotel, which the system confirmed as Autumn House. Final turn only thanks.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 305,
+  "out": 374,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000243,
+ "latency_ms": 2746
+}

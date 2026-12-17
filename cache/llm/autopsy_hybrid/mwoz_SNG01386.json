@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the address and phone number, please?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer only wanted contact details; the bot gave the hotel's phone number and a vague price, never asked about dates, and the customer likely booked directly.\",\"reasoning_steps\":[\"Customer looked up A and B Guest House by name; dates, guests and nights were never given.\",\"Bot offered booking but gave only a vague 'moderately priced', with no real rate or availability.\",\"Customer asked for the address and phone, and the bot handed over the direct number.\",\"No price, payment or trust objection appears; missing_info is the closest fit, though weak.\",\"No nightly price or stay length was quoted, so the estimated lost revenue is 0 MAD.\",\"Low recoverability: the customer ended politely and likely contacted the hotel directly.\"]}",
+ "data": {
+  "drop_turn": 4,
+  "root_cause": "missing_info",
+  "evidence_quote": "Can I get the address and phone number, please?",
+  "lost_revenue_mad": 0,
+  "recoverability": 25,
+  "summary": "The customer only wanted contact details; the bot gave the hotel's phone number and a vague price, never asked about dates, and the customer likely booked directly.",
+  "reasoning_steps": [
+   "Customer looked up A and B Guest House by name; dates, guests and nights were never given.",
+   "Bot offered booking but gave only a vague 'moderately priced', with no real rate or availability.",
+   "Customer asked for the address and phone, and the bot handed over the direct number.",
+   "No price, payment or trust objection appears; missing_info is the closest fit, though weak.",
+   "No nightly price or stay length was quoted, so the estimated lost revenue is 0 MAD.",
+   "Low recoverability: the customer ended politely and likely contacted the hotel directly."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the address and phone number, please?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer only wanted contact details; the bot gave the hotel's phone number and a vague price, never asked about dates, and the customer likely booked directly.\",\"reasoning_steps\":[\"Customer looked up A and B Guest House by name; dates, guests and nights were never given.\",\"Bot offered booking but gave only a vague 'moderately priced', with no real rate or availability.\",\"Customer asked for the address and phone, and the bot handed over the direct number.\",\"No price, payment or trust objection appears; missing_info is the closest fit, though weak.\",\"No nightly price or stay length was quoted, so the estimated lost revenue is 0 MAD.\",\"Low recoverability: the customer ended politely and likely contacted the hotel directly.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 213,
+  "out": 638,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.034922,
+ "latency_ms": 8125
+}

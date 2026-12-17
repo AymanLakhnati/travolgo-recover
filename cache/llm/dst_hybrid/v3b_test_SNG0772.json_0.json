@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets type guesthouse via 'guesthouses' and stars 3 via '3 star ratings'. Both rule values are supported by the cited span. No other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets type guesthouse via 'guesthouses' and stars 3 via '3 star ratings'. Both rule values are supported by the cited span. No other constraints expressed, so other slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets type guesthouse via 'guesthouses' and stars 3 via '3 star ratings'. Both rule values are supported by the cited span. No other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 149,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 2031
+}

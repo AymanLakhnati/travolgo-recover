@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and pricerange moderate; turn 2 set area centre and type guesthouse; turn 4 changed pricerange to cheap (newest wins). Rule state is consistent with this.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and pricerange moderate; turn 2 set area centre and type guesthouse; turn 4 changed pricerange to cheap (newest wins). Rule state is consistent with this.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3AcKEAgkGAI4AUIIdGhpbmtpbmcSDKE1bPNMJb06xPpmVRoM6AA3krExVLhE9fSSIjCPbaslZ+wE2+am6YBsUL2tWOJMR4qvlbaNg85VQ+0XqmKQv+aiiBM6JDbyvw5ypYUq+QYVtOFSO2ifheAjkebx1WaK9vcPz9BC9sy8fKw0iN6+zav+tX2Ig8Ir07DD1JYPTtTe0ws1luk72VjCBQ5dlZzrC/98W7/FWJ+niVF0SQVE11M0kowP1hKz4eo52OrHjNKqFhHjTjxBVRYi72fD+iFAafEpuW3HSyVl66oSiFtcg+wBknPGPdOVgevp2WSB5S297j8fzw1vf0s/l0VfhENa36AK9lUhgeBw7RQIeotP8LWW2+pyIiKKTIfsNR9G4oWa7Aw16krgSq4PsMpan2SygOXw6Xko/zgS1vLSmKnwfTHC///0/K+DKe2m/FRoytbC3b7MKRoeVkxzOM3NKDUNwodN/ndRqf1F6GvOIzmQwFUHFs9lScMKCaM3Gfew3zImAu8mUBnalKQ+ytAA1IqHEXxQs9S2cAoVOVEkQaQ17CLBHJoAXqZCMW8Pw4HNwKrzbYVWpl6EoA9XGLknJYqR+yUcAepwYf9oZAWJVxmudSaQwuLT5SSC8FJuXdAd7O+pJ4dEChhRaLnvJ+Rv//tt18ZL56ZhF0eHH3u1WnJ65Ijw4Pv/w+/AeharXJIs0fZqJvq98w2qDMy58z/gTUy/fYhLoMNen8Amnv5XuU4441k3jeTWw51ENfBShG/aZjhjGVGyY8MrxavyO9uIYwgKWVrmU7EreLkyKb0tKUB/YRkO949V61Mw/LaAoZH0uGxFSyiyJtpHdfm0TytiKJW43eNu0y/pDDWYV6lrDfTsphGBww3dz9Ogi6gPKeoPspw/0tGuDmLeNQ9XO75m5NyQWc9lppnoUZ6QmMG/pY0mJNZ9XxZ+0Ze7aK5NK0o+Y4PjAj5Wdb6vMTrzpnFZCglBuT43RdHwP9egLth47sBPP2o0BpvI4x/ArvlAgdlEVRj1+xIsEKi0OsasOcMgz50F72EnMNUaCHgBc1eIAhU6WnMp3bKBjlSdomqXnfarJx0EFGQzkEzsiCzX9lZo7763mPYw9A7pNM7wcRhTXJ7nlUslO/5Lq0jGxT4Bc+wzeQHsZQg61fE2z9NYUJIeV3vHwF+JJQRvQLvDiHuJKbXP7XARHIB11V007EZ59bx3nGswMHAduxW1x+4qDmtAuy2ySmmGo/tChLqC0fJbcRsupMpNkLJTdUBbDs5GveAuW9uiVh7ay542eYobSq7VFioAEGrUvh5d5BwrGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and pricerange moderate; turn 2 set area centre and type guesthouse; turn 4 changed pricerange to cheap (newest wins). Rule state is consistent with this.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 289,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000206,
+ "latency_ms": 1943
+}

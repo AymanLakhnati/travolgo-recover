@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets area north and type hotel. Turn 2 asks about moderate price and free wifi, so pricerange moderate and internet yes. Turn 3 asks to book one of two hotels without naming a specific one, so name stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets area north and type hotel. Turn 2 asks about moderate price and free wifi, so pricerange moderate and internet yes. Turn 3 asks to book one of two hotels without naming a specific one, so name stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1AkKEAgkGAI4AUIIdGhpbmtpbmcSDCY9qL2XwuG2+WVnYxoMscGcw+jLqW8g6M0PIjDkvhqhHJdvonVBmBU32vgSmCGiRgdTc1Ia4dIENJSWUzDqLJaUTJsTfHeeXIDENecq8QiAbhwXiaDH5tmXiFijPbfRv6UqpXyXwQKg9GbFwtaS5U3tU6Pw/qJicIaQHyeux4NWmkHOXpgKENrxKXWNhLNsB1FmxQVFFuzlh9pzeHq2cyC0e8iPJ8SbPfdwYc1IpfbjmMW/c99yEZjdcbNCcZd7ckwLxV9umMDT8L7mlUk7OcO6QDOSDds1FKnxaj2pfIaspJGQLx/nl3ET6fUQiPsbGCrx01aGVBUJLtR7PPRgw7JMGrYeRE+1TN1qzW5+HpQpXMiL2UTmzVCkieYZSiLsqrWvyi0wTPzS2RTsEwL8Dt0pKbpds2vbU7oBRpLPcG7NFTVvjeT14y7J3XjAKKc/xofFF73KxdR6hjdmlW2mQIMz+kJqc3x3y36BE31wsr8ABpbSt1KpJl1GtnrtrEUs5irgw+svPe6u3juoSTdNU+T77xOu0ieShY6UxW2ONlX0mCBjKRhFZry+4Kl9JMgJ8al1r8qtqgCPSZy183E3OVCRYe4wSoZFXP6eOC34c16ieR2O+Q/XjfNnCaXodWUzprvPIXpWP+SesMFEd1yv2NB/IWTQHGvSBhpd84X16Ujk16FFsJJNETOCXWUNRHFL+2VtmuPP3o25C24Fm6BgKC1bFh0JQSGsSG2ycDbF9i/t53m5AK7CtDW+bRGk0N71EzNEMsJYcDLK0ACrfh99C1No1E45tbBiPdkGsQFCQyJjqBqaFuVJH9nIbnGYJ65Mf4p1l7HXne0JWXaZrLvgXPYPJuCeI4bh9ezxikxEyAfmvPLDYdDVD1QycNCcr4akgqRH257ozgHIWEFIVTEF4RQOeNHLuWzbsx3pBm6bJTlUdYXkIAtqs3+/Og/CEQmEzXCuwtyyyDTRhSNC5dx5mZLd/n0GPzj4QcbG9d9uuwgBLrRTKkH1HRWT4AwdYnblO087T3xEpIVSsaM/5+K7M+XRhNEvaPV57qg7YXUT6w3qwfYEQID8zfSbpDWG/oach4tKUWPtjU4MNL5U/CyJl9YBLDs2OZTXbcxmC1NBOl1LI/iYo75Mv7/uq3oeZjxO7S6h9r38L22kiDc3DF3WK0dwyXR4n4j0KdfJOi9fggUdRs1JB35JOiM/INeWSbGHNObYnW9uwRicEuc1S8DAM/CceoiA1o3Vgn2F5XAqAthE33pU/tGd4ba53RD+bqrCG4GHGe/hiOeQO+pPbzVlVYsMn1gSyphgepIuK2a/1ti7Qf2UPpB02iHIMezYhO83+BTQP1V5be85X98/T6PZRNqIDN8zQ3RYWNTnrUSE385fTUSTzaN7VxuSolEKXM82TTPj1zAf/IU4LapQA4H1lofnDMLVDuyWYWfDe0kcyGHmxdw5GvJZlTHsJrJDntx8w2ZApYcZul0OsU6hJL4pClfkXtiohpi1yj4HOfLjvW1kou7+942R/EBbNtQxefeY+fJOiNAeaAO/aaNWAZ8mCtr0HxVZG2j8YOjnSchYRzQRN6Q2IKeVI3lnlh7pRPz8j0N2z14LxERxDo9hv0zhby8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets area north and type hotel. Turn 2 asks about moderate price and free wifi, so pricerange moderate and internet yes. Turn 3 asks to book one of two hotels without naming a specific one, so name stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 162,
+  "out": 364,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000222,
+ "latency_ms": 2338
+}

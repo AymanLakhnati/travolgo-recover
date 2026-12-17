@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 asks for a hotel with free parking: parking set to yes. Hotel word is generic, so type stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 asks for a hotel with free parking: parking set to yes. Hotel word is generic, so type stays null. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 asks for a hotel with free parking: parking set to yes. Hotel word is generic, so type stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 50,
+  "out": 125,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 1295
+}

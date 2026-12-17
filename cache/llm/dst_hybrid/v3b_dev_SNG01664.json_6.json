@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state largely supported: moderate, guesthouse, stars 4, parking no, internet yes, name a and b guest house accepted by user, sunday, 3 people, 3 nights. Area remains unspecified by user, so null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Rule state largely supported: moderate, guesthouse, stars 4, parking no, internet yes, name a and b guest house accepted by user, sunday, 3 people, 3 nights. Area remains unspecified by user, so null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "no",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state largely supported: moderate, guesthouse, stars 4, parking no, internet yes, name a and b guest house accepted by user, sunday, 3 people, 3 nights. Area remains unspecified by user, so null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 622,
+  "out": 166,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000173,
+ "latency_ms": 1568
+}

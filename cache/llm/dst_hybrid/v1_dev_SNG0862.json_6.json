@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap; turn 2 sets type guesthouse and internet yes; turn 4 sets stars 4; turn 6 answers area question with anywhere, so area dontcare. All rule values are supported by cited spans; no name or other slots mentioned.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange cheap; turn 2 sets type guesthouse and internet yes; turn 4 sets stars 4; turn 6 answers area question with anywhere, so area dontcare. All rule values are supported by cited spans; no name or other slots mentioned.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap; turn 2 sets type guesthouse and internet yes; turn 4 sets stars 4; turn 6 answers area question with anywhere, so area dontcare. All rule values are supported by cited spans; no name or other slots mentioned.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 370,
+  "out": 178,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000151,
+ "latency_ms": 1379
+}

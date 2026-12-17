@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 3; turn 2 set internet yes; turn 4 named Hamilton Lodge for 6 people; turn 6 set bookday wednesday and bookstay 2; turn 10 set area dontcare and asked for another hotel, so name is cleared.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and stars 3; turn 2 set internet yes; turn 4 named Hamilton Lodge for 6 people; turn 6 set bookday wednesday and bookstay 2; turn 10 set area dontcare and asked for another hotel, so name is cleared.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSxggKEAgkGAI4AUIIdGhpbmtpbmcSDNnoV1Jh4/+ZoDGupBoMDCqauZL/ihaCCerqIjCTir1jhs3cv4/8R34CHZSlO1+Hi+FThmHyjxOtWVVSerT6FCYNtSIZ1ydLFHPgzxMq4weI0BneWztwNHUXXPbkpmaO6i38aQth2xEZwefq7wQfuLh1HFm13HkdG//BBDx3KRGGMLIA5QZsaahzNVAqwB1SlI5zma7fdZkcU6iW1NXMD+/ViVvpCVUPjQuPmB8drurJ9N4EdJTE/bQZ+e52xZt/PixhBYDfwwWo8qmEuKDHasTu4ghVq0Kt5h0xdmMHbYogOevIRi5q7M8acCXk7g/OZUBGXoVpYxfVzbReiqbWLoR9878sjFB8mfaVf4pERiJmHPAOfK0xCqCclznLaT5NRX1QGk3VnMp0g949NFN0qhKmdlGpUDY3rHhbEscveM5h3r50VCXKDTDbomTnuJDRUp9v+7TO6KgB1IzUzPudNvTwkYIvY4O3vVAGHFse+rb0UfYIWtWe/L3Y/Pt0IwZ5zRZZ+mRiriO6CU9zjlR3XOJJ+Yxy9fWAcndDfUm58yRApp24AS2OJgT1bb2nnIKyAcCyMGro1wdXvn7Wpxpa9zCA8rFWrG5YAAmK5HHZMfvwTA9RT7IUkcKe05B3ZV5xSjtVUIEHdfrJnbOshqcf4OT6IA80pQIzQJMfDFCESXpWyQAn27GIXOZ/hmB+JgSp2g2NrKNyTfT6O5U4Dm2FCSf+oz5qH2fLNIb/JIhjc4U+fCNxpiSXqLG2Bs4xsEP1/mcghAZp/30iTx3OaAf8XbpfQDxLllWTrFLpP7OWmW3OuEpvDmgTd/VkFKnViKwETQmNs46ugGUEUVgJsRXVmZgDLrN3RK6c1TJCXQIECWruiljrSHDGCr1oJSWxWWZoCrmVEzPdMU2EPNxYyaUYguYy85m6Eue5t25GyJ8r8RmF15wDqTbzrDaAen8tOOag0qVAjgejkBsz5CXb+6wmUc3gK19NGusZMAu1hnWCxwQLCj+9wDr2DFY8A0mixRvzHyVpd8J2/nn4qMYRVgDIAX/vGB+ryAMjLHLxDbTav53nRY/FUDAZz9nNlExFpXjQeeGBuBk75uFu8P1NEabU3SIrbIZLp+ZiaSXk5SgMM8o2r5zSdzE9YdsHKsIvFFOZesGDxQ2CD56KqUwUlWaY1pzwouob9ZDsSQD5x6C3RL0To+Tqsd0ydsRjE1ZwAjxCEi4Ud0obpt04Pp/9pUnNmSU/D4aRvn7AjVjiAzpsObkMumCJeCJgx2811N9ti7KkpTrlNXZtu+f6tXvTN+wNUYJi9VKsSjcn5FxFIjcjEQeEQLbRWK2SpsfaaQDbRuiXlx9hW1GTfPbwfVC8dmMJqvpsYCmcaBMNqyXoAZO6LKquxReaQ71zFZDdiDF3Z5UBdwfYF+jS1SPPOFvUKyrekFNJBxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 3; turn 2 set internet yes; turn 4 named Hamilton Lodge for 6 people; turn 6 set bookday wednesday and bookstay 2; turn 10 set area dontcare and asked for another hotel, so name is cleared.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 621,
+  "out": 350,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000264,
+ "latency_ms": 2464
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3 (three-star rating). Turn 2 set internet yes (free wifi). Turn 2 said price not important, naming price slot, so pricerange dontcare. Name not chosen; user declined booking. Type generic hotel, null.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3 (three-star rating). Turn 2 set internet yes (free wifi). Turn 2 said price not important, naming price slot, so pricerange dontcare. Name not chosen; user declined booking. Type generic hotel, null.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3 (three-star rating). Turn 2 set internet yes (free wifi). Turn 2 said price not important, naming price slot, so pricerange dontcare. Name not chosen; user declined booking. Type generic hotel, null.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 268,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 3335
+}

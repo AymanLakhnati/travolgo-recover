@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 asked about 1-star hotels with free parking: stars 1 and parking yes. Turn 2 states guesthouse type and reaffirms free parking and one star preference. Rule state is supported by spans; no contradictions.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 asked about 1-star hotels with free parking: stars 1 and parking yes. Turn 2 states guesthouse type and reaffirms free parking and one star preference. Rule state is supported by spans; no contradictions.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "1",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 asked about 1-star hotels with free parking: stars 1 and parking yes. Turn 2 states guesthouse type and reaffirms free parking and one star preference. Rule state is supported by spans; no contradictions.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 218,
+  "out": 157,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000128,
+ "latency_ms": 1832
+}

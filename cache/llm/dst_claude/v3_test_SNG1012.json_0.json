@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 set type guesthouse (explicitly 'guesthouse') and stars 3. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 set type guesthouse (explicitly 'guesthouse') and stars 3. No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 set type guesthouse (explicitly 'guesthouse') and stars 3. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 47,
+  "out": 120,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 1205
+}

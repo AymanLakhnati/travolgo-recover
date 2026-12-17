@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars 4 and type guesthouse; turn 2 sets moderate price. Turn 4 'doesn't matter' answers parking/internet question, so both dontcare (rule correct). Turn 6 accepts Avalon, books Tuesday, 5 nights, 7 people. Area not stated, stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":\"avalon\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 4 and type guesthouse; turn 2 sets moderate price. Turn 4 'doesn't matter' answers parking/internet question, so both dontcare (rule correct). Turn 6 accepts Avalon, books Tuesday, 5 nights, 7 people. Area not stated, stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "dontcare",
+  "name": "avalon",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars 4 and type guesthouse; turn 2 sets moderate price. Turn 4 'doesn't matter' answers parking/internet question, so both dontcare (rule correct). Turn 6 accepts Avalon, books Tuesday, 5 nights, 7 people. Area not stated, stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":\"avalon\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 618,
+  "out": 204,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000191,
+ "latency_ms": 1777
+}

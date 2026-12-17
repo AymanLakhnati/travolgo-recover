@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"hotel with free wifi and parking, 1 night, party of 3, arriving Saturday\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "hotel with free wifi and parking, 1 night, party of 3, arriving Saturday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"hotel with free wifi and parking, 1 night, party of 3, arriving Saturday\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 358,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.5e-05,
+ "latency_ms": 799
+}

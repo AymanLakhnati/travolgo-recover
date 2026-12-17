@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: no constraints. Turn 2: user prefers a guesthouse (type=guesthouse) and wants free WiFi (internet=yes). No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: no constraints. Turn 2: user prefers a guesthouse (type=guesthouse) and wants free WiFi (internet=yes). No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: no constraints. Turn 2: user prefers a guesthouse (type=guesthouse) and wants free WiFi (internet=yes). No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 118,
+  "out": 140,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1691
+}

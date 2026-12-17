@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Limehouse as the hotel of interest, so name=limehouse is supported by the user's own mention. The user only asks for information and then says goodbye, setting no other constraints. Hotel facts from the system are not constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 names Limehouse as the hotel of interest, so name=limehouse is supported by the user's own mention. The user only asks for information and then says goodbye, setting no other constraints. Hotel facts from the system are not constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Limehouse as the hotel of interest, so name=limehouse is supported by the user's own mention. The user only asks for information and then says goodbye, setting no other constraints. Hotel facts from the system are not constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 164,
+  "out": 155,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000119,
+ "latency_ms": 1436
+}

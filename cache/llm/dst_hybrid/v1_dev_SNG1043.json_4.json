@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and says parking doesn't need to be free, so parking dontcare. Turn 2 only asks price of Lensfield, not a booking or choice, so name null. Turn 4 sets pricerange moderate and wants free parking, so parking yes.\",\"area\":\"south\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and says parking doesn't need to be free, so parking dontcare. Turn 2 only asks price of Lensfield, not a booking or choice, so name null. Turn 4 sets pricerange moderate and wants free parking, so parking yes.",
+  "area": "south",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and says parking doesn't need to be free, so parking dontcare. Turn 2 only asks price of Lensfield, not a booking or choice, so name null. Turn 4 sets pricerange moderate and wants free parking, so parking yes.\",\"area\":\"south\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 318,
+  "out": 166,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00014,
+ "latency_ms": 1353
+}

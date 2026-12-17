@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east; turn 2 stated guesthouse preference; turn 4 set cheap price; turn 8 asked about parking and accepted Allenbell; turn 10 asked about wifi and named Allenbell. Rule state confirmed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area east; turn 2 stated guesthouse preference; turn 4 set cheap price; turn 8 asked about parking and accepted Allenbell; turn 10 asked about wifi and named Allenbell. Rule state confirmed.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3QkKEAgkGAI4AUIIdGhpbmtpbmcSDP2i//si5+xjrdh79xoMDk7b8s8ZkPbT5R3dIjDud4kU2WVI2aWSLPlKPR6VZrepyEbg7TkUu504Uz7a4/h6ALB/vTVtQww0jzXRkO8q+giuzwtpx/IjeJ6s6m9KZtWBKjQ+R32LOIzxi8aAMrNCES51Jb6xkt7O86cbgj9ezQoDfXrjWGn3PqlQSt1XWz/AVKcYABucu130ymbrNOAaAppP8XERARn01N7eyc5PcOOsNKjd2wWLMVC1CrPQw34hE3n0Zi1jKdMaXPPe+dxKqjyRKSAqL9cvlp0ylhKEB8+rrEF8YhwqXNS5/6LzZNVJTeIbHFsUPPKSn85WNc8R+d5V3kPRmG7WYXoPsAZ0PAehtt6sPiM5FPkBbkwsnW21Q8JI3R+mXwACO9GJGfGpWCPNT6OYaEjvd6qdkzbpoDpSgpki4mICIEOAuUc8w82PaALPvopZwf6vrK37Lz3Q4gbXKXJttligOrBD+kej7JrfrlzqlDtx1+TX0uHr43aRvlYFBQlWZOQosxaB4/IjFv4L8f7bpBeAcPoH0pvDu8sYfc2efpzB29/rZDoYrjN6Y1FaelXFZgrn+moBgf4HD75NHZnRaTj5R12aSEhYgUacwYACxekYqVGsy3CiqJkh3fmry4w8B/uyBHD+DshveF4u7lCnAL3X+/Zq74LWfeOmtUQZM3/xc7NbW5iilLyaVL2nVfta+kBteUs4we97oMAbcJ0MLJ77WGAtNjPTIrF8zdWpySXW7FRoH7ejTPwgwNSy62RkpRPNDFiOGKmjc355SsusEYSrf6pqoIlBlyHkb+8jQ5lu7hUslk/iONOUew6qV8tpoansC71L4FJIynJ50pCoOyT5qoPdmf9sGDA4meAFDyqgKg9c2IEFLZb8CxnYdWWEBWI+sNzEsp81axoK1d0TQbfE9x6aajx/Pqp1saIA31WUgn9ijAvQhwX3zVs4zUqzPZvO+HdWeE2OQPGQ3mV1V2N2e98a825dZQkDEt+HmRic9xufuVWS9baF2uojB6vPu/mHmLcLBn9SgsY0AvoBl+RUhVDpmcFli60yQaJbdrEUcIrZrUqcdeRTeGEf/ZhNNVoCbA1bycxaLzWYlHW5EEBzF+4WXO5hrPVdI6P2kFMzN/qKMCt0sZBXnukEOtEhTiJYAFp0QQcDqUNUAJVlAJ+wEh/JeTGMm+Ee8y3LTjbxn8oNwfkut+8tXDWyARv3+DUbtySPf8qWoItBgNamxk9ZOD65rCxuDgZlt4nV9LmwG8aJQNzGfcMorvuj+RaJAO0mq9JiyGyR3bdhnkW+lDBXM5wQ3R4SVS23gDSU2K27wa/gw5XBRFpy+m0ZvWOzzaq7BaxAlvQqEKw4nlgiVtro97k9X48DP7YxBF7WsAUOxo8q35/EFxWU9C7XPCNHiSb/Ftz4F7KXb8ksveps9SH+JxbqKulNCATo6+I7LXecPAD52xW/qnLck2iIOhaZ7HIlV7bKhCcQNlQL+smMh3bbZ6t3AQBzrzRtIypZnsze5NuHqzP0s/xac+3rNO798/2mLxyfIh5RcB/pZp7WJyKVkmy34UONGpqpxfUqUaKoaxPlClkjM8q/yQo016zT+ynq9UtXZMGmSFfPvmCIf3bb6yMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east; turn 2 stated guesthouse preference; turn 4 set cheap price; turn 8 asked about parking and accepted Allenbell; turn 10 asked about wifi and named Allenbell. Rule state confirmed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 584,
+  "out": 412,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000292,
+ "latency_ms": 2513
+}

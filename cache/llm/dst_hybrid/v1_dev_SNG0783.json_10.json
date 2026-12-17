@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north. Turn 2 asks about moderate price and wifi, which are questions, not constraints; the rule engine's pricerange and internet are questionable. Turn 6 asks about Ashley, then gives 3 people and 4 nights. Turn 8 gives Sunday. User accepts Ashley by booking, so name is ashley hotel.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area north. Turn 2 asks about moderate price and wifi, which are questions, not constraints; the rule engine's pricerange and internet are questionable. Turn 6 asks about Ashley, then gives 3 people and 4 nights. Turn 8 gives Sunday. User accepts Ashley by booking, so name is ashley hotel.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "ashley hotel",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north. Turn 2 asks about moderate price and wifi, which are questions, not constraints; the rule engine's pricerange and internet are questionable. Turn 6 asks about Ashley, then gives 3 people and 4 nights. Turn 8 gives Sunday. User accepts Ashley by booking, so name is ashley hotel.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 590,
+  "out": 204,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000186,
+ "latency_ms": 2345
+}

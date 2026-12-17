@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange moderate and stars 2. The rule's type=hotel comes from the generic word 'hotel' ('The hotel should have a star'), not an explicit insistence, so type is cleared.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange moderate and stars 2. The rule's type=hotel comes from the generic word 'hotel' ('The hotel should have a star'), not an explicit insistence, so type is cleared.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSngcKEAgkGAI4AUIIdGhpbmtpbmcSDAtDqSWhd1QjsAhQ5xoMQgVlueM4ijoipNzsIjD7rF5YQWwECCNeHUYpa2Z+Wk5xHRG08oXNlyEx+0ziD+2QrBmgELmF1pw+r5EEjxEquwZcD9HdeWoWXwrfb0hwrQTSbUB1tJUBLN51oKggKRzC80NI3RpjOGTAWHALtUXg4C2SHKcVPh7KaM/Jluph31Sogz/9UcbHLeLw+MuCF8lemLM49DHx/lE6M1UHVcyXpkhDWtEcQfpr0s74udj+f1MIjHBV2WhxOXyxJzZUfgFripM8+Qi+F+WEtwrMxN+qEnplhRJO2+fTjP6umzKjS0ghirga3eX5hvSOEsMoJSDyOmvYTNHDnWrdOpbRyfA1+SEwlvo0cj1H+ggty9KpTOrHz4r10kf58P7luMGG3wWZrn7Zoo5/YXMQiPqtvCqP1q8fTYDduthsKrQZx/v4toxcHgIf7NwrySbXJlE+Q03A4M6FURT/gpki7CCAQsozdXx4KoSNT7xYUvppUTRkasw5QCutVHXK3kTwlILYwkbwrDJg0vtuLBA6F1k2xiiFbLD1AYZq/kMlTfupXxlgjJQz4sixa3qn6wXsczrcahzygMmBMghkchVwW79mF5tS/ghLNyCMy+BjXhd1MSagSliV1lhvoil4T5f4xcplAg+uBPUDlsEWGxjoNEg5HXf5ccTS29KKg0Yqy4haZYvlJO9fIlbv2Qh9YraDj9DyXlgxIqwzVJhYajuTYj4N5jAOXCaS3obpHMekZZrXFGEKs4z8Zs2f80SpW5lglHzBieEkFFElFpzPKWs77Mo268X4EcY2BjJctNBZtZO8ZBa8xWsMgDkcpz8HGFxvsTWPr3CrzkdItX5sJlpaXmf6Hg/sD1kuak/dPQomONF/Kg8yIWF8lIlUCnIrF0GQQDfTAoIPfin/B5i9c7mB/DKcWQ5lMtc0WWyXKpvU/K6tVt5jrluZl5upUWtwVuN4eb9gy1DIDm5zxZ6E64bntv5nQqr2bghD9GnsMaLJyuBquHhmbMSDodVCsstfv4AzmdEcCKVWvBmvink4dDdaoLCzUFaHQl31G9Wbel8iMHHnQvGr8uD5CpW192T9RlKuRZvPHFh3O/FwC+qT7SRQF4tZrRnVNTYSTQ9W2rbjhxOGiit0ts0uxLqKRnuTAA9HMBc3eUtRLVUk3KHjBPpR26u2sravlIMqvtnpMdbyMyQNlBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange moderate and stars 2. The rule's type=hotel comes from the generic word 'hotel' ('The hotel should have a star'), not an explicit insistence, so type is cleared.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 170,
+  "out": 254,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000171,
+ "latency_ms": 2232
+}

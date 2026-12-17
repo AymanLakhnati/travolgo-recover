@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asks for a cheap room, setting pricerange cheap; rule engine span supports it. No other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asks for a cheap room, setting pricerange cheap; rule engine span supports it. No other constraints expressed, so other slots stay null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asks for a cheap room, setting pricerange cheap; rule engine span supports it. No other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 85,
+  "out": 129,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0001,
+ "latency_ms": 1492
+}

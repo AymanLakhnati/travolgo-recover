@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: guesthouse type, parking yes. Turn2: stars 4, internet yes, area not specified (No to area is not naming slot, so null). Turn3: user accepts Alexander, sets name, bookpeople 2, bookstay 5, bookday thursday.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: guesthouse type, parking yes. Turn2: stars 4, internet yes, area not specified (No to area is not naming slot, so null). Turn3: user accepts Alexander, sets name, bookpeople 2, bookstay 5, bookday thursday.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: guesthouse type, parking yes. Turn2: stars 4, internet yes, area not specified (No to area is not naming slot, so null). Turn3: user accepts Alexander, sets name, bookpeople 2, bookstay 5, bookday thursday.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 220,
+  "out": 184,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 2032
+}

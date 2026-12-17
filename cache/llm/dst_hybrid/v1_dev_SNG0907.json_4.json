@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east. Turn 2 sets type guesthouse, but turn 4 says 'a hotel' specifically, so type becomes hotel. Turn 4 sets pricerange cheap, which matches the cited span.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east. Turn 2 sets type guesthouse, but turn 4 says 'a hotel' specifically, so type becomes hotel. Turn 4 sets pricerange cheap, which matches the cited span.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east. Turn 2 sets type guesthouse, but turn 4 says 'a hotel' specifically, so type becomes hotel. Turn 4 sets pricerange cheap, which matches the cited span.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 300,
+  "out": 156,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1480
+}

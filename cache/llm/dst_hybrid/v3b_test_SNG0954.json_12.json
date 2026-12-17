@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 4 and parking yes. Turn 2 set pricerange moderate. Turn 4 changed area from centre to north. The user declined booking and only asked for Kirkwood House's postcode, so name stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and parking yes. Turn 2 set pricerange moderate. Turn 4 changed area from centre to north. The user declined booking and only asked for Kirkwood House's postcode, so name stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjgkKEAgkGAI4AUIIdGhpbmtpbmcSDBgr8xvIcKZ4tUqhUBoMVCEkvFbt/vzyH5VSIjAyN4qHUKs1dmJ30qG2MVSdX3wTIk4tQAAsV8UOs9+nJTdPS8xq4fVFdJgyeOXT6lgqqwhxFnbh+3ad3z3/kHrUt1hq+MGjKEoXN+2tDCJAPiaNsM5Vt7qPigLU8bGrfAHvzFg6SUekYX8MYDmgHtWWKHeFXfS+2/JXusdLNicSm8oLOWcmdjPiWad0LdAuxut24qGe4JaKGlK1hg6smNRI6wsCUeF0Cri3nkYhSUDBqIbRZ4ASYlcqQyto+FYm+ytIlbm9SWUhw5oogrzIOdDh9rs161/sRjUJySafOvnjThB+r0GUKeOgoKthOrz/oc3pKQOub/U4GLGLyLQqZW5Ip+1pi+eY5pCc9Dg6QjCVG4JJDJyfkfC1nk+4WMpsXgLsfK6QUDoHskMTP9kWwonlJZmPoASTp0wf5kNs1lEVHMWUX4EQuYinCc8U1QuOWw72z2fTadb43bVSbhJBi+9kImYJQTjiO2GYVuMfDZYy+9ltFN5fhZjiOEoksboXJZDozGZehS8ZREJqGtsEbmSk3i3eBak5eMfSeeHVtsCRBoBea9/2uf24UO9pZ7WUd7g3pTHv8qtEIydirYU0dpAd9u0Z/kjW/x8DP5HqLQ8Dfghge3i+azl4+0H3RNweSpIfjWnlS5bEe3PggdrA7fkrnxXHnHbyKlAS8HA3YHTuV5NJ7ygjRW44LWICIHMSoFy4Hv6v7+0TYVOpwFYyBGOrfFYzYIs/f0w9i6Q3kzgywagsiaNou5L05mSHd5Q4jb2AiaUG6n1N1VncnrNTnbJs7rFuxcE8KSTrPwPSLxTRjLrbF7ihS/TNVSbIQqnGZY889FRYTVR2KFp16nAig9Hce53eMPethvP0IMyGG3hKDUAmoi/crz71WUaMr+ocIC6VEdN+NeI4Y70rSwVgcfEjO384OWmUzU5pNvKv2Wfp96L/sGr4W3p3qo9zh3HQFF1EBEcZqwjPcsGppmnOfnwtaR+//iPoo4h+Dfd2tF61ZsCX25q7UYCXEXcA9SPOui3qeTy8K66/6+YZE3+HhUcBqtBX6S2PCol6kAi62pe6AW3CLdk3SVCdqMcm3aR+jvFrq1V8dnEfokxynZ14eiP1w1qC2DS8g3yp1R92RjORbiYNk6A0e0DN77quc+5W6NzNGfQJE++VP0dVFcbV8jhSu067c40gQiQArZ4NgJ8g4vmPI+iWkUv6SB+97BImVEwpcakHgXYJ9ZYNH0jJce1UW9dDeE14RhBX7yrW7SPyzECJHfuTzQMfAOp3GeFGa7RK0EQ4IJIUpTRHLAqPs9uiniEWZgcV2XlRPZmTJr5ehmaF9Dl5MxxYaoiPYYOwDwemDnoL+0BsuJNs3xtPORXlFcGHYHsoqmQlChp+iQ+gxjnokAMmvxf/9oqV/MYzgCPAzFdMYkkQ2ZDSNFJuezoAfEcWqVRKoL1vKKX86BaaYto3LOvv0hi8/W4rs4WNfQZ05Kbdw2B16z9Exx7i9BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 4 and parking yes. Turn 2 set pricerange moderate. Turn 4 changed area from centre to north. The user declined booking and only asked for Kirkwood House's postcode, so name stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 602,
+  "out": 341,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000258,
+ "latency_ms": 2376
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: type guesthouse, stars 3. Turn2: no location preference (area null), wants internet yes. Turn3: user picks Hamilton Lodge (name) and asks booking for 6 people (bookpeople 6). No day or stay given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":null,\"bookpeople\":\"6\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: type guesthouse, stars 3. Turn2: no location preference (area null), wants internet yes. Turn3: user picks Hamilton Lodge (name) and asks booking for 6 people (bookpeople 6). No day or stay given.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hamilton lodge",
+  "bookday": null,
+  "bookpeople": "6",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: type guesthouse, stars 3. Turn2: no location preference (area null), wants internet yes. Turn3: user picks Hamilton Lodge (name) and asks booking for 6 people (bookpeople 6). No day or stay given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":null,\"bookpeople\":\"6\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 166,
+  "out": 169,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000126,
+ "latency_ms": 1430
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set pricerange moderate, internet yes. Turn2 'not really' on area leaves null; stars 2. Turn3 booking for 7 people, 5 nights, Friday; system booked Ashley Hotel, user accepted implicitly, so name ashley hotel. Final turn just thanks.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1 set pricerange moderate, internet yes. Turn2 'not really' on area leaves null; stars 2. Turn3 booking for 7 people, 5 nights, Friday; system booked Ashley Hotel, user accepted implicitly, so name ashley hotel. Final turn just thanks.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1 set pricerange moderate, internet yes. Turn2 'not really' on area leaves null; stars 2. Turn3 booking for 7 people, 5 nights, Friday; system booked Ashley Hotel, user accepted implicitly, so name ashley hotel. Final turn just thanks.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 263,
+  "out": 188,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000145,
+ "latency_ms": 2345
+}

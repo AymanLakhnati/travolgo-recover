@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names archway house, setting name. Turn 2 asks to book it for 8 people, 4 nights, starting Saturday: bookpeople 8, bookstay 4, bookday saturday. Name stays archway house.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 names archway house, setting name. Turn 2 asks to book it for 8 people, 4 nights, starting Saturday: bookpeople 8, bookstay 4, bookday saturday. Name stays archway house.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names archway house, setting name. Turn 2 asks to book it for 8 people, 4 nights, starting Saturday: bookpeople 8, bookstay 4, bookday saturday. Name stays archway house.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 113,
+  "out": 156,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 2038
+}

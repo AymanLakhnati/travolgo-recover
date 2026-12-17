@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set area north. Turn 3 set stars 4 and type guesthouse. Turn 4 said price doesn't matter, so pricerange is dontcare. No hotel name chosen yet.\", \"area\": \"north\", \"pricerange\": \"dontcare\", \"type\": \"guesthouse\", \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set area north. Turn 3 set stars 4 and type guesthouse. Turn 4 said price doesn't matter, so pricerange is dontcare. No hotel name chosen yet.",
+  "area": "north",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnQkKEAgkGAI4AUIIdGhpbmtpbmcSDDmGO94M1SmTRFBu4xoMGh0SBDryPti217pNIjBH15U2URt63CJO+NGdccOBTkIOpt0t1LIk1SaJPiry/lftgVPisB7DEzP0fW/G+dIquggYXI85KAzpMdmfAPmV7e+QFKyBb+wx0sNfLLrZLrltiXlJZ0SIJmeZBzTexihnH9Z9rVpwgzVT8Zu4gWKTu+oCdMmFC73wfRTNRQqPx0QmZH/NiQ2DX1TJjNLBWveHCz8gLfHnnBKTN5kPXCS6VNXUREc20kMYrmBPh2zkGmQBt7HfeJIwRnvyZXefzqOUVAUY/Dytrv85Mc8WoifMah3dcWhPxd/8D6FhIFhEtiTlbKF72mlcQmb5o3dLFUcG2SQ2anWCOz6cu3UGFqtlo7TM54E2hmwOuL7gQZzJlKiuxI+fWePdK4tZOfIRZCANH7C27OpgA2UZZL3lr6/XyxiCL+s1q/kKURI/PRblsreyEenstLL2//POkUZx7uXv6+bLcoOIAWs+mw5RQsU+wE/JV+G7zWwRy2o43bVPgnfWRhuUcPVoPtOZnZyyEiB123+K6SU6ZIU7H09vC1HE5aI1dZILqciCpIx8ARoiMTFum8pLuEkrX6iV6I2WVCWY2nTqZuWuThPNwdmjSi7jiYlcHRu+lEzHTJMafsRE3IcfqbNqHMrBDUOq9VoII/gbJpv6eVuNCeov39Kl8B6awUomi3BUjLggNvVC+VIHI1oP1sVwyqOh4HFANri/GXX77Lh8HvZgMmzMUA3X/FmMadneVCoguUfRjy+D00JG+/wrXo7zGyW4+qhUFzZKQP02ZWu4oG8/v/nLEehT34m3pRto+QXTA6iRgX6BgaVEqneYMSFNSWCXBypsHWjTG3AxCDzc4fs7eRLTDfZKyA6z4+IYTLsuKYYH/5pB+uA1fT/KNXf+5CAbSGphKYKRDIXpcwRCqkoSbvc+WaZ98Pgigo6FRD3SsXpJSrh/tkJht970KHmU5SsockiMuaakGag0DxA//uHeECYDYKXEA+KDNKlf1J0rF4da8D13BHH1dXEJkzsxaxp3FXDMpMuuR0Kdb+9cqt0N39CXS7AlYwKsiJpL7qeHpCdXsOLomDJK1mlvUEwOf0+A0ncVCRCrzTGMrepUDXLO2Lx5X/a+Wt4WrRbqggGECVN+UxRT0fxiO3y/UHPBIZe7Yq1pP9pdQKVIPrVzIYtwYRQMRMFqgnThA+HV/z1Ph0uGeLfY8M8rCmlNoGWXmJe7Ey3wmtqOzD4Hl9d+R63xd2hcW1krdKQOT/V+GdjGYqgCvrJzYxJCqggedFC90GxTfZJPhCtaqYUAbwacjW6rLoqH9plGWeINz/CnB1cCMdgfg2Sq8J34PLv8/PadxP35gGKHKgaW2Sk32Ez7qepj5or5w7aSYUcTROfbSrMYsitON4cWuiOsTxy2Ri+kdzR3C3A1XGgONBBcckFyyyVAnLQdzYZ9SCMo9VDcBd2DA06sb8YPS0ArW4v5/LPeeohpZT75S6fLG5SCSXQSgGgQvnb7gNSo3uG4k6cNmq3OgcuxHcNqCBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set area north. Turn 3 set stars 4 and type guesthouse. Turn 4 said price doesn't matter, so pricerange is dontcare. No hotel name chosen yet.\", \"area\": \"north\", \"pricerange\": \"dontcare\", \"type\": \"guesthouse\", \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 217,
+  "out": 387,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00024,
+ "latency_ms": 2193
+}

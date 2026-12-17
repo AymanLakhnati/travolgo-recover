@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 states expensive price range and wants wifi (internet yes). Rule engine values match the dialogue. No type, area, or other constraints expressed. Keep rule state.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 states expensive price range and wants wifi (internet yes). Rule engine values match the dialogue. No type, area, or other constraints expressed. Keep rule state.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 states expensive price range and wants wifi (internet yes). Rule engine values match the dialogue. No type, area, or other constraints expressed. Keep rule state.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 113,
+  "out": 136,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000107,
+ "latency_ms": 1551
+}

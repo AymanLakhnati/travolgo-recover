@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names 'City Centre North B&B', which is canonical 'city centre north b and b'. Sets name. B&B implies type guesthouse per conventions. Area not stated by user, so null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names 'City Centre North B&B', which is canonical 'city centre north b and b'. Sets name. B&B implies type guesthouse per conventions. Area not stated by user, so null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names 'City Centre North B&B', which is canonical 'city centre north b and b'. Sets name. B&B implies type guesthouse per conventions. Area not stated by user, so null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 53,
+  "out": 146,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000103,
+ "latency_ms": 1708
+}

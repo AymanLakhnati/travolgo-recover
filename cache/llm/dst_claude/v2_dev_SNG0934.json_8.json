@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4, area north, type hotel. Turn 3 set pricerange moderate. Turn 5 accepted Avalon for booking. Last turn set bookpeople 4, bookstay 4, bookday saturday.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4, area north, type hotel. Turn 3 set pricerange moderate. Turn 5 accepted Avalon for booking. Last turn set bookpeople 4, bookstay 4, bookday saturday.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSsgkKEAgkGAI4AUIIdGhpbmtpbmcSDJZyDcouJz3VgccGZxoMY/rqnDxrmzVKNgQQIjCnhFzdIkrscylHT4/jjSnk62DbKBmJOFO0zjzMYH52Kl/69LDEIOxk572UiPqJHB4qzwgF4Aw2/YDXB56VnMrGVBPaDunhm6lvKuhTyZWpcemSXgiI0xuipdG6oIdP27ttuQVipZPc5BeJuWJE87iGa6HbwlACK6cN4C3cUJi2jCpB6uv49iLghcTHMcy7w1h+eCdaxpSjPRw7ca8xI3HkhZOtSmgJy3980QmOw1tgfwbtWVh7eHiHkEHViQ05FtxrJDN1PHruy+/Su7O7pfK1DNNJCJQPqaqULUQFeRZztFKuL42uXL17UH4HhjrIeefNU80ucgEJ+yUA86P+hpwo1w/XzWg4X75PmztQPJWeMYjjR88mwdd+B3SFckWEWY0xcM+Vqqw2kzSbw0Aeo1I5z2DtKQ2sp8/KmncU4IP9YbIqlH5c7UW+q6FpsXYW92OzilDe64I/ubmDSUKuE7t6DRqpfxrnPKJeZYGbLZaBsGrZpistOuOrqz3wmIn0RIL49s2av/I6J4slhj/GMlPF5OPhzhl6GeZnsaDyiJilN+44bR0MYXWTlptwsuxfyz9K4fDIlbHoTKayC478wmn3chG7HTRocKfyYaPlWw2xhWmSHTM9pZXqgNM106v5zfRSaIi48z/M989JQWv2O83E07b4hvEjuaOpK1eE4w8xJDSoO3njEKDEEwNa3g8DOIuygf6J5LtDBwmA03/bpj3aPwn9btcxjLeJkYE2R+NZxoQoJraRt+5NlfSekgmDtPJiQDcSO3n8rF6LKr3mq5Mguomvuc8G1mIX/71HTYviu9mavaoFmPke0cBwaV+S0VVxjaA220sKlKYHX1ku4oUVpko8XJEZXIX0hxSzO9y05YDeik4KuS9TBSkcV2YvAn3DnlsUFHVbSbVdLCxBu9/0CLVkqTFRDwuGHyyke0IZUG2BsOj1/0Pizwo5BijYFihqznxWtLh+A3FWA6vZqENo+wr5nPAboHEy7YiFxBuR5JK0v0hNTTN1FkDeyYxDQQyMSF3YAdp0aaZj6JbyiT/EehcAFsOZPmxAwKnIjRkZMawNLRv8TeX8MztSo0AcotEEXPvNKVsxJu1CHRRkzwOFEQiuCZ8jUOlwsvSXR7b7ybnf3qLIJt7WotfVg/j0uADe1F5RQ3V+Lg1FnRNhi6Hlxnc2GIGR0prIwPiAa8WMIYRdJt64sypsVd/aH0mU3qxIfasUc/QLlS6tC4p8tTToKBOQxFflrW9GtcUNLcDiofjEv5Xa2Zpy6NC+nCO97mOSAkF0nKzhckbAypF7/MJus6ZwdTU+2laSktyuWlGJHuLLloW/XiJdUf6mMEpl2XAjfDIdkWbd6uKlsRjDxVGGC4kPrHJUnRO6sRL6F3/Xdh7ATbp3NMvnX+zz9QQv8VUTNzg2xqxNcbikL/WBJhxt7prIw6Fb2S56SOWoRrdjyR2Oiv/35vhzmyndZu8T0jK+wQqMdKaKQcc/dTBMDrqsNbXUcPQI+sVBnImnHERdv0RDomVzrQYKLD68LSrGMXD7bhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4, area north, type hotel. Turn 3 set pricerange moderate. Turn 5 accepted Avalon for booking. Last turn set bookpeople 4, bookstay 4, bookday saturday.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 253,
+  "out": 393,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000246,
+ "latency_ms": 2568
+}

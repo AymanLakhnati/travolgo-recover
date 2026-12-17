@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north and pricerange cheap. Turn 2 'I don't care' does not name a slot, so stars stays null. Turn 4 accepts the proposed Worth House, setting name. 'Hotel' there is generic, so type is removed.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area north and pricerange cheap. Turn 2 'I don't care' does not name a slot, so stars stays null. Turn 4 accepts the proposed Worth House, setting name. 'Hotel' there is generic, so type is removed.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "worth house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6QYKEAgkGAI4AUIIdGhpbmtpbmcSDBIaGAyiqsU3+85AVhoMu+3LQN/0oHLG3KLtIjDr4JYnZGbhf/U95surO84BW1dwdTTPPXb5AywK7W0w1SJmnEWKdOnWXkQbrGis0LgqhgYc5EM3a8iWlt4sOwtDB3u8tcl7IKyNfO0ovqlTdt5rvOaX7KMp6iRxAHEZuKVTD6PqavhuqLm1A8EbwS2PbZhZ3lI46urTWLZJ56Y8Cm0m/ulHloApeAPMy2raCLlIRd2qfvQ+gYR7GK38gYWHbWWgIlqX7SDIyzOlfPUHzI4MnP3VtCn5MhmZ3tsRUcIKbTWs+1KlYlxAuJg2ANmz78ceZ3HhifDIiMASYmNp8Qv1iHsKGYqHjsf4rgdKCD4q8gfyzFGiphVDim95or2JHx9azHoyG3fDbBHsnUHTj6nwzAnn+6jSnwqh3hw2aG5izIpqjOETzJfsv0TWiMt+pDSIkxyRBW9KAIysiRCoZ801nekxb7fwaDxeQ0iL+rU4zQKPooH6hoNdybBDzg4V3NRKJyx3aNBF7wdCKcV4H/ZxDOORnIpE3/0RWvQWrvHdSwJmdR86Cyb1XEPBn+Fh7GvnM/W9yUvJowu/X1zoB9aKu5o0VvWbPQNmc4e1kCpJ9IZyJHuGHyqAr3VouvO08p6b/bdG17dV60i4CFW0hSM6J3KjzKRU4u+UM66iDQnvBz/0miLysVGrMtzGBpqrdU9XWhaDlk3SLIg+XmnzP5MoGIB9J+SZLh+YAJiYg7B/AneTX2CcUmhXqvG0BAphYoNLy2IuODz2A+wNl83pbyMOEag3WJPiSair2cnkaUdDFAktxx6kn1ELZZnPFaM//9OHtBH7iwCLkf4TeL8XRjO3TOh8fVdpOSrzZjpMRrk2C+Y4tyBjpNypKPXjzYqg7olDo/nYTeYRovBbsj/NQVOIxn3rb0vXb9bt1FfW6K0n7J1lzQBx8cRfQj912MLcuWg70O5QNVzVbh6arCjrMA/9FrQFi23FEJcZ0Fdta2EWD974EoH0ySHWvtnb3zsojDosa6tSNUz7WwWq5Cyn+0cM2yV9RlDVXlxjtvaP9/KT92uaQoY2Mqf4PpKa+BDjdDCJWgE/BWxpC0a4NX1ov5rHBB9U4wOO9NDKfEHqStL1Y5YLb7aLLZMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north and pricerange cheap. Turn 2 'I don't care' does not name a slot, so stars stays null. Turn 4 accepts the proposed Worth House, setting name. 'Hotel' there is generic, so type is removed.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 297,
+  "out": 252,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000183,
+ "latency_ms": 1951
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set pricerange cheap, type guesthouse, area north, parking yes, bookstay 3, bookday friday, bookpeople 2. No hotel named, no stars or internet mentioned.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User set pricerange cheap, type guesthouse, area north, parking yes, bookstay 3, bookday friday, bookpeople 2. No hotel named, no stars or internet mentioned.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set pricerange cheap, type guesthouse, area north, parking yes, bookstay 3, bookday friday, bookpeople 2. No hotel named, no stars or internet mentioned.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 61,
+  "out": 148,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 2229
+}

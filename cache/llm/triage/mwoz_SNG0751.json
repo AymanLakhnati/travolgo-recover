@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"moderate guesthouse in east city, free wifi, 5 nights, party of 4 from Friday\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "moderate guesthouse in east city, free wifi, 5 nights, party of 4 from Friday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"moderate guesthouse in east city, free wifi, 5 nights, party of 4 from Friday\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 538,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 1115
+}

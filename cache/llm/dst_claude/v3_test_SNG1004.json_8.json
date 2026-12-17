@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and pricerange moderate. Turn 2 set type guesthouse, area north, parking yes. Turn 3 chose acorn guest house and 3 people. Turn 4 set friday and 4 nights. Turn 5 changed stay to 1 night.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and pricerange moderate. Turn 2 set type guesthouse, area north, parking yes. Turn 3 chose acorn guest house and 3 people. Turn 4 set friday and 4 nights. Turn 5 changed stay to 1 night.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": "friday",
+  "bookpeople": "3",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSggkKEAgkGAI4AUIIdGhpbmtpbmcSDA5RBC+xp31nW/TwUBoMNXQOLzgM2Zm8I2DmIjBE/yuifCY0T8I0sGkViUgCqn8pQrEZfYDcymU7MEyfxK6tRmXpSbL1UakNextqVIsqnwhDiqRAFtYbz5BA3/VBWCst+/TOGVn/YgiB6lM2nkbdcVfpfzQWnWQRwtoi1KH7l8aK8+y+fWqmPvH3UB0NJbamvlpLBpNYS61khbj+qJp//V30Yo4eVNA78/i2INEZ/kn0kMQYKQw/chtrBpx1lBGvPcZnKhSxosM/EzfElBzlOTC6G0HhPa6B6qlBkaOmIUvkd0V42lSVS8viXp01A5SRD2QIIKDFtnGsy1RxWw6d/6UD8n5T/9QYDV/VRkc8cgpoLp+BeAPnckrC0own5xM/m6Dnv28YbGfV/D61/iTYFyxv2qIB1lK1ntTZbDQHuqa+1YXrhRJfRLEh8EMDA/TyI9vCjTqOuSz9hGSM/bXxKqpokz/jIwRbkqy3kzbHd4N8aJsT2r47l8xuEJ9l4iIQcrEYCg618C4joNduypB2+AXpXtLkPlWhjd1G4kdQTagJXhLMqyKLvKqTAA9jFbivZGO8z6v3yJWt2sg6UAXyJnJw42KBy4RlNS/nKt9j9lUNqMhjpptJccXp548AHjNEHHaJuBBiIdLja4awbnNvCjkUmzbWxgwAoZQ/DqMkUc9hEbKs8DLVH+IOvawH7ge+TNZCtwLzw0ifn+97W0dosK+9fX3uj2shCAzg5YvlAhghUfdvoXM+npd4VqHeofQai9f1OhLE6N4XAsGJgh0oznahfQf8HfbXJRqDbezjBNO8bjzLp2xgfaEXaYfyQwrBd4AgRsn/S61endnGMq0Y7J2Eq5NMQOCXa0PToAwQwE/Gp6UV+HqFIl9jXxY08cuTNHEuktpGt8/Hhiagz5pna0TZvvXmNzkjKgdfkD6wi9Wyl1peE3XdljI8SeXmijgQmAh/iICrecOl5/RIZdQ29cVPVM9NNGVwQXd/fNt9UVxJkY2vDZR0M4XU5uVLZVTMUrcrmWPIruelHcua39w3+7GtF9D7GfGsoTCIof775AnUXUdtyhMezCh3BE9cMrompBVmBkA6ilIUawkZmHOg0MeOpeDZL9v8iNcLtglbLcy7MNB7tdJ+dIUXgtAdgxxoi0dX1P23nzfnWOKWVaNbbc/z13GfbQTxCqog+J+SJmSREsez+uijKxiEG2WvEGi7WGPZjsGitLF29bCo3UPNhPBwBU7Zrm29pzo3tBV4g882P5WXnbuaX60qq0CRLhYnXRyowdu+pCXcevUreqJ7Qplbh8pyLaL8avh9iw4kaBNZ3PI8XVBhMAE8UXptKMlsbyCxIeHWT0dDtSVc4vO9+3YjyDt0TTWA5kL++/wij59PvTcLfaW+021E/BcA37PFOyXBu3/3AXD4ge/RuItH+Z7jkxRjqOjTPyDeRgzTemFoyE+voc8nciKBpUdzRpKh4An9xpESvqEPCKd1ljX/e68NjtaRs5+VofFN+yBB7BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and pricerange moderate. Turn 2 set type guesthouse, area north, parking yes. Turn 3 chose acorn guest house and 3 people. Turn 4 set friday and 4 nights. Turn 5 changed stay to 1 night.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 252,
+  "out": 406,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000253,
+ "latency_ms": 2846
+}

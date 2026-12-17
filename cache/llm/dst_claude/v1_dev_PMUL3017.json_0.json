@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set bookstay 4, area south, internet yes, parking no (explicitly does not need parking). No type, price, or name mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "User set bookstay 4, area south, internet yes, parking no (explicitly does not need parking). No type, price, or name mentioned.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "no",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set bookstay 4, area south, internet yes, parking no (explicitly does not need parking). No type, price, or name mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 69,
+  "out": 121,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 9.1e-05,
+ "latency_ms": 1267
+}

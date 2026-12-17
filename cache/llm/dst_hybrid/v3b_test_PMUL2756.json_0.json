@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"The only user turn is a greeting asking for help with a particular hotel. It names no hotel and states no constraints, so all slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "The only user turn is a greeting asking for help with a particular hotel. It names no hotel and states no constraints, so all slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"The only user turn is a greeting asking for help with a particular hotel. It names no hotel and states no constraints, so all slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 61,
+  "out": 118,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 1184
+}

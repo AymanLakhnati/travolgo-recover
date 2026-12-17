@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names Warkworth House, so name is set to warkworth house per the rule engine span. No other constraints expressed; all other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names Warkworth House, so name is set to warkworth house per the rule engine span. No other constraints expressed; all other slots remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names Warkworth House, so name is set to warkworth house per the rule engine span. No other constraints expressed; all other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 92,
+  "out": 128,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000101,
+ "latency_ms": 1370
+}

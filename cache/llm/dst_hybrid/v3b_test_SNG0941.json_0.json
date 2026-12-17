@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 states area north on the north side; no other constraints mentioned. Keep rule area north; all other slots null.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 states area north on the north side; no other constraints mentioned. Keep rule area north; all other slots null.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 states area north on the north side; no other constraints mentioned. Keep rule area north; all other slots null.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 77,
+  "out": 113,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 2049
+}

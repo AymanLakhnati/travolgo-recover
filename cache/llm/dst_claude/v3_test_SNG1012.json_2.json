@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and stars 3. Turn 2: no location preference doesn't name area, so area stays null. Wants free wifi, so internet yes.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and stars 3. Turn 2: no location preference doesn't name area, so area stays null. Wants free wifi, so internet yes.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and stars 3. Turn 2: no location preference doesn't name area, so area stays null. Wants free wifi, so internet yes.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 96,
+  "out": 136,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000103,
+ "latency_ms": 1894
+}

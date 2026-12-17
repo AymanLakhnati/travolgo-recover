@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user sets area east (east side of town) and parking yes (free parking). Rule engine values are supported by the cited spans. No other constraints mentioned.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user sets area east (east side of town) and parking yes (free parking). Rule engine values are supported by the cited spans. No other constraints mentioned.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user sets area east (east side of town) and parking yes (free parking). Rule engine values are supported by the cited spans. No other constraints mentioned.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 106,
+  "out": 129,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0001,
+ "latency_ms": 1450
+}

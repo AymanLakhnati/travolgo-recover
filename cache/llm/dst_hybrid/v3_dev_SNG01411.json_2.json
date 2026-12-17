@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars 2 and parking yes; generic 'hotel' is not a type. Turn 2 says 'No preference there' about area, which does not name the slot, so area should be null, not dontcare. Pricerange moderate is correct.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 2 and parking yes; generic 'hotel' is not a type. Turn 2 says 'No preference there' about area, which does not name the slot, so area should be null, not dontcare. Pricerange moderate is correct.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars 2 and parking yes; generic 'hotel' is not a type. Turn 2 says 'No preference there' about area, which does not name the slot, so area should be null, not dontcare. Pricerange moderate is correct.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 235,
+  "out": 159,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 1440
+}

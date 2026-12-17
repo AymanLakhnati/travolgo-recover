@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and internet yes (free wifi). Turn 2 sets pricerange moderate and stars 4 ('at least 4 star'). Area unsure, so null. Rule engine values all supported; no parking, name, or booking mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and internet yes (free wifi). Turn 2 sets pricerange moderate and stars 4 ('at least 4 star'). Area unsure, so null. Rule engine values all supported; no parking, name, or booking mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and internet yes (free wifi). Turn 2 sets pricerange moderate and stars 4 ('at least 4 star'). Area unsure, so null. Rule engine values all supported; no parking, name, or booking mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 284,
+  "out": 171,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 1512
+}

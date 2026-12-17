@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area centre. Turn 2 sets pricerange expensive and stars 4. Turn 4 asks availability at University Arms Hotel for 4 nights from Wednesday for 5 people, so name, bookday, bookpeople, bookstay are set. Rule state is supported throughout.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area centre. Turn 2 sets pricerange expensive and stars 4. Turn 4 asks availability at University Arms Hotel for 4 nights from Wednesday for 5 people, so name, bookday, bookpeople, bookstay are set. Rule state is supported throughout.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area centre. Turn 2 sets pricerange expensive and stars 4. Turn 4 asks availability at University Arms Hotel for 4 nights from Wednesday for 5 people, so name, bookday, bookpeople, bookstay are set. Rule state is supported throughout.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 509,
+  "out": 189,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000173,
+ "latency_ms": 2234
+}

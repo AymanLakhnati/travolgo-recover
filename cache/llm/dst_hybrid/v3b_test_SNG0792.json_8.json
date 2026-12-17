@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set pricerange cheap, stars 4; turn 2 set type guesthouse; turn 4 set bookday thursday, bookpeople 8, bookstay 3 and asked to book; system booked Autumn House, user accepted it. Rule state is supported; no changes needed.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": \"autumn house\", \"bookday\": \"thursday\", \"bookpeople\": \"8\", \"bookstay\": \"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap, stars 4; turn 2 set type guesthouse; turn 4 set bookday thursday, bookpeople 8, bookstay 3 and asked to book; system booked Autumn House, user accepted it. Rule state is supported; no changes needed.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 set pricerange cheap, stars 4; turn 2 set type guesthouse; turn 4 set bookday thursday, bookpeople 8, bookstay 3 and asked to book; system booked Autumn House, user accepted it. Rule state is supported; no changes needed.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": \"autumn house\", \"bookday\": \"thursday\", \"bookpeople\": \"8\", \"bookstay\": \"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 582,
+  "out": 191,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000181,
+ "latency_ms": 1729
+}

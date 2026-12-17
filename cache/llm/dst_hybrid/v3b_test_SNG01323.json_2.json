@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 asks about free wifi and parking, so internet and parking yes. Turn 2 sets area centre and type guesthouse (guesthouse as stated, not insisting on hotel). Rule state confirmed; no other slots mentioned.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 asks about free wifi and parking, so internet and parking yes. Turn 2 sets area centre and type guesthouse (guesthouse as stated, not insisting on hotel). Rule state confirmed; no other slots mentioned.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 asks about free wifi and parking, so internet and parking yes. Turn 2 sets area centre and type guesthouse (guesthouse as stated, not insisting on hotel). Rule state confirmed; no other slots mentioned.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 234,
+  "out": 163,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1646
+}

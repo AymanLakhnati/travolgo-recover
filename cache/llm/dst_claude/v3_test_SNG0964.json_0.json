@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets area to centre. 'Hotel' is generic, so type stays null. No other constraints expressed.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets area to centre. 'Hotel' is generic, so type stays null. No other constraints expressed.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets area to centre. 'Hotel' is generic, so type stays null. No other constraints expressed.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 48,
+  "out": 115,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 6104
+}

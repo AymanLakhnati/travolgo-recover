@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0: user names the hotel Arbury Lodge Guesthouse, setting name to the canonical 'arbury lodge guesthouse'. No other constraints expressed. 'hotel' used generically, so type stays null.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"arbury lodge guesthouse\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0: user names the hotel Arbury Lodge Guesthouse, setting name to the canonical 'arbury lodge guesthouse'. No other constraints expressed. 'hotel' used generically, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0: user names the hotel Arbury Lodge Guesthouse, setting name to the canonical 'arbury lodge guesthouse'. No other constraints expressed. 'hotel' used generically, so type stays null.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"arbury lodge guesthouse\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000121,
+ "latency_ms": 1520
+}

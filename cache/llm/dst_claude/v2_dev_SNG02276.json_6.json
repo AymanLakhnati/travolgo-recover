@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set stars 4 and internet yes. Turn2 set area east and pricerange moderate. Turn3 said they don't care about parking, so dontcare. Turn4 accepted the proposed Carolina B&B, setting name. Turn5 set bookstay 1.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn1 set stars 4 and internet yes. Turn2 set area east and pricerange moderate. Turn3 said they don't care about parking, so dontcare. Turn4 accepted the proposed Carolina B&B, setting name. Turn5 set bookstay 1.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQS+wgKEAgkGAI4AUIIdGhpbmtpbmcSDMDRdNawMdNrbtWbxBoM++O7pfKiqIwG1oP4IjDzpbNgyCDcUEEudscFhjT4H5ogHSCZCUpecNwamaF9JtyvjTTJsJYxzSIAajbapucqmAjGUwgi/rUnx2z/Gcrdoj5PoFxtVMpjJqiOe+0Huz2f6bfkN5EJH4v7/dx/QZrPqzTWN81wexX55uDUWpLb2kg56Q1Pd8SCW3tdmLokv2rv3e3R6I7/IECtboPbTg6F0xhd/QVtEs/5DhFUxxjhOIFSKHxwwnlKOT4OcLP1a4lxy+wsGJPqTGdL7V+MvvqAPyw/il+lpSz5mRzfELmfunjETgUdg9ixf2KZHxCO98V8+JHN1skSWOT16GXWlhloJ8rUzhH/p11BzcbVNsVQlBis/CEDUG8FnCFQiF+kUJ+JoeoCc3x15g2p/5CrgXSD1tzOdI4slZvAOVXbhJ72c+GvrGHDctFRk05p/pTkve7W4qEHy6FR/B1nhHuwe5ah3kpMtWvuF0NCUxyloOyuktzDbE4/emYNNNC0P1Ow8nXgxfD5iWgaoouNWRL7QrEg69q44Rhc86QfjG/eYcScL1CYhb4QJgOuFGCWJ3HfOXkJk7veSWCn3DezpgZQ+bijxqwpjj0UG3V7InjyWrBc1FKB51XORf9A6FAVu/UR3ds7SKYBnR7TDboRH8Au0jDgBH/lm35TZz5bnctsTGqy7v2AGQeglt/sCsNeNkHqVTyBHnjxMyxbCkUQeCBUnxTmRfI/oArVDKqmuZlY+/lnsY+BycDFeAcYzaUswAXpIBvs0qEHM0H3OHuNgoOi9GnZDq46QQhK+YSgu47nEId2LY3NsNzQQXi8AEIa6ZfhLZW+9K1hRze3ZhU35wmDcWD4JCga72h8j0J26Gx4W5vsT/WQMFKT/pBWTJlEPRpvu3kH1yyUAEkfUl9lM+94P3IKSVif3bgJ/QZeQGpPSeJvCgYld12pTpgPXuUw2jNwZ/t37T7l8TLRs5FLvE9D38i7Ep7u8i/JUDEHIFsd6Dc/ybBWDv8XRYzdOja58pVAhhcYfY5oRidNp1pfYwQONSl7vj+XWOGLnSQLGkOmGztj119kU2FTd2eXiGGknIIDnTzOhOAY8CJCWmHrKTrGVNN8MyyxtHOiCWcyXDDYDGPCjaAOI2X0XIYvjL+QIf4mOMVEvf8cd2AW3WIYBpeCMx9dpxMLZodHKR81EwYhuwNoOVHbQaCDMSfOVdqSqQq1yPXcGncdAs9K27x6CCUr8B6QN4Yzl2Ih2l/JQHBbMTlsyy2+5z23rHyIy8Y7BN2575+BazKsSUyBrC4lIc2KPv2FLvlQuCF2G0tkGNNYvyQyhK6PNI4vL5bJcMrOphvQUQEQ4JaLjQKUQ+ywwUzqA5MJLReFLBjz8g/VC1jPHGLcf7mTnC9s+IuY1Z7LjwbiisfCpzWd0TctweS1Ozir4WhqwuobCjjrNR4pc2w3IMwgnPWZ3Aq75SdT8gp/ZVe2bOx1la6IzOw75fK5GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set stars 4 and internet yes. Turn2 set area east and pricerange moderate. Turn3 said they don't care about parking, so dontcare. Turn4 accepted the proposed Carolina B&B, setting name. Turn5 set bookstay 1.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 225,
+  "out": 388,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000241,
+ "latency_ms": 2438
+}

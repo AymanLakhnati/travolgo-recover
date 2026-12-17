@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Home from Home (keep name). Turn 2 gives bookday monday and 8 people, then 4 nights, later corrected to 1 night in turn 4 (fallback accepted). Type not stated by user; keep null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 names Home from Home (keep name). Turn 2 gives bookday monday and 8 people, then 4 nights, later corrected to 1 night in turn 4 (fallback accepted). Type not stated by user; keep null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Home from Home (keep name). Turn 2 gives bookday monday and 8 people, then 4 nights, later corrected to 1 night in turn 4 (fallback accepted). Type not stated by user; keep null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 328,
+  "out": 158,
+  "cache_read": 0,
+  "cache_write": 2532
+ },
+ "cost_usd": 0.000428,
+ "latency_ms": 2424
+}

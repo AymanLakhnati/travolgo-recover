@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names 'A and B Guest House' as the hotel of interest; sets name. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names 'A and B Guest House' as the hotel of interest; sets name. No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names 'A and B Guest House' as the hotel of interest; sets name. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 43,
+  "out": 114,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 8.5e-05,
+ "latency_ms": 1570
+}

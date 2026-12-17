@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: internet yes, pricerange moderate. Turn 2: type guesthouse, area centre. Hotel-generic word in turn 1 not a type constraint; guesthouse explicitly stated. No name, stars, parking, or booking details.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: internet yes, pricerange moderate. Turn 2: type guesthouse, area centre. Hotel-generic word in turn 1 not a type constraint; guesthouse explicitly stated. No name, stars, parking, or booking details.",
+  "area": "centre",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: internet yes, pricerange moderate. Turn 2: type guesthouse, area centre. Hotel-generic word in turn 1 not a type constraint; guesthouse explicitly stated. No name, stars, parking, or booking details.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 105,
+  "out": 166,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000118,
+ "latency_ms": 1674
+}

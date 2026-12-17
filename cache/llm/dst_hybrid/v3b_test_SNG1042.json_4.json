@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking and internet yes. Turn 2 sets pricerange cheap. Turn 4 sets area dontcare (named slot) and bookday monday. No hotel named or chosen, so name null. Rule state is consistent with dialogue.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets parking and internet yes. Turn 2 sets pricerange cheap. Turn 4 sets area dontcare (named slot) and bookday monday. No hotel named or chosen, so name null. Rule state is consistent with dialogue.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "monday",
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking and internet yes. Turn 2 sets pricerange cheap. Turn 4 sets area dontcare (named slot) and bookday monday. No hotel named or chosen, so name null. Rule state is consistent with dialogue.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 168,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000146,
+ "latency_ms": 1972
+}

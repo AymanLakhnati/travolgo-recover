@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User1 named El Shaddai (name set). User2 booked it: 3 nights, Monday, 7 people; later changed stay to one night. Other slots not expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "User1 named El Shaddai (name set). User2 booked it: 3 nights, Monday, 7 people; later changed stay to one night. Other slots not expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "el shaddai",
+  "bookday": "monday",
+  "bookpeople": "7",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User1 named El Shaddai (name set). User2 booked it: 3 nights, Monday, 7 people; later changed stay to one night. Other slots not expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 205,
+  "out": 136,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1354
+}

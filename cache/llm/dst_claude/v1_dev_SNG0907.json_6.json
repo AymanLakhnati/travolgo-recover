@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area east. Turn 2 set type guesthouse and asked about expensive. Turn 3 set pricerange cheap and changed type to hotel. Latest turn only asks for a recommendation, so no new slots.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area east. Turn 2 set type guesthouse and asked about expensive. Turn 3 set pricerange cheap and changed type to hotel. Latest turn only asks for a recommendation, so no new slots.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvwgKEAgkGAI4AUIIdGhpbmtpbmcSDBnKxwjZb7TsV2eaCBoMM+sNbpMIqqoxcHknIjD1vl9S1iJ/HClqM2W7Zrmx6lqf8rk7EQNbdxsuMam4NPk7ndIU1UIOmxdxyJcNRHMq3Aeong2ST7dOmYLWlF9uHKb7qg5ulcNrIAbnStn6gBGHn5CkNGvd7+pDT5aOlu8ff5esnS6usTHlnFUDgELVsSS0Cv8Ai6kMKhMtU8Aa5avPUWIUwFOSIUu8qai9xmvgxCRe0ubtdG5QEYvdicCgtz6FFZTeuZQ5ANA15bwW3l6RyiXhxzGyeTD4zQwDtwPWziv1AkM8KN3I98oXpkxu24326gORrp0iqRjgl0A5ZlKz6sfCWVZFSVuBnASH6OXWspajJqzs9LBwOa+sd3hqjmXfEwA358XOp3QgbTJFhbjLEfjI2q7RhHttxidBK9lJxSBGMCtXh598/e4eHrSmTKNfd7520dSTy3Iz/indv22c+z1aUVEbuIXSOQMxQJs0fsDIu+KWrmBaaiscjBFT/H5uKmDP8IxURSX0iQq0Se4jwdQMO6MDLScFlx1DU5MLpxCEl0YStPECEaRleQxZOoacNmuIyIVYTEXQSPnx4fRDJ27SW/xOrZdyQNmCMZZkCghJ7rxpgLJ1rybZ4wAw4W072uGp8h8Vu5Amck84fdcfzY/9xAtDurkNJEQLmstw4GulWlJfLhO3ttQ6wCwObioXRDX0ru2X5FmDyVhtu+mUtHNBVs1d7uLso7dT9K3RGefD0chjpdygAnpabF2PSiMrEnNaJvx8SxvT8b6uM9fQQKoYQWIAt7tBOgozi6ne62HQj+JLImErNtoMG5S4wmK7P1YDxAS/RgWY+ptQBOf36xGMQXTlmuGFvqdu2NhKLSn/jcHtZ2xvTpe5awTHpthfp4SDbij9iXnUSbGBNHhcinmqB9K7XygMXOMAGB5FVb7VKHLpI4KXefdaaw12I0Oj7r7VM9+pNP6bvM7qikG7XKp9nyyXmunR2LgULEHtvJ7Ho7amOpQkdLJzxyYpIzY1OCw7zpGBLgeB6IicattWv1LaQADNikdcB6E+DAt7bLJWm9v4y0wobtdwd9Hj+5KQvjXXfIQwcorV0zrvkPJMQaWP3XqI6q85eK8+j0lPqNMu6Iz83HEE4Yzs1OWZw8H+oOFVlm4NmKm7lya/3h/z4PbETGudD27rhFI5VsvLTDhSnoZMqbgiZtkN9xHlTzcOVZJYHfAtxoBpCSUifjl59s94kmcXtzp+QAMUIQ7S5UTDrjcrBy6IekiocJ18+hwxA7mi35wjHxlmRav6fjOee8I5t1fyzc/Fj4IIJWYW9TzqNuGbcBYGHlcAcGSJXjaD9jFY9CTCoN2PIU6OSb1onnBoBNSk3k8YxDECH1D3vApclYSrD6Wc/0rmdKqiKCVaxd29979ZFQwCQ5DdGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area east. Turn 2 set type guesthouse and asked about expensive. Turn 3 set pricerange cheap and changed type to hotel. Latest turn only asks for a recommendation, so no new slots.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 248,
+  "out": 335,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000216,
+ "latency_ms": 2182
+}

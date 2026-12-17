@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap, internet yes. Turn 2 set stars 3, area dontcare. Turn 4 changed pricerange to moderate. Turn 6 system volunteered guesthouses, not user type. Turn 7 asked to book; name bridge guest house, bookday thursday. Turn 8 set bookpeople 2, bookstay 3.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"bridge guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap, internet yes. Turn 2 set stars 3, area dontcare. Turn 4 changed pricerange to moderate. Turn 6 system volunteered guesthouses, not user type. Turn 7 asked to book; name bridge guest house, bookday thursday. Turn 8 set bookpeople 2, bookstay 3.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "bridge guest house",
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap, internet yes. Turn 2 set stars 3, area dontcare. Turn 4 changed pricerange to moderate. Turn 6 system volunteered guesthouses, not user type. Turn 7 asked to book; name bridge guest house, bookday thursday. Turn 8 set bookpeople 2, bookstay 3.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"bridge guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 453,
+  "out": 214,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 1521
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants free wifi and free parking, so internet and parking yes. Turn 2: expensive price range and 2 stars. Rule values all supported by spans; no area, type, name, or booking info stated.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free wifi and free parking, so internet and parking yes. Turn 2: expensive price range and 2 stars. Rule values all supported by spans; no area, type, name, or booking info stated.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants free wifi and free parking, so internet and parking yes. Turn 2: expensive price range and 2 stars. Rule values all supported by spans; no area, type, name, or booking info stated.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 241,
+  "out": 149,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000126,
+ "latency_ms": 1710
+}

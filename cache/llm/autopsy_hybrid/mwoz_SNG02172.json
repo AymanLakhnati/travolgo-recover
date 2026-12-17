@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, I just need the address.\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"The customer only wanted information; the bot gave a phone number when asked for the address and pushed a booking, and the customer left after getting the address.\",\"reasoning_steps\":[\"Customer wanted a moderate 2-star hotel and then asked only for the Ashley Hotel's address.\",\"At turn 5 the bot replied with a phone number instead of the address and pushed a booking.\",\"Customer corrected it, declined booking, received the address, then politely ended the chat.\",\"Bot misunderstanding is the only quotable failure; price, payment and trust were never raised.\",\"No price was quoted and no budget or stay length was given, so revenue at stake is 0 MAD.\",\"Low recoverability: the customer showed no booking intent and left satisfied with the information.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "No, I just need the address.",
+  "lost_revenue_mad": 0,
+  "recoverability": 15,
+  "summary": "The customer only wanted information; the bot gave a phone number when asked for the address and pushed a booking, and the customer left after getting the address.",
+  "reasoning_steps": [
+   "Customer wanted a moderate 2-star hotel and then asked only for the Ashley Hotel's address.",
+   "At turn 5 the bot replied with a phone number instead of the address and pushed a booking.",
+   "Customer corrected it, declined booking, received the address, then politely ended the chat.",
+   "Bot misunderstanding is the only quotable failure; price, payment and trust were never raised.",
+   "No price was quoted and no budget or stay length was given, so revenue at stake is 0 MAD.",
+   "Low recoverability: the customer showed no booking intent and left satisfied with the information."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS8ggKEAgkGAI4AUIIdGhpbmtpbmcSDIDLEQEYgAuXPAW+choM0KKdjNnjseRt31wDIjDxvOy3KdPDybX/iSKYhBMHtx20ceyRrhtAFWTdO9P7LW6tI/ElHoKrPh++tXogxTEqjwjtqVfP0UXSaZmy0A2KIicToL1Dqf2LkhU7aL4aO3fy3hiHrGgr+LJOy9m0sIBZHDVdaEjF+zPVHweF3cOnV4/ony+7KtHu9kwRqP0dQHUdvAN8Q09gvZhReVx51VYg50NjfP27tYdzlSxTBJGXcLbSKxF/x6pClTfowIlMTvHMI0eWq3RP2CA1jLGrNR36Koxxc1175o+WktSFJ/Qt5hP/Ii5jQgiotZRM30ZX6x7qutfL+zX2GzxilZ+gaL++SnXcRbaNUqe857KhumQ+4wyNp2L3z441eatd7Eg1AadT5EyEvKMOX6dTgvB8LM39s7lf2guewQK00+2DRfIfOqQWhyp1wDpuIV/2QKVu+nyA2MIC8sdxREscGDW8rqmV9vURD/USQ2LtrHU576uwd9E2Ksaifzja6Z2q5wJyWX0nEmCpxMG0MnZ3q8C7RH4We+UcVdfPZDsvE2N4G5m+Ur7O+Ezh/jPF3FeCRdl20sI7xyUG+/czudjBc6Xu8suePqFA6YXp8sgWebyyp2R+QUQjrmKJnoZ2qxuvOSYFSAvJjMpt5J0KP2i8DHzzoxs5H5ozCAg6xWHOLcQsVUIrquir03xyKk21XLR2pqqEjK6+NkUMpacU5VEo4O8bB3VYT/8MAI0AsmYa5Q8EeAyS5JabG8RvnosqusQZYwgYWmyvQq8jlaFpzowwE3yfkACpx6+X2WCKk0cvkbopOVXTTGzdpVPJ+vConwr/feFxNsGibJR/h5D0wSBfPLN9HPgVjzHHI7ql8XCoIiZ+rPeGpNy6WnhrogAvtcfiIzQZyO56KglZxbAmySfyvo1FUnsQh/G2VAkXCEIaGNgx5HH+/F9VLRGSwottgeOLIUV2gBQ/HxELbU3/8+hmFcjg40+d8amjthsb1DbZI/8ew0WyAT3jrRfWsX9mHWbl37H0J4mrvYI9z1LFn1vGmZLcBrzx3aahYAgr/rI1tYMwDu3oBZhf8mdOnrFR0cad5ubnZkVj/nUNfQoTTvmHYXkgnETR42SUajYlvE2gc/hJyejumiQsIhxLk82ue4qYYopOYM3HbtBuTq6r+gVeEtL5nQB54lGRFh/wY9lBR9fWGWKpRMGV7w4JgQ1xr+pD5Ty0NnBM0KzE0dfI0QI2hFRRInlz2WC7NT17xBI8dfi62JhPBXfU3P111P1fdjt5HQVjYhDE7W7er+79zmcDuoMGkOqrwXku8lwINYyoAdyjvpToGQqh/MPcqV80rWECBXqnc+gTuJw72n1CMQYOdvrxknxRLxVCN/rxrTNxPqzFqesq7MG7KvR8/rfcFmlPGhfKgUdycV4F26/ErzKRXQRPduHzTwnKWWxVp4/ppf2dZF9LjNVMonOqC6unyl4xEPuGZi9AGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, I just need the address.\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"The customer only wanted information; the bot gave a phone number when asked for the address and pushed a booking, and the customer left after getting the address.\",\"reasoning_steps\":[\"Customer wanted a moderate 2-star hotel and then asked only for the Ashley Hotel's address.\",\"At turn 5 the bot replied with a phone number instead of the address and pushed a booking.\",\"Customer corrected it, declined booking, received the address, then politely ended the chat.\",\"Bot misunderstanding is the only quotable failure; price, payment and trust were never raised.\",\"No price was quoted and no budget or stay length was given, so revenue at stake is 0 MAD.\",\"Low recoverability: the customer showed no booking intent and left satisfied with the information.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 495,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.032562,
+ "latency_ms": 5388
+}

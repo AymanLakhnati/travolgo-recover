@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 names kirkwood house, setting name. Turn 2 books 2 people, 5 nights, Friday for that hotel, setting bookpeople, bookstay, bookday. Final turn is goodbye, no change.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"kirkwood house\", \"bookday\": \"friday\", \"bookpeople\": \"2\", \"bookstay\": \"5\"}",
+ "data": {
+  "reasoning": "Turn 1 names kirkwood house, setting name. Turn 2 books 2 people, 5 nights, Friday for that hotel, setting bookpeople, bookstay, bookday. Final turn is goodbye, no change.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 1 names kirkwood house, setting name. Turn 2 books 2 people, 5 nights, Friday for that hotel, setting bookpeople, bookstay, bookday. Final turn is goodbye, no change.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"kirkwood house\", \"bookday\": \"friday\", \"bookpeople\": \"2\", \"bookstay\": \"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 195,
+  "out": 162,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000124,
+ "latency_ms": 1587
+}

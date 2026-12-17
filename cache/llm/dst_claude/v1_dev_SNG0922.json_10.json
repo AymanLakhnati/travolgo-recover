@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: nothing specific. Turn2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn4: pricerange dontcare, bookday monday. Turn5: bookpeople 2, bookstay 4. Turn6: accepted Allenbell booking, name allenbell.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1: nothing specific. Turn2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn4: pricerange dontcare, bookday monday. Turn5: bookpeople 2, bookstay 4. Turn6: accepted Allenbell booking, name allenbell.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: nothing specific. Turn2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn4: pricerange dontcare, bookday monday. Turn5: bookpeople 2, bookstay 4. Turn6: accepted Allenbell booking, name allenbell.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 353,
+  "out": 192,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000155,
+ "latency_ms": 1596
+}

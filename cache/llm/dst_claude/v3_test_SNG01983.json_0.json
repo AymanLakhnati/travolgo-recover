@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set pricerange to cheap and area to east in the first turn. No other constraints expressed, so the rest stay null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set pricerange to cheap and area to east in the first turn. No other constraints expressed, so the rest stay null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set pricerange to cheap and area to east in the first turn. No other constraints expressed, so the rest stay null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 47,
+  "out": 114,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 1333
+}

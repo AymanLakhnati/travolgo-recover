@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange moderate and internet yes. Turn 2 set parking yes. Turn 4 chose lovell lodge, 1 person, 4 nights. Turn 6 changed bookday to wednesday. 'The hotel' in turn 0 is generic, so type is null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lovell lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange moderate and internet yes. Turn 2 set parking yes. Turn 4 chose lovell lodge, 1 person, 4 nights. Turn 6 changed bookday to wednesday. 'The hotel' in turn 0 is generic, so type is null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "lovell lodge",
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS6wgKEAgkGAI4AUIIdGhpbmtpbmcSDAFeRZWpP9pHYcxg0hoMYo6Cwa2/g7kvdN6IIjDhSEm4VBOW56qL3hPYOGC1ooaNaoyQ9I2Ls3nTbE5Gb99mgUZP4m6P5nrdqpyqipAqiAjucYEWmQVzWsJ+0XCLNE/PRE7JMmOQYrbjJ/rP0iyWLAVKHheA5T83ztIJXkJi8W4DyObjnOP/4EMzFAEyw7MM64O9V4ENJAUnFwAGlWJ8NVDTmXhHfn0K6/FR3Q9diRdsT9BgPo3jXhKJewacnCDd6o6grepJZop34hCES6WgEB8rG9sVkWZ3kg8oQ56CiRPJhgfNeIGRVeyKuzycfu6/5cg++w4HoMp74kZenCCyJgeiW5y8NjpVMac/KBj8Asyjw8uFbpTXWsVk+4wx+7sBMNAMb/Fg0bZ1pFIAZhY+CsVO5mKZCuuVhMmM86aUxnGy+itydkdGRyHN3jQx2hVFh8tsKcDzyAb8zkQ2eNwH1ugs9RQPtOldNqz4iFoShOQPOINoyLsAIMt0tlZxvb2ZUsAJG8NHbbiZsaTpoL8CyhtHYmZjMmUOeq4ZZOX3NHs0OZ3tJMBrKw+KpNScqV7gt5qcI7ifF8sQ/UFl5/5XZQ9saRcQfQnlMyGdeCyt7KDlipeh9uexz47sKnIyPAVOxSxAdO8o3+etVF0HPVCZ0EZJrCUXptO3gbupZAzzLYC53sLSQ1dNAl9lIPWO9+NiqP7H/BBQNB8rlAqesByz7sT0eY2sNx7PdumfkdehCCRWwngEk8gDePyyMHFIvCssS/TxlWF08HtVPlEyO931tsi6REhKy8rr5GtCqxCOijYJqoxpo2f4AHqmbQ+thhhgbM2mXDC1LdFJAyPHRAHCpOdzNbl57dAKcTGEbQwxDwNQFC29wKCTSt8Dw7cXhFIgxgoyZSWo+cF1fPb5yj918/RsXhxYCxPXnK8regRlaVDaulALgS5uo9KRWe4p3TQwDp43qm5xxhXBoIRD/PEt09oEegjDs2swHhXwTv5p03B+6teEmACgL8yWPNN5BPxhTNqAvSSSL4z9Q83hSHJgsIifrseGF7kM44wbhvwWTs6OTeo4EX4mWufGXT3C785zl4VuGbpG+TdeDMvdgqCtYKrJXN2tdlXXYkue/wtQ7Rc5AwGB8fYnEMT8xbCH5FlW7hO527FW6h/F69Xf9+P1Q6xkskKc+AwioJJjgljoi51l/tZNMkRAR/TiH7D3Jp+NYD/w4SqFxvlA4x5Janx1P7odY2JfloB+tqdOhPwlX/rynGDaLUMj+JXy92e8B+OEQIIXrSjksIyvQSMr5FjmwOHgz8LRkbtYU18X6JCUNwfVc7bSan7fmIlMrO4EDZ6sQTEaBwL0L/BMySNkP9zNv7/gXzfTuufnsTLDpzhpHxvJJAJ9vDXI+w95rnmMQB5wCzHjHWo1lZRaV4CkrLJHgGJR06sHtTVLAjn7Flx72av+BI1J6cjJHeCpouh35BL7ihC3W5OupGAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange moderate and internet yes. Turn 2 set parking yes. Turn 4 chose lovell lodge, 1 person, 4 nights. Turn 6 changed bookday to wednesday. 'The hotel' in turn 0 is generic, so type is null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lovell lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 607,
+  "out": 379,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000278,
+ "latency_ms": 2086
+}

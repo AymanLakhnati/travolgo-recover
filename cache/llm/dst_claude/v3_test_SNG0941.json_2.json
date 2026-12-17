@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area north. Turn 2 set stars 0 (user explicitly named a star count). No type, price, parking, internet, or name stated.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area north. Turn 2 set stars 0 (user explicitly named a star count). No type, price, parking, internet, or name stated.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area north. Turn 2 set stars 0 (user explicitly named a star count). No type, price, parking, internet, or name stated.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 117,
+  "out": 124,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 1386
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east. Turn 2 asks about free parking, so parking is yes. No type, name, or other slots were expressed by the user.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and area east. Turn 2 asks about free parking, so parking is yes. No type, name, or other slots were expressed by the user.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east. Turn 2 asks about free parking, so parking is yes. No type, name, or other slots were expressed by the user.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 110,
+  "out": 133,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1332
+}

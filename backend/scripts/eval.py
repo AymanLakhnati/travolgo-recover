@@ -72,7 +72,7 @@ def compute_report(rows: list[dict]) -> EvalReport:
 def load_rows() -> list[dict]:
     rows = []
     with Session(engine) as s:
-        convs = s.exec(select(Conversation).where(Conversation.is_live == False).order_by(Conversation.id)).all()  # noqa: E712
+        convs = s.exec(select(Conversation).where(Conversation.is_live == False, Conversation.dataset == "synthetic").order_by(Conversation.id)).all()  # noqa: E712
         tri = {t.conv_id: t for t in s.exec(select(Triage)).all()}
         aut = {a.conv_id: a for a in s.exec(select(Autopsy)).all()}
         for c in convs:

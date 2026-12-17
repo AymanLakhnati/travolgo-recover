@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange cheap. Turn2: type guesthouse, internet yes. Turn3: stars 4. Turn4: area not specified, 'anywhere will do' is no preference so null. Last turn asks for one hotel's details but names none; no single proposed hotel accepted, so name null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: pricerange cheap. Turn2: type guesthouse, internet yes. Turn3: stars 4. Turn4: area not specified, 'anywhere will do' is no preference so null. Last turn asks for one hotel's details but names none; no single proposed hotel accepted, so name null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange cheap. Turn2: type guesthouse, internet yes. Turn3: stars 4. Turn4: area not specified, 'anywhere will do' is no preference so null. Last turn asks for one hotel's details but names none; no single proposed hotel accepted, so name null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 253,
+  "out": 181,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00014,
+ "latency_ms": 1781
+}

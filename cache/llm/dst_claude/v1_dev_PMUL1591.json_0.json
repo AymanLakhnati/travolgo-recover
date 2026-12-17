@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set pricerange cheap, area east, and said a hotel. Casual 'hotel' alone is not a type constraint per rules, so type stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set pricerange cheap, area east, and said a hotel. Casual 'hotel' alone is not a type constraint per rules, so type stays null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set pricerange cheap, area east, and said a hotel. Casual 'hotel' alone is not a type constraint per rules, so type stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 46,
+  "out": 125,
+  "cache_read": 0,
+  "cache_write": 2338
+ },
+ "cost_usd": 0.000359,
+ "latency_ms": 3346
+}

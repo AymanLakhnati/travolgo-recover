@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set internet yes. Turn 2 set pricerange moderate and stars 4. Turn 3 named the area as having no preference, so area dontcare. Turn 5 accepted a and b guest house, setting name.\", \"area\": \"dontcare\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": \"yes\", \"name\": \"a and b guest house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes. Turn 2 set pricerange moderate and stars 4. Turn 3 named the area as having no preference, so area dontcare. Turn 5 accepted a and b guest house, setting name.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjAgKEAgkGAI4AUIIdGhpbmtpbmcSDDCLE8ExW+taIOOPaxoMFvFuv5HrvVcKnM7qIjBVLUcyrGsOlWaZR6xNRaZXNA65MBKiX2RIZjuoXzEF4DDXp8whKPGxMg2IJTGKK9sqqQe6weXH/FJk7P7N5AmPBzhQ0JFlQDhr6AdmoSyfrbNGhXMrlIZoInFAih+mh/sH+c+saXw1FjRMOm1pl1opyMqDbp2zHckWSXV6kuE4jWQgyAxVT43TmrUZEiVXu63q1Tp3JyiBCuK71jFrhLbBG2EwtiWqCx8ry12A9TEn9byb12XqIuMr7A4VE3P/pZPuZNQ/UqQa134UyL5iaSCtAMmJN9Wd6uGfW0Vicf2oulnJrBY2CsJccxdGRljtSpW5sXWMa9/RkzEbD/Hy8TtOaDi5ezcG7a7n6MRFk2MWddbXnx0w7uZVOvkrOgxaF+BqXoigZOvo17HK5PKL9U3HQ53Ft+z0EDoFY8+paCeTXoQh0nfDXoj8iZ6n5WgSqMRBYUITMeQ6vaK5KRxeX+r8WYLzaKZAdd4M348DpiW6yF/N5VuYsuTiDzGLm2e+fIf+oVRqHA4zHRS46ROERLFD9/6O7RcwcmcLh0PQc0nRg75PDu+2eSmridnFHtdqlDQyU3umVx2/WUpgMczzd8KGqlJYzs7KQYpY10QWU5jxkN1RfsfvgTsORKRMP84vcShiQGL4flNmY1BbpFiE8fal4wEij+/JyTHf4ZfBXE9+DU8yBR2GCzI6XqWuCPBnfwLVw+RtPNVSzqlxiP3z+Vps4tUJGkiMh0HjWI/Tr+43C8e6oqMkbzJJ38jHDeShxNL+ByrNS4mUAsidM3ZJQ7gPrK6DyDIQ5WUg61NuPHvf4XUC8LW9ohWNncuDsvoihAUT/WUY4HTAvnk/qMPLcSeLQTOJTjwBPAJCle8/m80yNPZb5Di+AxfiOpPgnZbPhEG2QZalif+PSXvcrKI6HfIwUnFO3TLvJ3ogfXd6FY7G+OtAFac+Bs87VI9+iZQU9mGnbwTVdhOzQ9mioqHss5333TJIhRztBZyBBC7qc/63dkBP9ulh1ZnGBwfjY9B1LJmfQ9wPi2GbuDzdYe1gmaVdR129ZAtT9RMx+w4MXBFdeuKHCF4Eecm9bjPuuMrAePblI+ufLPkwd1N6gdD/xw1d7lkdgQOdZu/QTcQuJrUaZcJrTf1N16P2JgUsHaj8Nt79HGw65xrTrpFJCyMwPo1zdU9p690RkKov8p1SrJINZcllsgooZxBJeGsbd0k8k9hvfrojPOvH9n6cIUHsNLj10v0OX+BUrrjCIWUDp5gXWidICSFMOAwiuPvEgLKrpK7vaYOIVbJbbZIbbSiwR1oz1EKXtp/e3Ak2JMAQGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set internet yes. Turn 2 set pricerange moderate and stars 4. Turn 3 named the area as having no preference, so area dontcare. Turn 5 accepted a and b guest house, setting name.\", \"area\": \"dontcare\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": \"yes\", \"name\": \"a and b guest house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 194,
+  "out": 308,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000198,
+ "latency_ms": 3372
+}

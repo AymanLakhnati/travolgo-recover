@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set area dontcare and pricerange moderate; turn 4 asked about 4 stars; turn 6 restated four stars, moderate price, and free parking. Rule state is supported by cited spans; no hotel named or type insisted on.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 set area dontcare and pricerange moderate; turn 4 asked about 4 stars; turn 6 restated four stars, moderate price, and free parking. Rule state is supported by cited spans; no hotel named or type insisted on.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 set area dontcare and pricerange moderate; turn 4 asked about 4 stars; turn 6 restated four stars, moderate price, and free parking. Rule state is supported by cited spans; no hotel named or type insisted on.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 391,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000147,
+ "latency_ms": 1553
+}

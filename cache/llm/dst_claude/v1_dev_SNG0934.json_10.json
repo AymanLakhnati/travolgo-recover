@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set stars 4, area north. Turn3 set pricerange moderate. Turn5 user asked for any moderate; no type stated. Turn6 user asked for system's suggestion, then booking for 4 people, 4 nights, saturday; name avalon accepted.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1 set stars 4, area north. Turn3 set pricerange moderate. Turn5 user asked for any moderate; no type stated. Turn6 user asked for system's suggestion, then booking for 4 people, 4 nights, saturday; name avalon accepted.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1 set stars 4, area north. Turn3 set pricerange moderate. Turn5 user asked for any moderate; no type stated. Turn6 user asked for system's suggestion, then booking for 4 people, 4 nights, saturday; name avalon accepted.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 307,
+  "out": 173,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1682
+}

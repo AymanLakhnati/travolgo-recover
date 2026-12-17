@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for a guesthouse, so type is guesthouse. Weekend is vague and not a specific weekday, so bookday stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for a guesthouse, so type is guesthouse. Weekend is vague and not a specific weekday, so bookday stays null. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for a guesthouse, so type is guesthouse. Weekend is vague and not a specific weekday, so bookday stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 56,
+  "out": 132,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.6e-05,
+ "latency_ms": 1358
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 2 and pricerange moderate; 'hotel' is generic so type stays null. Turn 2 'no preference' names no slot. Turn 3 chooses the ashley hotel, so name is set.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 2 and pricerange moderate; 'hotel' is generic so type stays null. Turn 2 'no preference' names no slot. Turn 3 chooses the ashley hotel, so name is set.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjAgKEAgkGAI4AUIIdGhpbmtpbmcSDPPT28CMz/TsQqwrexoMn4Eie92N2XmGK9W8IjAPrjAa1IIUEbsMH78jYCmgKdYz98XllWTu/qbScKspGyivsytc/I3BdXcQWYninDAqqQd/shQCoV7JOejYzPNEVRxy8Ke0XjalfCHX+teNF/drGfBTCFdRMjBChjdC7E37OH9ynBGnLnSKmgiM/gpAa4INTUBB8hZdW5H+Hev2zbsNDxwwkLmopi0xozYpgbHXNuG8KgLT/5NE2QYr33a56hubGvHQj88c27To+uiLOp816TkxFxbCJ+92nHXltRbxRLBd40UJWLnijUwllztf9AOdCgjA07XFHudxn/0zMnjHdd8gQTCxdEF4GYllGcaGBznUSeUaxpSh0dk+Vmk2I1XDSoQPIYemhC9kJSsAIPXd08GF8C8SUFUg3OZZU8MqAcf4zjepJUBTzowzmaP2NhPg4KEi4AMMOHpZ3rUW4XLE7seOjYxH+DICzNq28sdG3Vvcc1jAr6zyILS77PqBvpWtBnDgPL5/kp8tMXBZp/YuMtGFrpVGi7RXIrTZgL9KpwnZOWGxD2lfkozrVtkb4vT2yr4NBwDKgAfb7pxONL1SjXNCoVBlXer5dh7Mb6o7JYlqoJ3UxrRFTY/3xBX+vqVMIEZBPpvH0JmuGyLSx+C40ppofyKxBfN85pISf7UWDNE2KR7HZQMCMFt0gvx3M+umypvLZDq8z4FYctNtvZeriu71bYfzuHNVLNm9+MxyZAQ7O6DpxkvUsygQ6gA9Mtd/NSao/00ICIDKHhBDM0rZrV0O0zTxdtVyArpBIpgt2oSQRnQy2/+2fQri73BfejYD8HxbgorWHpFhKiiP5QocDE203yDJf+DUQnm4vPFo7rYDXHyOXoaNL0gIo68UfVym6Z29nepHxzLRBSo1NIUvBeNDVr2Wt3xavt9hajtQyQFE+zF/Cf3f4UV1JPKfwBUMUriil5odpz+HrZ8mqRhz32LefhKdgG2fQWq9IwREBiqaBzRBb30/xZ+yVrBeQ4/lkG1LLecDXdGYfCDB7lXgsHO9MhehEmYKgrisgMOkxPYRZS8M185orKm1hog/puJJuZu7KmZRiiFGJSgFrEn05IMSabVcRAxmCzcmFbhMdm+wdbGfx85XFi6hfQ+fY7o1Bq4sk6TSy4oVAH98SOzfiUPLtfucc9+Rj/AkBao/NP2JIcik+chynqQR0qJUWupLKQ/6gncqkKZIbmJtNlpzhLif1MAJwFL9C7Kk7Z4aSYHv8uqRlQRGgGyT4hoeGIiqELAhUsLVRdmSfJHh3y9Q9wnC55Ru0ly9I7/xnZw+J/yFsiHp7XdL73iA74VDxI+GYwfnLDbA8KeEGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 2 and pricerange moderate; 'hotel' is generic so type stays null. Turn 2 'no preference' names no slot. Turn 3 chooses the ashley hotel, so name is set.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 183,
+  "out": 308,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000197,
+ "latency_ms": 2544
+}

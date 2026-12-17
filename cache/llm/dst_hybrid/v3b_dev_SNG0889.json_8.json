@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area west; turn 4 changed it to north. Turn 2 set moderate price and 4 stars. Turn 4 asked for free parking. Turn 6 asked about internet. Turn 6 accepted the proposed Acorn Guest House, so name is set.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area west; turn 4 changed it to north. Turn 2 set moderate price and 4 stars. Turn 4 asked for free parking. Turn 6 asked about internet. Turn 6 accepted the proposed Acorn Guest House, so name is set.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6QgKEAgkGAI4AUIIdGhpbmtpbmcSDKtEkOzF1iVFqUh9lRoMLqWVO87Pn93spJKQIjCPdZt65pGODqbyPj/la8GuytcmdEL3vLKeGVEIj0/ZJ9YDkUCoSJvj9WEILARc9GAqhghHvTgLcXI8sWBiEDVXVjhAqikO71vLN58qocfNoZ/dCTKZIe6mSMZrxnFhGuGbZUhCdsa3bv+lIrHo54b/ka00/z6u80ia66WosPLAUkgLBmXVjV6Wb12T/Ni6+ErvIJ8R8qoYssN8uDRG0lUQIo9PPu/XzwD8u5ykjX5BYuln8DKK0bbu//NKDBr9er21b7g8yW68up5oBwomfDsoFMmm1Ld+6iGbN37PaCYMPM4INi64YGUToR7EUkLTmuUw7nlCq7DmjphF07Ta0jaMzCr5+/j8LSZEqHNqzu1iV4/g2pmNtplZOS8hd3VYsOR4tpITOoDf0N2pAokhW8sEPaaMRbrGU7XKr9S3W63WGaAO2osVEj2XRi8HCAvGTNoj6fm46pgo4yTQVaMAs9Wopw3Vc7Zfravz2SMNC0UKzq+BFtJR+DSEFdH5mV8lwvk8OKluvpuKHd0u8WvcRL3CRtRvKRNftB4gmOMklHdQAMtyPlcBEGebUNfAAm7rUhYaxsaU6eEHbOo6FsXluRUAKynSR6AqcCCkLYS91NRYgjOHbZyZl/Qc+Kb10FzFrhdVpX9ZJM3bLCMsOWTbDiJ9FB6D2DrLcum1Zrl5WrmyczLDcxdFq1QUdSdPSJXjPJV7+W69moeDn/3Y/erpkWXp8Y9Fxc0jnnJadtv4clA6aqEqFDDYMG+sFZ7KqhlnOuYYXcQL8BIIZOXXum3h4MqFpJH4fK7qUnd0fl/IN6nRJCwcaYB7NuzmiDuihB15VpxbHnwH8IcISJ8fRZtdQyekP8kMXi7hTGhU89nAZryZDiVdiRBGznM3FiLMg7b792Dq8OUGMqzrF3l17iuSAwpG8LHo2MIK5WHjfGgoSiudkqa3Mcyns0rSdk78o3Ez20TAJgHFCkxsDiolQr6hoe2WiTspnv8gaC76yUxxP98WdHanXySxofaaAW9IMX7CfvTM9tiKtriYdHRmxaW7fMjmPoEQTYi4qCfRq70yVVAUlJaopQx+XMjUnu3j6QNG2nk1157TgVbACPuL6/Lu6vV5zK8pDidvzsjVgETEsGLVc+HAzt9qaMkrEOyCsf3ugCaGPoqS4nqKhvgooLFhPVrO0n1oqEcdQOWmImNeZiOYTKVfStG56U7Id7Y3SEGbBqj2VFadBwOXeIen/srTmAIAKrZyB0Q00iB0Ky3v59s6pBftetzRDjVS0vHDNPaNYR+sqiu1IMp9y49pchJXWbNziR2FzLJCHvKRiZ2SDbM5ZYunJQTnyjqXIsTPfo8E4jrPoXtg0yhVxIG2vG2uRGmoh1IHXD8QQ6FnwxCH5e0n7HA5LHl7sYgmPM0M9YGlM3G3lY2C7HXW0erYRwziSLLZ6Fc8f1DN5qXXGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area west; turn 4 changed it to north. Turn 2 set moderate price and 4 stars. Turn 4 asked for free parking. Turn 6 asked about internet. Turn 6 accepted the proposed Acorn Guest House, so name is set.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 553,
+  "out": 355,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00026,
+ "latency_ms": 2184
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set stars to 2, type hotel (asked for a hotel explicitly), and parking yes. No area, price, internet, name, or booking details mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set stars to 2, type hotel (asked for a hotel explicitly), and parking yes. No area, price, internet, name, or booking details mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set stars to 2, type hotel (asked for a hotel explicitly), and parking yes. No area, price, internet, name, or booking details mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 55,
+  "out": 128,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 1376
+}

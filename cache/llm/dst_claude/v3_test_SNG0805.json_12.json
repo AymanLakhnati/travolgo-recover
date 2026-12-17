@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange moderate. Turn2: parking no (doesn't want free parking). Turn4: type guesthouse, area north. Turn5 accepted alpha-milton. Turn6: bookpeople 3, bookday thursday, bookstay 4. Stars not stated, so null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1: pricerange moderate. Turn2: parking no (doesn't want free parking). Turn4: type guesthouse, area north. Turn5 accepted alpha-milton. Turn6: bookpeople 3, bookday thursday, bookstay 4. Stars not stated, so null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "no",
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange moderate. Turn2: parking no (doesn't want free parking). Turn4: type guesthouse, area north. Turn5 accepted alpha-milton. Turn6: bookpeople 3, bookday thursday, bookstay 4. Stars not stated, so null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 416,
+  "out": 191,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000162,
+ "latency_ms": 1892
+}

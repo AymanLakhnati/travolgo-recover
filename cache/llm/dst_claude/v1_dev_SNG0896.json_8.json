@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet=yes and area=east. Turn 2 set pricerange=cheap. Parking question is only an info request, so parking stays null. Asking about Autumn House stars is info request; name not accepted as booking, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet=yes and area=east. Turn 2 set pricerange=cheap. Parking question is only an info request, so parking stays null. Asking about Autumn House stars is info request; name not accepted as booking, so name stays null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet=yes and area=east. Turn 2 set pricerange=cheap. Parking question is only an info request, so parking stays null. Asking about Autumn House stars is info request; name not accepted as booking, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 278,
+  "out": 158,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 1807
+}

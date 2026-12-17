@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user names University Arms Hotel, so name set to university arms hotel. System facts (centre, expensive, 4 stars, parking, wifi) are not user constraints. Turn 2: bookday sunday, bookpeople 1, bookstay 3.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1: user names University Arms Hotel, so name set to university arms hotel. System facts (centre, expensive, 4 stars, parking, wifi) are not user constraints. Turn 2: bookday sunday, bookpeople 1, bookstay 3.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user names University Arms Hotel, so name set to university arms hotel. System facts (centre, expensive, 4 stars, parking, wifi) are not user constraints. Turn 2: bookday sunday, bookpeople 1, bookstay 3.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 135,
+  "out": 171,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000123,
+ "latency_ms": 1689
+}

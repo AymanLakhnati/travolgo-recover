@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse and free parking; turn 4 set moderate pricerange and free internet. Turn 6 asked about acorn's stars/area and declined booking, so name stays null. Dates alone don't give weekday or nights.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse and free parking; turn 4 set moderate pricerange and free internet. Turn 6 asked about acorn's stars/area and declined booking, so name stays null. Dates alone don't give weekday or nights.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSiQkKEAgkGAI4AUIIdGhpbmtpbmcSDPEMp7mbBMkKBi7B6BoMN1kTyczXeuHQQlzwIjBq5gfSzIjxowD/VoIPuKtu/sENuNMljYh3/FJEKC+eNznH9QLjCdkAE9FYlzNvjOgqpghTdZKInFArzSJ/YD9q1F4zW6an+6Qq1qAD7UrrbP8s7qHxokcWNiGgBpOaWrGCuXSgWfRMq9DqVMYz9aPFAJlxEvpkORYjK9kwfxGpZmg/BUIMlKvMWW4vGXiSFJH+mlpChp42gao/dDBb4SD298DwpCsKwctqkQVKLj6U5ACqz/9MJb1dJUlzOQVDAQUVpsGUqwUiJ4NJQOOMIfCFhEV3cct2ezz1S2ymdDyRTP1sacjcdeEmYrTLxCXE0E9lZpY6PxZgByur8ZjEwp3yTQtPpdDpRti2aJGq1zZlrtUQOwyDaPAaz2vRu1h2x3Daq5MBeTuQbuRkwQ7Bw1UOpIMNrprwPhrjIK3sbQX8hfFbfXqyxVQbhxLQ4IXSZi5CON4MPX/qIIXTZJVVW4eS8ieND6gubb65FLhy6qeKVaof8gLYwGLcy9V4dEoSUM8e3GQpz2eDC6+JwjKKfMjYsDIfrm8lzHb9cxgCHyZpDcYQBJCCgqABlllWLi5BRNXoTN2ZdrkLjgcZLooDkAL5NTknOTUHzop3CKDIVAwqj7Zfk1dyX7FPZQQOz7toG956+6s3X9G0AuP2bHFu4BjvfE9eT1VitFCpnju5kW5GkkNYpYWpsWEg04WPeFQF6ihfHzL5IczYWPoUgrbNSfNH8MI6lU8fnnKEGuWh6iKUgN3SES2smuwmVeKo/JyZMWzyk5yGWVArt4SPwsiIOTshZJldip5xXg5fLA4k0Txc6/Ag0eyh4kiZzvjgH0dyWzrT2vUHmH4cOamNiOzerE/3h0ASYoqBcFUlP+SIiSxCYJlb4YEmwaC08d9pkgGA7UhzTYwlFXomelqxSP+UKOnqxpM6PlnSH/D0O2+xZpCgwKDNrNmp2lL5TIP5vCnujmHwCDxwQ/HYpK17BhP1nwE0bxJwUlmRX3Nqh20BlzPccqgYOBGxNCRoQZWYmIj2g/4YyVKuGVoEvtfoQN6amtO6wkMWWVl2O+7VOqr3wa0LsjZdJ7onUVK5f59yAXxmnSsd/zOUjLQnlw2YJ2ZCNVCfJcHboCrc/nDjUOmRBPzTJVr17WwkJGvUl5eTK50ZhrySqlJHyO4WRQjjjV9qzFfzelZlFCnw74w0DANcDD6sH0svwB8nTZ+UTltb7nPevdX6ABZQu0VDByZTVPsUPNoiCjAKnw0DOgJiwq3HHWCocv2kHqx4LzBeef6g6B/vYilrk5YxF/Hz0OqxcxREdGapf5WGVvpx8zQyatRIavtrE1gNlWebFyoaEnfiKNaopP1L7EV/lJiwcD31o4U8lC27RbdW0nA1motQH5lV9GR82C9M7hLmFsWp2ssLHnr9gLA0Vto+HL6PqTtQKh+mdWBmP3jUxlPkTtiERe+sQXWt8sCx624GoNAhl8hbCauGMh9287xCodutGDEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse and free parking; turn 4 set moderate pricerange and free internet. Turn 6 asked about acorn's stars/area and declined booking, so name stays null. Dates alone don't give weekday or nights.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 511,
+  "out": 369,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000261,
+ "latency_ms": 2510
+}

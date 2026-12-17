@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets area to north. Turn 2 asks for moderately priced hotels and free wifi, so pricerange is moderate and internet is yes. Other slots are unmentioned.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets area to north. Turn 2 asks for moderately priced hotels and free wifi, so pricerange is moderate and internet is yes. Other slots are unmentioned.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4gYKEAgkGAI4AUIIdGhpbmtpbmcSDJnVls0bx+EpMZIk0xoMV1Dju5x19R/MHn15IjAw6qzXY7W9CkLgeOPQxYjNZWT3jXfKIyuux6XqLi3DWIfLnasQgfn4l4bS/8lhJ1Uq/wVhWGQQbBASMXjjn7ktp/uaaw9g0NbRIQpMTTjrf0RCQ6Bl6Crz8ZCXShfbLsnYcf0yABlNi3IJx82+tFak4qK7ZnCjZeRF7xwMvQPjvZWawqLFrODfC5MU3JXs43a1Qq4uagvtLp0Il4GNohaxI6rpFsj0UKChuwkJddfnJehucKIuowjL7ggf7W2EWNcFZQEUrze54rUTxzhGjPbjOaYMxjNPWxQCwp73+qJxkoOYXXOZFZAyW96KeqJ1P77Yj2wfC1moJUYthfuBmkXtd7cgvNfKQoUWUBrY1rbapCofryTO8cuyKBOIo4hwrXRfXEVK1cCQS6oE+2cDquxog9RClatY92LxQr9HiEv7xYV5fAK4Egq5uTEkGVcJIkcAgmzWsnk8KwVYsQjrvtEc9Ru9bjEEph/V2Jq+qTjZ9j3Mh+Mw5bAkDNyT1uSXbWImeEEe0nD7k/Ex9dn9Wx5F2t8B6lMRNz7Pi7GjixxLj1wQ+WYqxHduF5ThqdhZKpSfKmUV2RIK6hhRL9CS4BsyFuqAtuSmPqi+MMcdmZaXRD/PTRjdxB4VaeZnDXa+PPhwEZUQ4ZOzsFhhwns7ilqGSmHdv1lPrF4UotyrKEjTI7PnAK5ooyOHtfky6VUBMcNnZjBpjr19DmfgKQf2kXqJUmLry6UbilWoo9Vl1OZu5K6Qn5w8dmERWSLNgKDOQbd6LW4rS5NzDHJD2Md6uvAjYeBIyqXLvTStV2jfN1FAU+nl2C401ODvRS7GY19+xzWz1tIzbaaXMCFyUzGirQXaJBUR4gzPTpyaJWdCl5lxUeRDTHmzJ0FIhQJFfbhQws7VuXtgJc+TSaLw3bKIsEJzyClsmyf8tPnAhNBoRavH76tMnDhPGOyNY2rXE95E2luyh7tYfRZuKIMZxYhIavZTuvx0gUTu12eXSIYHSgXmiZMqWg1du8Rq6GB1dwRRQVmMA1wgIlAR4h2l/uX5pS+V1jchmqoAUyQbSzZEt4PkCpqITL9CQJpx95/Fo4uaQQxH2hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets area to north. Turn 2 asks for moderately priced hotels and free wifi, so pricerange is moderate and internet is yes. Other slots are unmentioned.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 100,
+  "out": 222,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000144,
+ "latency_ms": 1829
+}

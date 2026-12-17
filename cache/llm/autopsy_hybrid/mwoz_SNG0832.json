@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Nope, just el shaddai, a guesthouse. Sorry!\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer wanted a cheap, unrated central hotel with free parking, but the bot offered only a guesthouse and no alternative, so the customer left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap central hotel, unrated, with free parking.\",\"At turn 6 they checked whether El Shaddai was a real hotel; it turned out to be a guesthouse.\",\"The bot said no matching hotel existed and offered no other option or flexibility.\",\"The payment rule is wrong: no payment step happened. Parking was implicitly answered, so availability is the proximate cause.\",\"No price, budget or stay length was given, so the estimated lost revenue is 0 MAD.\",\"Recoverability is moderate: the customer was polite, but a hotel alternative was never offered and they never booked.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "Nope, just el shaddai, a guesthouse. Sorry!",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The customer wanted a cheap, unrated central hotel with free parking, but the bot offered only a guesthouse and no alternative, so the customer left without booking.",
+  "reasoning_steps": [
+   "Customer wanted a cheap central hotel, unrated, with free parking.",
+   "At turn 6 they checked whether El Shaddai was a real hotel; it turned out to be a guesthouse.",
+   "The bot said no matching hotel existed and offered no other option or flexibility.",
+   "The payment rule is wrong: no payment step happened. Parking was implicitly answered, so availability is the proximate cause.",
+   "No price, budget or stay length was given, so the estimated lost revenue is 0 MAD.",
+   "Recoverability is moderate: the customer was polite, but a hotel alternative was never offered and they never booked."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSgQkKEAgkGAI4AUIIdGhpbmtpbmcSDGuMpL8/Mj9VqM+4YBoMgn27fD48/vTZ+V/uIjAOTPhJuppqfODdHNliehv90ZYTpKI2bRaVcfNKt+9fW2lHyVp5zcrigm84m4BI7rYqngjGruEBDb/T7rIoaiVqWMNauJFqaJ7ZfApglao3pT+1kUfg6PJXy6/JfgP66trTql4x1rs8XVh4WCHwPKoZuTMxzrL5awG8b7Wr/scv95uqnzBSdUCeovJX7WY45WoRP4MPR/N5QPN+bksBtvuJuMH+isXkm7ZmYggHrJLtpH4xgwmV6j0XMzCyPSiEzXK8h+WAfuQUI+fP+CPK6Az/l5Uc53lK4p+M53rjgp6Oz8LwgbXTddrgXyWQEPRVOf2Aqbdqnh7YkEMzyev+x+ft/mdwQXYDDgM1fLVTymoRD3GI1R9dmoT8YmL3bUVTa3GC5hnm2M5k5O+SqP6crQ2XzrNKAGU6kk2D08Jgx4M9oZF9NbRGSdXYoKi5tkazN9LKMwL5UA7x72I+1jmHX3UiWM6x8R2l/+I5yzZNwbizRnglkTPDxBqgy2NUhD85IfDBOhcUXJn6PVUTcjcM3VVPwOgK6NegEytXsgRQXMIxsWz6wp3yohfeN59fBo06nAMSwm1rttTsZgC5ZhrdnnuRz4598/8OVFlXgjHFcAXxLphjTRqLn5EH6fqzK+aIGiokcsXDppTMUWPwHAUFpfMrHoNBc5qmTEvwWzdT3gr38Xyb8VskC3f/dxycHYWrjQ80+6wNhPK6Kn8/Rf9FeMXvSLdqT09EigKUvqQzGLuAj1CTnXgtDRa4QLOYM6b4E+HUi/BBeyJ4O2p1b1Apa7lKbAdgHqhKFOtu4h1ss7gqFkLa5ow5e9TBARUp4JXNgpiWbw6p33CYzZ2mMT8sJQ+f8T1e96hcWbUD7Z4naKRUUak1y8lwyvyRaMOJHOiiGDeU3jkEyEfQYv6aB+eLObWdekcjhXIXg05Hjcf0ExgZM1zAi5CpMu30mKHJrMiL9+llbgLDocvXz4b85cUnozzMhVgUI/Wmtjt9QIE7/L3FiwdZ7v1OP71hWhh06D4AHl/0byziHUt5adxr6/oO/H4Fwe16/XcTHXLdl6o2mpm5sNAI1PBvT4MznhunzKy593vu1/pnBFDGc/eYAvt3go2e6J1oDK/NNLhFFuDT/CVewSzrp9VSz/GQTy3nTL2+eKccPK9hTOfm1aOLqDXj7AyHIdKd5tQkWHEnvy6v7mr0tuKvP5sSUmRGLJC6DRoqZ0iyJqFbSE1C70VZaTfhRsJyx9bVzpqIp4FGl28VoqpYR7/12j2w1jyextZt5oujQBy/TqXGesMEbn/rwRPxDQYsHNF0jrSkfGnyIhULbL4N3BEtrW3tQODoNPpHONOS9PFXhnVHe3CR5H0aFVu5Z3s6gZlt4Xxo+GPJjQeH+2m+Bkce+GsHmbMeJemw37g4Uc8L1mNql4atUL+d6Mxyv7jmhrR9SRNBvw6R/DIXgjvqDNSCM/NNylj33/I3tvzWWWGQGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Nope, just el shaddai, a guesthouse. Sorry!\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer wanted a cheap, unrated central hotel with free parking, but the bot offered only a guesthouse and no alternative, so the customer left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap central hotel, unrated, with free parking.\",\"At turn 6 they checked whether El Shaddai was a real hotel; it turned out to be a guesthouse.\",\"The bot said no matching hotel existed and offered no other option or flexibility.\",\"The payment rule is wrong: no payment step happened. Parking was implicitly answered, so availability is the proximate cause.\",\"No price, budget or stay length was given, so the estimated lost revenue is 0 MAD.\",\"Recoverability is moderate: the customer was polite, but a hotel alternative was never offered and they never booked.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 610,
+  "out": 555,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014392,
+ "latency_ms": 6028
+}

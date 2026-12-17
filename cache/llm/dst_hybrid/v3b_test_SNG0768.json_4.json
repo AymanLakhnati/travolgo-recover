@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars 4. Turn 2 says 'a hotel not a guesthouse', explicit insistence, so type hotel is kept. Turn 4 changes area to centre, replacing east. No name, price, parking, or internet stated.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 4. Turn 2 says 'a hotel not a guesthouse', explicit insistence, so type hotel is kept. Turn 4 changes area to centre, replacing east. No name, price, parking, or internet stated.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars 4. Turn 2 says 'a hotel not a guesthouse', explicit insistence, so type hotel is kept. Turn 4 changes area to centre, replacing east. No name, price, parking, or internet stated.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 283,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 1510
+}

@@ -32,6 +32,8 @@ class Conversation(SQLModel, table=True):
     gt_reason: Optional[str] = None            # taxonomy value
     gt_lost_mad: int = 0                       # = quoted_nightly_mad * nights * rooms if abandoned else 0
     is_live: bool = False
+    # "synthetic" (generated WhatsApp chats) | "multiwoz" (real MultiWOZ 2.2 hotel dialogues, scripts/import_multiwoz.py)
+    dataset: str = Field(default="synthetic", index=True)
 
 
 class Message(SQLModel, table=True):

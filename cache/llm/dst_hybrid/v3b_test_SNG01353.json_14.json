@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes; turn 2 sets pricerange moderate and stars 4; turn 4 dontcare area; turn 8 sets bookday sunday, people 6, stay 3; turn 14 changes stay to 2. Name acorn accepted in turn 12 and kept.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes; turn 2 sets pricerange moderate and stars 4; turn 4 dontcare area; turn 8 sets bookday sunday, people 6, stay 3; turn 14 changes stay to 2. Name acorn accepted in turn 12 and kept.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": "sunday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes; turn 2 sets pricerange moderate and stars 4; turn 4 dontcare area; turn 8 sets bookday sunday, people 6, stay 3; turn 14 changes stay to 2. Name acorn accepted in turn 12 and kept.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 748,
+  "out": 188,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000196,
+ "latency_ms": 2204
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: internet yes, pricerange moderate, type 'hotel' generic so null. Turn2: parking yes. Turn3: accepted Lovell Lodge (name), 1 person, 4 nights, friday. Turn4: changed day to wednesday. Area never stated.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lovell lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1: internet yes, pricerange moderate, type 'hotel' generic so null. Turn2: parking yes. Turn3: accepted Lovell Lodge (name), 1 person, 4 nights, friday. Turn4: changed day to wednesday. Area never stated.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "lovell lodge",
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: internet yes, pricerange moderate, type 'hotel' generic so null. Turn2: parking yes. Turn3: accepted Lovell Lodge (name), 1 person, 4 nights, friday. Turn4: changed day to wednesday. Area never stated.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lovell lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 340,
+  "out": 182,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00015,
+ "latency_ms": 2173
+}

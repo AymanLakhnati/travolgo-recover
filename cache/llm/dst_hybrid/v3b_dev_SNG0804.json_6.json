@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named University Arms Hotel, setting name. Turn 2 set bookday sunday and bookpeople 1. Turn 4 changed bookstay to 2 nights, replacing 3. Rule state is consistent with dialogue; no other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 named University Arms Hotel, setting name. Turn 2 set bookday sunday and bookpeople 1. Turn 4 changed bookstay to 2 nights, replacing 3. Rule state is consistent with dialogue; no other slots expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named University Arms Hotel, setting name. Turn 2 set bookday sunday and bookpeople 1. Turn 4 changed bookstay to 2 nights, replacing 3. Rule state is consistent with dialogue; no other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 425,
+  "out": 173,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000156,
+ "latency_ms": 1621
+}

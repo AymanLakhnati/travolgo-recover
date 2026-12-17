@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User wants free wifi and free parking: internet yes, parking yes. No other constraints expressed; name not mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User wants free wifi and free parking: internet yes, parking yes. No other constraints expressed; name not mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User wants free wifi and free parking: internet yes, parking yes. No other constraints expressed; name not mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 53,
+  "out": 115,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 8.8e-05,
+ "latency_ms": 1975
+}

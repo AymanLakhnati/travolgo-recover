@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and cheap price; turn 2 set free parking and guesthouse type; turn 4 accepted allenbell, 1 person, 5 nights, thursday; turn 6 changed day to friday. Rule state checks out.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east and cheap price; turn 2 set free parking and guesthouse type; turn 4 accepted allenbell, 1 person, 5 nights, thursday; turn 6 changed day to friday. Rule state checks out.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and cheap price; turn 2 set free parking and guesthouse type; turn 4 accepted allenbell, 1 person, 5 nights, thursday; turn 6 changed day to friday. Rule state checks out.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 476,
+  "out": 168,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000159,
+ "latency_ms": 1409
+}

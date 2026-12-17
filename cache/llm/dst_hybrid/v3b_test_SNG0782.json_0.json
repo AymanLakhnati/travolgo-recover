@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asks about 4-star guesthouses in town. Rule engine: type guesthouse and stars 4 are supported. 'In town' maps to area centre, which the rules missed; the user clearly states it, so add area centre.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asks about 4-star guesthouses in town. Rule engine: type guesthouse and stars 4 are supported. 'In town' maps to area centre, which the rules missed; the user clearly states it, so add area centre.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asks about 4-star guesthouses in town. Rule engine: type guesthouse and stars 4 are supported. 'In town' maps to area centre, which the rules missed; the user clearly states it, so add area centre.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 132,
+  "out": 157,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000119,
+ "latency_ms": 1420
+}

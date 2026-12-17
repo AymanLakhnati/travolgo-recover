@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants a hotel (type hotel) with free parking (parking yes). Turn 2: area explicitly doesn't matter (area dontcare); price moderate (pricerange moderate). No name, stars, internet, or booking info.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants a hotel (type hotel) with free parking (parking yes). Turn 2: area explicitly doesn't matter (area dontcare); price moderate (pricerange moderate). No name, stars, internet, or booking info.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants a hotel (type hotel) with free parking (parking yes). Turn 2: area explicitly doesn't matter (area dontcare); price moderate (pricerange moderate). No name, stars, internet, or booking info.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 116,
+  "out": 163,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000117,
+ "latency_ms": 1840
+}

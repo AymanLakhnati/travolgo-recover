@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set internet yes and type guesthouse. Turn 2 set area dontcare and pricerange expensive. Turn 3 changed pricerange to moderate. Other slots unchanged.\", \"area\": \"dontcare\", \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and type guesthouse. Turn 2 set area dontcare and pricerange expensive. Turn 3 changed pricerange to moderate. Other slots unchanged.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpwYKEAgkGAI4AUIIdGhpbmtpbmcSDCn7sqNaLBWIO7W5DBoMTJQ6QFI3k8hPrnkBIjBFT+z5EgTHS2wFDIfPu/hmc9i/rZS54DeC2knzK+nRNWy4BRd3F7Ri1lfsgvJZi9YqxAUj0Xqq4j3UfrG6DCYuavxk+Jr5lNLs4PF32kpUqRc/OebbUbOXRGUdQURMURc9hLCYgMuOk80duh1/nvF4TEjlv+kocVW3h/9NpELH88qx58eL8DPXyQ3pdoktfcqSzqY9GosmQ9v49jow77E/gNOHdEQZzmRoOFgzUvRUd31lzfGqmqNqXtghj3qchVdzEKMX9KZp8F/1N3NrKKzPAJDbF0oB6yF44Rb3jyIgoQndW8JOmVdMyVn3b7INWVjOetWv4MLuavCu+YUtNN6oUXJlfgb8NCLRMjTTjqlrWPjoEg7SYpFihaNkpyaZF6dsqoxjxkufLk1gZzGBq2LIT955tLA/pdWTRaq7N0PS+QsXqpAKWrqjnlmqsZ0yC/GA+CiWRdhueHOCfKSEk5GuRsMwl3zW8Iqp1sMvZUaTm047DxmHRnWvoFSaHd6zXem13M70InQNyZLh6p/sySepIto6K9DcRfwgkOQUWa6Dm7eJmoIoJjM3a9zGz01/d9y6UR0q29uRVle2wGmXYqJA9oa4ZRyrpobxe5QG2KdgOgiDHJJuS/I+GGZcdu/sgXtR1E2EyH++IThtQ4sWSPcKqtCHQQPDQfwNNN/SKqkBMOtfwjXZmjEOrLfZtMKJmKDktFeHDbfWfkGzPMzaQIn9eYhlyGHYTm7HE8l7ngOSlqnOuOXOvLlJDnwyuDjVP4xboVe8DeLC2rZKOK4RPZia8yO0r4gYaxkKkBhWkaLNmOPZTBtdkwkFu63qJjWDikoNw9XtoG/SuqAOv2Zu5sujA4wrDDjnjzMthYRuM7FDftVGFYiaJvIvAcisBoWioT46HbsVcLW2kBxRvhQuRV8F2zEbgiB61HSEWv99LQvQnl5FZgYV3iunoMplhSiRs4TrVJczgy9ff6v5O0VhJqwap59d3whnjXcxm60u4GqUGtMaDfhqyIgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set internet yes and type guesthouse. Turn 2 set area dontcare and pricerange expensive. Turn 3 changed pricerange to moderate. Other slots unchanged.\", \"area\": \"dontcare\", \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 173,
+  "out": 221,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000153,
+ "latency_ms": 2309
+}

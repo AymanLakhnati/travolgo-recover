@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and stars 3. Turn 2 says 'I don't want a guesthouse' and asks if any are a hotel, so type hotel. No area, price, or name expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and stars 3. Turn 2 says 'I don't want a guesthouse' and asks if any are a hotel, so type hotel. No area, price, or name expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and stars 3. Turn 2 says 'I don't want a guesthouse' and asks if any are a hotel, so type hotel. No area, price, or name expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 139,
+  "out": 143,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00011,
+ "latency_ms": 1357
+}

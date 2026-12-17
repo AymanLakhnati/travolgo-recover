@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants wifi, so internet yes. The word 'hotel' is generic, not an explicit insistence, so the rule's type=hotel is removed and type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants wifi, so internet yes. The word 'hotel' is generic, not an explicit insistence, so the rule's type=hotel is removed and type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4gYKEAgkGAI4AUIIdGhpbmtpbmcSDFK9cvB/hixcA/XlPBoM/J6Nm5H/l3zR5oILIjD9nTUiwK2VvTsEQR8N6tAbHd9bhDuKhthrHfjiKCPxQs0gmb78rBrdslenXd2S9ooq/wV3kCehWVKG9qQEyI6ga8pfXLxf27JQVNUk0Ac87tBwHVHUbw2gfmAuP2RYWbhu9gVB5eR6u9lrTKLCVtLOTcRFI+Ei9YzuU5xCi6opyXBMSiim0qZhM2f7uZ68Pv/c4cUlum0c1VEF+jf0l9//qE1LG9Ms+B6oNVhturjdKD0yHl/O4LWHDNzlR6ekdiZvQfOJ+nOcZlmza0pijCkmTs0BRP8v+ZbVWqUZquWUuQucbxLB5fO/4969IWY3djiON28S2tgZBRB6waP9T3vXbA5JP2GTgUWNSECoFCKo/tJD2EDbP7SfOkLABc+NEE676LG38Xh8wwuh4Dv/x2QpLn+415yvfp+zTclc0g4mDrMfsAuqyajC/iNwGU8TuwpNjVeHmXvTRCc1KyKp21sLZyYRWoonDRJBX7TA5AYyf1dRGqbnZCQ+cAcgPAfz0l2EWlGezBiQDINZBcdDsYZyESD3m54QhIOO9cL9cGGO+u2jACcZADUpnUS2OgMu5paEivg0Zgl1a5oAuL4tmLIF5usqh5e9UbeiYLG9AQFlc4rayyNCpI9HF2DlMqyzEoV29Q1jot66fgfcYrTtCJqJ8OhbBplPhv39HQUNz+Cr9djNgCBXIqPNbkcmSr7HiDWyKKFQ32TLLchRHKkwiTSyIy5LzALdkH/kEZK+GLsSWIZooSZNXtWdqoabqCDqSMyVIz86yr4gFMvRAYo7Iy6rjBS9lPhZlwx9EvULqkG62MkyRlUQwJpxIeydeayDFo9eZLLv09BpJIHNPcab+eJWRml+e9BJid+Gf3FkE2OTrolyIsEGK0eV4UQ/4eQ4hA4kzJLNkDdiB0+GMbfSt/GloLNZqAwMGO49m6k1hvWOTiXJKr7uim581xB7sh3EI0GMi3B+t/oI1yxH8XkA3iRMguJ2Vo0XImaK/XEQBmtzA9t5Dsg7ttg/xfPuuvALjE8t7+w+f68UqPcXToBIGLNij898JxDglyMnqgzVSfUSVlxkwU6crymi4NOI0NtHosdrnhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants wifi, so internet yes. The word 'hotel' is generic, not an explicit insistence, so the rule's type=hotel is removed and type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 220,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00015,
+ "latency_ms": 11418
+}

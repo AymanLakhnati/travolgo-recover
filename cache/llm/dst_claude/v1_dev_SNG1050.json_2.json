@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names hotel Cityroomz, setting name. Turn 2 gives booking: 4 nights (bookstay 4), starting Tuesday (bookday tuesday), 6 people (bookpeople 6). No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 names hotel Cityroomz, setting name. Turn 2 gives booking: 4 nights (bookstay 4), starting Tuesday (bookday tuesday), 6 people (bookpeople 6). No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names hotel Cityroomz, setting name. Turn 2 gives booking: 4 nights (bookstay 4), starting Tuesday (bookday tuesday), 6 people (bookpeople 6). No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 106,
+  "out": 167,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000117,
+ "latency_ms": 1420
+}

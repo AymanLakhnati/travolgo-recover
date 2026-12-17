@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet=yes and parking=yes. Turn 2 set pricerange=expensive and stars=2. Turn 3 accepted booking, setting name to the Holiday Inn. Turn 4 set bookpeople=1, bookstay=3, bookday=thursday. Area and type were never stated.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet=yes and parking=yes. Turn 2 set pricerange=expensive and stars=2. Turn 3 accepted booking, setting name to the Holiday Inn. Turn 4 set bookpeople=1, bookstay=3, bookday=thursday. Area and type were never stated.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS4wYKEAgkGAI4AUIIdGhpbmtpbmcSDE2B6lRqQyr91NLq7RoMjcqWnlGwHdFQruaCIjAyyIOygOP21qv21JIZfgPiFqEPIuapM4Eu/xY1HUKlSlkYvLr4AUNG4FV8niMc+R8qgAZaQZGQGDvtkAIoccog/47kLVP4nVxA1kyj7L3iKUjujGUwqJsldAsrLv/uu4d8K67IPirg9yWgBwy3UiOcg9cb4pgDJVkTi0+T9eSSrAod+cOmMLNgeUqHx1NtDNwfYZBY+Ec69PJ4NMVgVOGNYUmPFYyA3+FOEXX7xV7KZNxRvAC+tHdRHYEayLneCA6lS7FHZhuq5S7yLfI3Ohf14fihKKTmo+72G25WK6ghEwhJOibHqF6G2cPpsFDySJICyqvvLktw3X5MhiDxbklAHPFKFpnEBbvF3vktLqBcSNUAc5b8wm6Xv8Hr+RG9KU5M7lmaiIz2RUjhvswBPpR5PCnAd1ilWqXbGlW21hA3B69o4l4dhXtsYQoqHAct5C32WxgxnDo78xOoRD7/51QjQuXxrkTvuUF4OrCONjno8+dLL0wcOGFQ49ZSD6nOFZyhYmaGLCvaQg0DUGnJznHioi5UJiwMzpCSHiStWaa4NDNFm4GZXkneULLazkXu2zFCl4MZe/Otr8CdHhRALBWKDDx6SjJ/dOEmFV1/U3WHLhPwhv28+lkrze4prI9/Dk5sgMpWbzn9wkLOVLZBTFXrHdZsuSvXh0exHJVFy/hM1EVCYXLle0k7hV9TAmjEPHvb/a3sg/1eqL+3qBgvcH1vM6rkcjAtF2EtkiugkwThIFnpcBL7Aou6zJD8I/YGShxhxonIdMOsqDVqdyGNgs1RQp2bHXKZ6VoHfLVz0KVWTJMearaL3guhsBN65ZSOrgOtG0qRv07HzP2VVHCEVEFhC8H1zoJzkJQiIqP6xZVFoldzLW8BrOZe+v75ZfXIaD9RRyViY3NIW+EVwcOYslcL/6C/aS2KlBsjIdznBH+ROgPR1iI1F4zSAtjcT3PcsF27D0LW65XZx1mjhaZ3dmjxNh3vNhCa7A/nNvIur5+sjfxwD1p8S4nsgRtbNyngE1OWmc5g+RkA6DSyI+I90kys12pxnve/o6OZWf9L92hx9LrxlBch/p8Uyv47+5lL8c8CFGUYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet=yes and parking=yes. Turn 2 set pricerange=expensive and stars=2. Turn 3 accepted booking, setting name to the Holiday Inn. Turn 4 set bookpeople=1, bookstay=3, bookday=thursday. Area and type were never stated.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 252,
+  "out": 291,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000194,
+ "latency_ms": 2487
+}

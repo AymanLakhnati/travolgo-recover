@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Single user turn: casual request for a hotel. Per rules, a casual 'hotel' alone is not a type constraint, so type is null, overriding the rule engine. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Single user turn: casual request for a hotel. Per rules, a casual 'hotel' alone is not a type constraint, so type is null, overriding the rule engine. No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Single user turn: casual request for a hotel. Per rules, a casual 'hotel' alone is not a type constraint, so type is null, overriding the rule engine. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 84,
+  "out": 137,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1816
+}

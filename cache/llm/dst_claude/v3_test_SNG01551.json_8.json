@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 stars 3; turn3 parking yes; turn5 stars 4 then 5 (newest); turn6 bookstay 1; latest turn stars 3 and parking yes. 'hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn1 stars 3; turn3 parking yes; turn5 stars 4 then 5 (newest); turn6 bookstay 1; latest turn stars 3 and parking yes. 'hotel' is generic, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQS6gcKEAgkGAI4AUIIdGhpbmtpbmcSDHooPwUfQ0p74N7NThoMEIoUn+GwGTnvBMcAIjDB2Oib9wh5B66D9v/q6HGHoS33l9KizQmFOhPmY3tWk9nDC2cF+Z7aAaDqmMRCpGQqhwet3htfBHK6UVJ5WsOueFYTPuMayV8eJbInZ+oGqlinhoUchyFNDf8jxBwq8tpsw+8cGPzJZu36mlgsNzrKbS2+TsyElJnEyxKEJp/YGOH7NoUkvQQSOfpQY+qcB2Po+Dg/B+QsTMq2XIwJbqOVgvICN/jzcSg9bODHsuxjaMyyM04anXpS6RCPeVxlU8EsA8Pco7FUJ2X8wHzreUqsYrZ9m40Gn00W2kIoGIMOPjSrsfAhY6+C+2DNkDN142KGZVg3ouxDTTr5VI6A9t4lUmCotiFAYSKK4yTgZ7iELCb+kipuTMxw1nMyoqoS8TMUhC0ujNeuODPndToy/H9bXXiFUKt6Cgojemfh+nkTL+JXjoPKKlTZKOH5/ntBz2gS4SYpJVgoHFf41Htr4ZrRz8kExRfJjOOrqiQNz/Xxxr7sVN1k+9OL5riCZeiYwYaM4c4HgS9gSecX9q1UqZMXxaJX+bJXj+9jdvZGdwA+2JOAQx/s+qZEo4xKvfQQ4vyyxkA4psZ/ZtBfNjSJGNuEHPwWYww7xOJ1HJ0j9dm08Xorgu4SV73MqIaRPuQy2zKSVgPYGxot5W4T4mXCeInNDSooXODmPNNEJANCKQC0onlxTuIHkNXu9ddN20Ckm7Mmz+dd8b+W6Oa+kD2fxzwMSAIcmmdUnOKOC/MirlHH2PKyYMYFo3kEyJI432C6AQ22ENe+JhA9oXBtRQk3uH2NGGovH6dGAnOr4eKwEm0c1+BAWtl9QXAtSRA5SPSVGUU/W21VV2qAge6fa1lrOgbQ0K+xALm8BsBJajrVjWqXBqmgsV08e3tA6lxFIxjERHlYrv37QBDhx6J0juQvcTmzididJqu4QyYwBzQKR0TRfDe3I7+v8mqtqgrjbm8IJAI43hURjRhc3IQOaKXGV+HkENB4hDAE5nTA10DchxUaUFK3nhAhmBuEN42YkpMtu1uT+uBbJA2HTOjoHdxfSg70Cg6c8fLByCqS404AaZlBgrio3fhe9OL/uDU2PX6vrM0om0IQVn6HBhJV1WPz7DEjaPPXGLt4uO7m6OaXCgFAw801BCMq4ENvLLTo6mdmzoRNc+UFA1o4GltOMWiv2s5m0dzdAwFgetbzPX0XvWiKvPodqw+VQoErDMn+Yo5c4Wi2mensIV8pJRrigFvP6jODNbla19dfORUphWvUWMDma87DXT9vBacCKy8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 stars 3; turn3 parking yes; turn5 stars 4 then 5 (newest); turn6 bookstay 1; latest turn stars 3 and parking yes. 'hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 283,
+  "out": 310,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000208,
+ "latency_ms": 2080
+}

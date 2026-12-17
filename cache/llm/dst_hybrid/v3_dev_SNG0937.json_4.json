@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: pricerange expensive. Turn 2: internet yes (free wifi). Turn 4: stars dontcare named explicitly. Parking: user said parking optional ('does not have to be free parking'), so dontcare, not yes; rule engine wrong. Area: 'No' answering area question is bare, stays null. No hotel name chosen.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: pricerange expensive. Turn 2: internet yes (free wifi). Turn 4: stars dontcare named explicitly. Parking: user said parking optional ('does not have to be free parking'), so dontcare, not yes; rule engine wrong. Area: 'No' answering area question is bare, stays null. No hotel name chosen.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: pricerange expensive. Turn 2: internet yes (free wifi). Turn 4: stars dontcare named explicitly. Parking: user said parking optional ('does not have to be free parking'), so dontcare, not yes; rule engine wrong. Area: 'No' answering area question is bare, stays null. No hotel name chosen.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 334,
+  "out": 200,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00016,
+ "latency_ms": 1720
+}

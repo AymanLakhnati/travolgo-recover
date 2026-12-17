@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north. Turn 2 asks about moderate price and free wifi, so pricerange moderate and internet yes. Turn 4 chooses one of the 2 hotels; turn 6 asks about Ashley and gives 3 people, 4 nights; turn 8 gives Sunday. Ashley was accepted and booked, so name ashley hotel.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area north. Turn 2 asks about moderate price and free wifi, so pricerange moderate and internet yes. Turn 4 chooses one of the 2 hotels; turn 6 asks about Ashley and gives 3 people, 4 nights; turn 8 gives Sunday. Ashley was accepted and booked, so name ashley hotel.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north. Turn 2 asks about moderate price and free wifi, so pricerange moderate and internet yes. Turn 4 chooses one of the 2 hotels; turn 6 asks about Ashley and gives 3 people, 4 nights; turn 8 gives Sunday. Ashley was accepted and booked, so name ashley hotel.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 590,
+  "out": 209,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00019,
+ "latency_ms": 2231
+}

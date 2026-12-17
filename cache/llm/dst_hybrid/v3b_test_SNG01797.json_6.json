@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named warkworth house in turn 0, gave Tuesday as check-in day in turn 2, 3 nights in turn 4, and one guest in turn 6. All rule values are supported by their cited spans; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User named warkworth house in turn 0, gave Tuesday as check-in day in turn 2, 3 nights in turn 4, and one guest in turn 6. All rule values are supported by their cited spans; no other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "tuesday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named warkworth house in turn 0, gave Tuesday as check-in day in turn 2, 3 nights in turn 4, and one guest in turn 6. All rule values are supported by their cited spans; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 305,
+  "out": 159,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 2098
+}

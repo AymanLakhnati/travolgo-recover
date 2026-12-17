@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: pricerange expensive, parking yes; 'hotel' generic so type null. Turn 2: type guesthouse, area east set.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: pricerange expensive, parking yes; 'hotel' generic so type null. Turn 2: type guesthouse, area east set.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: pricerange expensive, parking yes; 'hotel' generic so type null. Turn 2: type guesthouse, area east set.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 105,
+  "out": 130,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000101,
+ "latency_ms": 1846
+}

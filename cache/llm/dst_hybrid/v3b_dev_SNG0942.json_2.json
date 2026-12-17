@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking yes. Turn 2 says user wants 4 stars and an actual hotel (explicit insistence, so type hotel), keeping rule values. No area or price expressed; 'No' does not name a slot. No name or booking slots.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets parking yes. Turn 2 says user wants 4 stars and an actual hotel (explicit insistence, so type hotel), keeping rule values. No area or price expressed; 'No' does not name a slot. No name or booking slots.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking yes. Turn 2 says user wants 4 stars and an actual hotel (explicit insistence, so type hotel), keeping rule values. No area or price expressed; 'No' does not name a slot. No name or booking slots.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 218,
+  "out": 161,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 1554
+}

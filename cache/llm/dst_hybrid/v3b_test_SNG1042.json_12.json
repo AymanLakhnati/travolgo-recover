@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking and internet yes; turn 2 set pricerange cheap; turn 4 set area dontcare and bookday monday; turn 6 gave 5 nights then turn 10 changed to 3 nights; 2 people from turn 6; name alexander accepted in turn 10. Rule state is supported.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set parking and internet yes; turn 2 set pricerange cheap; turn 4 set area dontcare and bookday monday; turn 6 gave 5 nights then turn 10 changed to 3 nights; 2 people from turn 6; name alexander accepted in turn 10. Rule state is supported.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking and internet yes; turn 2 set pricerange cheap; turn 4 set area dontcare and bookday monday; turn 6 gave 5 nights then turn 10 changed to 3 nights; 2 people from turn 6; name alexander accepted in turn 10. Rule state is supported.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 686,
+  "out": 199,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000195,
+ "latency_ms": 2530
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set internet yes; turn 2 set pricerange moderate and stars 4; turn 4 set area dontcare; turn 8 set bookday sunday, 3 nights, 6 people; turn 12 accepted Acorn Guest House, replacing a and b.\", \"area\": \"dontcare\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": \"yes\", \"name\": \"acorn guest house\", \"bookday\": \"sunday\", \"bookpeople\": \"6\", \"bookstay\": \"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes; turn 2 set pricerange moderate and stars 4; turn 4 set area dontcare; turn 8 set bookday sunday, 3 nights, 6 people; turn 12 accepted Acorn Guest House, replacing a and b.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": "sunday",
+  "bookpeople": "6",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSpwgKEAgkGAI4AUIIdGhpbmtpbmcSDF99dpgcTTLLfnyfgRoM5lquOFVk7bZibhlzIjAxWj4Dwi26cMfcres0Bn+g6MoShWGyzufk2zaptJShF+oJi7zTN1ssKTiLaVuxgbkqxAehqr3nd/uMSj0nfUETZOF472sc5snLgZh8vyo+NM/fpSqeYuOkXO0wFnLuroGSEmfhlpfj0sF9Tmq6Oa7OjlgP8ZKLKAv6RzTg8yWiki+RGkLkXfJIECKtIO96sl5ExM8xUfRPUTNW+55koU4qVJU3Tp+ghiI2a2rDRzUpzMV8uhMGC9W4vW3vzofhh+hug4y7xr5XxOB7tqS4be1qJphpPZ94xVEXyo/WLhM2Uk/v+/ZSpgQJJzqH+QzDwxZXMpYaxNsQb9YqSAxF6jsePL3S1B0cVlzfB7KE/gt0X1vcNmmtAe5lxKDIHXpiFiNTe2kPMNVzp8JYjkkFhQSKuznmgvqllbTY+wctHyWcobfHaAbVEgKJe8civi6gHMEk7lS7y5lakhD2ga1J/1vExK13kSpx943IoM68Luqu8gLWfpXTW50hFWjxdF3o6AhGxl54044iAHYGRKBh8t6fy5InHAwa8039dcro5TwARo0dSLh+qyyWzlkMXdslGp/vrFI1F/3g9JLvpWNwlXtxq2OUyd0EuDiE9jeWBAlEcygPWX3kiWpG5IwIxBvYHy2z/P0gp1KjNF2tf2ZktYxhL+cwCi35P3IySo/6san0PWqGdpOlIuV1xxjadbnNYk9nP+ptgsyfNdhHOtRhePS+0udN+8NhXjk4pt670OUlUd48xOsZeIzqFRq2p4v+bdPpuRhCaMvHOJpu9cOIjZnbNhIxhVAqTjEU6LuEmm6zu5SzMXFFSxyO508bgqSRF6/SHGFk0pbAdVhrKO/F1i/wHt8XofLu8/cVTiNS03Ykug4fsL7JEFPv63Kg+5/V2wYq1r9fhkIKu/Oh3H2kUm9nY8cCMyRKPrMjRdMRQOkLVmmX9lQXA/5HWAPk/I+HlVCRzFG32QXzBBtLLIqyy4UDpgxGU1Bq0EdHLSfxiWDx292MTvEa2lsYLlqlsBqrlfXzSx5S82rEZX0iwVyw4Uhtju1pUkRdv7n9LGNLf8YOgLgn8fCHcZyV2/RVi1tSO2nrF8fPoEgC+vaAnYZzyNTlcLSUNvZ35FntcQ7tjTSHsMaK2neVUs4HuiSAR+J8yeshY7ziMfmU/4cUXrJfeij1FdiY6Hy7VT7ARhvypo1fsWePYKvtu/Mt8J0pVRos/XCV+YNz2MQ4YKk+VMVMuvf0hIoKDb7VYbyuDsf6M3ed+EwZp/91VL4DGlZPrwJhA8MOgXp/geQ/SjgeHbfTqzHO7Wwt+gvkVc7b7uNnr0ecQEbKW7rhp0s/EUn2Bn20hV3/olB5bG4mGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set internet yes; turn 2 set pricerange moderate and stars 4; turn 4 set area dontcare; turn 8 set bookday sunday, 3 nights, 6 people; turn 12 accepted Acorn Guest House, replacing a and b.\", \"area\": \"dontcare\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": \"yes\", \"name\": \"acorn guest house\", \"bookday\": \"sunday\", \"bookpeople\": \"6\", \"bookstay\": \"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 660,
+  "out": 342,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000264,
+ "latency_ms": 3496
+}

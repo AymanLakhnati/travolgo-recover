@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and parking yes. Turn 2 set pricerange expensive and stars 2. Turn 3 set bookpeople 1, bookstay 3, bookday thursday, and the name by accepting the proposed Holiday Inn. Final turn changes nothing.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and parking yes. Turn 2 set pricerange expensive and stars 2. Turn 3 set bookpeople 1, bookstay 3, bookday thursday, and the name by accepting the proposed Holiday Inn. Final turn changes nothing.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSmQgKEAgkGAI4AUIIdGhpbmtpbmcSDPhlqajGkgmasQDqBxoMMWRy2DUeeLpIDRHSIjAWWIQvaklRFfOFOCJzex4+kdUTuQ+ZSweHJXF4pgfqH2S15A4/V6atj7gVtySoU4cqtgcw6gnmiwvR23pfXFqLwamReSBYH7o4nRjdDaCsVLjkgjcKuErIS4tCk+ipyh9NHfs6sxcZxsa7LZuJCwI6XBOBqJjzt/IlFeybFoaFpgNuB7K6jUmZ3vOxOiuOvTgMZLna/Wo0BLNDOGxIoL0nyWphEH65MIott2Si1KNwLtPy82agu4yDkXKsm5YCoLRWEptW0IhYkuqUK5wsUIuYmn/P/QIGpr3Udejp5zBaN11uTrVyrV1y4n6M+T08Wb5uLx9+uaqlNDvEa00w3TFRrll9GwryFYXk6TvmDIKODlEHwT1BjcLJhaNTTv6PuQAbeQVC2QF3oVWEVYqbrVITJF6F7KvfQacdyfr+EtyE+cCuB6q5hbczy50ytFRutQPc7IIW/BnAMvc2W2E4WV4Z95xnir1GGTTyzMW+jQFXgcSTCDCr92aF874c0zmv8I2q/OyCiCW0iWqeDzCRW6oxFfKCbOUxtvBgJZVXiVVjqj81iMx36hvuSeHfBbmL/bWGzsWzm/W8fEBKQgMUQ2z5fGR+wiwKmuSNxBpZD/tj8b+tybJx+pdvRgX8ko+6Q0zeHEqXm2rquo4ZvUhstqrwDQoK/0XaHkIuO1uomREfSi2NbwVkdxf138DkXjl25jfdLFMbbg4d8r+p0I4pEawZZ9+fq6kkUVcoQJP7y+VFEOEWb8LSvT2km7d12VVJl/EOeOQQa9Bogo7GIR5QnyU1gN7xIvB1yD8IwiB7rdSp9x0wTeQA4Nz6k51ac/uxWeviLNq1uuaFsF4SyibeYiisOL4tDUC3dbWbrtbCUBBXn0OhZcSgp4uUZ8DR8gC+VglRpTQbUTasiIAivXVE6ax7cBuE1jaQiLEbS2hvLAwifghWx5ESKpSO6NBAiGIckNnBoHfBjKQ9IVCU78I3m6envWfMgU7KQkcBPhzcVS3BWe90k2SrxYt/Ji5A7GsC0OANS0VdXXM+9e6Mnh5Nfhl5xXHwQHSHNdI4Ds5wVz3kScW6HZO2/5sU2CPEtKImSU+J5N54M7PFwLAeKY3yPFZbqANmTtNvM6HfLgycm+B6C5aBDiHXEHc7vEshsbpFL0xWUk2ONoUxuv1Lp04G6f1FxWslORjjO8duYZV0A80PplMIYTaW/RKeWbvouo6SBvP1nbCMvyUUy4jCzUrpBBhIBFoTTm+ePDbMoYNIMyele28+tCR3CDhFLuSbTPvDwnQvldbZHgIXYMusnTTYMUTmvjZ05YZlr3ZJ1WTHV3MX+rlvbQhcWAI+/hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and parking yes. Turn 2 set pricerange expensive and stars 2. Turn 3 set bookpeople 1, bookstay 3, bookday thursday, and the name by accepting the proposed Holiday Inn. Final turn changes nothing.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 252,
+  "out": 358,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000228,
+ "latency_ms": 2279
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets type=guesthouse and internet=yes (free WiFi). Turn 4 sets area=east and stars=4. Turn 4 names Acorn Guest House, which the user asks about, so it stays as the name. Rule values are confirmed; no other slots were mentioned.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 sets type=guesthouse and internet=yes (free WiFi). Turn 4 sets area=east and stars=4. Turn 4 names Acorn Guest House, which the user asks about, so it stays as the name. Rule values are confirmed; no other slots were mentioned.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSwAkKEAgkGAI4AUIIdGhpbmtpbmcSDKtFBgBMeCFNMXW/GxoMOhauaAogL7oIUyV3IjChjZPbyH1XerByuDkfRGZd3dc2ErQ92avjlhZ92IH+Hz5j941bxegTbf5vNcqvLMYq3QhGqbj1xxAwkzfhvDBCBGUvWbBb14K8bV2aOc4jwvOtv9eFtRZZIJTHcneW0YzJPmsroOpgNV+FJe7ArdLi/uAuMEsZ4ANIxkAU97s/5aPcsxG9ivvSI5x0/luDa2xcdYMWAIxl7EoLRn53bEE70c+ffohXeik7AXdg/Y9eLJ1Clxi7Lxjbw56xANrj6BMbNufo4SwV5WulBqx38BAQlwzb+JbA0lsZgF+5vMr2QJFxdM5/DB07doWIl2T8T6cX1MBMqpPBgEgppXHziykLO6JdW3GA81r0/BZDcbyWACS+sBjlBahkIX0Kt/U6jn/GNFiKGaHPEMGEoeZ5URsAIwkx8ynHOEigaexBdCVti+7ey1DvJpcaYnBM6tWWwUXwJ/PA5GxqGkc5g3guGqvq1IZCoIQkSnMQU6dDoBtxkrfMhJgn5C0kE7irTVB5HOucx5Dk/6b3ec9iZwS/5hmVTNTdgAiMKr5mRBrXrrc2upvPtfrk3Fxe/Mj/KjrL2CuHNpfD8PmyWbj8G3Qx3veHyeRwiCjllSCiPFMJNyDdD7lcRiP4MnN5qgIHVPzveBnUau/W58U6ov/Fh7O7JYyqXtWWkT705FPwBx7cEIgFRpDSCb5qO/ccsMR10ItHVSRi7xEdq0saf9FeWMJNwic9omsfqIZ7X5OtOczFQCa1BNdzYNftcGo0qNLVqPI5l6VEX4OxeYNP1mZ460C0PRck8Pn2/df5r/K5WMwQHeTKfYf3K9xrac2BUPrKY3JbuUMzuqgcIhwMwK1Qc6cITQ+9JIccv/8hAu6751DvYfVVL9TKzymiTyqypk1IxTGDng148D+3e9Kdb5wvObNZ5bjR008DxMRrc6PJCvgMBfAr3hLxG2eo/Vjgn62Xw7miUln/gzVVzYxsVGWJo/FB7dGTGuAybobALlryo9ZfGtk60CwJU5Vvz3rSoLHTBzetSY/DNirdzofUgw4d3HAq3gplfHiDZ3K+te9AGXREwlANiaAok1RVTknM+JXTuNVysp1NNFQx/nqidWqx3wIel3mGiYQPLXrdOobWrJn1t1hi7bRP1NjYxg1Vb7QT1t0Y0ud6G/QXwLJCUeZi2+j+CXYIz2NxoaHdJhWblSz1QBwPgmpgushTN3Kp8FqbVlAvJ4pdbNIrcunTPUB2cc6M9u1/fvZRnPp9HeIwoloIid57ZmYmGsiTegw3dcm4zoASFCVhXQU92oHJi4weimm5Ek/7AB5F/Rg/M1nrlBX6paEdDwv3DCjPLImKd/I39Fqy1o7ywnJoRkg/4H8airsZ+BIveouzCSS1ODHIX1X0W3klqsZb6BdNFImvsrSpvl+8QKzLCX8qwoiuQajnUDSj5/OCbXeP35PyVXIjVIH0cAI6QPlNxOobT3Gz7DmyfFe+WdfP7APKsZ1uelnplhUXTffxwwLk/5Pthy0Amjo+YKeqpO2jEiHFraJoY4Le9DV+SxtR+QpridHJuu+Lkx1ckOKVGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets type=guesthouse and internet=yes (free WiFi). Turn 4 sets area=east and stars=4. Turn 4 names Acorn Guest House, which the user asks about, so it stays as the name. Rule values are confirmed; no other slots were mentioned.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 387,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000254,
+ "latency_ms": 2633
+}

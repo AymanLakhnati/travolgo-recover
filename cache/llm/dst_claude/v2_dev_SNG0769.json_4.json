@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: pricerange moderate, internet yes. Turn 2: stars 2, parking yes. Turn 3: name ashley hotel (user names it), bookpeople 4, bookstay 2, bookday tuesday. Type hotel is implied by the hotel-focused request but not explicitly stated, so left null. Area not mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1: pricerange moderate, internet yes. Turn 2: stars 2, parking yes. Turn 3: name ashley hotel (user names it), bookpeople 4, bookstay 2, bookday tuesday. Type hotel is implied by the hotel-focused request but not explicitly stated, so left null. Area not mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "tuesday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: pricerange moderate, internet yes. Turn 2: stars 2, parking yes. Turn 3: name ashley hotel (user names it), bookpeople 4, bookstay 2, bookday tuesday. Type hotel is implied by the hotel-focused request but not explicitly stated, so left null. Area not mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 209,
+  "out": 203,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000147,
+ "latency_ms": 1820
+}

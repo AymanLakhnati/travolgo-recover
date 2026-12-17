@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 named the Limehouse hotel, so name is set to limehouse. The system volunteered area, price and type, which are not user constraints. The final turn is a goodbye with no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 named the Limehouse hotel, so name is set to limehouse. The system volunteered area, price and type, which are not user constraints. The final turn is a goodbye with no new constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 named the Limehouse hotel, so name is set to limehouse. The system volunteered area, price and type, which are not user constraints. The final turn is a goodbye with no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 142,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000108,
+ "latency_ms": 1900
+}

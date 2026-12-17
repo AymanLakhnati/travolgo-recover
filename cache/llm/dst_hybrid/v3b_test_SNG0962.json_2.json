@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area centre and parking yes (wants free parking). Turn 2 set pricerange cheap and type guesthouse. No specific hotel named or chosen yet, so name stays null. Stars, internet, booking slots unmentioned.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area centre and parking yes (wants free parking). Turn 2 set pricerange cheap and type guesthouse. No specific hotel named or chosen yet, so name stays null. Stars, internet, booking slots unmentioned.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area centre and parking yes (wants free parking). Turn 2 set pricerange cheap and type guesthouse. No specific hotel named or chosen yet, so name stays null. Stars, internet, booking slots unmentioned.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 290,
+  "out": 164,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000138,
+ "latency_ms": 2212
+}

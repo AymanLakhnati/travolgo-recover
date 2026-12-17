@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4, type guesthouse, and area centre ('in town'). Turn 2 changed area to south, confirmed guesthouse, and added internet yes (wifi). Other slots not expressed.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4, type guesthouse, and area centre ('in town'). Turn 2 changed area to south, confirmed guesthouse, and added internet yes (wifi). Other slots not expressed.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxQYKEAgkGAI4AUIIdGhpbmtpbmcSDAJxLSaTB3SrLS5eFBoMOTZT663P1mMhPYmWIjAERzhmNgl/ItZzELaE+uhrDIoDDoYqIYHbiO/P22nulSA3scau+HnfB7tSf/G4+3Aq4gW+fqrOgcLiQT3NpE/GdLFS9pTIB0XGcXF1WZXVWymVNC3+Q6yhH/MlxbxbmtPuFfOZSggu0Ne5uG5j41CKa6UNnddwXafI4ZSTjzLgpP7I7qhPUKRM4FpO/q5gPlvgV1TP43YvROsPWSRkWt6mVaoj5HU6La9mayevHMLoHqoNUAjHFN9vsdNkPk65uXch9X+0RDVWvmmk00qArYPyfrkRUjBeh87qgJ24pKagmcGpPu8v6EaGBAepAYASAsdjKvoi8unR3OceAaE8dCXKAFf6t6v625CF1/saA2KMBCkees619bXG53hxdkSj90qR4yzv0xjG7It67Lsg3bjv9GFMR0Gq7tvwMeunLm+yJ5lXHeDax/gSbICQW4fg5Yb07IqEDJTYdKpFEo51wpN+8HJpWlaBPccqZM6DZuNjJnL5HG6vqqKQUKY3Elkm+YR5XfhEciGgwZsur47FRsOoWYG9lY4+aga5c7vuHN78lqKI/f2717STYMJT4rLnkAxRjXSb8NEWhMs3IAetsZCi10cQzCo+i2Xo5rnrzyJfAI0158yX2srdh80S3korfP/zA4C8sdnxjbcB1ZbWV9dYclw2Q5OZyLFoepp9SkKnNtH6kQBG7IWD/shHLKLfFkLLqZEoRowCMqCbm9DsOa5z748ypwYiA2bwVk+dlfV6OylIvoH7+E424NL1csG45Ytihmzv3X2iYjufBS5cKO+vtcep2vyniqusFnTZcALQ/svr/X9r1CXCEyAmEMkYOHT9vMOURWhMb/VshPSKm+FQd4uuXrYGMAxE4XWlO5jiJSPvpOdcLZ/i1ExpitFUKm3A/haBR0vZzCN1pFMIlHH34jhzvaVm4NrNa9RsWM00mKmuXvE2cl7g5lZW4LEnuIMfeC6KPAcTQV13+qJEZOORGLIRc323nXJFTGSTencRWayTU0SCD5GvdV7KCvEnItyQm6xA/x/IYo08id/24IUQwcx2MeoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4, type guesthouse, and area centre ('in town'). Turn 2 changed area to south, confirmed guesthouse, and added internet yes (wifi). Other slots not expressed.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 122,
+  "out": 237,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000156,
+ "latency_ms": 2446
+}

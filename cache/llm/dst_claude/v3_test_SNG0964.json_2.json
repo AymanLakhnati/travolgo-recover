@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user asked for a hotel in the centre, so area centre. Turn 2: user wants expensive price range, so pricerange expensive. No type, stars, parking, internet, name, or booking details mentioned.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user asked for a hotel in the centre, so area centre. Turn 2: user wants expensive price range, so pricerange expensive. No type, stars, parking, internet, name, or booking details mentioned.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user asked for a hotel in the centre, so area centre. Turn 2: user wants expensive price range, so pricerange expensive. No type, stars, parking, internet, name, or booking details mentioned.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 113,
+  "out": 149,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 2532
+}

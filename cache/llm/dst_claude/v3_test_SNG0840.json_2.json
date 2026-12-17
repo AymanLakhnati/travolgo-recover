@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: stars 5, internet yes, and 'the hotel should include' sets type hotel. Turn 2 changes stars to 4 and sets pricerange expensive. Area and other slots were not expressed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: stars 5, internet yes, and 'the hotel should include' sets type hotel. Turn 2 changes stars to 4 and sets pricerange expensive. Area and other slots were not expressed.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS0AcKEAgkGAI4AUIIdGhpbmtpbmcSDBzXcLE8gWWk0w40WxoMfbfnOi4dPM5OM6wfIjC+3vPvAw7EqnygLtM3O0B3JSpkNin2jGJVdEjrWE1AVGLtt+9Pa8Tv8HprPSHgqngq7Qa91m0EpJ2u1pD6K5fb+clpC/2UzbUIs3ojnOli5yUQuItpz/AKrPuGDWCwoSt6syyZVvvEJtH6b9kHHsMVZz83Cr10A0thTfki8B13P0SuROUQVgSQFYFzeTK6SeiMPa3T/5x5vvOjBSvQte2x3WSvrT5dmJYDjDUzRkOdnO62n7OdjHFylrSnx1K1tccURixC1OeKVj7gRgrNqssL5oTpUaw/erMtD5z+BBFIi0SY50jwWnqIlURPTP8vLAI9/XuUTAanueHhCzkfop/Ky1IipRFCg7gpydNNHSqAtJhcTqQ3kfI7G4zB8EP6xvS8r0N7WhjnxSkgvbv/WWGXWQeU+PXT9Wtr2YDrlRf77sQGL31NYs/HnG3E0XWIn54PqpDuV8zdfrkFKYw9l16G4XbdqkLBtNvaTnj1ms/VoJQO2CBkBPwtkwOItGZcLi3wFLUsIUSg195hacu5mv1oAfvUYxVTPer7XHIUOtZJzsaaQYyasxOTDMwmCUalmHEEDjk38TDxNDhatjfzaTTx3H0zhtyCzKj3dQi443qoHdPFpS8n0vjNmkI58zUJvj8RfSYhoL7yiJUPC//987S+vljK5YxZTncLCFCYQ023jYcJ75neo9UCPwdbAOt4BCFSPTxqL2HqkakuM7XAvTly0l2ZTD0KcVAkbgtaUFEvo9eqY9liZjozhpWwR5rLtu4wSR427KGONy20ARswFi4Fcip7zszTLLIMU8n6vLgBBz81dPI4LI7G++P6HxVAd/M4jHqdtic5elGGOQx67J2k+HZrGQp0F4JzMn8U79xR0qmQKo/mRpBR9zr5f+ZhbpblreBIDTKn8Msb6qrlgknq2QvWLLfeVIm1gRbVtok/fBgzzMj1rIESnOPjKhrtvZPbSnVChSh9aJM4Ftn74JFV21eYWclM+PCIqz/W6sMjBIjHzNcn+44B1hAlhHJ2Ug5OGnH4hIGbygceMN4tR87wG6kKQs088yEyXKsw0l1YxFmaVW1zGXgPxtq10Wuckr1cX6/6M55+Xv6OBsR+6dqvYxLd61T95/+qtbo5YVGZrutCgDbJAaUb29BUh9inxuhLsG+HktlG4VX6y/MvjjDdqDIxhW99ckU9MmuH0HGrTTBGFBKQ/pFW2jLnXYGRxNccu8uZxXsBRABkkjXWLGhSGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1: stars 5, internet yes, and 'the hotel should include' sets type hotel. Turn 2 changes stars to 4 and sets pricerange expensive. Area and other slots were not expressed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 133,
+  "out": 284,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 2929
+}

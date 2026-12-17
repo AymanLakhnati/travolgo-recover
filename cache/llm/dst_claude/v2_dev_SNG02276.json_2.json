@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: stars 4, internet yes (free wifi). Turn 2: area east, pricerange moderate. Type, parking, name not expressed.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: stars 4, internet yes (free wifi). Turn 2: area east, pricerange moderate. Type, parking, name not expressed.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: stars 4, internet yes (free wifi). Turn 2: area east, pricerange moderate. Type, parking, name not expressed.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 142,
+  "out": 128,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1334
+}

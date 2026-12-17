@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 3 set pricerange moderate and internet yes. Turn 2 gave dates without weekday or nights, so no booking slots. Later turns only asked info or declined booking, so name stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and parking yes. Turn 3 set pricerange moderate and internet yes. Turn 2 gave dates without weekday or nights, so no booking slots. Later turns only asked info or declined booking, so name stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkwgKEAgkGAI4AUIIdGhpbmtpbmcSDLYRfOEClbBbJ0O9+RoMMy9cK9I8z/UlyQ2VIjDVU/DlJeqTFtGmxheEmvfMY4Ki6BqP2TwyaROsqHZqSPQKnm/yKVzka9TZuyWeC9oqsAeymxhfcz4f2fsIel7MBm2fqi8b9lfuNHSfZ5oZiphE43rzm4q+ytbqitNZz+OoQxqugZUgKDXM77VSGazEPh426KsNjk4B7c4ZywUzfBqSOMnTCvxDxlv10N4+Kp9j1N4ZjXfrrdaVOJ4EEpS1j2MDs8ohoYgNzU9S2olF2iwKExCMnQwDHQ5PygLAwIULQHyuSy4aQdWCWda6MH3CJ1czmwB93HWcmnnX1oq41MUr7z16dBjJYVav8qpMFwD51Z6GGUOAyF5f5nkVHUHThMaHr6FLXe1uM8aTlynuAeaIxYu32trMw+8EnM+2SvgpEzPAjVbvrp4OX4nCRn1uCh2V0K+43RHqaSi3HxZ2QopfQ/O9qiyeyiu2XkOgHIiWesvRBOgWrLQ3dxmOUl8/RWI2Q74nOiF//PvRk44fhJNSCtiQUnLsWPsGz2Joh8QaT/29TUMV/FkO6+tGgO36IjmKEl1ECFhBo5m3wbz9G1MFK3Y3gC6utDJ3x8mjcN+1KOp2syH6QHnA4O/Rh2suXMC3pFQzMwL1WberqhjEH55ORxm0XoNNvv2Lxanz7IJPg+omqo+TuksbOxcWc9/0GwcUizvbvb/9LwnME/8W9S9XtGEyjwk1ygR6QNOBiy5+DgKgdYzPbPfF1H2+j5tdWG8mD7j8F0ytf4bhMmf4rPQHPvKiL8sW5KlTmS2i7YYQQqi7z0qVQXBboGQ3Rv52moVP0/XQnEQNuG2roQl6J9HMZt5uX5UwdMg/9Onb6+oRhjNNfERvsBE5JMJtmL3yX1x1EBK3RuZ80SR6hcJ9j1SmBykgjsMgvtGxhVV6Yj7JrdmgwIY+GAM1HCL4SgfanE7X80e7QZRImSpBj9W9N2lucTfdFFSA1ocUHaX2vW8sFOYciqqW1Qif0olyT33DyCMZUHxTcAUcATF1/R7roxgfx0Eiqcclgm0qIrWYsoelaWj2SvAaSu4xL496loRqudX5CtjpYdmQ/B7sOXl8xJvJ0LKeATwN/KHfUNEYGuLaZr/0NZ2jWSHYpWuVN0YxSAV8d5JMvd2gobdtsYz9FOAb1WGWZS2RAFpMpyUFl9v6DYmJj6vmQcY3iqVVF56LGUTObxDgQXuGvd/zP/Q8daiKs7PjzhIfdrxLpTwz+97BPxng4Ww5d8YMjiI9qDJmV+exfXIYajUzub9DbBV5ZBa6YhsqRbX8UPavpXDZF5PO0VeMn7yLaDPTG/JfevgahiMBfZsFIX8TsAnyal03BASvphgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 3 set pricerange moderate and internet yes. Turn 2 gave dates without weekday or nights, so no booking slots. Later turns only asked info or declined booking, so name stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 307,
+  "out": 330,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000219,
+ "latency_ms": 2141
+}

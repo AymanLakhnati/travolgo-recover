@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked for a cheap hotel in the centre of town. Sets pricerange cheap and area centre. Type stays null since 'hotel' is generic. No name, stars, or other slots mentioned.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asked for a cheap hotel in the centre of town. Sets pricerange cheap and area centre. Type stays null since 'hotel' is generic. No name, stars, or other slots mentioned.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked for a cheap hotel in the centre of town. Sets pricerange cheap and area centre. Type stays null since 'hotel' is generic. No name, stars, or other slots mentioned.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 48,
+  "out": 142,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000101,
+ "latency_ms": 1898
+}

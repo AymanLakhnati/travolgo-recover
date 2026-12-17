@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 4 and pricerange moderate; turn 2 set type guesthouse, area north, parking yes; turn 4 accepted acorn guest house and booked 3 people. Rule values are all supported.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":\"3\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and pricerange moderate; turn 2 set type guesthouse, area north, parking yes; turn 4 accepted acorn guest house and booked 3 people. Rule values are all supported.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": "3",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 4 and pricerange moderate; turn 2 set type guesthouse, area north, parking yes; turn 4 accepted acorn guest house and booked 3 people. Rule values are all supported.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":\"3\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 407,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000148,
+ "latency_ms": 1753
+}

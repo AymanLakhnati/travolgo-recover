@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Cumulative: pricerange cheap (latest), type guesthouse, internet yes, area dontcare, bookday tuesday, bookstay 4, bookpeople 3. Name alexander bed and breakfast since system booked it and user accepted with no objection; user thanked and ended. Parking not mentioned.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Cumulative: pricerange cheap (latest), type guesthouse, internet yes, area dontcare, bookday tuesday, bookstay 4, bookpeople 3. Name alexander bed and breakfast since system booked it and user accepted with no objection; user thanked and ended. Parking not mentioned.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Cumulative: pricerange cheap (latest), type guesthouse, internet yes, area dontcare, bookday tuesday, bookstay 4, bookpeople 3. Name alexander bed and breakfast since system booked it and user accepted with no objection; user thanked and ended. Parking not mentioned.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 698,
+  "out": 201,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000195,
+ "latency_ms": 1586
+}

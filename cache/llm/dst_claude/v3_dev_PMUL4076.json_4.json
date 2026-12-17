@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named kirkwood house (name set), then booked for 2 people, 5 nights, Friday. No area, price, type, stars, parking or internet constraints expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "User named kirkwood house (name set), then booked for 2 people, 5 nights, Friday. No area, price, type, stars, parking or internet constraints expressed by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named kirkwood house (name set), then booked for 2 people, 5 nights, Friday. No area, price, type, stars, parking or internet constraints expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 195,
+  "out": 138,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1939
+}

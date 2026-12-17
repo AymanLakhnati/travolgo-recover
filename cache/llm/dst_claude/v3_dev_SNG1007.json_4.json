@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: no constraints. Turn 2: pricerange cheap, stars 4. Turn 3: parking yes. Area unknown, type not insisted (hotel generic), no name chosen.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: no constraints. Turn 2: pricerange cheap, stars 4. Turn 3: parking yes. Area unknown, type not insisted (hotel generic), no name chosen.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: no constraints. Turn 2: pricerange cheap, stars 4. Turn 3: parking yes. Area unknown, type not insisted (hotel generic), no name chosen.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 160,
+  "out": 143,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 1879
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names the A and B Guest House, so name is set to canonical 'a and b guest house'. Turn 2 gives booking day thursday, 7 people, and 3 nights. The rule engine values are all supported; the system's area and stars are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names the A and B Guest House, so name is set to canonical 'a and b guest house'. Turn 2 gives booking day thursday, 7 people, and 3 nights. The rule engine values are all supported; the system's area and stars are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names the A and B Guest House, so name is set to canonical 'a and b guest house'. Turn 2 gives booking day thursday, 7 people, and 3 nights. The rule engine values are all supported; the system's area and stars are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 277,
+  "out": 170,
+  "cache_read": 0,
+  "cache_write": 2694
+ },
+ "cost_usd": 0.000449,
+ "latency_ms": 2673
+}

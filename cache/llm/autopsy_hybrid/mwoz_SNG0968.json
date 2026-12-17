@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"It's a 3 star hotel.\",\"lost_revenue_mad\":0,\"recoverability\":42,\"summary\":\"The customer asked for an expensive hotel in the south but got a single 3-star option and no alternatives, so they took the contact details and left without booking.\",\"reasoning_steps\":[\"Customer wanted an expensive hotel in the south with free wifi.\",\"The bot offered only The Lensfield Hotel; the customer checked its star rating.\",\"The bot confirmed it is just 3 stars and offered no higher-end alternatives or dates.\",\"The price flag is wrong: 'expensive' was a preference, not a complaint; the bot answered every question.\",\"No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 MAD.\",\"Recovery is moderate: interest is real, but the customer likely plans to book directly.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "It's a 3 star hotel.",
+  "lost_revenue_mad": 0,
+  "recoverability": 42,
+  "summary": "The customer asked for an expensive hotel in the south but got a single 3-star option and no alternatives, so they took the contact details and left without booking.",
+  "reasoning_steps": [
+   "Customer wanted an expensive hotel in the south with free wifi.",
+   "The bot offered only The Lensfield Hotel; the customer checked its star rating.",
+   "The bot confirmed it is just 3 stars and offered no higher-end alternatives or dates.",
+   "The price flag is wrong: 'expensive' was a preference, not a complaint; the bot answered every question.",
+   "No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 MAD.",
+   "Recovery is moderate: interest is real, but the customer likely plans to book directly."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"It's a 3 star hotel.\",\"lost_revenue_mad\":0,\"recoverability\":42,\"summary\":\"The customer asked for an expensive hotel in the south but got a single 3-star option and no alternatives, so they took the contact details and left without booking.\",\"reasoning_steps\":[\"Customer wanted an expensive hotel in the south with free wifi.\",\"The bot offered only The Lensfield Hotel; the customer checked its star rating.\",\"The bot confirmed it is just 3 stars and offered no higher-end alternatives or dates.\",\"The price flag is wrong: 'expensive' was a preference, not a complaint; the bot answered every question.\",\"No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 MAD.\",\"Recovery is moderate: interest is real, but the customer likely plans to book directly.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 712,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.016444,
+ "latency_ms": 7351
+}

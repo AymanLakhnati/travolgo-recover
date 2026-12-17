@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"Please let me know your arrival day, how many nights you're staying\",\"lost_revenue_mad\":0,\"recoverability\":30,\"summary\":\"Once the customer agreed to book, the bot asked for their arrival day even though they had already said tonight, and they backed out without booking.\",\"reasoning_steps\":[\"The customer needed a cheap room tonight in the west, with 4 stars, free parking and internet.\",\"The bot confirmed the Cambridge Belfry met every requirement, and the customer agreed to book.\",\"The bot then asked for the arrival day, ignoring that the customer had already said tonight.\",\"There was no price complaint or open question, so the bot's misreading is the only failure on record.\",\"No price was ever quoted and no budget was given, so the revenue at stake cannot be estimated.\",\"Recovery is unlikely: the need was for tonight, and the customer said they had the information they needed.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "Please let me know your arrival day, how many nights you're staying",
+  "lost_revenue_mad": 0,
+  "recoverability": 30,
+  "summary": "Once the customer agreed to book, the bot asked for their arrival day even though they had already said tonight, and they backed out without booking.",
+  "reasoning_steps": [
+   "The customer needed a cheap room tonight in the west, with 4 stars, free parking and internet.",
+   "The bot confirmed the Cambridge Belfry met every requirement, and the customer agreed to book.",
+   "The bot then asked for the arrival day, ignoring that the customer had already said tonight.",
+   "There was no price complaint or open question, so the bot's misreading is the only failure on record.",
+   "No price was ever quoted and no budget was given, so the revenue at stake cannot be estimated.",
+   "Recovery is unlikely: the need was for tonight, and the customer said they had the information they needed."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS9xEKEAgkGAI4AUIIdGhpbmtpbmcSDCKVVgKvV+N2JFTiyRoMnkxcbTKEjPIrCw35IjD+Cy3sjpTFtUDlkCjp4148r6iTjzR0ij/DD2SXqn7wAOmgBYSsi3nZQRDiafBv7doqlBFid7JJBaPfzktrgS5S7HPB8RjBDX9Zh6719of7ir1PvbRkw/LVayu2ylKaDKQNi97l+3faEz/uxpknYT9epen7vxd8yLwz9Ssp5a4lVS0ZUGg0qR5NS7z6gTJh2BNLm+PVOIQmb/+ysQgutRCuodCudEboVbX3+9Fjr6UgkiguymVHnDWdtQrWJeX8muyIAzY40GSQ/bJIcgrEetOrMtFPUcdDmMAXUvdM1+ToXQ7SvETvDoCnSU7MzNEDCypSS1SyPL5nrPULj5oEP52aKaGSNlnuAVRePcjb3FLS5ngfiIikNPont4qi1/EI+wQFukdfoAZEQuLzjzypm2PGTRENKkQaVi7wn/ZYu570N3AtYLGC2L6Q5S2fIDgSlmF3dPW2yZibshXiiyPiY0Zmhc5jKd4d6PFjAtYdvzN/EUswquwI37VNcW01SsORmr79qNhoucB5w7qhTTHoK99NBcERRUlO+ElppAlpvKwVQqeTEwP+n+SLz10Pen0QRF7LUsQfWCZIq7qL8wSkZWqXEQ1a6ZOKghtKGvz6OJCMwoLKXtUHSREkS+uftxY9/rTkK6wvza3w2zpeYi3Bs9LIOfCrusjSdSn205LWKWcIvzadXXh89BwsJHeRG/1xH4lcQ/ss9s+Qfh3uYh1e4a5J+eCuwFaTg+9Ap7RSUyNoHXSuhF1V9fd7p/8PvJZNFXQboT55myqkS8r1vwvO1+ugfswWgd5idpKPClg7ItCnU1xgRiikXx421Q1fnQzG5eCI59ilRq2i0C1LRlLINsYYIbKxq3Asl5AzAWg3uPUkum+4mH4v90sph8h+OmoYOLTr1TBRn4gq2dcb4hDvEO0s5wdDrvlaeooq3Qd81g2+hcNOPxSSnWFRtnLhxy9inJZ5Cyo0Kq1pOe8LBvj/yEL2L1tFj5iJBpqmV1mKCWEIExr/1CkoIcsle2G46q/nMliXdR2MASUpvC9NGfIhpmQOEcmz+JnYZPWWqWvad8WZiwXQFGeBd28wxZ5usgjE2kDsyEpxOZp68gRUGlIzDJxD7SPv/0OWLWc7iCNbbNw6e+4c8jN7KsdyXVgRmZBnI63FLwwva4f3E1mmUw18/zfphvXrdNAXLmqKgitiUsHd3q/BS0aiKxpJGkevy7TY4CCq653+Z10+uxXPeh5ZleoiMhDvD2FI69gi1a9fTfvZT5OSF5U62E2f+i8BJcbVxD/yWkalDj6CR8bVcNQmSaxbgsC/K5tZ4dY/6gtNt0tKXAgEnZHfAFQiHPivbP5Q24jZjOla4FwzjgD7OUOhIkrsk3R4pm/+x1NRO/i9ah1TKKE4bkp2ZnLoC6mEVCYJdIRBhAcib0MwpRa2F9yXcp7r2l9v1VoSTVRPloysJBFBmbwBaUKEClPN950rYZkJW5qlNauPl4OhRDoRzoUwDsmEZFkLYEyexFHCuMoV9FLXFv4hi32tFs1gncvRtDy2Lu8/gNhXhEQHneGywF4/Wm4l871chkTWt24tXXAUYwBOMldbQqRkGRG4LntF+I3gDcQpRVl4TU9rwrhwDbN+wdrtnDluu+tj1deTabARbKYMLPDdQ/XQ9Nf4BXjW4tCPPb3qiMMsUPFyOzLFDy5hxVC49fnWomR7ugkAglydSUGGd56QkwmqP7preH34Kp/LmA5vZjBW6DoZKPdUmFMuaKecU2g6bBOttVwtKouHdOggvCVZIxJb4S6Eu6vkj84JlUlqxqskyA8sn/u9vy5JvogykE/XvMwSUVuAmnXS8iHBb/+PrMsZfl0iHzOyoDo6vSDLShe7idHODp/Hqt/8uW8aqf3aaxlnf24UuBAeygczq+z8a8U9fnmYB2gVIR/TiuK1kbmk2k0+Fna/gIVR8Y+wHINlfdykaKJNC4sH+peq2xMghx2tcEQ26ROfO1jk7Jw9jYlgXtJtlxkmT+hbq37XNS5HAshtAM4oU51hXwR5hRnOB+QUtQc8mYUmpdtHHBqHtKk5obkkUOEEWorMesRXmO+vuFOwCgd745729wDMsdb9tVLdhYYWOUzsDe2FgjDzaamW7JXUKGjRU9deJNq/0dW3rYi7rLy6PJMmHBPn7pNrVNJfGCuL13KOvafdcgqyCesoRmuB65ojdbKJpLC6vTnqBBEj51UPmDXkFi4/30jLI+BjIYJjQokn+enJ28Qk3OX8O0G86LlqvUdUjs+XhCzxrToCfMsc3eAa8r945UuZRfViRp6A0zErKoZhRTRXM0oz9RGZRSLAChYdGaAeskeyV+pEI91x63baixroB14o/idoJjWh9wLIFUgMWPQBS0r3OdMalfXLdUYYpuUuGkyOlL0BmZN33HE7sH0ye0OMk2u3V9FebtXqD7ttMaVx/o//03QIi9SpQOcV2scd7RARsQ9oMKjSxqdVl9GyM6PPPhRvh2D+oUKnhnnRNrIimXMCFgk1P9W3sVFR54Y5YqKyVv35ex76nzguMsN5OjUltdeEoj2qdOmAVY12/5OctZdHW1lGEoc9WzGJlmLF2xYsklP6JbwYy9RNT6byUAmef9Eh7AIA/atckZSyVlfoI/yCTmoceUHk/sws7tRHK5xte+TuTcAKqVL1Julmm+J/5GIzF+ZqP8Sv2+bPRdo8dxM4APmrvI8U3aB8iU/8ewyebSr54BrDqVP+J62nTMtJsYshRTG3wueTspAQft7LzTlnRvLC5U9WZZ13EiiqXc6Ay2cZzoppAsJJ4AGrF9PV+xBS12jppor2/lrkgtRT77Jg9cW0MeRn6llPaAE7WEDqxRXUveSdQi8OmzZksJWLriJDp6j2/F+Qv6IfcuckXO/nKSqX/xb1YubLXwdXqjFhEMAHUyJV2RITYnjm6dB0wMd4UX+cHo45Y+lBK7dn+/Ls/S78P9q/74JtdaCIlc9x3U+oYhNWQ057ZgIfLEA60LCc85EYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"Please let me know your arrival day, how many nights you're staying\",\"lost_revenue_mad\":0,\"recoverability\":30,\"summary\":\"Once the customer agreed to book, the bot asked for their arrival day even though they had already said tonight, and they backed out without booking.\",\"reasoning_steps\":[\"The customer needed a cheap room tonight in the west, with 4 stars, free parking and internet.\",\"The bot confirmed the Cambridge Belfry met every requirement, and the customer agreed to book.\",\"The bot then asked for the arrival day, ignoring that the customer had already said tonight.\",\"There was no price complaint or open question, so the bot's misreading is the only failure on record.\",\"No price was ever quoted and no budget was given, so the revenue at stake cannot be estimated.\",\"Recovery is unlikely: the need was for tonight, and the customer said they had the information they needed.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 469,
+  "out": 935,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.021428,
+ "latency_ms": 10029
+}

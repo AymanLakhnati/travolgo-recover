@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am not quite ready to make a reservation yet\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer gathered details on the Ashley Hotel but left without booking; the bot never quoted a price or booking terms to move them past 'not quite ready'.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also free wifi.\",\"Bot's 'No it doesn't' to the wifi and 2-star question was ambiguous, but turn 5 later resolved it.\",\"Customer declined to reserve, then asked only for the address, postcode and area.\",\"Bot answered facts but never gave a price or booking terms; missing info best fits this no-objection exit.\",\"No price, nights or budget given, so revenue at stake is estimated at 0 MAD.\",\"Lukewarm but friendly exit; a follow-up with rates and availability could plausibly convert.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "missing_info",
+  "evidence_quote": "I am not quite ready to make a reservation yet",
+  "lost_revenue_mad": 0,
+  "recoverability": 50,
+  "summary": "The customer gathered details on the Ashley Hotel but left without booking; the bot never quoted a price or booking terms to move them past 'not quite ready'.",
+  "reasoning_steps": [
+   "Customer wanted a moderately priced stay with free parking, then also free wifi.",
+   "Bot's 'No it doesn't' to the wifi and 2-star question was ambiguous, but turn 5 later resolved it.",
+   "Customer declined to reserve, then asked only for the address, postcode and area.",
+   "Bot answered facts but never gave a price or booking terms; missing info best fits this no-objection exit.",
+   "No price, nights or budget given, so revenue at stake is estimated at 0 MAD.",
+   "Lukewarm but friendly exit; a follow-up with rates and availability could plausibly convert."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am not quite ready to make a reservation yet\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer gathered details on the Ashley Hotel but left without booking; the bot never quoted a price or booking terms to move them past 'not quite ready'.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also free wifi.\",\"Bot's 'No it doesn't' to the wifi and 2-star question was ambiguous, but turn 5 later resolved it.\",\"Customer declined to reserve, then asked only for the address, postcode and area.\",\"Bot answered facts but never gave a price or booking terms; missing info best fits this no-objection exit.\",\"No price, nights or budget given, so revenue at stake is estimated at 0 MAD.\",\"Lukewarm but friendly exit; a follow-up with rates and availability could plausibly convert.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 497,
+  "out": 722,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01728,
+ "latency_ms": 8251
+}

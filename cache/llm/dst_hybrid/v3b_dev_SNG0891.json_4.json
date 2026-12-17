@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set pricerange moderate and internet yes. Turn 2 set stars 2; 'not really' on area is not a dontcare. Turn 4 set bookpeople 7, bookstay 5, bookday friday. Two hotels were proposed, so no single name.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"2\", \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": \"friday\", \"bookpeople\": \"7\", \"bookstay\": \"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange moderate and internet yes. Turn 2 set stars 2; 'not really' on area is not a dontcare. Turn 4 set bookpeople 7, bookstay 5, bookday friday. Two hotels were proposed, so no single name.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSxgcKEAgkGAI4AUIIdGhpbmtpbmcSDNQgBg7E21FkkBBFFhoMM/092YWDBfSmBYM9IjBwZmXEvj32+nnyG8a4sk1g4x8Q+SZ1mMmD4mOMm1xdDxT+vUXIglIXhFtVGXHxymQq4wbSNvOrzG5Al+ACCsmdzjNQam3ki1MWIuRukKf8iofliWP5JUDGOp4cYBvRePKCYZuvnF1mUZJjRfAmZfDR3MDHq24Xm6rRpfBc8e5EQwdbLemoQytvRey1ADpQXlNW2ePL2drF9RprSQnUbX4EboJuQb4OTQLeLrdTtlpvh7HXyQaSLrQBG25ssDvgIP7zP651E99J3F2hgphgIUW3q9iMM/AFFvwvKuzZ8gMxIes5aJJa0jT46xIrePgscuZI6N/P9+EoWJeV9giHHRwuVtn8y8Jnpnk559G+XxK2t3xQbrASw9mZBe1HTXVnScSrlvLS1aekHft4ThDDb3zSxVQzvvU7VTJ04eYYQLz987g3uj1QefIyTDD9InRsBilP1TKXADzWooBH6sHMyfhpG2GCBd0m0TwTvrCwxbSGFSbrfz8GY5HIaXJf44xqN369hcBeXFFoNWUw+ZN855Vzpo6S3d2Tn/pApX91Sa49RsfpOwT7bb8SANMXjinDiEN3XFAWdb+6ALzUArVzrWiCMxquR48NJLrwZR9NmsgsofmmPEd08wX4eZvreH/TiLsGIWWxX+rsDB0lQSY8PGR5jE1vkQynCGEJnmmhP4vYV4GdUmwxd8qAAUnpwsSspiqDFYDXxHZvv8Y4qhEUDbzJtam1Kbq0VH2jHHabt/QZ62pBeB/bvQPHgCwt1M+lo3Azu2AuzyuPCp5crTbBgTgLYFJDj5BtND0VCYjNywYA0o/WN2FGyXNRqnWKSZbzhl0y4TaWa92lLwayHM/GNzyldhc8XqeeJGT83KUQJ7/oaOU+zTEzKMLUB+DvE2607FOBAL1WR+wmA5ngYl/MNJIhgzPS7FUCfM8c9mYc9rFqaVqQPWbc3NyW8149R9z3Djp+3+kgtHoydaUt84n7jgQsZr1jFfIPi87J4o4tteKveOf3Q9Cp2h2BT6ybf56ofVI1soOlFiBYSfBWZgM+UMat+cXNju4QCjxT8IFcIFWh5hskC+hXhsehg58lqG9cgo7hEKGSJ90vn6RdrNfqDm66AJFOaVUXS7ex6UNd6/RKk2feYCN5Mmn8NMsok0y7k6OBgTbP8tvr9/Ob+fLUW84Ulj/X5DFc0LyRLu7txRCz0hbkIL2VhL8jUt6S0B/FnJ4kNtNsSM4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set pricerange moderate and internet yes. Turn 2 set stars 2; 'not really' on area is not a dontcare. Turn 4 set bookpeople 7, bookstay 5, bookday friday. Two hotels were proposed, so no single name.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"2\", \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": \"friday\", \"bookpeople\": \"7\", \"bookstay\": \"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 399,
+  "out": 309,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000222,
+ "latency_ms": 2016
+}

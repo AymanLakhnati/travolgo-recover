@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 4 (later hotel-ish), internet yes. Turn2: area east, pricerange moderate. Turn3: parking dontcare. Turn4: carolina accepted as name. Turn5: stay 1 night. Turn6: people 5, day wednesday, stay 5, later changed to 1 night. Booking done.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn1: stars 4 (later hotel-ish), internet yes. Turn2: area east, pricerange moderate. Turn3: parking dontcare. Turn4: carolina accepted as name. Turn5: stay 1 night. Turn6: people 5, day wednesday, stay 5, later changed to 1 night. Booking done.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 4 (later hotel-ish), internet yes. Turn2: area east, pricerange moderate. Turn3: parking dontcare. Turn4: carolina accepted as name. Turn5: stay 1 night. Turn6: people 5, day wednesday, stay 5, later changed to 1 night. Booking done.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 451,
+  "out": 207,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000174,
+ "latency_ms": 1666
+}

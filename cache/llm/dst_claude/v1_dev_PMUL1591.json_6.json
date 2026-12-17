@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: cheap, east, hotel casual so type null. Turn2 asks parking question, no constraint but earlier turns set parking? User asked 'do any have free parking' - info request, null. Turn3 wants parking? Not stated. Turn4 accepts Allenbell: name allenbell, 8 people, 2 nights, thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn1: cheap, east, hotel casual so type null. Turn2 asks parking question, no constraint but earlier turns set parking? User asked 'do any have free parking' - info request, null. Turn3 wants parking? Not stated. Turn4 accepts Allenbell: name allenbell, 8 people, 2 nights, thursday.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: cheap, east, hotel casual so type null. Turn2 asks parking question, no constraint but earlier turns set parking? User asked 'do any have free parking' - info request, null. Turn3 wants parking? Not stated. Turn4 accepts Allenbell: name allenbell, 8 people, 2 nights, thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 225,
+  "out": 197,
+  "cache_read": 0,
+  "cache_write": 2338
+ },
+ "cost_usd": 0.000413,
+ "latency_ms": 3332
+}

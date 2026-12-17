@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user gave no slot values. Turn 2: user set pricerange moderate and said no free parking, so parking no. Type stays null since 'hotel or guesthouse' is not a preference. Area, stars, internet, name, and booking slots remain null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user gave no slot values. Turn 2: user set pricerange moderate and said no free parking, so parking no. Type stays null since 'hotel or guesthouse' is not a preference. Area, stars, internet, name, and booking slots remain null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "no",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user gave no slot values. Turn 2: user set pricerange moderate and said no free parking, so parking no. Type stays null since 'hotel or guesthouse' is not a preference. Area, stars, internet, name, and booking slots remain null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 114,
+  "out": 162,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000117,
+ "latency_ms": 1575
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set type guesthouse and internet yes; turn 4 set area east, stars 4, and named Acorn; turn 6 set pricerange dontcare and bookday monday. Kept all rule values.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 set type guesthouse and internet yes; turn 4 set area east, stars 4, and named Acorn; turn 6 set pricerange dontcare and bookday monday. Kept all rule values.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": "monday",
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSuAkKEAgkGAI4AUIIdGhpbmtpbmcSDOTHJleS7FgtxFbjPBoMDDlFqC8uWOBXAoO6IjBjNVJSSw2qSayl27noaK/jL53sh9JLsk3c9xrNme4EcwxO5Xd4F7rwk4yuDc9SSHcq1QioE0RS2DdMCUWX7K3QB6CW44RyT/c2NBXj/zpINN3dev6uYGdyWaHQfU3Qeb6Ym1THQbqs0Adyhqb9sWZj4ndh0toQuGHFqYQ1l+c6mzgcB/0CHLzNkbZWUMWo4J4uPuRw6/tONGDP7K6uPzHjOLiFKtkOGO/0XvNqD0x9OXsHB/xl17Dp4rVpyFhb+wpJfDiXoInxRtKldcH/hDTlFZPW8jzgg7MgjAQ12ZtvH6B9baezP/zQ/m18nEMdrEubeYZUL6ySFqefn3y8+wBPUnhG1HzqMJZMfAiM6hwn4NM1CiPvtNxNJmyOuqugzkBttKsoZBPZ7be8QC0zR3wDskpBd3zwvtm/1DWgF6LwrKDzssRbril+d4kAtht01N+sQ6BkqT3tOB2pmzObNvvY9x64ldtV7ReR9mZCiruckPAqc9lmi0e1s9Ty0In2G/GEn+9QJxkfw66f5HO5anl8NEoCuaUGEIYxppXhwoUoJ05j0D+CbJpBCpHtfFOml2gsCtb5d1SyrZMstutW/7TCZmuL+kCNzFawQPOLaUlremlCA6P2+chvLE96mO3j8hJGMsOE+k6pWaqAGgdMaGHlZu1mj7wSc+tofaUO/Vt9+zEULRUN8c8p9QKcXUqMY3fjxSyY8xRJLIL3gGxtVJxwn7H6Zj09jt3M0oNzCQsHTN+OJvfIOECO4eeMC6GQ9HQ79f1cKvUm0FWO6SKZaoWlV6rgUnj6UFhUkekoh59AnaP+n77EMjGaG++LSfCVvcIk2o9wm60OsvjxZdKjqxAdtPKxFXp9T+KZjA2gVx8/IG93PN1B1rjYs6AIt/G6C8HIcAd9OwndrHoO4KzSdhEU/WHnLWF0Y3FAsuvcIMXQHiJZ3jgikNei1BJluJ+KYi3LqCTSKZhTcNnjZyjL5E/3Bf49PWHtZEkR+aV8zn5WHWcPO/q8yBWatLitKS8yuq7j2DG2k9i5uCaDEwVwByJXnpKH2XQ3oz659y//A6zk968QpVDvh06h/53NWiv7t3bJzkqzuUtdt1vME2Qf0O5HX/d8ayswlwyz3NwTZJvYq4MZ3xDHumQ3stxeoTtCb3TyX9tHq+0yzuTySzuTfkisOOiknUIch3uwrLHy+Z4iBTnQBt6kMwTpYemiSX6+z3H94ek9bi7nrWcz+6F1UG2KSopjyf/BIcYdFZ+o7PikKtnC84mGWKuw0Iashy4oERsZE5mL0trg9MkdaV8gDxBbydRlSNBY/mnIGEe1yzx/NhzgJ+DzMXei9LGRyNUvxt1NQj/5v5hRlq4AH1iMebR2IMdwxK/e6Fxuj7eok3cCNG11ckziHks59i+VOnwPOITDjXxe/4cpQruDdTHFWCimogxdg3C/e8jICRQsrAbVIVQU6a56Hpnyh+2JjPI5HfKSVzG9FHLbezFQHy4ajSgEhg24NCfDe6+Xlr1Tv6+mNR8TOEchy+ruHHQ5inwd7mgQlj6ha3dlyxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set type guesthouse and internet yes; turn 4 set area east, stars 4, and named Acorn; turn 6 set pricerange dontcare and bookday monday. Kept all rule values.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 489,
+  "out": 370,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000261,
+ "latency_ms": 2631
+}

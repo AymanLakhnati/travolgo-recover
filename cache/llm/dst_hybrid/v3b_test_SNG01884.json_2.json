@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and internet yes. Turn 2 sets stars 4 and parking yes. The rule's type hotel comes from the generic word 'hotel', not an insistence on a hotel, so it is removed.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and internet yes. Turn 2 sets stars 4 and parking yes. The rule's type hotel comes from the generic word 'hotel', not an insistence on a hotel, so it is removed.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSmwcKEAgkGAI4AUIIdGhpbmtpbmcSDLwQSvkqmMgAkDYH3hoMNfI2FHQ6d8wi6ktgIjDYLsOcq1vAapzNicVW51H26tr1hHTPNTEVMRW0uUFMNshqBkfuR7XbH6MJDJhcKNQquAYTrFJLMdZ9o6uPlLzIRAFfo9Nfl554RCxSFzdYg4jbngfEYwvEK0AkoS9ljVux3yOukEoldU3lXUymGG8xc9KD9PAZ4sgBuSz8bR1kOBJvypqudDZueafPJDem8ABgOJgA0qCOuJY6eAIkTj0CkpSk/tO8Y9bZq4XuwEXLS46s4ydIBVrHZ9tnLEN19Jr0hloxgbTZFpw4h8RjSRJKl5i5wqA4Pa67VKUXgdS0M8+3og/WT7vC1lStpMgnuAGCEj4AUjFi1QA2yG9ZlNLiy4ozHs9pzXDy2cqoUDbBYvhA3Wj18xaiCyw/Pp27s1kM3ieNHcsHtgWdK6zPOoax1lasA/XKZFJ5CdhqKOfIedslA3DdsBlnZzTHdG5okbAZGzV5D1CKPSBALyuxz5vDVysW/j/qLp1R69CLeKCNyH4l0IWrlrK7FCxwsvqSfJ404FiUWYXvlIUTd1Blg41GmvRWh7zmigJuSVb/mBPasVZLmHigmGMeo4lm8Mi5rvdViaW5Lbr8+rqxTg77irrs7R8n/KQ3eXuCEwiGo65iAsKI4CjnXtiSAXiXxeKjuZedin1c58fOWp+hshM95lkGNv0llUoUbPSoTAbCvPovz0DcGlmbAmqmkvP0R1QvX/kpoV+9riAn/UrScK3q+1/sqAYcQfvabMxYo2TGxCNsDkxosMh+0gyt+oqVac1rn4MgRhgmUZg2dlTfTkYAeNNVVjJNbZFXY0U8DXynuSzIXPjBfdjSW8FPYbkDLHjRrBeaTKggjvOT96k594YpgVsAXUjdIaCpfzZi2pI5IOJjE1XTQOlOVKOEWvl0UKH6HPNu6mrwc/2sEsbqwdF71CBT02IeWyb/FsEvNr9pSFwpxmyttIK8Vlb3rpv9FTSBlt7p/YtFIHZhAeST8xZIRdSE4/nKRv1OgtAnsnrfzLcgBoZ49cIxj2r5DyC8vnQmqKQy96Bzm1/wH0NpJ3WWOCOeRgEGIoZg0ktCHMO0oBOyJefiRfzN8fLGp/BPdpvfSKcrmivErkE0Q4OrSn6vF4HO+uB72+ZZBh49QvqiPz58wZ72rup7a49E00oml+HSsa8rttjsKjr+7zSyahgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and internet yes. Turn 2 sets stars 4 and parking yes. The rule's type hotel comes from the generic word 'hotel', not an insistence on a hotel, so it is removed.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 261,
+  "out": 252,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000179,
+ "latency_ms": 2634
+}

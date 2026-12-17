@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked info on Huntingdon Marriott (name set), then requested 6 people, 5 nights, Saturday; later changed stay to 1 night after failure. Bookpeople 6, bookday saturday, bookstay 1.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "User asked info on Huntingdon Marriott (name set), then requested 6 people, 5 nights, Saturday; later changed stay to 1 night after failure. Bookpeople 6, bookday saturday, bookstay 1.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked info on Huntingdon Marriott (name set), then requested 6 people, 5 nights, Saturday; later changed stay to 1 night after failure. Bookpeople 6, bookday saturday, bookstay 1.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 272,
+  "out": 164,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1334
+}

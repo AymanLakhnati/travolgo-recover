@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants free wifi (internet yes) and says 'a hotel' generically, so type stays null. Turn 2: user sets area south and pricerange expensive. Name, stars, parking, booking slots unset.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free wifi (internet yes) and says 'a hotel' generically, so type stays null. Turn 2: user sets area south and pricerange expensive. Name, stars, parking, booking slots unset.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1QYKEAgkGAI4AUIIdGhpbmtpbmcSDOm3+8GVdJYA8Cx1ZBoMPAKbJribF1RFCs4+IjAnAfVR6nwSre6rKhnd1gP2+WXZpznSCyjuOp2Guw6ENh+By+hemQeOOsT32yZjp1kq8gWo47o//kY20I07JldOnKKTMt5p713q545NTeXmGfyxIjXKwVYEG6emOpfYrmo9CrBo8WMN92sf7K+ZYGBBvHVvBaA3VYkkGe8mbqKBxohEnxbBHq4laCM/Px+ayyBaohQVE6Y6WX8ZSOERf7HHKATGVlsuiZgZl+08XTdhbX5LRu6t9bwhVlHrMN05TexmcCZ9IGKLnO0CYhzO34SM+sFIRSS0tAkxTA3HdgSQga/5vhRqqMYDUbVbM+XhPf91WID1HVRrCh6lm/B1URIycJej2BfNlYB9Irm3DgGWd5yIXNLBLG7dVBI/jIfmz73WBQVgHBDhvCvJoPciGKiQRbd4CDnTA5dAIWeXB/FeS1AmnXOyLHNMuDz/c1Kcck/woOP9SfwWpLbhDvuSFEI+7iBDoM76zU95aYBb37ZkpcFeD7yysui2Pm3HiPVHt2ZMA69mOVMwLxm4QBoWtJxqbCUfvG2nxnEznGmbgzwvcuCFBpvc29ivN0WzGgh0ezF2jzHrirWmeaZECgMB1ZB95K7FSmAFbhOFKCReTVhRVXQCuIdeNoQbCSrwk7WCbKvMbxgFetSmysXDi7Wr3njvGDvC+OnEYhq+Pk5Cq9vad2FwDnsI+IrG/5UtjwMvsHFjV5AK9fTLUlTfEQIxWCEIePF3eXiRgrONzHUV2EyXTzq/D1IRhMUGZciWkO2Vq5iDSLbh1iJ7/Ur+lEWnxvXOIJe7255g065lptVZNDJj4P1RGfMHWWVJwLTcHEXXusFHbimcxx8FDZum0JwLkOg8PD71M2tyiNAiZv7STRPdRA1Kzbn09NxKsNrW9IfSTUC/4+OBW8pIqpVGajk0Sv4/es4S2SeMzJ9oOAzV3Wdow7JAOK6NP9dBhmGytaduH7gyMWbWOshRukbL4D2r8qgbIJm1UtgfVqLizVDiNeFojVpxzYIc9xqemzen8YgllsSeAN0TEGmWIsJdqlRb1r0dE1YEhMCBkponqTaiB6oKwrZp1EPkGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants free wifi (internet yes) and says 'a hotel' generically, so type stays null. Turn 2: user sets area south and pricerange expensive. Name, stars, parking, booking slots unset.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 240,
+  "out": 229,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000166,
+ "latency_ms": 11279
+}

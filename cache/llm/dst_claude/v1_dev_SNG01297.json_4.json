@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet=yes, pricerange=cheap, type=hotel (\\\"the hotel should include\\\"). Turn 2 set parking=yes. Turn 3 accepted Cambridge Belfry as the booking and set bookpeople=1, bookstay=2, bookday=friday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet=yes, pricerange=cheap, type=hotel (\"the hotel should include\"). Turn 2 set parking=yes. Turn 3 accepted Cambridge Belfry as the booking and set bookpeople=1, bookstay=2, bookday=friday.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQS2AcKEAgkGAI4AUIIdGhpbmtpbmcSDIKulSzt2xbUz5ZTJRoM/6SI2gCz+MiEXzJsIjCUA47nqsrpAAd4Pr2SXu542Cu+qT83ny33uI9rjRo5Pe47u3lubadqe6P4s/+IUsYq9Qa78AsSB3QfX7j1F9h08XSLdDpukNL8PGFh0LqDfX7Se2Yena4o2tlSS5/FWyMwL8cYBJjFgwuOrTyW7resNjZzfnBMGuQZbScgt0/qIYVw/FgYiCi8tcKP92+AuWPVxdOHl2ql14R01CJCuhRYfnDMS0XYqXCi+vGbUE82vQLfTzOURnvmhYHVWa5v/LO2NjVi11oXvAcYWdKiV7vYUTZ3G9+SQ69gts/slNRGYHqVtGihas2Lx2T4o2HXOYzaazZ5CAv3x0l+T6FdXvLiNH+o/81fHlhb2B8pdgUROf1zTJrU8U7RGp+T24px/95d7Hrj5MQKkzb+ozzbMMTNmXGe3FpOEKB92Q38yLrjgHikUQCuO+SZAJcQBiM05BzUoXUrOwnUFhdFrfio5A5EQ9/WoXAg8XbrqfFX2e4HNtoLqqsRr3RMzquNrf617XytEA9zg42sKufoY/dcO8v5D9ck85DWuU1+Na0TrK+ZaCgT1aFnZOJ8mPMRmbHmS75gQJT654PjUFAKq0ej7Rc1SzCFJ/RO+o0OmCV342WmgLln4yY+YV44gIBcfQWOIJY5e4K4UMRwliT2j1YzsaVevQUoUjv7GyoAUjUI1rI/noyiyjBOo0mAUPfgPQp5pMDc8qMwlmwKNZKUcnZYheu4DCyEzHvmBD4Mily7te3Tx7Mec9V1viiI8Qx5033dxKVwZeRwxSYYazdEgttuDNPW1Ub81UWzxxve8V7pKFk8bCskbpNElUDz5ej5pnclKnhcWToWgcK3F6zpQPoFuYjBed3hhAlzbSF9P41bcr7DvLq2FhXvyUujCJjFMVjfgjyvgPbxT+jDy+v93KVK8R0cvraByM0bxmJn/vCOd9f+kmlwHN63DlOkHrqmmLuZsvxfUt6KtplPForLKeCpGnAN727Kj3cwP+f3l7UVKAbGXEFHUwbTVkraqdvtWznkxFfz8kcOLSPAznJUvYc2/U16r9S/VmrI5vAGjYukLwo9HUcGWS8UOcn038afEHqThRbmGQz3OX7i1Up8mwA0qWWkI4rcJZJOw6EazKGIr0/zUyEPz2Cmf/7nKhwAKt7zLx28G0e0UKhZYKupzrpg44Vzr0STsZwtzO515uFTrUA8oahEvcr0fkuPvGLemtldZk7Zkr/5VSac+5uhWvlDycbt91JBroK8ZV8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet=yes, pricerange=cheap, type=hotel (\\\"the hotel should include\\\"). Turn 2 set parking=yes. Turn 3 accepted Cambridge Belfry as the booking and set bookpeople=1, bookstay=2, bookday=friday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 173,
+  "out": 333,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000207,
+ "latency_ms": 2175
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named lensfield hotel (name set), then booked 7 people, 3 nights, starting sunday. Those booking slots set; no area, price, type, stars, parking, or internet expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User named lensfield hotel (name set), then booked 7 people, 3 nights, starting sunday. Those booking slots set; no area, price, type, stars, parking, or internet expressed by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "sunday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named lensfield hotel (name set), then booked 7 people, 3 nights, starting sunday. Those booking slots set; no area, price, type, stars, parking, or internet expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 131,
+  "out": 148,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 2798
+}

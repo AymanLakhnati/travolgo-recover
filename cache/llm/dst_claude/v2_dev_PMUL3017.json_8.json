@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stay 4 nights (bookstay 4 initially), south, internet yes, parking no. Turn2: type guesthouse, parking dontcare. Turn3: area changed to east. Turn4: name a and b guest house, bookpeople 7, bookstay changed to 5, bookday tuesday.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: stay 4 nights (bookstay 4 initially), south, internet yes, parking no. Turn2: type guesthouse, parking dontcare. Turn3: area changed to east. Turn4: name a and b guest house, bookpeople 7, bookstay changed to 5, bookday tuesday.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: stay 4 nights (bookstay 4 initially), south, internet yes, parking no. Turn2: type guesthouse, parking dontcare. Turn3: area changed to east. Turn4: name a and b guest house, bookpeople 7, bookstay changed to 5, bookday tuesday.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 296,
+  "out": 196,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000152,
+ "latency_ms": 1939
+}

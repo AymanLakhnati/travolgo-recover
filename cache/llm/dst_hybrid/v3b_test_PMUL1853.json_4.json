@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named archway house (turn 0), then booked it for 8 people, 4 nights, Saturday (turn 2). Rule state supported; no other constraints expressed. Type, area, price not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "User named archway house (turn 0), then booked it for 8 people, 4 nights, Saturday (turn 2). Rule state supported; no other constraints expressed. Type, area, price not stated by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named archway house (turn 0), then booked it for 8 people, 4 nights, Saturday (turn 2). Rule state supported; no other constraints expressed. Type, area, price not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 323,
+  "out": 146,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1459
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area north, type hotel not explicit (generic), so null. Turn2: asks price/wifi, no constraint set. Turn3: asks Ashley price and wifi (user asks about, so internet yes); people 3, stay 4. Turn4: start Sunday. Name ashley hotel: user agreed to book it.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1: area north, type hotel not explicit (generic), so null. Turn2: asks price/wifi, no constraint set. Turn3: asks Ashley price and wifi (user asks about, so internet yes); people 3, stay 4. Turn4: start Sunday. Name ashley hotel: user agreed to book it.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: area north, type hotel not explicit (generic), so null. Turn2: asks price/wifi, no constraint set. Turn3: asks Ashley price and wifi (user asks about, so internet yes); people 3, stay 4. Turn4: start Sunday. Name ashley hotel: user agreed to book it.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 194,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000157,
+ "latency_ms": 1765
+}

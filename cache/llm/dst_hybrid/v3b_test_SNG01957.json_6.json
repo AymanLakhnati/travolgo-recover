@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north and pricerange cheap. 'The hotel should be' is generic, so the rule's type hotel is removed. Turn 2 'I don't care' does not name a slot. Turn 4 accepted Worth House, and turn 6 gave Sunday, 1 person, 1 night.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north and pricerange cheap. 'The hotel should be' is generic, so the rule's type hotel is removed. Turn 2 'I don't care' does not name a slot. Turn 4 accepted Worth House, and turn 6 gave Sunday, 1 person, 1 night.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "worth house",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSiAgKEAgkGAI4AUIIdGhpbmtpbmcSDEv05nA07py+mlXrTRoMfh5Pt9qKr7IMQ6dsIjBvKMOVdRXDFTRPOqHK7Tthj2mh3GSXyWrozc0fpSS7KcYzETjQPStKdtRfPjjj1rQqpQeym1CyHDEEqotf1bEFmjp8wDQ8Lt3VClLjMosJo4/FY79V32LZFWCqeB2zkYW4WgjeDXqO3gmdsC4Lh+GNdkRyybIB80SWJ8vU14L+6AtY5JHBf4oACtFAXlbAGICzBaaB1zGAE5dW50fn0QtmiXDn6Tj7oo4LYCvAK83ytMv21gWVn3H8aBSSnwgYNLZfHHkaHlZJF8ITasrImpQVNNRJ6Ze1rQkZFMfSzil37QvKDLwRdqNkuOFvtOpgRPfVvgXYr3odPhQoMw3TbvRDb6D9bqPjBIC+EuldEp3o/EwQNeYs/+CictKTIHU1Q5bINZ8YzvDfxyVzOx7u+QhrrHQt+JvXUALwWRKRFm6cMuPwYwdMhIgmQtvhzkIU1j62+eLtamj4dnKvrBskO3tbgveXHLFQW1nEY8UhfNxOCcmVaMrrfaMP8qW16uy6Tj3dPX7HRoUzcuelJHNgHZIvzFFRQc5IaNRKIveKF2VWpc9GwRCGVtYTbGOjA7ZjyLdcXsc3PwGNEuNpI7xcERGoqlz2Wj4Poi4njvDCZrBmyE0FRlcvyk+mILUCcyfu/pHo1dnmEMMj9BfiQG7OgWT/OlMrvG2GzSJSVgghsM+3tT7pwL2dnv4I8ko686BJPSjAgVJvIKJZ75oJ+lXfHAArGGtdbo6p+30MgmCmGVFgSz2hAOkT24/NRRXIO2NiQNBx14mO6zdHK0cal2j89g2Q6HtaxnYLpOE+LjXcTLdZNcOARYaSUuTMRYEJx9kOUdHPoN5t5L/TSrqvTEXQ3YywxXsysVS5pDxj8tKJSoCNOszVLopfLzhCkZeveX+U0ee1beLserRdXosZ1Ddt66zDB+OdF5cClyDcAffF0JPHR8Y5BprHpaMdrWWO+9MtzKeSyuknFJag4XDmv1JEKEM2whf4szR6fmPQ9VocCseyaJatq1mzfzMau2OdELrTk5vUCXX7/lNryibimW/5uWIhFtZUyQp+GEHGz0nDVghq0P/iAtKBM00lvDrWhfpbo5kTpBI2osDU6WZohpZOthUhVWvd02xkBloz04t2iCFND7PYTqwUsbEAUKJLujALvpd5bkgI3JATyZCy0ABa1L02YmzSgWIZajUj0x+K+NHQ6W+YgjwTa5FvrLl8BvVZ3bwFzpVrogGlP6khfxeK6tm0ECV+MJdjYnwuuqt3Zi3Xj/bNLPs24Qp0Ddx0uBOn1bpRpFPNCZS2ckiUDdsaJot0AgXSzfXkBx0YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north and pricerange cheap. 'The hotel should be' is generic, so the rule's type hotel is removed. Turn 2 'I don't care' does not name a slot. Turn 4 accepted Worth House, and turn 6 gave Sunday, 1 person, 1 night.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 462,
+  "out": 322,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000235,
+ "latency_ms": 2161
+}

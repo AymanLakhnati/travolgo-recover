@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1: wants expensive pricerange; parking does not have to be free, so parking dontcare. Casual 'hotel' alone is not a type constraint, so type stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1: wants expensive pricerange; parking does not have to be free, so parking dontcare. Casual 'hotel' alone is not a type constraint, so type stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1: wants expensive pricerange; parking does not have to be free, so parking dontcare. Casual 'hotel' alone is not a type constraint, so type stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 59,
+  "out": 138,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 9.8e-05,
+ "latency_ms": 1657
+}

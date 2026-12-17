@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"is that in the moderate price range?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer left to 'think about it' after asking about price; the bot gave only a vague 'moderate range' label, with no nightly rate or dates.\",\"reasoning_steps\":[\"Customer wanted a guesthouse for the weekend; the bot suggested Acorn Guest House.\",\"The bot answered the wifi and phone questions correctly, so the rule-engine wifi flag is wrong.\",\"Customer asked about price; the bot said only 'moderate range' with no actual rate.\",\"No concrete objection was given, so the last unresolved question, cost, points to missing information rather than price.\",\"No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 MAD.\",\"Lukewarm but polite exit; sending an exact weekend rate could revive it, so recoverability is moderate.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "missing_info",
+  "evidence_quote": "is that in the moderate price range?",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The customer left to 'think about it' after asking about price; the bot gave only a vague 'moderate range' label, with no nightly rate or dates.",
+  "reasoning_steps": [
+   "Customer wanted a guesthouse for the weekend; the bot suggested Acorn Guest House.",
+   "The bot answered the wifi and phone questions correctly, so the rule-engine wifi flag is wrong.",
+   "Customer asked about price; the bot said only 'moderate range' with no actual rate.",
+   "No concrete objection was given, so the last unresolved question, cost, points to missing information rather than price.",
+   "No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 MAD.",
+   "Lukewarm but polite exit; sending an exact weekend rate could revive it, so recoverability is moderate."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"is that in the moderate price range?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer left to 'think about it' after asking about price; the bot gave only a vague 'moderate range' label, with no nightly rate or dates.\",\"reasoning_steps\":[\"Customer wanted a guesthouse for the weekend; the bot suggested Acorn Guest House.\",\"The bot answered the wifi and phone questions correctly, so the rule-engine wifi flag is wrong.\",\"Customer asked about price; the bot said only 'moderate range' with no actual rate.\",\"No concrete objection was given, so the last unresolved question, cost, points to missing information rather than price.\",\"No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 MAD.\",\"Lukewarm but polite exit; sending an exact weekend rate could revive it, so recoverability is moderate.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 352,
+  "out": 637,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015,
+ "latency_ms": 7082
+}

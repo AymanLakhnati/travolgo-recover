@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 named a and b guest house; turn 2 gave 7 people, 3 nights, Thursday. Later turns only confirm check-in. Rule state is supported; no other constraints expressed. Area and stars were volunteered by system, not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User turn 0 named a and b guest house; turn 2 gave 7 people, 3 nights, Thursday. Later turns only confirm check-in. Rule state is supported; no other constraints expressed. Area and stars were volunteered by system, not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 named a and b guest house; turn 2 gave 7 people, 3 nights, Thursday. Later turns only confirm check-in. Rule state is supported; no other constraints expressed. Area and stars were volunteered by system, not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 375,
+  "out": 169,
+  "cache_read": 0,
+  "cache_write": 2736
+ },
+ "cost_usd": 0.000464,
+ "latency_ms": 1956
+}

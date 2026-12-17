@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes (free wifi). Turn 2 asks whether the cheap one has a star rating; the cheap is a system-proposed option, so pricerange cheap is user-expressed via the question about it. Rule engine values are supported; the hotel-type word in turn 0 is generic, so type stays null.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and internet yes (free wifi). Turn 2 asks whether the cheap one has a star rating; the cheap is a system-proposed option, so pricerange cheap is user-expressed via the question about it. Rule engine values are supported; the hotel-type word in turn 0 is generic, so type stays null.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes (free wifi). Turn 2 asks whether the cheap one has a star rating; the cheap is a system-proposed option, so pricerange cheap is user-expressed via the question about it. Rule engine values are supported; the hotel-type word in turn 0 is generic, so type stays null.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 219,
+  "out": 186,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000142,
+ "latency_ms": 1733
+}

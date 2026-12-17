@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes, type guesthouse. Turn 2 sets stars 4, pricerange moderate. Turn 4 sets parking no. Turn 6 accepts A and B Guest House, 3 people, 3 nights. Turn 8 changes day to monday. Rule state is consistent with dialogue; keep all.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes, type guesthouse. Turn 2 sets stars 4, pricerange moderate. Turn 4 sets parking no. Turn 6 accepts A and B Guest House, 3 people, 3 nights. Turn 8 changes day to monday. Rule state is consistent with dialogue; keep all.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "no",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "monday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes, type guesthouse. Turn 2 sets stars 4, pricerange moderate. Turn 4 sets parking no. Turn 6 accepts A and B Guest House, 3 people, 3 nights. Turn 8 changes day to monday. Rule state is consistent with dialogue; keep all.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 744,
+  "out": 202,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000203,
+ "latency_ms": 1530
+}

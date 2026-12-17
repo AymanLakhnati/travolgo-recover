@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 asked about free wifi and parking (internet and parking yes). Turn 2 set area centre and type guesthouse. Turn 4 booked Alexander Bed and Breakfast for 1 person, 4 nights, starting Tuesday. Turn 6 changed the day to Wednesday. Rule state is confirmed.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 asked about free wifi and parking (internet and parking yes). Turn 2 set area centre and type guesthouse. Turn 4 booked Alexander Bed and Breakfast for 1 person, 4 nights, starting Tuesday. Turn 6 changed the day to Wednesday. Rule state is confirmed.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSywgKEAgkGAI4AUIIdGhpbmtpbmcSDAIjhw/sWwYMiqk3yRoM+c4UrzJXX43yig8rIjDJusEwkHnrMGcxGu01lG+TDZMQi8eAyFr7voX9acREHtmoGedPYKC5W8Q+29rBec4q6AcRQtqTeF1R2jk5AqYRiaJ3B94W1NH/UDwLd5J/t2+mtlvoybALNhTFbhXIxKy5WyDBcgmDjEejlIVcEHwYcR8juITdEP1ThzLNrid1yRByVJjJCQcCI1Kf5rjIsOe1ObiN7/KZZo+6LseqTdUJwMjF0TnANWTJSJGtOUQtax0ogdMxkCRR0z/8YIDxbD+uSy/fBcGPIQ9Iu9Ci3OKr/FJvosXbCREwaSFzlwQyElyvFSnrMvoPIw80j9ome861IrKF8bAh6+3hoRPD6MwPhku/p40EGtbesfPAKczO4tjV7uG1VrG00B3FtQ/BR3XuzJg1qTVPCqSsW3p9JoEcmETOrzNDHdxXiIe5v3yazNdWeAlPda7EHygytNnF0XJzwWvuU73OutLAlayfAgErEgJK2LT3WksrGYJnZtQ7tRL3JO6KM4kwkeD0P9WDR0yZHG7Qj9Gf+i8rXJ++KNY42Vey4aczoVkNkhnGRhya4+Qfp2DjmE9T+cHjmK6pyXWPg5WK2Fmcx9CcnUlgIpX2n6oQeXgGYRALXd4MKM2hpKfXw11i0xANYZoAGPhPpA0QGBaY6yl/IeItRGTEP0gx5qveyFOR+FN8YpF1Cpzq9lWX5uCwR89cdmeeQ2jV5cxl0cGmOennSmq9GvXnv3vParJLbx5oowWEm331y1HcAAi4vCgrW86g3o2YmR3Ql6yxVGdZR/TMoI2SiwB3wEBoF0T5i5DG09VaGXOU3j7RCTiMAQeU74zYg75QNcrkpAoGy/FhqD2rSUf/1jdV8PqwDhG2+6BagolhDhlHfGHHNnbzKxRuAXKIWivCd0V9X7poHu/oGw0ffM02/amM1Fy9ist+OtF3LorseRt3aEGjl/v/HiLoukp87a9BEOLIEweQHaRwevljqGSLx0sGB2+N2BGH4VEGQ5hsdgWuvcF99rPd7+n49HC4+boU6HrMM1LdjqhCVo78KKs+aqWn+NllBi0v7BhpprpMAniMZd37YPVFc06KB+IdetSzYFp98iup+n9v2F0/BioTtb9HvEQYvCFTwu8My70QCgWlG5C81rgfRukla8oojTTHyf/NS5G+vXC55AVzZuyFLTrPRkV46jbSMNWJpUFylVUYwQ398QMyejTSZoOekWkIKZIW3heb07ghTKqafPjfjIeoLD0c43WxechoMxIsbFn9wdkBiHlgn3cAXWX1PTpvhj0JC3tmruz8ctHItaJuhWWPGYBFPfNcndc+iw7qEaPJDm4iWe7Hf38nU4mnI07lZrtswBl5cLEBzAuiSrE0TiMPkDWn2nu0FngUSFOsRkE3H07GKSUyz57RKLl+jA1qGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 asked about free wifi and parking (internet and parking yes). Turn 2 set area centre and type guesthouse. Turn 4 booked Alexander Bed and Breakfast for 1 person, 4 nights, starting Tuesday. Turn 6 changed the day to Wednesday. Rule state is confirmed.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 581,
+  "out": 395,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000283,
+ "latency_ms": 2202
+}

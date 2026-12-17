@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asks for a place with free parking and wifi, so parking and internet are yes, matching the rule engine. No other constraints are stated, so the remaining slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asks for a place with free parking and wifi, so parking and internet are yes, matching the rule engine. No other constraints are stated, so the remaining slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asks for a place with free parking and wifi, so parking and internet are yes, matching the rule engine. No other constraints are stated, so the remaining slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 138,
+  "out": 136,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000109,
+ "latency_ms": 1437
+}

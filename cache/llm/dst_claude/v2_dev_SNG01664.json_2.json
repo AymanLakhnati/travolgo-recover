@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and type guesthouse (user asked for free wifi at a guesthouse). Turn 2 added stars 4 ('at least 4 star') and pricerange moderate. Area was not stated, so it stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and type guesthouse (user asked for free wifi at a guesthouse). Turn 2 added stars 4 ('at least 4 star') and pricerange moderate. Area was not stated, so it stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpwcKEAgkGAI4AUIIdGhpbmtpbmcSDOqiJwkVQ+8icox6KRoMVX4wYsgTzL5+cW2MIjB+So4Z841VN6J0fVaFtS6hBSAQKOH4C4XyyPz3PfXSFIpj1/Xk/tTaTFVXAeph+WIqxAZVYkUVmM4Mlk/GsLVhk6akVdFPzzI5TyrZklN1kVOKTVKIlnU1TYCkVhVFG8WLinggjzDQCUiqMHge7mNSUPMjs6uDBKfNoIUHLMtaO8y8kPw5VyPcKLFykl1AnOH/IOi3VVJDS6ideZyF8496ZfWH3+/3NoNM4t9Fv0GppwMKkF+6ny3cw/SZmllm7pwNap8R9HCOWYeKK5ejBZ+H/uOrtkoh9Nptqq3t1HrpoTj5kwkxCdWIOzZZScHHuALUgqpO29Cg991u5GvSdulH6VdJmtjlV98juU8UvuLibNdIn4+jc5/Lh8HNTMgblCoh+qpLS+Kt9JhFb3O4wUIVuT2SJ9r2JJ5AJEo/lNWied9qDF7Da+9NY4rGNdniw7Kq+iQZhOP3bqH5BXTvzzorMd53Fzhkot3N20DyNWH2VFkltz0LmcAtlantbEWSBSXHZ/pj5pBKtHjmpGJMuPZiTfyLGuyDKTeZMt+lA+BJky/OiAe0yywrGsyyGg1m7v78aSU4Mmaid8U1TaF5K9Iykl2Aq3V9QHxlXLTt+LTua4PPUmdo/jB13OdrHXhR5FfBxODRaRVjjKgoCRw2ut2fs6vhis4yO8eHTJpy45hV2LahnWMpvyBR2nBjRJak6we05s9Ph2ZCt6V7AlCu3fO6A1ATeK48tRu+nDw6S1Jf/Bvw6dwZievjKboMylYNHJ/UN50pd26eBWccaT/iDFDkn4RSombfdvKJNbMi9tHASolhSuLvXp8oCUcTCWJ3hGRPsmhuD6O9CotOlF6C11MQi25AAEPfmDa/AzDiMRTgT1XUYTe89LSltY4pGh8xYqCKysmIZm7CEQGNaZ0FCZfggnx0RP1A79gxguPg5cB9EyLwedC8+YVKF5j4uZgJDGQBcLQtX7pl9KYHSN+yq7TDhzJzsRAhDSiJhBFaUzJKef0ydTdckL4BykuiPmPpJ6OwdSet56oyb9lTl5w3yKUPP15GwF7ULmqUhNf1a62eAqCATVYDSqo3SZJ3ZcEMQFCLBPP5IUZtMwFBwdCGBh8t+06X4KrxLKQMWK7GXjsqIzLyMkZ4Lvd7SnJ5O+iNxyUvkFBUFSgFfekSr9yDJ3YE7ILYTbRAGRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and type guesthouse (user asked for free wifi at a guesthouse). Turn 2 added stars 4 ('at least 4 star') and pricerange moderate. Area was not stated, so it stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 145,
+  "out": 280,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000179,
+ "latency_ms": 2094
+}

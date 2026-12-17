@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east. Turn 2 set parking yes and type guesthouse. Turn 3 accepted allenbell, the proposed hotel, and set bookpeople 1, bookstay 5, bookday thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and area east. Turn 2 set parking yes and type guesthouse. Turn 3 accepted allenbell, the proposed hotel, and set bookpeople 1, bookstay 5, bookday thursday.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS8gYKEAgkGAI4AUIIdGhpbmtpbmcSDFzzBkbn4oPS3evvYBoM7N3tPt27Ue04MOr8IjALVCzMB2YjynHyHfLcdtbfYLckgG2h7bPycDuVZMIjDYcdeW5RguJlJQ0ZTIYjS3AqjwZtcAo4AgycXAjYdFI0thAdqvnXa98XFkcrDXDVyMcpBe3wqZt5vzf8r+GFPD50QYQMGm22cIhh8Lq9E+RaAHu/JFQnp5t32OEMs1cSbAjPPiJmL8DMPey5Nwt0jzOS7Mbgf8opmQhHbg9rKSpJKlcJky0yn4RZGmIXaBRw3ql1NlT/FpCNctOavu+gkIKaVQ9er+L04do8a73o/Mg5Zjcce7Ni/PmxQKII1/OXnQVioJ0K9xPtakEk4k9BgEBUFxCOhrG7f9XYGPX7mouL8CsVJ/O2ATLBLjsw1Z/kZbq0ceCa1gHIktxw1ZDqkNfWKyT/4Jrz5ZFHKuzg7L2yzparLmCq0IdiMDd2jmua27xKaSST/RgHP5N7zTfzDqQuIJxGmPF1VQBWFfmRYC6KyqkSJWKUdMgVjN3SXVA+p3Zv7fjrsGo5IudMt0TMCCnmCZOOAy4UyjeuRcl0fEjN0BAJxQCzFp/i7YBN45P7OZrNw6FCwx+laqJ4iofTgLAr+e4g4br7+oQ+DXmwlgmIVE2Aon4L7uM95Fdb0CjrRaePCB4KNCEmja9qHkvtkVHXf3EN3DXJZpEffnYvb7NN4un7znE+zBjXJ3HKIZiigmwLdVsm/+j2Vh1XEfriGOeVOScabYtrgDPB0hk/1JOOhobFqYoLC/zHCCLgbjZPJMxbc+u+xvwXUugd4xlf+QAYDzbBlbC03Cu5Qj18jwdk7+adIM9DHKd5jwW7o7hxtxtUluEhFP5skjNIlsLRCWC7Fy+Eveic0uEDNBRA/dmYMcXQv759R7MylkqX8W66cw/TTxHXzG/pgYNyfBPNaGGtxxoGBz/Sy1BL+4kDpB8JZWEfLvtRG50FtDez20b4qjt1VFTybBVlwkhREbKm0M/wJFbXMy/OImQ4E10ybA2PC9VLtAQXHWXscwIVlTQE1m4Npj7rRMsSYIExr4OOODV9zG+zjEThNzjj3cdTFPpp9N2zdszvWa2qBIWR8Hkc0n4mq6ouNkouNfujQnVM4QLMWPktp0C75tvsYm/vS4OKWTcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east. Turn 2 set parking yes and type guesthouse. Turn 3 accepted allenbell, the proposed hotel, and set bookpeople 1, bookstay 5, bookday thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 138,
+  "out": 279,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000178,
+ "latency_ms": 2303
+}

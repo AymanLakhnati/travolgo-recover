@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn sets type guesthouse (explicitly stated) and parking yes (wants free parking). No other constraints mentioned; name not set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn sets type guesthouse (explicitly stated) and parking yes (wants free parking). No other constraints mentioned; name not set.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn sets type guesthouse (explicitly stated) and parking yes (wants free parking). No other constraints mentioned; name not set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 72,
+  "out": 125,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 2077
+}

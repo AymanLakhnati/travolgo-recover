@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and stars 4; turn 3 set parking yes; turn 4 set bookday tuesday, bookstay 5, bookpeople 2 and booked Autumn House, so name is set.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and stars 4; turn 3 set parking yes; turn 4 set bookday tuesday, bookstay 5, bookpeople 2 and booked Autumn House, so name is set.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS6AgKEAgkGAI4AUIIdGhpbmtpbmcSDPjMPlsHloUX3KAqwxoMyUZf4szvOAZS0RJLIjBhVp8iqrOOGVXMPEajYqM4QQp1bsfGvHZQz49ob/KdS0OwtvYgXfTzkU9QFaR0EZQqhQgjs9rv5xFyYaTbAR+0wdUPRcNoA46lteOwgVqMWMKOgCZWVEwYGrmWM1e4hPhH4P6cadHI0MlZ0bYmxX+NGaXrGfrtqpT7Y2nN2tJoDi+c1WTi4L/CZ8NlNL6bvvLLdVS4h+J4Dhhd62nTScr13pxD1yqcaCJcVu0As8YCkFpdi95igYs9eJiXv+rf9N27JhoNSoKHP+xUldKNqJ/6JM4yOPIohN04rUcSdqB/2VLAFBZVYK54yw0lLQhRaeDrRWPPKuPEUCzE0JyznyXQiD6B7xaskg9hrBPH86Upc66Wl3M1t7lzdQryOOXet5+dYg11TI/uS78dxMkJuQtA7mQ/OPqJ0ba8A9rEVyV554NrsSjkw6CWfMQQNsL1HN0BQM/ntl9bdETyFXlMGBlK/8yNtkH3Q4iJDfyBxX/9iFvc29VIuQfaGStpF74/evCEtg7lenRB0nTNSDs2lMiOw9Y52E3wppk9MYB9otbOJ4hhTs4YNtXzPcEpRXu31KkG0qGeP/EL4j/3jTNWMuko+9H5/HQNOcWvVh71fC4sIAPMDGCT356CiHbMrYhbjepg2qX8UsBWf10EE4JJ0W9DjhVCYUpRlMUcJu7ZPNzRKTo+Y9INXyelYBKmDNmPkZqJ3pxvVG0dytmMXxh4jnaFtOlgCTDr3eHAdN9zCWPP2gkdR0G7GZ+yeACCzpguF8yL+QuxmqN7ExhLBXlh36ko3DMachAzIBqXdTnBw1C9i4vAJmZjQ2ASMgnGDHHDu0AsN1BTtwkOq505PKIj5DC8ufOX+wLcMm0ZGzHxTlBY9IuxyI7STRPJbEiUJ5d3QAuoQsfnq4jT83gJpB1OIiOja5aEaUB1SbXu8QeAyhUCCVvOQvNaYucUWXCrRErbZfIsr+LKEs9kcJxS5PfRO0q/9SlTcor4jpYXYcdbvF79NfXVWiSTlRDDtAaWw6ZSK/if8rP1SCUGDCXM5RnVlyt/q+nOBMU2ftOvrb9kWOiktxk51fpr3U1WFYeESZue6vUoqP0Eop8+T/J4+uqJsnlD4TJHUGLgUD41E8nsp4Sqa2SAnJ5gUA5IKq4SRo/tkAWpJnWHSuabvgzHgnho/Yjaz10GpbwF0tfrXUGuY3N6XvrdmcEUZvyUVv5eAkwUR+nCF2PcO8PfhHilRFeUbE9Swu9SIRet6lctYe+6zooQbqqjAN/Suj6zABRsYkxlnSne3MDk46HHUUm1QupkvCrqMT6lgKzTpS1otwgBB9DNB9/ZELjryq/B99LDZagaPgMMAAmZvBu2C5tzSePqL6AkO7kxwAsBwsUbxsdBOM8FH8p3fVtvv3f6vh2YkimLv+mIDe4F0rG6DJ0r7Cy9tkZKYmCh9HhJ1nUYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and stars 4; turn 3 set parking yes; turn 4 set bookday tuesday, bookstay 5, bookpeople 2 and booked Autumn House, so name is set.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 305,
+  "out": 349,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000228,
+ "latency_ms": 2276
+}

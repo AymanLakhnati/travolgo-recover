@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area north and type guesthouse. Turn 2 set pricerange dontcare (price named as not mattering) and stars 4. 'Four star hotel' is generic wording, so type stays guesthouse.\",\"area\":\"north\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area north and type guesthouse. Turn 2 set pricerange dontcare (price named as not mattering) and stars 4. 'Four star hotel' is generic wording, so type stays guesthouse.",
+  "area": "north",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS9ggKEAgkGAI4AUIIdGhpbmtpbmcSDLaO+OSZF7wbhHmdERoMD8IjiaVj192mi4OmIjCairJnqWYVzVNdjjgKrE/nQUOXlIvs9OG/sDp+fI/rcRifjZUctbb0HrzZA3YAo3kqkwirQJKfGIWdvkoZBtAJsWCLboOtom1mGpDhwolICklTxFDlShx/VWpmTecMrF1JihXzpWCvXsWuucgCMhZoBdVkKAfGvAl1jOj/m8uazdsEymDhJjMLDYX9wL/W3VYAmptCVGQ31U844PLYrLXsg0wVohJQH6zAeQnVYp5oigBzgis83/ojEJ02jToERLEwh20+uf5M2cahXhlXO2hDRU0CLTHMmec5GwWnRs+30iotMAADGjtNiDQ4pu5F3R70E1rsYwgIhhkMiTQpSegRlULkt2JzEWkwXWUUd30FZPgrRdMsq/WCbDkWMeOHOu3bJ/0vgz4Bbm+YsDeeyUpPJSeb1iMjOWIr/ykZuwg6Oak9vJjIdUqlQ6/5AptvikwJZNVRAb77ZvDJin0PLZuPN3/P/zcwlb0m5M2GZ8b1AnKc/+C1aKoM9NBC6Mg7TZCYx907w2fmm4uRheDKcsdXqJ4J71/XN8u2axGxfsLon2/o7Ahuob9souQ540PS2SaqIBPfRlhQnuB5ItHYhm0G2O6nq/sfotQNH06AcoxLKuH5wvtqCOZtxC6713H5A58egUtT0eqjdBZvPh7IWWvpPM+3ntRN0xSLDA1dLxgTLI9QH2UW7QKNNm7A0SqwWa9IazSyi6phqXj4zGZzXzJcPIftr1Pleve64x/6zlelFtSWyOItqSqtV3+ykWW09RVOlWGtoh692jJVJ/tlFRPRlgXwEekR2DJUKPvYWrDLrxnTFaISJsPmdBeBUZW4BC77en0rNt87sSWMr6zl8Ck7ZvBCxD/eO6C1KCI8m04xdm3ACaL7SXjBIkTKG99ChXgyMj4O1xXtvCA8bWZ+4IWia+OIixBGjLpJykP2GX59HT2frRIfAK1YHe4q6wLZUk9pTH9yzHPWHQHGqf9HJevwz79mt5BbJmz+4ZE0FonxCKmYd0TzAmG6xCE9+OwoZWOZKNTK1bPmH7YED+ZGN7ihKdYiZlkAdQ9HykAONQexplPX9w5ZX2e+P3Swxn3R7P6GtTlv1OAC8eIvn16Ql+XNfGqpDzKJ0aMcJXhB0AjbS3cmQvlAQsAidglcvii5rQQ3C6bRrN2A3531L8e1mnomhZl5rowiHTei1qyCagepyAH2pxtUFteU/3gCGs5erAy7lrAvRsA+/tpPTAV96pJMBby8h7ePXJGQ99cH3o7y1doOaP/Zfj2lGR3u/AXrGFoIogyra64NpY2VMAyxnxsdCuO/x3MbAFQwu86Sol5A9ONDfX+VlyJ0JEZWtSVwUFaO2VX+ZyuQFUPkZ/8kkmL3/Y89VHHCVrQNwLii7LT3eGhaPa5Bd/aWmN5qXbsCnDWm6r3guwsUeWZ4u+ie/Dpi34sa051GSPTCYjqAWLBGHeZBHXHGKhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area north and type guesthouse. Turn 2 set pricerange dontcare (price named as not mattering) and stars 4. 'Four star hotel' is generic wording, so type stays guesthouse.\",\"area\":\"north\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 117,
+  "out": 353,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000213,
+ "latency_ms": 2782
+}

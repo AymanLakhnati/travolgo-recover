@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named warkworth house (name set), then booking details: bookpeople 3, bookstay 5, bookday thursday. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"thursday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "User named warkworth house (name set), then booking details: bookpeople 3, bookstay 5, bookday thursday. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "thursday",
+  "bookpeople": "3",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named warkworth house (name set), then booking details: bookpeople 3, bookstay 5, bookday thursday. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"thursday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 86,
+  "out": 130,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 1310
+}

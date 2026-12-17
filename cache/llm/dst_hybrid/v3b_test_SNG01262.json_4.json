@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking and internet yes. Turn 2 set area north and type guesthouse. Turn 4 set bookpeople 2, bookstay 2, bookday thursday. 'It doesn't matter' answers the stars question without naming the slot, so stars stays null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set parking and internet yes. Turn 2 set area north and type guesthouse. Turn 4 set bookpeople 2, bookstay 2, bookday thursday. 'It doesn't matter' answers the stars question without naming the slot, so stars stays null.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSyAkKEAgkGAI4AUIIdGhpbmtpbmcSDA+CFhXsLdMgqBJechoMgPMbGmOm3X0Zmnn3IjC1p/x8HG9UO7tNmNvJ/dFgFll08oRYWQyjfG4ZWG1QWnXKZCyPMiPtPPdQigOnVD8q5QgEQ2n9Y+pZb/ifxY0tqUycsJmKNgfEHB0hvsvJjqeNzQQv2nmphxHKoiDvybq4l3VQ2rg27hYWCC/HDAKuuG+sfIJFSfOHHu6ppej4gRmP/gh04PaaACrNcFrKeUgj+mS6RH/T0jkhXjZq11/rqG+bGW9U5Tp7ZcLYN45ed/9KAnN2v36wBT+URh3Rcvx762lKjG91W1K2IIWOcnm06HbpDXpyO4fvh622cWmGCbA+UMG7bFalB+JPvWl6D0PUuwlUzBus/Ve3HwkmH5UiZkOQxcsjUVLMO4XAHtmrJP8PM8/YSvS+rKNQgbCWsPm0NvR2i/RSK6eFVWJ6nX92Z2yPxU54I9T4DmgDdh4swuKVlvj1evLioUqIyeVhEdrH3o1yLln/foHhV5eJXYpDYIEiiWRRBw3TTF0KHVyZ74Ax6lSkebE/QzGBuLB1KHsSZIElxBCA1bJ9cwOeH9GsHTNXoF9NI45yawxyKMFpaGITYFsUcNNgBSBAXe0xSKhhSu/3s/QoDU92aEQyn+34OPyuwfrxo7fxSkL0+KL9ScVk/L55pmtA/VuDIZCLwv9d4fkijZQ7SUfuZucgJq83m5aspCvzPiv2abc8zuSVuVBes2M6E2yPi2VcnuXjBSNU03IvzOrutKXjehOqOoE7joQyen9XyiOCSwoMBnKZ7crFL3LIyEwG2AZBmPjfuD0GTcjFKVyHJZMUeIxdJQ3ytL5oIYICf8b3fYHBDvetZP6DgbIjja/xImF3IWboYrezB/pVU0jhMpneVAAX8TcFCbqPEA+p/T8KHbHIezUW5imZGg+bFMKDsDDf71YprTNoaVMODIb1xO7TRtELik1z69RvIwcH3MTt+j2KF46cfwjES1ZsWzRYT/QAYCTQv/03xo/sDv1+e6ym7Pe+xSCDY+RIbx6XNEHaf3cvtipoF7fwlPxhOSPu1gUARWKcHw9xsQ9SpYUdPim40lpYdzXd5Zqjywpl8sy7sZ5MAJKfZKBzz6/TiHxU2w3nQIpp+kQCSmXjoAxYFXlq9Q5yFjrwRVnKGMIwpXGInGn43rM8TRixgunD3YZcSOOGnOhOzRgJgzX/x3FWQDoOvuleohSXP0wYoYaNtLXhgEH1oZpblh9TKj5DMeJ8gAvrID8ybsBfSacV37xiOeAAz7BYNxEZPCGg13eOdZEzVQd8bemg4iQnvFsnQyILh/gaS2EmwAz28fupA3LgW6CF1ysrmkGwB8kjS15wr8p45UOaXAHVBpuxBLz8hidJLEsp1C1EhPU3f0NAdqyl8LQUpJCGQeR0YwyNhDMXP1ZXdTF0Db1XFn9NO1TAbPUTwQwZoo7S/hMDeH4MuP+I4mMLxJTCHeP6nJC+TaLtI8XHT85paF4rm/TQR6iwhLzgfs7JG7amEw753RH2B+zaTSxN9CjDI8NHdxiE/P4zpULdMQeLACrir8uXGQ9vTFxPCSqlO8mVNq5u2dGJdyP1SmMBLdhxSFaVsQ6SZwQYQN8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking and internet yes. Turn 2 set area north and type guesthouse. Turn 4 set bookpeople 2, bookstay 2, bookday thursday. 'It doesn't matter' answers the stars question without naming the slot, so stars stays null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 415,
+  "out": 370,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000254,
+ "latency_ms": 2992
+}

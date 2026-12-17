@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes; 'hotel' is generic so type stays null. Turn 2 gives no named-slot dontcare, and the user prefers a guesthouse, so type is guesthouse and parking stays yes.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and parking yes; 'hotel' is generic so type stays null. Turn 2 gives no named-slot dontcare, and the user prefers a guesthouse, so type is guesthouse and parking stays yes.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS9AcKEAgkGAI4AUIIdGhpbmtpbmcSDN78evbuOaN+TNZmURoMXfLvmM1iAKbtWDYmIjDii5Xnk/hfmapkputoHZcXn4fJ/YjhiaFhtWH0E6kK5442fWfwZOyrkt/D3ybvVo8qkQcgzDGxnuJXyppaaAIOEF1eGCi4BOi2lBJvz8WLq5Qa4zwsGG7AH36fU3wIReM6YTg14My0nsECmqHByJapbHGXBt/QRoo/WPzj0d9UESDqP3jPWYZFh9VX6HlSTPNzEcnPrxTUO/MT0kSgP7E3XpeI8igdf6PnaH9pxa766Mo9qWHA4yc/emxziJHmkyNphdYwFUUm/bdo4LWoVN9qsZOA3sj6Gluql90FoX/+RyzefYCecdWrrWZ5j1PPveKWCXiskhy9qnjl04E1rERduDa0ak3v7qKPp3Cffd+1w0Z+Oclmi9xLdow73LhOuG95IMFwEqGgKoYQz5/tPxuLoU+t3LTpf2ZQcc0Pzog6iixDVseE/Aq/oqn7GXVgTih2vkEP5igc0lUHPOdokzLFJolvORvRpOOq0jF0HG55K64hV2lEl27TWl4c5caI32a6WxR1MxtWhBbphIqgEegNN6XMyJ8K5CkwwRGX4hobIXXqwVW9PNvldILYajLMaxD5O/xZv9y0EI073o3EFWbIgCT0ZCLQB6NHdMzdufMW6G6R8ZGBfbl1PB2KaruK8KbliYRibN0WC/RuV0chwh6djZWNn2uF2P4P39Yf5EzkHQs/0QaCJAj05bUMowq+A78wS273gfQmTMZvzRSlde0pdFM2ziseUGq46OkdaWwvu/bp7+yRksB6GyQheKoj+WFLDq2adbZGycyZQRqPgMxNFneMcvaXlHJMwAKsuZHqy02MRw2s7MtLOCzulGjSMYaa4N+MvvIk8sS3y30ZWAsUK1Gh8CUs1DacowUm16pKvhgcEd91sebH41O+dIdQMAsFU9Yu7+DuM/EoiN7jz9OSEsjrPKir/hMVA1XgHNNev20TM2kVZ1LPwdpeY0KLCulhDSAFZqK3ZcFxuc60OyDCNYh9SZCve+0iV7WRg5Hnm5z+zIJn7FZpEPMf9U+PEbvxjZtPokaC6P+0xXU/t5+n12g3tY1BIgve/o7F0TiE1WjTjsoE+42/S9+MtBryWygDQ2QVcZnaZEDhAZnhXTmRHvHx9AZZ5QMqQ3FKjy1ddb0cbg5hG/M85NBvNKWueTQWwTZX3UlTo00/ycpbmUXN1ZNi75sr2xCqGS95xfXz8znmneARCPf5whjhddCxHeWPhaSHkHklplcot/58c54M86fDbgUwZq6aMhZKuwPZNfpU00gEd5VnyFdPsnWhX+3iDvxhGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes; 'hotel' is generic so type stays null. Turn 2 gives no named-slot dontcare, and the user prefers a guesthouse, so type is guesthouse and parking stays yes.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 113,
+  "out": 308,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00019,
+ "latency_ms": 2108
+}

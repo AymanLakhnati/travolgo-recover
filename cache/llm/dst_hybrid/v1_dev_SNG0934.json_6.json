@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north, stars 4, and a hotel-type word used casually, so type stays null. Turn 4 sets pricerange moderate. The user asks for a suggestion without naming a hotel, so name stays null. Rule engine is correct.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area north, stars 4, and a hotel-type word used casually, so type stays null. Turn 4 sets pricerange moderate. The user asks for a suggestion without naming a hotel, so name stays null. Rule engine is correct.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north, stars 4, and a hotel-type word used casually, so type stays null. Turn 4 sets pricerange moderate. The user asks for a suggestion without naming a hotel, so name stays null. Rule engine is correct.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 292,
+  "out": 160,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 1781
+}

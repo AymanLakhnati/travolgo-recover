@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked for a 4 star hotel on the north side: stars set to 4, area set to north, type set to hotel since they asked for a hotel. Name not mentioned.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asked for a 4 star hotel on the north side: stars set to 4, area set to north, type set to hotel since they asked for a hotel. Name not mentioned.",
+  "area": "north",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked for a 4 star hotel on the north side: stars set to 4, area set to north, type set to hotel since they asked for a hotel. Name not mentioned.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 44,
+  "out": 130,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 2698
+}

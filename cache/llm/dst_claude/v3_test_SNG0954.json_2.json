@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user set stars 4 and parking yes. Turn 2: user set pricerange moderate and area centre. No type or name expressed, so those stay null.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user set stars 4 and parking yes. Turn 2: user set pricerange moderate and area centre. No type or name expressed, so those stay null.",
+  "area": "centre",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user set stars 4 and parking yes. Turn 2: user set pricerange moderate and area centre. No type or name expressed, so those stay null.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 127,
+  "out": 132,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000104,
+ "latency_ms": 1361
+}

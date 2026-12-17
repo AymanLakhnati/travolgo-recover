@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes (free wifi) and area east. Turn 2 set pricerange cheap ('cheaper side'). No type, stars, parking, name, or booking slots expressed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes (free wifi) and area east. Turn 2 set pricerange cheap ('cheaper side'). No type, stars, parking, name, or booking slots expressed.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes (free wifi) and area east. Turn 2 set pricerange cheap ('cheaper side'). No type, stars, parking, name, or booking slots expressed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 121,
+  "out": 142,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000107,
+ "latency_ms": 1461
+}

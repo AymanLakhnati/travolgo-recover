@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user set pricerange to expensive and type to guesthouse. No area, stars, parking, internet, name, or booking details were mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user set pricerange to expensive and type to guesthouse. No area, stars, parking, internet, name, or booking details were mentioned.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSuwYKEAgkGAI4AUIIdGhpbmtpbmcSDDhyD/NOKtfV0HywfRoMmg+GgJFxWqQAnWM0IjA1xs0kKTRT31Q/aWSW1EM9YiL1GhtBWY+Dqo8eqcGSVSrBjhVMYA2Qf1llMCcLMQcq2AViAElsXFmOG2n7KlfzHALt5z5M+viapmLpwh2QtzgWcZTDUPyKroWVx2AXEHAL/1Vy9HcZrsWfPK+ck2slYeEKJ9fLpBljNWXOsmq3vD604dDKMlgwTeff9jrQ4atg0cgVq9Y1Ym7LT6I6bdWNo3M1GyiYpfSAP2tIvYEWCzhe8TTkXfe9RNuZbDatH6Byxo05I1XHg+kiHpQJbxyGn/fmW1ELLuCNZwlvEY1gHbtsWzE2C7JKC14doWocHQXcpxOUn3hKsuJaz8qefJtk8PO1qZ6gLaUo3Bc9yKW37Th4zk63DNRfSp7hVGr3wqo+10YPI9SEDTZx9D318uDhBV8P7oCCjMnZVEntATuiQfQHkNQ4MOzn1g/JMb5K6mpQ6Wg0BnX27bK81JpBqxK6LquOgiGzJzeMs+3Y7O6LOx92ow54JTdzdzsRh0shsuQ7h47rWW962cQW8EdIVExG6iPmoCnpENGh0wY6RCHShllzI//qM/kFAQtg9O/2Up4g8lPFx5hDSia0/J0zf8Q4byHppjQ85IKB+PPJdzoM0i8Bc30EVB1yIXLPkGc8waf7DeMnrchk/1OGeU63D6B+4Bw/fgXI2RDRM0z3pEp3HwU+iemYukm0V28N1mgssrPuaMbvzAzgz71E1VYgYWfuL98EKmSkZn//1hmGlE49pdoYG6hA/1nrOmfLyk1qcIedYMdH/29uCkqbfgGpR8sNC4RcKEmD3MDWYItT54ef8qDx73YCBGoQfQUeTC/MXbQEz/TaLmQwhHADyiniYqytH7e8TB3iyJMGBwNDiWWC5MUsZie2vItqFMZm/3y9hSIsIkAC+hKNwRlzRpSjIDEa6Z1oy1y0sGh3xYOhLELc5DA9n/NCdo/ZydCwWwrPal0+ep+GprUUOY2amoVS9h0o9lYkncDsEb/ftYbSsSBVvqjoeosaUchXO8Q6adRXOTibdVodGaQVie7uoRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1: user set pricerange to expensive and type to guesthouse. No area, stars, parking, internet, name, or booking details were mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 65,
+  "out": 199,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1507
+}

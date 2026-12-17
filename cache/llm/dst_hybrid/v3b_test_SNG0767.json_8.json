@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north. Turn 4 set type guesthouse and turn 2 set stars 4. Turn 8 accepted Worth House and gave booking details: 3 nights, Sunday, 3 people. The bare 'No, it doesn't' does not name price, so pricerange stays null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north. Turn 4 set type guesthouse and turn 2 set stars 4. Turn 8 accepted Worth House and gave booking details: 3 nights, Sunday, 3 people. The bare 'No, it doesn't' does not name price, so pricerange stays null.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "worth house",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS5AcKEAgkGAI4AUIIdGhpbmtpbmcSDCyqWLsBMWdcCVaqwxoMLhM3aDNtA/oikO8KIjDfmn7lXSMuHKhZ+dAyYxCyN4A+haZqHnrZh2W3w0oihJQD8RNJb5ivpFZzdzMhQ2YqgQdCy9iVJw0nJigUqIZ05peT0VeP9Ywqd3G0r+w1ILe7NJQAsff02Znu8CJMfE/fPF5RNIawLFaYKcOvHIQ/OwWi2SayOi5QJurwMtgcGBAeo42agzkVZCa5TvNsgbm5p3f251EbZNXSV2qfo0Yj77FMD8lRCtHA0u3miUyEQ76Bf85XpHa/zF0axqPqUv3P+90o+NCLGV3i/jfU/SvCuAmg6PegsB8KuB2/m4+65m+3ypvLGqRc97xDp/Fs3PSK5fkpGRNN65pzVaNs5lPY/nKR98t6XC3MUYFCBFhFEMNdvA1hnR/TuHHNamkm9dDZKInJ+mIG0HIyxtFA7BcGau9FcAJyGyD9MOnR++d5rUuSsAqpZr25sxLnaNB1jK9ZfTlH1H4GZEBiJVzWBLyHFJlqMPhdV11AjbLYzRkkHVm2mRrBorxkqPkYI38L3nrk2n2LrMQ9ndDqFNRDOycW+cAp72pDk14XSNqseWjtG7X4hn6k8gm6KW8isczhMPUFX8LalpN5aBcuhtDG1rBnoX3J8oXMTqRIWHJiPOI7XMrNizeE27ZMtm2Ktn7z+Og6kPtLgd/wC++uJrRrjiUyM7dtBBepS28jQ1kKT1RwxGY8LSVXg5M2964b3Dy0JkZQJD1zuzHduqTicgitAFoocbb4iq9o5DQp50ZWCsmU6fknh1ah5D7upWpXNLweT4GxN20d4OA/eYxIbXlPpQ2ID12eBAqY+YbiBxT/79O97xaqAk95xIo05YK8Nb3zrqjXWDgDQDjHxZuetlw5RpR1dM7KPwJZGRpogJM100HCfGwoY0W5x6gwB1iUvSrTsSQEadJWYCl44yXPL8vTxHKNkGIagfWqVkLdr7govwmYybOrde0EepxnZxZHNotuItvqGn5fuSCvJxHC9gCJKGO3rPlgtVD5KramGw+/OWLqsv2qcNdQ4Kuhvi/Yd9VhqkHZtb5XU81lw3zEZpObZrva+Duy/qNDeDiOR1fqWIGY3Q/KmHhilIx+Rjso+vMhwzFqvik7pgcAqZ6FjihSkiGA9ekRX92QD+JedKfmcXsp4/xH9VEqPpa/ud+/pN+RCxBm8h5vRZjB3nSyCAzOdcUGLbLlzGxlGi9h1HR4de0ts4PNgiyY72LBPw8/2ET75xcM04OYDsLgvhfT+Tp9JOHe295PvCrpslbKqtETQTjsmluUGzkYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north. Turn 4 set type guesthouse and turn 2 set stars 4. Turn 8 accepted Worth House and gave booking details: 3 nights, Sunday, 3 people. The bare 'No, it doesn't' does not name price, so pricerange stays null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 577,
+  "out": 323,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000247,
+ "latency_ms": 2582
+}

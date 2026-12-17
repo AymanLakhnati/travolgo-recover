@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"I will give them a call myself.\",\"lost_revenue_mad\":0,\"recoverability\":20,\"summary\":\"The customer got the Huntingdon Marriott's contact details but chose to book directly by phone instead of through the bot, so the booking left the platform.\",\"reasoning_steps\":[\"Customer wanted a west-side hotel with free wifi and parking; price was not a concern.\",\"The bot found matches and gave the Huntingdon Marriott's address and phone number as requested.\",\"When offered a booking, the customer declined and said they would phone the hotel themselves.\",\"No price, information or language failure; the closest fit is preferring direct human contact over the bot.\",\"No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 MAD.\",\"Low recoverability: the customer is satisfied and is probably booking directly with the hotel now.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "trust_or_safety_concern",
+  "evidence_quote": "I will give them a call myself.",
+  "lost_revenue_mad": 0,
+  "recoverability": 20,
+  "summary": "The customer got the Huntingdon Marriott's contact details but chose to book directly by phone instead of through the bot, so the booking left the platform.",
+  "reasoning_steps": [
+   "Customer wanted a west-side hotel with free wifi and parking; price was not a concern.",
+   "The bot found matches and gave the Huntingdon Marriott's address and phone number as requested.",
+   "When offered a booking, the customer declined and said they would phone the hotel themselves.",
+   "No price, information or language failure; the closest fit is preferring direct human contact over the bot.",
+   "No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 MAD.",
+   "Low recoverability: the customer is satisfied and is probably booking directly with the hotel now."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSyAoKEAgkGAI4AUIIdGhpbmtpbmcSDGtnrI8CfHWjSosIIhoMXIlOoUECl76/7BalIjAAy5LfaGlcEW2Tcv05duZELtxl5lrcoMQYXxiq1A1L4YpjehmpcBk4WthWezDPzAQq5QlZaO6FanjQ6Wb5xGhx0xXLVvIZ8puUenTlcjrbCT/wxCipxs4Bn9QFH4117iDA/w1kiDNcECJoyp6xBFPtQiQ6WpVoP7yIf/IU87s0PxNOD9gOTfJKBaLqntTKbisfWAId6nSqYbr/RAr/UbM17w0V5KPtjMDQimUdcBePkaeMOFGd8T1IonVUd48qwE0ckzlwokuhUl5L0jYAgEUFK+MLzJztdHxBQqWe5SXT/eke+EwW801s2VyMSgvkqMs/d9qHjsgfse4nwoEgkFdgTtswOmYgiUhn7yFUz3dLXBQ1pjZAvP78gftkuVD+zUvyqS9SSsMdu95kLUKLON7yttNBaKxtn6ljv9p13Im/sDs0hJ2rml5kAQPwKpK1BNJoP1QnDx9ymNjWTc8rSCyBc8CH99dp5SBs8AKk7vyhC+flC0IVLI9b9Vxd9tDZdBefT24pofaJqSQjNrOn4w6RP2SpQO7H+k9xuU2j7BKx9YLRX7hxu2KKa/HC4bo6NetXI2lz2YZcKwPqLSI4TZd5Js3pWYxINnMmNnlaJQQUmUeoBJAc/RINZLY/+HNH1RjRvF4NoCdaAWyeQG3HuLaZal5djo1K7UtzAIP7oVQR9kpVbys/8sM/3vH45SmdB1qCN0pS//NsuVuU9ReWvgm6xx6Blz9cxnJDofFZic0Lgw5otaGUsoSm0OaZ098sylP8bv8KIOvCOIE0//RPPZbZ+zDFz193wJpLEEljhsJok7y5Sti3fhrMAFEkBi4Ok9+AwZWo5eBM0vlltqbFE8QgbNGTPd7IJyLYRlDCkvgRHIACdU8IkjM4okoFnwXLeLFzir6l+bhdWbWVGavbUEJSC3HKseosCJ2BdnHyWREs8S0t1M9Cavx2BJW7kAeD0VvdUBLyiOycUwEjYWICYazBpCYeESsHQREjzr2bjTl3ZLTJF8KToPMyVJaR5tsNiVM7e/6uH8eJg7BCwjlA8xcaF81bel+cmr3ncmeCvFxy8EbAq8Ajbe8ZjUFtdieTMrVemB5EbHSVFlSvvsUWzKMeWK1JZRP7f8gVHcnKIMYBWcJfDBFu5rfNHveH2ekdOHfWIc84j8ARU2cjp6vpB7tyRoVk3SrqWXHGJShSZ/kh6lTlz8PZv9gW5ZeIFTUrbaVPGz7FtpdgHgFGfbBIfXGF+446aooyZxHP+Q6vw3CMsMXa5bQ/JVKUYDW6jhrGOaBxLS/Qiqf59dNJjHtNEK5vVl2kNqeKrLo6w+etCa346PzcVQlQvEovE1+GY59Tqu8EZ2pxRlO3yvDAocpFRb6r25FmqpY4ijcICf8W4cDu3pb8SnXmuDUxs73PbzZk6xTXOOiLoQ6hlCS+KUSPy/mUKGg0W40TMeBguyLOKF7loCN7BxEkC5bmHpRQpYFn9LiSxO+7L/zYbbk+DNPfrmf24gKXAT0ou+qgRQq54fCSqOnnGVgpzFdRUwIS/cMbkgacy4MeV5FP9TjYchvrheThg6J2ht95P5ya9JXVGXEA12GAkf7f4ZtbNNMUBts9T9iPY9q5KdScr5BPlldGSOwQuAotMAsQJZfP3ugHNm/F2KHj/xT+uRmXDJyMU4iP3HgeVu6Rv3sq5udFdDWA/k+Egq0rOUlgJIX8AdYVCwDKbD4V2a8PxktPYVtyFE74eqJdLyjhJQsv4hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"I will give them a call myself.\",\"lost_revenue_mad\":0,\"recoverability\":20,\"summary\":\"The customer got the Huntingdon Marriott's contact details but chose to book directly by phone instead of through the bot, so the booking left the platform.\",\"reasoning_steps\":[\"Customer wanted a west-side hotel with free wifi and parking; price was not a concern.\",\"The bot found matches and gave the Huntingdon Marriott's address and phone number as requested.\",\"When offered a booking, the customer declined and said they would phone the hotel themselves.\",\"No price, information or language failure; the closest fit is preferring direct human contact over the bot.\",\"No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 MAD.\",\"Low recoverability: the customer is satisfied and is probably booking directly with the hotel now.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 402,
+  "out": 574,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01394,
+ "latency_ms": 5755
+}

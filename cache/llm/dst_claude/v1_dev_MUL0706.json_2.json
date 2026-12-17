@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area west and parking yes. Turn 2 set type hotel (explicitly wants hotel) and internet yes. Price not specified, so null.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area west and parking yes. Turn 2 set type hotel (explicitly wants hotel) and internet yes. Price not specified, so null.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area west and parking yes. Turn 2 set type hotel (explicitly wants hotel) and internet yes. Price not specified, so null.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 106,
+  "out": 131,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 1179
+}

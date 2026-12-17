@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set pricerange cheap and stars 4; turn 4 set parking yes; turn 6 set bookday tuesday, bookstay 5, bookpeople 2. Generic 'hotel' in turn 0 is not a type constraint, so type is removed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 2 set pricerange cheap and stars 4; turn 4 set parking yes; turn 6 set bookday tuesday, bookstay 5, bookpeople 2. Generic 'hotel' in turn 0 is not a type constraint, so type is removed.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSuwcKEAgkGAI4AUIIdGhpbmtpbmcSDNLHOsUPyl2tYH0jdBoMy/OxBZljICHWqLxhIjD4LeDugT4+VzC1sBLzrkzA/ftKXWq2YceKSdGTCyeYMHfLg+lnnWbQpnnku1SzvB8q2AYlJgC6Tb2Ug1KqSKIkjASNSDfc4nT+7CnTwbONiqrRqDEM4KEj1ygDkmCKNuRwO45MlQZtWUMwMRuSZctw2iC/hObg7wSBJLPe4/H3DSpYMMManajM2ScD8jcNhrmgB5tPc3nH2ZHIkwH1j29MTLzyBoV80C2yxvYsUq1ea1rML65Uphvs0AUyJUz1PXoRtYwRT4pKSUUtZgks56kP7U5pgvOTIxgvrDUgafc75xuGDVkqeixzOhSxCwNe+D1IVh3/yyNMFSZr7fyNas7W2JmXnPsvqfsuGy7Uk7jq6WewhTJn0yw3In98bt72G1/XgGPxMx/AxFfx37hLirg/ppI+PsA5AvSzjPipGcVohuuEwoLxb5sK7q6bePr2Yo3GtiW2TQvC5stYISwC46o0vjOkwR8u5bkxkA/782YuvEqDizaDXMmC9BBxjF0jzRCProYweAz4HfrUPJmfI9JTsHzAuocnoVNqnyf1tDJxNcVJDYeyayev+C7XxW4pjLwI8LSalpnMjGve+Xc1KkViERZVeanWYCLoR5p2Zp4FKucyI202/mLbs2q8npK3yv89jUl8GGSvbW0uBKcAkZlPgpQwuhSUo+i5CMblL103WvJ8nA8talE0086R1yh0S0A+NbgmSO3tMhyw+riMjpReMG/xFNPD3qv63eqIExacILUIKn1AcUqcSLahFV/o3rNgHXOOd4wNspknPhJqJ0GeFgmdCDCXKN9654XBG9vchpCwcsIdtnx5G5Vz6xcntxBg+LGRydM5YcBz75vc912r+QSpq51wgxK4lrVxtokhz/seaza2VfBQFLC2996g4WJBz4HdALe7OjL36SF6luf3ISwJ1hmcJdULqkxSTB1ghMTJsteMwZyTIvaF0VsUtGJj5G92nl1gH3reva68ZDmkHjIAdACe3LeZTpxMy3Vmt2B7iXRBPwl+U5Nc0wuO9qYQdhJHDwDFLL3kSrmUyT2m1qgN+Ew7MvhzFUFseXX+Wj/T+KubgXz2qdedAWefC5PuH83qSyKRXPYu0nykhpFW1NEyjXEhcfWwwGLmYIeAJw7milFJu9bdfyfLDYwssGYy2oe0hyuYwNzIHEgvLl2jRsZvByHGX7XtdWslfhj8RtYeI5YJlpaNcpH2GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set pricerange cheap and stars 4; turn 4 set parking yes; turn 6 set bookday tuesday, bookstay 5, bookpeople 2. Generic 'hotel' in turn 0 is not a type constraint, so type is removed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 479,
+  "out": 283,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000217,
+ "latency_ms": 2032
+}

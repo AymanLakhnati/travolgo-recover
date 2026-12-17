@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set internet yes and expensive price; turn 2 set guesthouse; turn 4 changed price to cheap; turn 6 and turn 8 kept free wifi; turn 10 accepted El Shaddai and gave Tuesday, 4 nights, 3 people.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": \"el shaddai\", \"bookday\": \"tuesday\", \"bookpeople\": \"3\", \"bookstay\": \"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and expensive price; turn 2 set guesthouse; turn 4 changed price to cheap; turn 6 and turn 8 kept free wifi; turn 10 accepted El Shaddai and gave Tuesday, 4 nights, 3 people.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "el shaddai",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSjQkKEAgkGAI4AUIIdGhpbmtpbmcSDIUZ7/GEGtArfS/TGxoM/OJvOLWPvBp7JhEEIjBgLFh7XyUGks6yjCzFQA1miYkonfPNsaFuAgR3MykqR4qKjgIcVc9UdQ1a4Xlqw80qqgh8OaxSaZ1d/qSdnzRj6E+NRJ7rEjcB3ct+bl9Ipu8YvXWbVWvJuMjdTq01qB3++lIWprXY7iAU/BKmrx9GRziezsGZB2egyICMtMdcBboPM4PKL4Y5a19o4uzYCL64DiqoZBtWSE/3mw+VBrcN4T9g4XNnXS5Iz1GRwswL540JwSoc4cbfHegknHmr5YZ1V6LzlhNvmgB869dZ5CVV0LWN0hFkiZdwhUsx9xJ7ELkljIc7RxwTQzwgWu4uxj1j1qtLpb/zJ+GfCu03T9Hq2iXlcNeXgUpM+OL7UE0zE5fUVRWu6sLLUVQWyEnAoEb8HgHy8d6QNAfO2Q5udHTz1EoF9ac9gM3jEKnqxc5DE9r2aoZmgHRXvNTbXKMayaGHPiRu3eQtA+FnED4TAXQRiWOXRDLjg80aqbRuR3XeT1c0J7zZy1Yjf7SCnDnM9Lz/3UnxeAmGNupeQb8xtTuSWP8JE53A+gz1ysm2YdgC0ac9r+tm0cWraqYbpC70S9hmcraNjmKzAjtZQf1ylkr+QCp3w8kN296PRZU2WdSEz/HXY6fSFuuItnAd7waFUrLDo4993FGTLwyUdWZf/RqqEmOhi6uV0MkbLT7qcHcoiW8qZG7DcFK2oZ0vlgHrwLfqiwfJZDPxeJ0L/RkNZnw7mt9ERhiIxxBKZLa8N/ZMBcnbb6O+LwhKX5rnxonaBT5x5Fsk46McWCMnFra1vZfLsIWgbieOeUsxIMbqELlikGTARHpK3gSckj3pbIerTIuFCBmrSoRkB+OEtPwjghQjsAZ+EYMo3k7L84BazLS4Qim6BKl5eVn5fSPpfRAOsbPXAZjEsLHrN1BOEjWoxl06WK4hfxzgc9lV1q4wGiA/526AF/9RPkrnVEAG/aU18sL/7qWd00RkcvEdABiYHB6tvABGoyx4ECiqM2FlgrtyYlyAX0+VNHh0u0AirRbs1AjNmHoMgyimiRG/0Nh4WvV7F+Tv9pYGtho67B15e3R9ASluMCGlsADDnRequjOjpN1qaW+ANFrYy1QYQ7V+t2SC4tpXkPAoW/QW/r6Xp1QWiT7XM/iOXfMMsBivELg4a7tRWWsJ+ZZqSNG9eodUV1Z7MtzUwuuMrrOY19v+mm+ICHu0MI3y8kg5II+oz+X430Z9GJhJoDfBGq/XJPh7Avle/pjyuKmaQecJmr5m4NJecqJDKfkdCWxhcinBgcug3jmSavf/8eCjWqWgtLm/ALeRbqRD8ZEaZoyK9Np6CIp8bNCO9as44W1YiWCrxfYpeBavmWihw+fwwSqoQEXYts39T+GBdYsu+oHK1j2TxFlb4OlMaU59/RJvJV7yyJ752solQX0yBWFCwH1U1yfr4jru7CDhkRE+IQ8stfxyJwkuMEIWNONO/Aq/619FvSNR4nJEKV91685DWnzC2gyfGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set internet yes and expensive price; turn 2 set guesthouse; turn 4 changed price to cheap; turn 6 and turn 8 kept free wifi; turn 10 accepted El Shaddai and gave Tuesday, 4 nights, 3 people.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": \"el shaddai\", \"bookday\": \"tuesday\", \"bookpeople\": \"3\", \"bookstay\": \"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 717,
+  "out": 407,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000303,
+ "latency_ms": 3101
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 set type guesthouse (explicitly 'guesthouse') and area east. No pricerange, stars, parking, internet, name, or booking details mentioned.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 set type guesthouse (explicitly 'guesthouse') and area east. No pricerange, stars, parking, internet, name, or booking details mentioned.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 set type guesthouse (explicitly 'guesthouse') and area east. No pricerange, stars, parking, internet, name, or booking details mentioned.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 55,
+  "out": 135,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.8e-05,
+ "latency_ms": 1863
+}

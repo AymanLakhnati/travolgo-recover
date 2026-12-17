@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set type=guesthouse and internet=yes. Turn 4 set area=east and stars=4. Turn 6 set pricerange=dontcare and bookday=monday. Turn 8 set bookpeople=2 and bookstay=4. Turn 10 accepted the Allenbell, so name=allenbell. All rule values checked and kept.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 2 set type=guesthouse and internet=yes. Turn 4 set area=east and stars=4. Turn 6 set pricerange=dontcare and bookday=monday. Turn 8 set bookpeople=2 and bookstay=4. Turn 10 accepted the Allenbell, so name=allenbell. All rule values checked and kept.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSrQcKEAgkGAI4AUIIdGhpbmtpbmcSDAyf+5rf/228RJ2eZhoMFbJrivdI1VXTFkIcIjCzBBPx5fyghLhtJJkT+PVHpbyh9kaFxBM5oy80L7XJdBvbz41eUawi5u9dqIXky2kqygZ697/pEKm3ViQX8F58MnyU76yoEIWM5etkIIMFK788mY1SSkO23728uC1ziKl1WbLx3b9iKcxaCmIzRpx452ZpcAWhmVWmItSLhv0qi6aHHuA4eURLxCHEmFIuNzbQBZ/c/6LO72KWK0aLMXJm1UpqWgmLMmkGRaqYhDoN6AmiDNubRj6GYBb1UtSkdJLTNbtpLhaTVbwwOOzDom4uiBHlZ3eNJJGXpvzZTXSdUnreX2uVCUx70bzHBrb3u06q/GUYHUrDXTVvgmlYyE/nQ/HVgeyWQzlF26TvgluRnzij4eiv+uAsjnXFKjpz1CwlWh4FlVZEdkz0T8V2XQnNH4agttgSTBj08/s4jxFHFOVBwfm7IQbbDkHhVjXLxBoTXg1oW9VMYH8mSxC9t3mcAk/rPeJdt59ld9nLbubRFC2blg1dU5KPpwFppVDsAsjesFTRC1Ilie/wqXGK4uXWi8o2wq1s6BHb27NKTQ53DxgqwZTINu9QHPntNtbcjZJakWoMaNnmqRzkSkeRNqOW8eQ+SbJ6uF/rssg7x6Jy2UsfeVLCe09tzNR3+oT/aR7tPNzSvgDEvfc365m/rY3BrdoWlo9Ul/K99Vr/Zub0pugNGT8/fytHaWETIomdpTGearbgJ9Bl2iPaomYKOnjy/eVkeqZ8cCHeW93lz1BI7TB1yoouM2xafCZKqEOzmSXws5TZVJdMM47/Lqv8UURXtav9hKISgUa/MBElTUNgc3dQcfWotHVsGuMv/IYuJt++pWsuHUuKbYRqRrrO7UtmPazW/yQheOOXRI28A5mHyRVvVRW15oVNsBspq7pX78Z7TAuRi+OdVAJB2YNEscUewqxHpMYAtWacJV5OCRB9Y1tROTHQMbEve8FARzTlj6eZ8Z0rRrKw1lEkC+JtEr4qBiA7j0HLVfV1G0x7kGLLrHQd7UThNWLdSGKcVy8xDQ2nCAjF9Ra/qy/hLkUe8CZ228nBsY9spXQMokJDRoLBzLiXWT+EpThwVIMMGbWwYqQo9Z67LqrJO3jyKH+ydZM2iqElf6mE1IW0e2nLtSrfpT9KgdA+oNcsLSSZDDjNnBL0H4C7xSmUCcGqtboVpBYlX+klrKff18Mc6gusvhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set type=guesthouse and internet=yes. Turn 4 set area=east and stars=4. Turn 6 set pricerange=dontcare and bookday=monday. Turn 8 set bookpeople=2 and bookstay=4. Turn 10 accepted the Allenbell, so name=allenbell. All rule values checked and kept.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 727,
+  "out": 337,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000267,
+ "latency_ms": 2136
+}

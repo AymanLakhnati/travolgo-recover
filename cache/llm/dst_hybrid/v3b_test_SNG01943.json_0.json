@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange to expensive and type to guesthouse, as the rule engine found. Nothing else is stated, so the other slots stay null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange to expensive and type to guesthouse, as the rule engine found. Nothing else is stated, so the other slots stay null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQStwYKEAgkGAI4AUIIdGhpbmtpbmcSDAhumiJMvNrkeK6OJxoM/MP1GQhv6ApsVNjlIjCYeoTGn4leqIoJzc8kc4ELtHW78emW1oGzde5guftdxppPmi0iZbc4Y8hR+KbMkZwq1AWztxJ4C+QG6F3L7hivhYL99ts6/E/jh4L5ccZ07APdjpvIIIEB7bWZqUFiA9XxXqr33wFlY8ln/O1OjcbGHn+FEFJY5woe4JTu5K3cvMS9Bqq3Rk1I5LTr9iHRgkGDjIPB6VslpVkwbUo/sBFmiNAaNB0YpzltchcfK9oN3o//ZFANMeuXC2DiigJpTXO6fr4zZJbwlgdhOC/4rdrpnlYpx2+LwQyKkHbfWFep4t9+1ACEidcB9r8q6+Wsol01oDst96Dds2JXLjjkml8U7sdfcJX83qKnu84CjltmxFih9YAHGpfNpL64jPGNhvZB8WHu8eZfv5dafLfg05P0pQnn/Q3l28+97dBRPBb7cP9M9WSJfLGmaoRmGoeDj3gJN1HQvGXxJLiR35B1ZjF8veI2sh3EuU7OqdMlcVVg9Lut8+CpulgNa+ptwTqI45LB11n80P7gwcNPU/r9gQZedePxgCEpYx1JcSSuxc6gazxDkHqBrhPiBgXbKTB8oDtrlbHItstIyqkVhHnXc79MqSXI4khMdtvCUNSa5aYUJU2I4FrqKidURqE4/qvoqdfe7I1dKphoJS9I506uff7wLz+IsM6IrfteVK7BCbCMTQtUm72rDEsZb1cI5PUwcZxW5jCgqiTefzBDV8shDnVkTJkH+l1uE3duDnUfU6npUpMMi+ixwMCl1y3nrkRTccyM9MAzEV08XwgH6k/kqj4X5uCvvBr8MUCcOUzObcQ0SKSfnEWaV+xre6Ww5o2Mr9hx4gLgdvOw30mECf/hGA2mVdiBlkcS61mD6N4ai0bDNDmr22FTebbISyGmpYsscLR4VRY1gRYJ/o7p/EWr3hvVvSz+eJqf/H0+6G8v7ucXRRACeJDXKBeQAvlUS4stMGZRnBqkSHNk6pPx+HZXuUb7NpOxqTu2IoG+wUFlqeUaTMkktnAXPe+7PCaO8NWWY+NkvaaeiBmkGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange to expensive and type to guesthouse, as the rule engine found. Nothing else is stated, so the other slots stay null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 140,
+  "out": 206,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000144,
+ "latency_ms": 1561
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes; turn 2 sets pricerange cheap; turn 4 says prefers hotel and wants parking, so type hotel and parking yes; turn 4 area no preference leaves area null; turn 6 accepts Cambridge belfry, sets bookday sunday and bookstay 3. Rule state confirmed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"sunday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes; turn 2 sets pricerange cheap; turn 4 says prefers hotel and wants parking, so type hotel and parking yes; turn 4 area no preference leaves area null; turn 6 accepts Cambridge belfry, sets bookday sunday and bookstay 3. Rule state confirmed.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": "sunday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes; turn 2 sets pricerange cheap; turn 4 says prefers hotel and wants parking, so type hotel and parking yes; turn 4 area no preference leaves area null; turn 6 accepts Cambridge belfry, sets bookday sunday and bookstay 3. Rule state confirmed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"sunday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 502,
+  "out": 205,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 2366
+}

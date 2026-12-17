@@ -56,6 +56,8 @@ class ConvSummary(BaseModel):
     recoverability: Optional[int] = None
     lost_mad: int = 0
     is_live: bool = False
+    dataset: str = "synthetic"                 # synthetic | multiwoz
+    revenue_basis: Optional[Literal["quoted", "assumed"]] = None   # assumed = labelled price assumption (MultiWOZ has no prices)
 
 
 class MessageOut(BaseModel):
@@ -107,6 +109,9 @@ class ConvDetail(BaseModel):
     quote_verified: Optional[bool] = None
     gt: GroundTruth
     signals: Optional[Signals] = None
+    dataset: str = "synthetic"
+    revenue_basis: Optional[Literal["quoted", "assumed"]] = None
+    revenue_note: Optional[str] = None
 
 
 class ConvList(BaseModel):
@@ -258,6 +263,10 @@ class Overview(BaseModel):
     eval: Optional[EvalReport] = None
     cost: CostSummary
     source: str = "model"
+    dataset: str = "synthetic"
+    revenue_basis: Optional[Literal["quoted", "assumed"]] = None
+    revenue_note: Optional[str] = None
+    dataset_note: Optional[str] = None
 
 
 class Health(BaseModel):

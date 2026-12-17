@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"guesthouse with free parking, 3-star in south, 8 guests, 3 nights from Monday\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "guesthouse with free parking, 3-star in south, 8 guests, 3 nights from Monday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"guesthouse with free parking, 3-star in south, 8 guests, 3 nights from Monday\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 357,
+  "out": 62,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.6e-05,
+ "latency_ms": 917
+}

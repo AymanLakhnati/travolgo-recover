@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named kirkwood house (turn 0), then booked it for 2 people, 5 nights, Friday (turn 2). Rule values all supported by cited spans; no other slots expressed. Name stays kirkwood house since user booked it.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "User named kirkwood house (turn 0), then booked it for 2 people, 5 nights, Friday (turn 2). Rule values all supported by cited spans; no other slots expressed. Name stays kirkwood house since user booked it.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named kirkwood house (turn 0), then booked it for 2 people, 5 nights, Friday (turn 2). Rule values all supported by cited spans; no other slots expressed. Name stays kirkwood house since user booked it.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 159,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1453
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes; turn 2 sets stars 4 and internet yes; turn 2 says no area preference, so area stays null. Turn 4 books alexander bed and breakfast for 2 people, 5 nights, Thursday. Rule state is supported throughout.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and parking yes; turn 2 sets stars 4 and internet yes; turn 2 says no area preference, so area stays null. Turn 4 books alexander bed and breakfast for 2 people, 5 nights, Thursday. Rule state is supported throughout.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes; turn 2 sets stars 4 and internet yes; turn 2 says no area preference, so area stays null. Turn 4 books alexander bed and breakfast for 2 people, 5 nights, Thursday. Rule state is supported throughout.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 512,
+  "out": 194,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000176,
+ "latency_ms": 1720
+}

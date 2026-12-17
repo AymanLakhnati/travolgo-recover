@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user names University Arms Hotel, so name set. Turn 2: user gives bookday sunday, bookpeople 1, bookstay 3. System facts (centre, expensive, stars, parking) are not user constraints. Type stays null since 'hotel' is generic.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1: user names University Arms Hotel, so name set. Turn 2: user gives bookday sunday, bookpeople 1, bookstay 3. System facts (centre, expensive, stars, parking) are not user constraints. Type stays null since 'hotel' is generic.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user names University Arms Hotel, so name set. Turn 2: user gives bookday sunday, bookpeople 1, bookstay 3. System facts (centre, expensive, stars, parking) are not user constraints. Type stays null since 'hotel' is generic.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 135,
+  "out": 176,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000127,
+ "latency_ms": 1461
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in West Cambridge with free parking and WiFi, 3 nights, Finches booking abandoned\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "hotel in West Cambridge with free parking and WiFi, 3 nights, Finches booking abandoned",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"hotel in West Cambridge with free parking and WiFi, 3 nights, Finches booking abandoned\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 353,
+  "out": 65,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.7e-05,
+ "latency_ms": 944
+}

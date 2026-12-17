@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user sets area south and wants free parking, so parking yes. Rule engine values are supported by cited spans. No other slots mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user sets area south and wants free parking, so parking yes. Rule engine values are supported by cited spans. No other slots mentioned.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user sets area south and wants free parking, so parking yes. Rule engine values are supported by cited spans. No other slots mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 113,
+  "out": 124,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000101,
+ "latency_ms": 1281
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants a five-star hotel (rules missed 'five starts', so stars=5 added) and says the hotel should include free wifi (internet=yes). Type hotel kept per 'the hotel should include' convention.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"5\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants a five-star hotel (rules missed 'five starts', so stars=5 added) and says the hotel should include free wifi (internet=yes). Type hotel kept per 'the hotel should include' convention.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "5",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjAkKEAgkGAI4AUIIdGhpbmtpbmcSDEKEg5/voQQaeBLG4hoMW79KIEDhRfVFlT8bIjAToRhPPao3R9xzOXF2s1TMX2YcwaSIKarDY+eZXQwN5q/nZWSY0eV6zHMkk4q2rhoqqQiuJP72RnQyt3+dcF+1oXAAyTPt8OPnf/UmltlLC8tVWPoiflSqk72Ag3oOsID7qzFbVyt4X6kwwUQWlEJyj0BReLLFg1t+Dr0kUYXzVaoYZxIrGyH93U/3wNBZy52ZQ4B/8pb9dMAlk/RgE9WA0g4fPYC8x6/u1rGrpus4OlE3Q5hdV2oMwq/KCYslFU5jcCA1vOeRkMWnoOJFY9UNaqXzeOU+ksAlP9leM+JYFfj8kPMTII8wdM0CY+l5xrasa1xsvdH1+/+jrM09FNJqeJbyHWtiP1zCspHSinqs8FCiCkeI8zWozzpDcMTfHvCCwnX2mURxtAkf2OjWKoGbpF9yF9/BHXD9MM0L1mGstRfUznoPWDlv9bRxVWnymt3t5HG2DiqJbhXe2ciScXunJwbHwx9ptywA8fXU3jcNa5pvmhQG8IU8PYXc71eS21T3fw4dXeRTnYEXqP7WT8QsMP5e4r6+HUq9vgRDG1adatpKQswJIK+KIrVDuv734VJrWnxrAL/q87rjacTd+Yap+FQjQeFkyrnplslrJ2SszdrWwogWc6ofpaVn6/qne0U1HBSJVAXhZtjg6RdLOn0sCEeM6lTW4C81kbKOIj/j+OvHXnah8A8SUbSDNd4F9yUgjNWPkpOUYrj5RuH50PvsHmBGIC6jlF/OtcBHVvAGue9c+ntK4kEXa8I1lOjXXi91HUDTtKqB0EcQNCeAhBzSoVr5T7X/6wOAY1XHeDZ9qEkqTuC0gWrQx/gdw+19qRj6mM0gg1E0otNKK01PAYEhiLjBbUWHq1b06DQ/TbK4GXbxt+ku3uvnUUQbg+iRiAl7MQ+sejP18N0puA46xAgBPyVwshoOlG8GHMSZ4b0ywzFzmjDQVOArNXckofngiXfBymjSHBYEcKWsYiYhHpwTsat2VSOOGlfRbUKc1wUqt3068rYAzn/NKWmP2TuJYhaYTtdsmboV02arwpBRy1jBGlD16nTQp/P4FTXXffo4zaGqu4SC1wMk1l++ZXE950etMoPR9ag6tp4zy2oEXtPrd+Gfx2Zb4HeBHdIyfxD5TJhawwKDi7Um495cC6nr8/j7bAKsxf3/VpE+jjSr7QdaXd6VS680Qdn78ldI1mLY3rGyn0n5ow1xlICCX9C8uFFPQf46fyt72hmUh7nsKEiYBoW+9uEA+0yfwdoEA869qKUDoHmcFHhPYgv4t42U7JJwa7IAGC1bifRx16qKkvgLnJjGnBufb+PbE9MGdsm/vLhkssAdm46A5quM4tFHwaXzx8ensYpuRiY9BgXy5/JbAf5RGFWipkZVRmUMc81F56n8t5InkeEs4PprNO4rMXEC/PEpaMODUpubecoB6M2yIi6aJxnSY4nTPVO0k29W7lub3t3/Tqwy9Wnr/3wePGjVxBJD2SLzFJt+gucYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants a five-star hotel (rules missed 'five starts', so stars=5 added) and says the hotel should include free wifi (internet=yes). Type hotel kept per 'the hotel should include' convention.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"5\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 133,
+  "out": 338,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00021,
+ "latency_ms": 3479
+}

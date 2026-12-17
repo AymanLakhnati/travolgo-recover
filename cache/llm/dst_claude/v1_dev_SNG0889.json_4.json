@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area west. Turn 2 set pricerange moderate and stars 4. Turn 3 changed area to north and added parking yes; type, internet, and name stay null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area west. Turn 2 set pricerange moderate and stars 4. Turn 3 changed area to north and added parking yes; type, internet, and name stay null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4AYKEAgkGAI4AUIIdGhpbmtpbmcSDHubmyawa8/rdNIpDxoM5KpUnckUU035+aC3IjAmgLQqVQ8EKmc/3plsrpRVefEsVv76TKerVM981J/qoPOskJb9z33GkriSktilhp0q/QUW4TI6YM3Yp5FRdKMDhneSRxxYzhanJTNpmGAb/raRQiEbzsIPveDo9Dz9VXV5LgSclPrqYtydlRG5hWiepYWz+tBupw+ieonbyuLr5klq+z1I4UiM56UxpatethOWs1wkQnUGg6dI4cJoMWXhxGJzJZ+iG6TXV+m2k1KQtxG+dn8wFFcGT9p4HucbJKrM1yvz71DS7A7NMTld6bgOacDreC2CBND0kfjQFA7WvlJpe7uP1O7KxLmAlML7PuAtXOGHILnAt5Ufs2Emws9gJ1M5J3mwZQXydtB6MTodiqNXMaA7XQgXKmx0Gwo/XgMLfHF+uD6P0ZR9emQI3K4Rc4m2O82gPgR3QlDdq0JwB1ox0IAf52cRUW9vD4f9CMTKPP5wdHevZ6zgq/2pDrcu4BVThlZ6/VqEgwiECsiY+UasrN0fgI8jnEhCsBBaNtIM6VrmydtMV9/+vCfEIG+R2NS/H38BPWWK0N1WWoQaG2lucoz+undSnY+CLsu6Qi42JKW0Dv+AQhr+1xbdVCt1gy1bF+ng3Khb6K4OchLphd61SSEWBafWjuEHwOqfeTW+0WiTrOFncK9wY8fZ3EjY7wmc1O0clGO/ywfPHj3AuwTUkPxLxD1GSDVETNkRc7Da4jRxPihVavlfUdOENqJQAlRpgbwsY6OMTeA3k2gS8baeUh3Kx2WkfPiUsuFGsvpYLm57tIrN2ny/nqRG+J+LRKsuNTL/1mjStrlNlSXVZ3HA7NERKglOlj+UOUfSA7VqsfCcumaOnSuaB0BGO0Znhc7Op1mwdQUTuvfZgcFdHSDj/U6Oi1vLiEzZe5h9eoXywCTGI+WpG/fbqzEHfM6Ao8FE3kKBIrFlMb7wdqNt463/lZNf8PWpAsDOQ5DD3oDQjvozqBXeoySE9BU7LAbNBvSq5rljkl6fPVBCGMyvXPwOzHa8yDksCC3X3ErtbHD8UwuORLlcMvXn4urBXRdpe3DEUaRXbLVKlC1dqU4ijm+yrZAH5M1tWKzvyLaekVEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area west. Turn 2 set pricerange moderate and stars 4. Turn 3 changed area to north and added parking yes; type, internet, and name stay null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 232,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000159,
+ "latency_ms": 1696
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Home from Home, kept as name. Turn 2 asks to book with 8 people, 4 nights, Monday; bookday, bookpeople, bookstay confirmed. The 'hotel' in turn 0 is generic, so type stays null. No other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names Home from Home, kept as name. Turn 2 asks to book with 8 people, 4 nights, Monday; bookday, bookpeople, bookstay confirmed. The 'hotel' in turn 0 is generic, so type stays null. No other slots expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Home from Home, kept as name. Turn 2 asks to book with 8 people, 4 nights, Monday; bookday, bookpeople, bookstay confirmed. The 'hotel' in turn 0 is generic, so type stays null. No other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 279,
+  "out": 174,
+  "cache_read": 0,
+  "cache_write": 2694
+ },
+ "cost_usd": 0.000452,
+ "latency_ms": 2359
+}

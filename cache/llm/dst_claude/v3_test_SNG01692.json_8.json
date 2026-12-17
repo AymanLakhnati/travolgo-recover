@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: type guesthouse, parking yes. Turn2: stars 3, area south. Turn3: accepted Bridge Guest House as name, bookpeople 8, bookstay 3, bookday monday. Later turns just question booking; state persists.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: type guesthouse, parking yes. Turn2: stars 3, area south. Turn3: accepted Bridge Guest House as name, bookpeople 8, bookstay 3, bookday monday. Later turns just question booking; state persists.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: type guesthouse, parking yes. Turn2: stars 3, area south. Turn3: accepted Bridge Guest House as name, bookpeople 8, bookstay 3, bookday monday. Later turns just question booking; state persists.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 280,
+  "out": 171,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 2829
+}

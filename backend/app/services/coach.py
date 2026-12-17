@@ -64,7 +64,7 @@ def build_clusters(s: Session) -> list[dict]:
     from sklearn.feature_extraction.text import TfidfVectorizer
     from sklearn.metrics import silhouette_score
     rows = s.exec(select(Conversation, Autopsy).where(Conversation.id == Autopsy.conv_id)).all()
-    rows = [(c, a) for c, a in rows if a.lost_revenue_mad > 0 or a.recoverability >= 0]
+    rows = [(c, a) for c, a in rows if (a.lost_revenue_mad > 0 or a.recoverability >= 0) and c.dataset == "synthetic"]
     if len(rows) < 8:
         return []
     texts = [f"{a.summary} | {a.evidence_quote}" for _, a in rows]

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: parking yes, looking for hotel (type hotel). Turn 2: stars 4, type hotel reaffirmed. No area or price preference given, so those stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: parking yes, looking for hotel (type hotel). Turn 2: stars 4, type hotel reaffirmed. No area or price preference given, so those stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: parking yes, looking for hotel (type hotel). Turn 2: stars 4, type hotel reaffirmed. No area or price preference given, so those stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 120,
+  "out": 137,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1430
+}

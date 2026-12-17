@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set pricerange cheap and area north. They said 'The hotel should be' which is generic hotel wording, not an insistence on type, so type stays null.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set pricerange cheap and area north. They said 'The hotel should be' which is generic hotel wording, not an insistence on type, so type stays null.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set pricerange cheap and area north. They said 'The hotel should be' which is generic hotel wording, not an insistence on type, so type stays null.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 59,
+  "out": 125,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.3e-05,
+ "latency_ms": 1194
+}

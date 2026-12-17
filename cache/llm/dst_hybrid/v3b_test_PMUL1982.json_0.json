@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user states expensive price range and east area; both match rule engine evidence. No type insistence, so type stays null. No other slots mentioned.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user states expensive price range and east area; both match rule engine evidence. No type insistence, so type stays null. No other slots mentioned.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user states expensive price range and east area; both match rule engine evidence. No type insistence, so type stays null. No other slots mentioned.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 122,
+  "out": 125,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1404
+}

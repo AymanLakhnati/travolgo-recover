@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names kirkwood house, setting name. Turn 2 asks to book it for 2 people, 5 nights, Friday; sets bookpeople 2, bookstay 5, bookday friday. Name stays kirkwood house. Type not set since 'hotel' is generic.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 names kirkwood house, setting name. Turn 2 asks to book it for 2 people, 5 nights, Friday; sets bookpeople 2, bookstay 5, bookday friday. Name stays kirkwood house. Type not set since 'hotel' is generic.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names kirkwood house, setting name. Turn 2 asks to book it for 2 people, 5 nights, Friday; sets bookpeople 2, bookstay 5, bookday friday. Name stays kirkwood house. Type not set since 'hotel' is generic.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 141,
+  "out": 177,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000128,
+ "latency_ms": 2021
+}

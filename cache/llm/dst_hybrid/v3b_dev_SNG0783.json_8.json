@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north; turn 2 asked moderate price and free wifi (internet yes); turn 6 named ashley hotel, 3 people, 4 nights; turn 8 set Sunday. Rule state supported throughout.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north; turn 2 asked moderate price and free wifi (internet yes); turn 6 named ashley hotel, 3 people, 4 nights; turn 8 set Sunday. Rule state supported throughout.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north; turn 2 asked moderate price and free wifi (internet yes); turn 6 named ashley hotel, 3 people, 4 nights; turn 8 set Sunday. Rule state supported throughout.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 540,
+  "out": 164,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000163,
+ "latency_ms": 1896
+}

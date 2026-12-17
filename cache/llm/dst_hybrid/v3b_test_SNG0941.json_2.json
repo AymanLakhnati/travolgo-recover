@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north; turn 2 sets stars 0 as the user requested. Both rule values are supported by their cited spans. No other slots are expressed, so they stay null.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area north; turn 2 sets stars 0 as the user requested. Both rule values are supported by their cited spans. No other slots are expressed, so they stay null.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north; turn 2 sets stars 0 as the user requested. Both rule values are supported by their cited spans. No other slots are expressed, so they stay null.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 180,
+  "out": 134,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 3185
+}

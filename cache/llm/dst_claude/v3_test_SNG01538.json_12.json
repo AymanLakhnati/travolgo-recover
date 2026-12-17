@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 0 and parking no; turn 2 set area centre; turn 3 set bookpeople 1, bookstay 5 and bookday friday; turn 4 changed bookday to thursday; turn 5 changed bookday to saturday. Name cityroomz from the proposed hotel the user asked to book.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"saturday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set stars 0 and parking no; turn 2 set area centre; turn 3 set bookpeople 1, bookstay 5 and bookday friday; turn 4 changed bookday to thursday; turn 5 changed bookday to saturday. Name cityroomz from the proposed hotel the user asked to book.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "saturday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSiwkKEAgkGAI4AUIIdGhpbmtpbmcSDHGgHr80t2FNcQXZrRoM5XbthErOVl5PhuABIjAD+rb3cFom6UOkeT/wu8hUNjCSZeY3JuFhg9XP4QF/SPO0xT/BOmddBQDYNC6rNxAqqAiuQMGjf7h4cW4nJqmBbnOPUmbLseLkynYDixST3P9Hlf/XkRf8k+P1GwxE5GyLZTL1hsAfF+CI2kYThmA1sfYQxzpXpH+tjDjG6fskwPFH6vKoP//3ekMbjrUpbfTUbxwjRSJNZiqUw6cyJy5VS7QsbzIFceaaXt8j9Wv7VwnoCUGh2ko16jKYsTmeUh/PPwqRwu3/5xHhxPQXTfkGp99pB3qWg/prouhL6mRR18wdXcuqhGWHqcCe7/0/LIj9YZXi8SxgL+9gIqZKC0dfUwmYzpErtqxRSrHYGM7c2qMM3YO6E7PXRWvdndPRJYaO87lvQB47ZdOnZ2o5kZSbi6c15U//zAFgKs2nUGUiEbOVdmfsdIsEFMcvGdgliDSRdalxxLrq0iYDRBV2qCFkQFzuIukdqndml06RExCNCdylaJ955q1Y5/2fyYiadGldlCe4GMre0+GsY8c9vwQmkhGSVenyhLGprWfE2iGYfHkblF3IQSFRaADgDgqOwps7hEKZP/WhaNyxbySjUMm/1pPkAbVA84uozL8fO0ooUpkDlXKUIMn/+a39MTIu+TXHcx4RXfStm7hiPAK7rLTrW/Dh3Ll16vct8MKhvgyfLHe2m2mZGOxgcg5ul/tINLPz1wDG9yiIlDqcFAKh7c7WfzcMP0vSvtaOmJWdGYqqnykuLDak3GBNXlMeJMtTqQCQc31rhH2Yydqxb+5XDbn06oOGIKfHGG0S+5NAUqbNPLtw3hD2F2bVpjBgDGGKgG1fFfLyAG2WqBuZZWuvh5zKraFhXIGgef+g8DviV0kBuyCqanidTtbNDjZethWmWbz/NH/md4Chin9NGMscXRP1wXWay+8PgmxyCLguNVk0iWTCoTkT+IyPJgTWeb7vsV4xYn2ZdqrKHv/2VsXeoeuODE0UhnIj1IKxpHpHsA/N00y6snrG08LxddG+vLwcsbvB/fiveT0JYGI2cihzP9ZmJuayEnbTG+OJrvS69shGtC1QVDCVX9XE6NlgTcwGfaQ1JKZx1JQcpy8kPfLNdcMum0uh0vbKqPO+kmyKAwrbGjvTU3L1EdhDDnQblzbAA+umUP30/6INnkqwm5Thss7hNQ4DaMi9khFsgWxs7zpR2dggxAKX92rlPDHcTAsXgf/lIeMApeffJYMFDN5VHFZgHEzFutel48GsMYSI9HBLfq6GVzhyxFvspCFkqMUXltBPQ+5MB2WfO+rC5fpf+dSCYNjh0k9VJQ5d5lZknhp9bU/lIl9GG1V13hwM7hOZIetvvOM2XBzCAcABkvEXwCcLMpH+EArwSIQXPEAIjVYuPxCSbw6RGj4cAca6ht5ssBmWlIhUeehupul4+xk83bL3DgRBAmf7LQL0xl+RzdiJFAETzsF9PSLzaZ0T7Di/j+O/7qIc2iwjN4oPuRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 0 and parking no; turn 2 set area centre; turn 3 set bookpeople 1, bookstay 5 and bookday friday; turn 4 changed bookday to thursday; turn 5 changed bookday to saturday. Name cityroomz from the proposed hotel the user asked to book.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"saturday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 416,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000268,
+ "latency_ms": 3114
+}

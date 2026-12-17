@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange expensive, parking dontcare. Turn2: area dontcare, internet yes. Turn3: stars dontcare. Turn5: book 5 people, 3 nights, Sunday. Latest: name set to lensfield hotel, other values kept.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: pricerange expensive, parking dontcare. Turn2: area dontcare, internet yes. Turn3: stars dontcare. Turn5: book 5 people, 3 nights, Sunday. Latest: name set to lensfield hotel, other values kept.",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "lensfield hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSkwkKEAgkGAI4AUIIdGhpbmtpbmcSDN9EhZmR1NbZuPJijRoMqR3Cto1QnXY/BWO6IjCi1f8t2q2ilHdx5RJWlLeTgA5TQkOkUnQbKh8P6KfcEO+8mG6cPoGmNzNgomziuOwqsAhomUuTYquxb7ONRQDgTj+1HwRuV99NxKlBxDnH5xCnjUh7MrJCf7sVrsmZNDCwK6XRkIcJIty97gEzEg9IElgPybnbOABTRflQHvH+j1ZnEI8bzm7NaGAJz0tlYPDAbr1Y0dOIKlSMl9uLngi6BGWgK2lUHgNesDAL3f/dZJrI/KwMGDzPdjcWx6XFIoTDSE+2fCFw+m9gGkQQZiS4Ct8WHg1mQCtqOOn5OScODI2sRzihDu7E9V/LPoaKzb2iwqm52qKBJ2twMZRPsHgXkyzeqA+8AAT+5ZeAoMb+RI0Ska//iicETUwS+UnUVyg8tJiYNUqJGkI6BYphYjIimJBGehQjvOifOGYu1eWLywphDhmx7RnbqDAYtjL8wW03Myo3a8qfPFIkKpKvlNSI0XjWHuyQ4izmVkgwSf84sqnr2HGU3IHsjVqrzLzwvy9c/LyHqE6KkPSxxli8o4enXQch9u/Dfd1nLFqyrYPiCxKav9Ak4cmMBNAXjyKqpjLdwgGgNOqiIyRmFJE4h6yIaxkem2nEnqN75YYyftLc1WAT494eRt5T2BbjRZs7eD2lpWmoCi1Kh/gpX5YwKFu7/3/VkGlSKYf1D+89ef5b2MYx6itPggyjg10/cdlJbxYGc9GqaemsrFkoeot/cAbOm9zlgPq0TCPHnjqNQp0eD897Q1oUr3kvxUwpYVO4+WeLeRIP19JEgAziVgx/gQg0aCN3xV7K21Ej50p3ATRtZfHjgMA0KFrglr/GI22BA8liARQ8a4ic09exbLxYH0ZOKOm8EnEvMORZDTdy07YjtsfFv2l/iYgfnopszD1ddiMWOP17gOroNmxUv1PlOdR/UammWReqt5qe3fDdsDQZuhS7u6CkSvoH9UnQPuTV9/1XXwKsS8BZAMBjjtfxMQCbXi/OGh3n8zM+W+YbisMQNYNc4WgMbKkPjpM94601mEQZc6OgYLkpbUGtcKrH0jZh7+C7w/EfOY+piuDJj+WcfGkWFoGi3U6GVczvoxFwiEiN/iDSVWJIFiKkHD1heoFJFEKxv0Yk/J+nuhuhsZOFkdN4FildPPwBF0uylhubDXFQoE7Dfh+tmHZ4a2XAOldV7GGJrIHm0fjlPVav7ftUuyhdqTv85IJ3pYpJPp1nZzC7uWSbBjl00fhMKzU+Mw9z9+AiBCdSaxWVDtcFc5umgJPJq9Nz0v20aZi3zeHVYpxaS9ub6T41KeMgV4PLd7rII5elX+wqRI+F1JjQphby24tlCY2UWtISy2+iax3IQHBM4u1QLm4heYfveyjOZ7g3QuUQNOKc3s5tzXSQfp9QA40DdOnP69LQ6jde/DFq8P7rlTtIdZfO/+RXKW4kKCBbMSkwp0lVgu4YOIM/3JuLSFHxU1lRqHDZpsxLGFwziCsjsMXuxh3a+DxryAYJWlroYakSGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange expensive, parking dontcare. Turn2: area dontcare, internet yes. Turn3: stars dontcare. Turn5: book 5 people, 3 nights, Sunday. Latest: name set to lensfield hotel, other values kept.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 437,
+  "out": 408,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000271,
+ "latency_ms": 2747
+}

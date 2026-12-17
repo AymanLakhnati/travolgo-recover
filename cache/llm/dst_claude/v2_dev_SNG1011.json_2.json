@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and stars 0. Turn 2 asks whether they have free parking and wifi, so parking and internet are yes. No hotel was chosen, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and stars 0. Turn 2 asks whether they have free parking and wifi, so parking and internet are yes. No hotel was chosen, so name stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvAYKEAgkGAI4AUIIdGhpbmtpbmcSDNeLz5s3Sldj7LTRmxoMCK9aQOXdQZtQSBHAIjDrJYBWCAHqXu6TYM/1xSV+su6TlVuEm3OA4XoSAKYwisCihWO/rdiyOb4vjbPnCyMq2QV1BWvGQsqEWCQ780lrmh0/jw7kDQutEdSjaZHyE7azERezIj7IJw+brNym4ySdLQpluMRB4K0tYZw/BH9s2X6xZKxYrdicIDVAmlJL+HA9JUuOS4WA8aBFgvQUM3S0FVVbIO+PzX6FeCg431VKUBH48qBOJkg9y5/bDgyuPbAqfVpTxNmL97uG0AGjeD2CE63PvozakKoB/N0RDoYlS3iS0coyor3gxvJOwjlRw+LSYB07B93rT1s8FG1Z4ndoUXGioAXqdDjhxrNIWSosMi+9osXRWU9UbEqpcKXQjSh/eS/RQFA2dyC+VwaRW9uDEG9BZbUEZ7+7reSBMzgcNbE+tBKBPstAlbWFSas7TFfpvEgL91ENptoqAmL+Qn8w6NDSBoG/eP7dr5fFSZwuayw+8NWw7e314+nMjN6GOPm96aAt0w2eZTkYUspPmcPTf/1qtIrNYOPdJoLX04+jz3AyaIMX5DB8P/p+IZ4TBO2CWl5Ul3lsJd1I+04r32eBIFY54WH9tjvtR3lUdVuz346/EwONfdCQOnLIIOz8WIiXknTpiheyT6uU8yRsuEcvozgPwegrgOX6c+BEghRt4vA+ETcar8L7Nr/9Y8QtuZeMOY+hTiRiPBnkn7fuOp2xNqI8P/flkBVqcBE9qjcTX2uUtlsmxlEbWWzJ7NUWzdwtcgylSkXWEOYLlCofwnFowXOZiPgH8htHBasylgUKbxYjXWIG2kgms7W1fD+tlAIzzWvG+Z1MZGVKbj7DU/UBIENBWz5WpF5g6ka/5XIR2E9qKgPB3dqpSrsonH7SG3S/zWIMcDefU1dgkOrlij64kQIpfY1xnUMXv6ahW8S7TfFzR9OZz+VSZJaWYh65qHV3tVCrthQ1iHzBD28xvP5cUiJHPZMb1g2vPafWo4W5tIYdh5zbka8Kc9RQALnTK3sSQijMjmy3HnP+IDOuNPUWRf6pd5ANiEa8ehQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and stars 0. Turn 2 asks whether they have free parking and wifi, so parking and internet are yes. No hotel was chosen, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 112,
+  "out": 223,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000147,
+ "latency_ms": 1741
+}

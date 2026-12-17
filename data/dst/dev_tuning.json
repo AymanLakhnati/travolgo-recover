@@ -1,0 +1,123 @@
+{
+ "split": "dev",
+ "n_turns": 313,
+ "n_dialogues": 61,
+ "model": "claude-haiku-5-5",
+ "chosen": {
+  "claude": "v3",
+  "hybrid": "v3b_routed"
+ },
+ "rows": [
+  {
+   "name": "rules",
+   "description": "assessment rules baseline (written against train+dev, so DEV flatters it)",
+   "jga": 0.6038,
+   "jga_ci": [
+    0.5091,
+    0.6936
+   ],
+   "slot_acc": 0.9371,
+   "overfill_rate": 0.0566
+  },
+  {
+   "name": "claude_v1",
+   "description": "Claude, first prompt",
+   "jga": 0.492,
+   "jga_ci": [
+    0.4064,
+    0.5806
+   ],
+   "slot_acc": 0.9141,
+   "overfill_rate": 0.0642
+  },
+  {
+   "name": "claude_v2",
+   "description": "Claude, + MultiWOZ conventions (questions count as constraints, rare dontcare)",
+   "jga": 0.4888,
+   "jga_ci": [
+    0.3943,
+    0.5822
+   ],
+   "slot_acc": 0.9179,
+   "overfill_rate": 0.0834
+  },
+  {
+   "name": "claude_v3",
+   "description": "Claude, + generic 'hotel' is not a type, named-slot dontcare  [CHOSEN]",
+   "jga": 0.5527,
+   "jga_ci": [
+    0.463,
+    0.6426
+   ],
+   "slot_acc": 0.9249,
+   "overfill_rate": 0.0589
+  },
+  {
+   "name": "hybrid_v1",
+   "description": "hybrid: v1 prompt + rule state/evidence",
+   "jga": 0.476,
+   "jga_ci": [
+    0.3917,
+    0.5666
+   ],
+   "slot_acc": 0.9051,
+   "overfill_rate": 0.0594
+  },
+  {
+   "name": "hybrid_v1_routed",
+   "description": "hybrid: v1 prompt + rule state/evidence; rules keep day/people/nights/stars when they have a value",
+   "jga": 0.4888,
+   "jga_ci": [
+    0.4032,
+    0.5793
+   ],
+   "slot_acc": 0.9166,
+   "overfill_rate": 0.0595
+  },
+  {
+   "name": "hybrid_v3",
+   "description": "hybrid: v3 prompt + rule state/evidence",
+   "jga": 0.5687,
+   "jga_ci": [
+    0.4786,
+    0.6607
+   ],
+   "slot_acc": 0.9262,
+   "overfill_rate": 0.0572
+  },
+  {
+   "name": "hybrid_v3_routed",
+   "description": "hybrid: v3 prompt + rule state/evidence; rules keep day/people/nights/stars when they have a value",
+   "jga": 0.5687,
+   "jga_ci": [
+    0.4786,
+    0.6607
+   ],
+   "slot_acc": 0.9275,
+   "overfill_rate": 0.0572
+  },
+  {
+   "name": "hybrid_v3b",
+   "description": "hybrid: v3 + 'start from the rule state' instructions",
+   "jga": 0.5719,
+   "jga_ci": [
+    0.4819,
+    0.6635
+   ],
+   "slot_acc": 0.9278,
+   "overfill_rate": 0.0554
+  },
+  {
+   "name": "hybrid_v3b_routed",
+   "description": "hybrid: v3 + 'start from the rule state' instructions; rules keep day/people/nights/stars when they have a value  [CHOSEN]",
+   "jga": 0.5719,
+   "jga_ci": [
+    0.4819,
+    0.6635
+   ],
+   "slot_acc": 0.9291,
+   "overfill_rate": 0.056
+  }
+ ],
+ "note": "Prompts and the hybrid design were chosen on DEV only, then TEST was run once. The rules were written against train+dev in the assessment, so on DEV they look better than on TEST; no Claude variant beat them on DEV."
+}

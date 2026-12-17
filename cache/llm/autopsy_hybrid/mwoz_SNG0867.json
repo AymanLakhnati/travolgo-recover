@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am not ready to book yet. Thanks for the information.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer wanted a cheap central guesthouse but left undecided because the bot never gave prices, dates or booking details, so there was nothing concrete to commit to.\",\"reasoning_steps\":[\"Customer wanted a cheap, centrally located place to stay; no city, dates or guest count were collected.\",\"Bot found two guesthouses and correctly confirmed both have wi-fi, so the rule engine's flag is wrong.\",\"Bot never quoted a price, even though 'cheap' was the customer's main requirement, and pushed to book.\",\"No price objection, payment issue or distrust appears, so missing_info beats price_too_high as the cause.\",\"Customer politely declined with 'not ready to book yet'; no price quoted, so estimated lost revenue is 0 MAD.\",\"Lukewarm but friendly exit; a follow-up with nightly prices and dates could re-engage them.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "missing_info",
+  "evidence_quote": "I am not ready to book yet. Thanks for the information.",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The customer wanted a cheap central guesthouse but left undecided because the bot never gave prices, dates or booking details, so there was nothing concrete to commit to.",
+  "reasoning_steps": [
+   "Customer wanted a cheap, centrally located place to stay; no city, dates or guest count were collected.",
+   "Bot found two guesthouses and correctly confirmed both have wi-fi, so the rule engine's flag is wrong.",
+   "Bot never quoted a price, even though 'cheap' was the customer's main requirement, and pushed to book.",
+   "No price objection, payment issue or distrust appears, so missing_info beats price_too_high as the cause.",
+   "Customer politely declined with 'not ready to book yet'; no price quoted, so estimated lost revenue is 0 MAD.",
+   "Lukewarm but friendly exit; a follow-up with nightly prices and dates could re-engage them."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSkAoKEAgkGAI4AUIIdGhpbmtpbmcSDGHQqdLJF0z/9jaGOxoM3QiYwl2+a8ECdV1dIjDziCvF978HtsLQ0KwjXpKVrQjiMtFQn2Vz5VcPTLg7CJIbK9/9Ypoid/bZSsDYkeMqrQk5NP3nnTsjbhK+UN2C+8jOP69wZMKuBJIdxQISFs0UK0ikv/lG7cFmWGm8y3Q111y9pJG2D2WOJbj8wXQFnYHoMd137SxwIJtHYmlSBnTcvoU3tIOW8ngkLIyJvd6sLv7vl4ospN8/OdOhgM6PNZ/TaCwP5aIJA30KWUElpbhiwxhnxqmsKcZZeMJs/+Boa3ou7o47Arp/l/F8uXsQM7PuRAUYQXYKkgkqMrwJM6+iNn7UiEn+ZgiRQbNX2P7DqDkws+8Vu/XcUA/C2nwGHFfVy5e7cwNvMLJMK4j9ymXbA4Ufi6Mdozh5Q7dFf8xZvdUoHz3ZuUXJMY9fMLK2lpBIdkr0VJa5Q17EmGeNY3KdpUw3e+rLZ8ufnDaOaUFclWxXlkWKODh+ZYO9cggpvb2OSLh1L0r9NcNZEM6UgfVbT7hifDMEqmMoLKsNqPgGXrVPP/4YlU1Kg+5uIJPZTopBr7csn6MBqi+/EF9L3/adJA9wU5A+z3tUi6neI254GeM3HRtaE/pa2uMFqot69yJ1FQcHqIeQaJnLqdES67JE/i0qVvDQZEB/ICkoMf80TNCeB6alVyC4xWYIko5qSIOYQ5UFY9N4BJu+hs1lxVzrApDJYlmgZwwfqnTkRK2rP95F4kU6zBIWm+VoH+JwG0YaPd+yzR4pVFmMhvilwbkEsJnyXTO6789tjz+3AYdV1MN3+PyStyTpKR/fdrr+vwYsBYmyCI0HRp3Liwllb4gYImd+BRXhe+sQKgpNycBpc0bwciCb8Uu7wtGSnOAIFxdWmNXmOLMaU513srjdZyY7s02s0NHp8XSRzfJ2fKJ11fuOw7AutVeA5lVbOq/S+1+XqLc/SK2UXyh1YlYLTTdR6ldJ4D3A9KvQQ3yJ7ie4gBRFTlN5tX9OrkUfZIHmQCYAtl82iVIodEcGwoEDQykTtjYHCLijhBg0V0fpWxYXP3LQV2rPoZXweGxmdKUHWYD+OBB5Bkar9pKu/sBir4KxXPPCJVb5e0jU2NLg2A8Zp/m7lwiv3TDYsw9msgfWBXKadQVjW8k+SsMvddR+/D6C5fB39XU7oT51ERprUS1g8kQT56mdoXTfJHx+YR9Zk9Dd6lKtku6DZuOtq1+B9BdPK3+8Bl24ovrHLrxF0SSNy4oSagOrhUgSo0g6r5BBZpbwhzIh8FEoHOgeGWXWC9ulxBmAR2TeJEazPloFOBvK+zG/yfDucqawKwmPzLIEjG973LjQnwYJiSs3B31Vb7zpgWAVuY9nex+ExpZnTBepn+8BxYrkisv0rGDiGKfaA+CQagiQiVa0tHr2GJPC4aUnicejNvBgXjKwQQC4Ccpo+ckk/svUqFKx+rLRVI4dHOhMqHrF/moOi8hW7okkn6/pnddQ0bZ9AfciidbZgHJkJciT3/jH3MQk4gFgKdNpZ4yov9sr08XdNR0WdY9azJaKyJHszrvnZ6CMuwYybhL5GG40q7rdki3jNDN0TfPklRnWk3NyGl/x57FD02WHVylHxBzSSkj2oz0Vaf+Nd1a/j+coY85xL2Dy6s51wVxBVLtwKlXxShoKf59xvZVjmQlOu7qwXbLAc5evLsE8yIgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am not ready to book yet. Thanks for the information.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer wanted a cheap central guesthouse but left undecided because the bot never gave prices, dates or booking details, so there was nothing concrete to commit to.\",\"reasoning_steps\":[\"Customer wanted a cheap, centrally located place to stay; no city, dates or guest count were collected.\",\"Bot found two guesthouses and correctly confirmed both have wi-fi, so the rule engine's flag is wrong.\",\"Bot never quoted a price, even though 'cheap' was the customer's main requirement, and pushed to book.\",\"No price objection, payment issue or distrust appears, so missing_info beats price_too_high as the cause.\",\"Customer politely declined with 'not ready to book yet'; no price quoted, so estimated lost revenue is 0 MAD.\",\"Lukewarm but friendly exit; a follow-up with nightly prices and dates could re-engage them.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 410,
+  "out": 611,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014712,
+ "latency_ms": 7561
+}

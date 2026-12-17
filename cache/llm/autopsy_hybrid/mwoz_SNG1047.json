@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":16,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Unfortunately no. Would you be willing to expand your price range?\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"No cheap 3-star south-side hotel was available, so the customer stretched to an expensive option and then quietly abandoned the booking at confirmation.\",\"reasoning_steps\":[\"Customer wanted a 3-star hotel on the south side, and twice asked whether it was cheap.\",\"Bot dodged the first price question, then admitted no cheap option existed and asked them to expand their budget.\",\"Customer accepted the expensive Lensfield Hotel but backed out at the final confirmation without giving a new objection.\",\"The budget need was never met; this beats price_too_high because the customer never rejected a quoted price.\",\"No nightly price was ever quoted for the 3-night stay, so lost revenue cannot be computed and is set to 0.\",\"Polite but non-committal exit ('don't need right now'); a cheap-range alternative might revive interest, so low-moderate recoverability.\"]}",
+ "data": {
+  "drop_turn": 16,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "Unfortunately no. Would you be willing to expand your price range?",
+  "lost_revenue_mad": 0,
+  "recoverability": 35,
+  "summary": "No cheap 3-star south-side hotel was available, so the customer stretched to an expensive option and then quietly abandoned the booking at confirmation.",
+  "reasoning_steps": [
+   "Customer wanted a 3-star hotel on the south side, and twice asked whether it was cheap.",
+   "Bot dodged the first price question, then admitted no cheap option existed and asked them to expand their budget.",
+   "Customer accepted the expensive Lensfield Hotel but backed out at the final confirmation without giving a new objection.",
+   "The budget need was never met; this beats price_too_high because the customer never rejected a quoted price.",
+   "No nightly price was ever quoted for the 3-night stay, so lost revenue cannot be computed and is set to 0.",
+   "Polite but non-committal exit ('don't need right now'); a cheap-range alternative might revive interest, so low-moderate recoverability."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":16,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Unfortunately no. Would you be willing to expand your price range?\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"No cheap 3-star south-side hotel was available, so the customer stretched to an expensive option and then quietly abandoned the booking at confirmation.\",\"reasoning_steps\":[\"Customer wanted a 3-star hotel on the south side, and twice asked whether it was cheap.\",\"Bot dodged the first price question, then admitted no cheap option existed and asked them to expand their budget.\",\"Customer accepted the expensive Lensfield Hotel but backed out at the final confirmation without giving a new objection.\",\"The budget need was never met; this beats price_too_high because the customer never rejected a quoted price.\",\"No nightly price was ever quoted for the 3-night stay, so lost revenue cannot be computed and is set to 0.\",\"Polite but non-committal exit ('don't need right now'); a cheap-range alternative might revive interest, so low-moderate recoverability.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 636,
+  "out": 1015,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.023696,
+ "latency_ms": 11965
+}

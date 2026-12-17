@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 states expensive price and east area; rule engine values match the dialogue. No type, stars, parking, internet, name, or booking constraints expressed; 'hotel' is generic so type stays null.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 states expensive price and east area; rule engine values match the dialogue. No type, stars, parking, internet, name, or booking constraints expressed; 'hotel' is generic so type stays null.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 states expensive price and east area; rule engine values match the dialogue. No type, stars, parking, internet, name, or booking constraints expressed; 'hotel' is generic so type stays null.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 122,
+  "out": 143,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 1397
+}

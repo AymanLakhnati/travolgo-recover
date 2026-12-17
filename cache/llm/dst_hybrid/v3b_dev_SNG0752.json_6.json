@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and parking yes. Turn 2 set pricerange dontcare (named price slot), type guesthouse, internet yes. Turn 4 accepted allenbell and set bookday monday, bookpeople 5, bookstay 3. Rule state is consistent with dialogue.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east and parking yes. Turn 2 set pricerange dontcare (named price slot), type guesthouse, internet yes. Turn 4 accepted allenbell and set bookday monday, bookpeople 5, bookstay 3. Rule state is consistent with dialogue.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and parking yes. Turn 2 set pricerange dontcare (named price slot), type guesthouse, internet yes. Turn 4 accepted allenbell and set bookday monday, bookpeople 5, bookstay 3. Rule state is consistent with dialogue.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 588,
+  "out": 188,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 1670
+}

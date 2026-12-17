@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and cheap price, later replaced by moderate in turn 3. Turn 2 set stars 2; 'hotel' there is generic, so type stays null. Turn 5 picks Ashley House from the two proposed, so name is ashley hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and cheap price, later replaced by moderate in turn 3. Turn 2 set stars 2; 'hotel' there is generic, so type stays null. Turn 5 picks Ashley House from the two proposed, so name is ashley hotel.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSswgKEAgkGAI4AUIIdGhpbmtpbmcSDP8yFfZZp/hMaL3NZRoM96BvU35VWUohA1LyIjD/NKvIE7sZNL8ZC9i5D5NmQ22bpFCcSku2Mab702Qc3LrLQNRgiLR3lTchL5t4o7Qq0AfF6DjHuNQerizmsn1vH60hSAQd05VqaAQwclzT7QsDb4auS+XZJZLuqii2FOISgRpR+sqolJBwKRv6bpgq8CrUW97Gggk7LNSyLVfhh8mbG1nUUStU1ZNJ+feaOgl1hf6056O2bV2OXtgci4OhblRr/i2GCLM6oHgPTlETOTlS+BCAHWDDvLiauA30IR408wIEEV+vryt9+eGoN12jAa/CMP7eEtRpL9kGbBWRef46c3jJv+4lUXOgpIq8PFnHb28bsB0ZafvqPxLEYXd1++zOHndmd/Ve553PFa36ALWzyqPJa0eHTPe9CA8sS1bN8qNtsmKuu94fBZOIHlVlqvk1lc8iC+dZ8nT/IIG4Y3nZI/1PYdxgZaIKzZs7w/U+XAXzHOiExdGcTq9nt51mO2RHEe+Aye+YGlP7+WlLdSa5YPQ0M04TnBCB3jW11a9VAOq/f4ciKS3+vRGnpQgTqzETJ8ISlOlUCVffljzZIcyx4i1t1FLdgfAqGFpMRFLfxxTvQfh/jAtoBggzaLzU21uH6x8V2lIw8bX4TxOem6XiACIZ5Iq3WBgi+pV+I4a7IuhC7kH845FEODvgzV3uzTMQnhWAZnSXTJFvvKNuHsh0JGzCk/clF641G6PLXG4VsVcw4Iw9vM+hG4w4z6Tpg0tjd37ccp3eYRiq2fMtIQHONAORma29euLV//vjy/WQAvEPIXZDViGiB1G1dkEdugNlqBif3LhFrvBqEMQCSkl2BI6DkTwO6VussHHXCMTfOgeVvsCnZEd1iAFwnhxAIEcYrhmsbINdxbgS0WBzXxyIvhGtFRO+LuxAQWYx3ga6TfC9l9Opw0/AFXPF+qKeDu5c+dHCyiKtUSd35vb5HGk/lkUdAsMC3PEOzeyd8epMz2U2mTrIbNRK6kPgfemWa3s2kfUmzfR7L4xNzYj81WgVnEdEIcs4W7sykkABM1musW8VAPvye1mLZE0vKFgbi4+VL8uIFJhyq0a87IdhjOmxdm8S36T5d0FWxFFk71DT5IXpLoF9vZdGU7XwK+dTbI0/chTbQB17GMq07NhCrES5bsuyAuNyYFbVoxdiZVYWTwcEUsfCBUY4nN2b151jPuGorOvkWFzA5ilJLXM9GHcfdqLvNSCwQu4Kf0is/mqkkwvOBjgRjMEa7Qgi20zLF/skNbNOdBwDSWmOyyAHqIyCb0bvNzX5liNE4S9nsZqU1+EahS6nWbr/8lT0ta0WLpOmOSXGLG0eLO4U9FAdv1xouncXhykwsbjkfMf0+mUi6nDXdFSYWKHGEf8ZYBim/SEeGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and cheap price, later replaced by moderate in turn 3. Turn 2 set stars 2; 'hotel' there is generic, so type stays null. Turn 5 picks Ashley House from the two proposed, so name is ashley hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 372,
+  "out": 340,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000234,
+ "latency_ms": 2219
+}

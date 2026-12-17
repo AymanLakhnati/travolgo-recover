@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names the Huntingdon Marriott (name set). Turn 2 sets bookday saturday and bookpeople 6. Turn 4 changes bookstay to 1 night, a fallback after failed booking. All rule values are supported.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 names the Huntingdon Marriott (name set). Turn 2 sets bookday saturday and bookpeople 6. Turn 4 changes bookstay to 1 night, a fallback after failed booking. All rule values are supported.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names the Huntingdon Marriott (name set). Turn 2 sets bookday saturday and bookpeople 6. Turn 4 changes bookstay to 1 night, a fallback after failed booking. All rule values are supported.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 382,
+  "out": 170,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000149,
+ "latency_ms": 1365
+}

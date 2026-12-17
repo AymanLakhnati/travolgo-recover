@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange expensive and parking yes. Turn 2 set area east and type guesthouse. Turn 4 changed pricerange to moderate, the newest value. Other slots not mentioned.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange expensive and parking yes. Turn 2 set area east and type guesthouse. Turn 4 changed pricerange to moderate, the newest value. Other slots not mentioned.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlAcKEAgkGAI4AUIIdGhpbmtpbmcSDDJA8b/a3LDtBDRxEhoMk12Sd3tFQwxVwfP8IjC1tIuBHuWFxR/piPbTw7+Aq45wjlKjjG9tDeAOMzdmUCZuSLYDHU5RGjpvLGLSW1MqsQYY+kqzzdnBbls7vII7JLfPLfNYqV7JrqtG6FC34/QrSdCbSZ9FNmIgce2s660Niv7wX+uxxv9o0U2Tr81EVXRu5T1cTD9Yp3xs+cyEVSj54z7Wixb3ubQWD/brz2eewpXsgsctiXpVJdS8rOBHYqVJCLjLFuevgvhxtdJkqyohDIem8TcHHAI5DGfCLMruMpOuCH4uLMr4UcZP0k9JGsnYoDaPhfXjtOaX4C7ZH6o/+TdmzidF1qUiEgUSvlOLWZTkxSUQ6k7YqnQTFlUShh6hYhve6OPsZHLJXz2cWxel7sCEg6ZxWVbOX8QpJAyIOsTsfYHGmBIQPae1ot5YTcNYtFw6jGvpwuqQCoFp3CdT0l4niTonpIEN7AKnzlH7aYZhLbjcUwQLgTDGtJRPTBdY+y/yb/3wekV9fvNFxjEDDdyoF5qEmq1g60gd5AG+vACyckIK5ZtbnTGpDXFM/dLKEyqELIge4E9tvN2dkGuUrPc7n2aHA64B/pQ6YyuZoD3kC90pzCp5x1pyTRPbsMtuIp/Tq/ullxRVzLpNmztQFxn4Tc4HWVbn3jjyTsCKhPN4G3yTxk/GeyUILJ4UTD42usuDkSni7VEOgMnH5ib+gG0DMgNJHWhEOPMW/lG0AzOMR4VvrfeiF/hfSNBNHilTo9h05qVR/2Y4lLsg3WVyz5c2RgoudyxGJAcTexyhzpRBfUKZ3k8DyTG+LXD+qPUBpufplJiXT3DHY+ptXDkI+dkOLeEr2mQc+OLdZZ0k1idcks2HZVCuSE23DdpQVAEFw7J+q4gIwZZY5xJXK0N4vyhQsUfDepKLum+n9e4DOWSDiId96B46CrCTZeRJpp/2p5DEIa2REJf/CcC7+r5M5hNZTpJcL5Wli1LGcH++dkjzgAJHLAyTqOBTC92ydgTXOLsKjKhGeHWDQakoWL4gRNrhPhebPbO3BC+m4EMzEmFAdYcFZ9joRVQU9Qt4FGrTk+3VVnZA16PpTWhzieYE8ULe89xnLj3sHFPXX2u5ihqd97ZhHi8bFTokPPrakoaYY2oNIQx2JbuBRZHDJI1EWsjIXXsydtg+ygCcfLzJChNsGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange expensive and parking yes. Turn 2 set area east and type guesthouse. Turn 4 changed pricerange to moderate, the newest value. Other slots not mentioned.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 303,
+  "out": 260,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000188,
+ "latency_ms": 1759
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user names 'city centre north b and b' -> area centre, type guesthouse, name city centre north b and b. Turn 2: user accepts booking, sets bookpeople 1, bookstay 5, bookday friday.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1: user names 'city centre north b and b' -> area centre, type guesthouse, name city centre north b and b. Turn 2: user accepts booking, sets bookpeople 1, bookstay 5, bookday friday.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user names 'city centre north b and b' -> area centre, type guesthouse, name city centre north b and b. Turn 2: user accepts booking, sets bookpeople 1, bookstay 5, bookday friday.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 104,
+  "out": 165,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000118,
+ "latency_ms": 2207
+}

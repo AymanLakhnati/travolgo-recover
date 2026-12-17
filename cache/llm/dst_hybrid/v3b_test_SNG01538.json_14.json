@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 0 and parking no; turn 2 set area centre; turn 4 set bookpeople 1, bookstay 5, name cityroomz (user booked it); later turns changed bookday to saturday. Rule state is supported, so keep it.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"saturday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 0 and parking no; turn 2 set area centre; turn 4 set bookpeople 1, bookstay 5, name cityroomz (user booked it); later turns changed bookday to saturday. Rule state is supported, so keep it.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "saturday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 0 and parking no; turn 2 set area centre; turn 4 set bookpeople 1, bookstay 5, name cityroomz (user booked it); later turns changed bookday to saturday. Rule state is supported, so keep it.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"saturday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 644,
+  "out": 170,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 1529
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants free wifi (internet yes) and 3 stars. Turn 2: user explicitly rejects guesthouse, insisting on hotel, so type hotel is correct. No area, price, parking, or name stated.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants free wifi (internet yes) and 3 stars. Turn 2: user explicitly rejects guesthouse, insisting on hotel, so type hotel is correct. No area, price, parking, or name stated.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants free wifi (internet yes) and 3 stars. Turn 2: user explicitly rejects guesthouse, insisting on hotel, so type hotel is correct. No area, price, parking, or name stated.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 154,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 1359
+}

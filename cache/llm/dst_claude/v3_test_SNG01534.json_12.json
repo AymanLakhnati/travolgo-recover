@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: 1-star and free parking wanted (parking yes, stars 1). Turn2: guesthouse, parking yes, stars 1. Turn3 asked about guesthouses, no type set. Turn4: hotel with 4 stars, so type hotel not set, stars 4. Turn5: bookpeople 1, bookday sunday, bookstay 2. Turn6: guesthouses 4 stars, type guesthouse, stars 4. Turn7: area dontcare not named; no preference, so null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn1: 1-star and free parking wanted (parking yes, stars 1). Turn2: guesthouse, parking yes, stars 1. Turn3 asked about guesthouses, no type set. Turn4: hotel with 4 stars, so type hotel not set, stars 4. Turn5: bookpeople 1, bookday sunday, bookstay 2. Turn6: guesthouses 4 stars, type guesthouse, stars 4. Turn7: area dontcare not named; no preference, so null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: 1-star and free parking wanted (parking yes, stars 1). Turn2: guesthouse, parking yes, stars 1. Turn3 asked about guesthouses, no type set. Turn4: hotel with 4 stars, so type hotel not set, stars 4. Turn5: bookpeople 1, bookday sunday, bookstay 2. Turn6: guesthouses 4 stars, type guesthouse, stars 4. Turn7: area dontcare not named; no preference, so null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 396,
+  "out": 253,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000191,
+ "latency_ms": 2216
+}

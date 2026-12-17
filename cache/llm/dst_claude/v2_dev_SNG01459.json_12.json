@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set pricerange expensive, internet yes. Turn2 type guesthouse. Turn3 changed pricerange to moderate. Area left null. Last turns: user booked the proposed Avalon for 3 people, 4 nights, Wednesday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1 set pricerange expensive, internet yes. Turn2 type guesthouse. Turn3 changed pricerange to moderate. Area left null. Last turns: user booked the proposed Avalon for 3 people, 4 nights, Wednesday.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "avalon",
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSxwkKEAgkGAI4AUIIdGhpbmtpbmcSDNYgYcZFw6Dg/sXI7xoMZUC8fiDD4QW2VmphIjAxP9ossJR0EYu1v+nn3WkhmHQb7pLZT5YEcouCXE1MLCF/YsynZM3A2z5Vy7+L3Hwq5AjmpgjOeeu9TCNUJfmCik3oZhGlGuIO34TgGt+FxRXMdZ+282f6jYCA3/qUOW+1mQTlJVawdX9nCjzs6DahRs+715gB01bM3CEQWCR3Ukh0nD+3FOMWyfgO49J7puce9W+FXjNhgdw4LJMpjUqykgiFDBMUVk91OwAEUnWpTeceuH82KK97p5Qo8YtP5UfC5VZ8c1l6IMykmHMa7hIKawDD3gmcaSF8/boJRiJq+eTElwofQN9zxGf8ygCX7+iGyeffUmAiT5xVhzGjRQzadfeEHivibbn8jU5Z8IbHXjhD7TmtpTZdPGchrv75emSUlcB5x1vFvkVlKW+REW6k7ML4P2JDKytsaCEhKSXtx4INaPcK9skH4kNQmSJHSd/kk5gJJiC1RA+UzXzPzoeDibvCcRdqXfnauyuAXHqE530vuR2XPvjATx9aDraWZIIAXfrt3GgqyO0wLSC57d4yFCwXpdWLaYdsxDM2zROpdL8CWmyQ7gAdSGr6Zdnm34H2pEcdg4nEg23Ieq9nxy0Z7Ip+ymE/kKCq/VsSk//AMim9lUTma6IUrXa8Mg3q6z9HGx74i8MlQ3GNOijyB/fntvehDPLu6/lh+hzhPocrjzUvjxWDXLsD+YrMzETYA+HJHFQluqLNgWhIiSFBtge3tmSp2gcl5xiTWaJGwcNVBeOXkZUqttjzkxPQtGl/SsRBk2WcigBen63d6xoEmuDkmITTGUzYGiKV5+zBYH7FlaOMo7pEfjICHDW+N2MtQfMOuLd6dCf4aj//lxtqsn0agkN+jj1XYys5gUxuTKEzTj5ew/c5lPiKSQFpXVhxVeHzir5HJfxy8SWjT4ZVlrsH44z9z4NoCHC33I6J5L4snfZ9N0rhJZgJ0c8jGWPqMfD6iXFGiyn5oHvSuHUMD091LCuHLg5SDvj/4+yysiuqgqaa8jNr5a3FKnjI+brtohquy+moS9QbQiVWhY7on1gceynY/0FjIIsFd2xnl/OYoXRf+C+hJ9MHrd5Eq2/a5+F4RWImi2swh10p4FBJ6sAZqG2yE+P+EazCVSI3dDXcTapBwjEQ0hnsHRJZwc0qYxBbtturUn2QfXl3TfqT2VhZhpAMbrQpo4zfKXSMIL2AIs7nxhg+yracbGVd97pybXNkbsp7Qu1oSG649Nr2Ixby8txpfmNy+lXrqANpsyaak1azn0mEh4tzOmyADosPFFZWeQ1TaWWoVjusi21X5M4eQLM5vqbvIRet5jrbiwDZvMykTBPuaQ/+rpO/IjW1oANElbbTmzlXy/TfgICDlbObE9/s0Fab106IW3v29U6qT9eyLSIFDaULLLZLg3o78Dbe1AvEfM6yxQN9WdPAzbKoL425nQvLHGDjnaAXnmZNAoFqGMvXu9FW4nh+ivRunyO6RC4VjRYbOIakzVWCqw89Pgz3Jh0PAWJnm68H96CtS/SVt5m6M1d3TIv0su1r9lLe7GDSz5/FKWuAMYClUU2YiJg0u2SzOBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set pricerange expensive, internet yes. Turn2 type guesthouse. Turn3 changed pricerange to moderate. Area left null. Last turns: user booked the proposed Avalon for 3 people, 4 nights, Wednesday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 362,
+  "out": 411,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000266,
+ "latency_ms": 2586
+}

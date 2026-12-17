@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap and internet yes (free wifi). Turn 2 sets stars 2. The hotel wording in turn 2 is generic, the user does not insist on a hotel type, so type stays null. No area, name, or booking info expressed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange cheap and internet yes (free wifi). Turn 2 sets stars 2. The hotel wording in turn 2 is generic, the user does not insist on a hotel type, so type stays null. No area, name, or booking info expressed.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap and internet yes (free wifi). Turn 2 sets stars 2. The hotel wording in turn 2 is generic, the user does not insist on a hotel type, so type stays null. No area, name, or booking info expressed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 209,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1580
+}

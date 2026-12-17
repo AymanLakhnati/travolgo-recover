@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User says hotel should include free wifi and free parking. Internet yes, parking yes. The word hotel is generic only ('the hotel should include' is listed as explicit insistence on hotel type though). Schema example lists 'the hotel should include ...' as hotel type constraint, so type is hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User says hotel should include free wifi and free parking. Internet yes, parking yes. The word hotel is generic only ('the hotel should include' is listed as explicit insistence on hotel type though). Schema example lists 'the hotel should include ...' as hotel type constraint, so type is hotel.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User says hotel should include free wifi and free parking. Internet yes, parking yes. The word hotel is generic only ('the hotel should include' is listed as explicit insistence on hotel type though). Schema example lists 'the hotel should include ...' as hotel type constraint, so type is hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 56,
+  "out": 174,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000118,
+ "latency_ms": 2216
+}

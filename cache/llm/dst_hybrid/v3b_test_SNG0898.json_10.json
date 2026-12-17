@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange cheap then changed to moderate; internet yes from free wifi; turn 2 area dontcare and stars 3; turn 8 bookday thursday; turn 10 accepted bridge guest house, 2 people, 3 nights. Rule state is accurate and supported.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"bridge guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap then changed to moderate; internet yes from free wifi; turn 2 area dontcare and stars 3; turn 8 bookday thursday; turn 10 accepted bridge guest house, 2 people, 3 nights. Rule state is accurate and supported.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "bridge guest house",
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange cheap then changed to moderate; internet yes from free wifi; turn 2 area dontcare and stars 3; turn 8 bookday thursday; turn 10 accepted bridge guest house, 2 people, 3 nights. Rule state is accurate and supported.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"bridge guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 654,
+  "out": 188,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000187,
+ "latency_ms": 2152
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names City Centre North B&B, so name is set to canonical 'city centre north b and b'. Turn 2 asks to book it, confirming the focus hotel. No other constraints expressed; type guesthouse is not stated explicitly, so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 names City Centre North B&B, so name is set to canonical 'city centre north b and b'. Turn 2 asks to book it, confirming the focus hotel. No other constraints expressed; type guesthouse is not stated explicitly, so null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names City Centre North B&B, so name is set to canonical 'city centre north b and b'. Turn 2 asks to book it, confirming the focus hotel. No other constraints expressed; type guesthouse is not stated explicitly, so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 157,
+  "out": 165,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000125,
+ "latency_ms": 1412
+}

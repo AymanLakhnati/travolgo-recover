@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set pricerange expensive and type guesthouse. Turn 2 says free parking is optional, so parking is dontcare. The system's Marriott suggestion was not accepted, so name stays null.\", \"area\": null, \"pricerange\": \"expensive\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"dontcare\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and type guesthouse. Turn 2 says free parking is optional, so parking is dontcare. The system's Marriott suggestion was not accepted, so name stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnggKEAgkGAI4AUIIdGhpbmtpbmcSDNkM4jRAm3T85YnPwBoMqvktk+n4TeSsULj5IjCbAZBhyEN9DLHw13y6Za5B5aeaBx9ti57jj/zmra2zbDILlrR3PyX/A5HBxmUd9f0quwcyk18qM6jeIyyOV3S0bW0t2QGiURxEcta+FjBRIWyX2yUe+NX4PqftX525lHsXVKPMHAE3RyVLIxunmlJ8qPsyAVSAutHZtBHU+Rtorixjt7Eix+r6zfLlfb6NYEiyXfc6ptN2XJFgCA8au75k4KzL4/Ol8qJNWDHJTcKuHwBTMGQpIfhSIJSwFRfok+2jxP4qkic0sWe+Sor2ICB5eOctIvOUSlS4Z8CyuL41QSAriVm5U5gVLGaqhljzgQFRHtUNVHm9mKYp4kvcSdOLHbzHS4R6bl3u/XSysJT7rgM0NzwM+pBEIkFtkn+fpYjHYaL+qdq4wo8OSeT7KtABT7gA+HtiVsNRWVXJUqeoYhTjxJ2pM3DJDqEom5WsSiG0daoOVY7drLImU8ruXFHtkhu6th10/beY4CL/anHwS7i6USJiFWqEw1CQ5MPYkUHxQld34F5f1hQ9Ubgz1PNWgiI/3wb0J+msz759iM37SXNKwAU5oBf9DlBRkXKSVMwNnhs/iM2AFlXB809xJTHiL7UVL9Z6AXNlDjKZl9fhJM4VGNrYQy59O8jqL61ZbIJcrSDzWQqf37Sf4yS9c3EUaSKlfDvdwA/6iJzRvkRfHcCXkkZjxreAl9InR5yXht3vlHd5hiQQrqFuc+EErmbWFQO58rRBKuoJpK2AV2WodQ/Pi4wg6mgenSpXRarpM6MsOPwTeC0SK2W1A4nwh5lrRRlBm7usDtzNRUXiBDjFFUbY1UBcrPfyFTCCBZTu0aPKVDz5ojQgzEUbd/8fBFsIajZZDd7X6fjxsDLVO0MCiFBFn7c3HKlA5Ty2W3ZNTcWFkJ7rOlN3WKGYmQBczDgyuDbm0zLDEl+AZoj6PsdRSIF0vgRiC9lhhrL1u0TTX2UIID/ffiruGKOQ2MWVmysQBWxdcEETeBGw7GDVohHYanFQK3QIJBZ7DzH21AufTqU/mEh35rxHAYeasSCROC4+J1rLfNiw8XAjwc6OlZTHadees7MjFqLjl6+Vvsc6/A/CZy2wCMx0ELhT8G0eMoN1SouBHfqW1jTv0TS2FwZuxF1sRxERWYJBUbLarmeBCTYEWh8Y6j/X6/+ed2KwEZiYcnbKaFrwIYKDMAZHQBs9qVZxkXeIpfGaAlQfEQ6g6bhbFnDpA4eR6m+PeBDbVu5/dgmO9Z3xEovV179YpHplbQ8KiXo1ITSh5NxUmW+w9ZJ8ldS5ZUCer4uDsb8HNoWmgwZh+t5smDtcDthQ7Z2qCjmTYduY57cp3dPeBG01GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set pricerange expensive and type guesthouse. Turn 2 says free parking is optional, so parking is dontcare. The system's Marriott suggestion was not accepted, so name stays null.\", \"area\": null, \"pricerange\": \"expensive\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"dontcare\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 123,
+  "out": 315,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000195,
+ "latency_ms": 1924
+}

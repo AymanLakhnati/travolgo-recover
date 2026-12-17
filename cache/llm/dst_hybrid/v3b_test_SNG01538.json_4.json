@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars 0 and parking no; turn 2 sets area centre; turn 4 books one person, 5 nights, Friday. Name cityroomz is supported since user books the system-proposed hotel. Rule state accepted.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 0 and parking no; turn 2 sets area centre; turn 4 books one person, 5 nights, Friday. Name cityroomz is supported since user books the system-proposed hotel. Rule state accepted.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars 0 and parking no; turn 2 sets area centre; turn 4 books one person, 5 nights, Friday. Name cityroomz is supported since user books the system-proposed hotel. Rule state accepted.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 380,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000146,
+ "latency_ms": 1742
+}

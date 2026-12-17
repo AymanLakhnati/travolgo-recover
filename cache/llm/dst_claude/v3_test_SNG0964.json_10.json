@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area centre. Turn2: pricerange expensive. Turn4: name gonville hotel (user chose it). Turn5: bookpeople 4, later corrected to 2. Turn6: bookday sunday, bookstay 3. Final booking details stated.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: area centre. Turn2: pricerange expensive. Turn4: name gonville hotel (user chose it). Turn5: bookpeople 4, later corrected to 2. Turn6: bookday sunday, bookstay 3. Final booking details stated.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: area centre. Turn2: pricerange expensive. Turn4: name gonville hotel (user chose it). Turn5: bookpeople 4, later corrected to 2. Turn6: bookday sunday, bookstay 3. Final booking details stated.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 357,
+  "out": 175,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000148,
+ "latency_ms": 2215
+}

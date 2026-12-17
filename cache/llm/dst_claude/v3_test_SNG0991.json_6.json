@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: type guesthouse, parking yes. Turn2: pricerange expensive, later changed. Turn3: cheap hotel, then clarified guesthouse, so type guesthouse. Turn4: cheap guesthouse, internet yes.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: type guesthouse, parking yes. Turn2: pricerange expensive, later changed. Turn3: cheap hotel, then clarified guesthouse, so type guesthouse. Turn4: cheap guesthouse, internet yes.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: type guesthouse, parking yes. Turn2: pricerange expensive, later changed. Turn3: cheap hotel, then clarified guesthouse, so type guesthouse. Turn4: cheap guesthouse, internet yes.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 213,
+  "out": 166,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 2388
+}

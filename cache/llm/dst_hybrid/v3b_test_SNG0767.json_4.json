@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north; turn 2 asks about 4 stars, so stars 4 (user wants 4 stars); turn 4 says 4 star guesthouse, so type guesthouse. Rule state is supported; no price or other constraints stated by user.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area north; turn 2 asks about 4 stars, so stars 4 (user wants 4 stars); turn 4 says 4 star guesthouse, so type guesthouse. Rule state is supported; no price or other constraints stated by user.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north; turn 2 asks about 4 stars, so stars 4 (user wants 4 stars); turn 4 says 4 star guesthouse, so type guesthouse. Rule state is supported; no price or other constraints stated by user.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 264,
+  "out": 164,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 1585
+}

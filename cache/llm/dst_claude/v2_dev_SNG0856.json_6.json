@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names City Centre North B&B (name set). Turn 2 asks to book it, confirming name. Turn 3 sets bookstay 2 and bookday monday. Turn 4 sets bookpeople 4. Type not stated as guesthouse explicitly; B&B named hotel, keep type null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1 names City Centre North B&B (name set). Turn 2 asks to book it, confirming name. Turn 3 sets bookstay 2 and bookday monday. Turn 4 sets bookpeople 4. Type not stated as guesthouse explicitly; B&B named hotel, keep type null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names City Centre North B&B (name set). Turn 2 asks to book it, confirming name. Turn 3 sets bookstay 2 and bookday monday. Turn 4 sets bookpeople 4. Type not stated as guesthouse explicitly; B&B named hotel, keep type null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 197,
+  "out": 187,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 1439
+}

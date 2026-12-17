@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3 and cheap price; turn 2 asked for a guesthouse; turn 4 changed price to moderate and said internet is optional, so internet becomes dontcare rather than no.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3 and cheap price; turn 2 asked for a guesthouse; turn 4 changed price to moderate and said internet is optional, so internet becomes dontcare rather than no.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "dontcare",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsAcKEAgkGAI4AUIIdGhpbmtpbmcSDBVVD6b82FFKLiE8LBoMlgeKBJ9GzM1sg+6HIjBkwKJvFJ2dI0eDOhFs8sLxD/mKbHic9/LNlHC5hbhiS0evZ8E5hi0cO1wJBljGWPsqzQYEkc1KFXSgqAu8apuCnELCu1cyD64PMxwoYKIYzq1DNBZSzAIvw2mkYYKVza8ffMr4JXcjQWVPDM+n7QabUF9b3/ziRkPbq73qeaBqREPKEtkHwlUhd9jMmKkWONMHhivO6vlKFw/46ZiXC1XrN6Kft8fK8A45gtVlKLX/3bqSySz+z7AcV2Tb5JoPJGcqFfNJRepZ3RAjX5IOppaZF1qsgtuJT/PLNoshGW9V8XaYdooPpMfvjvag1DOs0iLtkt7UWJ1TMqtCYHJnNiexliAvmEoCLFomEuZocrJTOSeBYjZpoPCEt2c2Qnr0TxByZw6M1kNuwy0KJHmFY8cfIRr1KeXjfcQz63sXhtL4sozTh0laAKEmPu9ayxgLq5JZXNjlpQeZkY3MGKm3q5+ciOuGVXpSt0L+UQ9xwB/NvKIJjerEHXLiJLncuyhXm9Pn79TYqbckQz79PmiR7qzeMDRbhpzZydo1LWAiEeRwkkHVaotTQ3jJ9GLXvEZrpbT6UijKjQwZaQWRM+UV5yoCCsDecy4xvWAXUbgQB9p8JrWkrM7Dtodz0oAdV3E/VKZqqjV4IHOHLL5/QdcM+lX4C4RE5aQDqAtTaDNaUh4TdsmO3WY/6ZnN3CBIZYjEb3gyko0bQk2NjayJhACEnm4swLz25Vsk0j3Abq5G7lnVPrUNLH5joiUxKIM7wjz4y1E6LDwjDG3bNZMJecfJw938BqTwC48Rr1VLUSkdAKyNeaDbXqCewDdPB/X3O+yln5giOm2mSDzpvZJ68A0dYl7juc6kIJWzlDV/ZxHzclZxSNJw6zcNQh7Uxn25ryioDEZVGX8sJlj31OMg6YkWYmGQ6k4YxvzmS+n4+c6w0P1hFmEo+zyY2qy8nZsPtvDfSVMjSOddXP1lxDHIAbEKCZv3USSnaQSQ1GyGbhn+EbBCc86Bgin6mD6MFF09qgF2VWuLsPmmMqoFoe7qs6on41ShgHocvCLLfTGZV80w+eafLNg+rw3HrnK/LMxnlbfw7PDZVZTS5zYfotfppN2BhrITyj6NDuYc47oUQ14LjZLbyKT6XwexcMpMbw/6OBJF8RJyggAF5lYeZnJo0aoGRyOt7Qco7hgZgG0BZp25zOh3ARgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3 and cheap price; turn 2 asked for a guesthouse; turn 4 changed price to moderate and said internet is optional, so internet becomes dontcare rather than no.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 339,
+  "out": 277,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0002,
+ "latency_ms": 10549
+}

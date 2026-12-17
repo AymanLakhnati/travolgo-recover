@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names warkworth house (name set). Turn 2 says Tuesday check-in (bookday tuesday). Turn 4 gives 3 nights (bookstay 3). Rule state is supported by spans; no other slots mentioned. No people count given.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names warkworth house (name set). Turn 2 says Tuesday check-in (bookday tuesday). Turn 4 gives 3 nights (bookstay 3). Rule state is supported by spans; no other slots mentioned. No people count given.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "tuesday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names warkworth house (name set). Turn 2 says Tuesday check-in (bookday tuesday). Turn 4 gives 3 nights (bookstay 3). Rule state is supported by spans; no other slots mentioned. No people count given.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 248,
+  "out": 170,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 3531
+}

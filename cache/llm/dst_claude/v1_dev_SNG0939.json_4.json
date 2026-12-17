@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars=4, type=guesthouse. Turn2: pricerange=moderate, area not specified (no-preference answer, not dontcare for area). Turn3: parking and internet both dontcare.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: stars=4, type=guesthouse. Turn2: pricerange=moderate, area not specified (no-preference answer, not dontcare for area). Turn3: parking and internet both dontcare.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "dontcare",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: stars=4, type=guesthouse. Turn2: pricerange=moderate, area not specified (no-preference answer, not dontcare for area). Turn3: parking and internet both dontcare.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 152,
+  "out": 155,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 2482
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and parking yes. Turn 2 set pricerange moderate and area centre. Turn 3 changed area to north, replacing centre. Other slots remain unset.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and parking yes. Turn 2 set pricerange moderate and area centre. Turn 3 changed area to north, replacing centre. Other slots remain unset.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6QYKEAgkGAI4AUIIdGhpbmtpbmcSDIlYWeYJNysXnVCYUxoMyTbZZxeRY6kM6ANpIjBH07nNXTzb3FjpnEY+XEEdhS+UpxkYsbbl5moObTumEsACFJSwtvm2fWVeoBzIb+kqhgYV3QZBt838TkVWXB7R2azqOkAZJeNvckbI+CgSzw+V2cC7gk2hspDwaUwnmYXwSrdViT0BtOMjEGi7VcZ2TJ8Unagxpz6GOAH46NmFa4pMG+kbBzw26vK5ZiczTLjqb5ic7kwBs8THFdehpiSaTpca+2Cp2WjWi9OSZ4QOPKfIM/9eWDpVKh/xPHe2fnm9JFGazzOOpsyo+tryVdEofAE7ZtuvudeKYRaCINGJla1MZ+1gLLitj8yXTgfkRMPfeWHkYWAHXU07JSX7BtGOKrbq+3B0ZciMIfR/DWP9hgKo8A5TZiFK+DEsdNxFkjJBsMCcW3dzd8tW/LQc8S31wjzr7ThMz4IxArjrVgbh9kkjTWyD3pnjmxeDT4eAbL82gljkkisLqSXYJL13kKGuyY+tRM4u2nQMLYl9xhZFv0nU1MRZi9q7Gu7mnzv4H0uuyVCp5PhPn8xrtJXHv2zv+v3yzWqwgL1d5TcAuCsaQLFxTqRwNNTVHU/AdekLums8b+KOgqNXbb3PW327AcBPd7wOFkp6hOngBjiFRq43wbOHSd7+UFNMNZRdmi0gMYeK3mBmiFZlDWgfpJZtDMNFbjveoSTlqG5JBtdPxa59uY0ZRYW+sJhCweIgxErjNjfm+Qs8UboqTCQQdNvvLP9nRNHbeOh9rS9vno73inVX3eci7dgbGYBCXyrHHBaKxrTloGF1Y+zZCP+6Z/W824gLDc2Z8G8BIzw2aPBfq+cOvAV0IrNRw0nI87VqFVGOTvAyr4QQVxDf7XxOmo+i3JK1s1OXQwimI1S0eWqtJoSdK9oP2l6jZm0XjAJptbF8Lg9jQ+svB5NBuDiTLPpnAaoqC6atRqkb5gUCk9Pa0o6RD9pULEsEboxRKIUzjF0Ghs7pUbZK7vm4ylHqXP780zCoH1PLstfwohQyuRxXf/MkIDLyHoJrVA3bFh9tuiOOi6n3qQZ6khOJvcNxpcnG6xs35DIUto+e3Gru2yTwZhsWqTxf+p8vnjPLeLmk7FHeNTzcg4S5SZnZVHQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and parking yes. Turn 2 set pricerange moderate and area centre. Turn 3 changed area to north, replacing centre. Other slots remain unset.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 196,
+  "out": 232,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000161,
+ "latency_ms": 1609
+}

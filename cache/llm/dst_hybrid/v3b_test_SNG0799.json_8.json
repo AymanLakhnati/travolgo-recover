@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange expensive then turn 4 changed to cheap; internet yes from wifi request; turn 2 area dontcare; turn 2 guesthouse; turn 8 names el shaddai. Rule state pricerange cheap is newest, keep it; name el shaddai kept as user asks about it.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange expensive then turn 4 changed to cheap; internet yes from wifi request; turn 2 area dontcare; turn 2 guesthouse; turn 8 names el shaddai. Rule state pricerange cheap is newest, keep it; name el shaddai kept as user asks about it.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "el shaddai",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange expensive then turn 4 changed to cheap; internet yes from wifi request; turn 2 area dontcare; turn 2 guesthouse; turn 8 names el shaddai. Rule state pricerange cheap is newest, keep it; name el shaddai kept as user asks about it.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 520,
+  "out": 194,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000176,
+ "latency_ms": 1746
+}

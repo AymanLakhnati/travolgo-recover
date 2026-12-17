@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"4-star guesthouse in east with free wifi and parking, 5 nights, 1 person\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "4-star guesthouse in east with free wifi and parking, 5 nights, 1 person",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"4-star guesthouse in east with free wifi and parking, 5 nights, 1 person\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 214,
+  "out": 59,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.1e-05,
+ "latency_ms": 1406
+}

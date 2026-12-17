@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars=4 and type=guesthouse. Turn 2 sets area=dontcare and parking=yes. Turn 4 accepts allenbell and gives bookpeople=7, bookstay=4, bookday=tuesday. All rule values are supported; pricerange not stated by user so null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets stars=4 and type=guesthouse. Turn 2 sets area=dontcare and parking=yes. Turn 4 accepts allenbell and gives bookpeople=7, bookstay=4, bookday=tuesday. All rule values are supported; pricerange not stated by user so null.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars=4 and type=guesthouse. Turn 2 sets area=dontcare and parking=yes. Turn 4 accepts allenbell and gives bookpeople=7, bookstay=4, bookday=tuesday. All rule values are supported; pricerange not stated by user so null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 587,
+  "out": 194,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000181,
+ "latency_ms": 1590
+}

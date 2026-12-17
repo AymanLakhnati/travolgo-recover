@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked for info on Lovell Lodge and its address and phone, then ended. No constraints expressed; the user only named the hotel for information, so name is set. Other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asked for info on Lovell Lodge and its address and phone, then ended. No constraints expressed; the user only named the hotel for information, so name is set. Other slots remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked for info on Lovell Lodge and its address and phone, then ended. No constraints expressed; the user only named the hotel for information, so name is set. Other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 187,
+  "out": 137,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 1296
+}

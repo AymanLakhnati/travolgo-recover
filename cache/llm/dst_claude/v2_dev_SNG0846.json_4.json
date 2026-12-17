@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named Lovell Lodge to get info and asked for phone and address; this sets name to lovell lodge. No other constraints expressed. System-volunteered area, stars, price are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User named Lovell Lodge to get info and asked for phone and address; this sets name to lovell lodge. No other constraints expressed. System-volunteered area, stars, price are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named Lovell Lodge to get info and asked for phone and address; this sets name to lovell lodge. No other constraints expressed. System-volunteered area, stars, price are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 187,
+  "out": 142,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 1733
+}

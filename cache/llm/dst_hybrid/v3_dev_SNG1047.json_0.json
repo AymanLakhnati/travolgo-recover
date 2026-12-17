@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user set area south and stars 3, both explicit and correct. The generic word 'hotel' is not a type constraint, so type stays null. No other slots mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user set area south and stars 3, both explicit and correct. The generic word 'hotel' is not a type constraint, so type stays null. No other slots mentioned.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user set area south and stars 3, both explicit and correct. The generic word 'hotel' is not a type constraint, so type stays null. No other slots mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 120,
+  "out": 132,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1231
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for 1-star hotels with free parking: stars set to 1, parking yes. No area, price, type, or name expressed. Other slots null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for 1-star hotels with free parking: stars set to 1, parking yes. No area, price, type, or name expressed. Other slots null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "1",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for 1-star hotels with free parking: stars set to 1, parking yes. No area, price, type, or name expressed. Other slots null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 45,
+  "out": 123,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.1e-05,
+ "latency_ms": 1177
+}

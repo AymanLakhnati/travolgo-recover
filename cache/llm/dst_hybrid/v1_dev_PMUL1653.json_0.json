@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Single user turn: wants free wifi (internet=yes) and free parking (parking=yes). Rule engine values are supported by the span. No area, price, type, or other constraints stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Single user turn: wants free wifi (internet=yes) and free parking (parking=yes). Rule engine values are supported by the span. No area, price, type, or other constraints stated.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Single user turn: wants free wifi (internet=yes) and free parking (parking=yes). Rule engine values are supported by the span. No area, price, type, or other constraints stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 117,
+  "out": 135,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1277
+}

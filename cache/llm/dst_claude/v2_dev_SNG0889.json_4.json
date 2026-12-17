@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type hotel and area west. Turn 2 asked for 4 stars and moderate price. Turn 3 changed area to north, kept moderate and 4 stars, and added free parking yes.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type hotel and area west. Turn 2 asked for 4 stars and moderate price. Turn 3 changed area to north, kept moderate and 4 stars, and added free parking yes.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxQYKEAgkGAI4AUIIdGhpbmtpbmcSDCPQHkpKFS47sjKPVhoMTG1lxtJaf80Wa3sPIjAaOUdVep8M/mejSN0xRujNpP6VSU8afZ3iW3M60W13QflQqhUX68JvA5mGZTd13cYq4gXqZgai90rKQAMK67We/yeamfAA7LPjCfo9x3MjVx/UXeKsQ3re7ZCUWccf8AZWjBbJdMiBKB1q6rmOQXMPpyYzxWwA+HK79Bz2pHYARe8dck3DLXBvqwBPKy8XTxm2bLRZkRN2uZ5A4qhTgX09nmEv6EyMnEx/h9zK06hKHAuj9pceRvyXsb4rlUxmYyiX+RBN3hyMF+eWTMSPnvyShYEJd23YmVuXqxrZ4UJkuh3dlYBVL5m+xqQbkFiczYQmHhXv5/Maqjl0KJ60aeYQn+3xfmWkIE/BWPtLJwx1cox56+Fv+Bp2Vr2/AIgo9TDOnUnx+w7jvx5eX8R3RgbWOM2Tdex+uOJIOOT7FrJFZCt/1d4/wdWHWYZoZHpyKGBj4fMVwTFWFI67+8xLXCd9inyWAKZZsNrXDCSRC2A/wagr3fr9XxZ9MbmZMFp4iBbB5WF3IsD9u81+JxGyFzD0fMGjY5cI5s5ctNi02NK77vO49ewwZqwJJAA3m3ftPX5SqcoQHKk3RMB0G4k5hKNiVqVXZrUs21NHBXBr3VumVM17GIEQ6NDvLCRQ4l/hCAewUnhtfzVP1DqbHKmEO8VZXRvtQ5siURbMRy/fM7+qRdLtJBUuE4rDLwRKEROKOX+FgIM6SImyjsqcIM4HPhLmIrFP/ZNwraTg3MuBgPFfSE5j7VzwhkEK4b7K6FLeocFunmCtd4flb3kCH1uKJJjHN7TQTsP/YNGqSPhPU5Lii7OXNmUzNx1iVwEGTsueRytJ3RlIn8gYxIMCZijG2W9dZLGEd0f32PABhp+Si3X6gdPntBgJQQWmFfxQ5GkcXa+N4kjo0zER86QLUSgIrEX0DUQsTBQDpjrI9MfD5sCpv8zFMsi+ktaJz7077GF4a8fSfwzzISwtWpxi0MPTZSDshlYoSNoZLY3+omIyY0ZgWeSrsONqIKKKgaLC5kcsNPh/OkqxIpvwSXsOT+UXUhK1vpaNBQUYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type hotel and area west. Turn 2 asked for 4 stars and moderate price. Turn 3 changed area to north, kept moderate and 4 stars, and added free parking yes.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 229,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000159,
+ "latency_ms": 1769
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets stars 3 and internet yes (free wifi). Turn 2 explicitly rejects a guesthouse and asks about hotels, so type hotel is supported. No area, price, parking, name, or booking info expressed.\", \"area\": null, \"pricerange\": null, \"type\": \"hotel\", \"stars\": \"3\", \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 3 and internet yes (free wifi). Turn 2 explicitly rejects a guesthouse and asks about hotels, so type hotel is supported. No area, price, parking, name, or booking info expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets stars 3 and internet yes (free wifi). Turn 2 explicitly rejects a guesthouse and asks about hotels, so type hotel is supported. No area, price, parking, name, or booking info expressed.\", \"area\": null, \"pricerange\": null, \"type\": \"hotel\", \"stars\": \"3\", \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1527
+}

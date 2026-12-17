@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and internet yes. Turn 2 set stars 2 and parking yes. No area, type, or name was given, so those stay null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange moderate and internet yes. Turn 2 set stars 2 and parking yes. No area, type, or name was given, so those stay null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5AUKEAgkGAI4AUIIdGhpbmtpbmcSDJkG8YOtlGWPD9TVARoM7oro6Q34xMY4sS5VIjACj1q5y6PrV4i4+OSR2408+jCzNfLngYEOa0VeSJOd7iJ5yGVWjnRGWtyJcD+/+M4qgQXCGYfcNgKT/FVHLgQNDmgCsHUE6LnmiiFARPs9B3wphaw502N16b8MAdrhq72vuJk8oQLVQOEAF4z0jOfOxPhlqa2ZUx5vH+FbSEy9q8bRXUORUxgHOZ4DfVcDO66GyRQbcNEZC3ohYQcgvzIYmCEp0wHsnhWLoaC7vnBYxF4EYRCAzeFdAzSYnNykfV45oZ2xbEkGsA840dhC07lIF9FCZw+QfXWPQ77jT7+pDU1WWCse8OqiRNPsfy753d+bebUmn+mcQtIwYjV3pzETaLXlAxIzCuM7iOJEPncqbIot4Y5MsrAfbox99vhNdbRrXCfyaW7uyoNQteVvvWgU6y+cMmQL+yvBLS0ZeiOb8rJ+pJFmzxfSGCVBzRTC9gU3nXK+UPpJvl3BX6wMboZYnNds0kyA0xxFmVmQHsYyVO9liLeb3wD4f+rrGklzhQ61lGlgFspinThgB7RyjuY6Ls2tKHrzDWRibCgifGiCJDXYzk/zcIo8XIIMpKPUH5ocDcooOKaXdnsAV8JPnn8Q6lZiCHueu9UJiL1lDXkeB/E5ML0gayCg3fsLon95rkfRtQOX9kWDNOnoP2t21wmSfmI8C/5h0hBkgL7VBL89knjNqYLgYUtLe7Yb+plr8+U+HmZY/Y9Gjhio2QzCdtKwmOcjxFjzhBuGICOY1K7q6NezcIbpeRuCXvORW0cGZhjXUqX5pAfLCSXLe+4F0xxWTrmsSArbQtwaOcyr6XxqLNXVCsKTuCouh6tQPiHAad5NYnwg0PPwkaltBfUssJTnC8SQzIScWwMNGfjB5nTTWs0z0rTpivRmSCe8xVSvbHGFdpWfOxXCjuyyD44/ODvdUEoEcxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and internet yes. Turn 2 set stars 2 and parking yes. No area, type, or name was given, so those stay null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 122,
+  "out": 175,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000124,
+ "latency_ms": 1284
+}

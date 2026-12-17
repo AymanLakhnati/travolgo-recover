@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: area north, type guesthouse (explicit). Turn 2: pricerange dontcare (named slot), stars 4; 'hotel' generic, type stays guesthouse. Turn 3: stars 4 repeated. Name not chosen.\",\"area\":\"north\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: area north, type guesthouse (explicit). Turn 2: pricerange dontcare (named slot), stars 4; 'hotel' generic, type stays guesthouse. Turn 3: stars 4 repeated. Name not chosen.",
+  "area": "north",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: area north, type guesthouse (explicit). Turn 2: pricerange dontcare (named slot), stars 4; 'hotel' generic, type stays guesthouse. Turn 3: stars 4 repeated. Name not chosen.\",\"area\":\"north\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 168,
+  "out": 166,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000125,
+ "latency_ms": 1554
+}

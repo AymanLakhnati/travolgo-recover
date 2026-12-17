@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Preferably something on the cheaper side.\",\"lost_revenue_mad\":0,\"recoverability\":30,\"summary\":\"The customer asked for a cheap option, but the bot never quoted a price, dates or guest count, so the customer politely left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap guesthouse in the east with free wifi and parking.\",\"The bot answered parking, address and star questions, then pushed for a booking twice.\",\"It never quoted a price, even though cost was the customer's stated priority.\",\"There was no price rejection, so price_too_high fails; the missing price info is the only gap.\",\"No price, dates or stay length were given, so there is no measurable revenue at stake.\",\"The polite exit with no objection suggests browsing; a follow-up with prices might re-engage them.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "missing_info",
+  "evidence_quote": "Preferably something on the cheaper side.",
+  "lost_revenue_mad": 0,
+  "recoverability": 30,
+  "summary": "The customer asked for a cheap option, but the bot never quoted a price, dates or guest count, so the customer politely left without booking.",
+  "reasoning_steps": [
+   "Customer wanted a cheap guesthouse in the east with free wifi and parking.",
+   "The bot answered parking, address and star questions, then pushed for a booking twice.",
+   "It never quoted a price, even though cost was the customer's stated priority.",
+   "There was no price rejection, so price_too_high fails; the missing price info is the only gap.",
+   "No price, dates or stay length were given, so there is no measurable revenue at stake.",
+   "The polite exit with no objection suggests browsing; a follow-up with prices might re-engage them."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Preferably something on the cheaper side.\",\"lost_revenue_mad\":0,\"recoverability\":30,\"summary\":\"The customer asked for a cheap option, but the bot never quoted a price, dates or guest count, so the customer politely left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap guesthouse in the east with free wifi and parking.\",\"The bot answered parking, address and star questions, then pushed for a booking twice.\",\"It never quoted a price, even though cost was the customer's stated priority.\",\"There was no price rejection, so price_too_high fails; the missing price info is the only gap.\",\"No price, dates or stay length were given, so there is no measurable revenue at stake.\",\"The polite exit with no objection suggests browsing; a follow-up with prices might re-engage them.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 433,
+  "out": 726,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.017104,
+ "latency_ms": 7336
+}

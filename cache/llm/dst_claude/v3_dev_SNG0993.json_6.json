@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set pricerange cheap and internet yes. Turn 2 set stars 2 (generic 'hotel' ignored). Turn 3 changed pricerange to moderate. Turn 4 chose the Ashley House, so name is set.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"2\", \"parking\": null, \"internet\": \"yes\", \"name\": \"ashley hotel\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and internet yes. Turn 2 set stars 2 (generic 'hotel' ignored). Turn 3 changed pricerange to moderate. Turn 4 chose the Ashley House, so name is set.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkwgKEAgkGAI4AUIIdGhpbmtpbmcSDD4cIIBMNQ2uN5XKLhoM5o1W+F3d6ctLNYS6IjAOkGPa4hXnrmCDSQ25JhxyDs6XLyA/VEY1rqORgxuAJiEpTEIUqDSzg0RTjjqSYUkqsAelUJtLTtrbYC/oU9HB/xe7p8FR563NwDNlLBq83ljMb5o0tnPepluQVYq5IxhpMWmd9RoEa8tqzNz+FcUGSo9XnqnIPODrPlQwpY9Dwbm9Sihp5lp4C1fJwiXmKxfJT52lxAAFTH6kEa2ckWiHitu+vAQOUgzlPAsI9kp6vS143fC2a0q+/z4kaYKe870ab5oWgm4QYMSnXtCRF9laMU8+fhjrEHY4dSu7Zyus4UR+ebJgitIQP1gDloWycBJDemSrWXAhhQZY5dapp/UZxPwoneRX3lRhvIKtqg7kdIx4HId3mf2J170KBoysEt/KG7YdZ0FC/2j4yJ7MwpX5NupsDbALK7LJo69cR01Xfb3OGVBMa33dvpNzKilX5PVmyq813xOEKG1lrlZE5f3yFc/GyGbZmrGDXig7csUvv7yf/7yAQ2WIQ1wPxGSsWH7LpIw30wNdrcBnPmyB751duxGd69P37KgZCpKne4FeOef0DHGNXFlya+afOcNGicqqPJqGPb17SJhlI2jO9gKdj9DchaQh7/y/TfaI/haqr7TS6NEMublBL+SqqZ6HullqPblfRVHFm9EocdLNTC34BWVQRr4Je3Ag6aN7Ho/XKxS1ikr/B5JTgF6jJbGOUfxJfVGIsQxG6UAcesAUWYziWeGoV0iUidOstB/AcdrlQHB+2eLi027I9imFfLLt/Z7ZkykQm9cHh4Maos59fLIIBIzj/VECExDfFEsB12Q68NLXBnUtI+DImWqJdvUP/5vfRUcoMqI1VzMlKX3Y2tUkgUum6DoNxTHtj/zY1P243BQtjSqor05Bl8AwO6u+1+0rA5+vdn96By+SSEo6MhvWIcV2Y7x6HSsO3FZAzFUSvNZPzmrgVzmDxElUG3uT/oUWt+JeZfMz6ntGphKTGEF8FRlwnbEZcnvttkd7qXiqynBGB1y3ep/9dpYqMTLmhwVkLU02GLii8XVMY8gzV728F6drAULn17Soko46YqA7b5iFaOWZ3YBDiOD7dQPrLnfjffWfvesZAYo8lUHa7odOd7+lG2nQZl0zIL6kP14u7LhzxjZ8TewkevXfQsK6RTO2pw9rd1C+mdrMvVxge1KTCo/5PHt+kuF8KPTAf28qnyjKaLx5W0Zc/TkwvPpDNHfzu60BCCEtzOroQ2Q6h+tTx48iSKkziCJrvodegPpl3mJcJRSJrP+XybwIVFdHe+fRbGiu373DR9Zws8kjPRWWqi6q3/UMwFTX3dSEXkErqyg50RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set pricerange cheap and internet yes. Turn 2 set stars 2 (generic 'hotel' ignored). Turn 3 changed pricerange to moderate. Turn 4 chose the Ashley House, so name is set.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"2\", \"parking\": null, \"internet\": \"yes\", \"name\": \"ashley hotel\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 240,
+  "out": 347,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000222,
+ "latency_ms": 2140
+}

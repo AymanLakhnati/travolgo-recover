@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 user asks for a guesthouse with free wifi and parking. Rule engine's type guesthouse, parking yes, internet yes all supported by the span. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 user asks for a guesthouse with free wifi and parking. Rule engine's type guesthouse, parking yes, internet yes all supported by the span. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 user asks for a guesthouse with free wifi and parking. Rule engine's type guesthouse, parking yes, internet yes all supported by the span. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 204,
+  "out": 144,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00012,
+ "latency_ms": 1372
+}

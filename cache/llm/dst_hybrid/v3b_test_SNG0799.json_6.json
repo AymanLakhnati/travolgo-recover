@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and expensive price, later replaced by cheap in turn 4. Turn 1 set area dontcare and guesthouse type. Turn 4 'No not in particular' does not name stars, so stars stays null.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and expensive price, later replaced by cheap in turn 4. Turn 1 set area dontcare and guesthouse type. Turn 4 'No not in particular' does not name stars, so stars stays null.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS7gcKEAgkGAI4AUIIdGhpbmtpbmcSDBTtxzfTWVyw9jrK+BoMHvFhsn32NarSVOk2IjARUMqmIcrZs6bx22R1ahgzQD4qmPSmTW/LP+GEzDH5BbtL1dM4jicJUVJ2XQO/3goqiwdREUzc/1jRKoYZ1xxyUAme0AeWftGBKKNp+gOZ3LJcJ5Neyv3k0/csG3hFDSrm7YAU4M3X9yhW9DDtLkjKPiryQffhPqfi4jfiUgTOVy+rOPQBqaOSPgcP8eUAecaqoSf7Rv+Lwe8M0Mz5+BWXnfTlT8WgKcOZ/GgU4rCaNTl/ikpGNjn8WTnUvd2lUp38MJC0XTmO2ON7qSk5pzk+GXERXBm7nDgy1zhDrgEANUlCW7hIUzpjoKFLVbQ6+4o3K4WXk170go8979ZYchVadO4BdAdBHSkKARtngScPX+ooSFk2FGKpZzfAaXGUSLBBEN8ZJAlevMfHvK/cb6wl5ahjVvwMqVzHP8JiVDDb8RhajvjizO5jdepMKnKspkCvLOgnsPsQ6FMLF9z1js+SvSYlZ19CU24rQssHEldr9o2+a4O6EIxJKj7ExFfmQnywQ2s7w+pBagpdkUMHurtcEeOmeDaB7Whr7fyb/FC6Na+U7tLQTZEns4hxLCLcwRCLBhsg62T7MpHn9sXiCIKjP3rplA+jr6l401b8Pgncgu+wDixQzmbKyJykuStmQgfTd2mwWhxgWQD2I+jDpAqToWFVZqh4uvSSgxVmoCyZR3vZBeVvuEjGNXNe4HXmeR2VMbGm0OiTuoz9GmGe6dcK9BoP50hrjWYTVlZeO46DpN4eomkHWpvS7r5Amlwmy17KlcX32cQm9reHG0KPJ6k1N0rf4M6h3Z9KgHqkpold7OAvmY1WCSSji3hq0rR8jBX/Lf4ZF6zaTp73tMC8jYCE1U3KO8zzCF+VpbSmxN9pvPpiHF/nLjPllYoCThTuEicU9G+90aoIDnAQuZeNF5PDdAAJ/MBFeSEywe9ijOZXvUkZ9OwZ4eLqTrzzrojr4arzQgeYpJuYvAVJnDIFDo72cheWKxj+HfYi2VrWrVbBf+Uz2V/PyrcvbVCiuaqF0CdXX10GTPRrWYVgQQF/W/zpOHASXs29Wjhkn3Ba8zdUKsBJYkfrakMB91vI20Y1dKXG4JGBGoAMWx5+RZVW7G+w+fKI0vEoFg0QuGC8VQWwyolxvsGX5DexSansYdjgJBudQYZ5+C/doBqDZ3QuxEmaDiXKzKsR7ZTYnAZmQjbyuyRbOZgYgBkxMGuGCsaeq8xPNE2oE9rT9WGTKwjnFcg2yx/KikQ792MgGmPZDUYp+G66lfdwS5j0Y9mERoNlGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and expensive price, later replaced by cheap in turn 4. Turn 1 set area dontcare and guesthouse type. Turn 4 'No not in particular' does not name stars, so stars stays null.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 424,
+  "out": 313,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000226,
+ "latency_ms": 2049
+}

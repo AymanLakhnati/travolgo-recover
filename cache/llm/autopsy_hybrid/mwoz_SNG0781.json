@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the price range on it?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer asked for Warkworth House's price range and got only a vague 'moderate' answer with no actual rates, then left politely without booking.\",\"reasoning_steps\":[\"Customer asked about Warkworth House, then requested its price range; no dates, guests or nights given.\",\"Conversation turned at the price question; the bot replied only 'moderate price range' and pushed a booking.\",\"Bot never gave a concrete nightly rate, so the customer left with no real basis for a decision.\",\"Missing info beats price_too_high: there was no price objection, just a vague, non-numeric answer.\",\"Quote: 'Can I get the price range on it?'; no price or stay length known, so revenue is 0 MAD.\",\"Low recoverability: polite, browsing-only exit with no dates or clear booking intent; sharing real rates might re-engage.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "Can I get the price range on it?",
+  "lost_revenue_mad": 0,
+  "recoverability": 25,
+  "summary": "The customer asked for Warkworth House's price range and got only a vague 'moderate' answer with no actual rates, then left politely without booking.",
+  "reasoning_steps": [
+   "Customer asked about Warkworth House, then requested its price range; no dates, guests or nights given.",
+   "Conversation turned at the price question; the bot replied only 'moderate price range' and pushed a booking.",
+   "Bot never gave a concrete nightly rate, so the customer left with no real basis for a decision.",
+   "Missing info beats price_too_high: there was no price objection, just a vague, non-numeric answer.",
+   "Quote: 'Can I get the price range on it?'; no price or stay length known, so revenue is 0 MAD.",
+   "Low recoverability: polite, browsing-only exit with no dates or clear booking intent; sharing real rates might re-engage."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSywgKEAgkGAI4AUIIdGhpbmtpbmcSDM/xQm4I6PvCm9ywExoMHBlDUQHDwWdFlAUgIjCwQTZ/btIY2rc75D7m9c+Bt7Qc6YORfgihkyUdvoMx+ejN/gRwjuT0FcPCuu8FJfAq6AeEgA1e5lR7ajsYHhHFMozPwF5BEcpFMKevraFUKLGt+QoohLwOXaSfd5LQe9jjiH9B1SjPF3zbMJlrQ1KS9Jp8nvzUPb0nQ440lz8Prc3+h3m4NwUfBtDfxOKwJOVe3GOani+1kV9ifxvmqSHV5vfHJIVG5UGrXGFQOwJRyWdrLv9z4BunAla2+SA8yXed22xwnzgcT9Y6qVrNFxKnUV/fiq7ejQ1An42fQc3b54j4kNRDYcq9XvlBOI+P+/76CuqEHR7lz5rWkIaCxptG3PlOiJI+jYoAWPeFudQrdOlBLzJQ1rtf6EwAhbAvt8fGWWFgsVr7aLKf3tkaOwyqL+0mEv7hw/wq3GqifAuk9RlRCtLulrrdX6aHSAnEN/z33RrKmMyzLlZWv0idgeZW3iA91yFvd0aIQciEmLqyh1KymlEXB3ww0+DdotjzmtPy1zprnjHFxs5vy5DWU1wXkd5dVk3R2eUKDihq82BemJWUutto+KR4aOzA5D5y8BAiHm7sA3EqfHfMianc9ZwVr/YiynF2xSF+W8gGJlZoh9laMy7ElohcosNK8U3UdatdRb/HvAcbsqzAZo1jvArYQ6TaKCZ0tbsRkgztzZGddyUcPchZEKhn7kUezAFHLvptHZf6BRF5b7ncPZd8BeML7DwS2nYfamtEGJFXVSvYw+pEGnI6vJiEnzTvETSSbomf/Vyxdx9OsfuS42BMZ2sOoNDyrW1U5KC3lCI2BO6ZEqRt7FfuDtj/+S2uHq7vqPtdM9g89ksD17V2w/DDWH7sk6XY6Cyn2k+dm5BWF/IKbVv8oO4ssbiNjxdMqdwXyvGSIg+Jp0vkmc3kNuTkpwnYul1KGjbrm8G/rirjllIsMJFS2CDw6jMMOgpdAaKkmjq8lMr7TrPWgi+pK+skKWIzkGRn2lZFVMxa3ZYW4Tyr74CN2YIkPfp+dqJ7KtYCPJ8KNhIJis08r+bgyvY/DJvwLbAuHCQD/6d8SDp7GNAmMlQr81mNWU9nC8mqV/D4zdlIqXU8I8AQ6CkgpPsb/ja3T2zyeSdGo6WDYWa+M5rqRSrDBJHOFRMI8uQbQVDwNyV0qp334WSrWff4pQf07Ix7GZM7ogrFR6iXJ52y5lqRQW+wCi8HSI7wVUSevDt11waqebkXgRAF7I5J572vtLINaStKu0IjzDGwQSzqZTTsCHRCr6G4X1s5MeJfX39wJBs5YU23CCqCpacjMz3xDTamLohcSO7tbYercVdoQwpNJpW96rrcsieE5q0gHvqA/UiSYI6uINE46m1o7poRp+pbEqdI+H34uSXVjMMZoRErkq9pambc0ambWzN9GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the price range on it?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer asked for Warkworth House's price range and got only a vague 'moderate' answer with no actual rates, then left politely without booking.\",\"reasoning_steps\":[\"Customer asked about Warkworth House, then requested its price range; no dates, guests or nights given.\",\"Conversation turned at the price question; the bot replied only 'moderate price range' and pushed a booking.\",\"Bot never gave a concrete nightly rate, so the customer left with no real basis for a decision.\",\"Missing info beats price_too_high: there was no price objection, just a vague, non-numeric answer.\",\"Quote: 'Can I get the price range on it?'; no price or stay length known, so revenue is 0 MAD.\",\"Low recoverability: polite, browsing-only exit with no dates or clear booking intent; sharing real rates might re-engage.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 297,
+  "out": 516,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01236,
+ "latency_ms": 6229
+}

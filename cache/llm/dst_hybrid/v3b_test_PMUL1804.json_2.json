@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user names Limehouse, setting name. Turn 2 user says yes to booking, giving bookday tuesday, bookpeople 8, bookstay 2. All rule values are supported by spans; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 user names Limehouse, setting name. Turn 2 user says yes to booking, giving bookday tuesday, bookpeople 8, bookstay 2. All rule values are supported by spans; no other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": "tuesday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user names Limehouse, setting name. Turn 2 user says yes to booking, giving bookday tuesday, bookpeople 8, bookstay 2. All rule values are supported by spans; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 268,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000134,
+ "latency_ms": 1264
+}

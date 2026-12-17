@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn1: type guesthouse, stars 3. Turn2: internet yes. Turn3: name hamilton lodge, 6 people. Turn4: 2 nights, wednesday. Turn6: area dontcare, wifi and 3 stars kept. Booking moved to hobsons house.\", \"area\": \"dontcare\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": null, \"internet\": \"yes\", \"name\": \"hobsons house\", \"bookday\": \"wednesday\", \"bookpeople\": \"6\", \"bookstay\": \"2\"}",
+ "data": {
+  "reasoning": "Turn1: type guesthouse, stars 3. Turn2: internet yes. Turn3: name hamilton lodge, 6 people. Turn4: 2 nights, wednesday. Turn6: area dontcare, wifi and 3 stars kept. Booking moved to hobsons house.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hobsons house",
+  "bookday": "wednesday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQShwkKEAgkGAI4AUIIdGhpbmtpbmcSDMrmJSRGEKFGJrlcchoMp1U2X6xjca68OAL0IjAMvx+sB/qtUVMSraZv5/sz5ezLoaCsOXuRma9JdLSVpVt/LK/3/ngBFtGK52GHDiMqpAiB4RpSr0galPEzbyRsqeMKvdR6t3j68XNP8TPd+d1tT71mhj/9irhGT3yIJfZoF40xx0ZzbYGHj9nDiMhUbg4rRtmFKJHnt0ql08WKdMeO58J0zkapNffBruvgjYrpus8oSlWtTzMY9fil/e749RilbJHcAnz35HufXl03YqDQKjVLHYL/PwwLjZc+HmQiFK47w53bhFK8aYiCdkmSpN1GWE1MY4R8ADY0e9oL+b9BaVQrseOi0amVjClbOGd/f8qQFQc/YfnCNPMcpgXEjKmouFXTP0G4PTDxveWIo4YjhVI0jpvsNJ/n1+Qy+adwPG20RRAn8/nDrPBU4NW1+Udk/stGd4dt1Kg6D2wwkrwCLyAFcX2ZF1mFR9z54/lCaDyPYgF+hYec0RH3KtJOmA82aq4lcxRnLPjr2zbzcKFfEv1PxME2dB6lkQzUbqXg9UPa/Ihk6YVSmmn2gbY99/9PgLZuYhaQuODuEAeLZa//OCMGscnOdJ+aY9uZo0m76M0yFYdATR5qQ2bbG8d4ORPpRPfZpD1F5WfYQ2C5iJVV7f4UvTwQvvOjlyOsTbEhXT2ZIItl2He8Gn1kgF3S5bERflgK+6KD5VPmnoUuOJpv4C7kLSD4xYgQacGgWcHkRwrqIzDUyHGZD/CCEGLmgPyWIsa6fz7szLG6a9ltdo1pI2a4slYVkECZpKFDA0XWDDpkYUzZ+27KDRHVRCmQEkDlu5NxtiXtHnIz3przjJc/+kiFy4Der0WfqmUPsC3SIDYXDWFFYiZunxE0n05pVyC0FGix3T+2vVwnGn1gWbjPkMMUzwjAwH1lL+dRp3vnCwv6YCj/0POXZ63GI1reANtY7gJeoboqkO+0VGJCBiLEQGBeGHl79GK2AfPnOg7IrrhQTklW6ZmleYkWXEseEtWMgWUprgplC1yW1OZnektnn5DR8bXPPId9kCG7tm6IN2qRUTbADls0latiWVY7osJ/srDO/xu/nx1PpNOOCXahAWCs1edTzWX3wgZQfKAO+IfFwnbP71zLeK8qNV46rw8LBBPSNJbN8JPE5I+G5KLbWolV10o3ZE9Niv2fOO/1uLH5uYZP7+6GW2+NVz/8UUwnT9X2p1JjqYQgY344TUiTX/PXZTUAxjFn2AaNN3mhv2ZSAHTJJWZuJb9UlC9k5av70PPOtiyxhqHjNEHAzYpKlCpvtlZkeedkESeBR92mcTELGRm7qNSxEib47M/jHsMg1vbwzNHD7laCkbKJfnF/JQiBEw0zc5/0Q7DlMszHrtQMHBd4RqBV7BM0xZJUok8Lr3zEi0CQbJeGwoK9Nq0ofijCKqowbI3Aj1fP1PI84Puj4xgd/It2fXIyOfQleeQGVnDP4gnmG76tBNXnoYFOWVmfM2TEA5tNCXhj1pU/hG30hdcSGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn1: type guesthouse, stars 3. Turn2: internet yes. Turn3: name hamilton lodge, 6 people. Turn4: 2 nights, wednesday. Turn6: area dontcare, wifi and 3 stars kept. Booking moved to hobsons house.\", \"area\": \"dontcare\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": null, \"internet\": \"yes\", \"name\": \"hobsons house\", \"bookday\": \"wednesday\", \"bookpeople\": \"6\", \"bookstay\": \"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 438,
+  "out": 394,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000266,
+ "latency_ms": 2517
+}

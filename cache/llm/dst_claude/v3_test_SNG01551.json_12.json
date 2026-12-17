@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 3 set parking yes; turn 5 set stars 3; turn 6 set area centre; turn 7 accepted Gonville Hotel; final turn set bookday wednesday, bookpeople 8, bookstay 2 (replacing 1 night).\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 3 set parking yes; turn 5 set stars 3; turn 6 set area centre; turn 7 accepted Gonville Hotel; final turn set bookday wednesday, bookpeople 8, bookstay 2 (replacing 1 night).",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": "gonville hotel",
+  "bookday": "wednesday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQS6wkKEAgkGAI4AUIIdGhpbmtpbmcSDIQEm8qB2miLDYvU+xoMP2JyBmXwGXEoE63bIjAB1havYuonkaOfVZS7IaH8fYmEB7iODs0sgEBf06CAMczlzvlrHvAQsPUSI3eFR9oqiAmRrfbxzXbsYlclWCnuCakunaS0vP0QizOisqQ9LLz0joA604BQUPrDP+twNVFgpsNtQVDjjfoGtmg/4EasgVR2YwcN3ORuesgusAzr1iQkG4gVysl5OVb9pc48MZDsDuoJx0/DZ/ab9ldqQbTJM13gyGfh33bCdgvccjhH0VPmJXvUVolpTShWxqVVM8Q0YMaLEKj4rsD5e09tAzhgt6SQ+zPtk56smR75Gl49wYl7/7D0n+ppqFGw6QRdxn51pt3TsiILPYZTEFg6oiNyVcl3cf5SnVViePfouiwbCDBP/2n0zcyg0pn+DJHkIDAbdDGNE+dYTnj0fGueJEL+Neg6LvlxIF3zMhDaehJhzerCJeeJqaApzkX7DV2SBjQA/QjIE5c3mXGH10xuUhpJMm7WeTaYkn1v2ctXOIMIcxMfc16t9cQkpbAynRCFjU0Jwr1aLXlhZjSXnbKSnD0uGDr1TqSuyrVMhbMCfxaQgMa/bmf8Lh1kkaAeoNja9HWOETsT3uWxBh5uBnQwRJRcObGn3Enhs5O1Bkg93vxLChWpGTqgOOFwCnmHr6oDETHjpB1mjEkXsHUGBcDh0FgxvhQxO3JVedRpxRhntGdLRms25jwOJ0WN/KR5dF3tQWsFibwT3+00mc0tZYz1be3E8kIJAU22mkSdC3ij6qCVBgHVjy7BgZ2IP9zPRRkagDHijqONjs7tP/HrdzC4PQI1x803hlLDuoQD7CF57Hq8biPF0EZahnpZ12KbA3zeIJNO4G3dgNLzTSpWneGqlKlqBvxw9uEqSuSPmf26q6xvWZl7Yt/mpkMIZfsMsegQ5Hm1Sw0qahmsXRcN6X7WnT0oKWhuMwHVHfrgpdN2Oa8hneWKIjb+L1f8P87VhQTbsmpAk5QyWyDbyz391J8hm7/GCnSv9+FMCCPPo9AbyNm26Au2llXNt4nYTnexTpgcUEOB56BruwdsiJMUIb6/MztdpthH+u1aRbw9p4TB6Vhrsbzmji7dDXCJJO5pM0ylPFdDToYUvALv9g2iV34eaN449dGQfhNW8o/bPk9p97gZy8VD0M1C4RW3sm3NIMIK8sfRrLdtW4a5IfmcTwzNUxoMdKRWvI9jMZHFBubuJUaVu1iK0CyMZDarhQLQIjAxR2/8AmeFAMP+WwEqT7RbhqBZOAhOufKp1lqMXpSNZLCASmzu9n+QbPpLNSCy6zZ207jrn4qQUy6NF6rud/jdx9O3obCAmbm+w5J0/73RHq3vKSJHUcTVT3eUw0AsPblwlCW5z91dVoT0eNkpHeklkhqa8nlSXzC9Wi/Uc3tAJ2/4zqVgOSblqGhSebDOCJ50C3CvjSYpLT3q9gaHhdZ2auihNFLxXwI053VgTUTyezc1DsfcegH1tXL92jtVkiDSq6hGB5PHEVrqeO5FvbyjyJ/N1NCH119umkv+7w2kvD0KISWaShc1/0k3yVblMPN3r/GJuLnHxJPARiqfsskLaZz6fCPc17kq2AcAQYp8KOL2r0pf6yd5l4a653w/A5Kb143rSWlVRzex0mSjnxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 3 set parking yes; turn 5 set stars 3; turn 6 set area centre; turn 7 accepted Gonville Hotel; final turn set bookday wednesday, bookpeople 8, bookstay 2 (replacing 1 night).\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 418,
+  "out": 433,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000283,
+ "latency_ms": 2455
+}

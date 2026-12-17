@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes (free wifi). 'Hotel' is generic, so type stays null. No other slots mentioned; rule engine values are correct.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and internet yes (free wifi). 'Hotel' is generic, so type stays null. No other slots mentioned; rule engine values are correct.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes (free wifi). 'Hotel' is generic, so type stays null. No other slots mentioned; rule engine values are correct.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 107,
+  "out": 132,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000104,
+ "latency_ms": 1283
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set bookstay 4, area south, internet yes, parking no. Turn 2 set type guesthouse and changed parking to dontcare. Turn 3 changed area from south to east.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set bookstay 4, area south, internet yes, parking no. Turn 2 set type guesthouse and changed parking to dontcare. Turn 3 changed area from south to east.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSyQYKEAgkGAI4AUIIdGhpbmtpbmcSDBEfvv6Z9t6PtSwY0RoMEzlmOorke1iWgubLIjDeCTb/iDfWCgUEWjyy+viQ7CGNTmIMkn7V5ZKUpLGMu4yDi3F0uWud2wZPQkMrnCEq5gVC1FfSVTiS/jDKs2Ut2+S81RIUFxel25FAES+byWpU03n0o4YACYzJkSgZ8yZQcFhTZfHMzoFlpE1xi1p4vx7c72j3dFk+8UkeUa1MFUusBEYd4xbviJ75QM5MnHbRfv1sMAK6Fh6c1t6wu7Mm5QPJtovux0WQXKDyO0GfxaFZeUIXkFn2OTXbSYQGYLg+JFWupZWry0c4nPwhnIzrAuW6IwC53akVFlqg62Y7zqkfn+LbdvVK9GmDzbEIWpu3D8toZAhy+KXc5NOqqxNrfQNCvaXYSA78HmDQbfV6BZV6VNttnAiTYpcTlBxVvORl81nZbN3rrSxDUPz9mmr+vKtw9whnQPD/SUel0qMHbkviEZDTeWYps4v32jutpqPx2IAub5RuE8cHm1xlM963hzF7qc44pJ3KwWdFVhkhkCTgnSNf1HSj8kgucOiRgTEgFb3XsQQbiVcI//iYtQ628+AG7feaVbA5FgF081Y1HbwGtxs60gdQX6ZTpbmX6TZsDs8JiVtyWmfCMcQNt7bF39pF4z/FD9wfGAtNAyLvzTNtkUUtEiJJKc+DS0w32B9B4MAj3djoI2gVYLb6APWSv2USlGHPG1caO1BMjaMKua4eFeWMGnCsbTMulldRosOZxW0LSgdJB9WorFWoX8Ln+xfctB5vMR7oQ13kDPUSoXjsC3M11D0lTZ8SiYkONz7hvuoXjr5bcNoVK5sPe0oSG0w6c95SDt8wZpkSldxA/8UxuceFPJhgKmzJ2eswkRRi8sRLTg/nZN8SIhug/PCto+uQC5QACYu5BiClM/qYqwn8fiutALlWEvEwDCVcWMVbLYrNsebsa/EqW17zEDB8EAggKLAzCByOpYLj39WvZVAR2JVZlOf0BvxU9xcK0Qg9/fdD6RiZC6SlDPmru0OoSZWNwS8SMkDKdoZomNiYdKV2QvLnwIDJufuVST4u51Pgn+0l0u3fcriLRY3pcFtTpXF4PSQL77i0GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set bookstay 4, area south, internet yes, parking no. Turn 2 set type guesthouse and changed parking to dontcare. Turn 3 changed area from south to east.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 168,
+  "out": 239,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000161,
+ "latency_ms": 1980
+}

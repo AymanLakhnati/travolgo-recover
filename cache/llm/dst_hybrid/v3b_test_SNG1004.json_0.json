@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets stars 4 and pricerange moderate; both rule values are supported by the cited spans. No other slots mentioned; type stays null since 'hotels' is generic.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets stars 4 and pricerange moderate; both rule values are supported by the cited spans. No other slots mentioned; type stays null since 'hotels' is generic.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets stars 4 and pricerange moderate; both rule values are supported by the cited spans. No other slots mentioned; type stays null since 'hotels' is generic.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 137,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000108,
+ "latency_ms": 1596
+}

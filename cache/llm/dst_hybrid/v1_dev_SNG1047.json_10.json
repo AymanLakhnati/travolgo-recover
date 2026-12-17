@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south and stars 3. Turn 6 set pricerange expensive. Turn 10 accepted the Lensfield Hotel offered by the system and set bookday tuesday and bookstay 3. Type question was not a constraint; bookpeople not stated.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set area south and stars 3. Turn 6 set pricerange expensive. Turn 10 accepted the Lensfield Hotel offered by the system and set bookday tuesday and bookstay 3. Type question was not a constraint; bookpeople not stated.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSjAkKEAgkGAI4AUIIdGhpbmtpbmcSDG4F3TdGGFF2G4tgbhoMAl6xoAIaPM5AQ5dOIjAuocMyTtcU53PW6/DoXmfy8ZJtnjc4XF1dQBrbgZRmjt9AexOnjraHxYVMjLWKJtwqqQjtcGTOwLRJbCAD3sPCH6VVkYT98JeUsWgsJuMpvynq9NncP6MCfRIEuE7lP9hK/XMrlV4BK9M12F4QisPLbjLjX9bur2qBVBrWVgThaVk6CO04l04mlIsLXPDoS1K7ThFqH1UbFfScXqTGNSxbDUkAfn33NL55g2caUPu/tJAnDsVoigyNckhvZE/y8pGQdYQJirXDTVp2aatPGgsRxckHRPifu9LvHCHSB9BSVlSYMaUskzODyq5Zm5W5x9sFWzyMpCCitqa3WHB+Se322R9e/oDX5hRYOBoSTXZ0bxdMu+ZNJRClAWsGWf5eOW9y1Jb45q492XnFskUQf13o1h7lrz48/GP87eNrWHxtZEh0ikYQQXj9vSfzSHQ6DSfUprRPH7HHWY5xthIzAeRuxU0Litp801z+nSGctD19VcVs+5kGGbziNWVYXjo6UwuKCqpSWXWpYNAzZ5tGd8Rac0CbMRHSE1E+Z81hAk2rElVAMy7x4NNxLX7a+QkzMjUWOBYsu8ezHP0a8slSO1aF5bscHlW2xwSo0QeqBQOwfUXhq7ekJq3wXjnii/+OVmZ6+Wdf2k2UhYAIN7rN7aCNx/YG+Qxil9nNhvmh+Xx17ncki6ICld2Hlcp7ysI/9wtzyxrtF4Kmgjcq8HxdLGLx8jGBHy/L4h5oc2XVMI5z6wSNXYlCR8oVIUk5/kPW1oNQycMArjQpqqg0Eev6MsAtW0QvQXgTyg8cMKRA2T981nXWE5a6oSVO1Ky3hA31GRYW1sMeCjbl9pOpuQRJrhYblorrOZMqGBPeGNTivxUz8OPR0+EHriK7UYb+2BQ3doV/t0NPxNXV23fo63z2zVeuLPZz1ujg/AAAXxFVAGPvjWcE1qwosa2LKg9N0QAHy2GFR1tK10LB+6N50nDDO82+pLfrrMczSBkuQv8PPdpwX5e7R4W4d5E3Uk3RKiqcujhl0hvLTE5DtlUDTD45/vzdzGxLCAJJ9LzmdUllzcdIx03D21KLjlzIseBe/7F6snqc74+om0fo+QCWcpeQy/MJBFF+I8UWl2WvMjQPCpvcVVa3mdXaJo3GLM23FrCm04Ob2GLzvJwHUPFJkHAoalctJFrP3hZgUpkjZirxj5flFWI+1Sa658yhvxHit7y8G5Hlkqcg9AWmLW58VZOtI9AArn5tEJl6j9EYNp50cKsFGPdCqTR8Wdtf6VSvUM+77esFRU4PunzwOXy/sKICmaxdgO+E09o1MtVHS4ks/vcNYZ4aemYBFtt5r5qApKmgXPBNWtibl3RefjbU0F0t5T1Z/NYcFpIfyUxEbLANMJka8msm/E6dSwqJUBPNqyRd3x37ATQMK05SyW47+HHTrIx8hId9j3u6KH2IRR63M8fp2anxthRu/iQ47u3zQZIEQpcs2MIa9FInLzmYYWcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south and stars 3. Turn 6 set pricerange expensive. Turn 10 accepted the Lensfield Hotel offered by the system and set bookday tuesday and bookstay 3. Type question was not a constraint; bookpeople not stated.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 557,
+  "out": 380,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000271,
+ "latency_ms": 2321
+}

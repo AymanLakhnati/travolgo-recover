@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking yes (wants free parking). Turn 2 says area doesn't matter, so area dontcare, and keeps price moderate. Type is only generic 'hotel', so null. No name, stars, internet, or booking info.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets parking yes (wants free parking). Turn 2 says area doesn't matter, so area dontcare, and keeps price moderate. Type is only generic 'hotel', so null. No name, stars, internet, or booking info.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking yes (wants free parking). Turn 2 says area doesn't matter, so area dontcare, and keeps price moderate. Type is only generic 'hotel', so null. No name, stars, internet, or booking info.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 213,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1552
+}

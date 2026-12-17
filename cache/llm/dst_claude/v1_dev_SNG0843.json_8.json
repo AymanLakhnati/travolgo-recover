@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets type guesthouse. Later questions about wifi, phone, and price range are information requests, not constraints. User rejects booking, no name accepted. So only type is set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets type guesthouse. Later questions about wifi, phone, and price range are information requests, not constraints. User rejects booking, no name accepted. So only type is set.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets type guesthouse. Later questions about wifi, phone, and price range are information requests, not constraints. User rejects booking, no name accepted. So only type is set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 249,
+  "out": 138,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000117,
+ "latency_ms": 2248
+}

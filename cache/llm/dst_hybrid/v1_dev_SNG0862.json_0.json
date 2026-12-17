@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets pricerange to cheap, matching the rule engine span 'cheap room'. No other constraints mentioned; 'room' is not a type constraint.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets pricerange to cheap, matching the rule engine span 'cheap room'. No other constraints mentioned; 'room' is not a type constraint.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets pricerange to cheap, matching the rule engine span 'cheap room'. No other constraints mentioned; 'room' is not a type constraint.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 85,
+  "out": 132,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0001,
+ "latency_ms": 1403
+}

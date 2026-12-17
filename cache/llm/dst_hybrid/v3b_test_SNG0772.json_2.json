@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asked for guesthouses with 3 stars, setting type guesthouse and stars 3. Turn 2 user wants moderate price, setting pricerange moderate. Rule state is supported by spans; no other slots mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asked for guesthouses with 3 stars, setting type guesthouse and stars 3. Turn 2 user wants moderate price, setting pricerange moderate. Rule state is supported by spans; no other slots mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asked for guesthouses with 3 stars, setting type guesthouse and stars 3. Turn 2 user wants moderate price, setting pricerange moderate. Rule state is supported by spans; no other slots mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 207,
+  "out": 161,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1322
+}

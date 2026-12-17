@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user says eastern part of town, so area east. No other constraints; looking for a room is not a type constraint. Rule engine value is supported.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user says eastern part of town, so area east. No other constraints; looking for a room is not a type constraint. Rule engine value is supported.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user says eastern part of town, so area east. No other constraints; looking for a room is not a type constraint. Rule engine value is supported.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 102,
+  "out": 123,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 1412
+}

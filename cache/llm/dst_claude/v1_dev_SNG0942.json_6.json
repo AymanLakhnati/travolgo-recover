@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: parking yes, looking for hotel. Turn2: stars 4, type hotel (wants actual hotel). Turn3 asks postcode only. Turn4 accepts Huntingdon Marriott, which is the only suggested hotel, so name set; stars remain 4.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: parking yes, looking for hotel. Turn2: stars 4, type hotel (wants actual hotel). Turn3 asks postcode only. Turn4 accepts Huntingdon Marriott, which is the only suggested hotel, so name set; stars remain 4.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: parking yes, looking for hotel. Turn2: stars 4, type hotel (wants actual hotel). Turn3 asks postcode only. Turn4 accepts Huntingdon Marriott, which is the only suggested hotel, so name set; stars remain 4.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 245,
+  "out": 181,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000138,
+ "latency_ms": 1713
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange cheap; turn 2 set area centre; turn 4 asked about wifi so internet yes. Turn 6 declined booking, so the rule's name alexander bed and breakfast is removed.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap; turn 2 set area centre; turn 4 asked about wifi so internet yes. Turn 6 declined booking, so the rule's name alexander bed and breakfast is removed.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5wkKEAgkGAI4AUIIdGhpbmtpbmcSDFgByYZsFmEYpSriMBoMa8TQZGNdOd0/+DxAIjAkPK0kKe/rnUp0dwbOMNMr0dQW6QKOxkIuEoKd0hiU/88RfbdG+U1T/oGPonAtamQqhAmUhDAZb+NIi1b1AsZqpYRAbMiEunhn/P4orBnZxs36n5ww8LOVkFTPiydvuQNPFZ47KXNTNhTzHlkj8DjuPQcIQmMfO0TLoTIx8hkpH85rho/WTq919nyuxNLTnW6QJOA7lPQ0n6THG1n+p1asAfzVaCFueeaENSP690omqvYUcChx/OB+xTWUMcsNn2GCkQFUyOt+DY0NGMRtBrJ+hEtmBn3PPLLEJmU42G3z/1osFVc7PscFIvhwkfO+f6m/uXRv6ZCtne0dy8/ACUJisgGCUhiuCD7X01LSaH5ILW6t6cowKq8OscJp0wHcJlJk2To5QUZDxVvZlI48DFEX2EkN4f1TxrEO6p+7MDx4oir8jSvbt5/nkm17Ehon6VXTerRpfG6HjBVHGUjytUDfoJIyWqqgn8D4Wjl/DlPJhoRJm5kaH8nHMkmP+LwtGR/jqRMj94/GF+bcOxP+REr1Axg6q2MH9a5P1XFdO5+MHVyLmXteqXISTTrmBba2rsF+VXzTFxdIaZW2VO13UzwVuv0VGzDVJZkNSgOBL3A012j1WZxl+R+eMvzlvA1YC8bTv8O6HE2kBxFX4rWcadLIRyHsjud1qhcDF5zcmFb6As7C5ZAMC36wHzoQC9Cf7ShfxPfnmsD7vh2Qdl2Xe6GXVHEJ3DLPbGXcKzlCw0PKGYoJH53UkGL9OVsprzuHdr+3FV4t0wY6VwkuXAom6V6olU/LSA2PoCUapb0MZF0Ao3e+Lue4haFYkGqEDyOOxB/zNZu/cH7PDnty159JMMQlXWAlu8ifWc3FgfAp3IaDXvpVOjZQ2WhktvNMYQAY1ZUMH11b+IPIsoQDaJpghCKwRHOpooX3UsR4sm0NpuMLFUYPCRcbYh1maC+5+bQ4ANEEzrz2KZxsutOt/vvEBgawIZknOfl46lPZO3ON+SKLq01BinFzIw2uEHmMgSiaQKotMCAfR3m5qjno7sGFGs0hobtzq0xdueYU71cH6D1tb9DbrbKkMPDaQgEVcj6F44/B4x8oU3UkksIc7MJhgcRWfJJnYsfkZNO8WEFhBXRjx59qziztkbrmKv2X4I8Gtgm4mzGLDePWYQLKNrgKvuxQ8+9cajYbQCWHXL3wz3TKPULMcLF3GGqWByBF3XQTZ0++pDmRLSWBeGgS7ai+PNVdVyvzoeHddwVN1c8kenWI7byKNSVGYr5H73OYzcXceut3VEpkMhiA67nf8YkZIOMw2J5WNXUrwjDfF6z4E7/URn2n3g7ch1UOPPDkwWE6SvXFvn1fENGDLGLcNIiFMaqTl5AjaRL9rl1OBitG2mng7RLjWr0ZmJp51PzTPMLsMI8JSnVV0HXU0wdD0LJUkQluLX6uuUePmJ6OPwkm0Cr/JX3RJzh7svkghxCFN42p6RqxFH3BdQTCL3BhphCFWX841ah+fDEQyR7ZC9Qi/K1Bbw3MClHpC0MghV7sf5MoK1kuTqJubU+sFMX7DlkibYYm8MW2908kIa2uM8yH/lMjEPuHe5nUu3T8C624EJQeFW6w0ddywLEvGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange cheap; turn 2 set area centre; turn 4 asked about wifi so internet yes. Turn 6 declined booking, so the rule's name alexander bed and breakfast is removed.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 419,
+  "out": 378,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000258,
+ "latency_ms": 3422
+}

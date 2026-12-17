@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked info on arbury lodge guesthouse, then accepted booking for 3 people, 3 nights starting Tuesday. Name set by user focus and booking acceptance. Rule values for bookday, bookpeople, bookstay are correct. No area, price, type, stars, parking, internet stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User asked info on arbury lodge guesthouse, then accepted booking for 3 people, 3 nights starting Tuesday. Name set by user focus and booking acceptance. Rule values for bookday, bookpeople, bookstay are correct. No area, price, type, stars, parking, internet stated by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked info on arbury lodge guesthouse, then accepted booking for 3 people, 3 nights starting Tuesday. Name set by user focus and booking acceptance. Rule values for bookday, bookpeople, bookstay are correct. No area, price, type, stars, parking, internet stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 350,
+  "out": 190,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000157,
+ "latency_ms": 1693
+}

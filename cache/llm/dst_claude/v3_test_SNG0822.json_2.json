@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 user said they are coming into the centre of town, setting area centre. Turn 2 user set pricerange expensive and stars 4. Type was not answered, so it stays null.\", \"area\": \"centre\", \"pricerange\": \"expensive\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 user said they are coming into the centre of town, setting area centre. Turn 2 user set pricerange expensive and stars 4. Type was not answered, so it stays null.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpgcKEAgkGAI4AUIIdGhpbmtpbmcSDFaON4f5Rq/gzihkzRoMafEIeKmAm3SHF6SiIjCbz8k/kPa4WbnZgOsa8Jn3+LhEff2sAh206GpFZlWNPEXQhfcoPOCQ9UxJBKdkyaIqwwbtB8rvRrCR3qq1b3387pN6qIQVJ3qoAQ1FT72z3Ikll4DpyCQT5pTjGGc+UHwXth1xseRRdbkpEMnIe6WbrB2wgWQoeEvOJ9JCoU8v6emVrpS9JHfKIzVMSZZwC4U2u3UkE2OBtZ3GIc/vgovwgSaIh/L93oj4MnaxqMhNARnd+iUYdIVlPv/fYvlPskr5FAAAinf3OsLmT0G32KdplGmoHXHEvjB9RPQwpVoM6K03Eq4fLh9mAY0RorCuUavjkQRTJPhEwZgjMgHjE5fhoN2/UFeAeq1wJKoyHk51G74Pcb6M3xSE3u4s9xMzCL2Ll9UVOkDKESbaz+dmXF+cKKHJn5OlxTGmlvu9Q57j8TTfB3HpZo9tSFtcz/AQOB+yvSq49QipesqAziDUwYnxPyIkGrmq3J7mHGaii0jHVa7oaK02N58NraEiIidEfJ9C2KwFceEB9T2f61s0egGLG32tkcCWNQ5L6mVuc7zPesfd5f+i/VVWR2En7R9PsCJmbpCB0Ef2hGPEo/gXPA1mnigUbNPALjOjQoZn6rVKWfbIiHGRKAuv+4uhUiHaPuWNUYpPt/bNsF6k7+XqKPQ693UYcNNbMK2ZMOC2a3MjFRlvCY20uDy0Xg7RN/YBv/Nu6Ap2k6pRiviU5WA3QZIX6t0gAsMkhJwQusqqGwGsezH1exxA5nGTC/RxASsl99Sf6qvttWhU2y5et9kUnyVZferCKE3ppiJRfydqFf8LWlODiOSAdOk0tv9JN5FYjviGFcWYbnzm39//3upMnO1YO8otqKddvAzgyAPsjc5Jzz5OBE2W8OsKnJBmfDqgwSXUBKeDcTLFmT4k1nz5cKC+AY2VUTJ8KC+lrELTaer/6vEK5thfmW57FU8P7RSu54IpH0XpgJLoK+bvriJu9XPV976JzcZPZ+nQQC3J3a/YBc70tacFf1k7gl2w5rjXkMURATCNNOlUqpbNHEAzclNEiebkizKhwdWUwYgbAguMgrVRJ0tr42umsa4fkbrT9+aCpayyZ55VVSxuE1YVihpydCJyQU9FtYNR7ViOYhXTAtAeMe34IEtJ9pdklIufecTYzmQcHGpw1rI0V4h8O8n8grEdUDoLGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 user said they are coming into the centre of town, setting area centre. Turn 2 user set pricerange expensive and stars 4. Type was not answered, so it stays null.\", \"area\": \"centre\", \"pricerange\": \"expensive\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 146,
+  "out": 262,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000171,
+ "latency_ms": 1749
+}

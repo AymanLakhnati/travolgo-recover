@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"USER turn 1 set area=south and internet=yes; the casual 'I need a hotel' does not set type. USER turn 2 only asks about a star rating, so no new slots are set.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "USER turn 1 set area=south and internet=yes; the casual 'I need a hotel' does not set type. USER turn 2 only asks about a star rating, so no new slots are set.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSyQYKEAgkGAI4AUIIdGhpbmtpbmcSDKOAU0bh7FchTnMrbhoMyRjO5r6tfREBsPseIjD3wDfBZeZqUNsGgYCABpjpLIBWewH3YLSNqobF9T26ovRH9sAIEwoMTnFG3iC5BgMq5gV9s3d9x1tKIuuL1iV3/BnUU6tnFJDYAakUZj57C71sWtXAmvE19IF0uZFBwBOvyEtx34+wW60jVZgKMFgCs2494ADuoHFUS1F+sMy7nhmlsyUp6bI9MEl/W1Oh1Tazd8KhzVFi4hW2idnocy77CHRmRfGedgV2RNmiefFINtdrueXNTsjCnCtKSwVBo9bVBW/ssuWzvBuqYvgvObQhxEtw1Zb30sOdMTopScKDISCtzO9eR1HJUFVg9zXLCYBMiU0YlFP18YU9B9UQC2itGMWKkLbbVSwi8FxQwVwQPjzg6UzvZVavR7eUR7Fkl5dGixfIjdAK4yxvsdaRtpTBg/rhLsCoxsPSeezN/Gc6kwxOykKjg5tnE3IiudKq5VAzker9jyto82faaD1tlR7bK9E4QpKQRI3tbvGoAupMEpHjlrLne5HMfHj1gsplc7MoQbRUiVnK/h369X3/PJ1WwG/iXKXdUP2r78ZHihqxleccDD4ScRHuK7G+Okw89VOugf4fH6ryVVzioZv1TeUiWKKvpxuqLH0PaTo4JFC31k44Do0Ej5D/easagsclP7Kl4W1KeDFhSFdn85a9StVzJEBvXo8Ie2fzySzQ54Ei4Ee0YoPt6/6cIo4UuMk20bzuPZKMv7gauwEKnTF2eKsw2/zFXd2SefzmNDeZwEOppT2bECRHtg7bp15cqRSQm8Jv9jxwyzYEK302Iz9wP35/VFIUhvKT0C7x5VF3yLx1qLvMsQBdMQ05pvCAsBFUR9Sfwe1aa9ezN/BTxl4Yj66dFg7oeMy09S1S1CXCvTRR8iWCqqdV0DifQluHdmECc0e24RG2arWRzbxrmnmMsgtyKG5Ro9l5FwCTGsXM6BRIGGaGCjPwAdkPzP7YTBBrtBzWnMACrjPlhUrh7vk31nE6Ue1UeorPr48qcT7HvgNk+cfF4i6FFXGRab891qB6Q55E2nEO2PvhH+/kAg5hUECiczmRCoCRN6cKGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"USER turn 1 set area=south and internet=yes; the casual 'I need a hotel' does not set type. USER turn 2 only asks about a star rating, so no new slots are set.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 118,
+  "out": 212,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 2290
+}

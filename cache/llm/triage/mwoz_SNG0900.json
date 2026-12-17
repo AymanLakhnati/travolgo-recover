@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"4-star guesthouse with free parking, 4 nights, 7 people\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "4-star guesthouse with free parking, 4 nights, 7 people",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"4-star guesthouse with free parking, 4 nights, 7 people\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 247,
+  "out": 53,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.1e-05,
+ "latency_ms": 1505
+}

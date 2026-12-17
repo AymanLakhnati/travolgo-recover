@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: pricerange cheap. Turn 2: type guesthouse, internet yes. Turn 3: stars 4. Turn 4: area not named as a slot preference with a named slot; 'Anywhere will do' is a dontcare for area, since it addresses the area question directly.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: pricerange cheap. Turn 2: type guesthouse, internet yes. Turn 3: stars 4. Turn 4: area not named as a slot preference with a named slot; 'Anywhere will do' is a dontcare for area, since it addresses the area question directly.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: pricerange cheap. Turn 2: type guesthouse, internet yes. Turn 3: stars 4. Turn 4: area not named as a slot preference with a named slot; 'Anywhere will do' is a dontcare for area, since it addresses the area question directly.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 201,
+  "out": 179,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 2182
+}

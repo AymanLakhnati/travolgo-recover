@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange expensive. Turn 2 user states preference for a guesthouse, so type guesthouse is supported. Other slots not mentioned; no hotel accepted yet.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange expensive. Turn 2 user states preference for a guesthouse, so type guesthouse is supported. Other slots not mentioned; no hotel accepted yet.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange expensive. Turn 2 user states preference for a guesthouse, so type guesthouse is supported. Other slots not mentioned; no hotel accepted yet.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 196,
+  "out": 145,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000117,
+ "latency_ms": 1322
+}

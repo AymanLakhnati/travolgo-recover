@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Archway House hotel, 4 nights from Saturday, 8 people\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Archway House hotel, 4 nights from Saturday, 8 people",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Archway House hotel, 4 nights from Saturday, 8 people\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 159,
+  "out": 53,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000163,
+ "latency_ms": 1900
+}

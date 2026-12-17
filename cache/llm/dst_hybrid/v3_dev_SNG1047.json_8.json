@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area south and stars 3. Turn 4 changed pricerange to expensive. Turn 5 asks about accommodation type, not a type constraint. Lensfield was proposed but not accepted, so name stays null.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area south and stars 3. Turn 4 changed pricerange to expensive. Turn 5 asks about accommodation type, not a type constraint. Lensfield was proposed but not accepted, so name stays null.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1gcKEAgkGAI4AUIIdGhpbmtpbmcSDJy8v2HUwhMuaR8s6RoM7vfSNAsBJFvu5YvbIjCZISAlhJEnF0zhegklqOPvTTdkXFrtgGwP6kZ9ti4Oc5QPJsyRUF1okry3gUxI8ykq8wbOBXvOs/fSWg40I36eMhKTpSDbAiBsaQEd0rtKFvnBrBEGD/rsf99yD0+sJtneZco6+AorED3gBDTjf48D/cQ0QAF2CT2fbE7Yhs8Sdh6Pup4R6P9BN9OF89R/dX81yvxQ3UmfEYTKMecDBVRspfY83Ky84bjr3R5l7hG7J7fnqcGYTQnH6A7LsuXi/2pYLMGpFwocBS+hGSwgKNJTz14z3NHits+AbkJIY5cCXd66gzfjix4284n/c1xNEMjYnD/r+BYRWQ2ii9UCZOdmWjuj8lRYApHj/2fg+jLVE8AH/ATzXpNc+DHw65FPGkh9h+bznECe/ycg1yfQLGSuJzuzPFh8MrYreKYVEktbhOaT4SdepahH8B+bvlw1FYlcB0wUpjQQM2DNhEhGHoZZolyKZAkZsNtdtE7wTaSymUgGDx6WnULwaVOJhVMClmrw9F8UkhkBlRY+R6SF5t3MrtaD+wIv4i3eOUpz2xt5L6CQ6YpKy3IwqrdpdQaFSaO+OytkccTNu1HsmRgt88dW7eBeJAFp7si/SAS+jPdvO4JB1mTe/cbfCKb1Nk1CdgrFhXZvPZDOQxOh0IO27k/Rn4Z4YIC/tOH11U8IEInMwpQ2VPw9txa0PQW46WrG0m05almn+lKe0YC582HZpipY5yCT0CvzasFaUovLIMersGJNn+qGErgBHXPPyhyXupTUQ659kRxDGgAfwLTSiO7qxmaUGBvKF/RwpWnQnhtAKixgkx/+e+QCwoYRQLCJAMOYSBXCyYXL3nZJIsouJc4Xdszh01RltWteTrC0kGmGK/GGoZiixAJeiIDYH6eCeIiBq/rBoELQCBK9LBjLnt9PtAsFx/wx9+PXIaYb3hOwDH+LC2Qx26D46MR/MHDSrvIqUFKCNgS/ukLntsSUi12Yp8kRfNwU0fQmoEmBcYK2M0j0qHSgPyZU4WBcD5ybLqjJh6k3qjOb0BMiBs9Im56zYuh7vsiLJGmGfJRJCVgagbIbyoVXXms+CGRqE4tpHZJsRhOdMFKtA6+4wBuLILTNdIaIoBxRBDg6rC0qaIRBR1vjF/gEY1MMN+8hM6ANTZM/5oEYsdxz+Q5qUCUmGy1LztaY/vXpqWj/mtWrSnpEDRREcQcw0M5jOwWhXHlTfGxTL/mrJ+8kEkPl+KyqiJHdcI/6omCwGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area south and stars 3. Turn 4 changed pricerange to expensive. Turn 5 asks about accommodation type, not a type constraint. Lensfield was proposed but not accepted, so name stays null.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 281,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000204,
+ "latency_ms": 1788
+}

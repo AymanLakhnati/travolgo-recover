@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants expensive pricerange and free parking (parking yes). The word 'hotel' is generic, not an insistence on a hotel type, so type is removed to null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants expensive pricerange and free parking (parking yes). The word 'hotel' is generic, not an insistence on a hotel type, so type is removed to null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsQYKEAgkGAI4AUIIdGhpbmtpbmcSDHc7znUeN5LLhP2dBRoM1AEjnYzekKnxQ8KWIjDnqL0g2wHSHl+Di5zb4mVjwGBo26JBny+qDnHfuq8teDxRDTz00knqizdOZvddOf8qzgXgHdNxFR3C270SbHpV2w3tuNC1X/s0WWqmAeUcNwzIpsU3XReQ+jvl3IsFb3Gd8wVWebIfW8/WKLfl0Y2GmwV5iJWdgNt4fpR7ish9LRUVarICOPuIQV0nIf4w9I22H1dZofHqdntDocTl+OkqqZYSdjUd/aN0Tvt07Xt55MqOxsnqi3boY9P+ZgeVmtCw/+7o3TAjdzq5RkCxd+Ds/+KcDsRHryReuu5duez6148ESlgHX08HG2OKD/+gw3eGv3az2RlstIyDq+B+Pn2k1uBRSNoEBQGtK7Goi/bTmMHr2coNLXXtCSosiUeFPFBN9pzsX6Nad7cWcX3teF+7ny04WkE5kh/6QmuUxaiwDWHOJHm1wGbStwBd+wOU933Y/zWPXT2YsVKKTzHp8GipGob8JcATxI7xid7XmXqqZxQ2hKI1Sb2wlZUJO+5nYVMvasrFRvWtqxrqfIuuxCBYDI5tM867/ahKKzkmK6QLaBUC6jCIXuGTxAwcvhmcEtJf+gwtSxRFplSzRhBbYBcolQdmiLH2oOSoBzx+G8yEJHrAuDFOS2ybQaS3+caWItV6Rg7EEaTWJmh0JIizeFKRyhexatkmTsRgmL/vCS9YVgJm3LP57AAom61GpiktmiBvxONXDeSG8icjvRdVvS8QxoPH8pnLZyeoglY+4aYvsjcUbtPen4hvS+QzIjbaZ3GJNPvf42F4yhHW20kuJNcv6uyXwRL6Uvl+jgoMtI50qMGpxo3gK3f1Wsh1Uwa0nVc/as66mAKpMACLc10rW+3EXzyDRjCY6ECc/OlzF8yt/mMVvSVZD9nRszXhp3kYMIGBaPuEi8kRZLjtn95FX28pa424j0rtQCotgZTiPp7CsRlaEgW2UE7mnq/NB7MOW5L0ouvwHOSsppNphyABTEnL+LR1gzYslk691HK6c6IINQw28i3Ieri147Bx0K5BjOp+GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants expensive pricerange and free parking (parking yes). The word 'hotel' is generic, not an insistence on a hotel type, so type is removed to null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 153,
+  "out": 204,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000145,
+ "latency_ms": 1768
+}

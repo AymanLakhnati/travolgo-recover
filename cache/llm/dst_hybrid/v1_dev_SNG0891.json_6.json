@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange moderate and internet yes; turn 1 set stars 2 and area dontcare (answer to area question); turn 2 booked Ashley Hotel for 7 people, 5 nights, Friday; turn 3 accepted it.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange moderate and internet yes; turn 1 set stars 2 and area dontcare (answer to area question); turn 2 booked Ashley Hotel for 7 people, 5 nights, Friday; turn 3 accepted it.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS4QkKEAgkGAI4AUIIdGhpbmtpbmcSDKuePFbtNjjhh9jtNBoM0oKK76LM4tMIM7TzIjAHM00+yW8Qv5cEecqVDKaXWLxcNnbKEf8Iko/aQIOqE8jQwbcKvPBrEykx9MJOUxQq/gihnNApy4A0pAdIiC0cghphLgvP/6U6XtqM3A584TyrJr7tH23SnWSB03ddUhlzWeU78QUq9EIUR9WjbFvoxmkh7y0svYqNU0Sj/7mJO0GuEAMz8K+XzIpLD5w6ZMeqFuRKRqs/jUYyvc5FXn/x2qnjKCuZiFYK53NQZUT7kG+oo8G+28JzoYAiDJ38Mf+6lN3fY71cXMKBD9wCxEyNoJtMHAp/9PjvsaXNJGyqIbkszUGuBLoqnPreQlY4q8hdERBXyEJhdivEvYBop7BW1KEZbr2I5CqKxOzFyH4JUhLm4gcrDU5syImMef/9fy87UydkuE3fLyxLOkvALY58tm62G2lR+BF5y/jLUKTPcry/bTAsEucz7ZizYZuH2LCa1pvPlpiAwzhdqQsw3PWUYyuR8PMY5AxQq4FLEzPXWlgIUMluX05cSDs7kbC9pY01Y0FkckRNS7LgZtUov8HPMdk1zfLf7EvJxaKoMofiqNEcRpmga/S8b65xxkv4o/3Gi6uF7B9kpI0lpEGLGM3mMqjU1EldsrdEt21v+gqKPVdo6xvSXbZdTvRAPNZisW5mfoVTutcpBq9h8h0lSalKvxbGZmH45NgWBE2QdwNsW2QrMVgsrWogBoQd71O5OJ37EQp7o2MoGjX4B6zpyBSgsBJirdPYTxoMCYccex34Lp0dCQAx1ZMPnL/Y176GR+YOr8vjux9kdW4QE1J1B+J6nsDUyvZMxgVQL4VUoIgRuFuunGiYitk9uCx56GMudnctiTEzZLS9kM5Q7TP6sY49X7TjAmmwqAdKPepxDS2d5+c8CV+9vQ105MSDwKfGFTpVLrC1tO/y5Gmq0nbpMJnPcBSZrdPdF1T4wG0PSTqeIhYNY7cjV9cDgsJTgaCwiHH97+4XQi5wmnF4p2TDIk1On1+OJMJY20fI8u/7xl1boAwAAN54J33XZyoTg/aKPU7gGy+rqsMJcpo/lRRk+R+cOkfd/hXZwxAyagdpFJygh+BmWLKN6pGMkkGIMwIkAA1E7utGDuWMz4yJOyWixubRjM0vx1TFRLNMexNeQL6awdmVqCFUuB/lwGrJGJFlwkdHGtsLW2Zlhfo4lqmnvZfvItUadkBhMlQOkG+Z7BOb9X0JYHOjBNWEzQfNG1v3KvW57YdgrV+HQloz8UsNFO+rHQENe1EsaMMtUKI0f5V1EiI9EidklAVN39ivYepItEV5g7taR/+mRyskoNgqETIJabmTco0vMt30F+G0EFUb+ttGynEFHytY9uNqU6Kr4tsjuWyAWN8z7mOpmX60dzApUrK0RwG2X/01PBsdmat5NMut3Flwj+Sv/L6OIUryVXUkfWrFjMX2DL3CW4p1aXY+4UmWDT6ieRXPHdzd1KaQwOnO1O9LmFhLtmndUFrb+cXrIB/O9d5hSfY9ISrJRtx+UK5oRqXguD9kvQRi0LTwtei4j9ihzzF/5EU8VtyKrRtMSilpORZhK7q5YGdb2iVCc+4eufn+7qseQzyDyyWWI068sDwj50kxJJuIb9dJFQuEGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange moderate and internet yes; turn 1 set stars 2 and area dontcare (answer to area question); turn 2 booked Ashley Hotel for 7 people, 5 nights, Friday; turn 3 accepted it.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 536,
+  "out": 409,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000283,
+ "latency_ms": 2503
+}

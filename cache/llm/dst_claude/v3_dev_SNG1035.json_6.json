@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: type guesthouse, area west. Turn 2: asked about parking, so parking yes. Turn 3: chose finches bed and breakfast, name set; bookpeople 2, bookday saturday, bookstay 4. Final turn adds nothing new.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1: type guesthouse, area west. Turn 2: asked about parking, so parking yes. Turn 3: chose finches bed and breakfast, name set; bookpeople 2, bookday saturday, bookstay 4. Final turn adds nothing new.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: type guesthouse, area west. Turn 2: asked about parking, so parking yes. Turn 3: chose finches bed and breakfast, name set; bookpeople 2, bookday saturday, bookstay 4. Final turn adds nothing new.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 237,
+  "out": 180,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 2075
+}

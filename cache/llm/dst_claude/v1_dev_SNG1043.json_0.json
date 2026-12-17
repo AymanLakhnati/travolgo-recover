@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets area to south, and says free parking is not required, so parking is dontcare. A casual 'I need a hotel' is not a type constraint, so type stays null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets area to south, and says free parking is not required, so parking is dontcare. A casual 'I need a hotel' is not a type constraint, so type stays null.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets area to south, and says free parking is not required, so parking is dontcare. A casual 'I need a hotel' is not a type constraint, so type stays null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 60,
+  "out": 134,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 9.6e-05,
+ "latency_ms": 1430
+}

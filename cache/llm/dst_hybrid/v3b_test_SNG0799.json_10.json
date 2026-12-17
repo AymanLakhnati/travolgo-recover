@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set area dontcare and type guesthouse; turn 4 changed price to cheap; turn 0 set internet yes; turn 8 asked about el shaddai, so name is kept. Stars left null (bare 'no preference').\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 set area dontcare and type guesthouse; turn 4 changed price to cheap; turn 0 set internet yes; turn 8 asked about el shaddai, so name is kept. Stars left null (bare 'no preference').",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "el shaddai",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1AkKEAgkGAI4AUIIdGhpbmtpbmcSDDGtzNJxkuPda1HkJBoMQcInzU4j1xzZuj9rIjAoVZ4lBDNbuTmB7fKumno3UYtE8p6CkxQqcPdHs9KdFRs4U2gXwNVY6A/etAWoQZoq8Qh4otjYAYKygwyiX12dI0U67U4OUWZAt7Ibjbm4jzNMdDfnSJcEvhhlcHnbEO2hFv1QZ4zfVUrqAdIzYn6AP98KYt6cAeleevAzgGp+qWKp67rt72CLKiPseei+bA0je/b5BeSvl9usCU8ArriJXgyFMLSxDNvi95t/jQqKvaEDqF+kIOL5KnYRCCJrdXZNM/AMciLT0qtJT523rRl/a3jK9WsyXtcz7zF8hFYWoR9KFJfUQbRkiOL4u/G5CM7LQUAyoe9Y0mo8p1FyObe8SkpRswElr8u64M468sqzy0J0++/PzmNYqrhALlUhTef6CHHHWKS5rpavG4IUTyx3lNST6JYEggl+8ECQwVFITmLwHuw+s4d/i/1r4FWMPYIPVJSfYDDabgtUEUWaSwcB+lQPPTqLa7YAXAAwtWG8BtdoMw0uw7Kj4y85K6Q299yUgFKhvlv3p82JIsNgnnj81byu4UdYhqfgAhSA4OJCAbgILdcBF0A60QdrNl5+6k50ioXI9w3aj3ONh18fPZKOpv/s5YNRJVt+F8KP3L6rvOu8MPUokIrdxezha3uzvkxNcjBhxKb/xrm1w+wI3Pd7oFqamlQs9nLa2pp/OydaooqzjXiUgeST43ge4Ru5Coba0Vzs8fmdoCxPKfQYfDPSGONEL3/dRmk8FJEQWX4mBqstnKxLk+cBKLqhFNXxEqo4roX3eLqvL2XrcAaMnBQFF9YTcQuvYvuepOllp//xV1zkpF/TVe+1gQCq6Rm6bw1KJMenYumWXDcSsqGQXrw4WrBO0X+YJUu4mek5g6hY/622mN2E++XIUroiuwuZuIOEZiVXd43urpXx2/kf6mQxmro/aLNcZLx550w3vZXeuPJiL/S4jM0Pome6sfkEwylA1ZB00IxD0CUvEs+5KjB4xuTVPedFA6TzMhYxgm8xCtOUuETyFPt7sA71qWKQBgM2//TfEHb/dxJ216WwCSccGhq2WuxSn29Y1MCCrK7k0l7DYli4SnlPPJDLJ2N5KtZARlXyGS9TAhWDMSRcSskLzi8tboV8Sxc1rNIcA1+RjbUmJSIpvWVSggyJ3NgrPHu/3OLohSZekqszNrMiOurAfJG0KHynpZTug8WTZDY9GZ5o8TjX14ImxXNtalJwPHxD+CYWycfPfi+C/X+PS4eW3FzHznW16mrWEmHw21nLmyZf21fP4VgRn9doVCkerfGVWraUunFw2+0MmAJCZko3E+XopsiWfeMbXymqLMGukefo7jgrnXl85ba+m2safVjAIGTrZrcoKuUFsI9p0DE9GKXB6jbRCu/UKaWr0HABWxrPJIEnI8k3Pg275+F4OyKfg68H/iJvi3f02k8QC0dCTgU3TY/lcJZl0J//r/fhnG1GNu4Y3vwFfj64wDEZcK5j7sKdbA5I83/7DW30e1AY1/YopJftsDO/nutqEnfq8MzA/VJhR+W9exDGDu14z1Fs4buIr2MAJuSgCOINwG2nFhbdvmrDkmFe59PhRUcXdTkHghAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set area dontcare and type guesthouse; turn 4 changed price to cheap; turn 0 set internet yes; turn 8 asked about el shaddai, so name is kept. Stars left null (bare 'no preference').\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 564,
+  "out": 393,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00028,
+ "latency_ms": 5262
+}

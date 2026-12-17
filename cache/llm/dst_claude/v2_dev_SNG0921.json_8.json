@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: parking yes, internet yes. Turn 2: pricerange moderate, area dontcare not said so null. Turn 3: name ashley hotel set by booking. Turn 4: user retracts booking but still focused on Ashley Hotel asking address, so name remains ashley hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: parking yes, internet yes. Turn 2: pricerange moderate, area dontcare not said so null. Turn 3: name ashley hotel set by booking. Turn 4: user retracts booking but still focused on Ashley Hotel asking address, so name remains ashley hotel.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: parking yes, internet yes. Turn 2: pricerange moderate, area dontcare not said so null. Turn 3: name ashley hotel set by booking. Turn 4: user retracts booking but still focused on Ashley Hotel asking address, so name remains ashley hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 316,
+  "out": 182,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000147,
+ "latency_ms": 1511
+}

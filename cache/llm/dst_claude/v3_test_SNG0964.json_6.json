@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area centre and type null (generic hotel). Turn 2 set pricerange expensive. Turn 3 user chose Gonville Hotel, so name gonville hotel. Turn 4 set bookpeople 4. No day or stay given.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":null,\"bookpeople\":\"4\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area centre and type null (generic hotel). Turn 2 set pricerange expensive. Turn 3 user chose Gonville Hotel, so name gonville hotel. Turn 4 set bookpeople 4. No day or stay given.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "gonville hotel",
+  "bookday": null,
+  "bookpeople": "4",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area centre and type null (generic hotel). Turn 2 set pricerange expensive. Turn 3 user chose Gonville Hotel, so name gonville hotel. Turn 4 set bookpeople 4. No day or stay given.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":null,\"bookpeople\":\"4\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 236,
+  "out": 167,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1951
+}

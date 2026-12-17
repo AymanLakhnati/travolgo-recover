@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names archway house as the hotel of interest; rule engine's name value is supported by the span. No other constraints expressed; 'a hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names archway house as the hotel of interest; rule engine's name value is supported by the span. No other constraints expressed; 'a hotel' is generic, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "archway house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names archway house as the hotel of interest; rule engine's name value is supported by the span. No other constraints expressed; 'a hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 88,
+  "out": 136,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000104,
+ "latency_ms": 1252
+}

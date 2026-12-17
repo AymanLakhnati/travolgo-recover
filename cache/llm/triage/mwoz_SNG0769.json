@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"2-star hotel with free WiFi and parking, 4 guests, 2 nights from Tuesday\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "2-star hotel with free WiFi and parking, 4 guests, 2 nights from Tuesday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"2-star hotel with free WiFi and parking, 4 guests, 2 nights from Tuesday\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 293,
+  "out": 63,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7e-05,
+ "latency_ms": 886
+}

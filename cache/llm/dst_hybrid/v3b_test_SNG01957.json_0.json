@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north and pricerange cheap. The word 'hotel' is generic, not an insistence on a hotel over a guesthouse, so the rule engine's type=hotel is removed.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area north and pricerange cheap. The word 'hotel' is generic, not an insistence on a hotel over a guesthouse, so the rule engine's type=hotel is removed.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSzAcKEAgkGAI4AUIIdGhpbmtpbmcSDCWv0NkLHLmdXY+5JBoMwz2eR3R9321dVpGIIjCjya50CFsxp089OygA+evubShxqSi2k/URdgGToFFyIWOsrB5xuZ2mou/t/kLhN6wq6QaLl3kG63/oxfyUMqaGwrLre0agesj2S9PPxgU0WghvG7KHgEy+Uc66bMrn7We4gqWf/w0CQ/YF+o8y3VD/eW1uqAOmw0bRmDPD993+vCAoX/XO8hiH1JI1lgdTcQ34G44i4rPtIpO2WLinnS951IXTixsEA24B7kRNJRP4v4UBmCGxSBvpXeMKADXGn62+z5Mz7xohnhJ9Y+GkbqZj8BUIdVjbqclxmN/o2LpFefncD4hp7iCcDSwzt99KmMrbV53lsWf6xhDK0xxSAfvENQ9OPWKEXEAibsoxVFXG4LPT1eKmKCatz7eWNSM1fLVD2KKydbSR6WicorFcF+vodFQ5f3KBz0PQTMtOFCYaU3ag1yneO/evyIHP4IJEabnb4N53tg4GoQ6WM0DojVPNmBr6pSTXQu5JvUPgBkPhiLZbaJsZytv0W/KPEP3aieRKp7Ti3PO0ueLo7+80huELitQCTPbp42t5SnlZJzeDx71EshPee2ST41TBuDDfOXUfaIv//Bd6gsIXBCo/j5DwnbH1oWhP5+oAhoBSAiAB/RGkT4V4YdQuz+bPI9RC+rsZu5wYF+otch+MR0sHggLo2izllg9pPC3JLj6lw5azEGxsCX67cMLIvBcNYcBGrBj4Dl0fQHcEbYIhWInWyDTHIwc5tPfcGR5E2naomAyJR/vW2el3pGDwRYFcH8hp4iuIvAr4Xu5OtVwL0D4Rx7HLO0dqdfi6FEU03nlUn/hi92uRUA4AeXqDyMFzXvXfVytb88L49c/Bd69iTXwz1HAiaGK9igYfnWPS4yW2wzjknpxkqS/gpRoWKRD3G0+B4gouZjiCdGwNI9PvE1GDgqaOjAgMPIO02tkyJjSRXyJhYtELlA2ugxvIvFcrWR39o3hsM1Xb0oy8tiLFKwO1A+iaHo62RqqYDr8hz6elTs9dw0I218ygMlvcXW0TtlSM89AtHecjGcQ7ygvP9y7cnLALTbytrNb9lO9PLwzDaDsSBA1nSVaWnUeosBJbYRiRcW8itos3hbFle1Gion92/kMl90iEP/LypgY++y6+ADsapBQ83YMy172MvwtfVmbRBMg+iVYNylydHJzO5G/QqaERk0TeOTKd5+1Thg/f/fhigXFKlR46axbaardBoKcj8eqkPhxMr6jGrNEBM1cYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north and pricerange cheap. The word 'hotel' is generic, not an insistence on a hotel over a guesthouse, so the rule engine's type=hotel is removed.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 162,
+  "out": 259,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000173,
+ "latency_ms": 1678
+}

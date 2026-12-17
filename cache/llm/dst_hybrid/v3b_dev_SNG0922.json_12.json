@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set type guesthouse and internet yes; turn 4 set area east and stars 4; turn 6 set pricerange dontcare and bookday monday; turn 8 set bookpeople 2 and bookstay 4; turn 10 accepted Allenbell. All rule values are supported, so keep them.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 2 set type guesthouse and internet yes; turn 4 set area east and stars 4; turn 6 set pricerange dontcare and bookday monday; turn 8 set bookpeople 2 and bookstay 4; turn 10 accepted Allenbell. All rule values are supported, so keep them.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 set type guesthouse and internet yes; turn 4 set area east and stars 4; turn 6 set pricerange dontcare and bookday monday; turn 8 set bookpeople 2 and bookstay 4; turn 10 accepted Allenbell. All rule values are supported, so keep them.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 727,
+  "out": 192,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000196,
+ "latency_ms": 1488
+}

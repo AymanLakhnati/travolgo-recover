@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: stars 2, area centre (in town). Turn 2: user asks about wifi and parking, so internet yes and parking yes. Ashley Hotel was proposed but user has not agreed to book it, only asked about amenities, so name stays null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: stars 2, area centre (in town). Turn 2: user asks about wifi and parking, so internet yes and parking yes. Ashley Hotel was proposed but user has not agreed to book it, only asked about amenities, so name stays null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: stars 2, area centre (in town). Turn 2: user asks about wifi and parking, so internet yes and parking yes. Ashley Hotel was proposed but user has not agreed to book it, only asked about amenities, so name stays null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 106,
+  "out": 161,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 1268
+}

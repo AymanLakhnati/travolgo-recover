@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set internet yes and pricerange moderate; turn 2 set parking yes. Turn 3 accepted Lovell Lodge, booking 1 person for 4 nights. Turn 4 changed the day to wednesday.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": null, \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": \"lovell lodge\", \"bookday\": \"wednesday\", \"bookpeople\": \"1\", \"bookstay\": \"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and pricerange moderate; turn 2 set parking yes. Turn 3 accepted Lovell Lodge, booking 1 person for 4 nights. Turn 4 changed the day to wednesday.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "lovell lodge",
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSpQcKEAgkGAI4AUIIdGhpbmtpbmcSDMgfxPBCobm4Y7VDFRoMtXdgYMJvrLO5g4nLIjA8fmIrSF+F7rfDnUqSRKke7xm84WhnW6h9hwxBd3FPDjE8u4answ96xql1XS7x+UYqwgaZvdOREXBxFMRnp0noSRjbOMCpXQVjrpdAxYFoWJB+BBG5r1xgg12AirPnuKP5GbpCYmDGnGFkVHrnsn5W/nWzmQGuO6wiLeRH2w3cQnOHI6y2OyA8Ym1WW/plyO+80JYh53zXa5UXQmB3dutjK2eV6Kf4x56/+Kd53wmS/pUsZLA/OGWdtx+ooOdG3JTru/VLDPGjwMw4fU4mKKBcaaBhewSSFzz9p2xK1pnrX8ynBJ/CIZ38T6XXffnbOADrPoo0QwL1Q9pR2t6EKLkpzHASCQQbO0sOh1F3hB9/2K1d+v1CmlgblWI8SwlQW6dJd0S+JSl+l1PN9cI2DAnUnDyXcxFJfew6auDqp5J/QGEfzWRzhvnjA9PspraAtXC5lawC+WJ6gS+bzoK4kOTxE0Jfko463EjazmFM/HqEpAj/EPlY2nGKh4gZqWr68ltIYDisxugO1Uz3rmaN0Kn4Y636/lRuUZzLgOzu4w4KN1uqgQbD1f5SWZJEJQWerVq8m2F3VkT02SvnqikO01fLyIBH3AXyLfra/D0eQNv0agpIpi9WWZq+yGm9JWreu0+GPzG1ceEjhK3ZUq9k2dIVwzPgQC2dxMHQsd76vYACmwjyqZ9OBj621ByMw8sdT492mOkH+JY6+hMciY0umzQFj2drKjeuOVeZ7FGEbJ7Zxu2GRwzrWedsjvK5G3+QUVDYRHIIeH2jQRE2c3Cer6gxgaH39fJMJY6oxWj1iOg2q3O8kid6Tya6VWWX8gLgIzI+QB4aOh8YLpHlBfods55EB5N+yqSz26A/7M9EUBwuYvHbVtXnG62wAdLSONEqn42uspIqbJrZJWMEM95FpotBzl+yDpOl4Zq+OllXCdlX1nNMl1mLaEOjavCY0IwmRdTXNTQKFod5Kt/wns2Hi5j84uo59X001TNdZiqEAADuHEsZ0FdJFcKACJ2NDqG+Yhiom7jyqPEtD287UQQcNXJ7NLE+roxG7vSxQyPAXmEQtNeCyqT0oj9sy6htnSFoJ+vIvR2woGQgrwtBeun5g/K9ODWVlzsfAXnzhyykKOpgK5RiCuwm9ICit+52bdJak2Q+7YQq2eakk2TLtleB/f8w3LI53LIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set internet yes and pricerange moderate; turn 2 set parking yes. Turn 3 accepted Lovell Lodge, booking 1 person for 4 nights. Turn 4 changed the day to wednesday.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": null, \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": \"lovell lodge\", \"bookday\": \"wednesday\", \"bookpeople\": \"1\", \"bookstay\": \"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 242,
+  "out": 294,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000196,
+ "latency_ms": 1836
+}

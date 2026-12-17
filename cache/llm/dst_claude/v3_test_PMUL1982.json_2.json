@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, area east; 'hotel' generic so type null. Turn 2 asks about wifi, so internet yes. Turn 2 says 'sounds good' to the proposed hotel, so name express by holiday inn cambridge.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive, area east; 'hotel' generic so type null. Turn 2 asks about wifi, so internet yes. Turn 2 says 'sounds good' to the proposed hotel, so name express by holiday inn cambridge.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, area east; 'hotel' generic so type null. Turn 2 asks about wifi, so internet yes. Turn 2 says 'sounds good' to the proposed hotel, so name express by holiday inn cambridge.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 108,
+  "out": 174,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000123,
+ "latency_ms": 2421
+}

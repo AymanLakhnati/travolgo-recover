@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets stars 2 and 'in town' sets area centre (rule missed it). Turn 2 sets parking and internet yes. Turn 4 sets people 2, stay 3, day wednesday. Latest turn rejects Ashley for another hotel, so name is null.\", \"area\": \"centre\", \"pricerange\": null, \"type\": null, \"stars\": \"2\", \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": \"wednesday\", \"bookpeople\": \"2\", \"bookstay\": \"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 2 and 'in town' sets area centre (rule missed it). Turn 2 sets parking and internet yes. Turn 4 sets people 2, stay 3, day wednesday. Latest turn rejects Ashley for another hotel, so name is null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSyQkKEAgkGAI4AUIIdGhpbmtpbmcSDJbG3X80ZHgQBF/MBxoMXI6cJEq7bsV0nXF+IjDO6Zn98kO759Kdz1puClDATVHAwyHkpPp50QkCynv4v8MExp02A/1lfizjzGDJpykq5ghB5plDYeRF9r+qzT2U22jp1nHMOSkNG/pfcEQDNhLQsjPL33Xj1EaI/jAISQ44xgaJCYvYzmmK/0ZX6W+HVMAChg6BsZRmuvGRTXe+IzirZmiE6qJC440Fh5KczVKMN16Zykx0Y54l3ZXig2PtAEwun+WUHFI+3e2eL2bR10juGqzNyLx/dY2zYhk+BvcMhqKh5k57WcyDhn2dppmefF1ybzpFE6RX9xeKrnSNKXAOIqy3IRQ6k0qPPPzR/8sivEiBvowcHm4UsWvp5FZeE+lsd8WIdtoqfxJbBSfKHjDmNybPeyQgusEv1oKqkXwrZDO54yxgg0bUlBENco7+3G79ZSKhpns/rCFzT0+6kXSjbZ01hipa7Hu9qsXw/TqqWLCPRHTpBkX780hUHM2IbPkTAJqCU02qjKiIXz7cUIhd4Ngxut+GQeOC8+CveHjLtRYD333Ta38ZpXmoPWSFeaWaL2JKmVdPdiVVRXNZGYp7wiq3MUCXe4TNJSmnnLVmuY11cbzoT9Z1whTPz4D6HGvGV6Rqj8fcVUtUaMfRnopsklWmOFABhF9p3CfhwcU7SHIaIweZlf1xCNq01HSfLAOQYjQObPe1YYmT7vGqxQCnLuf2yixYSZq8uyeYvrOvyZN0INId4YqhFKNvPS4DbIaFz83iDi8GrJbwr5cf9ZYZlUCehSQidlGHmj7jRPdyVM91jnNrj2Td5Xb6MhecmCrSsOsSJ/NhZBSkSGenPDX5y6fJL474RBZBnBk70+BCmFf9E2huagvznPl3QzFcLiG9lbg1bgBC0Atc2uADSy3vf52AwlTWqTdytegDxPpDHms7PMP7eM9QYC3oy4P7ehiVEYij465GE1dpwOJ+U3Ugpd6pPUW/vmC/iOPAaupIHArYdduFl547Sc8/LN6iO5Cqal6YxpC6Jm3ZTUDAY6t+9PokcUtQTNmN96rW4apPJCPPKxBwDprJIQmlKUlj23ZQ3yf0CtfbEHCFvCStfNX5uMvHkMeq5QOUSF81T76APhfPj4mGd2xz1nYrjpz4WkLLPmzzNpcyjAd4Yx25/juvUWPMZ4nrTe/OXl0YyaLKMbXbGCB7Ei04RhpEckk18gBtE8OYpAwtTYjXTKLpUw2In84m2Bwrc10TwZOJJGsYj8yZgQJOAi/VRsjRG+XkfcROnERG7iRKZWEicCx9sTvDc0b1wi3JdNRv8kO3GpGoBRSx7EEknDZamhgH93Fd3JW/M5eVktvsz0fjST7hjUCN0xsYgDJmhuW2+p3MkerlYdZOvd48ZNA1ErWQBw90cYGt+ispv+jK5JqKE/EUv55D1qbZofT4eSHkThnd1g5hcmrdYuBOrqITSTH14mHvq7ueslXgOIlQYrZvcD6SeUk2Lxwq5SuEuwEOPEKnUGyuS3FyVAnCZSDs82y25L7m4bk7vKR0Xb2UirElNcZLwhsofnmJdnV2jaywcEULKJsiPfuwC6PDxzy9H94/PO263voSxacB36QnGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets stars 2 and 'in town' sets area centre (rule missed it). Turn 2 sets parking and internet yes. Turn 4 sets people 2, stay 3, day wednesday. Latest turn rejects Ashley for another hotel, so name is null.\", \"area\": \"centre\", \"pricerange\": null, \"type\": null, \"stars\": \"2\", \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": \"wednesday\", \"bookpeople\": \"2\", \"bookstay\": \"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 458,
+  "out": 412,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000279,
+ "latency_ms": 2559
+}

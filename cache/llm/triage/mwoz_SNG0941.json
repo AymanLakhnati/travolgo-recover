@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"guesthouse on the north side, 0 stars, price info\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "guesthouse on the north side, 0 stars, price info",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"guesthouse on the north side, 0 stars, price info\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 226,
+  "out": 48,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 5.6e-05,
+ "latency_ms": 1380
+}

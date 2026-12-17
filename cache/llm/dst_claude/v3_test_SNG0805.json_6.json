@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and parking no (doesn't want free parking). Turn 2 said no star preference, which doesn't name the slot, so stars stays null. Turn 3 set type guesthouse and area north.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange moderate and parking no (doesn't want free parking). Turn 2 said no star preference, which doesn't name the slot, so stars stays null. Turn 3 set type guesthouse and area north.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "no",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3gcKEAgkGAI4AUIIdGhpbmtpbmcSDLUraSJk2rMZaKwMExoMLy9t0w2GQJ7+eZeoIjCfRuEVE6B/gLQPYWO3gDw36m8WhIktLzFGmRYUQNzgxzE1AKUkySn3O/N1mZMmnQAq+wbHu72B0d8d+cDZ+5CvQN1NizsMWqitroj++IWpgziq7QMYg7NFOchAob9R5wsxgkCZvyuFbtOzHPHrI9p3aOYsGMGG8c8aJYOCiHoo4ba5lAzFL2Iz/PYJAxaTj+REuNZda9cJB4Y0Q84Ijfy0sRdhiXalOtEFU8OYKkc+slAER89GbjRav3WFwxl8Ey4/0ePl4Sab8crS1FZlpTFb/ZegJum6bhXquhQh9pynbhgh1SuzpqWSweKrX9BFxJR7MdUS8P6lRAqb1x46SevRziwq6FfeQknFew13bgNBt9h6VnkifRJUIRl4tda05hcZNFm6kn3tBdkrVMlc3gfIspuDyxUJYhlTSEkWJF1ZyLfJaFSCzCquYa6Szj5Ne58Zs1hIzVGQWUX+SYKQ/ll+QQoQO5PgLlZgbHwS9IqRKidmJScJbSJPEXgZroKUHMxlWdLkEH5RMBBByGhb8w4Otg3QkDL6oDR4ubGmkb+Yt836xp0BlpJNQXGo+4eK+XrgGPb16svHgEMdbC317JeXHH5Z0OMvamxJ2juE0+Kth4/0l2jphhwK1RTWKgR+2VK0kDQah4zd/KWy9/GvilkHssyJXjMrBcjAWpye1fL+1EqLKQUMihaiOOZI8cDrwDumPGbpJedngtbcc8Mm4W3nK1JMyE0FdeRirDaF8qYTUyu5SBInX9XthaxKuAw5ICkAiddfL4W6KeB+fh5XTHwu0wPO2W3J2PI7qudJ4pI1mdz3BgqFMLTglvD4sqJ6IBqxlPd+rwmk+mzsmUVlgaMxJobL7VEyQomUphU0MKjwpX9kkNXbZqL3vuNi/V0nd6nc3edL/aQB4D+7170rnNiTOmQMth6PwwdUapGJDkXnPZwrL0PuST2E37vo9ysVYbBVXQ+wps9nbZ7zgIZbEqKjdBcPa+EbqRGta5t+Ue2xwh63W+KmH+0hNCO/EIyjA1hQrM3vGFcQYqofDIAb/BtcPrSZQU50nFpR3mnTGEwRCLg6c9d4jJmxypcGQpgtpBW1IA+bg0PxsBgs3BKRDGARZrOvvAQinNmdP3XZfmYtrO2SXSGVrEbNf5oyAhiE0azrclxEGvHw4COhYuVBw5+bjV4w9uzWC2OQFtFa+dqQj1j3zLpcZF4wmIe1YvmGbh7PdnDnHde8tJYpxDnKoizGYGk0FtLYQAYKdeirAd8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and parking no (doesn't want free parking). Turn 2 said no star preference, which doesn't name the slot, so stars stays null. Turn 3 set type guesthouse and area north.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 216,
+  "out": 288,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000191,
+ "latency_ms": 1845
+}

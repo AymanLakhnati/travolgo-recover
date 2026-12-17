@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1-2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn4: pricerange dontcare, bookday monday. Turn5: bookpeople 2, bookstay 4. Turn6: user accepted Allenbell, so name allenbell.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1-2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn4: pricerange dontcare, bookday monday. Turn5: bookpeople 2, bookstay 4. Turn6: user accepted Allenbell, so name allenbell.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSngcKEAgkGAI4AUIIdGhpbmtpbmcSDOHxOhDc/6kf69ftQhoMk1umYkNplVtL8AbFIjARWDHD45vpLODrfjrcmisOJvoEQm7YB5xQjBPz+V3mv0lKwKBvCw/IxbGBvr1NHSkquwbxvhrREAhG1l9LUz6CbdmaQWohj3mMsQTWmXvM/PVqk6eb9VGRFmTFQN2Qt+tTFXFi/JHF1FD0OWctm9EhqK53chNB5iiz4cAP2I4s8EeJT2DhjHh4wGTcN+sIbQanB97FTqvnnqzKgZSSYnjpKNhsa3kuJagUtLjfmU+7M9HVPFr91wSkBz1jP9sENBQjsWNkKiL/rDFRPhFqQRKuh7n2oMo5+bLNK07GTp5SqmRYWOu+T9t17b/vygh3gGI07MMmQSwMeXQhE/0Peu0ou66j4+k9BclnmN/swciV22MkwDHyzvuWTjk5bWZqk04DqoqFiLsa8Qbt6Je+MU/KTPFZUkc5t76+LBfJjjavDOogRq+PzWZP1OJ62EmwjfhYq9BlBQuQFYlpooSldY95832q2jCLXfPDEGIaCCHsHYVum3INYQug6wPbKhkC/SJzUOgP+kXKo45zaGAgz1ms52sWz6J8RRAxXD7U+NJIZpksEmtkmMcQFhxfEe8LSnNl3QWgItuuiFnIerY7GRAkDuwo/uXPcpqbmao7xZXBK28mqZLnHl3GGTsUTOZY24FrvS4JUHvqBRk1A9SbfTAgPPZ4ShdCdyMwp+MfQmJp+yegwVczOBgh1HIMn5yjXYYb9AfBb1gZy+Su6AoTVLO+d94QXSTK2Yd4xUoo8gHxdm78KP/aqdcCv0bkwqMs2DjRrxAcJQLkzAeq+sUTUx2wafQspFwYwJgFcM8qVZb7tSge89FeZWG8rx9qbhvxjdGyfzSMj3eyT4rKiHmqbA2k5wOonuad49cAYzWnIyHT9+DVWgSC+ptDDoEk/0FO4ELPE+dmootP/HAZe6LZ0r7d6eDv8MHMXo8qYVSMlI6OJ4CwccsBsndA0S367xBElYIQEKBhZSHnUQg/ToIuHEwhn4R7/5EU3EoJ7Bhuiwu8qzKMslRoy5uVgYZnojivWCKZAts7YJrq2PvG3ItFkYdMwSGyrue/w59BULpryvVi8Yu1cLuddJFbizyxgaO80Wa/sAAQPHX2//Lz5Ry+sUfOQLmiea5AxcZWv4IRNBCOMeOKlvxn/M5UCIV2tn5egXnudrPoweDowDfiV7m8xhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1-2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn4: pricerange dontcare, bookday monday. Turn5: bookpeople 2, bookstay 4. Turn6: user accepted Allenbell, so name allenbell.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 395,
+  "out": 310,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000219,
+ "latency_ms": 2684
+}

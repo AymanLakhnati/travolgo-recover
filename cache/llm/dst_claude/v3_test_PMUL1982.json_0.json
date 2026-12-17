@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets pricerange expensive and area east. Hotel word is generic, so type stays null. No other slots mentioned.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets pricerange expensive and area east. Hotel word is generic, so type stays null. No other slots mentioned.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets pricerange expensive and area east. Hotel word is generic, so type stays null. No other slots mentioned.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 54,
+  "out": 120,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 2009
+}

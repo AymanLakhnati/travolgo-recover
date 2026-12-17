@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange expensive and stars 3. Turn 2 asked about wifi, so internet yes. Turn 4 chose gonville hotel with 6 people, 2 nights, saturday. Generic 'hotel' is not a type constraint, so type is removed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange expensive and stars 3. Turn 2 asked about wifi, so internet yes. Turn 4 chose gonville hotel with 6 people, 2 nights, saturday. Generic 'hotel' is not a type constraint, so type is removed.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQS4wYKEAgkGAI4AUIIdGhpbmtpbmcSDBOUVG6EU+ml++DbrRoM6/wJGRrdewxmytC/IjA5iwxo+gnTBe1IPQnfjgg0Oqu03EL+h90DIAq5FvOKRocCgJmrmhBHuyYD4484qYEqgAa0/hNppMURP5NPbU0BupNmsvBIkuJN0SYRkYBBosJ+2dVYbFJ6h7ss+IuZr0y1HRi7loCQoqiln00RCUMpPjicnFOtXY/TCo2T1NQEbf/yTENgapRzEwk0UTu1CfarFzWny1LvZPE0wDfcwcOwwuYvCDW71ZtIsLeuxB5ZiRB3oVEWJE/z91yE4jzyc0XWOor6QmRZ6uAAdryY/MbiPC8FkJoQmy6WTn9TF7NfUnS6sYu7yi2CSNVoJV1HlFlf5IfehfpEvswy8rFAKvtDjWyZvjhbUghRCGsRAqg3ioJD31alBgDkiHA9r+M0bYvmnxYZIg2OxI0n9EVcIcgkYYLTnoMW1f5uJjRKjDbbj4eyBvWyavrt5jFkIvROXB83RHvt8+oLe0dCqCVEG//y5OIfH8zQHnkrC2Q8WvU+xq/c4acgGqhuSj2XPrKxy3zbWZYWcJD+HTm2qjHXKbRxcKkJGCeHb13dgBp8qpLu2//ljg4sy7/18b7Aikkr3dD/Ux6YCH9FsbjsNSdoxsVvoXAJPdCkUsHr92JT9Y4UnWBR6UleqSvCnWQi3eol+ghLKt/hpvvQezOAWn7weLA8T60RtBo9vu4pwtMgWTTawzYMow04zQ/OjQ25GsCZr17E7QruBsiYh+qvmLZYZxyI6q/EJdOI/T0r1hAma2dW95/J/+lF+H8JbIpqegYlJUsHob4uhaniP3DB557zlyPDDwaPHOfCwXnN5pM42Y7J4morRHcYlfWaecRSkbu7kL9faINQhe5OfRHOJIVatpWDbMA8ypjBbhLrpfdYJq7d9MKc9DuWt4vAad7PLwbaulPZTXj/TlsJe4cgSnMUW6VJ7Yc0Ro4+CZ10BXzx/ObxAORGdFBAZQ/P3/s397Q/Z5oAMzP5orewAnYLpXj91+hBF4bYyycigP/q0lz4IGyvXeSBT3L706MG9ouhtb4ZWKkD+ou+h2wGI+zLLUwBuFfhdtKLt3HnyOdD9Vktb3BN2R7zH4f7lFHtOeWySteWr11BtWEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange expensive and stars 3. Turn 2 asked about wifi, so internet yes. Turn 4 chose gonville hotel with 6 people, 2 nights, saturday. Generic 'hotel' is not a type constraint, so type is removed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 487,
+  "out": 265,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000209,
+ "latency_ms": 1880
+}

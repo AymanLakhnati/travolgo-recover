@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set pricerange expensive and parking yes. Type not explicitly insisted; 'hotel' generic so type null. No name, area, or other slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set pricerange expensive and parking yes. Type not explicitly insisted; 'hotel' generic so type null. No name, area, or other slots mentioned.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set pricerange expensive and parking yes. Type not explicitly insisted; 'hotel' generic so type null. No name, area, or other slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 44,
+  "out": 130,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 1429
+}

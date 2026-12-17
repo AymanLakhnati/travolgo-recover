@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants 4-star accommodation (stars 4) and wants free wifi, so internet yes. Rule state matches; no other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants 4-star accommodation (stars 4) and wants free wifi, so internet yes. Rule state matches; no other constraints expressed, so other slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants 4-star accommodation (stars 4) and wants free wifi, so internet yes. Rule state matches; no other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 140,
+  "out": 137,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00011,
+ "latency_ms": 1415
+}

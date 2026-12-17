@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: type hotel (wants hotel), internet yes, pricerange cheap. Turn2: parking yes. Turn3: booking 1 person, Friday, 2 nights, hotel accepted as Cambridge Belfry. Turn4: stay changed to 1 night.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn1: type hotel (wants hotel), internet yes, pricerange cheap. Turn2: parking yes. Turn3: booking 1 person, Friday, 2 nights, hotel accepted as Cambridge Belfry. Turn4: stay changed to 1 night.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: type hotel (wants hotel), internet yes, pricerange cheap. Turn2: parking yes. Turn3: booking 1 person, Friday, 2 nights, hotel accepted as Cambridge Belfry. Turn4: stay changed to 1 night.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 263,
+  "out": 183,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1619
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 2 set stars 3 and area south. The generic word 'hotel' does not change the type, which stays guesthouse. Nothing else was expressed.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and parking yes. Turn 2 set stars 3 and area south. The generic word 'hotel' does not change the type, which stays guesthouse. Nothing else was expressed.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS9QYKEAgkGAI4AUIIdGhpbmtpbmcSDBs3Xuypw0KhS9f6uxoMEATnEDt6iecwYLRWIjAAIoVa2R2eKDF0Ntmiitf4PmSFoFftMlGNWtKc7cyBIGPGo8aA2ZI5sk3gj/YobSEqkgaI5ctq2YUmhbMHKv+WSTEtrr+odvipxNAo2pSbr4h87cS9bzQaRCFmqPONua1V9V6oNm0VrR3xFtMsO2aO17+lxwrSUvFHSkX54EEYLfJwiKG7vFWHDHvOymZCvvF8Iu872pPI8yChJRiRdsY1U91hJj/6pNJBLFCLnYx+2Lcx5QXqhvWpPfz3Ibs0g1QGnwdGVGs1u42J7yhGEyS7wuzHdECK172zMKHaQtYav7WJQklPlhxDiTFMdCOpriaabxjAIBhHXNGPZbgsT4PNdDtnbWyK3Wq4D+V6JyJ7L7i1X6gAIQERxYM3ydv5Vve01HIBN/FRCNxKVL029hDANck344Qs5dvCCbaZwcfQ7EgkS+R0DM9e/LHVpCQ2Zfg4Yj1JVw9DYja4YuhHhaUIFvuNSvqtvpCHI90HPzczYr095WPz202yNyubd5L7GwTU7lJ/ErZyWB39QcoOXT4Ls2wGBjBaWzlS3dRJWpeDOjfgN9O41Nmvx+5oi28/d5DP345uQ0J54bEG+O8tYwQlNouZOdPC+EMMVp98e0B9Vs29Q4D/+c4H68hYtNcclEP5Kb8tyvZBhnuqparXMe7ypn2WqdYY5MUa1ByFSFA65Bg1c4LkSzPh6QDCU0Wyr51qB4ktV0f2hvjI5iO2crvfjgZw5YtooWthk68O+v44Zf3ZrxWJ/3/ws1K/zMThDeK8T4mGfO6ZFjdINup217KBXk5AUttcNmdYTv/hvmI+LB6f6tlWyOeW1KV9gUgM+9nHhcUIRlS2oaugVpZ9RuVBVZfmEj3FExgo9BRYgDrb3B+jUF8b8aFRclIQoSiD8imc9mwMNWw64H+cYeixCJX5xfZz8mrW21pzEY37TISSxMFJ3UhUQbFOyiPW1b+cjW1jmC5jdqP7xbZtfUmR/xGJ7/x/MY1M6EQaqWnB0vWyu3jaJy/Xtj489De5wQW6AlPsStUwAL8GjVs/VE3Ifdetah1EovlCJTJcNxljcmVuyX7tIb/7g8r9im+G0vnsJI9CeP8n0WvVk163sWNTPzZAIc32xUMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 2 set stars 3 and area south. The generic word 'hotel' does not change the type, which stays guesthouse. Nothing else was expressed.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 129,
+  "out": 249,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000162,
+ "latency_ms": 2437
+}

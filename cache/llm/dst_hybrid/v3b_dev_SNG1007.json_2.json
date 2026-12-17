@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 said 'find a hotel' generically, so type stays null despite the rule. Turn 2 sets pricerange cheap and stars 4. Area is unsure, so null.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 said 'find a hotel' generically, so type stays null despite the rule. Turn 2 sets pricerange cheap and stars 4. Area is unsure, so null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5QYKEAgkGAI4AUIIdGhpbmtpbmcSDIujgxBRngsmv+7iXRoMVyplqlZdSPRiiF0UIjBbRga+zs7F0CfJwp8/S/PbfYEVvdK6KeUDbZ1EpnqOW6B94HSHpb5PVEh3VOyh/GUqggYZ+HNufseU8NdahxAKnqgZhQgGU8g2VGXXd0LQH8bE9BZE+UStQaVxq+eypnAAaYCPzO7ypAHu+SDxWB5eIAE6tym7pf8u0wH23m1W0176tQrUSdv2Il832aPGV6bYyMA2Sn8OfG4RAuklPAl3IEDeCy3cdwQWGIQfRff/pFrM7IwTVBxmMUZMM9RsqfrEmQ6U6Z47sTQ+NqInNsf2ZwoRJU9mjKzCGhOtHMYvZfZErhrppbeZEiTD8f1MeYz/eLUBkZP072fXADftjHJwTtYi9Yx3SSs3DtLNki+Uqm9UvqYBjRM3RNQKH+ps3zQtC/FjjsnWs2nwHoWT5XwexBKe9XRlJ+0fmDqgvNY8zdd3tEoilgHgQxv8GZ3djpkDIHiyX6n2Bl9rstDSSG6xlVEy9y1FQyULEcpc1oezFe8M+ni5RHqtlvJALjGtoUk7dX/m9ID1PdBDA+iTUVhnJa/jhSMMQz6x2CiLLywuGhh2Caps7d649+C6LVax6OH1uNL2D2adux7LFLpwbqGJ/SKCcTxFebKDlWlWx8a+YUkEzPoZnlPbQ0CsxC/CT9mvOSlfphtHuRjSIqJJPa6II2yrodYQiJ5tKA9G5jwdkkdvPnkZfsyJgONWPvclHZvIrwMQQgqCNCIYZ2krUCDsAN51uZzAL8QuSezYz3jNOgCRM4pZAIdVRyVT59JzfzaIy3pZfR2WROckUvXuOR+nEeAmzzPZ92kY86tEyO4zM1fm7io6cvpa/cDKZXWdtMjRHIV/rpn+7y6DEp6Wo3bBcZ9dLr65Wfm5XOQA9JDydcCB1ZQqO4ctPLBJIho5tlWU3aZvn3xUGfjOH9ZnETk9Hp4BXvADP9lxYoHnmee7/+z4S2APb0Hlbd5ZeiVeeb7VLjK+6qr9Ofxp5zRfpCTmZl3x2WpXK9DiLFPDk6eYsaB+KqZQloylgP68NWn72uX1JWPWrcWzSMVCJOB+oYqJziMCFaG2Ty4sHwsnoN+UpgyGLRqFHIvJIhLXTzu8ATpIerX8oxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 said 'find a hotel' generically, so type stays null despite the rule. Turn 2 sets pricerange cheap and stars 4. Area is unsure, so null.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 204,
+  "out": 231,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000163,
+ "latency_ms": 1737
+}

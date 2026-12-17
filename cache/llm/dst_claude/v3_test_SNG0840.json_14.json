@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and stars 5, later changed to 4. Turn 2 set pricerange expensive. Turn 3 set bookstay 4, bookday saturday, bookpeople 3. Sunday then 3 nights were tried. Final turn restores Saturday, sets bookstay 3, stars 4, wifi yes.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and stars 5, later changed to 4. Turn 2 set pricerange expensive. Turn 3 set bookstay 4, bookday saturday, bookpeople 3. Sunday then 3 nights were tried. Final turn restores Saturday, sets bookstay 3, stars 4, wifi yes.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSwwkKEAgkGAI4AUIIdGhpbmtpbmcSDE/Jlma+by3m+sxEFBoMsuXhd5Y8NXS23OhlIjC0TLbE83AZ6/1Pko9CQ75Jvh1GXa2Afq6Bprp0O8o2vfjEEH+gnOa7ZwG1b+QChu4q4Ajvp8Vlj/+12DrK9GmJKZq5KBtodXwci5vheWkZWL4MrJRB6Y9gQtj1cloiZc+RUMwjKrfCNc+9o4sb9hb0yPIGxF1IrsjVWODV+jrQ+Cn6j2XSgu7peWGLQ+JBzhrxKodthYATvqD18RCwZzrkRjRLRCJDNLiPEP0ub0jhn2gG8xAy7ZhSsgBFHs+MxDisZF/sREVu9JL0i2Qiz2jOqBKPU/VnlimoqhifxFCszy//r2gv7NCN3aaNyPXbERsSXho2mW/P6JdfdRQK86FmZgcdthaB7YY9xJxsIpCeJRoWWZ7E/ry4NvuYAuz/K0/Jsu9JNjwzEZJA27LxXOWqyYUN9aVbW+MKYoc8hyO4A1O6t6UUd6SMAfhpZxhnd78ZmuPVT0OYwoA3D6xgivawgGhaNYr1lXq5f6iRvqo5jcqAjC7Vl2t1uDKPiyyY7bxRX7eV4q+cQkgAD6R6Tt38EyanK/tUJqEK0ZdRRC+YP+yTYhijEkKY20/UWWcwarEESPVoQnMc99aHfDs0vWohLr4EuTedMX8OfhZpr5K48v5WeoYxmE/olYDGlxODb+jSfFzimFpY78MfS4NKEuXG8raPvYOOJS/dLPOX9lngl9naxa23we9/7F4iaLsu9I8fPBfOsm0DqQN4wRggrYzicpFpSr37x8sZlbF1NCC5nVjwix82ZhWvuyAiIEkHGQWWxp1YbtJd7Me1Z75yGvkM4k1MmW+XAYFbLM07V0mTny2/HLUIOCESyw1CRbAsT8tFt7ZC/jFGe65XXOwZQtD6yUPwuBrbO7q2LjnQfmIzB/40E0YXkC8BdXlG869LQy3FCfToNypTKk5dh87ab1CJgVxBQ0INsCveRRsvDzDw9IWxHWwYuemQtwcLRVKPJl+RkxDto4/NRu2bBGUTpztQ5sO/8CrhiRujxVOYIyMaNor0CPTrs4nl10cJZGMhXJF/Txu/Cf25+iqjiUN1Nen+dkA1zlNHnnsocbMMKrX1VOvnTTdFKHSMslZDH4IMTs612oR8cl3cORFVjJw9RwtlQ47c9OiTaTOlhYJZI/xYp+xQKi2Rhn7GjJPmUZG1gw4Mvg/9sszFzz/YzQg9aHS48HpowjZ+FrVQGy5WEcxBaL7kDUxORU8YQ3cnOix1ETShoQtdQuH1HITIV2uAZpT+WTtPPWOaWXN9WPsiwqYdhgIvxCHNRwBxYn0+1De3hdsxXQuTA1SBET9QIuqHvCE5btaAi7Ri1JiT16+cIdW4AP+9WKos+53Hbu5PEa50p156s4upfhyzhX6s0GBIK4/GIo69d7IDNr6kl9upTvwXjVFK/855+hsPFJ7JrcaLg79FL00ir0rr2m6QAUOq5iE0g/IT92eObhfiKeeVqVlaVB2emDY/A+cFjZjSw4OTKIckvGKsvKHfUqqKJsuN7DEVuVtUV13CjTvGJrtcwr7dTKtOHT29ya4foLHr2R5ZTAoibXsEPWzbIXjnqZ7TjQWRZVrgGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and stars 5, later changed to 4. Turn 2 set pricerange expensive. Turn 3 set bookstay 4, bookday saturday, bookpeople 3. Sunday then 3 nights were tried. Final turn restores Saturday, sets bookstay 3, stars 4, wifi yes.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 553,
+  "out": 437,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000299,
+ "latency_ms": 3723
+}

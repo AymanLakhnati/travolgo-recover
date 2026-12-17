@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: no constraints. Turn 2: pricerange moderate; parking no (user does not want free parking). Turn 3: stars 'no not in particular' does not name the slot, so stars stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: no constraints. Turn 2: pricerange moderate; parking no (user does not want free parking). Turn 3: stars 'no not in particular' does not name the slot, so stars stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "no",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: no constraints. Turn 2: pricerange moderate; parking no (user does not want free parking). Turn 3: stars 'no not in particular' does not name the slot, so stars stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 166,
+  "out": 144,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 1352
+}

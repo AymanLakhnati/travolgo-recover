@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars=4 and internet=yes (free wifi). Turn 2 sets area=east and pricerange=moderate. Turn 4 gives parking=dontcare. Turn 6 accepts carolina bed and breakfast and sets bookstay=1. All rule values are supported; no type, day, or people given.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 sets stars=4 and internet=yes (free wifi). Turn 2 sets area=east and pricerange=moderate. Turn 4 gives parking=dontcare. Turn 6 accepts carolina bed and breakfast and sets bookstay=1. All rule values are supported; no type, day, or people given.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSmQgKEAgkGAI4AUIIdGhpbmtpbmcSDK9kOisnBMe1ZBIUBhoMAi4Ucv+/xwzXM2L0IjC/91ccKCPlR3AtC/ZgcdaDtFPKQIx/dar7Rgb7MLkKq5jnqoLDv1MhrzHPCsfMjuUqtgd3+ets0bNcUB5NqEEiKxZ71TOiqOvCCWk/RVaAH8codWPTwznUso+UCw9uOgiQrey5Y06YfbUby7EInZm3klqsYeIklq3ZUspAZMoDlIBxUjuu6wzlIjHKqYR+ioaFtFl6sypFurZNXgLdJSlPMtm34+S63aAOKFAJIM/WAO4hc0ti04f/ae5K+6/Qkg9QO2eAqdFD9mXrYmK7Hh6PaTep8nlir75QXN/w9ZQ9t2qg/qGpAE3Qpw5M6kYNlsVAnPLiipTI6KolLGqbHmxzo0Hpi9TTQlpB0NS0PBsR3C11e74D3a9B3LkJHGAk+R5zXS/An3Ybm4s8HMPDwKoOx5rc85a+c65iDrhu+xeerX/YgzZDSjmrRTD/zpKIfj3KcEbsLwlQkqzT7nc06/hzxx1ojc/f0hKsTWAQf/tDKnxSOYiHn5PKuNZyux1lhvGoP99fgCgzHIOeHbrZy1uXhexZFluHN3froBC6gbVHylMqG1W2XW5qGfG+/6uYzKhiELKe/yMTy/5COm5MaF5c1vKQkhICejwDULtYHBCEVPktK+W70nNjF4Gd5u1eweb2A132ZiYAT7375lNQjs+ZNskHHfoPH1MmZ+7AY757DOtYg3adrCnnCb4oXKRAVawHin7Q5LLcnLyY3Qbt4/C7ZEgcSrjBd4UZERHJHyeaGUTlLEGEf6bDaDeVFwf8v9eXrSje6LG9v07ZC6j+tXAS8svRlOAIlELNQIUpEkjGWnanvANPxflhJ5IYFA7X75mkc9kPW0PhqRmgZAcY4RP/FdBxA9WZcYIjsAiw0TT7zaiSSurCYy+6rstPHN/0919OiiCHYR+BWWNtKI+OyTMUpkvp/CWhA9eQUMCzDvn2aHyfEp7RLWL6WJcf7ecbvSUF/6mrY27SYlLxlGUCNmPcyFz83/4gZxN+qrkkYnNOU4P2R4jaX5XYiOSXZpQgFIR/NHl59qRQj2tnN8Ab0om4emNACh77rhvMDfOqpy/aJ+i9UDrn9JiC2tNiCqgzdKjM30B5rvDbHtZZbE34qQZIfzm5vZWmenul5o5xc/V+TKOV10dubDKMLUlv3Z9AlBXjxjqN9RRu1LHrk6x3rJKLUUtWgqRPUb4svV3r6L8fh10/cWKF2cgzMfABeOf+k4DMkbYwJ2pLxRW+rTENzN9Q55+c565G9eMA4W+BzrYFd4Z7EWumlBvRyPNH79ZbpI+VTQEodEo2uD4ITBIjnDfBoWAYY0+TNJoNium+6q+Iuc7V7x1sBs3p6BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars=4 and internet=yes (free wifi). Turn 2 sets area=east and pricerange=moderate. Turn 4 gives parking=dontcare. Turn 6 accepts carolina bed and breakfast and sets bookstay=1. All rule values are supported; no type, day, or people given.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 482,
+  "out": 361,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000254,
+ "latency_ms": 2673
+}

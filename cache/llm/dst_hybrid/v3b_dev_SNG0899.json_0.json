@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names the hotel 'A and B Guest House'; the rule engine's name value is supported by that span. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names the hotel 'A and B Guest House'; the rule engine's name value is supported by that span. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names the hotel 'A and B Guest House'; the rule engine's name value is supported by that span. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 82,
+  "out": 126,
+  "cache_read": 0,
+  "cache_write": 2736
+ },
+ "cost_usd": 0.000413,
+ "latency_ms": 1880
+}

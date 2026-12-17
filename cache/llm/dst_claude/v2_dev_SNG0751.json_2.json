@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and type hotel. Turn 2 asks about hotel vs guesthouse and states a preference for a guesthouse, so type changes to guesthouse. Price stays expensive. The system-suggested hotel was not chosen, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and type hotel. Turn 2 asks about hotel vs guesthouse and states a preference for a guesthouse, so type changes to guesthouse. Price stays expensive. The system-suggested hotel was not chosen, so name stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxggKEAgkGAI4AUIIdGhpbmtpbmcSDND9igNMnx066NwqmRoMbesonoqNZOmF94GvIjD0k6GSH73aHkPNgYtemFRu6vsshFO52DUdKMM/XLL4jyXP5A3Fj82AHvcZuECIJe4q4wcbLPJujLdLH+rRSEZAhBkeJHK7VuwvwcLl+vx9JnGrK4I3oouVoqRlnTQ3pX5kv29t+RJtKRnM9z8MwcsXKwi74Fphn086W1VrxW8v7Q4cdXdN+2M11d/Y2gJOAA2M4vb+YISgOZJ01Z4PMIwNjQypetay426W1AJAlX+s+sAIKWKh8BHiwfh5Xk+RB5k2Q+2QuKWBqcMMLYo3+TXABryEwpVNVJhPRWow9MmDXy4ieTNRMwhDk8fWtEqQ1U7BukzSdrdCDLI4Qynh0O3meFXHS0wlcsaX8KexfCrDcF5d3KK5lFgWAIY/70nDfiViYDOR3E2KqVdbXmXE5VFlPBRs1vWK+YcJcytcg7jxHFu/DfakX60a2GY0fDCPI5iJb5xcGZUAMQC5BVkcJrA1UipQXnH+m323bCjuM77GKe+UEt9VBefbQ8MYGTtZ3K07NnFcTpj4cFXYCnH7f2mbRjVRLgnWb9kBXao6owpNiMDeC1Kw5xjK+S5WBY98Qdulv1mC7dGa3COqMEaFNm+R2h8yMewXoSCPmnMxT+cnhQsWtff3btAfwBujw3hgECYUpoVcZEr/uinbIFM+wLWfkioSC5a4fndGYilWdSHfCJxgxyF1UbQMF/me2h3CM7vdNtFrD0sSkF4h5u5gp1oUz+ZSxcf59GRSO6j5Reyo5MHjH2LpsDo295OYheTDgao1qrhO+6b16G2upgYwwqlFLR1FQoX9ObfycPw/zyQAUZi8/JFS45z6hPEk+NZgR1+DbRHVXoyaBF3e0ApDhK5IhZUxS1+jD4UgVfquw3lIZ65m/Ec/ZryUiR0Ryi+b1RK/AAQ5an3Ms5nbhWm9OW2ulcqx+UH80orb6EKZOZQ7NkkUQAakJ6K7n4l2Rog9MklHU8NiQ1WJth3QDRpHx2AGxWoep3vr/a88oIM+RWLt0nineydz1eTfncFOt7pCGEMqcAxkCFl4ZaH5leKmRLLaZaWJjcyikRaoI6YgjJ3NO/OMC4rTBdrcB3KnT9UntxyelmJTvZ5waFAQD9TT49c2qKMCuk8JT89rJEEWGRxB3WUUWEREqPVYvmQqynpKnUAWw8n4HwhCbfbFcxbXkMBHZNUUl4a+9ygHo+xvHOHr257QxsH8bHe6bT4aNVkaDyxg3KUhT9KIUivSnRBBlWK2lXsZv3+euCSGu+UjbZh3iTwsRVhoOXDPqQu1EliCcR4GUpHqdMLKnGMojLSFG7g1dKLoHehCSpJFVVZlum1Y156AUTL5O6DXWNKdVRew21n1aVRYwDRFijjGJt9h+yAFmIA96/b2esuECbQUg35aJuROFMQanBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and type hotel. Turn 2 asks about hotel vs guesthouse and states a preference for a guesthouse, so type changes to guesthouse. Price stays expensive. The system-suggested hotel was not chosen, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 108,
+  "out": 349,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00021,
+ "latency_ms": 2044
+}

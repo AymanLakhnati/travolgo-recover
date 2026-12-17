@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars=3 and area=south. Turn 4 set pricerange=expensive. The final turn only asks the accommodation type, which is a request for information, so nothing new is set.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars=3 and area=south. Turn 4 set pricerange=expensive. The final turn only asks the accommodation type, which is a request for information, so nothing new is set.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS/QgKEAgkGAI4AUIIdGhpbmtpbmcSDDhQSqHoCgdIkqnQ6RoM08KPXN/QGnii0plIIjB+qySHYknI6jRXaTnNAuXHGzZCV4iLgjqwPf1SUWif1QdO+U7YZiXHVWExkc1gtrMqmgifOqsmOayBmb+GmWS6o/9wspb3+pd9QN2Gxk6bURGZS+NsbJp5QLwZgkijohx/KfMwBwc8qIOLbWRVtcocr2y0CXQViYplYj0nYEaD7eQMEMWcBegj0wyFDls4cIzyg4IQh+rPUOesEdi+/RzgS6u/E8lz4R5O9sFaqLERgsJyoNJGTyLjo10LfSL5vnZn16089HxG7vhAm7c4VOJXnwQ1quKBiRTVqDMAGbIvvTQ0vxcl4scSRSjkemw8Llt6VZfQvJE+X5igAHoTF0hp4vVMR2wnTJkJfpG0l5hTSSRU3FAz8Bj5Yh4t4HtRJY2lFGtUYrlreA7/kIvh+wBI39MPhHhWtC/j45EPZ923NDOoBgNVgK7kaAxDbAmFbY7t0TwklCmUxVVO9DnZlHNVJqYJbNf3aqvqDuhTPuWOpmVWfAeHIWYj/PVf1vlnhJiU/9dwvhrE2eoycqB/sQj5LNNatqAnIgrpLvtbMwE4BONAkfOnKWFagY2hoWBoT9Zv/3eUAXaQgCKezu8m7YQbQ17hQKr0icxOyAS9Ui63Fqt+19VBIXuMsJrpf8mYouF5woPaJKPTbvFykLlsPE3d+p8i3bt6mIpIDuuYswKO2WEl6H1OG6+rjqssA8KN42UQz0I4oi1Wl2dTTOvqIWxY1tEYUc2MjCJj3PlHAWbFKaUS2EljUH0iyypePuK1N2AxRNac/kB10NlJozOBTKT/fTAMjKr1CN6o3jS/5wHVTuy0MlecsBL0nYpYE7+JfuyUp2TlImiLxPxQBNTVZA504SKM5PnW286wUPFsHQiIBBKg+gXRACdG20kiub9EhMngVdjQMHjziD2gqFeDk2CwfL/AiTH2Re60IUPEBOFwZOMRNTT8IaemvFqHJKUguIxDSVyNcXETxk/ZhD2VKIixlSpc9g8nk3ng1ipx633oKXWRlpKRG7IeLVQ8VXF+JnbrNjd5CqN0VTGt5NNxdXgAW214XtVijySSuHhFYPTBXXqgOWCGXljzcOFH979V5gZVz76hgPjuddobPgOxbcDigjYq/ZcqweW0zgmYKLLLfC5/xI/MFKkdtZtqPf/o2r3rHfwKLbT+hncIe5J4iCN5XMjwP99ba/rMmvsLCpQlxMHholbHv1c/8WnJmHGNB6u1/VuWwjF6/v+4Hgu4GvO2ocCsJVMK3EMD0lDBkeFaaIsnoRo5opT2YgS7w69n8J18SYedPPYimf9dJCx3RLOhyR4CuQmXLXG/3XfbmTOMno+T4sKeZhmp/9k6oTb2pUmQ1VFlqdizGFwz23dy9yRB4zFm7NfzMP1GYWnSU7ctrOUV2Mn/pC65FUhPiI+i5Hy08K/9GxHfeY1zu6kbg9uVTB7jrNemxXyCRB86BcrbRSukQ4HFSwkCqKic3dcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars=3 and area=south. Turn 4 set pricerange=expensive. The final turn only asks the accommodation type, which is a request for information, so nothing new is set.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 264,
+  "out": 339,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000219,
+ "latency_ms": 2322
+}

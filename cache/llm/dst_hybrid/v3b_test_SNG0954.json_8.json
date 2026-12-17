@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set stars 4 and parking yes; turn 2 set pricerange moderate; turn 4 set area north. Final turn re-asks for 4 stars, free parking, moderate prices, confirming them. User declined booking, so name stays null.\", \"area\": \"north\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and parking yes; turn 2 set pricerange moderate; turn 4 set area north. Final turn re-asks for 4 stars, free parking, moderate prices, confirming them. User declined booking, so name stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1gcKEAgkGAI4AUIIdGhpbmtpbmcSDCD8RtZkubs2Df07ZBoMFic4lOh3q2IK5lciIjBFL5Yb9CWtNLJ7Y1+v+Bmo5zMZl1XDeJBctzSkIQfo3BWAdba7dzvnYaz3y1E37Acq8wZnaBrJSdtg8jNc8JNtBrCWu8k7sDjhJqAcnUS/xae5eyI8WAK0EPavBt73d5YJFbO3D6yS/lnFmXGUAQBsV7xxuXvLxUj1POJr5w/XsoZ2Gg1EEJGAWqg3qbRT5BKEJmZPwkB7YWOYS+1OHG0Z/2aNGfMaz1tKaAMdYB53lnJ7wTySTT5ItM3ExROjYVMay8yx8FCvrRGEBULL4pLBGZPRs4Dlx0X20tuBVTPhNrz7qwQlXHeySticReD5Z4zyw2PDA6gVEo9LcsgN/d7GEKH/cs+vSBjkMP8JJ2dXKfDm9ODjN3j8OuKXC2nU2YUd+xL03SDywtamTpSF3SIji5zjteI4RXVbqqPRs0c4af8kAJa8rTHfoRXfXw6xRR5xfK2Gv6tEKA1bx3SDP1g+bHZI4emKtRr8/5XicT47f7RjHv3a0jTYAZH2q1FbK2cQJ3j4BfvQ9EFenTSP2M8XBJdnBlFgYHO8t28shOhy1aboHnwZY5cCDJEaiyOya6dVSJ42bea6ojG/GQyqtKTmjuX6kU4Mo+WMteZfV+vn4LzDSWi23ciD9zjMiNNcG4GIJ7hXL04i/1VJmX9kDNM26E1R0J8LldVdiFx8RGCmZOw81lxvHWBlBE0ijPRjSr5+LSTmy+l3qDd+0DMiWXQuddXRAKFBoxaF173YatvM2pehFr8YwD8j1J7ldCK5cDGPZ3OBjvZjGbxQFIZrk0DZLLxGbKs2uCXpOtd73jKmKR7TLUdGYFGjV/3ebsmsUZ3AhYa5ihVwLxtyhnAebKOu0qyMwQxJn9TRMBVwaBb+ZLjdPiPZsNjUag0N5ZepvBOlu1LlMgOWqP1Smegc6l5dpMyaae0TU5tNoe4Gz3/JW5weYzFdKsidQrtDVrHZ8BYC3+IOS/tv0Aj2yGT0qpkS1YYDmX5J/aeKtJXzKSS2f1E+MN912QzYUCa9vSoKqsNMnsxsAiyjctGJKpRshOy/IvfW5AyndWaHN8BIJwpZ4dwLAvlTEaaVqNt2xCQk3G5SdBTrUSAau6CWRI6n75Z6cCaBfMnFTD6mYqK9T7QkkCwCqFMN4P/St27si9GgepTiO8vhXeBEDvlVVL/i+PdfnvwZtywQSRKkcHcS27t05JhC6WXCTzHFFD5m1+bgOcPbMPO8R5ukZLEy/2na+VGmZWgK8kd0GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set stars 4 and parking yes; turn 2 set pricerange moderate; turn 4 set area north. Final turn re-asks for 4 stars, free parking, moderate prices, confirming them. User declined booking, so name stays null.\", \"area\": \"north\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 487,
+  "out": 293,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000223,
+ "latency_ms": 2240
+}

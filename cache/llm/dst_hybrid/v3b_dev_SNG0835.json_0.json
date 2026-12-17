@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names Alpha-Milton Guest House in turn 1; name set from rule engine, supported by span. No other constraints expressed, so other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names Alpha-Milton Guest House in turn 1; name set from rule engine, supported by span. No other constraints expressed, so other slots remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names Alpha-Milton Guest House in turn 1; name set from rule engine, supported by span. No other constraints expressed, so other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 102,
+  "out": 133,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000104,
+ "latency_ms": 1671
+}

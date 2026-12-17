@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking and internet to yes (free wifi and parking). Turn 2 says 'I do want a hotel not a guest house', so type is hotel. Its bare 'no preference' does not name area or price, so both are removed to null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets parking and internet to yes (free wifi and parking). Turn 2 says 'I do want a hotel not a guest house', so type is hotel. Its bare 'no preference' does not name area or price, so both are removed to null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSyAkKEAgkGAI4AUIIdGhpbmtpbmcSDCeYqm58/A4dgsBF6RoMdl35TGUrmiFQ5rgIIjA3txFn4RY/yeMvIp1RAfW1R01xLG1EIy3V7nOWprnBX/XbPjeii7txJqTIzfXGsSwq5QiZYewmFf2Bmf68V1pLF9wS7fwJ/BB6mi2ILnW4GYU0XONahy4mOZsdqU1org8PGAP85BmoIxAAdYFpxUtbStle9A+HfVHYCB++Ru//06dNx5z4igga4LbEInzyEAZcHRcaYw2VddyOHj44VL2GJ5Oan9JNVqV4k/H1XfVwWeBfFZtAWdbsvMPWcN2/Q67LUGL94yVZckj5o+CcsdZMK+YuhFcBJUJrQvfPphUNZ3iaFL4UiSFbHNQ7QSAS9zbXomIldYvstYvAjaWzs0YnUUQiWOySGmsjIwYl68n/co1+xsDOPWA9vYqOFkWAlsWJOZ5Oc7RLiuiydt+6ylbQA6SXFok9JtJq/dooWgtEs9sAVMWpFaM7HUsycO+5gt2KfQOb2gmFn8VD99BmPjuRRuVOrvb1epR6AqyAU4sBiJETGFHdvCPJ8TZfEBjTrLQc5peyODxLR4dMo4o7lDXjgCYaicRZM5exwZ1sjXsAQt/IptjXTqeApep1yfCytLouWkdpAAznnz+1PUIs5CErExk66l/Budr7zhEf+m1LrlYnI1/bgE0OdhlWSFfeVVuF/wAQV3toRogysMROATXwQT6R65K7pMDOCpxtQEHNThCAvI774EMdxbIrMNh7/ZGCvT4OpyoL/Io77UE8K0oSgrEAhlIHUzjhmyssJdIpc5PUWF0dJg8e09LGGLHwMZRIUryT+5OrZuxxeWfUhIhDZYRohFRefm7TdRnT7GkXme3+IUowot6B1XPC2QZ9SneGBvVCBpwFLDk5Q7IaXB5zDFFG14TNP/Nq56mBs1NHW/Yv7jXkLWV1+HGMuuyqP35RCIuf1iJChRJBOqE0vxnolCZsJtt5fnJ+4zQax5sxtc5Y3mDZ1COj53/50CsR+0gQZCPVRTDKcjodhYNjyTIugq1sxn9LopmkCnT7h1DvAqrJK/vWpi+8LXZG2++0RJHxTdVAjG23cDTMJ5uqsUwzFINB4CxJty04PNfUj4FyOa/Go5rNn9ytkZjmC5oYqUl77kYExmLUo81ByLCHy+siWktHtQrfAsHlMnny/cC4gfGTxEHqJI8FyJ/zFie/rCi7O6/vOOf9ogH3FwSC1jbsB5ProoqEJLJ5+fzAVWw1BR3QEUYx7u8x01oq9ZK/SqzgWd7cWNX3rfCdTGo0UTsRPLM30fXho1/UTaN9RFHmFSDkY8UWkSR+58qFBsTXnsbj6fQk+vc+eToZsXZb8TbNpfETliO9Vx2Ev8gQJhd6TL0ZU/IwSwd7qfm9pnLbjsQt1R7/Sok/GcniDL9VevnLVh0vNeiH2xpeJMXLAlqzKyO5RZPZlUSUtmdzAYNBsuwiIYmL3s3nGEuX6pJLZ/UB+ChHLVB5/Z8Y1+wpJW1b2G+HENCHmGK/pHFxLgUpsQmCO6rHJN3PHlC/V6PX730jyEPc6j5VSowdhYfvjhRJlTOqTxVGhKCuuyEf+1oaalCaj+SoH0MnVpkOcDPHiCOE6MMgJTMYek8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking and internet to yes (free wifi and parking). Turn 2 says 'I do want a hotel not a guest house', so type is hotel. Its bare 'no preference' does not name area or price, so both are removed to null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 273,
+  "out": 361,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000235,
+ "latency_ms": 2218
+}

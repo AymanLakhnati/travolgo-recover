@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange expensive then turn 4 changed it to cheap; type guesthouse from turn 0; turn 2 set parking yes. Turn 4 did not set a name or stars. Keeping rule state.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange expensive then turn 4 changed it to cheap; type guesthouse from turn 0; turn 2 set parking yes. Turn 4 did not set a name or stars. Keeping rule state.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5AcKEAgkGAI4AUIIdGhpbmtpbmcSDJWX2zkUckF8vFfuvhoMUBNV16OpSZXuW85yIjASFihbQB9G5YDY+ek1tkfyUmhO9/W7MVK1HvDNl3+W9O4EBQamD1KiOgvygggtLKwqgQfdGyn4XkYwuIUWXbfH5zCFLxIBq1imStJezv4COdjj51Urr49G9AZRu41rt2NFHGxK2i0g5Zy1oAYi9tzdgunVgn2dgikiTiqP3VbOqa9HJkRoNY3V8VTeYs/xs/Fi6fUeJ5S+zAAeks9Tzio1wn8q+L8NcSBV9ipgSDTTYk1mqFaMfMMRxQoiC7cxSZz3FEUPt5nvdxqRhKLpYY+SA7ECddzuo0V/O03c7sAbPNE2Ykt/ebCrBvK1TaXXiWCk4FOVjnf/uMg1dyWz1kpSlU4b9+eMzOVnWu1ddqRBefU+i6K+QqG8N13zslP59HHE2dcY9rKxkhd4zZhpl5M9+TVdosLoRQ25Kb2S0CvOJKJGw0I8va5GxKUapRZKLvPlfNg3ttRAAzs7seyyNXzmJkuPhtQBR5cm/xEEcYK/xcz07th0fvmv+bHr+ci/DvoONU3PgT0schuXBzLMIlKv1yEAG57v/upjb7+PZs7fqU8wGTI3E7qR0E3RXuzYfYZs/c32ZJ2JF9/ps2FVFHR/4Rlw5lPekcs7seZv3tGGw1i+wzaypXYQdiBnwEnUbRR/QCW/dbLNULlHa5qrEf9VVsq6g05jAzxfE5/5k6bf0tkcmJszCQD4StJMumgkI/k8KUtfyGHyj2EMTUa3YzZvM9awGqRi8uYx/13vJ4IpokE6PEuElzJBQAZFd7oPYmCwaaXEI52U8Te69NlfqMunHro6004lqQbo+hqZ3PvqDQeCSDgAVU6ROi4uz2XVLGetsK+FzNyhfWEq0H1kOy77/kCCNC9W6/DsbOeoo1eNUP/PDZb86qQyYzisOdg8jxBctmk6CGZ8BuyXg0EnHKsCRwin2btw9czqwzTYXGRzCVOv4iKimzP1qFviAriduYeHb04YXIIlLSauwq3oEjGYf6Lz5o/F9LwWB0vZX1jL0zK9IB1XAj3L65K/itVr/18Dp7ZKm/yujDE4wbF0+z9zkOYQz20wSoZJvJBSwgleinltDwR4cMzgjNUtK4/M4B2pmLKfniU30I4Z0obUGd5q2JsBAQ93EVj+3xcijmm0dXHe8DmuKpIw0G8PN3zGhQVOgln+6WxLxZaYfaY1tjRZZYHWYD1zLLuW5RFWowsaE1yeeYg3Wv3SGTyjJsKPS6j9Jm2jsiITSARknXD+lSOP9CXB/VsnhDgsdLffwLQ9bzLLLPEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange expensive then turn 4 changed it to cheap; type guesthouse from turn 0; turn 2 set parking yes. Turn 4 did not set a name or stars. Keeping rule state.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 320,
+  "out": 294,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000206,
+ "latency_ms": 6210
+}

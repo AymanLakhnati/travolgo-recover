@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking=yes. Turn 1 set area=east, type=guesthouse. Turn 3 changed pricerange from expensive to moderate (correction overwrites). Rule engine values all supported; no name or other slots set.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set parking=yes. Turn 1 set area=east, type=guesthouse. Turn 3 changed pricerange from expensive to moderate (correction overwrites). Rule engine values all supported; no name or other slots set.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking=yes. Turn 1 set area=east, type=guesthouse. Turn 3 changed pricerange from expensive to moderate (correction overwrites). Rule engine values all supported; no name or other slots set.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 303,
+  "out": 160,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 1548
+}

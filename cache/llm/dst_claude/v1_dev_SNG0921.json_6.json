@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set parking=yes and internet=yes. Turn 2 set pricerange=moderate and area=dontcare. Turn 3 booked Ashley Hotel, so name is set. Turn 4 cancels booking but still asks about Ashley, so name stays.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set parking=yes and internet=yes. Turn 2 set pricerange=moderate and area=dontcare. Turn 3 booked Ashley Hotel, so name is set. Turn 4 cancels booking but still asks about Ashley, so name stays.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSqwgKEAgkGAI4AUIIdGhpbmtpbmcSDLFBPb0a+fHrSHM9DBoMbS1pPIj+ESnBdHynIjCaT/89RvLzl6+By/rbn42Bh76OyXcvTW7mgZXtOYtCzCC2ZkdJTj7XUQA95S/tuc8qyAc39C2JHoOeFiToLOYWTjITK3U+Zfllz8jMOT7otV4gQ83dPnjrZGseWjipccPTSK7Dm25r+iBu1oywlMzfi9L8B6APtugGHTtMLhI/5EZ7BYw8LWcQ3C8MYkIUYmG2kQgzZR4TjgT82op6L6G8H6Dm67JriRXoqL63OyvZ9vlZ8MmtRwBFQ+znO0DQFnr8tEVnCXfOnWQvrRI97dFs1az2E00DmFUIabappImDHFJglcIt/XIz01/Si/VXiGwtgAmOWKWQB1jfKq6ptrirgELq4NxziDVSwKRPD+0+5QSo1eLHHHmaME3BcVl2dgrzXGKGRJp9NFKeb/GCTrl/B9CjcmdmjqiQFMv44w/sFYEEgK2NpOhIKct6gz9CGp5yrknYeejTSPV7yILSKJNiOUblsKy/LoEwO3ru3MIgUBu3acQ7ixVA7HUKZ6z/vNhdV08NGM1OyppAok8vdhG+Alu2molh12fX+jBKPJDdJbrItZ3mYSrK9an/jrZ01tD6PnXzkLQsmvMU8eJnwoLLY2e76zIOTUcVXzDPEQgtBZWJEXxd00QbaGlxQymSVGzkvD4FlKFNOEEN0nlmi4g8GzFlfjMO6bE8f8sA7lF0QWTmZrC1CzeRo/Cg9twP/eu9RtsS4nBzG1cTv39D39dov9Uz+HzBrcZ3a7HvLvNyY8jxjsW4Tn1pdqnOKDxsvWFMOtMexDcM0qtBJcViNdBv/7n9UVZYOVnI9luJYKiZ/bg3EPaXMSYPH5HA2Ix1a5avNc0qTQcj+5Qvfuh9l6qPMwaQXznarbOcSbPj1/LVP9jDJ29TkhXrPt+Hxns7kN33F8uR1a3TSMnv3We5vvqJ+/r9vYS1FMKPwdrNRbHFiRP+JNZjzC8onGGgPa6cyMkrU0RSibNWuzrCBgE89JLUu1RLwqOanKKbAVWLiIlNW5Q01gSJL7YrkQVpw45zQs8RrVpsoZCEZ/QabzJaXjXqVW+42hsuVOySUgPZiWZ78JktQG3A9HQaC7dow6p8tYoB4R/TgoSc9QNGNANnr21dKhKQ5E84JoVAsBjwHgNIOmFGwQsOl+wjo3Md0teZOBlHBLQyknu2MTba0h2IlgWSum/MofZEiQffMTYlxcid7FbbPg6O5q3rn832h90LfEhB357m15cfP+LozM/lcpDtB9vLpIDJvb2lyM/UXVtmqliCP2tnc6R3LvSnhzMlp/YfYkhXdKY324q+CHa2Pdey0nH37jEzmdbX3+0jJKpnV5TkHMGEReSVBH/i8n025OYfB56dsU3iCrAndRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set parking=yes and internet=yes. Turn 2 set pricerange=moderate and area=dontcare. Turn 3 booked Ashley Hotel, so name is set. Turn 4 cancels booking but still asks about Ashley, so name stays.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 258,
+  "out": 342,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00022,
+ "latency_ms": 2390
+}

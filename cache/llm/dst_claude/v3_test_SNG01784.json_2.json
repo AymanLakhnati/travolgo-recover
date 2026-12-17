@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes, pricerange moderate, type hotel (explicit 'should be a hotel'? user said 'The hotel should include' which is generic, so type stays null). Turn 2: area no preference, leaves null. Turn 2 adds parking yes.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes, pricerange moderate, type hotel (explicit 'should be a hotel'? user said 'The hotel should include' which is generic, so type stays null). Turn 2: area no preference, leaves null. Turn 2 adds parking yes.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes, pricerange moderate, type hotel (explicit 'should be a hotel'? user said 'The hotel should include' which is generic, so type stays null). Turn 2: area no preference, leaves null. Turn 2 adds parking yes.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 109,
+  "out": 168,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00012,
+ "latency_ms": 1350
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set type=guesthouse and stars=0. Turn 2 asks whether the suggested hotels have free parking and wifi, which is an information request, not a constraint, so parking and internet stay null.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"0\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set type=guesthouse and stars=0. Turn 2 asks whether the suggested hotels have free parking and wifi, which is an information request, not a constraint, so parking and internet stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpQgKEAgkGAI4AUIIdGhpbmtpbmcSDEo8+u3bTxYhEpCCghoMkoq7IULqqqmv0KpHIjC4r1Qs0cmVtBEut0U+nCHY86ImKLipGYypY1IlEHfm2aCjSjt+QpV9D092aUGh46wqwgdePJwnAVqClHt1njy3iYd+gL20Qnw2P63rWPxmFruYclaLLW/NIddJGjmvSYl8EpJgfHaVDDoTLemFqlH2QZiwbybQDo/w6TMPjxGLFcYPuyXavrmmwD0ZARY9t2988N/ON9GOxTGn/vtE7+9dRms0mxZ+XVVOX8V1/Spb+70+6m2O4hK7MqJwTws9zqqdJfQiHkBcdhnuJYaM4w0RFDmlkljpAiBEkSqc9LsgwOfRmiv7CQBMc+58sSO+8YJO6V+muCKV4/H4vV5I67nYx4x6Z+f1Ew4n7xDtbZ6nOJ3lO0Mj2i5+ms+wPDmAF84dKOGQ02nk6TA4XXOQL2TwHc8q3j9TEysSQ/mo57DV3y35W4Vc7dThSsDHQwf66Hp/bEybOjH7VtOVB8soNOYthF5HbLBPKwti6BLYQhrp05Fi3XDFIQo1FFXznRMQ44c4hoPu7LfElOdsZtaL8rLBqtgGXOtDzn2aqmCnTiG4qhK7QzJloV565yoxe4qkT2ZuEfTX5YeV9OjgWdlzH7NMCMIjFj6nNYnH2B0E1RezaBO2WXacJc1+inyKFSLTC503oJRI2weEQQMI73ubT80Lt/AecVUgFU6LazKrVnrV4PFqPvYk9+2yikSa47aCNHib8c2/1398tft4Ck2+CjgnWinSslDoq4j4D2O7Pp6hoZQx+TFOY5jZrTggn4o2vYlXXEFCWL94RTjpOPAD+mcRB6TFIdXW4IEq2FEiBNHwTp95IvGIWEgSPFRffKullmCzsHc2KGDrVpv/pAYy8FBBdni1PKkkNEd9EZBMcti2cfIYJCUA6yxknZeC2FF7BscZjbQplvVMbzf+Xegu0x8Sg/Hwy+fSHGNLcpLLr98+6nQG8PnJ+lrvKFZAYxZpij6qC4QI1chcOMIPVhM3bML+Y/nkVYW0rA/OCY9rrvjp5EAgCcBuceN1OVhGCac2k801llPCGBT9psEQk4GLkpRti/njqGmSL+WyXUsBDieAc3CxTF18whnSqZEq6qX/xgYkPueDWjxsDXfP8AzSxDGdpRfxx91oFsmnIzr/BY+wnnwa6gX8Lc2fDZc44ksY+UIeM+/WYVIEPXYO3DK3xotZnzVrAhFNzNm2DX5IB1HIEZlvyozG1Hdg2bmjyGefgiSjrFGLtxD0YpnHib8QiK68pcWJ4SSjl5UmU1bm1ZzgYucPj28e50Gpr4HGdtwt4CTvmhuLsawyXkeGG6QRr76leyzUCLtPPBTR3GG5gDH4/BZOPD7v/690Jdb4j/dC1AKeLGNIBxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set type=guesthouse and stars=0. Turn 2 asks whether the suggested hotels have free parking and wifi, which is an information request, not a constraint, so parking and internet stay null.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"0\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 112,
+  "out": 291,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 2592
+}

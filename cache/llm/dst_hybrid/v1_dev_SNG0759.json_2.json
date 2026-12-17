@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Home from Home, supporting name. Turn 2 asks to book for 8 people, 4 nights, Monday; the user accepts booking that hotel. Rule values are all supported. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names Home from Home, supporting name. Turn 2 asks to book for 8 people, 4 nights, Monday; the user accepts booking that hotel. Rule values are all supported. No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Home from Home, supporting name. Turn 2 asks to book for 8 people, 4 nights, Monday; the user accepts booking that hotel. Rule values are all supported. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 279,
+  "out": 154,
+  "cache_read": 0,
+  "cache_write": 2532
+ },
+ "cost_usd": 0.000421,
+ "latency_ms": 2545
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and internet yes; the generic 'hotel' leaves type null. Turn 2 set area dontcare ('not really on the area') and type guesthouse ('expensive guesthouse').\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and internet yes; the generic 'hotel' leaves type null. Turn 2 set area dontcare ('not really on the area') and type guesthouse ('expensive guesthouse').",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS0AcKEAgkGAI4AUIIdGhpbmtpbmcSDLWNgIJYaOSZdJIMSBoMjigRZKuC/QtFiBtOIjDjYgUCRjYqJZyTtq2f3ILPhnn0QiC8Cdk64S+VzoZ8VJn3VEvFS4W9H0xnBBEgBf0q7QYTsH1HjmDjNqLO5yb8ZFOcPXzuKszzz1BBzjOekEAnFbpt8PfwDgqGtwn5PzFPHvESinI3TDbcCXorLkkV1qj0FCoUQ9Saomq9F13KCaXmFr9+xoqRThrWIfz0ru+h84wOs+ebKGg1E/8Slntv6kThzMsa0BXjnJSlYPUGlA9p2loYHmG8Xt6qbcAd/I2DM7sf3sWRcB4uW7fkp7oz3sCkprikFHZsL1lA0gjfZFRyLSa4NLPxhvSN2vbvjfbdjq9bVDtLqDHzX+Lnp258kIaLTMmbYbWYegQaVDkysEPzJEaRRnxcGfuAZ8zzri1AhWyIeybslxrFTBFs7O7WE/NbnbcqyOTsko/5q/Qa96bis3JhQp1r+pj5TvKIllRcZL8C3fhvrjw4smP07M8KFPFHyS909IBZSVxP0YuPhCcfYoEqLmy7l2jrVeXR4cf6GPLuCrkX/3KoaDlYHjPUzzbeCeBxeNVz8ipoSODFsYANZKLlTmBQgx471yF8c6hP/omrF7/+DrOYdDhr/sc5ilCkjq0J6d5zXWLRuYgq/GaN1CviTWKu8NxvqAlpAjzsVTLI97xyLZC9bX9rF2xbJgTgDikAJxaVmTFWqQs/r4D5n8cylA+0GbQf8ipGQ+bDU2Ofuim0DDCw/XC2afdDFPIzR80FtiIe319l4DPLB++5ZRDxFZdnbXgmEtd8BWcVGtvYGR0s5zQq45/Q7MLnZCPyfei1npAoxS4nw5uvKI6L3v2PEFstkmCKtaq/lefqUVm2eKx4aMDgZbIAbmrgMFn5+zZQAVXZjlG+cQxU0+XaLM69ktH4lnaa3xMgkrOhsIcG3u3SmPy0oyT1W0gE9YeiWxlyXe3urk0VmoBJh/7suieaxfgJp1BYHuF7cKwI7qut+jyg+VmU/vLrSrbzfEleqEEuVG08AE4kMG7OJbRfp8+hx+xZ2H8Jm7RqolPCOIKVtUA9hBhkHG4SNjuHYZrP2FLKB9gx/7ggY9kHaFiodjFBpH5/9+9nPqXYq5dE1BN2/57HbiAg1SL/beBdMGKDFUFAjdEc/EyCEvBUDv2GXCnx95fravXh8l0eXbXw0HGrttulZtRYqY4UGMtm40+OhGw094ZaK8bVOFz60n9szCnByrOZvdBttMC87l46YVvAQeQsouK3x8HD5lUrGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and internet yes; the generic 'hotel' leaves type null. Turn 2 set area dontcare ('not really on the area') and type guesthouse ('expensive guesthouse').\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 114,
+  "out": 298,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000185,
+ "latency_ms": 2030
+}

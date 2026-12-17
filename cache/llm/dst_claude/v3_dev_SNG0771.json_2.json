@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area south and internet yes; 'hotel' was generic so type stays null. Turn 2 asks about a star rating without naming a number, and the cheap option is the system's, so nothing new is set.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area south and internet yes; 'hotel' was generic so type stays null. Turn 2 asks about a star rating without naming a number, and the cheap option is the system's, so nothing new is set.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlAkKEAgkGAI4AUIIdGhpbmtpbmcSDKvVWB+ltL29/G95nxoMbdOztb/2SKJ0DeWYIjAgKR0UKKVUjOJ4TI7TtgSKnXg5CWUpwJk4AJv3uZ0yOW6jDUSxElJa/n2tQjMOP7IqsQhnkoSdf4hz3vMG/FFrnXhzkBgde0/DRZXV/E3/PvgjWVpQIvXFbey5oi288q1WEN/uGfFjamqRmJJvkdqYtaIzM9j5DkQDGL/zHiPC66PD1K8zGTdZpc5+8CKIpqhbqSC5VSYQ1TU2xTGiHcWlm9rsNO66Ap0XIYJQyU8RURC5robh2yYvPv6fDYRcUTtNeqM87kWGmOxDxCtmXIMU4jHJ0U5Spcn7Y/LMiLMFxJRc3o7//Dbd1t68rHhbRkEqpErOicMUrTqlJikLUgFWYeXDkBVkrpSsSq3t4Ojs7rP2YC4TO13fZY/18C9oAqNTEs1TjLQJDAErc2pmB26EfbFkIREbO4VGPTgU7qdI9AuzsdXSIdewQNulGTsz9lHLLLlKD999wj/eFOXYNdeWftdSjcwMeZawek2pvB8yNUfKBgumHEEpcpwcIUAcf81r24K1y3F7sqQ7ttljbmwCqe55luKJaBcmifsXqZnSnbtFBwFU8iSK2yIhSgOeMCa9qldArSfU4Gvbr8sKsyJlewANByoFvVxsIC9vANjgEWGi7bjvl36WOuYjMH7QKUKUvebT0rGvEdKi2yoCgtZnPbmHplh0Gbfb7yDwymtJyHuDp1d4eENtXJiHLzbxSD/Bzv2Aro6t7CMlEcsOuBvxmT1NMAKFE/ILSYWSwij6mpeSE74afZ52b3fou+5VnNBwMt/ONYiAWgIgF0fZ6Ek5/c0dzPetm7RzWa4G8o11gcmXjbJcHhDMIS4yQs9Nvlhivoc+ciDDCoFM7A6wlRKbQRnTfmsNCeNgq4hkpEktl7GjIHH7kSv/aaSEgCyF1vTHqs0KAwMWFCYegsTcyc+eTOel8fZa76m4oM7rOIqKgzMeGtrU0tzpX5fBubnGGvZrnyHfVWYHxSdiq8JQi2mwaZHp57OHFfjmJzVHSXMrq3KHzl2MGpw3IFlBe6RCcJl4cpaoflPB0wGswpM0YxA03pwbfoFhS7q4fgYqugH3lSwM0hUDBd6djY7w046kje2nGxc9X9cQ1jJB8AdQnCVwrV0zYK+/3lCvLxpua0VwmZfOl/wWppaD7BazR//RAN09TdhF7yg8vHlSm63tKlw6Akk2lTJQLCDqrBvGHd7ro1ufkc5XU2kKf34jeLyqRVID2fSU8Tu0nVUmIaTb+vi1EhzGnzd995glbqabGz2ovieQlx99vTqQMlO/ETN2wsozOGgKgTUtgf9VhoVXBQkNzNzZDDIsIDxIeeQZ4M16AlfHZXY7VZkvLBN3K2ksDeA5r7HrX6/KfKHUoG2e77YMK1paZWh4Gdp2/77HlTyamvL/P2C8pcKQr1VNBYrAm6fNHGXxtY1DFYi1RyDX3tS+8WnV+WYXBLjj3eQnKtS7EdxE+pSzsJ+e2ADN+lad/fYeGHhQS3klMlIDfOV23aJJngRjNRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area south and internet yes; 'hotel' was generic so type stays null. Turn 2 asks about a star rating without naming a number, and the cheap option is the system's, so nothing new is set.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 118,
+  "out": 340,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000207,
+ "latency_ms": 2215
+}

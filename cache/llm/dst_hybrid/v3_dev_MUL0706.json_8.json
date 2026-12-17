@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area west and parking yes. Turn 2 sets type hotel (explicit insistence) and internet yes. Turn 4 'no preference' does not name stars, so null. Turn 6 sets name finches, bookday saturday, bookstay 3. Turn 8 keeps Finches as focus; bookpeople never given.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area west and parking yes. Turn 2 sets type hotel (explicit insistence) and internet yes. Turn 4 'no preference' does not name stars, so null. Turn 6 sets name finches, bookday saturday, bookstay 3. Turn 8 keeps Finches as focus; bookpeople never given.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSqAkKEAgkGAI4AUIIdGhpbmtpbmcSDFeA4MVO+IxVWWMb0BoMLDihrABZRmY0ankuIjD9gFbLdLOvoGjsYqjObd6zPfftiic2zMXNj9BhPjsCGBLen8XZUdujYLgcLZGB0pIqxQjRKCOFS9JrV2U6Wy/FINco/bOcgvbleQqNapuaRU28S/kh3l7UcWNfc+0gYmo8YyaCLgZYcEqr/GWEdxV3tE0tPq51UL5H1Knae03wlxR8e9So6vPU/ql+ogRWsEZK8RVDySbO1FaqqsUpaZAmyd3Ld+4I8yuSOGjvFGHIFY2xRInQG//FJrKzdngjvzYyQGhktwz8PCRdK41xCblXb0d8nslIUK0m2elKU2/m2fINyo4/P4LkBHdMuKAf+x9X+5pErBx5mGY8ey6eEmrY+mo8hOyjseSa4tMFEMVWMcEBuZ3D9SY3YHZaXVtj3I6iJdkGhRDt92iVzxIeE4LHsPgEy0R4UPlDD/nxIqOt91TtsPhE+lsl+qwQm51o492UJVqXUZPb/hAGOy6VqfWoz9U8q5AWYdCvipe6iu5prw0KW79AFZxx8ohaMBZK9xY3RipM/I/+MhusRYfPzKEzyhPdDSQj2MjikiX6QTQFQaaGSlVbRH1yPv9cLB5F8dmDx6Q56fTZhmDTOXmLQrwPylOOUKP0Lq9rv22U0Ib3d3i1Mta5qKi/jYsu34w6ONrVY9QUrGBFjiNbSyoLu8K11HcCV5oWsJ0VCVuJ9BlTdAiJ0XDS12L7+Go0MNTb917npDPX2DUdPqoiqs7LhFAbvFVR6s4K84ehYIxHeFjg5IL0DrByXXl6WCttJSqRRdJmYGJ2x34YmdA1L/R4l53Pygi9lTSbOapWVJo612XRr/DywRG32oBegmBbYh+fj0mjUJnw4UyBF3QRIeEH4w/EFbwO2J2zlpJzcH56jVLyQQZNc0UyxcxhFiBAjXENGhDJIXY0jSzkJi/pelMDFzPEnuA/exxy5j7RDhQZsBmTNF64CJ/K859obtknbxAO27yWu36L2mrtADM2qRX6VcVSpGNnmDwUjrOYklkSBBJpa+vDFyFB5iT+dhAJTvE+kmy/vg27+3Anzj2aYJXxzY63QU+k7ozo+BI2A2gUg93zDkh0cdsG+1/JdijvgP10t/WrigLRsK1eLqSBDt5C0/OtGZM4Hv6/xcP4Kti1qe5KQg4wksE59UOGiuFIudahBqb90rynrSq1akfVw3aIxYjynyogpZv2RadZpXp0gT/XwpJUDuNkO6ogtOzYXYqUMjN95htZMRde/PT+5DZRxnpdxfWR1EfUD/HXKKTz7tzDL+Gj1U6bYOj1yPhWaOfUr5lSsJsB6BtTA38DSPiBdKt40vryMAj1GL7T1ic+PP/+Wh+bWeiiet1dbOOm2ZqolWgR5yoPZCCzjNny1ybtRRjxSQeBve6c8Fxc0IgVG8EhHkUQkLeShx9PtDlfuNxshg1SRlJNkUTviQLUMYhrZqnZu+VokYWqzp5N/PV1AYa8awVJgvoA8iOBlpYOB9X4GurAZR43gtBzOiZdR59xo7kB2Qpnz938i6tLxAhNCRKVbJFhuj3HWR/NGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area west and parking yes. Turn 2 sets type hotel (explicit insistence) and internet yes. Turn 4 'no preference' does not name stars, so null. Turn 6 sets name finches, bookday saturday, bookstay 3. Turn 8 keeps Finches as focus; bookpeople never given.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 538,
+  "out": 416,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000289,
+ "latency_ms": 2558
+}

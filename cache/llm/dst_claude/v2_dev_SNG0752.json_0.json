@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set area east and wants free parking, so parking yes. No type, price, stars, internet, name, or booking constraints expressed.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set area east and wants free parking, so parking yes. No type, price, stars, internet, name, or booking constraints expressed.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set area east and wants free parking, so parking yes. No type, price, stars, internet, name, or booking constraints expressed.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 49,
+  "out": 116,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 1574
+}

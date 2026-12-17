@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and parking yes. Turn 2 set type guesthouse and pricerange expensive. Turn 3 changed pricerange to moderate; other slots carry over unchanged.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and parking yes. Turn 2 set type guesthouse and pricerange expensive. Turn 3 changed pricerange to moderate; other slots carry over unchanged.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDPLxF/r7YPgGwhJutRoMZdlliNt1gPie6ZmLIjARYonAAMnjCMKds+jstIsEtGy55m+egQpc9uxMg6hehcvO6CFmAdwZ3PiJdDGjNc4qzAUkE7eQJE4PmGlt9Epau8yEw8FvZ0KMDqPkkCmuCzD5RAjqfnOv1FKJMGMHQ4T2dCUsQH8GhCnzsunlMHPhD6vk7XYnmC1ANyvIIhj4yHK4WeLVdQczUybsw+6W+u4XnJ2ImQQFQXHF0Qhfh0kHw/SpbZD4VdJuPi7VnH8DiXJ8VNPqGwdvp6ni9LMIJ0PyRIrBmUfVC0ZUYp9yNER0E/YAVpFZEYisuaHVsojMQJuw5a7ZNtFRnumXVDdkEeXLtQmqmhcJKjZXLDu9OZibs14DO3eey3OpRG0sJOH91e88zsuPjA+gTawaE5M+dMrK7MuTHSpCHkQiie9K3wI0DFFSuRVarx93DotBOmDiMOucm9jbPkIUDGmCXBxwYywj36z0kp0HlvRviX1Fo44/jX2UM56n9XDv5Es5dGJLq9j6d55SHB6RcQOj5hNX9Nm+ukygtBzsiXejuzRFU5KhxY1B7tJQj1dZ8DqpNFyRQcyv9VR1qaacSjGW5Cmoo4dD4GGf8T/mk2AUN7MszIrNSrExLSd+/bHfpWfxd62dsTrAOjs9fhxD0pMb0oI7Elih5FP0YhRibXDkVGib+ORyhWDwNx93zTv5q3K7GiE17c9uqOHjzvluf27jOiwpn3vhmHCxBigsmUGNqoP7s3XychfzYB8MHpYxOscmkFjTL/zW0LOIYl78XbmnDn7raU8jDY4CkSB2s7H6+VTeJ7uiNpU3X9zvu9BVcdNqVdXRX3n0imcpMQ0DLiyuiWCxRqoj4FggQbLbiM72kK7Dz/peWOovJKZj474vuS8FDsNaiN2/iO1rf5XdKsbDnU3BL3aLscIwJtP59MTtXMgb80kOZL1AD9p0degY5SY0ZV/W8XjMFcIJQLZvJYthZY0Dd6R43f9BlaiRT+Odj6Ndqc6kepKFMhxCLjaHBz8RZXmXrsCCmkTGsvOSqIjTJEoL5hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and parking yes. Turn 2 set type guesthouse and pricerange expensive. Turn 3 changed pricerange to moderate; other slots carry over unchanged.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 183,
+  "out": 232,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000159,
+ "latency_ms": 1749
+}

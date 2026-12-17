@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets pricerange moderate and parking no (user said they don't want free parking, so the rule's yes is wrong). Turn 6 sets area north and type guesthouse. Stars stay null; no name chosen.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 sets pricerange moderate and parking no (user said they don't want free parking, so the rule's yes is wrong). Turn 6 sets area north and type guesthouse. Stars stay null; no name chosen.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "no",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4QgKEAgkGAI4AUIIdGhpbmtpbmcSDPKofwnalIxRT8bR/RoMGT7V/97WaUFLu+WBIjCCdK3Mf9MS6oiL2sdlRgJXNQ2+KpIumy0Gi50pigaOMNasrvnn2fHBv8Tn0z0Rsl0q/gfZRDOkxxyK5OquZfbM9mOSelxS8favGp6T/rkzhwecMyMGxxKICgX0yu88eW6si+8e9KkNeWVpBgLGfIIwU81N7/hYeszZZSACH9DrSFFx5Kwy5Oj/byOUll635/ULeNresGhC2xa97fm6GluPv//cY5R4tMeNuV158Dd8/ep7R/0axKuUv2ydTQ9kzz3JdWMy/IdBtt6wDFKnoVD8WirXwpfvWCPp8JtTog5W6Ui/F0hJwiUTTxaZXg5xjVQvlFrOiUD5T42aUX4fEcw2FM3QIyHktIDNjsOFUFndjSyt1C4yu06CDavNUxN9y8caeW/GU/QbFMhsuNONAntLQjqVyOpX/KrG1FcONGqCaSh9bU8WqlKJGKKa1eoWs7vJTYxU9gm+n7YBifFSn4hPFMs8M1w5LLWtpbDvQpXTXkHOLO1SLAbSvyD9mMyNTOT+deDLElIwlI5up+AVbNmr0jGZ9Zvlu7iXQn8BXCCkUZ4+drjn+XjRqZMd1qpDVU4eAvVus3fyHOn6Jb5rDh6KhW1Wz6TFstANp9ItKdNSRSFUzhbactkXKniMSXmKQsv8DGlyYkg19QhgBG1EuRMReKlW6GpBjXIz2lnI4QS2iPmqjYo2NvvdFfiPTCPvFiXh8OkuKco+ipOFmytDB4wB+ZI2dwmvGDEeVRV4oJ6rF6n2hGp1SPWWutv5IgtOk75ons03FTwte37Y/bH30ZvLqkPbPK16ltkGrSjE/+sOED+jUM3rsyiQ3VYuxXwVyf5M3i4EMifHIXZHWyHmeebLghxKxEQPrW1YUMacJzxb/vgO591UlxdrQwHxPYVzWGglsMfnqFNqj+UgIB35E/vWAAB72oitq+RaBF50iXjoolRcyRv8bTMcHcPs2oCs0e3Hzh7Zkw9Qqd4Yjqv1HWgxwHMu6H0/SI8syOQnIf9p91g4r0B4yLZAGZMwy7r4JrDYl/yy2rSlJdKvngF7n2uJYDJIlyavv7pY5e/1MOrW85iOLj2U+Y2NsT1tBnyh2tdrdmLrfLDk9aUSXYhRA+sCTlZvH0oMkGkWZu2lYwAutcEhLMTWhasrxhc6hDLUCeSQ0z3bStjUhkopeO38y0bVSjMIbUicvk7YD2IodsFw+V1utVt4gbwAgHJrWJHdx3ofzUPAgsgnU50eWlWeS2IecdWPX2oG2iggjyFN1j9s/SDYgxSanXgaQOcQknBOmy3eHOp1fIZ9oBfYfXBSgl5xvkfPRtq7cDESzkuQGUCq2lqXjbc20HI3h/Ax5c3sFI4gUS2Ltgt1sBkj8MjFnoePy51/SPcWiBQfDvE7xQZin0M7T7wy55U3Gh7N2xTiUIdkDsk8TNShht78wYZVELHpIxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets pricerange moderate and parking no (user said they don't want free parking, so the rule's yes is wrong). Turn 6 sets area north and type guesthouse. Stars stay null; no name chosen.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 321,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000223,
+ "latency_ms": 2858
+}

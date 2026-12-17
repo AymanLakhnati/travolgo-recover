@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 user prefers a guesthouse, so type guesthouse is correct. User wants free WiFi, so internet yes is correct. No other slots expressed in the dialogue.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 user prefers a guesthouse, so type guesthouse is correct. User wants free WiFi, so internet yes is correct. No other slots expressed in the dialogue.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 user prefers a guesthouse, so type guesthouse is correct. User wants free WiFi, so internet yes is correct. No other slots expressed in the dialogue.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 191,
+  "out": 140,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 1406
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking and internet yes; turn 2 sets pricerange cheap; turn 4 sets area dontcare and bookday monday; turn 6 sets bookstay 5. No type, stars, name, or bookpeople stated. Rule state confirmed.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets parking and internet yes; turn 2 sets pricerange cheap; turn 4 sets area dontcare and bookday monday; turn 6 sets bookstay 5. No type, stars, name, or bookpeople stated. Rule state confirmed.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "monday",
+  "bookpeople": null,
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking and internet yes; turn 2 sets pricerange cheap; turn 4 sets area dontcare and bookday monday; turn 6 sets bookstay 5. No type, stars, name, or bookpeople stated. Rule state confirmed.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 407,
+  "out": 175,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000156,
+ "latency_ms": 2399
+}

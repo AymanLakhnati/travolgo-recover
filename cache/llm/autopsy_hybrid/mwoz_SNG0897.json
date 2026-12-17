@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Does it have a four star rating? I need free parking, too.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot swapped hotels without confirming the star rating or free parking, so the customer took the phone number to check directly instead of booking.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free WiFi, in any area.\",\"At turn 4 they asked about a four-star rating and free parking.\",\"The bot switched to Archway House without confirming either fact.\",\"The customer declined to book and asked for the phone number, likely to verify the hotel themselves.\",\"Missing info beats trust: there was no doubt or hostility, just unconfirmed facts.\",\"No price, dates or nights were given, so revenue is 0. The friendly exit makes a follow-up moderately recoverable.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "missing_info",
+  "evidence_quote": "Does it have a four star rating? I need free parking, too.",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The bot swapped hotels without confirming the star rating or free parking, so the customer took the phone number to check directly instead of booking.",
+  "reasoning_steps": [
+   "Customer wanted a moderately priced stay with free WiFi, in any area.",
+   "At turn 4 they asked about a four-star rating and free parking.",
+   "The bot switched to Archway House without confirming either fact.",
+   "The customer declined to book and asked for the phone number, likely to verify the hotel themselves.",
+   "Missing info beats trust: there was no doubt or hostility, just unconfirmed facts.",
+   "No price, dates or nights were given, so revenue is 0. The friendly exit makes a follow-up moderately recoverable."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSswoKEAgkGAI4AUIIdGhpbmtpbmcSDB7SufVPQbnw3+A1CRoMTMGEGsecIqrrtWnpIjCxgFnOdJ/TTEt50iPnOuEYGppEzQA359sKfJ6uoUrmgjKyqPQbvCPNciywAFoW9OMq0AmTLSXfwyF0Me3uNumHVGnPG+mSHN2JYSZuZXLrd2Mns23vagdswPpoRnlufAbfsgc2WKGXUKKETUizd0NIowM2ahVfMaoge5+HPC9yyJ39K1Ce+vQbBXZkEJ2RUegWf8jswgFrxXvAKlzsj2IV+Lf5KjA95ZFd204w/fuMh5+qDHPtC2BYHcTmIIYA1kImEEnu5+1F5qBOarZO78sdlwBUJssMVKQRKnFwRIRXLE9x3cMBlbn2lCrxh94Pk/RMS7KKI28ORh2Wwyj3aZEolbeJdyRMbCZUVrOaZgECJKxD558NRt3vhgIdZkhuVV1beDNI3KfJTYCUWPZdBEV1hF5eFdUtqCoyuqy5PF1eq6v2Ejc/0ohh6NQpvaP4D2yEq3gX4L+9Vf02hObCSnp1IqP80TbPZKuJLQuP7W9Rk+BA7ZSUFQ96BUU6KslmFTl4Z0xw5EKjan/Z55kNb4h82CmdiLuvpMANgEujnMEBD3U8Qzhvv1+UuYMAE8SBOelAhZpYPH/xfzwPmEKAOsc+h6Fv5tW5fp0+JR/gK5I2GUZk+PCvaAnEkfhUAtCLXQl8OPHfEo9xyPUvPE1XxQrprRSSU+4sGyxEhYG5AnfwIT4fieWgqGwOJQl/5WAllG1MZP/NA4elD7QJno7dQ8q5i4Fko2bOkFdUGSYUMOGkBzCmuJhoNV8Qd5NPisf8VLvRe8uU0nXIUL+sBc0FX5+EEUxH/5xN5EEqguOqGJI5mptfVPoE+mQoad0l2v1D6XO/2kezlafS9AfSbrKy8VyQN8EdJBpnqQRnXhT3tNV536u+YYnpFwbj34Ov1IVMgUDtjdxBbXCspIUWbYXf9gFiR3Gg6y07IozPrnNtSBcW7XjK5W48TawZhr6Pp/AK9jmrXVo96DGrpQs/uUxbfuszQWlH7ZZpJts+U6pOlvk35l+OBJ01FPX7Ez/ek/yXWxXzlk4OAetffB0Y31jUx7MftF1VJGya5YoFKLW28D8PCw7hLNP226RonoqCPe+ill+CBBSxB24rebwpowROCAD03l602aPJbVkcgzVyzcX7r45yILuaCaskFEvrwDAEGtr5nXNbIeRowpfMH8/OQ31HSz7GzWOkliugZ4nMUBEXvtFp/loKxMfyS6dC+/uzrg9fUlBREsKTUsN3Q6A9d1WjTgt8C3y7/+zV+ITd3Was8fD8C55W/zbKnn+uFH1Ck9hSv6Epnk2GeRtrTjoMfvnk3Aucd2l9G0bG8PuK0KXJrUSLs9MPiXs9FlOQnbdib3dZNiqhpndci3DTQjVh8NkNfqXPm6jrHwJMc2mc2UxHMf796rKVUFeDDXovK6N+9aSG6fDHrsMGE+2iMxG70HLYmb/8p1di/RhQdgpplDRTDPQiNmfPMLMMzajCKeq3jrEweY5O8DKyAHDxJfwROQTwYzCOgsQHZXcZ4no6AVNFrtH6XMczqk1ByqqaUfPPHq1QSoPSAzvhmriH90ucf01ZwaYroWL2KRYNa0fscDmUzEE04h2Wp09adfEcYwvlCRD4Wvvv/RH0Drz3onPOLmd6Uvz52ee3dveQPWbUcaaFUlKF5l+NPp5pnX+08s1nBunRcWi6nr1QWVEKi/8q/2NEVN/REn4Q+RLMF4T5DQMV62m1JxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Does it have a four star rating? I need free parking, too.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot swapped hotels without confirming the star rating or free parking, so the customer took the phone number to check directly instead of booking.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free WiFi, in any area.\",\"At turn 4 they asked about a four-star rating and free parking.\",\"The bot switched to Archway House without confirming either fact.\",\"The customer declined to book and asked for the phone number, likely to verify the hotel themselves.\",\"Missing info beats trust: there was no doubt or hostility, just unconfirmed facts.\",\"No price, dates or nights were given, so revenue is 0. The friendly exit makes a follow-up moderately recoverable.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 412,
+  "out": 541,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01332,
+ "latency_ms": 5921
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area west and internet yes. Turn 2 set parking yes and pricerange dontcare. Turn 3 set type hotel, choosing hotel over guesthouse. No name or booking details yet.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area west and internet yes. Turn 2 set parking yes and pricerange dontcare. Turn 3 set type hotel, choosing hotel over guesthouse. No name or booking details yet.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxwcKEAgkGAI4AUIIdGhpbmtpbmcSDIiXLrAqc+MZIUTyDxoMCqTuPMlkNOYEaeJzIjBWzLJjvFEo/ekhRf7T2PWtdgyYuuSGTvdlWQwFF5dgQ9QhobcGkG170tlODJwOBUUq5AaqVweAzwSBclEJa4fnGSKuU1vKGuF50Fhwt9g49ek74BCtN7yaS36l6p5LkCuBEpQ0jkPhsUkt4bPV7bR36DEJiRo6IS3XHumdIUkO1nmZil6YnPYh6n4MqDurGBvcRQgls4aD9cwBiHbz+xM48+bV2YY3WRti6OXF0DSBgsYc+Nno09AxBtBZx6SRzRlPjlB1ZBhIVXCH2QQh2fctzoeMM3F4j4TjAsLzMoKJS/rEfRSwNsjotwAHtZzyYTvICP83h92hyYAtPToqbNZve5bOvW3L7nkNo36oyQ+LKN5rDEDTMcuVWYwSlcPkWAdGvmGkbyAzHJCdVK650vG2hwDw5tkgrRYphA10Xa4QvOOACklfkOX5VDj71AS/voj0P4XO4x7mixGedY8AHVvn0b/Ahji5oDEu0xcRmhkJvQJqb2IuFaxwcnrv34Jp4HAmTbM4NHk6ODjsmTMvVDQjUON6WW15APUXZiY9cg57bBo4F9LofgKGBfS6kwZdHSyBe+Ik8Nf8BgLt4kwhng0Phfl9HpG51ASga1uC4FT2E1rKTd3PF00KBEbTquz8udr2l1T67YtEPMQlNaY5ZlY+TemjGBlu1feQRo0dgVX99so5j86vefjKiI7l9M1PWduS+jKVJI7VD6ZKR6byhdPJxWZOnIPNaHFSKzqWwyfQ+Q4yrJrF6nn3Xuv+zJ68kGKnuSsAQ5di+3qr7tPy242Xbxn6KJCv+efeUb5eINAm28nZ4Fn3mvvbLNKH/09MX1AVb2dLXbrTVQOvjWqwe1dO0VSV/Xz4hQBv4pRZv71z4SQ+SRLNwb2BBfXNqF+zbUN2Or6K2lYBFSDwrIxIg2FgRA+BQYtEVKq3PleIYBWv5kw1RiHIVmNHXqlSzDj5s9ACrnpa7xTOQUlzqs1iQoSw0GBaCf9yphcNLTawLkgTdjpWuSAscAKiTg5E9XA/450J+KA9bsTnXlJUffH1Eqt50Fwfipu+lGLgWl8HgAqAkz9rnG8dKNXK0JiHcoC7d0PAxBlUpP4GHTqrDlHnezS5UtUHmReJKwHPDWxnOqmWDoiI8FLzTS9XQLZTOzHooRKNkECvDkbL8upjmxVnaNeajtfkPQEVSi54miMdcEY7KOWO1Cl+2EvbrEzRTgGzTZNSJnpvxIBZGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area west and internet yes. Turn 2 set parking yes and pricerange dontcare. Turn 3 set type hotel, choosing hotel over guesthouse. No name or booking details yet.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 172,
+  "out": 279,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 2087
+}

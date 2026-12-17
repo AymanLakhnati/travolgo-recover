@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user sets stars to 3 and pricerange to cheap; rule engine values match the dialogue. 'hotel' is generic, so type stays null. No other constraints mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user sets stars to 3 and pricerange to cheap; rule engine values match the dialogue. 'hotel' is generic, so type stays null. No other constraints mentioned.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user sets stars to 3 and pricerange to cheap; rule engine values match the dialogue. 'hotel' is generic, so type stays null. No other constraints mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 124,
+  "out": 140,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00011,
+ "latency_ms": 10623
+}

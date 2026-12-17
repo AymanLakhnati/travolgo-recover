@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and type hotel. Turn 2 asked for an expensive guesthouse, so type became guesthouse. Turn 3 changed pricerange to moderate and requested hotels, so type is hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and type hotel. Turn 2 asked for an expensive guesthouse, so type became guesthouse. Turn 3 changed pricerange to moderate and requested hotels, so type is hotel.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSywcKEAgkGAI4AUIIdGhpbmtpbmcSDMoqmSTWztqdsGBJjxoMKik0xmdskyt/k1x/IjCf8ZG1Sc7Y3ly9+3WGs+sRN6hRhuE8lqFrhKUC0LFMr7WovSF+Q173DL1glYWLE9Uq6Aas5t9Ptje/5lTAkEDLDGpZ65X5NKdMp+4Tzmp7cyXXv9uAsPliq7Jc3JPJ8P1MOKy5J1yMu/TthM+CysxWm2/06v0tWF8KFu7EKGRWoT7Ytn2nk5QWoGCLLPSajOxAYbS6N7vxEcgrl9o4gMspfgSR5E3qm9f/2xYXjtD/qlPJ0Pmp9CRR/0lRrGUw+qMCvf4xkFsCk7rpEXrlr235tIfmJ/qNjDw709j09YWVR8SZL4Mdb+oHh0huCqPnORuPLxahrfgaA3nyFEf7Lpgcu2e/KnlSMuWR4VJFrcxCFAHY5Ds+zb91cl3dJ7JFa/lKbh808K8VXfByiPQKJYuSo9wzy4KIJKaWOyuZfEuVPqvTZ5uquf29OHV7lDAry3tSE+3KB+aYCdM+cBy+fjL5wjXBrqZESLsuw9SMCp3ICv88TMp1LbrDRnFdDoHwSoJ89wrZg2d930R31ZIzhoxrhVEcqMMkNdkftci+/SBYGR3eun5Ywlj3Xm4KonoOMAWScmv7Zu64b84hk/HZhqDGHnRFJitnr0lqMav036eeIWc01Z6sgDJmAnoIxElLBviSaJGMtyTwsZs4b0if3GRMxpmnxmy/bn/fwmISJLldJfMbyRHvcncgKvUkBGAQYY1MRuA6lTrgK2A51pf5x3WgdU7cmRMSisdYV9lW4GRmYjlV1w67pJ2EJ5ioKNBhzbW9T4Fr8owDf5IAjExA1wmpEBIbY8Oj1v6r0nQNs6aU6yhe5abTzu1b5NQNTszzKnAChE2y85a84ASAfv96GOT6f6ziUzN0/saESEBf9XqiMw30lTvlAlFBojTSaOOL5+t1ax4JapAlO90NsmF8zqGCnQ/SYiwjdkNkw/JCvpvEdzntAIzK3I6aZwSpbL2fC0CM1UVzqj70FvvcMaPi1G5RGSr0HPqQFKkynWiV6TB4Ix27YzaofUkmHPeoGhmyhCPYE4EZPAuKlTqr4gWrMX60VLBgn+UgSF3+UUgH3X59oFnVLjVi5f3MskT6b6tfdjRGuKDowxswv/iD3iN73dqibiNTj77h9ytEiLGQ7Dc327navF1z+5ZlUx3eqHBsJ1RTffLR8rI4mwfkv15qddAdUG2T9fzuuqnLnt8p4tOxaXkm3yalXrbh6NdT84vH7PFglw9aoqRoGcCQsBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and type hotel. Turn 2 asked for an expensive guesthouse, so type became guesthouse. Turn 3 changed pricerange to moderate and requested hotels, so type is hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 168,
+  "out": 285,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000184,
+ "latency_ms": 2121
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state supported: internet yes (free wifi), pricerange moderate, stars 4, area dontcare named explicitly, name a and b guest house accepted by user. Type not stated explicitly as guesthouse by user, so null. No booking day/people/stay given.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Rule state supported: internet yes (free wifi), pricerange moderate, stars 4, area dontcare named explicitly, name a and b guest house accepted by user. Type not stated explicitly as guesthouse by user, so null. No booking day/people/stay given.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state supported: internet yes (free wifi), pricerange moderate, stars 4, area dontcare named explicitly, name a and b guest house accepted by user. Type not stated explicitly as guesthouse by user, so null. No booking day/people/stay given.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 377,
+  "out": 172,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000151,
+ "latency_ms": 2026
+}

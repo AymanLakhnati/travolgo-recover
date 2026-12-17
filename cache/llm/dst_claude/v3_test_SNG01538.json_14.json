@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set stars 0 and parking no. Turn2 set area centre. Turn3 booked for 1 person, 5 nights, Friday, later changed to Thursday, then Saturday; Saturday booking succeeded at cityroomz.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"saturday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1 set stars 0 and parking no. Turn2 set area centre. Turn3 booked for 1 person, 5 nights, Friday, later changed to Thursday, then Saturday; Saturday booking succeeded at cityroomz.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "saturday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQShQgKEAgkGAI4AUIIdGhpbmtpbmcSDNztFL/aBphZYPmBJRoMmcfizk8osK5/2AO3IjAM7EyB9ogMTs/nxw1bPVjAH/EVtB7ORez6Pn6Rxkk16omMWxW/5KGAfUhHS/1UOWAqoge77SyDcEDmXNyFQdo001ZM/CPgWcuW+UNFuVACX63UnMxK+dGFf0iv9/zbx2GwRM+v8Sba9lwXft04tUt2onA5YhFSgt3x9MUbBO7GmPykEAb965Tmbr4XIxHYQTQ0eZyorgVAhYtGEHsb8+aJUksw/pE2bmdZEA0hflJvyrENj55MipAWW6FAcDmpcoidTasD/9XAFYc9dmXl3XGhIetyhcFsuXRcqtcBoD/JiWf54cl/6GyYNXZ0LudJ9jT3U7wQiM7s1neUsAI1Cr+7cwPfr9BPrpQOE5+uFzIJKo2aC72gNKz4u9pcraCTVS2YHkYkg2ODoZGrWgli5Xa8+iNes+4rV1ZRoGkdlA9nWpngOcMURgPAj04OGXMIZFPgD2Y4bek4U+i/Z/R66MwWEwyA2t2znukkbNbqQ2iQUPD9CghTS3FXyJW2aU0KnYZ+ujtnVBkb+k+y1T5k8l4pkqcqVko8aE9uPjwEV4J6dVITWL4P61lACsSjxwzdj8H0cBlDeSK9ZZY2BcrOWWc/2NpRK8j2Xnmc+VhjyKRAYgE1pdYnFuW2Le/jOSv3SCKhpjIp/xF9+0LstlwS4CeDvF8Pjoz0V/GdW1oexRtWTus7l1c4QJWoNnEGSwWzsnBvtg7KGAmWqeehWhFr1kS+iQMcyyXiepdRBrc+BWRWYlR7htps/3OcGhk/NbRF0kDR6mzxe4pIGwDqlXmaEf0xHwjrmLbkLbpyqDF+/DULPiJ1gN0bKbIhmlS9AeoMepim1XJpg0+rNrDB/qG2qlmWncnIlzjcC7dp/apgwg639/HaBFf97s7jLjWPlUTpoyZ0dimnTsvEGGshlIawhBfCp1hb1E4DgqEb+6lTycE+IimDzxuYYSNPL3yxDFmzpLggfnIRhhrIlV1HrUDFf1WJneoZooQDNhaQVxHnfVdkq0+VjhJ2X0dY2eeqjmkHkMpobl+UJd28RmYzZa0tneYQIBsrkqyNxMuKXLKse4t+sbD6AKvOaKJWMgk3WX/CRtMqwCqwYwhXnstxV7zjyHOEo8BC+1TLbJ+kIo2ctyIkODi9pr61O5e9vRX9CcisJRVyxqkz/K5WtikT3GoxmJtKmveAD7rzwVN715XHfaZR8kZFE48I31yIDS7T2616F1xSb/4hXFvsuGHb6aueFMgtyHkvKXO5okBh4grTQSZMUZ2VeULfTWY/i72F8kJAllVzcIjpDqh522QNflGBr4QQuXqoQ0sYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set stars 0 and parking no. Turn2 set area centre. Turn3 booked for 1 person, 5 nights, Friday, later changed to Thursday, then Saturday; Saturday booking succeeded at cityroomz.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"saturday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 400,
+  "out": 322,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000226,
+ "latency_ms": 3533
+}

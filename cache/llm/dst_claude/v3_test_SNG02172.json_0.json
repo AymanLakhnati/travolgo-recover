@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set stars to 2, pricerange to moderate, and said 'the hotel should' which explicitly insists on a hotel type, so type is hotel. No area, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set stars to 2, pricerange to moderate, and said 'the hotel should' which explicitly insists on a hotel type, so type is hotel. No area, name, or booking slots mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set stars to 2, pricerange to moderate, and said 'the hotel should' which explicitly insists on a hotel type, so type is hotel. No area, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 62,
+  "out": 142,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1939
+}

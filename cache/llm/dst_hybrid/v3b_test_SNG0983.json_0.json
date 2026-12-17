@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names the hotel Alpha-Milton Guest House, setting name. Rule engine agrees with that span. No other slots are expressed; generic 'hotel' word does not set type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names the hotel Alpha-Milton Guest House, setting name. Rule engine agrees with that span. No other slots are expressed; generic 'hotel' word does not set type.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names the hotel Alpha-Milton Guest House, setting name. Rule engine agrees with that span. No other slots are expressed; generic 'hotel' word does not set type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 104,
+  "out": 146,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 1294
+}

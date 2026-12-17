@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants guesthouse with free parking (type guesthouse, parking yes). Turn 2: stars 4 and free wifi (stars 4, internet yes). Area: user said 'No' to area question, not naming a slot as dontcare, so null. Rule state confirmed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants guesthouse with free parking (type guesthouse, parking yes). Turn 2: stars 4 and free wifi (stars 4, internet yes). Area: user said 'No' to area question, not naming a slot as dontcare, so null. Rule state confirmed.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants guesthouse with free parking (type guesthouse, parking yes). Turn 2: stars 4 and free wifi (stars 4, internet yes). Area: user said 'No' to area question, not naming a slot as dontcare, so null. Rule state confirmed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 249,
+  "out": 176,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00014,
+ "latency_ms": 1626
+}

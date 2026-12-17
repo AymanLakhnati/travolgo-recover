@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names Cityroomz, setting name. Turn 2 sets bookstay 4, bookday tuesday, bookpeople 6. Final turn is goodbye, no change.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 names Cityroomz, setting name. Turn 2 sets bookstay 4, bookday tuesday, bookpeople 6. Final turn is goodbye, no change.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names Cityroomz, setting name. Turn 2 sets bookstay 4, bookday tuesday, bookpeople 6. Final turn is goodbye, no change.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 164,
+  "out": 146,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1173
+}

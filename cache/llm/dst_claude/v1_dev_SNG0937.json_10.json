@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: expensive, parking dontcare. Turn2: internet yes. Turn3: stars dontcare. Turn4: 5 people, 3 nights, Sunday for Huntingdon, failed. Turn5: switched to gonville hotel, same parameters kept.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: expensive, parking dontcare. Turn2: internet yes. Turn3: stars dontcare. Turn4: 5 people, 3 nights, Sunday for Huntingdon, failed. Turn5: switched to gonville hotel, same parameters kept.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSoAcKEAgkGAI4AUIIdGhpbmtpbmcSDIr2zAVeFYN05kL7qRoMozBBbhhaqsU9ZeQxIjDr8TBRCea9cQcMfoQGri2C+Fnw2YkuYJrRPuQ8ZFbqg8R5wg9qX5lJECh3BHOu/VQqvQZUjq1tON4N5PhCq6XWBLJ4huyHGcxfwbT1hiwmm3qWd/rwIiUhYWmnpb7h5gljO+zr1oO9jjxP8palJtDHlhOaymZw5tjvLo3DquiNTBwiowfyvO52U/fv6SCxdPp7+njjjc1lb9XF4177V5Kxiu7PuPFjorqF5HHyWZcwnmav3ec2VY9jnCcGKSInBUCL6G7DXfRTVpbzRYk88QkHXSJgYZ2PtuwHJuLABYMTKBswSV4gbRBLf3+VXDvD7hLWIHsulgw3f5fuXVMa2Sh9/RWl8/FAl0Jkm3q6LXqOdCYYtOrP5KDkNzoffsCr9Zj2KSnnpN83jnQ1uT3lcYzPj3dFFs4nPiWOxqzLGWeO4wMW+EGQx/IUMqf66kbim8f2L4OB3iIkjk86tLjsWGsEX0zEmJ1ezapHQlQadIlXVinrDmWeb1iq3R8RJwIpHFn0cVNcNcyWhfl1EmARJZ9J5AyP8kpIHdxLoY2PWtoMAcLFxzsgtuIkyC3Gx4gMhCAph0KQ3ldtM8TNmDS687SzUhTOv/UJXfHPzBrNVr1eNn1yAwsTd1WiPwmOaLiJrMr4S1jzdNKoUOR24R6YDR7ToUP6roDylELNAyEAvUdo1iVtsaqQugLV6sDA3bE1JKdJ6OWFklJaW8rXeRUV2YSt/iAWhzXnOpVw4DF4auD6xgZ12h1IpTYxe4uetCsoR+b5XaVa+GXJ2eMEvweW2vje4LTl1tra6aEP6uaw+PCpZJgepSYl1JIixYiDq/0bamK2jV7Fcj/SntQKQEyRH5WCPTDPME676BlGCYryhcU2eezowaav7h+ONrlhS86tCYiAu/G5ohVAqhV/ueOvSwnBhrZRoQaPy+zGIn1F/Xznav6D1wwB5PYuRKTH7z7NQvAqZAUwQ9l00yPMqRk/YhBUlZGNNK1E4pUJVjZti1p8iaoBcKyj30tubVJStr1/s94NpgcwK72Ks/GNUadSaztMyz8Ry6NNigdfcdNjJv3hQEudNBgutte/XvCGvzFZRcZhDxLZYFAgZNwtXL6iEhTWuefC16hWTEXLIKEtp4i3omvCs1SnFMPlxh+zCrQAeM9JgrBAxgwtZ/rkY5e+mem8GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: expensive, parking dontcare. Turn2: internet yes. Turn3: stars dontcare. Turn4: 5 people, 3 nights, Sunday for Huntingdon, failed. Turn5: switched to gonville hotel, same parameters kept.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 307,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000216,
+ "latency_ms": 2579
+}

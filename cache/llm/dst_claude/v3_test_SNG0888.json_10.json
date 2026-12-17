@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set type guesthouse and pricerange moderate. Turn 2 set stars 3. Turn 3 said yes to booking the proposed Bridge Guest House, so name is set. Turn 4 set 4 people and Saturday. Turn 5 changed the stay to 1 night.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": null, \"internet\": null, \"name\": \"bridge guest house\", \"bookday\": \"saturday\", \"bookpeople\": \"4\", \"bookstay\": \"1\"}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and pricerange moderate. Turn 2 set stars 3. Turn 3 said yes to booking the proposed Bridge Guest House, so name is set. Turn 4 set 4 people and Saturday. Turn 5 changed the stay to 1 night.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSqgcKEAgkGAI4AUIIdGhpbmtpbmcSDIbhpPAtj413pTZMQBoM3BZKU8eZUwvIUmG1IjCl46bgapthaU+8FfnNdtJdxOUUZhvRsCNhty/MuXSiQdAd6AgPyLoPdUMtV51YGvEqxwbjNJY1O62Plgi848BCKXt2o1f9YJrhJpc1q6dsGHZOcpmD5xUSiocn47p/k4y8W87fzfRB4326S5SRrxnAv+vdLHqVDzHJD6HdbP9Mu5zQLl8TOIex82HWKBHfTEAyIQqlnmzs3qk/NWjR1fX2kiUaZ8MUlkyGpsOrLVxOGEVt+l/AyofbabqYpWCGCHujU7pJdx+0K/Jrz136XbYsDZRe0pIn0jdwKMWc6hKK3sM7rN0Obh7zSa8BSrQl9aWtunKdGsxctLN4re/6ralpPcIg5Wi7GXHAVCDLVgb/CuaxVbuKOOs+CWWAIZG1MCsHlgkfzkqvddKQirbh0IiIY0jtdnrIYileEECTW04nZOFXBRu7tIUKRFjByrIDjMAT+e+WunAZz689c9HMNe5miZDRJsWZZkcdWFG7+15ykqzfQHryCebomJEKFNfnKK/fLKj8MmIi0ZEiW6GuK1IsMu0wgMUR+xoHBnfqalU1cZdqgXTYYrMwSn/TYhEXt8Ya3RRGhYlZjIOYAWUJS2RB3LOMfWd91T3NKRktIbeDdJvSbLugq5OszotnIRHvxwQgCKVBExOGgT40tyurdOKQ0iJITIgZkupqLJ7OYmKBnkNx5imj3drT3fBMON+RECVWNHNTHTsBMnghGifvWjx19dxvE+KancLRf734bkiwbsJ3p1Ir2+fr9RHqdWEH/0eBny0eM5wSBo1p57Wl2XpcFjeO5+DzmVcIf0F+eNFcHXWKMrEoxEAg0fcU6sWICNOT/l2nyDT9dZB1cXjQA8lzOXX58Y2Y8+QnZlHqkATSWStaJLD1R3Lv8bz6iFGBGjr/xjqOeNo/chHI8oAXsUbmmbngR4CCbJ9o0NAj8v/3pkc+jkQvaDfmmk+5A2mv57JnBshA1zw7/MU4fBl6VsNgnbvTQ1GM62LeXkYpkJk/Q5vFrDQEK/ILISxbBmah5vOod/4EUGRdzDrB0AfFuAbnsrRz8hF+vpF1u1hmVHv9b0CNFJc1YFGrLKpEUrEXeACjeFxsL6Rx6E4o7Mqmfxm91C5rJIPs8oh8zc/Yh4/+itJG22JZvM1ASSutVeC5ZF4Ak0eJB/HJkiJPWlSgGwE93398Cl5vxX0SdhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set type guesthouse and pricerange moderate. Turn 2 set stars 3. Turn 3 said yes to booking the proposed Bridge Guest House, so name is set. Turn 4 set 4 people and Saturday. Turn 5 changed the stay to 1 night.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": null, \"internet\": null, \"name\": \"bridge guest house\", \"bookday\": \"saturday\", \"bookpeople\": \"4\", \"bookstay\": \"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 321,
+  "out": 312,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000213,
+ "latency_ms": 2693
+}

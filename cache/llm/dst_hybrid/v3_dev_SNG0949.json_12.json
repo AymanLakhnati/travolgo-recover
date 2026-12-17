@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse (explicit guesthouse). Turn 2 expensive is reversed by turn 4 to cheap, kept at turn 8. Turn 8 names Autumn House; turn 10 asks about parking and wifi, so both yes.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and type guesthouse (explicit guesthouse). Turn 2 expensive is reversed by turn 4 to cheap, kept at turn 8. Turn 8 names Autumn House; turn 10 asks about parking and wifi, so both yes.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSygkKEAgkGAI4AUIIdGhpbmtpbmcSDBNbLiRYobB9HO2gjRoM72HuDqWB1h7FTungIjAVLmEUU4kPslzsvu8EYb/ydPs1gW8RkL/p1rlP1X1VUmT92Wg4zLNGLsTmgVAkiQwq5whZlXXsola5vgmK/dNp9Yie5prk3AgHl6kOub/u0lyNxmW0Xmy5on7INIzCjiAqFv2UdTRKrTV69Wm/lGQOlFE+gFoohZTV6z6P8nSCBuIow/XCN3YWd3CY1aYoVhTkG/wJPGvc3peS/Z2WuCHibUcfOE4InQugDl/FY1qHa0NJZNB0DPhCQPF3biThw7vTnEvbLO/CryN2OdyaIjL8EHTYpuy05GTMQpkDMZb987EJ55QLRpdsRZ9VK3lx+p15PXYuuSWrdAbsUxY/k66aoL0xN4hcQqdL9tL9Ii3HpBqbQvrySmc5pc61KHmHWMTUXeu0PULbeqJy8H+NxBO3Oko+b1liGxjg8hzpmCNT48WozMZZ9x603Zwozwwz/YtX6zKrvPMRVjcfq4GeM5b+o60JHM030jLZHy0BOqzV1Veu6I44vxz2aiONB+vJeM/31heleFNTcMM41izmgUuc60G8ZFMjoiAlPvg7z/pMQxX0h44WP4Bw5EZULY4OFieQsAxZxeXrhlOdFobmKWy+daQErBsIou8/ixo2crGolP9omfcURB5N6d2v5Slsrg2TOJ//SIi6scsAbH4jyJ0U5ltiR0ss0h84BfayMV6jGvqSxWO5XUTQMdlFIhFs26FesWjfZCefPgoSNNCXG/TqYOB0Mo0nRwcuPPt+S11iQTLEQJWW1WnRrpzUMFz7XJV4p5VFWfa1EA1jOvlNVYQ/op3hMfbhnOQxQ3/UH6tjDAy20VRgNHRG7rkVeT9OQOL7EBlqd/7OppcSxegptXYpRVJanbYWHudjky510uhQsIC7SvCfOhHiSETAB7V+NRT1Rbr9J6ePEncpsi3/alY8gpQYyjPVM8cDQp6cO7mahsVfU+GrEK56DOqiw9loL6fl6q42tTYxO3C/3b2BVvqh9CBdtRGXsCfUKvbyLmHEEXye7o2oM8C+g5Mqw5rqE+rDnNeAip3EYl1NEzWYTGdHfuci7RV2GCnKOxWWQ9LNq5qRuqqJJi3iiCAVVRG0XTRco7ZgqugWDFKrsx393yNZL5lpf29TnAeNumWm30KpB10xI466X/urkpt3+Ggj3jAXE9YbluKoMpPFDlGa6rTeNFnfhNFuE+CXLq9qgbcWzSg9+/Z02zFlL6/bvYkuHPDm81xGYoIljCJ2/K1SwJOQAbT5XNqCdfeLf4wFW9P/KGi0OX7tA8WwCuva5Gy6wqFNEpN+nVCu9EuPvlR8TtuXCFb3hw4h71+LMKy69mgXawZNaShaQW7/kBmSIrpnIIqOVEPZr9aYQbDS45vdgotwFaAJ15X/VycsCfFaHRbHVl44sGXi/fvCYapVYXQcyrtUerd5RbEsqKrfye8X352gCpQXsMiSNgT7h9Z/wK9ol6R2z4OpxrSwqP07SFkWo4vpdSytUIaK8WNwjEveobqYGEgniUVbwe1uVjuYjfAqXKmdELrZByvhexdEPtODMb48fSPPgiOxtHFyKQMAUbVMmXRrUxPCenIYuRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse (explicit guesthouse). Turn 2 expensive is reversed by turn 4 to cheap, kept at turn 8. Turn 8 names Autumn House; turn 10 asks about parking and wifi, so both yes.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 712,
+  "out": 389,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000293,
+ "latency_ms": 2601
+}

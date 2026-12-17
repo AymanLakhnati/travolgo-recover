@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named Cityroomz in turn 0, which sets name. Turn 2 gives booking Tuesday, 6 people, 4 nights; rule values are correct. No area, price, type, stars, parking, or internet expressed. Final turn is just goodbye.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "User named Cityroomz in turn 0, which sets name. Turn 2 gives booking Tuesday, 6 people, 4 nights; rule values are correct. No area, price, type, stars, parking, or internet expressed. Final turn is just goodbye.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named Cityroomz in turn 0, which sets name. Turn 2 gives booking Tuesday, 6 people, 4 nights; rule values are correct. No area, price, type, stars, parking, or internet expressed. Final turn is just goodbye.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 318,
+  "out": 168,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 1351
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: east area, parking yes. Turn 2: cheap pricerange, guesthouse type. No name chosen yet. Stars, internet, booking slots remain null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: east area, parking yes. Turn 2: cheap pricerange, guesthouse type. No name chosen yet. Stars, internet, booking slots remain null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: east area, parking yes. Turn 2: cheap pricerange, guesthouse type. No name chosen yet. Stars, internet, booking slots remain null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 120,
+  "out": 140,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000107,
+ "latency_ms": 1632
+}

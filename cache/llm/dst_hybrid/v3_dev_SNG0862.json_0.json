@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets pricerange cheap, citing 'cheap room'. No other constraints expressed; 'room' is generic, not a type constraint. Rule engine value confirmed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets pricerange cheap, citing 'cheap room'. No other constraints expressed; 'room' is generic, not a type constraint. Rule engine value confirmed.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets pricerange cheap, citing 'cheap room'. No other constraints expressed; 'room' is generic, not a type constraint. Rule engine value confirmed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 85,
+  "out": 138,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000104,
+ "latency_ms": 1910
+}

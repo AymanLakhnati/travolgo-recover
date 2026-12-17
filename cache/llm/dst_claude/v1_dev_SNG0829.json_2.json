@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: area west and internet yes set. Turn 2: user says price doesn't matter (pricerange dontcare) and wants parking yes. Type not stated; casual place to stay gives no type. Name not set.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: area west and internet yes set. Turn 2: user says price doesn't matter (pricerange dontcare) and wants parking yes. Type not stated; casual place to stay gives no type. Name not set.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: area west and internet yes set. Turn 2: user says price doesn't matter (pricerange dontcare) and wants parking yes. Type not stated; casual place to stay gives no type. Name not set.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 116,
+  "out": 150,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00011,
+ "latency_ms": 1721
+}

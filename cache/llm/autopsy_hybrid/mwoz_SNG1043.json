@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of the Lensfield?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered the price question with only 'expensive' and never quoted rates, dates or a booking offer, so the customer left with just an address.\",\"reasoning_steps\":[\"Customer wanted a hotel in the south of the city; parking was optional.\",\"Customer asked for the Lensfield's price; the bot replied only 'expensive', with no figure.\",\"The bot pivoted to moderate guesthouses but gave only an address, never prices, dates or a booking prompt.\",\"Missing info beats no-availability: suitable guesthouses existed, but concrete facts like price were never provided.\",\"No price, dates or stay length were ever stated, so estimated lost revenue is 0 MAD.\",\"Customer ended politely and seemed satisfied; a follow-up with guesthouse prices and a booking offer could plausibly convert.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "missing_info",
+  "evidence_quote": "What is the price of the Lensfield?",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The bot answered the price question with only 'expensive' and never quoted rates, dates or a booking offer, so the customer left with just an address.",
+  "reasoning_steps": [
+   "Customer wanted a hotel in the south of the city; parking was optional.",
+   "Customer asked for the Lensfield's price; the bot replied only 'expensive', with no figure.",
+   "The bot pivoted to moderate guesthouses but gave only an address, never prices, dates or a booking prompt.",
+   "Missing info beats no-availability: suitable guesthouses existed, but concrete facts like price were never provided.",
+   "No price, dates or stay length were ever stated, so estimated lost revenue is 0 MAD.",
+   "Customer ended politely and seemed satisfied; a follow-up with guesthouse prices and a booking offer could plausibly convert."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of the Lensfield?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered the price question with only 'expensive' and never quoted rates, dates or a booking offer, so the customer left with just an address.\",\"reasoning_steps\":[\"Customer wanted a hotel in the south of the city; parking was optional.\",\"Customer asked for the Lensfield's price; the bot replied only 'expensive', with no figure.\",\"The bot pivoted to moderate guesthouses but gave only an address, never prices, dates or a booking prompt.\",\"Missing info beats no-availability: suitable guesthouses existed, but concrete facts like price were never provided.\",\"No price, dates or stay length were ever stated, so estimated lost revenue is 0 MAD.\",\"Customer ended politely and seemed satisfied; a follow-up with guesthouse prices and a booking offer could plausibly convert.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 482,
+  "out": 732,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01742,
+ "latency_ms": 7975
+}

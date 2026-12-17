@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user names the Limehouse hotel, so name=limehouse is kept from rules. Turn 2 is only thanks and goodbye, setting no new constraints. Other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user names the Limehouse hotel, so name=limehouse is kept from rules. Turn 2 is only thanks and goodbye, setting no new constraints. Other slots remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user names the Limehouse hotel, so name=limehouse is kept from rules. Turn 2 is only thanks and goodbye, setting no new constraints. Other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 164,
+  "out": 143,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000115,
+ "latency_ms": 1404
+}

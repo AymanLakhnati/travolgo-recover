@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked about Lovell Lodge info, naming it. Name set to lovell lodge. No other constraints expressed; info requests do not set slots.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asked about Lovell Lodge info, naming it. Name set to lovell lodge. No other constraints expressed; info requests do not set slots.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked about Lovell Lodge info, naming it. Name set to lovell lodge. No other constraints expressed; info requests do not set slots.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 118,
+  "out": 127,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 1410
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange moderate, parking yes. Turn2: asks wifi (internet yes), stars 2 asked by user. Turn3: wants wifi and parking; internet yes, parking yes. Name not chosen by user; system proposals not accepted. Area/type unset.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: pricerange moderate, parking yes. Turn2: asks wifi (internet yes), stars 2 asked by user. Turn3: wants wifi and parking; internet yes, parking yes. Name not chosen by user; system proposals not accepted. Area/type unset.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange moderate, parking yes. Turn2: asks wifi (internet yes), stars 2 asked by user. Turn3: wants wifi and parking; internet yes, parking yes. Name not chosen by user; system proposals not accepted. Area/type unset.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 173,
+  "out": 172,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000128,
+ "latency_ms": 1359
+}

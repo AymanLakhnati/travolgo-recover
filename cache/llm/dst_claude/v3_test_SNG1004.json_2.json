@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and pricerange moderate; 'hotels' there is generic so type stays null. Turn 2 set type guesthouse, area north, and parking yes.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and pricerange moderate; 'hotels' there is generic so type stays null. Turn 2 set type guesthouse, area north, and parking yes.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjAcKEAgkGAI4AUIIdGhpbmtpbmcSDEFve+924zk12t/T+RoMz1aKBrNkEjXaW7hXIjB9xQeDoi/3A7j34r6Mz2DZxOrHYNjpzRJhTXnztYtPYXk05smg1TvtwSqLgcQj0L4qqQYmbXgBfoFMCq4Hv2vQRwL2B2glhvzrj5kdLDDW1Cp9/8KeIRyk/rJm9rHYFLv6m/y66oa6lGmlf2pBEPEVSch6+03rAkYvRF2MTavFvq766SwAIGykcX1OMgEgCxFLTKGm0vaVwKcjBaDnezXVEu8GAyrI04Tc9RRhHxvdaBtFthKuyDbeyRdA0oVML+SqKEEmO7xoEbJbrISOsm27LOIi2VWdthkIvC1/eJ2s3zx92ZZmEHqCd3Rwco/HzOxQgAnWcLbIZ1F6KPe7bEPvATse+2wIQ4KVssGBWvLKr8G0gpgFrVbP/d5b7+kUEjB5/EOVzDXb7yHiKtO+5eNbxYAC4cJtB+L6vyFQWswWjMD4KbHXVABqR23yRNiCIpod1nfiO/bpG6UbwvpFAuzDNflT2cebbAC666P5rUvbfEYk6Q99Ld8b+GTtI6G06Q0cLk409bSMt1/JAAWs9mRp6QZw4ocoIq4KXIoE58uRfSM0RgDfiiz2DPn2b2FjwKReTK8mGN3VWQS7oUHCH4rGNzMwNK1PDr0rSUvFPr7W8PyZjfEGAE1jx4nmZriWrZLbHfzw6qQImMgeilv1c0vEmHSNX6gz16p1sufRFiImFQeRuazqtteghIyhaZ/Nh5fwsAqGjPz+HDRhsCJQy5D2ZDdVzQcOF+7DAp+aF/foTwSLw7iINzjWaOPjdHEt2W0cngKFJiHk24qHc62xnDmt2h+FQYlK5V0AD+tey9ICg/+M/svNnkjXlRGMDXKf9ozJoUCBg3061Gdo1R8GtRxWPFcgyZ/PgEbQjFaKgLQSa4SBGxxeSr083Ke1Qw3tGUpjnqgytAnsajbcp4dyuiwm5YznVU9gEy0qI1bSa0cXhePhhOsA0ccvq7zkqNJlv8T5zkp4e4njZZW4uaBcpFA/EvIYCDQYJEEwMmBD9qZ3DDyx8PyR7OsPuPJLE/uZmF0ObLKenB4vJGio+Dj6ioRjX6SBuF1CbPgxfQN8jTbv8fwZbMkZMBCTpPoBs44qwT+EAttA4n2vbDYqJi9XZKkBwsO0WPfpQL/Z891hBkqqHoHpD2iIRs0JwqHlthgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and pricerange moderate; 'hotels' there is generic so type stays null. Turn 2 set type guesthouse, area north, and parking yes.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 109,
+  "out": 258,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000165,
+ "latency_ms": 4575
+}

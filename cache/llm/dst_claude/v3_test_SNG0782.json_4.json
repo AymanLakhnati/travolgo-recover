@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 4, type guesthouse, area centre (in town). Turn2: area changed to south, internet yes. Turn3: picks Rosa's (name), bookstay 3, bookday friday, bookpeople 8.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: stars 4, type guesthouse, area centre (in town). Turn2: area changed to south, internet yes. Turn3: picks Rosa's (name), bookstay 3, bookday friday, bookpeople 8.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSkgkKEAgkGAI4AUIIdGhpbmtpbmcSDGSZJHT/vR7l8f5uXRoMPxYrk+XBaZMQpI8BIjB81NC46pImzeGS2Tgv60mQiXoOMXbmNBLbNrB9ts0ZdoHfVxhrQ4ThIqXHDZVOhMYqrwisxnhIaW1/65yymWYRlLTnjQRv9IDBDSqmuy4ZLd6Bz6xb+7pK2dGVv60N0D2nL1x2vNrXLp5uOuLLYCX1mxgriViVuFeqrmd//HREyF/zdPHZeUKYUutQ3PlbSFvcHL/XCUZw8UyA6EaxTEopfw3IzI0/uQsySDMmHLcTuwZ6VV4dSxH7NJagFu+1nWsXkqJAfkOCwUmc7nhZoMe10t/pAE9eL7qR2YbLj0ta65JAnvUiGssLUqEHy9k5lCoxFZNruhhH0gAbUBPq5Wc6Wn++AqskPVyxalv9M1xaBJlJUDnnH82Y1v/fcnr0PQZDBmsyOT+r9UQutnaPDrkA24LDR9OY7Cj73HkZpJ+SgKCt0s9/riBy69O4TiVtBXsZ86B2phXWgHi9MdeU9wtdY/o5zwIlsjz4b2T9fiOtHM9MQnAO1GSB43do2Ar7HdYoAX9wHIan/8p6pFphx8DLFAsuMLzfs0vZHYUtwAyYG1xVskSzt8spM8iSfOaOt5WjBWZbS+AIQewol+PlF1MjvYAqd3ilY6pNFZiODcsk+9iRT+S0dq1nEzEDflzhvCc9qf1ZHfhL4Z9NvhtVjAxH5Vs2P5fpWqN3xF+H54+bU2EoV+y7pTknhoQ2+6uAjHJxbn4SmX3Wff3+kWWmkszzWmCJqGHCjIzBWr/8G2+0UsJ94usGKErqVVsUKUNMMUN26xKdz4vPUqhmSRPiviAhmB7JIl0SsGMqKhsjPZb4MFhOU5vnNfvMLG/Mr8yu1vDJQDUEOgoHMVIVoP59l7lVOhkPG7Onds/lQY7dhTtlKWCg+wG3j5f8uTy+ny2mZSdGljvbT+cxy+XL3D3jQVXF7nxIhwQJhOoHRjcdBuVvGpDyjhCe/D0h1QgAR2Sojvby7oNf0DvecuCr3se9o4bD/PiO9TOhYSRdP63N1zaqXotHR38FNbIllaIjV3lOBecE8Q/reOFzy3o/tKWWKAiOW7bRo0hDt3GPpinRgrihBdhDwYy0yQWgStaBYZbr9gDRel8chi6VEmoq8Gn8B+M2DVS8tk7Y22fDCajZfxxJAQnOLGusGI1cTxqW2CghMcJTPCOKl4LUvIQfSsjCny0K7pUlAqnTUJzJ5Fwhs6sXuY5OMjqXKwUM1kMtKeJRAW6cn4OAsqiCo5kWg9W7F9CO2gDQt0+CoopcqyMwsNVpX5wmnORQ/XC4iy1rLv3ZiLntaU/0hbrDhjezMqE6JoVRlPbxYUF8Kv/hPH0aQ8AxBAEY09Bwq2X2Ktv8u6UAWYnVp1bSm2CBMcvPwsetcHujxjlLTN0jERRIJHG2TL7SedK3ibdU0D79si4JYKNf1REisSJiU+li/YfbP4029N5hxEANb8bsquHbw/qw7LdAi+jhEcE5I+Z7UpUY8Wvf9Vftw5Q9m3eTgvVB80SRphj3NxYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 4, type guesthouse, area centre (in town). Turn2: area changed to south, internet yes. Turn3: picks Rosa's (name), bookstay 3, bookday friday, bookpeople 8.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 247,
+  "out": 397,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000248,
+ "latency_ms": 2195
+}

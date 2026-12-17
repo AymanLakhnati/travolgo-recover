@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and internet yes. Turn 2 set area dontcare and stars 3. Turn 3 changed pricerange to moderate, replacing cheap.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and internet yes. Turn 2 set area dontcare and stars 3. Turn 3 changed pricerange to moderate, replacing cheap.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3gYKEAgkGAI4AUIIdGhpbmtpbmcSDL1amhqeuNnHdxfkuRoMmDimWDkEokMRmHzOIjBCUoIWlN+lM9XejBa4tN43nz3twpqU4ULKkK3jai0IHW0+Ermyq9+GqulYNFnC3tsq+wUK34FJAXAMcl2sc+VKcy/wf378VVpz19DqOzrRYNFeoFzcwS0VUlvYTNFAmCCtd3GsH8bgbJeWqntT1ph637Ix/bS7az5N1zAAoT3w/ey8KI+E7MJdzhMieJI5oSabnK7yU2ehotNYpOjrPS9thhA2ZovQkXk2GfhvaUHZBArc7vD1JFSdda517M7MOF0ySkkxPdpY42Hv2ivwA3lZJ04BTaQkwOSTXJPQdbvLwVRXPuBXa1tssEllpJ+AXJV9yeLt3IWLrwVtk6f3vBiyTfbPXxia5VxVwT3IiPyRcHv7gbjEZEfdnIz1DQB2uFuW32BnglS5S6FrLlHzhl9BeaaNouNHZevIIXmt6PHuu7T4Atzqsv3XVTfGp8ZKcLggc8gEoosRyOSTn4kb3K9jYSih8qZwGvdFRGQVHl+2KD2FbfCKaK09K1rllz69iMuh4hveo7TLMit6vgT/nozx1IVLYCDC/Twrn/9FmM/iC6tTeNG5YAadNDUL3ayCiB0lW3SEXtCvgJaeaMtCA8giePZq/3vYfkZqaqYsN4IQ6WajcnKFMV+T934G8jYSLfue8Bcy549Z1Oxcj1CtVdkxAgcEANXG/XskouEczTYNBwilRzxBeOndXt/dmpdi3b74qv7f+6RpszehN9bX8NYdRlXgtFkuzh1rfBSN6fa2vw71lTGTYloQOS/kpTKJ4Jwa8sICdyHFTcxY/sybfuUve4E2FrmujOrITXRCMt3ILrrqpS1wkUdNUe0BlIumUlBrzS+pcf03QJxsdYfcJ9VcNCMXxj7pjVcD7Q3k005DUosiWj1wFo6hRw4ELo/XHHJ2MG/9ek0Snun73QZrd3AZXu88rELyWXc7bUoDSLAVgb6fyt/LOM16vlKTXrgBizeGJtrvvwp1NIU1U483ZyJ81HkfB5yi7HGIiPPMV/ASyJ2e/fVHKkHIZw+ZhbIJEiTvhG0DjFh2yH9G8vWs8ohF4Wsd3N+NaNW7VTPs7S0kxUnS6Hj+dJYH6zuYni/vGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and internet yes. Turn 2 set area dontcare and stars 3. Turn 3 changed pricerange to moderate, replacing cheap.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 187,
+  "out": 227,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000157,
+ "latency_ms": 1720
+}

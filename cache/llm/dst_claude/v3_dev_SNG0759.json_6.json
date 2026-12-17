@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named Home from Home (name set), asked booking for 8 people, Monday, 4 nights; later changed stay to 1 night. Booking goes ahead with the named hotel, so name stays. Bookpeople 8, bookday monday, bookstay 1.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "User named Home from Home (name set), asked booking for 8 people, Monday, 4 nights; later changed stay to 1 night. Booking goes ahead with the named hotel, so name stays. Bookpeople 8, bookday monday, bookstay 1.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named Home from Home (name set), asked booking for 8 people, Monday, 4 nights; later changed stay to 1 night. Booking goes ahead with the named hotel, so name stays. Bookpeople 8, bookday monday, bookstay 1.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 239,
+  "out": 164,
+  "cache_read": 0,
+  "cache_write": 2500
+ },
+ "cost_usd": 0.000418,
+ "latency_ms": 1872
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and a 5-star wish; 'hotel' is generic so type is null. Turn 2 set stars 4 (replacing 5) and pricerange expensive. Turn 4 set bookstay 4, turn 8 bookpeople 3, turn 10 changed bookday to sunday. No single hotel chosen, so name null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and a 5-star wish; 'hotel' is generic so type is null. Turn 2 set stars 4 (replacing 5) and pricerange expensive. Turn 4 set bookstay 4, turn 8 bookpeople 3, turn 10 changed bookday to sunday. No single hotel chosen, so name null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSrAkKEAgkGAI4AUIIdGhpbmtpbmcSDD2vYQM030p0G/2p8hoMgnU16OeITY51gP/8IjDXL+L5kQUh9Z2dNiRf5nXYImRaTIYwRinbLfR9Xd33vZ7kUCqmGy+Ounfv3QkjQ4oqyQjM05hzFQV1ug5rBjzgQF9QJauLN+TJLYwyh2vZSkOYLzl3MRGvRLloTOGvf98gM2Uffl4uoNH7XdcYr8/RYjHTFBDtJOlb8GFU6oFMIPa1aVy7FRsOp1IQghugWmHmTS+4yod6/whRXNB1f5+I0GuX4zUHpZcoHaVekA41fIAWqsU+2Zmv6UDD6ZgmojWuqzc7VuKvv/eSZuWYp5grXa4h19iqDJWdAb5si9oLLySCQj3NIc3TLIevY8njp4K4iyQtiwvdmpUGtR//kKr9laQUewG3OMfFB0KDOaOJ9DhoA7XBoYV6CD9IVnu0SAYIk4eIY/WG00y77cFdOmICF+Gge74p/drJ2kEM0CX7c5B08F7lqovODIJZaIV9pBESejLGga2S7FNWJDF73h549OSvULRy3fNpQ8a7/i/oCk4gxOU2cTAuZP+aHpCumfEso0crdE5aCsIK2+JHODoLUbJvulbVyAvveET9OBkpe3B4aSTvB2jnpZ2I5WRg7UNRNJKDUFMsIumS7UzOh0KYyUd+B0nZq0rHncJ9ZmUmCM++Wkw0Vujh2nGBoS6ssEmHwUTEHErMgL98QAnLAWGwANficIRgOCQM9a0cLUnsKtaFjh9Xw+0AL/wuCyFhxQlZ5fDR7M+jBKKN90+hq/gUJ/EkyOPp/bF4Q2/X/oju3sZSeqkw0uQWhBFr8KoAB0/S6eZJ8uwAScEVQWschhiF0lXxOjeogrEQR78SsE1lMYdVqeJQoeICdE+36rWU+bkb4+0n09jWSXIr87GFQoaq1KP/S0vP5d8jFD0sS+uBLlPDZSCIqvZXY1KCtWKCqM9WYZb2uk3HIe9LDSkU6qatkrn17uGuJlbMYzhtYUsEdWZoXM6BGNJl1k2hrO5K3a+d60Sz3rDuryDN+UGO7aOkAAQ5eCWNSa4ED4D6DW8cpdW1fN06B5lZG1JSSR+LsZF8NS06h5F6q//0NBrG4SJpuZIuTvmS2Gv9v97EQAQhToIjFywfxbNPvFZdYPLYnnnwqQG5+Mc2q6zYvVFCCvDC+jmqv7ahHoogfk2eKJ9xTuY59H6KZvI+rfrJIk1W+7XOwccPTZaeby+J5phaQgSvfG7f7bc4QKXw5cmZGL/ja9zXaW7Jmjc0ya5Tzsc54H453UM7lbTBCQLpCvuVRBRNvX8XTdUYmXO/QYoq+B0woVqfNnGei4Ee7LOUr+qGSpp+vP+I/vnyCn5fSGiUyG0tfOUCxHRYc0M6ovUTK1/f4Je4buiwRtk6wmCu5WEgxW92KRw1iB+K1twa9r/qx3CQL01svZ4QJi1TckS/f1ywz24JjMxCDK7TwZRvynDv7GOS/LwexPjbbDCSh6DRHs967vqe1mntrV7QtTZGmj/xZt9rXoVrVVqMixPOtftaLP9IfyzoOd7lMPfdAgJotQMa6PkliRI2Wa8S8Z7fRfqO3sEO8qzyhU2hJ/ukXBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and a 5-star wish; 'hotel' is generic so type is null. Turn 2 set stars 4 (replacing 5) and pricerange expensive. Turn 4 set bookstay 4, turn 8 bookpeople 3, turn 10 changed bookday to sunday. No single hotel chosen, so name null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 622,
+  "out": 428,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000304,
+ "latency_ms": 8085
+}

@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"moderate 4-star hotel with free wifi, 2 nights, group of 6\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "moderate 4-star hotel with free wifi, 2 nights, group of 6",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"moderate 4-star hotel with free wifi, 2 nights, group of 6\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 501,
+  "out": 56,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000199,
+ "latency_ms": 1757
+}

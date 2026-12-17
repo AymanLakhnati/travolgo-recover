@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets area to south. 'I need a hotel' is generic, so type stays null. 'OK if the hotel doesn't have free parking' means parking is optional, so parking is dontcare.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets area to south. 'I need a hotel' is generic, so type stays null. 'OK if the hotel doesn't have free parking' means parking is optional, so parking is dontcare.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSqwYKEAgkGAI4AUIIdGhpbmtpbmcSDJ/877uc1ty/vzI7dhoMk9YzO7zy2PLn1zZjIjDJDrXNAQJBxAMP6XD6Xa09TBGEVYY3AQd6TwkhW+6F5La4Nl5M1WI1OmSRZkkbv4wqyAUjm6Us7bFhQUM/vnb6cQ8MCVQyfafCBo9IbwEgANhYbfIX40AnX1Q6UFkX9AFfQvNzBbo6r8uE4v55nuoiZyj+VLsdy7vQ/EuNMp3PiYW+VIdGgGC50Ge+T9/ahJEa2CZxj5PUye35M1AePgbjhzhaczuqq+evpeOptYO7R4P7kclx+HaR/w+j+VKU3H5xdz84EflMe1h8ZlCqjM1SxMDA/Sj1NWuX9kqVJBqA6S8xkDc3k5h4t1Gj3pMLG69m4uKDc8NqCIueH+pESGbGuStZTHTVxyl76BG+zanbyEk08ivQUPCUpvhIbkQ/VP/9VakT+tqoOA0dUM3fMCjA8Wi+qdulOiqluY/6XzOEA3RLEtbMjA5hQUVk13PQedTRTd0uKyqY8n8zw8watXTyNn2GMtcByd3ygOwQpRMZU2P+h9cOBfj0zmToF8FzmSK7klgYEm44vUDJXfvM9nT71LBpGPGWXGOedfRB2idpmmfZnSK4tIDzvo3HlOtwnYoowz/NLFkCcoRHYQ6ZHSTUNJc/72IYL93WzM8DUs4trDUYFm058dYYVjUnVg4C3EjIKRjSYttAQd0BUxdxD8jOg0vz9kEbxT22AJaAOqL1qDvIkEGYV8D2da4fBPZX4y0ZmQzbN9iG5xe1jO45f4q8m951wN9FkufZGO+LG5pl015D3x/suwdfB5uUuC9aa0v+dED0NClDmnUD+VMjtNg2WRfKyZlli/2+GerClTWwfSU4Ji9eHrin5DfUS/dBdX4YDQEcMzSaGPI03NS0FJxT4Nd9krEWZNhyVaeQ2pGgSw3vP26mikFo0h1rO12ivZyKjPNg5YwsIc3sJoEymhmTD03YdhxO/vLS8KP3zMIJ2c6LsKNI0/FQQKp7ej2gtsqePps8AZ4FTONQZd6nbASx+YL624S9gBWRUJhjjNrh28EP5zPwYQyTuNSPGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets area to south. 'I need a hotel' is generic, so type stays null. 'OK if the hotel doesn't have free parking' means parking is optional, so parking is dontcare.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 60,
+  "out": 211,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 1698
+}

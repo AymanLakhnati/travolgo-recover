@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes; the casual 'hotel' is not a type constraint. Turn 2 set type guesthouse and area east.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and parking yes; the casual 'hotel' is not a type constraint. Turn 2 set type guesthouse and area east.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5wYKEAgkGAI4AUIIdGhpbmtpbmcSDLpCsgOmOpJEbonPQRoMDPo08g/th2BfxdsUIjAnQ1haoe5DvT9Qo/cQqqdgzD/8cswQJE8Xb+i+yk3r/rls98xmt08GMcp8mqr8Gi8qhAYLkYB7zndHVsZwkYsrj28E5pvOGcqjaFUuCOpyW8+uznWkYTeKsos///3yjEyU4pNR0vYq/wqeS8ok/xt6WvcdqLli3e4OrbZiBzWE/ZH8DnMaqhomQv3yY+Su1ETyYe4cjE2WRGpE00OeRRfeDRjdnlgX21QLXMCrrSSJ/FRgYXUJDfVSAIy54Vpi1N7LKH8v6sPv+2ZQJ7qROeT3dwWFY7n3OcJ30u3Tt+4HeU0fBtIH/Fog7ZYQ2tBQsNtUG/tPJV5YjhAGrxC98fyolwI8b22QrVwmtRGUN+dkTFdmNnd202chhggLd/nEJO56iiOU7D0xgX2DMgFOnaBy/wyR9PUrc8Sny5dIQqRM9K+3VY+kfcQL5mt0ccKIpcAiVsSmO7k+iTrnVX+9k+6yxQfZajfUGoN6BhZmpJsOM9xAvjTxXbCOA2GImqBHQJH/xumWpMQ1GeC7CWhjnMJGKrSiPc6I5/TQhPXYjiXJbiv5RyCYvK74LvfXiDrO5kGnaJDWNIHFK0ev4hv7QycDMNLIKaxV4D+28Bnu5by3m5jiObG6OS9/NCKBGvbopCeXFZbvBZzOO0ZJcaX0QTmQlAw4doOkQrvMYQZ6iIeTPzF4mm4KxgWXJ/c6T19udOH17VOuOUP18wicLH9p8udxCQiSjIUZW6L0NDGazSwbi4NpjcBMsgAcPT9pP1bPtMFZPd+i6Gj4K/x2pjGFalDg8YTHN+E4P4638eT8mD+ZrhTwS3ri79fd4C5yjtgkkFlmpVPKzLWCdCtFIuGYShqVdMHcz06IcHygiPTnBkdAX8gGFJCjzhCkP71EbCL8BCKdsS9gpZwVOhhsBnRDAqyMcYQ90SD2dV+D122H+aNHTBGrZp8y63i0l7+oN9U8zkQFy2m7bs66NPgK2zRs04x4+9kSdYFwayiMq+cixRXqoFKLnO8alxP9DvT+j4THMO51njBMh4gQrNbg8dgvmPGVci012sxsD0NtNWQWrl6XUg4I/eD9LA0159gkQy11ZF6vWcIPlUt5GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes; the casual 'hotel' is not a type constraint. Turn 2 set type guesthouse and area east.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 105,
+  "out": 231,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000149,
+ "latency_ms": 1834
+}

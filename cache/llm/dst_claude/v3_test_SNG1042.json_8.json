@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: parking yes, internet yes. Turn2: pricerange cheap. Turn3: area dontcare, bookday monday. Turn4: bookstay 5. Turn5: bookpeople 2, confirms stay 5 and Monday. No hotel named, no type stated.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: parking yes, internet yes. Turn2: pricerange cheap. Turn3: area dontcare, bookday monday. Turn4: bookstay 5. Turn5: bookpeople 2, confirms stay 5 and Monday. No hotel named, no type stated.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: parking yes, internet yes. Turn2: pricerange cheap. Turn3: area dontcare, bookday monday. Turn4: bookstay 5. Turn5: bookpeople 2, confirms stay 5 and Monday. No hotel named, no type stated.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 274,
+  "out": 179,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000142,
+ "latency_ms": 1560
+}

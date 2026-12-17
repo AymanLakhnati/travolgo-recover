@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 set pricerange expensive, type hotel (asked for a hotel), and parking yes. No area, stars, internet, name, or booking info expressed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 set pricerange expensive, type hotel (asked for a hotel), and parking yes. No area, stars, internet, name, or booking info expressed.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 set pricerange expensive, type hotel (asked for a hotel), and parking yes. No area, stars, internet, name, or booking info expressed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 49,
+  "out": 133,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.6e-05,
+ "latency_ms": 1306
+}

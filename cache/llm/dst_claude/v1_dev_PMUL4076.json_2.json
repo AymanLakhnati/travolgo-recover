@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names kirkwood house, so name is set. Turn 2 gives bookpeople 2, bookstay 5, bookday friday, and asks to book the hotel, which is the named one. No other slots were set.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 names kirkwood house, so name is set. Turn 2 gives bookpeople 2, bookstay 5, bookday friday, and asks to book the hotel, which is the named one. No other slots were set.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names kirkwood house, so name is set. Turn 2 gives bookpeople 2, bookstay 5, bookday friday, and asks to book the hotel, which is the named one. No other slots were set.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 141,
+  "out": 154,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 1325
+}

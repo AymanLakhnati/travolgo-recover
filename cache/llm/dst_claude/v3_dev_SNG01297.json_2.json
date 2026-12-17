@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes (free wifi) and pricerange cheap; 'hotel' was generic, so type stays null. Turn 2 set parking yes. The user declined the system's proposed hotel, so name stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes (free wifi) and pricerange cheap; 'hotel' was generic, so type stays null. Turn 2 set parking yes. The user declined the system's proposed hotel, so name stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkQcKEAgkGAI4AUIIdGhpbmtpbmcSDHb2eXfakO9BGIcJixoMX8FNWyitjiDlLCpFIjC3sr1XOsqMiYkNQwAKA2OzLKVM+Hzd4x+zI2SSgzTFxLBfqre5IFyZZ7dMdJyK73gqrgYHteC+BvJdfuuBgpPku1pXOuHJOzzyEflXinbOKESYI3+NXmgvSq8z1k4KNKO0b/You/iDtKEsSa8pVAkMTqOxyj1ZAcE/j52tH1xawl9fuSkIQpjMPVFvQtYw6nCmVZLO9aYDz2i2bduNdXaNQ1ntYzxLM3ALrbagIHLIbDnZpXLMKrleaiLy6SAztPfUu+RCa/odpoZxSYrY0EtWkURL8M9ve2CBYRPuN7B0ftQd14sxk6hY2Ro/RpilNnGYZcqXHrYcpzN9kttPoItJsi1Vq6pJbkcabK20238hE27q8r1cya3K3XcmeEXRBb0cAI5Pi3zUF4h8m8D7kO/gAmvbzZ8naFPBPs7cWKzNpNrs2bp8EA9YZ61kI4hZ7CBgnDP9djC6CTKfHUUQRZLcCbKw5p14VQZU6ZIzD5cIdlpvB3SLSMKGfnmNkf0P9Si6f2G2x+tanXZFlmeeBX4ukINmxA4URpQLN8Adv4X/gKYZyGQKYw/G7bRNu2LpfWtH9UaYwGhEq0LEY8vWAiuP3JLG19w1q+IJ57daxnvp+2rP4tK07F4BNSXYes7E0VN3PkQeJaj76WJusRUusBb8df3heXnQVow/ulTxxJ6HruQLva5MPhI0ZsFl4sD7hXWE3AFeQ7gJeoLJerL82i4Qaql1i7d2pfxedcf/QcbvFUxmUnYEsPrlRB+qWbPQD59wt8r/PiMyFV6YpQtG8+VdfZMAEDGCISBlbCjjE99hghUV/FeHiiGukj9eoeIGHr3VW4nTIR2qQp6p1F8tNQm6iv5TWYDe6lZrc0H0aiXcWiEE4F5LXgLrzB3cNUSrxUSfcwB+WcZkrn/SMUmkdy5mxfcU+SKlja8XtwnI7OPupf/akBJJQHhn9sJz5r1gvwsbQnY7szDwQp7td8QQVu7lb7jgsZgMwaWnfEt3Wc027O4VNtG3bQzE8XeZv0Xn41gTSNaWcICo+mNM3Kw+psJhrZdb9qL567i/sI/wM7cmDa36ZSKEvrcqkD57x7lVsLps0AwxIp8NlaHKiRtL28o3qtH1y9y7BEiI5f3XvVjL2Uq0jTVegPkkmqSssoKj/NmNGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes (free wifi) and pricerange cheap; 'hotel' was generic, so type stays null. Turn 2 set parking yes. The user declined the system's proposed hotel, so name stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 128,
+  "out": 256,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000166,
+ "latency_ms": 2069
+}

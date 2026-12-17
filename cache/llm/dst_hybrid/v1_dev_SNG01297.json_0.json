@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange=cheap, internet=yes (free wifi), and type=hotel via 'the hotel should include', which the guidelines count as a hotel-type constraint. Other slots unmentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange=cheap, internet=yes (free wifi), and type=hotel via 'the hotel should include', which the guidelines count as a hotel-type constraint. Other slots unmentioned.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSrQcKEAgkGAI4AUIIdGhpbmtpbmcSDOtkpFf+gBBbmg14TxoMJW2DHmLl8Z4YTl/+IjCjCc4TRDIm6iDVZKllM5dVhReAbU6/PEMN9HEauEwczXwSOFQNNcjnUlyFTzQ6hrsqygYBSUJRr9OM91Jf5Scw4NPx+Vn8VATmFjrm2FkL68NGV7rHhrParDnAapduZeT2h2H2EGWvXI0LeHCrNuQMIHf7kB1mg17HTUpah/+b8UaCYexYMwj0dn3n7zGS+n/gnefWtauGxQxt2wGzxxQJiFmacsJUaFqzi3s3EI+3jFaVusnIyQS9Cv8hEoU+/V3w3ksBjcRDYcQ2lhoBgNTUhzktTCYLPEdT6ReJMY0c34lkvQVYOswEeMgSMpt1X5Z37a/mihtUi7vKNjDuTENQFce+dJLuiR4Bl+crt2I9NmIHZbBmxFxKw39G+ordVI/jzGSisQqEUTJ5xsFFglDKUuFTxv2Tksz8CXa0hr61aDMoBd9Pl134KxhkY7YclNu6LgDDoucx1M6uGL2IdDKrqPAU81wJft+BUfmbQbqosoV8qx+57aCXERSeq/62C+v3AYbkntswgjEM+hApAGxLVqQTP8EzXVTIUMtC/U2PJ6ALOPJVovG3i1/MnBw1cYj2VRdxxm3+jvVGTnh5baOM5+4uKrAa5pQzrImL249mBb7Mr5HgKiwPr6lIREcAQjOMItd302wye2nCpJ8u0mUKiBzP/lSWRBNz5LFzWG55e666mFWlRD21lwQfikh0p8YUYO8YhvI+/ivg5yTns2GrM48ExSBxfquRMC/ZFVVnFahjIxzC9jOKZvULoL4x0kT4zqkrNTuaqnSp6p6JxxXvQf9SW4kNG1IOKcvejXzF4Pp+h6OpSL3rlFz/U4PUu135ibsfGGj4ESyUIdU0jsxMKAczBoTf9K0OVaWFDZ95rLn04nvrCga49iW4r3kPtsJYn6gBTCoq2slOxUFw+7KUPuNTDpRxIfoEG113OmoKLEAJC2kbppzTibXY900E0turZ0mBiDWJnXofaVjTwGInDInwDFPhpIG2IDbIOO6dOfS2mJ6Bm00+YWOhs2gn0eoyHy2wFvZcDsxhCbr0FBYM55vCiMm6tynM8jp1AbANPOi7kKYHX4cIHoZC7GZAkU9iiRdYi53K8rn6s7VRcsew7Brtd5Qp8pmc8lAutI2kFYdHErwJTTrxSkLy3DcPSiVmLvY7TLFTrYxa7AZqF5tG80k8ysnjvI/3qOCyUBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange=cheap, internet=yes (free wifi), and type=hotel via 'the hotel should include', which the guidelines count as a hotel-type constraint. Other slots unmentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 162,
+  "out": 261,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000172,
+ "latency_ms": 1888
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange=expensive and area=south; 'a hotel' alone is not a type constraint. Turn 2 accepts the suggested Lensfield Hotel for booking, so name is set. No booking details given yet.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange=expensive and area=south; 'a hotel' alone is not a type constraint. Turn 2 accepts the suggested Lensfield Hotel for booking, so name is set. No booking details given yet.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSrgcKEAgkGAI4AUIIdGhpbmtpbmcSDKMzuA+VrAU1GEgBrxoMa5rR8f+twu8nOqh4IjDOLcOV2249m0qC8bWaS5TBNRnsoKAAB4COzzXgTNkLY87TF3Bq9Dpg9z6Ve3TZzMIqywb7fFpHpknqUh4KvAPODbZUwSjQ8DnalMth6Pk4ijmOr7WBgtKG2uw1iXfROac0tY+WQurC8tuCL8Wu/Jo5Kaxb29sTzacNWuRURKCsffeJonuh/j6SlbmOS5j5sM68cwBnoToOb6dDvFTno/rqCAmsDp5Fdy7z5F54i6Z7Jc+rqZrv8JCa9Dp/Ub0WDmxO+zROkmzBwP9yanU+KQGR4VAckcUbeBLDrsGpB9V0wnaz/1OhzzjmEjKqC1bjFpt9UC2+VzGD5lfbjb5bn6Z9mxi0WBLNFTEsJRdvm7V5dZE+eU3jvrnU6UgV34UsU0wCRHv9aZVyQAubLqOaMMjZBovNl6Y0fjwo90triMSuAubyBb8/xeqCPGT8+C07GoJxz/Z0oIZjAVnBoYPBW95Gk6J/fYXXxs1IWL/qH0LlBh7BGDSjcT98Tpju/xeEx+0UBqBHE3pN4mU+BiqPBTCf8mQdw/DDeD4wkBmlqaM9ZnabQ/xGluAC2S20oKByQikmbq11/Kf/O7VTP9S8qBweqmXBOCH+n88xwCgckSwqv/XbUiBCRWCNByBtl2sx73Xcigwc6AZO7RAmEnqC+iCL14GwwReg7VxVsZ7LsB7E6G4rg8EAKFsv0OS0HvbdsmK+BucXdyQBlMHCbD04MXuHg4vM7AZd7nXOju6Ke/8YuuIcVDrPU6/LPb+W+UJHXHUnlQTl6AfjIhehMV97epIzU5IRPHTcHOqL0rZmu3nixi022hvkuXNSBIEfZRO1uR8rfxOmv7u2wjzuraTuljXN8syVS4m8DXMYa9vYBY7Yq9F+0j4qCtOkyQGMw+j0Il85nPQ6D0xG7k//ammN5X7sdmsUEnE1YnsYzW3h0JB64ex2VEoXKJlWkZ7NLdBiS0OpswW4dzJtVVA3FaUdGsEnldZcgNzvPpySEdzHtohEexTNKtYHt9x2/iJiJA46GO9FYP/d8YfhjEnfX8cjeZMZwDT61AC/UKzFsBkyQS7oK7zUPL68uqyM78muvhSQKozWunB90MNklSunpBFUYrkhOjr3tLbbt+WewKdApPB8vmv9mDKstvauvRDje9AFyEMq353eIYPcQE23TOdQBqdOMBBHsBgMrnznyB4baeMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange=expensive and area=south; 'a hotel' alone is not a type constraint. Turn 2 accepts the suggested Lensfield Hotel for booking, so name is set. No booking details given yet.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 277,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000174,
+ "latency_ms": 2006
+}

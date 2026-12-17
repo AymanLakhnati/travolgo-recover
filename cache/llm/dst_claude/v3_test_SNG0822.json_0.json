@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 expresses area centre (city centre implied by 'centre of town'). No other constraints stated. Type, price, stars, parking, internet, name, booking slots remain null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 expresses area centre (city centre implied by 'centre of town'). No other constraints stated. Type, price, stars, parking, internet, name, booking slots remain null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 expresses area centre (city centre implied by 'centre of town'). No other constraints stated. Type, price, stars, parking, internet, name, booking slots remain null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 65,
+  "out": 135,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 5678
+}

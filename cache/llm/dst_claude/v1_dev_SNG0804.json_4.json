@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 names University Arms Hotel as the hotel of interest. Turn 2 sets bookpeople 1, bookday sunday, bookstay 3. Turn 3 changes bookstay to 2 as the fallback after the failed booking.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"university arms hotel\", \"bookday\": \"sunday\", \"bookpeople\": \"1\", \"bookstay\": \"2\"}",
+ "data": {
+  "reasoning": "Turn 1 names University Arms Hotel as the hotel of interest. Turn 2 sets bookpeople 1, bookday sunday, bookstay 3. Turn 3 changes bookstay to 2 as the fallback after the failed booking.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSxAgKEAgkGAI4AUIIdGhpbmtpbmcSDMCOe1eP8ZbksZ3BgRoMUrf2wHIil8895hmxIjAK3rxv0QnfoJt6uDbCYchEP00AQcJwyKHse2H89sY7xcKwMGg2Iroaj6rwWZkUm+sq4Qe6k7DfGbzv1fZtyNIb/R8Jm+LvBEaEhzWFnbwDWpT2g2+gxsBptDjUpK5NA+rtXQPAUQHxsxGWUDoR0CBF3pQQK+VS9VvlqYWvCUr2PNvpHmA+CrmEr7RdwlO+t43Yzi53wogYRLXy7TPmrh04Z6WmehX/1eEYl7+1Qgy9aihjx77cqbn58UAzkWmE3qKvmUdukUshY8S2ewRpjSX+aLFg1X789XlnPkMkQLNzBJdtXlkQlk2Pis/ggvYrLjerpXxcj1Bgy3w+NU+HB7FRY6RmXAqm078mn08RdQPovM8BeaZ42SPYljoDVWrC+VgEpy1pcbvr01KXwUmU1iaP/g/ftUlHFWrOHFhaht3oLb+eWDNERmXmNIZiTzgHHF/ADkUMqJzi01MSpPuliGRnNPW7/zEZ7Ucmy18zLzZuEkPpol8hql+P9TkI8uDeqBxNbZMhSwqqQlFU3TYxOM1wkUsVxnSM8D9QB2xApO12Yw/R4/3J/XUAGjIxqx3H7AXGs/onDELRqDtBjF+1cKNSTb3pDK8R/l/S2z2N7M5iV1smxpsQrx6A1QdQhlSM1ZwPX34gh3bdz7k+8qSfYNQo/fAA+VbtCeHQFHPC48d6VeLi2Q32qaQy9GjnVKQnqReTsfXU/tvaNsKJrM9S/90KYpaczUMv1EAweJGQd4/90jVzZ+xpT3kw/ZBLG2dpFxV0VhWbWAMC/ReoKAr3nmsvEXPUJkCFjsMmTmiPUJN9WMnMqyo5GXvz6aOT2S91wcEFrzKsmbq43q98tSNZpo/O3IZxx+QTnN6CMldWifV9SoVT4iX5U+oyFzsIIx0fB9K1W3iX+HBCOVdriisOBzaMApbqIYdUwIQxjRSnsV8/OWBiHb/zbgOEt6LA3rXN6BQ78HUMmw0NaUqsIE3mvHWN4Xi1SzpslAvWk7m3APYO5alQXO2RuP7un7mUMVIj6vKy+/5siT9f1IHRnHBFvmaGQ4fzN1jtaNaiwbp2scZR4oejKqkFQNZ01JBItXspKK+dlhn0/tv40rAcRROmBFMEfhpFdl+CoSJOp0MEMW7v0rgbUquwtV/PMJbKf0IHzzbXBQ5jM0FmZSnPaBR23qAv9mv1NWHWd613bkC8TXfK7BJ2dSggetu5TSvQ+yj3gSYsDWwks9c/Stvv2oAF/FCL4BcOjXeDy9qNmNVSpvAAz9kgFNPXiXv+nONC6vAXhxDhYbczOG1TzR7qKaEO3zhfzHk24R9a6vzZsj55eA/cm6vaNplH1PGTR7okUUhWf4huL75CYuEXOwC3Bb9iOHyKf1ZYZ0bQH3xO2ebkv5Fu8OPaSxUYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 names University Arms Hotel as the hotel of interest. Turn 2 sets bookpeople 1, bookday sunday, bookstay 3. Turn 3 changes bookstay to 2 as the fallback after the failed booking.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"university arms hotel\", \"bookday\": \"sunday\", \"bookpeople\": \"1\", \"bookstay\": \"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 198,
+  "out": 344,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000215,
+ "latency_ms": 2406
+}

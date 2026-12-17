@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 3. Turn2: internet yes, price dontcare. Turn4: pricerange changed to moderate. Latest turn asks if they are guesthouses, which is not an explicit hotel insistence, so type stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: stars 3. Turn2: internet yes, price dontcare. Turn4: pricerange changed to moderate. Latest turn asks if they are guesthouses, which is not an explicit hotel insistence, so type stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSmwkKEAgkGAI4AUIIdGhpbmtpbmcSDOWAhBJ2UCMurt6pYhoMEqXqBEAr2zUW9ODeIjD+4tVPqY/dioCXJtJnEnV8Aw0B+pMZOGB7ZryvrLvyK2CjZYhRmVUYiXIEFUd0eBsquAhb9lG8u6UzXXGegSXKp6b0HlHDNLukICl2JkA5nDmEzj1N+E/IvyeW8+xRkZ1zCEA9kOeoeEQpbMKH6k0RYSSSijojasaAB0QM5uhXQts8SeE+p9I/fst8/wCAJlTLE2cErv5dlYbFWn2G94AT/uRo40yNlsrQ3W6KZsDFaQLds1DESL1oV8gZdNvmTixJaEYFo8VSvFCLITerXclvoUDw9UvIIkkd+U/Qix4E/g7lgbMGt6df6fSRzzQ1ZaTNDC4YkTdo/+VYTMYygpwx4nV742RhbS9rWbE7fnQ0fkm25trN4ErnDxhy/WaOQ6gwPH8DNMxAouDPapCA3BMlzh9ZimuiEWFTJj9dG7J6vpvvrKLI9nDiOtsffnOspkNgSqpm/ZINV7IBArEJdtFoA841Y5o/Hsubswe0hUiL2YDAkkrvjc7eiEQo5ZVxhN4l0g+TKBPwhDAYon42/FzxbsiZ4U3sPVG+5AbmGPM4ms2MQe9kcskuzh9UAHiYNi9zzY+FUqaPo0YZd3HQvA7BLzuCtrFpvQ/hP7IQn27V6XcS8SPGgGYe26BFmpUKv497NkxjhIjbNYQhea2Z0+RZR9nAFeSexl8yiOs+RXSFTypdZFyFxcHjO9SJ5fp77LONKzSMCicifOFx0VzLB6JKEUR5KviRa/lwysly6rll2j9gZypQkUEul1fWVISQiTN7MRp03NkzZqVhOSWnIoBKS+luzMD9eQczZdB3ZBb28TH5QLyJkBOQASORfYxkiOdbDNJxK/qG+yPGOe9vs45lKoRK7TKax9/F8hhgoPR3oFfzfa1xMcXr4xdLPIdAjU/ULTUTtTBywCBo8617IQOv+vbGYUvQjzCsp5O86I2Va9Qji35QziudrItESTGpewT1FR5IFdCmb9zB47OABGnIs6a9s9g4JYeR4bFX/7kDaKL+kD0GX1wyuP18V8CqmoWvIfKpyW87+tDZlOpumVzAMszb5bB78ioVSBFqWGiyYsLbonalWJwnKjKeOW5lV866Xvgb0k2Yq6Uq+/VRhqq+6wJjRxvYxeu840fn+a3HomRtJAvfZuSfHwT2PgiZ0wtHgdxclHEPczzAzVl+3fMUgX6Xo6HrSpNIW/wh5CoZgT8MYu2SjeIh5FHnDRQ3dnfXa1C76zibrxV7nZ2ysU1AlLJ635boR3TCYkW4Vvo8JuLbbR17b22WcaH9dOd6Rnd5jnhaqCt3uj7ffHl1MMbU5lpWm57pXcwIzRXGgfBk0wGW0ZLCvvLydoi3tWXCnK13HKbprwXuqakAZwtHz7/FseMKypqdXBc1kLnRFkSupncP+u7B0snSvRbHJe+QctsdH8hIHN7HOqsjKXjj75XDPnNvrRqb3JYB90sC9A+9/siGVc3CnAeweWTm4yIAmqH5Vs/NsoUwBp+u7/DNXu+evpIjXT1lgvwWgxAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 3. Turn2: internet yes, price dontcare. Turn4: pricerange changed to moderate. Latest turn asks if they are guesthouses, which is not an explicit hotel insistence, so type stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 292,
+  "out": 356,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000232,
+ "latency_ms": 2355
+}

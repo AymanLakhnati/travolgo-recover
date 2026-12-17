@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants 4-star guesthouse, so stars=4, type=guesthouse. Turn 2: area dontcare, parking yes. Other slots null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants 4-star guesthouse, so stars=4, type=guesthouse. Turn 2: area dontcare, parking yes. Other slots null.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants 4-star guesthouse, so stars=4, type=guesthouse. Turn 2: area dontcare, parking yes. Other slots null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 109,
+  "out": 139,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000104,
+ "latency_ms": 1319
+}

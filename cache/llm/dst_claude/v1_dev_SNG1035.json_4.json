@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse, area west. Parking was asked as info only, not a constraint. Turn 3 user chose Finches bed and breakfast, set name; booking gave bookpeople 2, bookday saturday, bookstay 4.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse, area west. Parking was asked as info only, not a constraint. Turn 3 user chose Finches bed and breakfast, set name; booking gave bookpeople 2, bookday saturday, bookstay 4.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse, area west. Parking was asked as info only, not a constraint. Turn 3 user chose Finches bed and breakfast, set name; booking gave bookpeople 2, bookday saturday, bookstay 4.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 173,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 1667
+}

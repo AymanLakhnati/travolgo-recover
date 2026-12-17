@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for 4-star hotels that are moderately priced: stars 4 and pricerange moderate set. Type not explicitly insisted on, so null. No area, parking, internet, or name mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for 4-star hotels that are moderately priced: stars 4 and pricerange moderate set. Type not explicitly insisted on, so null. No area, parking, internet, or name mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for 4-star hotels that are moderately priced: stars 4 and pricerange moderate set. Type not explicitly insisted on, so null. No area, parking, internet, or name mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 48,
+  "out": 142,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000101,
+ "latency_ms": 2985
+}

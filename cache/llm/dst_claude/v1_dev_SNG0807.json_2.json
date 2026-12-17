@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange=cheap and area=east. Turn 2 asks whether any options have free parking, a question rather than a stated need, so parking stays null. No other slots set.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange=cheap and area=east. Turn 2 asks whether any options have free parking, a question rather than a stated need, so parking stays null. No other slots set.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlQgKEAgkGAI4AUIIdGhpbmtpbmcSDI4p6EXFeG/xddEFphoM134cKHOXMovkncNUIjDDcrMB3XD9fhBKr5Ey1EJrVswUbhpiS7ZV9P0ToVbNo3/DSiKpaoleC9kb8IXShwQqsgcVzwA7cKea98R1WBxkMTpSPof1iK6N3hPrrEyOyYZfVzZN6Ntfr6wJj7nbqVpaHbGgBnwuL0W2+4gAHE+OV8DlCS+0TxR+Zh8FPAFhyd2SH+m58ZQQIlOJwEnv3DUk25nMmUpAIVVpAPrEUztT/8uEWon3qWJjl6ZcC2NGo8LHg/lZG2N3MG3FFnZTMT4DQOQTLn2d4NatqW6Jc5Xk2Mj/wxxs47F43MCFZP19BE+IYlzM1jOF6vKOIzqlHaAIPm8qjfMnOZ4MaWol6izQvXcBVxioH8Imw3ZS9cYW1/TzXRLq0dgXkAIx2aMzar1LFifOeWbYSvPM0mIgQ+0gzDwExauJxmPTHBiCbRjYOm9rqj8noRW3r6e7t6193aSs4ywCOIYPhCHYgoej1ZIVvly2R4Qw8/BO2OUK9MBTqj5fXnOyEGHjTzcYd4poPG3B7HCIkQRePOmxy3esgw2hKgBOOv0Vt/Z79A/+2q4wGftNfRv3jso22pib4q+YiJg6PAaGR8GQoYXzOTiUFGpq8RcVnA7IFgyhW9DCXQwCG7bSHbaKELMN5N3Jri/QRXUx8gonCGL1oFcB5gGiEQxhyP6ZbOwihk8e5EI87H+t/NG6bFV287NVLEBMuvONLcnMfmCmnznmnv9BPdJoA5aqUZ3gAZrm0nipEw5cCfrwLhaxonLh7PZZkmCfp7tj/FzPmtO3svUXDxTlh43gjseUDva+949TrZFhtCUy8yHhEUGb1dORrIik/nW1VUNwRFjrFHtmQpT4X+2LosEbT4iWMMwGx26ABofsTd5NJ2vlSMp/Rht6hD5q7pi8NMSRWQTQOXyGN+wGJvmo05Aflco+ZjlxzUnY7JQaxlZ2RwR6V0TmyRSOvxZVy+ZfwidJ2NHVozxR2esTLJhvUJaynV9WDPJ1hZxWtpPnqLB9p/et5mxwzV9/m/b9FnyCXstJgBhGTei8We5LiEv2HwYc8PO6QLA6nAsEQa6f73TTW+f2FmB0YfSbuVsgYaZP22UCibogfQw2v9Eyvtr7PayH053qh/oN1OXOtNtcKWEuDX9BNFnO3fSRFvokXTOBkuf3BhNtqQMLDWKLG+KOhr/4UKeXd9C7BI8uZNd21jOfbeLafqEm2PITBWNLMOHMoPQqxNWyC0pTlu0GHxw71nMI8MK2pimPprXj/r36wu3/TRsXnDGEHcS/S7VAy4q9cCMwLrg+o0BsSAThiGXcbf0USIQ69b1wQ+KtwXppqmG4bsHR7bFjztjKGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange=cheap and area=east. Turn 2 asks whether any options have free parking, a question rather than a stated need, so parking stays null. No other slots set.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 110,
+  "out": 276,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000172,
+ "latency_ms": 1972
+}

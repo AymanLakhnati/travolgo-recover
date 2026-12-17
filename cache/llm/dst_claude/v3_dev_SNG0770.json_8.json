@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 3 and pricerange cheap. Turn 2 set type guesthouse. Turn 3 changed pricerange to moderate, kept stars 3, set internet dontcare. Turn 4 focused on Alpha-Milton, so name is set.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":\"alpha-milton guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 3 and pricerange cheap. Turn 2 set type guesthouse. Turn 3 changed pricerange to moderate, kept stars 3, set internet dontcare. Turn 4 focused on Alpha-Milton, so name is set.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "dontcare",
+  "name": "alpha-milton guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsgkKEAgkGAI4AUIIdGhpbmtpbmcSDIoS5fCOD2K9WtIdSxoMUXvNfT174GGWSK4eIjBQrXB2yRU6tudrKhMZAfUwd4LxGULRJtcAZBV875YVal5rJMBg4erUfGNmahk9d0oqzwh7tZst1hPhA9mkKMFmKq3V4TvjVw5KDoOO9B5U95oBuozVinc5C9OVLgseCn4Pw+O1t3YcG2Dsf9U2QDZF/eEkG7N0zMinM1lcuZ4OJfcfluyjncQo5h/s8xufc8JquThZcLcE7DMUzXP+1Q7+TMIMCPOSlvIBozjxqL6X3AysnbtimFOxpB0u2frL3k0uNCmDBaI9zVNtk0MZ7YM3obizeVOsgh15X6CYDc6/YIlAE59yJIxN8eoFVcSI4KhxjRKaM1ePDxfmx21p+lPHZWIFRbQMxDWB1YJbOFuwxCARE5Y5v4tp9+si/PX8yDac8qc4VfZJmxX/nq2tvy/1NMWlaYhWPkn/ALDtJReKaTMdmsW8l4eCTHCruC5LfWb0IqsJD/k/0PQsDERi880drV9CfRmXRt5FNmzQdzLH9mVZ/iaG+j8q73VEXhcw85azHCt3DmdbW4pru1nPEfqMrxXzfpuN6/+ncCapvyaIeKAwNujYGb6ThH7qCiDtXXSyA748GTZlpnYPgb+fYX753Dwj80myxw/9xXgYR6x8QyYubbAFARlzym8z1WWhLl2usEOR7+kpWRPz7f8+lOIFzfhgj0qzhInYlHdyvBvBtUhi19ba5TH+u1hftBfUx6ZtyjxavBEXEJJrpW00yOvMaO5BBccJ6xfwjbTqcY7RrpTdDAX2g7YlN9Chiy6KK3nDqUcvqSU9FSWJHkMh/gzBPtyy/BtfOQDFldh1IRe0D0XZV+52BqGx66QdOebGW7I8Za34CFpeVpEjGEDwfqK5jH3+kK7y297MCNmmTmrUcO5Z02QJto97nZ+vXri2wzvB/o7amm9hlM26cckrGK9H6P6cuHM3uyd9P5lFqEJ8syX154TILFvQCN8yx6ZJXfPTXPh6dszGNMs7N62awKqlrSbrRkBJ/34q1scIK9miywaA6gMUpPBmnM8I46mRkH5OV1bAVhaKZJOdIKaEZrpn+pHStNb37MFlEZz88vWIGaeIVKl1JpIV24yTfj51WVS7pBo7YTiFP+PlU14IzGLakREgJ1VmFsTmRcOo92L65DhuQlxf+LEcOdiS1K0nfcKAugy5Enb3KnlynvwU4Y813d6S1lbJk6utxs8lCFUoxGkmI+TYNZ9SX0qXTGQQEn6hKFJ8kMr+nOczylZetiaq5Xc/7Dlsj04sbKoogCzf/MwbuNAHhxlszM9wK2Rcfk2i39ya85LbDpUflEfeSLIWiZCHAdZ4Ht9LzqfkQwmIeMhnLo6iP8Bg4otVgyOMKWuuA/sDJYJBpFoICQHh6UTrQifZiHwqK/mzCi+l74QIaogzdheWCqNDO863Q7XgYTvOpcNQnldMWJ+ezIKYkztEBpaFG+mCRM+iyAOjpTKy5VIf6iIZOsC8Tvr2pVwZLvRulVjnUXy7xvEAtDTVMa1wwcb9AIUCutg78X3X5NvnIyOhQbqqdRdewSRY4BcmnpRS5xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 3 and pricerange cheap. Turn 2 set type guesthouse. Turn 3 changed pricerange to moderate, kept stars 3, set internet dontcare. Turn 4 focused on Alpha-Milton, so name is set.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":\"alpha-milton guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 288,
+  "out": 402,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000255,
+ "latency_ms": 2582
+}

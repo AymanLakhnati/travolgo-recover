@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"USER turn 0 sets area north from 'north part of town'. 'Nice hotel' is generic, so type and pricerange stay null. No other constraints expressed.\", \"area\": \"north\", \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "USER turn 0 sets area north from 'north part of town'. 'Nice hotel' is generic, so type and pricerange stay null. No other constraints expressed.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"USER turn 0 sets area north from 'north part of town'. 'Nice hotel' is generic, so type and pricerange stay null. No other constraints expressed.\", \"area\": \"north\", \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 86,
+  "out": 130,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000101,
+ "latency_ms": 1434
+}

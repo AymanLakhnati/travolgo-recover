@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north; turn 2 asks moderate price and free wifi (internet yes); turn 6 asks about Ashley hotel focus, 3 people, 4 nights. Rule state is supported; Ashley is the user's focus. Type and others not expressed.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area north; turn 2 asks moderate price and free wifi (internet yes); turn 6 asks about Ashley hotel focus, 3 people, 4 nights. Rule state is supported; Ashley is the user's focus. Type and others not expressed.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north; turn 2 asks moderate price and free wifi (internet yes); turn 6 asks about Ashley hotel focus, 3 people, 4 nights. Rule state is supported; Ashley is the user's focus. Type and others not expressed.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 455,
+  "out": 175,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00016,
+ "latency_ms": 1769
+}

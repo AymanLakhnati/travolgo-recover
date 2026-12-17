@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for 3 star hotels: stars set to 3. Hotel generic word, type stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for 3 star hotels: stars set to 3. Hotel generic word, type stays null. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for 3 star hotels: stars set to 3. Hotel generic word, type stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 47,
+  "out": 116,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 8.8e-05,
+ "latency_ms": 3219
+}

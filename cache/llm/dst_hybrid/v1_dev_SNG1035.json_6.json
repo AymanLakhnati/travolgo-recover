@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area west and type guesthouse. Turn 2 asked whether parking is free, which is a question, not a constraint, so parking is null. Turn 4 accepted Finches and set 2 people, Saturday, 4 nights.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area west and type guesthouse. Turn 2 asked whether parking is free, which is a question, not a constraint, so parking is null. Turn 4 accepted Finches and set 2 people, Saturday, 4 nights.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS2wkKEAgkGAI4AUIIdGhpbmtpbmcSDAdvz91k3ZcISaSkQhoMMASFsRAHdj63DPFDIjCZNTm4UkN/IiEvV38dP+MgA6IMxtJP/ehRvoLrldiwLE7dR9g85S+PDPq2pS6uX3Uq+AiXZtO1FTJQqMSgYa7AzkReduNt2r1ezFMl6dfN+tzpyOOYO6TX8Ydtco/mgaoSfNTS10bA/Ug1Ds2N222ki331xQ0CKNnWO3jktsoA7XF5KdqrLL8w0IksrXo5mGhFKyD2nOZ3YN06MCFpwRPfV6m1RpVinDJUIzDqag2IxIF/LgEZMfR+IjI9/F4mzdrMJn6ra00hytYMTwxDgcHiw8nAQuDwglLA33hK/QcgPU+KF+S3EKWM5Oo07jylcbWjrRxhIS/uID2hwk7Mwfn9/1/SsyYgwfN5sFqXFR87kU//L6DDS14opJUhpC/9RGw2kPzWQvaS6MDNnaCInb6WeCVdg6VgDz3Y00L31EPhgd60p7cRw8dpmkqpl6Hgpd97A9YvgLMLhFb+GjgB7xl/BUcP8E7iVEldB+9DfA5rodtKChu1hy6qhYQMYrotejTPg5k4D9GWK8p+bFjc4nFQGGCv5EDDVb0itEwqezVyDY/M3eKo2fiCXKz9iTZiq5WcR/8raUPo79ICd8u69XPqE5NEUA4SZW0tKBUKInFs/3hI1L32u3x9/oGBv/vcbUxvCi4Q3Qh/LkPJ2sdiTDpwjWxZeUtCxUNSGkBVtvSkeE4gI1ppxxRoZrO55jlc8RDoIHvaeh3PjzlwJQ5mG/pSo7GZ87+H0ZRUeLlMEBGEOvZO06NeKMmD/h+Op4twEdnnzeZm6NKIFC+H48aLgYomPzQFoc3fyMTn7qA2LHXWO5XNKkoFG2IDAsat55J+rZwKmNnGzfAJ9ZBb6uckB6tt7lKCrddUykIucX2e53v/cXDcD8HViyynoqzuKu3/kgVYr4hhGqUkJRVl/i9cQ+Hsz5lH9ExlAGo+ELIli5VLl7/ds7hWstEK0/r6zRSq5H237Lx9kI2zpyYP4GsOCtCH+YmAsy26GzqFwQVzjAhEptDe4NmSDbvhbu2x7P92k81OIxY60lnorBB6YUJJE1nK4cW3XMvrYQ/d8w6XOnaYBLjhgUU0YSa2r73vKXr+jFG4A71yU7oLbowEzuFCVYbe/gkyp2HeVoLQa/KgZgCsB6fLxVVp+XmoWILu4hw6eAkWepbP6Y6+3rD6yh62Y1I1POuNfGRSnHGJHDpD5FSI7+MYZ/NPwjV3lNLLonJ3qm/APweIxwS3owFnV0KJ1i1wVyksKCrrE2rBRoyDv71azmhZXptYNVpCwdT5ORI6iAEFETpGsU6yG3lySqT1jc5y3dMV6hGlFmkfciCY3KWVnulzjYSvEyLjOIoTiwrSElX5bYfj0uPj0yzwS5A45vDffVMKhPNg8z0IStIp7EO6DgpGD0cS4u6iLFyc2H0SUIxVlGv4VAsLxbhlh/+4yPoFd8mc0HjSsNFzC0DCZP9M4n4stPwmKBf7FmG+LQxHVnNKXE2yxXTCae2VZX/UMFnb2EuUZPqIHMUizRqOuwxgckzMDDOIyim/3rdGvJYVHbiYYs7EGvAaSpU4bH5kX/VS62FLpb8a9a9M5fR4R9TbXgMP+yBVq1OA0gEwGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area west and type guesthouse. Turn 2 asked whether parking is free, which is a question, not a constraint, so parking is null. Turn 4 accepted Finches and set 2 people, Saturday, 4 nights.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 490,
+  "out": 371,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00026,
+ "latency_ms": 2221
+}

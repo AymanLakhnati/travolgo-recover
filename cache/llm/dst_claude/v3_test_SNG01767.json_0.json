@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set area north. User said type should be guesthouse, which is an explicit guesthouse preference, so type guesthouse. No other slots mentioned.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set area north. User said type should be guesthouse, which is an explicit guesthouse preference, so type guesthouse. No other slots mentioned.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set area north. User said type should be guesthouse, which is an explicit guesthouse preference, so type guesthouse. No other slots mentioned.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 61,
+  "out": 126,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 3289
+}

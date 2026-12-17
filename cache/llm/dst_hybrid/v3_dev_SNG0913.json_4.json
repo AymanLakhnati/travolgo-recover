@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: stars 2 stated; 'in town' gives area centre, missed by rules. Turn 2: parking and internet yes asked about. Turn 4: accepts Ashley Hotel (name), books 2 people, 3 nights, Wednesday. Type not insisted, so null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0: stars 2 stated; 'in town' gives area centre, missed by rules. Turn 2: parking and internet yes asked about. Turn 4: accepts Ashley Hotel (name), books 2 people, 3 nights, Wednesday. Type not insisted, so null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: stars 2 stated; 'in town' gives area centre, missed by rules. Turn 2: parking and internet yes asked about. Turn 4: accepts Ashley Hotel (name), books 2 people, 3 nights, Wednesday. Type not insisted, so null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 461,
+  "out": 184,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000165,
+ "latency_ms": 1549
+}

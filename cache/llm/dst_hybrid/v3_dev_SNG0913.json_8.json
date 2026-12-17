@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars 2 and 'in town' gives area centre. Turn 2 asks for free wifi and parking. Turn 4 gives 2 people, 3 nights, Wednesday. Final turn accepts Express by Holiday Inn, so name is set.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 2 and 'in town' gives area centre. Turn 2 asks for free wifi and parking. Turn 4 gives 2 people, 3 nights, Wednesday. Final turn accepts Express by Holiday Inn, so name is set.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSuwgKEAgkGAI4AUIIdGhpbmtpbmcSDAHjG8iwIk65H0CPYxoMb1p2IwWEa/XbTZxIIjBUD61BOpS+MVqeJXIKSMiYY6ObDMwRoRlDuKj8mlXSDrMB262DubhO3FNaiIqlRX4q2AcwJLOVax1lgB7j9crzr4nq8pJ2KRHyA5X396XyniZEOV4wrIepPahyI3Wve+q7Mt2eOLdtn48KubW0WY59gYimrEHtUEGLygLGsXF0m02zf4W9vEuByUowmt0Ixok82iIx4mJO8rEC6oY+UvOSPq+YGq1ytKQzoQ1VfHbIBeyvYKPVtHvBe8nwBg3kiPu5+tGgrvZzVEFe0v7IfEDYfplQX/NT8H7bidNHdwRYmdMXL/PALjB2sSBUsskA7rcaQm1AAtHG7SJ0GVP36Oi6R15UhLg6UNsnfKiARukxpybc14CcZ5La6pPP8oeKrWyWBbf1Z+y9wrbROAGROCoiFTfaGwCTLpe1mi5h/LDR010DbF/yjo+5fCRNfBblOggFw2qNc6EjnsgB/wWLqCQMZppXlnakcFVNohOUsvAeFgQuAXZB2DMk7UJXQFhLXNduhV63TzfzoZUFQtGxDwLX+7HAlEI8mBG5Hish9yt+1z2Sheafpg9IKp/P1O4fprWxlYu6xnlrrHjCoHNRpuVEtsTmukCwMMm51KUWr/d7PEFC1kKHFxPOBRJHagGZwaD8v4q/rs3TQ5kCKYiK1b65HdIJUmh0CYHLuo22MWH/IOldLDsDHz5ZUbafnc6k7uFZ12qtlvoOOk1oQW2VKuQXxIHsAJEjvM6JlhzJhYDiZ43fjXiLgOOx8JM2i6FqLMpURe1QBcwoMtx7Si4SxYuEX7hW2vFZxCe9vqvRZdhxWyJJ6Oi6jn33RgMegzbsF+YNy7sTobMipbSQAzXFFsUo60iHCkwmOUzYgw02WOzr+Dwc2Kk5sX68nOwjYIRhDpmQKWe4iCfSsz9wigd3uhEEzQ9D2tjoULaMRytuXiUafYzjBWOWZh3a1SSzKfOixxguGj6bWWRR8V3cWNc76GqzVbdp/KKzS2EgLp3FuMOmCnmyECjzj5UI8IfJZ3z6MnFs4hUkkoCiox+6jcT8avxqT/U1VGZheosIFLGZqhQaA2AH+8BN7LQfQ28BMVzq14BLAmwnudfUqCLJMLWk1KfmZe08skbluzaDR1HVtIjw1FrUKvDk9w6OdIMzoM2azmhCfq6wj4SlcKPx+s1usBEYQ4AqzIzDtQIzKQ5ozHEh7sVGdLf6J0iAIlbLLbke43G1ajvWVLWqtN2JQQ32/do+2GOYRbZYc64f4LZ4CxNNxK/6pUgcFBoi8tYnFvafQu+K8/VKVhXkiDXY46FdFo6szgNooc4OV/xSGovbnYnJM6mhq3F5vP4pYVbMFbyn5LmDG8I+bAs2b3j22C8229B20OuxQwXOtkyDQhIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars 2 and 'in town' gives area centre. Turn 2 asks for free wifi and parking. Turn 4 gives 2 people, 3 nights, Wednesday. Final turn accepts Express by Holiday Inn, so name is set.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 372,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000267,
+ "latency_ms": 2175
+}

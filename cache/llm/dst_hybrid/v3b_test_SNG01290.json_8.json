@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3 and wanted free wifi, so internet is yes, not dontcare as the rules had it. Turn 2 set area dontcare. Turn 4 chose Gonville with 5 people and 2 nights. Turn 6 changed the day to sunday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3 and wanted free wifi, so internet is yes, not dontcare as the rules had it. Turn 2 set area dontcare. Turn 4 chose Gonville with 5 people and 2 nights. Turn 6 changed the day to sunday.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQS1QgKEAgkGAI4AUIIdGhpbmtpbmcSDBEyKiq3nEI5gD4YNRoMWYd5a3/qzEmzijSmIjCA7VHKVellbywxFV7AYa4Kmv2UeMaiJuw/0JFYCi5aO8ii+8bzhtg2ygTZ+bHwmRkq8geTziPmvT3skLLF9vPKDS/VkIQyLU6YuMtle/3t5AD1ttj9knb4cm4E3f6XRjG9qDG9TonJGNLb0n5QidxIrNjRk5DAWpfzfL6wKBqS52VR2GRtLfoXJRfLAzyxpBN0rbEhienv5zmtHOLxBK7NBbXIJamKkU8vttrdPoRK40teDDJ1gAm5XBdhhYDZBsvQ1Sbs1Y5/p9wZCPAJTwVWpZWbpUB2z/jyF7yIA/S+Q7DGDhXd7zXzVUkNDy34UdTHIQuwwcoCfLGJflYv4XjkpYL4cZchdgkP+X6F+2liX2FKskWo4IHdIZR1sLhdyTpLcziD1JH0b3msK0iVoUUIrqsJDmG4TU30dhatYEzcWszZ6F8/qMiIac2DTFEsgdsoH0NS43XjSgI/WodMIGiabOMU+LxEP8rPG72V/GxIsp/eIDj/gEAyq8c9mFqzd9+mJRIAGQMKlvmJa0ZOFh0IAkflpxQX0bQrTbddAaHAJKN7jrgyRDshkSqV7aHQ8YGNS5+6G4ARWd3W2CmKojo1cJ3C95RcKobuIVnM1dzQmfGdHuikp3tPQ9opRogOmLfPy8ICruu9Ed9JnrmCpEMRUx0SNdbFYdSq6OSB6z3XANBOzfRZZ+BhMVYb4OpSgqhKqG9NmtXF4r3GrlbnIVkErsCxauZf8whpg6f87u8E5o20UlFJ89WOMBQCXsco24YuLvX5Ns/3VyislAi0GmaGZ46saSkfAVQQzjogAAemGxgLXVcN14I4b8BXd/BKaU7GLItILf+lyQDEyofGpjSQDLCAWVn6Mv4Rd3ip18JHi6SWVKfgcb1BDW15O8p0cYb80BYpTlvVLL49BbG+/rgHUvLsfeJ/alN/i5ncltth8M+MtaV2I43zdtra8YiOUEBLvuXnJn9GVgdsPU7ePX+QX2p4ttV9ItWFbN8924e72mIaMnpGtSS3HIVqjZzM+X3HJl3JUt5Q7fxGyFDx3Lni6FhKD+GBQ/JuapJodR5YY0wAPedjBXRHNAsuZjfQpDPMR3hfWo5xXIlXlMdVLuiJ1/wLxNS1xQXBH0Zy1fQ/Zg41Rlr4bDy7irAA3dcXzUr4do9glVxQDm/nawQ4DGbJEM/8ElCywM/PzNQIwpkNHVNnVliJLLrz3C8pjJgd1ZJ7/4y2im2xnZ9PojhlI85agxnDyi5XfMifIrUixPE3lOsaRtnmvVY7M3+C4UlOPb1RMvyPeywhRk7O9jJWutx4stpIMBrwhv6alDBUy9WXCGHmF5l49hKmhHZtqA3jFKeKkoLUi+iyMyC0jQOEupnhh9Xez9kl93WFhncmnzQmryFlhq9MyHAZylpACycZ4GWCYF91/xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3 and wanted free wifi, so internet is yes, not dontcare as the rules had it. Turn 2 set area dontcare. Turn 4 chose Gonville with 5 people and 2 nights. Turn 6 changed the day to sunday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 571,
+  "out": 375,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000272,
+ "latency_ms": 2734
+}

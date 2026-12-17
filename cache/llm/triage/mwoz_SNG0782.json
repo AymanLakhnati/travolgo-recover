@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"4-star guesthouse in south town with wifi, Rosa's B&B, 3 nights from Friday, 8 people\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "4-star guesthouse in south town with wifi, Rosa's B&B, 3 nights from Friday, 8 people",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"4-star guesthouse in south town with wifi, Rosa's B&B, 3 nights from Friday, 8 people\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 296,
+  "out": 69,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.4e-05,
+ "latency_ms": 1499
+}

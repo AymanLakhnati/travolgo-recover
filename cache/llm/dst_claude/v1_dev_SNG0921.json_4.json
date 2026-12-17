@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: parking yes, internet yes. Turn 2: pricerange moderate, area dontcare (any part of town), type not stated as hotel specifically, so null. Turn 3: user accepts booking Ashley Hotel, so name is ashley hotel.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: parking yes, internet yes. Turn 2: pricerange moderate, area dontcare (any part of town), type not stated as hotel specifically, so null. Turn 3: user accepts booking Ashley Hotel, so name is ashley hotel.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: parking yes, internet yes. Turn 2: pricerange moderate, area dontcare (any part of town), type not stated as hotel specifically, so null. Turn 3: user accepts booking Ashley Hotel, so name is ashley hotel.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 194,
+  "out": 174,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 2007
+}

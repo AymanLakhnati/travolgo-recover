@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars=3 and area=south. Turn 6 sets pricerange=expensive. 'Hotel' in turn 0 is casual, so type stays null. Lensfield was only offered by the system, not accepted, so name stays null. The final question asks for information, not a constraint.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars=3 and area=south. Turn 6 sets pricerange=expensive. 'Hotel' in turn 0 is casual, so type stays null. Lensfield was only offered by the system, not accepted, so name stays null. The final question asks for information, not a constraint.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars=3 and area=south. Turn 6 sets pricerange=expensive. 'Hotel' in turn 0 is casual, so type stays null. Lensfield was only offered by the system, not accepted, so name stays null. The final question asks for information, not a constraint.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 173,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000148,
+ "latency_ms": 1828
+}

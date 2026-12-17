@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants free wifi, so internet yes. Rule engine agrees with span. No other slots mentioned; bookstay not stated since 'for the night' is vague and not a digit count, so leave null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free wifi, so internet yes. Rule engine agrees with span. No other slots mentioned; bookstay not stated since 'for the night' is vague and not a digit count, so leave null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants free wifi, so internet yes. Rule engine agrees with span. No other slots mentioned; bookstay not stated since 'for the night' is vague and not a digit count, so leave null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 84,
+  "out": 145,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000108,
+ "latency_ms": 1289
+}

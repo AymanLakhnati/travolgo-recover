@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse, internet yes (free wifi). Turn 2 sets stars 4 (at least 4 star) and pricerange moderate. Turn 4 says no parking needed, so parking no. Area unknown, no name or booking slots mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse, internet yes (free wifi). Turn 2 sets stars 4 (at least 4 star) and pricerange moderate. Turn 4 says no parking needed, so parking no. Area unknown, no name or booking slots mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "no",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse, internet yes (free wifi). Turn 2 sets stars 4 (at least 4 star) and pricerange moderate. Turn 4 says no parking needed, so parking no. Area unknown, no name or booking slots mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 350,
+  "out": 173,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000147,
+ "latency_ms": 2015
+}

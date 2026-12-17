@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: parking yes, type hotel generic (not type). Turn2: area dontcare (named), pricerange moderate. Turn3: asks 4 stars -> stars 4. Turn4: restates 4 stars, moderate, parking yes. Name not chosen.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: parking yes, type hotel generic (not type). Turn2: area dontcare (named), pricerange moderate. Turn3: asks 4 stars -> stars 4. Turn4: restates 4 stars, moderate, parking yes. Name not chosen.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: parking yes, type hotel generic (not type). Turn2: area dontcare (named), pricerange moderate. Turn3: asks 4 stars -> stars 4. Turn4: restates 4 stars, moderate, parking yes. Name not chosen.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 261,
+  "out": 170,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 3233
+}

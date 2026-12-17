@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: type guesthouse, parking yes. Turn3: stars 4 (asked for four stars). Turn5: area dontcare, type guesthouse reaffirmed. Turn6: user accepted Acorn Guest House, bookpeople 8, bookday saturday. Turn7: bookstay 5. Pricerange no preference, left null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: type guesthouse, parking yes. Turn3: stars 4 (asked for four stars). Turn5: area dontcare, type guesthouse reaffirmed. Turn6: user accepted Acorn Guest House, bookpeople 8, bookday saturday. Turn7: bookstay 5. Pricerange no preference, left null.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": "saturday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: type guesthouse, parking yes. Turn3: stars 4 (asked for four stars). Turn5: area dontcare, type guesthouse reaffirmed. Turn6: user accepted Acorn Guest House, bookpeople 8, bookday saturday. Turn7: bookstay 5. Pricerange no preference, left null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 208,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000164,
+ "latency_ms": 1862
+}

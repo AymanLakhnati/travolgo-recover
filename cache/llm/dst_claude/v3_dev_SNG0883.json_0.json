@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked for free wifi (internet yes) and said they prefer a guesthouse (type guesthouse). No area, price, stars, parking, name set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asked for free wifi (internet yes) and said they prefer a guesthouse (type guesthouse). No area, price, stars, parking, name set.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked for free wifi (internet yes) and said they prefer a guesthouse (type guesthouse). No area, price, stars, parking, name set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 67,
+  "out": 128,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.6e-05,
+ "latency_ms": 1887
+}

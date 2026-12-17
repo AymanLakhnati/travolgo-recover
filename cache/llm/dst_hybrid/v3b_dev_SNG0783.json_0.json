@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 states area north via 'in the North of town'. No other slots mentioned. 'hotel' is generic, so type stays null. Rule state kept.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 states area north via 'in the North of town'. No other slots mentioned. 'hotel' is generic, so type stays null. Rule state kept.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 states area north via 'in the North of town'. No other slots mentioned. 'hotel' is generic, so type stays null. Rule state kept.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 84,
+  "out": 126,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 10303
+}

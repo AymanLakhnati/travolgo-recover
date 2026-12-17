@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes. Turn 2 wanted two stars, later replaced by four stars in turn 4. Turn 6 set area dontcare. Turn 8 accepted Acorn Guest House with 8 people and Saturday. Turn 10 set 5 nights.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and parking yes. Turn 2 wanted two stars, later replaced by four stars in turn 4. Turn 6 set area dontcare. Turn 8 accepted Acorn Guest House with 8 people and Saturday. Turn 10 set 5 nights.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": "saturday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS0AgKEAgkGAI4AUIIdGhpbmtpbmcSDAUpmkMuoZYsETQMnBoMP9U1vOfenc1ZuNbIIjCcOf2RDZYu8EAb8DIE10orSAiCqAEPM7vsrBpS3owdAY/vsd8sO34RASvxltMlx5Mq7QekkU/HJWyBJyHiKSJcGNP0UXlHoAAKOa+rSt2eZfZhLxeCXT8kL8fzb2qTwuxr0KB1snP/JkMY/R1watQrwtXjwl62AYb/9pJaynBvA8nvn36oKc/eq1kL2bPP33JGx5eWJubk/vQbEwTvOVRyt1u7a/gh+99dwc1iH7gcwdmSSaz1htw/ZeL6yImw++EAoZJak3PtsUPx6ZIoHmFqpjj/MZTmiTwXKIUFQUDmCKf7UpI432dvBWtgfo/baIirADAIEajbMeUkOSA1AVum+Jv4I6DXkgXAt1fdoIThscUZYQu0zP8XEmnUw7ZbqhOxKl6Dri+scujtN1UGOQ2ScEKDt2LQczvTaTK1ASQRGgAEmiJnzWlqcidku5qaFFSx2LYgEK9LQimoMx5b6MulW6ruvG4XoUkasG2egH5dxd4fMQ1/pd1LtGcJSQ1l/Kp2Fq9SWmMUOugrai9gijrzBh7ftnAtObU9tgVCeY689ohvulNYpEijroTOK6CgW3Vq7bf5dqgWayGhH8PvDYc2ES0x48LdFSHQMNFc3yNfMM+RynjEPqyn/4JHlJDxQhgMO7LvC/vc+UmkzcdDNLrjhqKW6LYl5XjOhQmOINjXF0bjL7gU0x/pT7J6h012O5VOS46UlLuBQK1irJK47/tKnS+GiWSvlhTdQE4KoEV+gHdsIcl0en1FLuzrnZMKr2KCkEztKa+Vl438yb1S1IKEJwPvz0OTGAN7gb1hzpxa3AxendzF07A7+Wgp5gUwI1HbgHunKYUHUyrW9M1hSojq1xUi+62efLz6kOfQf2QVu7d4ROL4OANMZf28QGKSwLAhGyDYF03O1Mzr5RYzUBLFIVdLoO+gsTz+33Efrc8Zs2+uSGw9rj++LniMotSsrgvmeej75Ljp2fMj/0GTm30AV7pTNVybhbXqUD4CHs85vwrUw8A2jIkfze/MGtjr65oGF2U4BUlCVRBo/BfG2DgPK6Jq+vqgdxtu48JuVL7LIOohVTV/xgQ7+WBgEO2N2N6PoNTaovKax3Nw/9+zl/tGOF8CKSBVnguYEj6mgF5jrX0Gb1vJ9PN0FiHdE7wZVZO4CuLr2v8+N8iXa8D4ugX/+9fM8T4b4PbecQEYj9tMXf7xZu/XGr5inL8LODsNxqK7uCWUrhJ7Z0KP9F+AXF5v5SQq8Q2oXB3JuEEOoKuN2d3tOGOif0Z/TO53iDuobCxkbdM1HFGKgl9Hl9l6EiKXhpH3/UNxy/Kn9cnIQvDHbKZwU64AC15p5pSHoHDd1sTn1C+LnnyOG7ytjsPHU+s6o0z4OHlrTx4UY7XZWO24At9q1jX0CixawKUkRSUj/q8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes. Turn 2 wanted two stars, later replaced by four stars in turn 4. Turn 6 set area dontcare. Turn 8 accepted Acorn Guest House with 8 people and Saturday. Turn 10 set 5 nights.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 662,
+  "out": 380,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000284,
+ "latency_ms": 2256
+}

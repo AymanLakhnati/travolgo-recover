@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars=3 and pricerange=cheap; 'a hotel' is casual, so type is null. Turn 2 set type=guesthouse. Turn 4 overwrote pricerange to moderate and said internet is not needed, so internet is dontcare, not no.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars=3 and pricerange=cheap; 'a hotel' is casual, so type is null. Turn 2 set type=guesthouse. Turn 4 overwrote pricerange to moderate and said internet is not needed, so internet is dontcare, not no.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "dontcare",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6wcKEAgkGAI4AUIIdGhpbmtpbmcSDE3H9hC/AtwV9X18rhoML1+cGpM/piDf495YIjA0Pfh5rg1Uz9B6v1CTPjxCtTyyMMdzn3YJpoOcLb7MmmCOe83zTJ6wX4yUlGsDvegqiAeDF7sZJfMHhjWUHFonpq3H85IMxUii/x3uYk1XMHqtvSRmlJFS9mJ0yBWJsd9az/ujIFaTi3Zi8HDVC4V20e/KzZFYh07ehD0lZkSCle8nJHgvzouR7R7MLqE6w7KldS/rXPlMcs4U2BIIM7V6YnJ0Lm93dp8EhPraiNoirHkBIDFkNEjSvQMKbHrGRbSxy6bKeyClqm1NTLbZuXZOWyUSPuufNYTlZxsvSAJiLRLkKUQviOTNP+sZiGanERy9qJYApZqd8Jp28slfwheQOFX/+i+mCz2v6OnzedKfA0zpNY+hVkpGaBBds6BEaN4g9zM+BSRZz/YeEN+Hpnosq1mW5uf2+YKVrDEKbLl6m5nV4WEW9SwOt95oZai9T78uF4u2tPMnjS8+jCm/4EgCfqAnCqHRW0SWXD190zS5XPiS2WkGY0dodywdaL160wtrjgJPR7VIVn/titVS0EclpBqF88Sp7NVZBd600YZOGN1iPH0l+r1iTP/KRq9Hslc2QxTEKEuy0I3c4WXpaAsRSixzGEntHau0B3eoshN6y/r/Cl5JaRy7PBSZVZYi0XlaOksil2lVNCX5QzFEdg6c6LG+pdIIKQBksiNOIQ7pwm4pzpl1BsAfwQuwQ2Xa6fhIF06uVRBuJa45qxCSBszYzQQIzZ/L9tPLtejxKj5s6cDxacLhFKSUabooiSsdmKe9cAkfmeEaU1QYRzfu5A4QOZ+1ZauoIZEeypN+TZUIY/vCC4zEJoE72TsX1hTbQasN4aZgadRa+W5soZQNnBLqp8TU+vfTsJC4U+fw22WdYRlszkTFwN1RD2bEBrSCGMg8eDY3Dbkzx5Vz57kUS1lORk5r+UtErPHbIpml4sYBcWcbU2WLaEwol919qRYVnVO7KS6u6rrtXzLzybTEsG7MwxRbzocImhmPUAI0lT2NojwhYqpf7R+KTqEPl2t6eXfLf3yNizV+ezY8Zg8mx+B1ghOy5hQcmHYnpGm4A20vsGa8AfrSbl2jFoCtZCZ/DfwrqJI6RuYPx/+RouY/ljdspW2u2hMHx4A9OV2WC7otyqdYloIwgLVaRqhhsAAyZmDQaDcArBlldCq3mzv35l0QqNl8OrmRUu2uxx1coh/7tAQzYXhaXaqPhez5jm8E6yGxTeuu188VEseVbuqVBNLdnJEwAHd4pvIGN5ZshXaDCUR7343VHz/34V6GGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars=3 and pricerange=cheap; 'a hotel' is casual, so type is null. Turn 2 set type=guesthouse. Turn 4 overwrote pricerange to moderate and said internet is not needed, so internet is dontcare, not no.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 339,
+  "out": 338,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000228,
+ "latency_ms": 2104
+}

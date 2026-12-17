@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 set area west and internet yes (wants free wifi). No other constraints expressed; a plain need for a place to stay is not a type.\",\"area\":\"west\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 set area west and internet yes (wants free wifi). No other constraints expressed; a plain need for a place to stay is not a type.",
+  "area": "west",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 set area west and internet yes (wants free wifi). No other constraints expressed; a plain need for a place to stay is not a type.\",\"area\":\"west\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 54,
+  "out": 122,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.1e-05,
+ "latency_ms": 1130
+}

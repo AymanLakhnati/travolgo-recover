@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets internet yes (wants free wifi) and type guesthouse (prefers a guesthouse). Rule engine values are supported by cited spans. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets internet yes (wants free wifi) and type guesthouse (prefers a guesthouse). Rule engine values are supported by cited spans. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets internet yes (wants free wifi) and type guesthouse (prefers a guesthouse). Rule engine values are supported by cited spans. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 142,
+  "out": 142,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1495
+}

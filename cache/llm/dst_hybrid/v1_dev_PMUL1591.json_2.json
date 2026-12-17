@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east, pricerange cheap, and a casual 'hotel' so type stays null. Turn 2 asks about free parking, which is a constraint wanting parking yes. Rule engine values are correct, no other slots mentioned.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east, pricerange cheap, and a casual 'hotel' so type stays null. Turn 2 asks about free parking, which is a constraint wanting parking yes. Rule engine values are correct, no other slots mentioned.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east, pricerange cheap, and a casual 'hotel' so type stays null. Turn 2 asks about free parking, which is a constraint wanting parking yes. Rule engine values are correct, no other slots mentioned.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 159,
+  "cache_read": 0,
+  "cache_write": 2532
+ },
+ "cost_usd": 0.000416,
+ "latency_ms": 2142
+}

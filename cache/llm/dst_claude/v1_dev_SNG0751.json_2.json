@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange to expensive; 'hotel' was casual, so type stays null. Turn 2 set type to guesthouse as the user prefers it. No hotel was accepted, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange to expensive; 'hotel' was casual, so type stays null. Turn 2 set type to guesthouse as the user prefers it. No hotel was accepted, so name stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS+AcKEAgkGAI4AUIIdGhpbmtpbmcSDHo+x1bJqxewB8qE1RoMQPsv+OR2Mljn5bBzIjDAHEpE6rcsM1/x/+Ix96TSwcEtjL3FE8sG2Cw7pzNVbQX0Kmzz2wy8WYSzQqU0aVkqlQcTMUlzQkaOHwBrxZtEQeTHwDPmNZedWR6Ja07c0wx5JWA83SnoLpGk7Z5IOP980gdF/4oYdlUcA5tLnWK3a3NTAQ2M0lkv5pf/lWxB1QPndG3M5D/PyaJtelI1ujL2h9P+J5RnUFvzUb+QLM8j/YLdL41JBLoDoFXNXquJ5Z39C15lPMGV/bHH3GSDIdEbCOOCzErrJkmZhlNhAniA+fyGMMXzx1R9X0gbaE4fUhM85TuFFfyjT7g+Fk4OgRnjqWREmu9BQWzjAtt1HxEqZnG3USuQ48MolHU08Nz1yoRhpaPiOPUt3cXH15s7NGiuYRz62Nn+QyDDw+kWcjf7bLCtdpGYyneEBN2oWEJUNxLkUT3V2xfHBLsMxQ4I8dtC2AVsTpq31o3XL/zm86bmCLETO5snc2UnWScfHSB8S2Y83THKxEwFVPcZJcyuXm9dS1hokyZer4tyAf3hl8C8FXwFjX1hgRXpqDi5czO503jGyzpECOv3A8JAoqAIxKaTd/DT+FwkW581bVdphdg9mZ05vm732nQVWsn9BU2zr31Lr39ihyKCougkYcxF1fqZ/3ZMyxcKgnosAn/qWkod9C4/YMrjHTqAmMFcJWAc0r/lNU4VrYeyu3e819vlO1IcBqsWhvE+qy/T3upACtROFB812aZBBl9tFKR5wCCy1SazaeXcupp2rix763xd2BxTClAB65+DayEYMWO3lF4QbnnGFzL1RM/lLAM+5iHQhAqbiANIRvv3hGh+ZXICwhajNxKY/3YrDBlpgLfMrs0uziFBCvOVSMbzA4H7yvGtTelE194RbjRmScvT8Jy9az4szCp2ftgg60tC0RJwLLBkoQA96OTI3l6y7UZtAAzq3xGJWVI/egU+PD5KnUyf+GRM6qQt/xpsA665eyJvKLaC2lD6DJZOyVp8MQFWpbGihjEoJS09Omq+u2MhNMBqO8vY+nB5z538AIXgE4yuUzelhC/PIu5qnnOc0t4swsPtUWOFFo7qeoQ/IYo9BvyszraV92FbfPApcbtRFcsKaOAIEF6ckFijn8Sp9DG2L4yh4RWt2A/V+Wq+67zp88lB0z5v0pG0+zh1gGpII63DlONwhjVlMuXX/F/fmdWWYd3AoxIBcxLD9EKjZE7C+lC7Fygcah7BTFsHh+yHuF32CPDIIeKLK8B3lXimnJLvD9gtKiTR8+bTIWP1dZElyvFXh53nIE2elibtpxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange to expensive; 'hotel' was casual, so type stays null. Turn 2 set type to guesthouse as the user prefers it. No hotel was accepted, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 108,
+  "out": 299,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000184,
+ "latency_ms": 2624
+}

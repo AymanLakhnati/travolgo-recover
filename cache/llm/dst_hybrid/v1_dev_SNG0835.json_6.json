@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Alpha-Milton Guest House, turn 2 books 8 people, 5 nights, Thursday. Rule values are all supported by cited spans; no other constraints expressed. Name is accepted and booked by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names Alpha-Milton Guest House, turn 2 books 8 people, 5 nights, Thursday. Rule values are all supported by cited spans; no other constraints expressed. Name is accepted and booked by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Alpha-Milton Guest House, turn 2 books 8 people, 5 nights, Thursday. Rule values are all supported by cited spans; no other constraints expressed. Name is accepted and booked by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 414,
+  "out": 164,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000149,
+ "latency_ms": 1521
+}

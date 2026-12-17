@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: parking yes, internet yes. Turn2: pricerange cheap. Turn3: area dontcare. Turn4: bookday monday. Turn5: stay 5, people 2. Turn6: stay changed to 3. Name alexander bed and breakfast booked by system with user agreeing to 3 nights.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: parking yes, internet yes. Turn2: pricerange cheap. Turn3: area dontcare. Turn4: bookday monday. Turn5: stay 5, people 2. Turn6: stay changed to 3. Name alexander bed and breakfast booked by system with user agreeing to 3 nights.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: parking yes, internet yes. Turn2: pricerange cheap. Turn3: area dontcare. Turn4: bookday monday. Turn5: stay 5, people 2. Turn6: stay changed to 3. Name alexander bed and breakfast booked by system with user agreeing to 3 nights.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 423,
+  "out": 200,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000167,
+ "latency_ms": 2413
+}

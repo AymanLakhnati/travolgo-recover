@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"there are no hotels in the west part of town that have 4 stars and are moderately priced\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The bot found no moderately priced 4-star options on the west side, so the customer settled for a north-side suggestion and left without booking.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 4-star hotel on the west side of town.\",\"The bot reported no west-side match, so the customer switched to the north with free parking.\",\"The bot named one guesthouse and confirmed internet, but gave no price, dates or details.\",\"No price, payment or trust objection appears; the original location need was the only unmet constraint.\",\"No price, nights or budget were ever stated, so the revenue estimate is 0 MAD.\",\"Customer was only gathering information; a west-side or nearby follow-up has moderate win-back odds.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "there are no hotels in the west part of town that have 4 stars and are moderately priced",
+  "lost_revenue_mad": 0,
+  "recoverability": 40,
+  "summary": "The bot found no moderately priced 4-star options on the west side, so the customer settled for a north-side suggestion and left without booking.",
+  "reasoning_steps": [
+   "Customer wanted a moderately priced 4-star hotel on the west side of town.",
+   "The bot reported no west-side match, so the customer switched to the north with free parking.",
+   "The bot named one guesthouse and confirmed internet, but gave no price, dates or details.",
+   "No price, payment or trust objection appears; the original location need was the only unmet constraint.",
+   "No price, nights or budget were ever stated, so the revenue estimate is 0 MAD.",
+   "Customer was only gathering information; a west-side or nearby follow-up has moderate win-back odds."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"there are no hotels in the west part of town that have 4 stars and are moderately priced\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The bot found no moderately priced 4-star options on the west side, so the customer settled for a north-side suggestion and left without booking.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 4-star hotel on the west side of town.\",\"The bot reported no west-side match, so the customer switched to the north with free parking.\",\"The bot named one guesthouse and confirmed internet, but gave no price, dates or details.\",\"No price, payment or trust objection appears; the original location need was the only unmet constraint.\",\"No price, nights or budget were ever stated, so the revenue estimate is 0 MAD.\",\"Customer was only gathering information; a west-side or nearby follow-up has moderate win-back odds.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 388,
+  "out": 656,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015524,
+ "latency_ms": 6886
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area north and type hotel implied? No, casual. Turn 2 asked info only. Turn 3 'book one of the 2 hotels' accepted Ashley; name ashley hotel. Turn 4 gave 3 people, 4 nights; Sunday start set bookday.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set area north and type hotel implied? No, casual. Turn 2 asked info only. Turn 3 'book one of the 2 hotels' accepted Ashley; name ashley hotel. Turn 4 gave 3 people, 4 nights; Sunday start set bookday.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "ashley hotel",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area north and type hotel implied? No, casual. Turn 2 asked info only. Turn 3 'book one of the 2 hotels' accepted Ashley; name ashley hotel. Turn 4 gave 3 people, 4 nights; Sunday start set bookday.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 180,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000148,
+ "latency_ms": 1769
+}

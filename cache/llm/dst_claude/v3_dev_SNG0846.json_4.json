@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 named Lovell Lodge, setting name. Turn 2 asked for phone and address only, no constraints. Final turn is thanks/closing. System-volunteered facts (north, 2 stars, moderate) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 named Lovell Lodge, setting name. Turn 2 asked for phone and address only, no constraints. Final turn is thanks/closing. System-volunteered facts (north, 2 stars, moderate) are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 named Lovell Lodge, setting name. Turn 2 asked for phone and address only, no constraints. Final turn is thanks/closing. System-volunteered facts (north, 2 stars, moderate) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 187,
+  "out": 160,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000124,
+ "latency_ms": 2082
+}

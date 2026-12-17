@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn1: parking yes, type hotel? no—casual. Turn2: area dontcare, pricerange moderate. Turn3: stars 4. Turn4: parking yes, stars 4, moderate. Turn5: accepts guesthouse, bookday wednesday, stay 4, people 4. Turn6: area dontcare.\", \"area\": \"dontcare\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": \"wednesday\", \"bookpeople\": \"4\", \"bookstay\": \"4\"}",
+ "data": {
+  "reasoning": "Turn1: parking yes, type hotel? no—casual. Turn2: area dontcare, pricerange moderate. Turn3: stars 4. Turn4: parking yes, stars 4, moderate. Turn5: accepts guesthouse, bookday wednesday, stay 4, people 4. Turn6: area dontcare.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn1: parking yes, type hotel? no—casual. Turn2: area dontcare, pricerange moderate. Turn3: stars 4. Turn4: parking yes, stars 4, moderate. Turn5: accepts guesthouse, bookday wednesday, stay 4, people 4. Turn6: area dontcare.\", \"area\": \"dontcare\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": \"wednesday\", \"bookpeople\": \"4\", \"bookstay\": \"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 402,
+  "out": 203,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000165,
+ "latency_ms": 1557
+}

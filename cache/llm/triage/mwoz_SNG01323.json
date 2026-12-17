@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"centre guesthouse with wifi and parking, 4 nights, 1 person\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "centre guesthouse with wifi and parking, 4 nights, 1 person",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"centre guesthouse with wifi and parking, 4 nights, 1 person\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 256,
+  "out": 55,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000174,
+ "latency_ms": 1702
+}

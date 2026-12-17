@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and stars 4. Turn 2 sets pricerange moderate. Turn 4 'doesn't matter' answers parking/internet question without naming slots, so they should stay null, not dontcare. Turn 6 accepts Avalon, sets bookday tuesday, bookpeople 7, bookstay 5.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and stars 4. Turn 2 sets pricerange moderate. Turn 4 'doesn't matter' answers parking/internet question without naming slots, so they should stay null, not dontcare. Turn 6 accepts Avalon, sets bookday tuesday, bookpeople 7, bookstay 5.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and stars 4. Turn 2 sets pricerange moderate. Turn 4 'doesn't matter' answers parking/internet question without naming slots, so they should stay null, not dontcare. Turn 6 accepts Avalon, sets bookday tuesday, bookpeople 7, bookstay 5.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 664,
+  "out": 204,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000195,
+ "latency_ms": 1753
+}

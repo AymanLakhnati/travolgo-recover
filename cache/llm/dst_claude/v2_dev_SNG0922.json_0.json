@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"The user only asks for help finding a place to stay with no constraints. A plain place-to-stay request sets no type or other slot. All slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "The user only asks for help finding a place to stay with no constraints. A plain place-to-stay request sets no type or other slot. All slots remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"The user only asks for help finding a place to stay with no constraints. A plain place-to-stay request sets no type or other slot. All slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 61,
+  "out": 121,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.1e-05,
+ "latency_ms": 1631
+}

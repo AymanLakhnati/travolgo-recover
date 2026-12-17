@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set type guesthouse and area west. Turn 2 asked about free parking, so parking yes. Turn 3 chose Finches, so name is finches bed and breakfast, and set bookday saturday, bookpeople 2, bookstay 4.\", \"area\": \"west\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": null, \"name\": \"finches bed and breakfast\", \"bookday\": \"saturday\", \"bookpeople\": \"2\", \"bookstay\": \"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and area west. Turn 2 asked about free parking, so parking yes. Turn 3 chose Finches, so name is finches bed and breakfast, and set bookday saturday, bookpeople 2, bookstay 4.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS2wcKEAgkGAI4AUIIdGhpbmtpbmcSDI6x5Sh8vCZtlrXtVxoMzCS4akVoO4Rua4H+IjBdl6nRm13uPSKNwI9EWvjwRMhYnYEjGYuVMV10iSrHRFI2phlUdlWeaCpf0o6NtKgq+AZh6vrwjXAvREjETyqPTQ+fdTzVtvMXGqf7gTIPAZ7mQamWdZkYkMu9PUsJhCzT4sCwZxGefPB4ImTWLwfm0XzF4dqxybNv85mTEYE/RjvggNspX9h70v/hv/lKN1864YzGVG7M7tWdY6LAaWWWeehbmr4DBjjL64/5cYK2VWj1lsrlYyFv7PbBa0FJc1B5UwYE70j4/cmbHJbNK0DS1flWsQv50TbJEZpsEF48eMe415ETJ/zr7NhUE7ewk/ABeaKKnedD9Qp5GEl7QZns60o2IHAZdWxy7he3WpuwgKnOKap/cZrj+9Y7XQ8ZSTXnRc9c8XPKZewqiuyWC5MhRr5Pi9zZj31FFXGbxPH7tANa7HF9Xf1Sp7myF+//zKHzPLCwKBZcAiCLCeVFr4kIba0oVesc3cohcpG9U1hUVtOe7SCKGTZrnWbN6IxzSNCeDDJq1R1zgv540id04wC7+m+zAo9kQ0dWo8OTOSXo2Al2JpEDDj+EDNP78N4N6q92i/2xX1FQgaX4sXyDcwSuFrXHWIYJH/tsNKYGrK5mE8VosIZ/e6m2Rtw0QSs95jC7FP/EOTdbv+E/d2yHqtYLvZiq4oegDNQV3I3gINge2+VrX/tMZgJ7vryfga3bXApqhihSsBZ+dOW/gnjSkZ2hgXcFQC8Dqloub4EI0LLe2zvc+LDyZ+lfXFuxrAfBzt3QooniQoWMjjTKLXXULk8fBoFKjiEVGLh52E+QvgxGazHWA5zVC7P1+Hgm1MnDAjFLbfcttaUdNsuSOy2rDLEyzAiBahPKkqdkV3D7UHF8Y0dDkH39Fy7VD/p1xqV26PR1DTm0MK0ohkaGXkGCIJYB0mIEJLaEtmpC+IH0HCSG7khIDtaTNhcZFXYdON3WnGC5zhuQ5QBbUyRerpNhHN8UyGpPYWV8SzsLkljd/MiRtGytcSQ/fOLkEHNF/KtTmOlFxUUOTRzasb9KCh9dh3+fSljlom3+MS+g2oV4MgGd/7H5J6ZfqG85sjh0yZv8RaOUdSdSczvwa5TxyD1CMPqVjcVo0nR52ilBKnKK5OV0fB4gSwu2/WV70qvR0XRQCmDtvzzgSIFDLyWr1UrgOjFFygfqMjFIWxGQa1Vaa6xS0UO4SubKvhmIvOEPQhmRPHp4YX+BVUUMPwYGfqoCEUGqZEAqdfkKGjHTvocYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set type guesthouse and area west. Turn 2 asked about free parking, so parking yes. Turn 3 chose Finches, so name is finches bed and breakfast, and set bookday saturday, bookpeople 2, bookstay 4.\", \"area\": \"west\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": null, \"name\": \"finches bed and breakfast\", \"bookday\": \"saturday\", \"bookpeople\": \"2\", \"bookstay\": \"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 327,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000208,
+ "latency_ms": 2067
+}

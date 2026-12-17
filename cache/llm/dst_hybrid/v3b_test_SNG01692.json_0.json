@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets type guesthouse (rule engine evidence matches 'type of guesthouse') and parking yes ('should include free parking'). No other constraints mentioned. Keeping rule state.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets type guesthouse (rule engine evidence matches 'type of guesthouse') and parking yes ('should include free parking'). No other constraints mentioned. Keeping rule state.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets type guesthouse (rule engine evidence matches 'type of guesthouse') and parking yes ('should include free parking'). No other constraints mentioned. Keeping rule state.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 127,
+  "out": 146,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1556
+}

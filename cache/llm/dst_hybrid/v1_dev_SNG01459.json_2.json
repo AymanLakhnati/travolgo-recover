@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and internet yes (wifi). Turn 2 sets type guesthouse. Area dontcare is correct: user said part of town doesn't matter in answer to system's question. Rule values all supported; no missed slots.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive and internet yes (wifi). Turn 2 sets type guesthouse. Area dontcare is correct: user said part of town doesn't matter in answer to system's question. Rule values all supported; no missed slots.",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and internet yes (wifi). Turn 2 sets type guesthouse. Area dontcare is correct: user said part of town doesn't matter in answer to system's question. Rule values all supported; no missed slots.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 242,
+  "out": 168,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000134,
+ "latency_ms": 1605
+}

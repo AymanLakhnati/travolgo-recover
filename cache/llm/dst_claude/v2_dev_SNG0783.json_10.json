@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area north, type hotel. Turn2: pricerange moderate and internet yes asked. Turn5: name ashley hotel (booking focus), 3 people, 4 nights. Turn6: bookday sunday.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1: area north, type hotel. Turn2: pricerange moderate and internet yes asked. Turn5: name ashley hotel (booking focus), 3 people, 4 nights. Turn6: bookday sunday.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSpAkKEAgkGAI4AUIIdGhpbmtpbmcSDBMrckEzJrCN7GFphxoMCax0ZLZguAXdWV8rIjCkrSHaKPMT1VOwNsd4NU1qh/kczHPaovT8J31bCtKsmYZ9yr+pu/8SDjWRHM/brz4qwQikofWx2cxmrGxFmQ5WS4QmKZUrFtrJy8O0zd5oXvrkO/SVw1C93hLe1QqFuqsB49ePvL/tGtxQ+ANuS6D5HKpcxPQ4PJiar5Thk1XQ6+MkZCWIunwoazIhS6xdd6PID51Xa4AyZFdIiJFXhHxG7HEzegMc/kFvTXnjL+6AFyGxTjy2rXfHi0pbY7j1l8oTkwyvRh8LR7eJx0+6vHenYeSr6btd7AsqG0LeXlZmTSfjQGjRkAyRuVt8VtUMzhcEDCY/gehZv68XpjuLXix+k6nZKH7CQj/P3AoyIYGqKGn0tuMSDD62u9lx73MQP0U7c3MJCrrAMtzyzIogJ7iKg4e8H55Chr2bH3GC4r/1cw9xt2Cda2o377u/NmAJzaO/BeiHy0iAX9SEj9pUHZvCSyfFNeP/h6YiS6JOcUtVmIJQ2ZhkwdVzYf1DiAJdat1kB+gLLm2qsD5xbYu1jMM/ObJElofmIOKrGmS6Az7Cya/LBnpvUq2g5TjDcLWlJT+Z5yC0vwiHNFHmb9d/QJEDI667qRdbLWwdvmm7TirY9ViQAqVRJLroVy9iOH/cylrCS4/hsjJ9rjBYrnRWxZt83ylNRoQ0E8K+t2AVW+CqbFmzNxcKxP6yjn8oISTxuyTgTnjGZCwfxq0Mcgu4XGZO6K4MtWkI/oUewE/qAog+LjHREdWO5GbTFoagFLaIW5tCajOKYAFUTyoi3TPZg+zJn4wUfSS9I900QebJdquY7rsIWkgeDDB8tjuFoir5ISG2eb9CbCRRp5pPnbF6CKpvvfR2WXogGHQ/D1xrcHrUjIiMZpAQ4ksJTavtQBEBaRwIKGaBP5rQmU54MAWg3V3vY+9/YSl5ybZ9siqAHUdW3J5He0s97wxvFy82egJ7Qeer4K42xrcZxsh9RXTmRRXlXa2BOs8g7+cpPLygrJMRcWI2WMfHFNPDrgMPgsrIuq4YUsfCZEmZtsMwO4eP9o1d+JRg98O8ZPMQNzKSMZiI80JMsi7vRfXCId6+9oF2M+3pgMEW5EeWm458OBC0aFNaH7GKUfqcb+0se41C1wpEej8M+NJ67ck5X3KckVJgRHlinwCS4JzvGaMDRykAlaXNoDYQXPHtorAIPejgU118y5k/P0Gb6eH6s1+tdxJ1MMIilxvUNQpRDoyjQnrlQrgltOs4xPGoqmCNa4WCrMAWFlXF/L66bFr/YQcMXQnggcL08bfpzmKJeiSNSdxtvxX+YWUFBuV/ovBG9g30z3B0qzlDyv7zSW6HG0zbWJY1fS8ltVTlsQea/sVAAdKxWM+tjsNvSAcUEOB1F2NuLjvZ6QSPs39fnnQ6dak0EyrdKszhIofGd3zYCj0Os7X5Qzv9/BJEvadreyvVFNUsUtYeRAA7krFlWUBPEHZMNAdBNysxjIKg0KOEpi6R3shB+cmas1tqcvMaHSAsSZKnHgkDXeSMLLsYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: area north, type hotel. Turn2: pricerange moderate and internet yes asked. Turn5: name ashley hotel (booking focus), 3 people, 4 nights. Turn6: bookday sunday.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 386,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000252,
+ "latency_ms": 2475
+}

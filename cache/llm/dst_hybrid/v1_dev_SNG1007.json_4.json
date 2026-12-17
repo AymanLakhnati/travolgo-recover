@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets pricerange cheap and stars 4, both correct. Turn 4 sets parking yes. Rule type=hotel is from casual 'find a hotel', not a type constraint; set null. Area unknown, so null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 sets pricerange cheap and stars 4, both correct. Turn 4 sets parking yes. Rule type=hotel is from casual 'find a hotel', not a type constraint; set null. Area unknown, so null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets pricerange cheap and stars 4, both correct. Turn 4 sets parking yes. Rule type=hotel is from casual 'find a hotel', not a type constraint; set null. Area unknown, so null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 282,
+  "out": 155,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1386
+}

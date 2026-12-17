@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange cheap; turn 2 parking yes; turn 4 area west, stars 4; turn 6 internet yes asked; turn 8 accepts booking the Cambridge Belfry, so name set. Rule state is supported; keep all.\",\"area\":\"west\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap; turn 2 parking yes; turn 4 area west, stars 4; turn 6 internet yes asked; turn 8 accepts booking the Cambridge Belfry, so name set. Rule state is supported; keep all.",
+  "area": "west",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange cheap; turn 2 parking yes; turn 4 area west, stars 4; turn 6 internet yes asked; turn 8 accepts booking the Cambridge Belfry, so name set. Rule state is supported; keep all.\",\"area\":\"west\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 514,
+  "out": 172,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000165,
+ "latency_ms": 1726
+}

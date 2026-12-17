@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 names area north and asks for a hotel; 'hotel' is generic so type stays null. No other slots expressed.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 names area north and asks for a hotel; 'hotel' is generic so type stays null. No other slots expressed.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 names area north and asks for a hotel; 'hotel' is generic so type stays null. No other slots expressed.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 49,
+  "out": 116,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 8.8e-05,
+ "latency_ms": 1238
+}

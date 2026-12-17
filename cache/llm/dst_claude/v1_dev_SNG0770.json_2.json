@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars=3 and pricerange=cheap; 'a hotel' was casual, so no type. Turn 2 asks for a guesthouse, setting type=guesthouse while keeping stars and price.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars=3 and pricerange=cheap; 'a hotel' was casual, so no type. Turn 2 asks for a guesthouse, setting type=guesthouse while keeping stars and price.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvwYKEAgkGAI4AUIIdGhpbmtpbmcSDC2R4M9d0hl6urZzfhoMN3V7t+QYhk2+bDIbIjC16nsAFCd6ZmZ6X0GhdIkxxzLbybDzcf1TvvVVOdBtF15fjwjCVwA46ioOfygrJnIq3AXlgr6zEBQboPhlZh/ASdT2c1GrDZgfr+ccclKhMLAlfdccIwFe4ZToN2OoxY4Jk6cel/wnNk3T2y0QnL59Kc+yeMQ097s0Xd3kwkMpVYIfhIVXg8S3wxosHcJHgBCvN611mkYCRYRTWtd6PF8iAFUkvd0WKs1rSE0FQsfXNMNR3a77zkit1P25Aiy5LFWPVIqdhiEVqwcMe4R2QVQoktrijxS9w4aRMYvBW53k/c6H2/SxW3ORU1B5/IuGd8xTqrzat7XG2CQhJUOwwnScRCw+jPc7AbtjcZbkz3McU7RCtwlUqThFeVOC4SU9zUFfnJD7m2dVVtw7Xj+XSiCmTTlYAfcHQKQObcGFg4K0ZTncCXjXuAwb29SCnn5eTr6EDyo99m9OlBctnSThWhCNVlnWdcZpHLoGfzDMoxqKN/wpU/+AKGAIiiiVD98k5g52QrwTSslL9ycKiyT0ZuFOGpOt3LX9wtD5ZvJie8a2zSzQg0/Eqsg3bcc9hb/afNaMwPWgakqe9jN5NeNTETqFImPSLVqG0irQiJnutaRT3OL+q6liGbxncuF1WwOihaa/7BPwoaE1JgKW5C0TfLNJfPS1f7F8sbcLDOhxwIQRMupnir/c4tP7OtVTenQ84qxdqsTuxp1Vw6KMB4+urZcy1tRl0KipVGzBZb2XlNMj5ZtJg+PA8kYm83sjZBs9d163QmrBfcnVuYthUR9dv1t6fZlzoTXswEU2gaBAzn+c29TKAP/zSvU2uPPF+ZsdnDiXBvwvqroG3S5rNIQAM6yB9cighEGyG/oZ6zLhRjJARi+WmNrYJzAQQDotAtbzOWA94uX2X9m7dF+kMCUQkZDKAI7IR0hoOaun87QwzQD5ZDe9NJ5uS33TQNtzoJ7+KShphUKwOAeqCrnKMIzlyzKUfiwR5IrKEM7wqP+RDUibidn2f41yljeWK8uhr9NJlSYR7jIju1hNe5/Fx/c2y7MYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars=3 and pricerange=cheap; 'a hotel' was casual, so no type. Turn 2 asks for a guesthouse, setting type=guesthouse while keeping stars and price.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 117,
+  "out": 240,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000155,
+ "latency_ms": 2011
+}

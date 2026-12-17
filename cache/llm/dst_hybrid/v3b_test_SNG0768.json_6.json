@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4. Turn 2 explicitly insists on hotel type, so type hotel is kept. Turn 3 changed area to centre. Turn 5 accepted University Arms Hotel, so name is set. Turn 6 gave bookday saturday. Price, parking, internet not stated by user.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4. Turn 2 explicitly insists on hotel type, so type hotel is kept. Turn 3 changed area to centre. Turn 5 accepted University Arms Hotel, so name is set. Turn 6 gave bookday saturday. Price, parking, internet not stated by user.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "saturday",
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4. Turn 2 explicitly insists on hotel type, so type hotel is kept. Turn 3 changed area to centre. Turn 5 accepted University Arms Hotel, so name is set. Turn 6 gave bookday saturday. Price, parking, internet not stated by user.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 462,
+  "out": 189,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000168,
+ "latency_ms": 1516
+}

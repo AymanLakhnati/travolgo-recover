@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set stars 0 and parking no. Turn2 set area centre. Turn3 set name cityroomz (user chose it), bookpeople 1, bookstay 5, bookday friday. Turn4 asks for advice but changes no slot.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1 set stars 0 and parking no. Turn2 set area centre. Turn3 set name cityroomz (user chose it), bookpeople 1, bookstay 5, bookday friday. Turn4 asks for advice but changes no slot.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSqgkKEAgkGAI4AUIIdGhpbmtpbmcSDDg8evFr3yFHxf9G1RoM4V8J6xR8hfuwKWDnIjAlPkV6soGj2gJTvD8d8jdIGNGACk64lQXQULPmEvzlip9n0ZDRYmrl8EfiVqrJEa4qxwiqxDPgL9Lz3mDeqDJtx/A5AJHmU9nQ+C46u+/BSlTWjIJLZJeFnMw9TdRYE8j4Tqh+QM0+tXxsMLjTMXXGygGXkWAJnViiL62/gucih8y9wNQpvsaRQaHzOo/l7JkxDvN30dnUuIgCnIJ6CW9CDz21UWXFeHOfUWo1ffswEPM+FVgwCvcMkEgIt/CYn7Cy4FpXN8pjdPB7Qw/A+BkL7Kct9uXQHOXF0oZkyfXPeGotZaGjJwr/eJaIiYwL5iCXcuOMtbdyoUtpfGoEV0jvWN5KTKrgQRO321nZsxbDwBPfV6Y31kEUwDE50NnIZtPhuxSkXJvuNVcQMUEZMW+4SdmsgTcvOSvi8gEeWdJl1it8uiIOw06sHsZG+0GqFc59kcfmU9D5as2MeqQwOXMSh0OY8ciS1CalF5B8jFPYCAueNd4HYtp/twjU/ZXVkvxwdoofNHEqNFASlguPruogbATHNSJKXFSLfvnyLp3oZNU8QdohgE1VR+PjAYDW8PVjnPVPLmIDNMTk8D+DDtC4cgGwf/YVwJ5FKrP74noW2mjat2gXiPz/hKxeSHNf58axhnCxIydzdaUSSVTBRJG0gkUBzedq9CQ1xzG8f4WtxUFZ2M7VG7DGuXXjcMdEJBAseh9v6GRBNdbLnPFxOetDTnsuZ7VvqKY9niIEL4FE8PqcnPjjCDabvwc4vETAYRfTAfjBmMBeBQi7noJCKzcNE8g8qdY6soFzha9riu00jC5qLjripBXtGNFLAJ6yV+p2jW04Jvu8sRfzQiMhNHA46FYQkZwpWdFWwM7orFztUpxAuwS9J+Ay/3RW0SDOzvrlgKy1Gvs3v7mbljYVEcfhED5G8d3xQAaRa9tP9z13dc5gg37fAwoa6iJzr8DznXiThlg6mAUDXhfhg+ELBU4ZdWlCZHClcenSJwyABHSti2AL8toz6X0L60v/Wb2+9Y+Z2iqI+7YoWKD0SxeV6zK4YpitGnjkIF7eCaWXA4x1q2Z3qJIaIP6A+VGgimiOVb4de3ZGtcS99JzwSwXGfgk5OJxbq5JARlqz+BhYLGcQqGb8/YbFhhXzEPNxWfHa1MUt+JR7PjsPGEc8ApdU+/bzYo1hEiAuJwdMDVdBCpGqvITLcxI/LOr/2V8YpP62YA3rtOWxcifngsALchzaLukrWzvVtWB/sQPq+UZ5tAhNejR+OWs7vEA69ZvkZRGodFgBEevJlUcp5y9q+hKOuWDnsoS4X3YncRLj9/Dz1pfgNten9RE+LtvuxVlTr9vWG7q7fUf9ZrZiO16C6xluD9LME9ABZBGlrvrSnN532dPADI8J8Wbu0owrtzhucjUALOKAF2Kj+kmL+viJmSW3cb3kEj6PW5XuZh4vy8b6eY091Ju/Le4N0KMS7xx1bUdetVwNbYmyMFjEPInBYHBgzJK1d/qZFnvbKQzzd9dTX1IEAr7fQy4KSlJb3b4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set stars 0 and parking no. Turn2 set area centre. Turn3 set name cityroomz (user chose it), bookpeople 1, bookstay 5, bookday friday. Turn4 asks for advice but changes no slot.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 188,
+  "out": 397,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000242,
+ "latency_ms": 2871
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area east, parking yes. Turn2: pricerange cheap, type guesthouse. Turn3: user accepts Autumn House (name autumn house), bookpeople 1, bookstay 3, bookday thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: area east, parking yes. Turn2: pricerange cheap, type guesthouse. Turn3: user accepts Autumn House (name autumn house), bookpeople 1, bookstay 3, bookday thursday.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: area east, parking yes. Turn2: pricerange cheap, type guesthouse. Turn3: user accepts Autumn House (name autumn house), bookpeople 1, bookstay 3, bookday thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 188,
+  "out": 165,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000126,
+ "latency_ms": 1340
+}

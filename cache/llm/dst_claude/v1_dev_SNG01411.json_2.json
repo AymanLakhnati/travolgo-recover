@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: stars=2, type hotel (user said 'I need a 2 star hotel'), parking=yes. Turn 2: area dontcare (no preference), pricerange=moderate.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: stars=2, type hotel (user said 'I need a 2 star hotel'), parking=yes. Turn 2: area dontcare (no preference), pricerange=moderate.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: stars=2, type hotel (user said 'I need a 2 star hotel'), parking=yes. Turn 2: area dontcare (no preference), pricerange=moderate.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 101,
+  "out": 146,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 1395
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets cheap and internet yes, later changed to moderate in turn 4. Turn 2 sets type hotel? No, 'hotel' is generic, so type stays null. Stars 2 from turn 2. Turn 6 picks Ashley Hotel. Turn 8 gives day, people, stay.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 sets cheap and internet yes, later changed to moderate in turn 4. Turn 2 sets type hotel? No, 'hotel' is generic, so type stays null. Stars 2 from turn 2. Turn 6 picks Ashley Hotel. Turn 8 gives day, people, stay.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets cheap and internet yes, later changed to moderate in turn 4. Turn 2 sets type hotel? No, 'hotel' is generic, so type stays null. Stars 2 from turn 2. Turn 6 picks Ashley Hotel. Turn 8 gives day, people, stay.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 193,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 1456
+}

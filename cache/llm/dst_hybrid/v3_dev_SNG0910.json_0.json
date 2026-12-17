@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 asks for free parking, so parking=yes, confirmed by the cited span. The word 'hotel' is generic, so type stays null. No other slots were mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 asks for free parking, so parking=yes, confirmed by the cited span. The word 'hotel' is generic, so type stays null. No other slots were mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 asks for free parking, so parking=yes, confirmed by the cited span. The word 'hotel' is generic, so type stays null. No other slots were mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 78,
+  "out": 134,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1905
+}

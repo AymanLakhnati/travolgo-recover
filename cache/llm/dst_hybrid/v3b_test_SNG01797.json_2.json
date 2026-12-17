@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names warkworth house, setting name. User turn 2 states Tuesday as check-in day, setting bookday. Rule state matches the dialogue; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names warkworth house, setting name. User turn 2 states Tuesday as check-in day, setting bookday. Rule state matches the dialogue; no other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "tuesday",
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names warkworth house, setting name. User turn 2 states Tuesday as check-in day, setting bookday. Rule state matches the dialogue; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 168,
+  "out": 144,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 1386
+}

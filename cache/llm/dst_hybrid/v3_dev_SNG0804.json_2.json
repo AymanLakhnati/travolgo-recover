@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user names University Arms Hotel, keep name. Turn 2: user gives booking details, bookday sunday, bookpeople 1, bookstay 3. No area, price, type or other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0: user names University Arms Hotel, keep name. Turn 2: user gives booking details, bookday sunday, bookpeople 1, bookstay 3. No area, price, type or other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQStwYKEAgkGAI4AUIIdGhpbmtpbmcSDDAXwWZellhJ2NgeDxoMlCSNY26+IwhL6oJJIjBOol/gMawxdWvX1QRsOquwO8mhhM5dI3J+MZI/tvkNR0RahP5DrHSogLO+YzZASl0q1AWvjc2zOO6JpkFDb9QRSk7OCuHZL8c9idfn5bB4x03eXvwHAi/Cwuh0UJ0it22oEscX9GjjDihqx3akG1wKRS3rMzt7+/13waQvML8iV6wQZ2gNz3BFr5pDrKVmoddLGVCda3gZrRDCfoyW+2rJ87Ab5PfZ3uPMq6z8yB4J+ObZTaHMFTyP1jKH8C91OR8Gfy8512ZonYQ9nIP/Wcm/GEYA3PxP1kgKocBT/KM7JMqthtxQGEqGh6VLmf4GYlT5z5nZPniBOqrLOHN/W5iybzxtwYKmT/NXD4iOv+iuxf/ePVSHFwmTVGHw3Dr612C1VUfkDDVs56uEXOh9NuKKozJzkqx4GAjLqSYgH43N6a/dFbGFHRiG6h2sHz6V8dXSfdDcW33xdGekEO/OvVeD2UQUZEWHBFDdWec43H4SkKHzH4s5twugCFXDnG6EYH8URfLW8KA4ETEASUQ9UfSM0gI5DbIV5i2TODrCDeXQyhb1qYgTMe6HgHgZSuZb+9Ou5+gWEG0LdrvPdJmgRgyuQSZFn/7TfmuTsgkoSjnP7T64fJWKaRyIrLR4rAg7cch7QH2N0DVjhhY7Qd6QZ50V2Dieh94XCQJW2QsKRtJBxhT07SXqKXHVH5uMVugydUsLp814UhdTDe1+3Ebl16dJSBR2krMXPOewcKhTkUXZ8ldzNMNqAIcLCxfYNYivQkwx9v0Cirjr1hfYFN4Oiho0qwOID8qlJK+7l5665tNS1UKt1i1hI49/en/7WiZXiKmjv+YKzuYgq1wdkkae6fMx8rxUxqp5ERD4gOphHG/icJ8WIQXaRXhfH0SFYLW1YjJNN9iGmTCLXC1iqylsShSBZ/1g/9I2cjUtq5qIgrtzag8neHQn4+kcMa72xLijI2EcBKjjOEcPC0C0JiGZ2RMo0fZXTJsri58HNckn+8ink5Hj5AheNsvvz+UUdOi1kDfM7JKHiU4zGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user names University Arms Hotel, keep name. Turn 2: user gives booking details, bookday sunday, bookpeople 1, bookstay 3. No area, price, type or other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 285,
+  "out": 232,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000171,
+ "latency_ms": 2049
+}

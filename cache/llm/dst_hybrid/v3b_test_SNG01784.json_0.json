@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange moderate and internet yes (free wifi). The rule's type=hotel comes from generic use of 'hotel', not an insistence on a hotel over a guesthouse, so type is cleared.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange moderate and internet yes (free wifi). The rule's type=hotel comes from generic use of 'hotel', not an insistence on a hotel over a guesthouse, so type is cleared.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS7AcKEAgkGAI4AUIIdGhpbmtpbmcSDEz3qc8YWqWBv214YxoMooizKH9WWbLhdfTeIjD+wjjc44DLNJ9nL0yiei9ZyX7x/zr5w6s7Hh4ihBtOT+ra6PD3TdENOJrFuu2fcoYqiQdVl1yHgZhfUzsy5oAFOR7Z9aynGN890aLQjLy3XRjIyVJb9pFrQy6N+bVi6SjH0k+1RCyg+03MAyqvT/8GEk5VhiI39xoIqZCj2uxYAdL+G0m4sdQQ8e15P06g4wWKCov5qwTLjdN0AwiPBW44NsaKn+fAf82jrE2FcUt0gFr1QUt+bkAXe9LV2jNRUh+GgnMe88sgKHfUAz/D3lT+g0Zc2rL7LCsR4AtYtulpAB6qC2JzmqO9IrESIDSxX2ZZrTYRid9ZAGtPaAFM5G/P9FmOWHl6GYjpxWW9TPYn17HO6Al/6OEz218lwR1KuXsxQOsEkmPrnwswF/UvimcQqvgH8X+GvV4/vy0C/SxKSNUNXbp/66mKzvouIqfchnraUZomNCUW/DbtW6BzGiSHC4rg0dFaZB6yP7D2BJ7R++LVXuLYf2LU1oWNirLiAXGjP6TxnKeCJmVZP4OIU1+qdlPK4cichFAlXjsQJiKmHFmZgmhSAAnphKmeyMCWpH2RaBbkIIBqUaqCCVsXCVOrvMQS3jpqE6QTA4/bsfxKhHtMhHZI3MD0I6GnRZGoLUI6XvXvfiGoHbhItTGpwu7gP5aK3D2P2nPNa5JKbiSpdylHAQ78dmN/+FFVC54zoTe5Qh5J5UvmxM6X8NtLr383BcAtaKkN/4oWZDPU20+cuBnyeDkWinnNDDyfKa5HptKh5UoN0FSITdY+m3nwM/aURsN4kXg4iQibpmMN/Wze4ysqm90xDmy4ubnSFuJtwiCYz2Owjhkz281ObRYLT2Y2CIN4kWfWpGmqV7LrpssX95muBJrNGf62Solync5mAXlVu70VnOCoHoruB9LrTO/gp3+Xyj3sQlgqLTaoL1IlNfKGLlIen7Np+rcMM2PcgFHIh55BLnAULmVkpm3GQ7PbF0AVJiAVgFuuV4FHEfYp/irqrn5TLnq2LlbOPNY73jLK+4HgyJIpGaCynjtp2B9+W6nXsN8iUH2LKSBs3ZnD1jASjQVORvCi36WS0x3ZuTEI/r/JSU+qy0AFOdfOdZR/9egb+Wya9JfTkz7cYkYaf45xwk8C4D3nOQ0HoK1gLXxkqT/OyycYNlGH2nm0RRhtt6UMLKDoFfrQh223syOvGqyIv7WdAtDo0N9ASJQ4RUiGiwoEfDTVqXTK081tB0Q4odZZWRB0I/2zGOTmobHavvN81jrVVoFNvljhaxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange moderate and internet yes (free wifi). The rule's type=hotel comes from generic use of 'hotel', not an insistence on a hotel over a guesthouse, so type is cleared.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 162,
+  "out": 276,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000182,
+ "latency_ms": 2095
+}

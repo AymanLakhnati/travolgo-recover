@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets pricerange expensive and internet yes (wants wifi). No area, type, stars, parking, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets pricerange expensive and internet yes (wants wifi). No area, type, stars, parking, name, or booking slots mentioned.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets pricerange expensive and internet yes (wants wifi). No area, type, stars, parking, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 46,
+  "out": 128,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.3e-05,
+ "latency_ms": 1167
+}

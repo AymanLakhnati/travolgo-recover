@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names City Centre North B&B, so name is set. The B&B mention also implies guesthouse type per the rule that B&B means guesthouse. Rule engine's name is correct; type was not set by the engine, so I add guesthouse.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names City Centre North B&B, so name is set. The B&B mention also implies guesthouse type per the rule that B&B means guesthouse. Rule engine's name is correct; type was not set by the engine, so I add guesthouse.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names City Centre North B&B, so name is set. The B&B mention also implies guesthouse type per the rule that B&B means guesthouse. Rule engine's name is correct; type was not set by the engine, so I add guesthouse.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 103,
+  "out": 160,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 2231
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: parking yes. Turn2: area dontcare, pricerange moderate. Turn3: stars not set (question). Turn4: stars 4, pricerange moderate, parking yes. Turn5: type stays null, bookday wednesday, bookstay 4, bookpeople 4. Turn6: area dontcare. Booking made at kirkwood house, so name set.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1: parking yes. Turn2: area dontcare, pricerange moderate. Turn3: stars not set (question). Turn4: stars 4, pricerange moderate, parking yes. Turn5: type stays null, bookday wednesday, bookstay 4, bookpeople 4. Turn6: area dontcare. Booking made at kirkwood house, so name set.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "wednesday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: parking yes. Turn2: area dontcare, pricerange moderate. Turn3: stars not set (question). Turn4: stars 4, pricerange moderate, parking yes. Turn5: type stays null, bookday wednesday, bookstay 4, bookpeople 4. Turn6: area dontcare. Booking made at kirkwood house, so name set.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 459,
+  "out": 215,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 1590
+}

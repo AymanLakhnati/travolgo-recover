@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 4, pricerange moderate. Turn2: type guesthouse, area north, parking yes. Turn3: name acorn guest house (accepted), bookpeople 3. Turn4: bookday friday, bookstay 4, bookpeople 3.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1: stars 4, pricerange moderate. Turn2: type guesthouse, area north, parking yes. Turn3: name acorn guest house (accepted), bookpeople 3. Turn4: bookday friday, bookstay 4, bookpeople 3.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": "friday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQShQgKEAgkGAI4AUIIdGhpbmtpbmcSDIPpeI2jdrRb2h/m1hoMvSy19i47zFm5nhJCIjB5zSGoDqMRMzzmrTKdncMwopXI7Y/YAbo36mQXTvMrMk4dzpb3o0R3xRodOCMFYEAqogf9E0LKD/jmLw6UDmshlV4hw/S3LSljLb3JBBzf9bM2Yer3de6yllyAUlWESwNWVp9Xy22qNgT6pDVO8aeQw/X28uMpyEmv5fGieIzmHbLP/mdczsJjMLiFQH9zPeVAazbY4k0x5OeqqsyODgVxn6PNDhwaw5EeQqlJcAXMMQbiElTN6XaaaCiXHo1+cfre4LY2PehKQcRtX9YfRPgtfd2CcV1avUECC6CtU4LFV333nJvWyttpxX3Lsgji4amx/7P1WGge9J6veKv1z8+5uLQ55WIbwT1C6wA7uFOW7vkHGQQwGI5Ra9fX6tNqzQ4tGgcIviK2+qpqhb7kTTWzS1sSMQX+nsl9Fyd1OJLX3vNZrt/OJTvV2RaEMkc0jeRhetwd1JSbPA5+35DXSTEa+y2/qP/cox9kpWZvWryVnyL9+dQdCSs3xlkJ5UDNk7cAp4WLL1d1tpn7elh+tylWJoy7MfB+bdCWrhecvZq3nNssskmgv85DfG8U571ZsA27smMg0OSOM4W38CVl3FZBduTorGjLC3H0iDv2/848sY3WaTA+ROnJ8Afb8TiK0l/VLx5wW4k7c7vXlejpt1Yx7nr+vEhe57nilkgiHOH5w9tx0WGEv305hxbsdwM/0sKhY5LCrb/FZ6uxpgrbFJ3plUhYrZhhUFCth+6EUtn3sNcwzeJpUiRGVXnHK9wPNBYO8SBq3M7jpzuDgphVgMHBsAzWk1v/B6fxxFbFxKI6RkdMceGGBJHvUNLBLKL1zRi5JcxDxs5l4uWRM6WvltEc2F6w+KGElyFrWIno73jjWNs8jX3VO7ANGZj9IBHB+SyQb6hsvLJUZwWX5hGFuVQHnpiKJCFZqUHU6vbMbnkQm7xG2lOxde/NZRF/TS1gYb8grKwVuGvBWO07TRqfW2QmckGODK8m0Vd7MOJ5tR8XlKZ7rNNH5yr4S6MwMPjcov9sg1WPt3l84+JTIIFTAr1z+n+b/NbWrDzAR9r4bXb6qnEi5Phmb/tUfuFNcJVNg+60PDhmOaWMEjO70LjKphW9RDyfxBXXEMmrgANOopD3qu9z/1Uq4EjsY+8FEcxlhyRTpVBaVCqc/drzgZ3/qtq+ZSjV3Wkn/8J/SEDbldeV4TWIPgb494YtTE3Hu6Z3fmZDI2UmveWpKegPjO13hW0GhvOvLiFNEgKbDL+R4uTpg5Ey7CQol+4/W8xQplcMCjTrKOf47GV5WLPXqNjsq4GfO9llgXEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 4, pricerange moderate. Turn2: type guesthouse, area north, parking yes. Turn3: name acorn guest house (accepted), bookpeople 3. Turn4: bookday friday, bookstay 4, bookpeople 3.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 195,
+  "out": 351,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00022,
+ "latency_ms": 2736
+}

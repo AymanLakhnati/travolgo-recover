@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets stars to 4. No other constraints expressed; type is generic 'place', so not set. Everything else null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets stars to 4. No other constraints expressed; type is generic 'place', so not set. Everything else null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets stars to 4. No other constraints expressed; type is generic 'place', so not set. Everything else null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 48,
+  "out": 116,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 8.8e-05,
+ "latency_ms": 1889
+}

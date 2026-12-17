@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names archway house, turn 2 says yes to booking it with 5 people, 5 nights, Wednesday. Rule state matches all these; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names archway house, turn 2 says yes to booking it with 5 people, 5 nights, Wednesday. Rule state matches all these; no other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "archway house",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names archway house, turn 2 says yes to booking it with 5 people, 5 nights, Wednesday. Rule state matches all these; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 287,
+  "out": 141,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000127,
+ "latency_ms": 1416
+}

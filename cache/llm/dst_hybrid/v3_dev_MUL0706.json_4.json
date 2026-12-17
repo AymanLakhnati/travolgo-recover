@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area west and parking yes. Turn 2 sets internet yes and explicitly insists on a hotel, so type hotel stays. Turn 4 'I don't have any preference' is a bare non-naming answer, so stars must be null, not dontcare.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area west and parking yes. Turn 2 sets internet yes and explicitly insists on a hotel, so type hotel stays. Turn 4 'I don't have any preference' is a bare non-naming answer, so stars must be null, not dontcare.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area west and parking yes. Turn 2 sets internet yes and explicitly insists on a hotel, so type hotel stays. Turn 4 'I don't have any preference' is a bare non-naming answer, so stars must be null, not dontcare.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 312,
+  "out": 167,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000142,
+ "latency_ms": 2015
+}

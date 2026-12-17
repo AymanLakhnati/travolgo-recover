@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asked for 4-star accommodations with wifi (stars 4, internet yes, supported by span). Turn 2 set area east and pricerange moderate. Rule values all check out; type, parking, name, booking slots not expressed.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asked for 4-star accommodations with wifi (stars 4, internet yes, supported by span). Turn 2 set area east and pricerange moderate. Rule values all check out; type, parking, name, booking slots not expressed.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asked for 4-star accommodations with wifi (stars 4, internet yes, supported by span). Turn 2 set area east and pricerange moderate. Rule values all check out; type, parking, name, booking slots not expressed.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 273,
+  "out": 158,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1445
+}

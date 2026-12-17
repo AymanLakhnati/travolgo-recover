@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes and pricerange cheap. Turn 2 sets parking yes. The rule's type=hotel comes from generic 'the hotel should include', not an explicit insistence, so it is removed. Name stays null since the user declined booking.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes and pricerange cheap. Turn 2 sets parking yes. The rule's type=hotel comes from generic 'the hotel should include', not an explicit insistence, so it is removed. Name stays null since the user declined booking.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlAgKEAgkGAI4AUIIdGhpbmtpbmcSDJR3OW8/Fh8LrvZdnhoMD+PYQ7aLPXDqZuKEIjCJX5u7bwFT1rH7DHAeOLorbPIeX34IgZbRyZ3GqRvZFu9z8bZGuIUKS9yYD/m3SrYqsQd6ws6ZG2I3qT2WvD5iWrgRN9w4AW8d0ZPelf9ZM3xdXztxETgtcsWjhWAhIEoXOzPwkhIfC0WkaUux9edpyIhQO33KkPMw12+gRrh3JX3f55zWdyN8U+RX9rqF/QBUC0orYlR2PTO4IU42LKN+bCEE1OwROKpvX6srJyXMERGGacweMZx2emLKqtu5KqJm80ZCk1BrqHEL/Zlb9ua5MiBDLe8ghHGkSlkrY9H/y6Lob1SNkcRpwK0TJilAQm6NtAGlVN+obOzQYIj7Gy4X+GFf6EH7i/dE6Sfhbe11E/HUoU2aYONQCeoEkgDSmDDcqQakz/6+Dtmihou/nnjRRbfHrtsjOSwPEGtFN+c+BaMtC/jbvBzVRF3mdum9qmZOjLNZoYWtai5Ry6lBok49nd4Ay92+TBrblJOh9U/AL5Ace8oGcax9pUmpEJOur2lyoAg3336sxgzUfFLdToqOQ+gfYf2oCooVbBRJ9i5rjoSGitP+nDLWLhEkP26nbtJwpGKmphaodMKDAdRGypoS5WBaQw+ZgaMFPEHsUYoZrhAHhfx8YM68YPsNVuGWs0wiIEaZTJZ4jNQ520NA4H+ia49rKnSsBIbw11VpGx0gDkpvyycJIlUt84kAa//NNUgqKFf/b7QuyvFGNilerWi8xwtd39R7LVf0brUL1Z8QCckRcAjoz7IZtoEftBhyZuAVLEGrs1tAgtXjoWmnRYTwl2lNCUu74MnmdAcbk2i5lAMiAwZQeyhb6KhvvDtyX0ykjaxC37OftlooHxDf+oLwuQkMLZvC2gtvzQAJw1b5cWOYUYLwASXRjVvsb4NSiwmObkV53+g4DZL+xuFJprvzc2d/HnWLJiAaVYTlbV0LaMFKSUG5s1zJJNUiq1oOiJe/IM9nlNvSpdHZK/S6OROqnw3nFztvEbPsqKiXr/W60CIONZmji8Pjgq7GYz5ulTCncVfOVVGKSWFgss9hFIh64F/arBse/hTkElEg/ZO1Fosa998QfIsbM/J6Ufbj5h13y6pinaRtNyDS6Nu/Qy31dAgEzGKLYowIVFBs1vOqClggu8zPm3fo+bdaGdAiOp9XIZTrY6MUgxWJtlVH9N1Kb1UxTATFdVsG6JGKJ7eQBEnxYkwRKfvUl2QjglwztvrFJrl3PqkooMbnR+ojBMFXgubNZtsiwp8CXt04WG+w8+xsItwdNvbnTwcObx2j+d5pdkIJu4mUhHaki6Lbqe4K6mZJQ5K7X45KTC2kbRGL3tlPkCYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes and pricerange cheap. Turn 2 sets parking yes. The rule's type=hotel comes from generic 'the hotel should include', not an explicit insistence, so it is removed. Name stays null since the user declined booking.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 305,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000206,
+ "latency_ms": 2058
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user set area west and type guesthouse. Turn 2 asks whether a place offers free parking, a question not a constraint, so parking should be null. Other slots unset.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user set area west and type guesthouse. Turn 2 asks whether a place offers free parking, a question not a constraint, so parking should be null. Other slots unset.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user set area west and type guesthouse. Turn 2 asks whether a place offers free parking, a question not a constraint, so parking should be null. Other slots unset.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 191,
+  "out": 137,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1452
+}

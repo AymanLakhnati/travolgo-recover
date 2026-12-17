@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants south area (confirmed). Parking said optional, so dontcare (confirmed). 'Hotel' is generic, so type stays null. No name, price, stars, or booking info.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants south area (confirmed). Parking said optional, so dontcare (confirmed). 'Hotel' is generic, so type stays null. No name, price, stars, or booking info.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants south area (confirmed). Parking said optional, so dontcare (confirmed). 'Hotel' is generic, so type stays null. No name, price, stars, or booking info.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 131,
+  "out": 143,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 1428
+}

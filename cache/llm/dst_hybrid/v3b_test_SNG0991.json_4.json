@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set type guesthouse and parking yes. Turn 2 said expensive, then turn 4 changed price to cheap. The generic word 'hotel' in turn 4 does not change type, so it stays guesthouse.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and parking yes. Turn 2 said expensive, then turn 4 changed price to cheap. The generic word 'hotel' in turn 4 does not change type, so it stays guesthouse.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpAgKEAgkGAI4AUIIdGhpbmtpbmcSDDvWbg9BIVB1RcTXkRoMcen+6k3WJD7NZdzvIjDHBchDooriKkShbtYccCHKULhNp9DNJwkqH7LlvjYe2N6dbxdGOeiTO8mnVCFQkWoqwQfevkL0oAJOQJEbGc30klMCTtZUsQDtU7ZjfeD3UjWjSrOvfCrx25TUsy94OE4PxjnCKCbcunF9jUckSKeDxMkwxqbUlAaP5EhAZUlpgFSQvn6cWMn596Ng77H28KddYjMCcA7e0NKsz7nEFeA4XXbmgP5PsXnIdbMuKX+kYzm83+n1d9F3Tnpg6Ab5SWr8cQn2ar2tp5s7EG1KckRqxTTKOJgqVNBJuOcZ5bT2WaY2YMgi+lzmIUERL659J+VvGWkhHWaOimy4GncV1cNtGzkkeAWsX46HA+kXbtsM/AOknIh1jiemqprzfti1o0ribqwxlWbbNjtMNfEsmhK10u9GC8kqYTglTL1W3WWsLLU3tUar0ThNyf9s1RSpasAUC/xOodQ/wyAfW+OEBxcUvIJRcjbzxZM6mGqBVhJLNuwJcTkIdpT8YOPppNOe5h28zViuWPt6/Y+p6tc2Fuwzt4nua0UUWO7QckZuD97JJ3R+Zs60N3+EQ7xdRht8QMnRVlj9+1gQ9tAJL35QAF5y4WC4VfR7YAFC5eraWCQTX/tyEPeuUzw2m4GEt0gvmnc5B+0xIymiFdNq7AIGd7CpHKi3OoiS/iUxwpONffzR9/nLXJIFkA1pmhbuK2fzhTGL1D48C0vEkSy4zGMN5imRVbQCENKDCxtUYZ/jY0kWk8riEvbN5ITS/30gxBXKPiMUJr6L/sFcK2OXlAXL/dBFnfX1r1FZSjUHgBZHP+W5ETf0z2afdihDAHZya7n7VISWEYMGLIppCOKrpVI6Tv5bGkoPjGZEXT+K0HSC3Rhz2OtYwjS0pY6mohQaWz1tB7jdJOQbbpdoIndTfqZBOJ31gsWJB1mO2ssXMorgb+KxIHGjceOTPQBjtMmfWNDMtShHwPD2TAFaah9NT0lui0zKuRcErU48TS5FBD0la5KRH9BZfwt+2UOmkV1/obppHwKxf3fQoaXkvsUYEKeb9tou9znf4H3iI05QrtSO0kuiYmo6CkrlxDz658M9zez1hkBSqwdXN6k/IY4xx4YQINkc+V868kGLl4PRAZkR391NL96w6RSs1QB1Ipy5R2lu+wnF6by3Fe+9Qbao6a5JXa4jc4UIlnTXkn9r4h8dW4MqOIWbWVkN5i5iJWErOnfyU1k7qzpMR5JsD3ubyc+ul829+P3V9WtB9cwsFHYIV5RIvkDaAEKjGVOzTFu5OVeHk+2MusmTnv8Dzte7VRhQzBxor8Agv9ijSRkhkUecflxGqE34zkk7PHfOtV0lYpfvQj8ZGSBpGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set type guesthouse and parking yes. Turn 2 said expensive, then turn 4 changed price to cheap. The generic word 'hotel' in turn 4 does not change type, so it stays guesthouse.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 273,
+  "out": 345,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000227,
+ "latency_ms": 2008
+}

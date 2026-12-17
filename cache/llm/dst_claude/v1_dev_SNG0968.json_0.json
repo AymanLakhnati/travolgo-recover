@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User wants a hotel (specifically hotel type) with free wifi; internet=yes. Casual place-to-stay alone is not type, but 'stay in a hotel that includes' specifically asks for a hotel, so type=hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User wants a hotel (specifically hotel type) with free wifi; internet=yes. Casual place-to-stay alone is not type, but 'stay in a hotel that includes' specifically asks for a hotel, so type=hotel.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User wants a hotel (specifically hotel type) with free wifi; internet=yes. Casual place-to-stay alone is not type, but 'stay in a hotel that includes' specifically asks for a hotel, so type=hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 60,
+  "out": 153,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 1553
+}

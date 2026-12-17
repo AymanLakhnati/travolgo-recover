@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for 2-star hotel or guesthouse in town: stars 2, area centre (in town). Type not specified as one; leave null. No name.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for 2-star hotel or guesthouse in town: stars 2, area centre (in town). Type not specified as one; leave null. No name.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for 2-star hotel or guesthouse in town: stars 2, area centre (in town). Type not specified as one; leave null. No name.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 62,
+  "out": 123,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 2426
+}

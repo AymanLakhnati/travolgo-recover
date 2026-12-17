@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets type guesthouse, parking yes, internet yes. Turn 4 says area doesn't matter, so area dontcare. Turn 6 accepts Acorn Guest House, sets bookday thursday, bookstay 5. Booking for just me gives bookpeople 1. Rule state checked and kept.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 2 sets type guesthouse, parking yes, internet yes. Turn 4 says area doesn't matter, so area dontcare. Turn 6 accepts Acorn Guest House, sets bookday thursday, bookstay 5. Booking for just me gives bookpeople 1. Rule state checked and kept.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets type guesthouse, parking yes, internet yes. Turn 4 says area doesn't matter, so area dontcare. Turn 6 accepts Acorn Guest House, sets bookday thursday, bookstay 5. Booking for just me gives bookpeople 1. Rule state checked and kept.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 477,
+  "out": 200,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000175,
+ "latency_ms": 1749
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names the lensfield hotel in turn 1, setting name. No other constraints expressed. Rule state name kept with supporting span.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names the lensfield hotel in turn 1, setting name. No other constraints expressed. Rule state name kept with supporting span.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names the lensfield hotel in turn 1, setting name. No other constraints expressed. Rule state name kept with supporting span.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 83,
+  "out": 123,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 1518
+}

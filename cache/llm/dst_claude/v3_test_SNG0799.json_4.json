@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set pricerange expensive and internet yes. Turn 2 set area dontcare and type guesthouse. Turn 4 changed pricerange to cheap, the newest value, and kept type guesthouse.\", \"area\": \"dontcare\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and internet yes. Turn 2 set area dontcare and type guesthouse. Turn 4 changed pricerange to cheap, the newest value, and kept type guesthouse.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQStAcKEAgkGAI4AUIIdGhpbmtpbmcSDO5znyUGCOnXTe4zbxoMtllJB6v3tHk54MzzIjC7TLDfDZ6i8zJBraQA0c75ZNuFLrGtbEFtYGIQB02RrJF5xO+ele37Kd+b34Gtx0Eq0QZHoirLJK15cIXVr2znGo0jYeAfUr35wGS0E5ba8kziIeDJG6BvDUOr/BaSk54zcPD4TU5fuQXCO9SWG7oE5/pymVF33qWZUpxYx4TGjE7qA9jYiQB+lj3NN8NFol0eQ8V/QX3d02aU2NHKd/6ztasIguUU8UvJ9js2ljGTqbEqthgaTasQnIbe1nkJCc8nEv4XzlbjZfCJv3fTOPzwVBnfwLVmjMUOiCEJ+SaRkAG95yz9jQUDaglAUxxulsHVYd+TdpMG2SVUFRfPR395YnDAjAvUGP3ohBofNYp47OS83OrjTIAeIboc9/JmZ5rts7yGbw+HfABDZQudjNECtqRDXv8txEeOuOFTxWQjPZPrtXG/xSvUqY11MR7DwWfHAgQHJob/AI1/BYAb+GYM0ArKj0/72mYnF/8QfGI/7jN0NjJrXGuj56H3O37gT0rmBK8OskWBYcpn4XTJA5dJD/4SlDlK5s0wY96rFPYLrw5AVjrtgt4iGnjNluk771jNSwDfY6XOcAzAkzfNZ5aelJusX+4gxzFv9B4CD9EgOd7Za3x2JB6WAS4HRSiQ79p1fknFGm3+C0mxw/UE57RckXzB81L1ggB+65igab+vqyaA7qtHPQJGDZkZyp/u77aSWckPJ5QM4OZohHPuYY6MfPDZZIf2wkaKhm92s1TTGFF1PiQlf6Cg4qKtbostV5ozlAiuHb6XgV93EFP8tsYNiocSilvstCnCj9mYyJMLHshojjhHD2DpYnRJgLllrKQPlnzdJMI0nsAtEB+RHffyA+RedXgIPEiym7dQOIDQjzJRcutgE1WSFE+TOOpCaI76bnSSLfQZb2kpJlv0sO3OEAhb46VffalnLD4Shh9gaeUCcYvIxfhEhk0m8Pa3yoYHiMwjEkzB3we3s1FAdwWPOCXqPvkU2z/FPBvcglPh0S6VOeBOOa2GfUkBBhjoXlKyWA/Z/tRxhFFL78NP4kQ2kJuE7N3Jzt8cNxDzxpP80EphrBNTv41S5Oo1TzlqMbb1+j5g7ku/3lrrwQsHdeWwdzAmLLxctnT/tGSogSI72ZZ5j0Bs00B5TJ1cEyrLgBzxJ144XR7DS3MgfB4ceZNxwNGv9wTOgHOv19GV8VG3DnDwmToYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set pricerange expensive and internet yes. Turn 2 set area dontcare and type guesthouse. Turn 4 changed pricerange to cheap, the newest value, and kept type guesthouse.\", \"area\": \"dontcare\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 229,
+  "out": 278,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000187,
+ "latency_ms": 2481
+}

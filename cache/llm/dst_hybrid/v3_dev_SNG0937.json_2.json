@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and parking dontcare (optional free parking). Turn 2 sets internet yes (wants free wifi). Area: 'No' does not name a slot, so null. Rule engine values all check out; no hotel name or other slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive and parking dontcare (optional free parking). Turn 2 sets internet yes (wants free wifi). Area: 'No' does not name a slot, so null. Rule engine values all check out; no hotel name or other slots mentioned.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and parking dontcare (optional free parking). Turn 2 sets internet yes (wants free wifi). Area: 'No' does not name a slot, so null. Rule engine values all check out; no hotel name or other slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 210,
+  "out": 171,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 2014
+}

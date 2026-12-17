@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names A and B Guest House, so name is set. Turn 2 gives 7 people, 3 nights, starting Thursday; all rule values are supported. The user asks to book, so the name stays.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names A and B Guest House, so name is set. Turn 2 gives 7 people, 3 nights, starting Thursday; all rule values are supported. The user asks to book, so the name stays.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names A and B Guest House, so name is set. Turn 2 gives 7 people, 3 nights, starting Thursday; all rule values are supported. The user asks to book, so the name stays.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 277,
+  "out": 151,
+  "cache_read": 0,
+  "cache_write": 2532
+ },
+ "cost_usd": 0.00042,
+ "latency_ms": 1747
+}

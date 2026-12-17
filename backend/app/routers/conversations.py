@@ -6,6 +6,7 @@ from ..models import Autopsy, Conversation, Message, Triage
 from ..llm.service import llm
 from ..rules import LANG_THRESHOLD, analyze
 from ..schemas import (AutopsyOut, ConvDetail, ConvList, ConvSummary, GroundTruth, MessageOut, Signals, TriageOut)
+from ..services.datasets import DATASET_PATTERN, is_multiwoz, revenue_basis, revenue_note
 from ..services.revenue import lost_revenue
 from ..services.triage import HYBRID_TASK as TRIAGE_HYBRID_TASK
 
@@ -13,6 +14,10 @@ router = APIRouter(tags=["conversations"])
 
 
 def _abandoned(c: Conversation, t: Optional[Triage]) -> bool:
+    """Synthetic chats: the pipeline's (Haiku triage) verdict. MultiWOZ: the label derived from the text (a system
+    turn confirming a booking, app/dst/outcome.py); the triage verdict is kept for comparison."""
+    if is_multiwoz(c):
+        return c.gt_abandoned
     return t.abandoned if t is not None else c.gt_abandoned
 
 
@@ -21,7 +26,8 @@ def _summary(c: Conversation, t: Optional[Triage], a: Optional[Autopsy], n_msgs:
     lost = (a.lost_revenue_mad if a else lost_revenue(c.quoted_nightly_mad, c.nights, c.rooms)) if ab else 0
     return ConvSummary(id=c.id, city=c.city, language=c.language, started_at=c.started_at, n_messages=n_msgs,
                        booked=not ab, root_cause=a.root_cause if a else None,
-                       recoverability=a.recoverability if a else None, lost_mad=lost, is_live=c.is_live)
+                       recoverability=a.recoverability if a else None, lost_mad=lost, is_live=c.is_live,
+                       dataset=c.dataset, revenue_basis=revenue_basis(c))
 
 
 def build_signals(c: Conversation, msgs: list[Message], t: Optional[Triage], a: Optional[Autopsy]) -> Optional[Signals]:
@@ -63,9 +69,10 @@ def list_conversations(
     city: Optional[str] = None, language: Optional[str] = None, reason: Optional[str] = None,
     status: str = Query("all", pattern="^(abandoned|booked|all)$"), q: Optional[str] = None,
     sort: str = Query("lost", pattern="^(lost|recent|recov)$"), limit: int = Query(50, ge=1, le=500),
-    offset: int = Query(0, ge=0), session: Session = Depends(get_session),
+    offset: int = Query(0, ge=0), dataset: str = Query("synthetic", pattern=DATASET_PATTERN),
+    session: Session = Depends(get_session),
 ) -> ConvList:
-    convs = session.exec(select(Conversation)).all()
+    convs = session.exec(select(Conversation).where(Conversation.dataset == dataset)).all()
     tri = {t.conv_id: t for t in session.exec(select(Triage)).all()}
     aut = {a.conv_id: a for a in session.exec(select(Autopsy)).all()}
     counts: dict[int, int] = {}
@@ -120,4 +127,5 @@ def conversation_detail(conv_id: int, session: Session = Depends(get_session)) -
         autopsy_source=a.source if a else None, quote_verified=a.quote_verified if a else None,
         gt=GroundTruth(abandoned=c.gt_abandoned, drop_turn=c.gt_drop_turn, reason=c.gt_reason, lost_mad=c.gt_lost_mad),
         signals=build_signals(c, list(msgs), t, a),
+        dataset=c.dataset, revenue_basis=revenue_basis(c), revenue_note=revenue_note(c),
     )

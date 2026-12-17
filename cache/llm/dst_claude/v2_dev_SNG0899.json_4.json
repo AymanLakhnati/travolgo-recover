@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named a and b guest house (name set). Booking request: 7 people, 3 nights, Thursday set bookpeople, bookstay, bookday. Later turn only restates check-in; no new slot changes. Type not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User named a and b guest house (name set). Booking request: 7 people, 3 nights, Thursday set bookpeople, bookstay, bookday. Later turn only restates check-in; no new slot changes. Type not stated by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named a and b guest house (name set). Booking request: 7 people, 3 nights, Thursday set bookpeople, bookstay, bookday. Later turn only restates check-in; no new slot changes. Type not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 180,
+  "out": 158,
+  "cache_read": 0,
+  "cache_write": 2427
+ },
+ "cost_usd": 0.0004,
+ "latency_ms": 1676
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south and stars 3. Turn 6 set pricerange expensive. Turn 10 accepted booking Lensfield Hotel, set bookday tuesday and bookstay 3. Turn 12 set bookpeople 1. Type question was info only; no type constraint. Parking/internet not requested.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set area south and stars 3. Turn 6 set pricerange expensive. Turn 10 accepted booking Lensfield Hotel, set bookday tuesday and bookstay 3. Turn 12 set bookpeople 1. Type question was info only; no type constraint. Parking/internet not requested.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south and stars 3. Turn 6 set pricerange expensive. Turn 10 accepted booking Lensfield Hotel, set bookday tuesday and bookstay 3. Turn 12 set bookpeople 1. Type question was info only; no type constraint. Parking/internet not requested.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 619,
+  "out": 193,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000184,
+ "latency_ms": 1496
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 names guesthouse type and wants free parking; turn 1 sets stars 3 and area south; turn 2 accepts Bridge Guest House and books 8 people, 3 nights, Monday. Rule 'hotel' type is wrong, corrected to guesthouse.\", \"area\": \"south\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": \"yes\", \"internet\": null, \"name\": \"bridge guest house\", \"bookday\": \"monday\", \"bookpeople\": \"8\", \"bookstay\": \"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names guesthouse type and wants free parking; turn 1 sets stars 3 and area south; turn 2 accepts Bridge Guest House and books 8 people, 3 nights, Monday. Rule 'hotel' type is wrong, corrected to guesthouse.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSuwgKEAgkGAI4AUIIdGhpbmtpbmcSDK9SULoCusBrsQINdRoMYSwleXFSjTa4TiA2IjCwI/uTQzzpAy9VJqqjhZEX5diVqg/lNnDQpc3k++vy5FJA6tk57US9DHnPWQGsJnAq2Af6Sx0qVcfhe4e/YBIpT6E4KzXa/89AlxSD1uf6GFRr8usQ4LIRsQ7O6/LpRA8PZl1+n6i9dQRkIBq/v1FvYA7+owv4AqlxZCvKenfovS/wwMQlLCu61ELHLIcrq56T8nyc5HEtOPn8dEnvRpPK3xG2vjrzT7DnucPas7F5OET04M3oORtxbXYREulWLtUq2H096QvB8l5RuVpKeAzhnJhNw0S0Ai6iSs53Brya6IRiJJ/eTYozA3znjB0Oq0sUpFYY+FGifpbtPySjQsCZliqT3TgFEYNPnQ/FceuLrLAvq7qBRUdmj/6luMZV2nJLDH4BQggaIpLj9aLNOoFxuz9HHF3H+GueqPBLfVpQm9CCW7NuZFTd984pcEq5ubg7eowmk9mMumtWgRH+/h7qdrCOB9Xa9f9f72dwoVifsnErgOsdbc6negM8gE/+iXuMJ3K4sIsD8DszVG2PldG3PDqyTZCNwMnC/2FuCl/JPwNmtPwL3joGyX/NBVCkVbbt9rlpyVHXWMskSY5/O5Xs8qm1Pt6eblv7hsaNVMtXgmMd5mLR27DqfMbVhgj7jwkaLV96k0qd/c6VqlsjAfsjm7T0bBF2pt6XB0emNEJ7P5ZecMYX6zlbxpSmGyAiV96QI6TPwUUbhW/QFeOCwBTY8PZ79xXxzN+8r+OTwBodGs5T+ed7fG/NAJZAacaUH3gX5G0sR9HPq10oZcHmsutHFix4Xe6EvJNp0uzgYuDMex/A+w/xXpYj2sILI8i3qaFiH5kOrOEBNbaycExmwYctiU8ZhuWo+DHjx/ApYDaXeTWOYMt8OigHjp6eovDf6hlvxN7uGSOgg+E3LwlhcX7BH+W1cI5cldq290NdsJ4HY+1neBkRW30MIhkiX0sMcEX+ogn7ib2koVv8evoqzfpSBCZuhxAgKm02ECINk6BT03VY/Myc31z8eG+DMg8rSlr0dJRlaR2G/SuDpFlaun+RySM0+jsqUj3kSIdr2PJ7uzXtJKJgvzSNMrLlC69fBUojHEJgQJiqhV0y+NpEEeF3RX2WOfhikZfuDM8ib7OfCv+Ef/9PVgUoX7nSYQjUaesfRuyZE2JF5PaLMo3IjdB/7nQ9eB6TI51FHqXwPTOD5bSy8ORzC25mOUXE6497W1HEuSVW+0Y2X/8fCKHJtBtfqaOqPPjf8f4CSEaVOKnIUGfoPOgqwJP7wI/n0Urzl6BrLY/oRX7bmRZJsqMhdNJF0BQAJ/Ug7OUMIx4k+whX4Me9KFZwOvVkwoFKp1EWXx1/SbF/HiSybk3tzahrHmQ14YIKaMxSzynZ+EAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 names guesthouse type and wants free parking; turn 1 sets stars 3 and area south; turn 2 accepts Bridge Guest House and books 8 people, 3 nights, Monday. Rule 'hotel' type is wrong, corrected to guesthouse.\", \"area\": \"south\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": \"yes\", \"internet\": null, \"name\": \"bridge guest house\", \"bookday\": \"monday\", \"bookpeople\": \"8\", \"bookstay\": \"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 647,
+  "out": 362,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000273,
+ "latency_ms": 2174
+}

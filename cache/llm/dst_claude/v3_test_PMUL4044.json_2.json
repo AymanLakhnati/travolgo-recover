@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user names archway house, so name set. Turn 2: user accepts the proposed hotel and gives booking details: 5 people, 5 nights, Wednesday. Name remains archway house; bookday wednesday, bookpeople 5, bookstay 5. Other slots not expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1: user names archway house, so name set. Turn 2: user accepts the proposed hotel and gives booking details: 5 people, 5 nights, Wednesday. Name remains archway house; bookday wednesday, bookpeople 5, bookstay 5. Other slots not expressed by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "archway house",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user names archway house, so name set. Turn 2: user accepts the proposed hotel and gives booking details: 5 people, 5 nights, Wednesday. Name remains archway house; bookday wednesday, bookpeople 5, bookstay 5. Other slots not expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 135,
+  "out": 181,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1385
+}

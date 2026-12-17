@@ -17,8 +17,9 @@ def data():
     if not db_ready():
         main()
     with Session(engine) as s:
-        convs = s.exec(select(Conversation).where(Conversation.is_live == False)).all()  # noqa: E712
-        msgs = s.exec(select(Message)).all()
+        convs = s.exec(select(Conversation).where(Conversation.is_live == False, Conversation.dataset == "synthetic")).all()  # noqa: E712
+        ids = {c.id for c in convs}
+        msgs = [m for m in s.exec(select(Message)).all() if m.conv_id in ids]   # the MultiWOZ import has its own tests
         hotels = s.exec(select(Hotel)).all()
     return convs, msgs, hotels
 

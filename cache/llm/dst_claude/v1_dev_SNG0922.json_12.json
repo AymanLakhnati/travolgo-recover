@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1-2: type guesthouse not explicit until 'I prefer a guesthouse' (type guesthouse), internet yes. Area east, stars 4 set. Pricerange dontcare. Monday bookday. 2 people, 4 nights. User accepted Allenbell booking, so name allenbell.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1-2: type guesthouse not explicit until 'I prefer a guesthouse' (type guesthouse), internet yes. Area east, stars 4 set. Pricerange dontcare. Monday bookday. 2 people, 4 nights. User accepted Allenbell booking, so name allenbell.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1-2: type guesthouse not explicit until 'I prefer a guesthouse' (type guesthouse), internet yes. Area east, stars 4 set. Pricerange dontcare. Monday bookday. 2 people, 4 nights. User accepted Allenbell booking, so name allenbell.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 395,
+  "out": 192,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000159,
+ "latency_ms": 2279
+}

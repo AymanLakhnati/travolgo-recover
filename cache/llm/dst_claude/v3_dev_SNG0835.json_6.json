@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 named alpha-milton guest house, setting name. Turn 2 gave booking: 8 people, 5 nights, Thursday, applied to that hotel. Final turns are closings with no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 named alpha-milton guest house, setting name. Turn 2 gave booking: 8 people, 5 nights, Thursday, applied to that hotel. Final turns are closings with no new constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 named alpha-milton guest house, setting name. Turn 2 gave booking: 8 people, 5 nights, Thursday, applied to that hotel. Final turns are closings with no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 256,
+  "out": 157,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1271
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user sets area centre (town centre) and parking yes (offers free parking). Rule state matches; no other constraints expressed. Stay length unspecified 'a few days' not a number, so bookstay stays null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user sets area centre (town centre) and parking yes (offers free parking). Rule state matches; no other constraints expressed. Stay length unspecified 'a few days' not a number, so bookstay stays null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user sets area centre (town centre) and parking yes (offers free parking). Rule state matches; no other constraints expressed. Stay length unspecified 'a few days' not a number, so bookstay stays null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 146,
+  "out": 149,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 2220
+}

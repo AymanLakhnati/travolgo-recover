@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, that's not needed. Just give me the name address and phone number\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"Weak fit: the bot pushed a booking without collecting city, dates or price, so the customer took the hotel's contact details and left satisfied to book directly.\",\"reasoning_steps\":[\"Customer wanted a cheap 4-star guesthouse with free wifi, any area.\",\"Bot never asked city, dates or guests, and quoted no price.\",\"Bot offered to book prematurely; the customer declined and asked only for contact details.\",\"No price, payment, trust or delay complaint, so the bot's failure to qualify the request fits best.\",\"No price was quoted and no budget or stay length given, so lost revenue is 0 MAD.\",\"Recovery is unlikely: the customer left happy and will probably contact the hotel directly.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "No, that's not needed. Just give me the name address and phone number",
+  "lost_revenue_mad": 0,
+  "recoverability": 15,
+  "summary": "Weak fit: the bot pushed a booking without collecting city, dates or price, so the customer took the hotel's contact details and left satisfied to book directly.",
+  "reasoning_steps": [
+   "Customer wanted a cheap 4-star guesthouse with free wifi, any area.",
+   "Bot never asked city, dates or guests, and quoted no price.",
+   "Bot offered to book prematurely; the customer declined and asked only for contact details.",
+   "No price, payment, trust or delay complaint, so the bot's failure to qualify the request fits best.",
+   "No price was quoted and no budget or stay length given, so lost revenue is 0 MAD.",
+   "Recovery is unlikely: the customer left happy and will probably contact the hotel directly."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, that's not needed. Just give me the name address and phone number\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"Weak fit: the bot pushed a booking without collecting city, dates or price, so the customer took the hotel's contact details and left satisfied to book directly.\",\"reasoning_steps\":[\"Customer wanted a cheap 4-star guesthouse with free wifi, any area.\",\"Bot never asked city, dates or guests, and quoted no price.\",\"Bot offered to book prematurely; the customer declined and asked only for contact details.\",\"No price, payment, trust or delay complaint, so the bot's failure to qualify the request fits best.\",\"No price was quoted and no budget or stay length given, so lost revenue is 0 MAD.\",\"Recovery is unlikely: the customer left happy and will probably contact the hotel directly.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 377,
+  "out": 895,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.02026,
+ "latency_ms": 10530
+}

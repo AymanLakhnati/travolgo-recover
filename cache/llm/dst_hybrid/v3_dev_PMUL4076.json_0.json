@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names kirkwood house as the focus hotel; rule engine's name value is supported by the span. No other constraints expressed; 'hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names kirkwood house as the focus hotel; rule engine's name value is supported by the span. No other constraints expressed; 'hotel' is generic, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names kirkwood house as the focus hotel; rule engine's name value is supported by the span. No other constraints expressed; 'hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 90,
+  "out": 140,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 1874
+}

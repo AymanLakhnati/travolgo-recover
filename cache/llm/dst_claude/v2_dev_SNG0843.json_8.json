@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 sets type guesthouse. Turn 2 asks about wifi, so internet yes. Turn 5 asks about moderate price, so pricerange moderate. Acorn is not confirmed for booking; user declines, so name stays as the focused hotel only if set; user asked about it specifically, so name acorn guest house.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": \"acorn guest house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 sets type guesthouse. Turn 2 asks about wifi, so internet yes. Turn 5 asks about moderate price, so pricerange moderate. Acorn is not confirmed for booking; user declines, so name stays as the focused hotel only if set; user asked about it specifically, so name acorn guest house.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 1 sets type guesthouse. Turn 2 asks about wifi, so internet yes. Turn 5 asks about moderate price, so pricerange moderate. Acorn is not confirmed for booking; user declines, so name stays as the focused hotel only if set; user asked about it specifically, so name acorn guest house.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": \"acorn guest house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 249,
+  "out": 200,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000149,
+ "latency_ms": 1718
+}

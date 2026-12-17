@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: internet yes, parking yes. Turn2: area north, type guesthouse. Turn3: stars dontcare? User said doesn't matter re stars, bookpeople 2, bookstay 2, bookday thursday. Turn4: pricerange not picky -> dontcare? Named slot not clear; left null. Turn5: bookday wednesday replaces thursday. Turn7 yes to arbury lodge -> name arbury lodge guesthouse; final booking thursday.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"arbury lodge guesthouse\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn1: internet yes, parking yes. Turn2: area north, type guesthouse. Turn3: stars dontcare? User said doesn't matter re stars, bookpeople 2, bookstay 2, bookday thursday. Turn4: pricerange not picky -> dontcare? Named slot not clear; left null. Turn5: bookday wednesday replaces thursday. Turn7 yes to arbury lodge -> name arbury lodge guesthouse; final booking thursday.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "dontcare",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "arbury lodge guesthouse",
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: internet yes, parking yes. Turn2: area north, type guesthouse. Turn3: stars dontcare? User said doesn't matter re stars, bookpeople 2, bookstay 2, bookday thursday. Turn4: pricerange not picky -> dontcare? Named slot not clear; left null. Turn5: bookday wednesday replaces thursday. Turn7 yes to arbury lodge -> name arbury lodge guesthouse; final booking thursday.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"arbury lodge guesthouse\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 422,
+  "out": 259,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000197,
+ "latency_ms": 2386
+}

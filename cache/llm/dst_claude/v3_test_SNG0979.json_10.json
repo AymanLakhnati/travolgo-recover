@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange expensive, type hotel? user said hotel generically, internet yes. Turn3: type guesthouse, pricerange then cheap. Area dontcare (not really on area). Final: name el shaddai, bookstay 4, bookday tuesday, bookpeople 3. Type guesthouse per user's explicit guesthouse wish.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1: pricerange expensive, type hotel? user said hotel generically, internet yes. Turn3: type guesthouse, pricerange then cheap. Area dontcare (not really on area). Final: name el shaddai, bookstay 4, bookday tuesday, bookpeople 3. Type guesthouse per user's explicit guesthouse wish.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "el shaddai",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange expensive, type hotel? user said hotel generically, internet yes. Turn3: type guesthouse, pricerange then cheap. Area dontcare (not really on area). Final: name el shaddai, bookstay 4, bookday tuesday, bookpeople 3. Type guesthouse per user's explicit guesthouse wish.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 427,
+  "out": 212,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000174,
+ "latency_ms": 1881
+}

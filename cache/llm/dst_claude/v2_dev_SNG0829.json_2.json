@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: area west, internet yes. Turn 2: user wants parking yes; price doesn't matter is not dontcare naming the slot, so pricerange stays null. No type, name, etc.\",\"area\":\"west\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: area west, internet yes. Turn 2: user wants parking yes; price doesn't matter is not dontcare naming the slot, so pricerange stays null. No type, name, etc.",
+  "area": "west",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: area west, internet yes. Turn 2: user wants parking yes; price doesn't matter is not dontcare naming the slot, so pricerange stays null. No type, name, etc.\",\"area\":\"west\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 116,
+  "out": 141,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 2268
+}

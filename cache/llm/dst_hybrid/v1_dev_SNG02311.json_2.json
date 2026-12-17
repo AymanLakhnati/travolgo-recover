@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 named arbury lodge guesthouse, which is kept as name. Turn 2 accepted booking and set bookday tuesday, bookpeople 3, bookstay 3. System facts like north area and parking were not user constraints, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User turn 0 named arbury lodge guesthouse, which is kept as name. Turn 2 accepted booking and set bookday tuesday, bookpeople 3, bookstay 3. System facts like north area and parking were not user constraints, so other slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 named arbury lodge guesthouse, which is kept as name. Turn 2 accepted booking and set bookday tuesday, bookpeople 3, bookstay 3. System facts like north area and parking were not user constraints, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 298,
+  "out": 176,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 1763
+}

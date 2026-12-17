@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange cheap; turn 2 set parking yes; turn 4 set area west, pricerange cheap, stars 4, parking yes. The user only asked about the Belfry's stars without naming or booking it, so name stays null.\",\"area\":\"west\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap; turn 2 set parking yes; turn 4 set area west, pricerange cheap, stars 4, parking yes. The user only asked about the Belfry's stars without naming or booking it, so name stays null.",
+  "area": "west",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSygkKEAgkGAI4AUIIdGhpbmtpbmcSDOyM/R90yamjYveM5RoME3JK4rG7IV9WJoXlIjAny53cVH4TgVARdIbojXIaxB2z4f+9fLpNsc4DpxKx69c4ZmyM3JEy0q8TxcmbenEq5wgDdBgikWTuZ5T+niHcW9wOPObFTFrTKEzY8fd/5ix1954Rdo29Wjq0/LIc3pW5Cq2WZAVbkTI/mk9P5JsrgAcxQOKZsSbUlhTRdhIbE7h2mMlJHPNkvN6C3szviAc151em6e5nWeTJJl+hxvQh1uzrZ3zEEHTb0yUQ5tx8L9axPBcwOn8hvR1raUfV/ZmLlowhEwDuyct0wWGF3nqyJQvvJYBPro8OxJF7s7RvozjC9QsBouEJ2YPd4TCJZSjc+Z99z9CCnzK0NYH9SbLqx4JNQ7WCLIjIvQ8MVJ5yy5JCI782ERuUZmwaaSvh+bwUEFnbttDD2wln//naJRzEG94qACp3QQrkJBTzjF8IcvtmZ0il8t0Xd+syjoosxlfrZB66IjH2wzVTjokTi1KyYQD57FEcOHmnHvbPLH5iDoCDZ08aEuc2yTBfIgVBjXp0KLIuj+//xhw1x6Kdy4q9DQ1iOySq4xqu+QZlrN+AcPeTA7E68iZsl0VCllm/NQ7flTlo0k/kzuVSNqSoS6ZjvpIKSSNF3WRNZueFoYqU7nAcCUvEgyOUUJT+Vije9VZHz99TlJ+2ZIr81yY+5AbgPNkOVijUj/e/wpexwIsdVyFGjVyaZ6bhaAgvc9x4YKazJYcUqbSymTQYZ3XGJneaWDYKgg1pTjRoeX/u3i8tS52AjMiew/N93QmPV9lC9p6yrELZycKhHjlNd5Xyq4SDM3ISpM5BVcEsHe17hNLwPjmykIoBgBGWiwbDC2YOFiCiLNnWCG0M70x2kHBWGt2UW+MrbyJ/JNj79TLuhm7hS+lqtaj9oGTpEMpHYawHzXh/uK5ZmWax4eXsh3Qt5SnEFVoTpBEwtaK5hCPuBZJpiOL8Y5vE6AkN7BH9uqQ1+1bqFe8Ars3hPrdOux1DByn84lK3CvEkflG8VARYD9RoEJ7n3jo67gfQ0D5gL79tG55X0C/1Z/WfailjYWH+PaKieDAcMQBltFuDYKegmf72T66MCiDKTrdlZ3vg/zanDZxI/lwZLK4rI+sNwFFlFP1q/CyFy+xgc+T4rwb79feOPtv1yfd/4ClqZ/GAorxLcm8yJ26YFtVHhDkHeylD5Z1iOgO0q7Ta0Hv85WCHG5+6dEmwusRb75ujjixNZc8UvyvPF1b/Ra4mPTJCZ1F0eKjMrf35huJLf4P7Nk8nwDlzmYZ3gHk0eQEWMq8MLtnIU9JAJ0yocLAqmgMBokRqDOgYIP36IiC4QMvr6KjxSGBgAxQRzQg4xIMsoGfuZOgq44rliGPc/bs/zp0yUAvAlMmeb9RaVrHSOUlFXybTty/D2rQae7AsoqOTVPBsIA5d7ISXujq4rq/MVIr2UWnCKaQ1m10wEmRgR3IEyYF20S+5z16Wdomz/rYZF0BKT4/AO+Io2Cluu3Dl2DKOssnsUuzBF+VCTL5rL55aUseYR3eta0djnhOW6IRwAEr7hLP6muVJcUFnGY6wtxo3Vfcrz+YqufNIWB2BmFF/xBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange cheap; turn 2 set parking yes; turn 4 set area west, pricerange cheap, stars 4, parking yes. The user only asked about the Belfry's stars without naming or booking it, so name stays null.\",\"area\":\"west\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 351,
+  "out": 382,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000253,
+ "latency_ms": 2536
+}

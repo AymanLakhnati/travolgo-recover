@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and pricerange cheap. Turn 2 asks about free parking, so parking yes. No type, name, stars, or booking details were expressed; the system's guesthouse mention is not a user constraint.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and pricerange cheap. Turn 2 asks about free parking, so parking yes. No type, name, stars, or booking details were expressed; the system's guesthouse mention is not a user constraint.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and pricerange cheap. Turn 2 asks about free parking, so parking yes. No type, name, stars, or booking details were expressed; the system's guesthouse mention is not a user constraint.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 211,
+  "out": 151,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000124,
+ "latency_ms": 1904
+}

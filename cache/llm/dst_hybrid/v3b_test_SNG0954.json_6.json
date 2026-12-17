@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 4 and parking yes; turn 2 set pricerange moderate; turn 4 changed area to north. Final turn says book whichever, so no specific hotel is named and name stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and parking yes; turn 2 set pricerange moderate; turn 4 changed area to north. Final turn says book whichever, so no specific hotel is named and name stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS7wYKEAgkGAI4AUIIdGhpbmtpbmcSDPqUIXrbPMKg8PXa2hoMuU0S/rn/vNJaCPmrIjDcwvRalTb15/d4d92RV9wGeMZFFeRogjq1S5DnI+oT3tZVYazYfYEMXt2yNLN1E3oqjAbn5qwbbvGbZ8hFseAKiIMFha/mGROY+SI1+UpNAAs0WgVNQPU4FTGtjTl+thXNylE5YDV7welIuYPl7VnHTlXO7MVnR5pgah1rqE22PgI8ooqSc7wVwxt9GobW9Rbfua0YHRvh4rKGui0lmPydnAu3GX71spdD7SUiDDA+byq47wva48IRfBbTT9ZMOFMUzFTX4G7E4sMo7CCktSTkRp0dKciECn6oY2wXxcqMZB/Vp3H15PANAV86WNOzohYfmyV2mSWpgxsmh75ioMqFC87w8fEOHWdCz2bVFYpskTnFS60D92sLrIAnr70FIpbmPphWF4dfpVH3UpCIR6BeNfJysfny3ZWUDO5vLojSgEdwN44dQ8az4WQNU2atk3vcfoN+/tWixthSeQyhcZlTCYRS/EIqKNw3T/xJtP4OrNRSy1mzfUJj1oked/m5bf1QkiLEKAt4A6WF35GxlQheyYV7BjQ6UbH9iZxDw1NMPFehZoShLK4xzNbdalwqCMaZE6qAecrjgmNpHN0QNNaKmHfTxbmluEKXKeFQzwbB6ZTWJ011diA5Ajq0hDGOxJx5dD9F3YjaJpN6t/KEYxW9dkwpZbRvtJVXV68NDqAM2bhxrO/faS+wPJrs5OQiByS0UZ7Bg0zaweiJT+dCqk1jp4OgNbFufS/x9vc+8NyIxyX2ew+Pnecyg9HAPE9L2trBhxecluYwl7VQOZF1wWVFv796Dv6QemC+3Tof4g2Bk1DD4TR72TXo14nB141la1GIPjNjnEOGl9k68sF/uI71gDVJp6Ui6PTc022AS2Knd8Dn6O3Hvh8oeIBv0RmWGTYG+0CJS15gl8T2pyjZD9I1pP5ufiUIZcoia53hmK626Sb8T2M+RdHR5DaEpGmQJmIZ22nYM1nIPnmD//daEw2vcPni1JX6B69rpymfv33UOmQFC0HsU5ddxUFWPxozL97mnIcfy4DbAmVwM0t0GB7NBQeqKQfL/AbHQTcQ6oqpnw74yvjh1+tdURXI970VKACbmWHyIFSJZuJ4kd2DfpwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 4 and parking yes; turn 2 set pricerange moderate; turn 4 changed area to north. Final turn says book whichever, so no specific hotel is named and name stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 396,
+  "out": 236,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000185,
+ "latency_ms": 2213
+}

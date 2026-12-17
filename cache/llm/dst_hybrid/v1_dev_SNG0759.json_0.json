@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 names the hotel 'Home from Home' and asks if it exists, which is a specific hotel interest. Rule engine's name value is supported by the cited span. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 names the hotel 'Home from Home' and asks if it exists, which is a specific hotel interest. Rule engine's name value is supported by the cited span. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 names the hotel 'Home from Home' and asks if it exists, which is a specific hotel interest. Rule engine's name value is supported by the cited span. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 101,
+  "out": 141,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 2388
+}

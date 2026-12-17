@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User states area east, hotel explicitly insisted ('The hotel should be in the east' is not insistence on type; 'the hotel should include' counts as type hotel per conventions), internet yes. Type hotel per convention example 'the hotel should include ...'.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User states area east, hotel explicitly insisted ('The hotel should be in the east' is not insistence on type; 'the hotel should include' counts as type hotel per conventions), internet yes. Type hotel per convention example 'the hotel should include ...'.",
+  "area": "east",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User states area east, hotel explicitly insisted ('The hotel should be in the east' is not insistence on type; 'the hotel should include' counts as type hotel per conventions), internet yes. Type hotel per convention example 'the hotel should include ...'.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 56,
+  "out": 160,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 2084
+}

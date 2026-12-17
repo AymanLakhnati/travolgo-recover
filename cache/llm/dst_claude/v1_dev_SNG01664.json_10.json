@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: type guesthouse, internet yes. Turn2: stars 4, pricerange moderate. Turn3: parking no. Turn4: accepted A and B guest house (name), 3 nights, 3 people, Sunday. Turn5: day changed to Monday. Area never stated, so null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: type guesthouse, internet yes. Turn2: stars 4, pricerange moderate. Turn3: parking no. Turn4: accepted A and B guest house (name), 3 nights, 3 people, Sunday. Turn5: day changed to Monday. Area never stated, so null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "no",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "monday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: type guesthouse, internet yes. Turn2: stars 4, pricerange moderate. Turn3: parking no. Turn4: accepted A and B guest house (name), 3 nights, 3 people, Sunday. Turn5: day changed to Monday. Area never stated, so null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 402,
+  "out": 189,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000158,
+ "latency_ms": 2225
+}

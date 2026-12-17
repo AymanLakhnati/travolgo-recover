@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars 3; turn 2 sets area south and internet yes (free wifi); turn 4 sets bookday wednesday, bookpeople 3, bookstay 3. Rule values all supported. Pricerange not set since 'either is fine' is not a named dontcare. No hotel name chosen yet.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 3; turn 2 sets area south and internet yes (free wifi); turn 4 sets bookday wednesday, bookpeople 3, bookstay 3. Rule values all supported. Pricerange not set since 'either is fine' is not a named dontcare. No hotel name chosen yet.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars 3; turn 2 sets area south and internet yes (free wifi); turn 4 sets bookday wednesday, bookpeople 3, bookstay 3. Rule values all supported. Pricerange not set since 'either is fine' is not a named dontcare. No hotel name chosen yet.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 415,
+  "out": 187,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000162,
+ "latency_ms": 2568
+}

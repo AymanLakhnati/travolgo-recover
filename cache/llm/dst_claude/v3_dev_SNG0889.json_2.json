@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user said hotel on west side, so area west; 'hotel' generic so type null. Turn 2: user asks which have 4 stars and moderate price, so stars 4 and pricerange moderate. No name, no type.\",\"area\":\"west\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user said hotel on west side, so area west; 'hotel' generic so type null. Turn 2: user asks which have 4 stars and moderate price, so stars 4 and pricerange moderate. No name, no type.",
+  "area": "west",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user said hotel on west side, so area west; 'hotel' generic so type null. Turn 2: user asks which have 4 stars and moderate price, so stars 4 and pricerange moderate. No name, no type.\",\"area\":\"west\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 111,
+  "out": 151,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 2061
+}

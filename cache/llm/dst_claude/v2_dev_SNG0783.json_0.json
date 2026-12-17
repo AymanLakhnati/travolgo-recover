@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets area north. Asks for a hotel, which sets type hotel per the convention that the request is phrased around a hotel. No name, price or other constraints.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets area north. Asks for a hotel, which sets type hotel per the convention that the request is phrased around a hotel. No name, price or other constraints.",
+  "area": "north",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets area north. Asks for a hotel, which sets type hotel per the convention that the request is phrased around a hotel. No name, price or other constraints.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 49,
+  "out": 131,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 1891
+}

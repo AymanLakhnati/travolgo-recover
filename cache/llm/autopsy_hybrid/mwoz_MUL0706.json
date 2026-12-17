@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the star rating, price, and phone number for Finches instead?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for Finches' actual price, but the bot only said \\\"cheap\\\", so they left to research options themselves.\",\"reasoning_steps\":[\"Customer wanted a West Cambridge hotel with free parking and WiFi, and specifically a hotel.\",\"They tried to book Finches for three nights but backed out and asked for its stars, price and phone.\",\"The bot gave stars and phone but only called the price \\\"cheap\\\", with no figure, then pushed to book.\",\"This beats bot_misunderstanding: listing a B&B ignored the hotel request, but the customer never objected to it.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.\",\"Recoverability is moderate: the customer left politely to compare, and a clear price plus true hotel options could win them back.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "missing_info",
+  "evidence_quote": "Can I get the star rating, price, and phone number for Finches instead?",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The customer asked for Finches' actual price, but the bot only said \"cheap\", so they left to research options themselves.",
+  "reasoning_steps": [
+   "Customer wanted a West Cambridge hotel with free parking and WiFi, and specifically a hotel.",
+   "They tried to book Finches for three nights but backed out and asked for its stars, price and phone.",
+   "The bot gave stars and phone but only called the price \"cheap\", with no figure, then pushed to book.",
+   "This beats bot_misunderstanding: listing a B&B ignored the hotel request, but the customer never objected to it.",
+   "No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.",
+   "Recoverability is moderate: the customer left politely to compare, and a clear price plus true hotel options could win them back."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the star rating, price, and phone number for Finches instead?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for Finches' actual price, but the bot only said \\\"cheap\\\", so they left to research options themselves.\",\"reasoning_steps\":[\"Customer wanted a West Cambridge hotel with free parking and WiFi, and specifically a hotel.\",\"They tried to book Finches for three nights but backed out and asked for its stars, price and phone.\",\"The bot gave stars and phone but only called the price \\\"cheap\\\", with no figure, then pushed to book.\",\"This beats bot_misunderstanding: listing a B&B ignored the hotel request, but the customer never objected to it.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.\",\"Recoverability is moderate: the customer left politely to compare, and a clear price plus true hotel options could win them back.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 428,
+  "out": 766,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.017884,
+ "latency_ms": 7793
+}

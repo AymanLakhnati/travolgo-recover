@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes (free parking). Turn 2 set area east. Turn 4 set pricerange cheap. Rule state is supported by spans; no contradictions or name, stars, internet, or booking info expressed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and parking yes (free parking). Turn 2 set area east. Turn 4 set pricerange cheap. Rule state is supported by spans; no contradictions or name, stars, internet, or booking info expressed.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes (free parking). Turn 2 set area east. Turn 4 set pricerange cheap. Rule state is supported by spans; no contradictions or name, stars, internet, or booking info expressed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 325,
+  "out": 163,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1401
+}

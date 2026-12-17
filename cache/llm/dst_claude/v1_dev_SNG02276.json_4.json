@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and internet yes (free wifi). Turn 2 set area east and pricerange moderate. Turn 3 set parking dontcare. Turn 4 asks the system to pick, so no hotel name is accepted.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and internet yes (free wifi). Turn 2 set area east and pricerange moderate. Turn 3 set parking dontcare. Turn 4 asks the system to pick, so no hotel name is accepted.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlgcKEAgkGAI4AUIIdGhpbmtpbmcSDFyeZsmTE+PDS2CE0hoMB9GcRkz6vmKqAHweIjAQdbEbSh74hoQqWDLYmaZBiWBpXIlcU4782/gd7cCbKqBoXJMJddVb/OS4/hrngDEqswZyF4mg+E15Jd+tQkydryG21G5Dly5YJ18J5mPnAELZh3Do7tFToom5YGJdfYpsi6A348w7XfWyQ71OiNu7FysAoXKeKEl72q2AU+SOro2diS4jZUc0eRD7/JkwLZ1SdJ5mhfagfifMcTyyPq3ADI57MWo1jk+8tsDx/nqHIBIkUUc+T5qU4d38t2DcUYrx7YKMN9AqDN31fgsq/PSCgNY2MbyuCmL9Dzo/91stQPEgldOUXFbxl7M6ID3Gj+bDAXlw8Wtpo8cpEX8N/hBLNOrQHSCHaL22/IWUvXjK1NdHapYN6B/wJetFD1dYKuWt6MTzIZWwhDp1Ky2ZUroeoSg4p/UmWgnrgpNTCdwIlCIsLb7IfefeN9AI7bJmHYcrbMBH5Ds7mrnbQi/xUKDlrGMMWB2buFKmtWBxDGVBFsIHz0K8n1PDGsq3nJCjaiaVjis0RAYbG2wwBPCJNS4KVMMH0pgSzLkN9xX3rBapZy8/vQkR8itIGXHpmCLS3HmbVdo6vFbPVjRToxLvP3Nm7nsHl5QZGP1APIjCfjAXtaX8YtlevRJTmchdBRAKUHSRkkLJb6atFP5oESj9HsWJJnFPtcwwrD7X2PCOY9Kvx8zLyV7NsxExIuk1JXdaox9U7uzph3G12FE1sKDt02UrKhJUw74jiIxPuIxXNeywu45g87zDsiQuvbWLP9YZ1IoWLRCrQmw33eEF30qD1R6dwd67qQ1hNUjhQ6j61SOI6J1OfcrkowFFds6N4LqtK1XnMjJjIPn707I9jIleVmbhzX9ki0L2VgyLeQrARre4XQUiyTg018JkOUjcWL0KTqXia6wnfdd+bTwyfJdOWSA7acKCoKinHOyxmBQrF1Ij0xFApstTBHRxbN/+W6Ik8oD1L1pvkUoHceqDMWGdKQg5t0YgSJAqnqdeE9XUa75TnA58+2mua3yDNmui0V4d121fBytavvFeBihT7QH9bZTGNkmHHZSKkN/LvqtQgwYBJ93rwP8rIY1+bWw+Xg7Plg6kZ27qah+o+kq8e7ahsVlPf35YufRSJ7yeHoVtQL/N9cDo3WRVXcWcGJdz74/OodMKKyS873IYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and internet yes (free wifi). Turn 2 set area east and pricerange moderate. Turn 3 set parking dontcare. Turn 4 asks the system to pick, so no hotel name is accepted.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 188,
+  "out": 269,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 2276
+}

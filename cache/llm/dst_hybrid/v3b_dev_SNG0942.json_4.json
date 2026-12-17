@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking yes. Turn 2 set stars 4 and type hotel (user insisted on an actual hotel). Turn 4 only asks for the postcode with a tentative 'Perhaps', so no name is set.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set parking yes. Turn 2 set stars 4 and type hotel (user insisted on an actual hotel). Turn 4 only asks for the postcode with a tentative 'Perhaps', so no name is set.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShggKEAgkGAI4AUIIdGhpbmtpbmcSDFilDyn2AdaKWfIrLhoM7p4Q+II2WdxgEhxgIjB9KSYFmJrS7gf1JFtGuI258T0Hy1Uf1McPLPaGVpVSOiOlIsKpwKTrgAcqd4KzwrAqowf63IvRBq2LAFhT5VT+U6DFQQAmXCXgitVRduAsSIcbrdrLyic2bkxfRnXK4WILp5MZr1keIo+TjNriLgQG0JDBEUa49fRWAeZfUB3QGO2y8WMopjDMR/3JN32ou+Q9RGuScMRgqAjTQHmnu+RlNvu5bhl4wETDKsHq2Ms5uL5IQU8jQSEFUmcvAgJr9HDQqUXH2zVczckNpIdHe5+UaRZKXfv423wpBhjV+PTxsQPs4Il2mVBedpRRlkr0SMAPKC+o4aerKrCW+9vjfhTNjbP2sfia58LbrwjrcbpzPslHPDg/NPiXW0pcMc4EPJ/bV1eZlMCwgbF9I30tNbKvE3oB4OzntqgY6jJ6GdG/WTMXMQuiyGMbXSAL4IdRuOlfG19XoHJzgBgxMH5i89wYw88JUNi6ZkCH/Rfo5BqLGFfH16z4NNAIjfw1AGOvtBGfQ4C7JS675C/t5UsHkATvP70XwPEzhX5Q9MDU8thNGF8aTCWYX5n6ZwwHwsS3JiFga2pYq5lALJ77vNCpUgqCklLR+GI+2xHytfC/pO1/H4pfiZC9GN6kLcvlrBmNqgN0zVSt+fNA0zmZUtUCO1Y92kTXSZh5SZoYnYpO8U83cBQIxN9ulCKz1mhA89w4snfxeppoim4prz7X1ySGkzpdRZnmSBwIeXyo1Ley5tzV5mqxpCxa0BymZed693sI0h4CQP3857r7ur+H7CNCP9oMdbcnc5NgGzL4N6bmSSiwzWxEQzQJBECFA4Yv5ZJ4QZ+rNx5yU0T3ZcJlKkUeCTRcKaOdONEa5BWQSam+BvJKxFyEyRTkgCHXpf3/V4SwdFyKlSpvsR5VZBC5QIhSyJDGqofPbLj+EaYlHf6dbS7MCiofEDKJ+l2mVoK8V19HXWLUZStMuoaCfaJML3CkQieMhQop6EY9TRrpVrmdXCwabpHuyGdeoqTcMdSCEu/tACCh18T/XC1G483YareF/ho78xgUsZBAVYXt8lfl3dWAQE2qZH5baBGycTlT1E78cWKBfotjHvjGao2IymYIQblXeotwVuyQhP3txDvju6egbLViFHvTtmInJPIouiVwpX6zaVMLOlxQ2yljRudFQGI88EhM5WvJRcvrkd5te5kNcR2omqFyU07k74ap6HtgcoN2VlkVuTVQnCKwETTSFN/H3u93floqfamZvR0gQCj3ARhooTXGHaJN2LNlhOgEkj0K6ftW2sQfp+hKR136zjeo9Rmm6F42GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking yes. Turn 2 set stars 4 and type hotel (user insisted on an actual hotel). Turn 4 only asks for the postcode with a tentative 'Perhaps', so no name is set.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 261,
+  "out": 313,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00021,
+ "latency_ms": 2113
+}

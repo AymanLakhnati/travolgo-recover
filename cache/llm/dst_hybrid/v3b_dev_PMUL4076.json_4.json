@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names kirkwood house, which the rules capture. Turn 2 gives friday, 2 people, and 5 nights, all clearly stated and consistent with the rule engine. No other slots were expressed by the user, so they remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names kirkwood house, which the rules capture. Turn 2 gives friday, 2 people, and 5 nights, all clearly stated and consistent with the rule engine. No other slots were expressed by the user, so they remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names kirkwood house, which the rules capture. Turn 2 gives friday, 2 people, and 5 nights, all clearly stated and consistent with the rule engine. No other slots were expressed by the user, so they remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 1584
+}

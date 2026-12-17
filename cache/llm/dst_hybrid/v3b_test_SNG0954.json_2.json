@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user set stars 4 and parking yes. Turn 2 user set area centre and pricerange moderate. Rule state is fully supported by cited spans; no name, type, internet, or booking constraints expressed.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user set stars 4 and parking yes. Turn 2 user set area centre and pricerange moderate. Rule state is fully supported by cited spans; no name, type, internet, or booking constraints expressed.",
+  "area": "centre",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user set stars 4 and parking yes. Turn 2 user set area centre and pricerange moderate. Rule state is fully supported by cited spans; no name, type, internet, or booking constraints expressed.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 267,
+  "out": 151,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 1684
+}

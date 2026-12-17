@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"expensive hotel in the south, 3 nights Thursday, party of 4\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "expensive hotel in the south, 3 nights Thursday, party of 4",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"expensive hotel in the south, 3 nights Thursday, party of 4\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 228,
+  "out": 54,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 5.9e-05,
+ "latency_ms": 985
+}

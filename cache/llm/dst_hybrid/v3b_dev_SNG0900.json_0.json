@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets stars 4 and type guesthouse (guesthouse is explicit). No area, price, parking, internet, name, or booking slots mentioned. Rule state is supported by its spans.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets stars 4 and type guesthouse (guesthouse is explicit). No area, price, parking, internet, name, or booking slots mentioned. Rule state is supported by its spans.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets stars 4 and type guesthouse (guesthouse is explicit). No area, price, parking, internet, name, or booking slots mentioned. Rule state is supported by its spans.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 141,
+  "out": 145,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 1658
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set cheap and internet yes; turn 2 set area dontcare and stars 3; turn 4 changed price to moderate. Latest turn asks for a recommendation without choosing a hotel, so name stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set cheap and internet yes; turn 2 set area dontcare and stars 3; turn 4 changed price to moderate. Latest turn asks for a recommendation without choosing a hotel, so name stays null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6gcKEAgkGAI4AUIIdGhpbmtpbmcSDALUB0j5qa5FLCJ2JhoMUM2BjsnQoRRo/cOUIjDLFQqaGN5KTwPnCsI/deUgQKHFELmE2/68adOuT8GO/1qtLMjqwHnqL57LNYG/CP0qhwfhfhSuQQ3AvV7ISMBArHKQvOTyqPvRpMc6h+3sulabsUYZB7JHg3rYG7Q7wh3Ja0k63qrDJanQu67gsL7Puvo8SYxVeSoSRC15m7quOBhpzDzaFVZPA/4ui8ziCAnVBeEwewbfJQadNzgzCudHZO360a6XibJDW49fe66w5hDV6PDcVckfgllYFkMboN2GbT8ivn24imn4zrR1tomtSlj0T0dWDJvXIomxUY9ED7qkgHNBPxjsF6kBv55fKHT02znRXGQU21YXF+3wqppOSzfqS1yI3659TCXSv3mL/wTKntTupZRkONY61ky6KYipEo58TZDhp1A6bxUqC/ZdqYCi4ezXy8bIaxKc7j8YU10tE/bXVXw6QlZsCc3SHkpPze6jdW8VhTBA7qoNGcxEq6FDNwCcUdKEratZ+3qXOWTRcrAlvQmvZ4jKN9kdaEyCHk0YEwZE93mQjvwC/L0AevLGFQb9rJgm8P/bVfT9xhi5s6ZekGaZd6mS9ccbqqLor07QgjR7njrGxMWmWEgiNx9JmkcXNieMHkiq/ghW+72qelNWHrx9XQpDsDzeKXywKN1q0r1Beph2r6F0T35uzQrRAfmbCJqyzjuUhhZA3cX6ZbMuo0PYGILrW0eyfip6W3Y2aUv51G4+RhbmrV65OB6fDvv2TMfoK7F+w88fn09o3cAatJwg1X6uW/AHQdmiK7PDp3xUpBNk5vZn859KV7hdFTN+LgpLlNapXDv8YcJedCPRQaA90OgZV9yEhfRMcgiKD6nA8OlCqAvgK4swiU96VPr26ahRS7wxAZU5kTncw4y7C3GOIwlhWX9s54Ck9T/AJM4BG8HkFrHUh1GdUhvJDgqNnuouvOMC/IYjQOtxH1okygFTatch0OovZUWUi0KLNtA4emhfuj8BRjCqN6syu00c+fu20Jyxjm46xT116nkAbp4EibEZLc3rOIgfzSoqJ/u7OsfHDUnMTnF4uepqFYMtjl69bvHLZkmMx3I/Gy6moo47EDXIqgyr4TZFmp0ctauN0v8lMRcV+9dShQuohiL0fkoRc2lPF9te75F/VF9fRWGTeHXgfpYDZF+jxbuMaPHqLUvrKaAThZFtkxQb51Z76fOwGoAZuUu2UeM9gSBMmwA+CvME7ML8pw+uZFiAYflVaJ/8x/y928GK2lUhZ6pqGcuTdPMcBw6+F3d22I2cJtKiJIYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set cheap and internet yes; turn 2 set area dontcare and stars 3; turn 4 changed price to moderate. Latest turn asks for a recommendation without choosing a hotel, so name stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 294,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000211,
+ "latency_ms": 3232
+}

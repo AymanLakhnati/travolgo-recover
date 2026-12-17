@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 4, pricerange cheap, type guesthouse (user hoped guesthouse). Turn2: no area, stars/price kept. Turn3: book 8 people, 3 nights, thursday; system booked Autumn House, user didn't name it but booking was done for it; name autumn house. Later turns no changes.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: stars 4, pricerange cheap, type guesthouse (user hoped guesthouse). Turn2: no area, stars/price kept. Turn3: book 8 people, 3 nights, thursday; system booked Autumn House, user didn't name it but booking was done for it; name autumn house. Later turns no changes.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 4, pricerange cheap, type guesthouse (user hoped guesthouse). Turn2: no area, stars/price kept. Turn3: book 8 people, 3 nights, thursday; system booked Autumn House, user didn't name it but booking was done for it; name autumn house. Later turns no changes.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 348,
+  "out": 196,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000158,
+ "latency_ms": 1554
+}

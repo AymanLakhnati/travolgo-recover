@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names University Arms Hotel, setting name. Turn 2 gives bookpeople 1, bookday sunday, bookstay 3. Turn 3 changes bookstay to 2. Area, price, etc. not user-expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1 names University Arms Hotel, setting name. Turn 2 gives bookpeople 1, bookday sunday, bookstay 3. Turn 3 changes bookstay to 2. Area, price, etc. not user-expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names University Arms Hotel, setting name. Turn 2 gives bookpeople 1, bookday sunday, bookstay 3. Turn 3 changes bookstay to 2. Area, price, etc. not user-expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 198,
+  "out": 165,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000127,
+ "latency_ms": 1501
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names University Arms Hotel, so name is set. Turn 2 sets bookday sunday and bookpeople 1. Turn 4 changes stay to 2 nights after the failed 3-night booking, overwriting 3. No area, price, type, stars, parking or internet stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 names University Arms Hotel, so name is set. Turn 2 sets bookday sunday and bookpeople 1. Turn 4 changes stay to 2 nights after the failed 3-night booking, overwriting 3. No area, price, type, stars, parking or internet stated by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names University Arms Hotel, so name is set. Turn 2 sets bookday sunday and bookpeople 1. Turn 4 changes stay to 2 nights after the failed 3-night booking, overwriting 3. No area, price, type, stars, parking or internet stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 425,
+  "out": 182,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000159,
+ "latency_ms": 1531
+}

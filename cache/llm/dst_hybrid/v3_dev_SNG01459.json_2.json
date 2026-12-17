@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and internet yes (wifi). Turn 2 sets type guesthouse. Area: 'It doesn't really matter' answers the area question without naming the slot, so area stays null, not dontcare.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive and internet yes (wifi). Turn 2 sets type guesthouse. Area: 'It doesn't really matter' answers the area question without naming the slot, so area stays null, not dontcare.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and internet yes (wifi). Turn 2 sets type guesthouse. Area: 'It doesn't really matter' answers the area question without naming the slot, so area stays null, not dontcare.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 242,
+  "out": 160,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1504
+}

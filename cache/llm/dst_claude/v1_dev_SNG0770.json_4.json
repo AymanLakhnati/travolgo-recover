@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars=3, pricerange=cheap. Turn 2 set type=guesthouse. Turn 3 overwrote pricerange to moderate and set internet=dontcare since internet is not needed.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars=3, pricerange=cheap. Turn 2 set type=guesthouse. Turn 3 overwrote pricerange to moderate and set internet=dontcare since internet is not needed.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "dontcare",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6wYKEAgkGAI4AUIIdGhpbmtpbmcSDDdcIKhMqV/RAf+biBoMocnaLFi2aUp5Bd8IIjC8JJ16ltsHKrLzWwhHTGfcUIXw4LUURp1Qxx9lM1FQDbq8ExMZKKFfomEey0m7vfoqiAYfM0NItaLnoPHaXttTJ0VmTAXl47AEIjMF2bOFJrQWOB67wK84/0N73cheLdIVKurS1xuVrQTcxwgA9qr22CyUuhel+o+oKHhoYV6pG/cU7GHH4QfruY3Q3IADEoCS+nHV73qfyIATfdHTvNiFenmb+vpKw+zgUT+FyjGgdUmh262v/pVsTBmEd+U20XMXxs5M5G0ym2MoDnbvScEPS9VHoo0kaWDfolDURh6dmGglqb29IiwKCtZdJXlzh35xInPVEa0vepQPRUpz0bnELsUVrgeykNltyC2Kwv4eGoJ7j/qmsEufgSEqnsl89IiLT0imuu1LRnJbs9EzZ6HjHtYN+CwMfqigoXnsoiqu1RS1OGSbRFYbayFueHpTLXnM8c6syZY3+MzfymgOtH414aT05FDSZ6/8QAhFA9dH67I/Dyq7EBAJKOWoYt1rkfGuweSNkd26S4ZDkOdSvcDywb08EUP2NMr/lryxSzcRcq6aNgTPtKpM3VtkuvRywJJLuUoY/O0/lVjRHg9kpog34i8Gc0MVU0gwFGkxTLGaKIWljf/bgzLs9Ws2LurGDO42qIBkbHecBxfCy+qsf+Hp1td4gvYfFGQLSYe0plwuuRsqcnPHArj2XmRIerxyTQjSxeabxS6G+uV9Gu7iTRlvG7TosLQ2ITNB05p3HC3zA1CWduaVeSrQIaWE/vedDmL8JCmQ8esCpZ3aVzgU6kMEhMOoU7DPErsgooQribX/JNWZToeBnA/a/ZU3aC5wVZpOYJ3ldn5SLd0DEu7x2iJHTipHQCr7AHxB7Q1bf0yX81O4eAv+bifUEzrIzPPM4VAL4cqQ8Or5jqbi+Wayd+SFC0bXen/RR4ar7XFqG6LqXUyNMsLH80gTIpfS7h9o4Gi0Ak2oJ3XiDa7jEYktRNGcYaNm7IXIozHAGpcQ/TjaVa/dYUNi7ty0lRYS2pWv4HMB3o082f8Dw7MTcYE9gFeJjFIDc+QeH6VRey0YNc6E2hkZjilKfBryTcK/KTb0cyiwHYfp8nCBQ+HbnRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars=3, pricerange=cheap. Turn 2 set type=guesthouse. Turn 3 overwrote pricerange to moderate and set internet=dontcare since internet is not needed.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 196,
+  "out": 248,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000167,
+ "latency_ms": 1869
+}

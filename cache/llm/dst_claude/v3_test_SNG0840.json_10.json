@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and stars 5; turn 2 changed stars to 4 and pricerange expensive. Turn 3 set bookstay 4, turn 4 bookday saturday, turn 5 bookpeople 3, and the latest turn changed bookday to sunday.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and stars 5; turn 2 changed stars to 4 and pricerange expensive. Turn 3 set bookstay 4, turn 4 bookday saturday, turn 5 bookpeople 3, and the latest turn changed bookday to sunday.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS4QgKEAgkGAI4AUIIdGhpbmtpbmcSDJw/HPTfC/g9f8xgJRoMmDTqDL8S2GLhA3edIjBJKcbKtOS4SSnySkjpHkpkncAVOKZNo/3LHJiohybFOnDQsHid+BXYYZ35r01V7g4q/gdCx0fne/YbTs+MLX3WOzOuxt61OK+CgIDAJQIRCjTWgdptGZPzGqWmqvYuiza9M40UR4YDqq0GR9UnpKZgBYmq3dZH02KX7HVi3hUw1Bh2HeSAkz6nzsyf1CBzCkyL45EA7BXAu1e0my44/B1IRJY2OWDadrIFq1E558GXZ8av9FBAmb3wKZp81fHCGChstaDATMxekrFBZQaHWp0SFvIC+GquWB2hW27DOEQK6tuBWZm44ZvwKy1TlSfTH3Hx86gDJllLTIVlhSMUIaP6gud6h8sRDiicawk9D/Xp1eQGgOP7WijCU+Jj3AN7KglVgPXlsNzKLh6Ge6Dwc9SHc/cNkmGj8vC8gFZ4YUvK9jaigq32MGXDDJfgO6zHf4seRwwk08AhMNx/46OXMqIxkhHmLwEj95s2jdzKnGfrqYh4tK9e7dAzRIP+5T4nFLAJ/eiXqVcIUnF75gPVVITu+OSeklYW+IiBsAri1gn597F6oDg3Obe2C3CfABRC0l2J3B/Y29H+TJg7t4zMwEU+irOzDPjgtULArqFaO8l4WUqU3fpL9F4QgWxLVoIwCQ8H3slxD/QR3pa86WP/rWV6zz3/KcKOyrDW538d+5NyT5D3Ztels3k16rFvHp1amJoHc75h/ImhHQjFMbrAhbd068qrqusTQwpxAr7YTojiYAlNd1BHyd/bMQaiCzDfpgEz3gFZZtAkfhHK6gnHcgWthG1kbtDbiL4qb/Rzz5a2cm3Kr3x70rwY5xsMQY3Z6lGt+pRba8WuHLY9W6iNVWiPdkii1wQGVgNMgR3j4/pm7xFjynoKn6AJZCLSu/x+CvmNIfNV9Eg/cNpdqCz4KNMAgazfnTdn/IMM2tQol4Mda1YIg3DUJR5Ueaq8jgRQAsokhNHhGQSpZ+gHi1L/DCefR8tBt1FKQTKZcQeUpAIuSdOwtThwHCdfYD+bJcnIMvhQ2554+g1rdgBVxp0adHW+IcBv6QO8B3OvLeBw89dQNjNiRV1n1nNNVRbf6pcniwZFHy/vZKf0GDoKvoQu7h6QIGPaOba+qSzDIGANIj/Ocu1q1etW9QL/aRO7awopOrM17OMtPT4ghq+SOqv6sEAOFfBuhMh3fy0R6JSGBpHElGsoUV5shdoePkdPM+gHIklemehpq8TzF8z2Su+Y0JGhJCJkKs80N+oEa9vUFpuIybSnM+IDDAwuMfkf3JPeD6rkSIBSJQ7VP4FMqeRIxiGLTRHZZE4YxGff2fIYa3W9OZ1LYQa4CXDWMs6m5djZGHkCQtIXRJDuqTNdlHhwgIgITm6BTI6Qy+yDrjLIq9zpVsAVDaO3H4o8+wGQaNCb7fyGHNA6YOJBTSpiZ1Fbi18N9BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and stars 5; turn 2 changed stars to 4 and pricerange expensive. Turn 3 set bookstay 4, turn 4 bookday saturday, turn 5 bookpeople 3, and the latest turn changed bookday to sunday.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 396,
+  "out": 379,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000254,
+ "latency_ms": 2795
+}

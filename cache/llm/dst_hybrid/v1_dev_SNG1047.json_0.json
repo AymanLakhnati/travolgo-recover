@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user sets stars=3 and area=south, both explicit and correct. 'a 3 star hotel' is a casual hotel mention, so type stays null. No other slots mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user sets stars=3 and area=south, both explicit and correct. 'a 3 star hotel' is a casual hotel mention, so type stays null. No other slots mentioned.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user sets stars=3 and area=south, both explicit and correct. 'a 3 star hotel' is a casual hotel mention, so type stays null. No other slots mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 120,
+  "out": 138,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 1383
+}

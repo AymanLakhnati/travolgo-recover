@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set internet yes, pricerange cheap, and type hotel from 'the hotel should include'. Turn 2 set parking yes. The user declined the system's proposed Belfry booking, so name stays null.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"hotel\", \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes, pricerange cheap, and type hotel from 'the hotel should include'. Turn 2 set parking yes. The user declined the system's proposed Belfry booking, so name stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkAgKEAgkGAI4AUIIdGhpbmtpbmcSDBOhQzeoxyshHgaZMBoMbUKN5kLDd2AvMHwAIjDm2/mK3J+XZ9Rcfd3D5D2hHZTbSJPTZxA5fl7GcphuBsbG4GOUTPCWCno4fSaGg9cqrQff1bJte3f7eIsUL2UnGhUYReK8p6YUMpsGeI0rp49xYPNBTaQb5pC1ChlJjdSvGIJH93hot6Soc3FwFbZ+FqVCNESXurdgYXcH9l6Jp3q0YCJl8NJI6cfuH4q3cNhanJrLyAcBr9qp7UkhPFB+DgidkUvepbW2b1bm5pLAkViDzDXvmlc5gWd3of9FJ3Bn9rnlmcthPgNnhgUs97wCIrq4bCDvogDpddGPo6h1achMWq/SqbTsxE51TV2WpoD7fBw0Y+GnzOyZIfgOCgdPSzX9NpLwtBtOnRHT7+WYnTq/3/FOlk1OGQ8bSfDH3f8jqrrnsUsd0DPcbv+Wwh8sG9Ka2cvMjvOJzqklQtSUVpG/F3P33o2QHpafqL6G34KlTiQ6+dKgjZQnFQvCc2RycQ1T3M000/QokrbS5GTejVVnGKvjB9QoUdG6mOpGjkN1nQHXsyTJK6x1FICe/WM+xeyk0uQO3irfatezSDb+h9tv2REQCs201WFqYgwYlay1873If3uj82SbZTRmc+4Ekouq6VrCfqsCyz+jyJtk6CSPtean26WZQCtb0DaMxgYqDu/rgBU50Ku7bjMAq5ufG8u4h+OriZNd4hD+vTEJO87eFW6Uya7hA2+FwRGCWjUM89KirK1Zt1K/fBrE1z4qw9ikRqm+bCM35i6JKd975A43GEiOGkPBJkqUnorNmjckmH6O68UnMTDL/Z/xgDx9JmKbpP6OMx0r7yCNOHadgg1tAy3TS9JFROuNe0NTzRHFULfIRbfuMhnXQ5nQuZNpKofHhW1hm/G8/tm1tidyv8MvVKjoIPEtbR6O3d1VmyJ/qjYwrWj0IqRyZwQRJAYn0ijKvUrFBPUzxSMiGpMVvVdyYjDPq24NBUXyfkffkVukVTr+0iHvvyHlDD6QSUpGc5icKa/G2FqA1BpFL/8nOuzxUM1CkPWv1k6jjdqFnROTLqgQBGnSnzOzGQk06V3dV6YUIoX4QJXsklxbgQ6crW3+pixaPzhEnKpj1GPP7zDTf4y22E4VDvyFUvH/CA6GslcwrHcUjkZQcn4iocJaMvrtCLsHGNJjpjt7zUdvPWPG8/6CBuhFL3N9PF/AjT1D7JdYZ+SSqgSys2zCyiHF0s+aHIRX5mGil2HRJvbk4QLHDpzsmtGM+V3OROh3voDohXBVJXB+ikRj+jSI1lHDlYXprecfuZV2f8yZZieIfgfPxqdxtX/Lxe0LRSICUf7+VcZyLF/Ogm4L02mggNmAOhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set internet yes, pricerange cheap, and type hotel from 'the hotel should include'. Turn 2 set parking yes. The user declined the system's proposed Belfry booking, so name stays null.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"hotel\", \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 128,
+  "out": 301,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000188,
+ "latency_ms": 2681
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars=3 and internet=yes (free wifi). Turn 2 says 'I don't want a guesthouse', which makes type=hotel a genuine constraint, so the rule value is kept. No area, price, parking, or name stated.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars=3 and internet=yes (free wifi). Turn 2 says 'I don't want a guesthouse', which makes type=hotel a genuine constraint, so the rule value is kept. No area, price, parking, or name stated.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars=3 and internet=yes (free wifi). Turn 2 says 'I don't want a guesthouse', which makes type=hotel a genuine constraint, so the rule value is kept. No area, price, parking, or name stated.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 161,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1294
+}

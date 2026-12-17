@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked for a 4 star guesthouse: stars set to 4 and type set to guesthouse. No area, price, or name mentioned, so those stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asked for a 4 star guesthouse: stars set to 4 and type set to guesthouse. No area, price, or name mentioned, so those stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked for a 4 star guesthouse: stars set to 4 and type set to guesthouse. No area, price, or name mentioned, so those stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 54,
+  "out": 129,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 1377
+}

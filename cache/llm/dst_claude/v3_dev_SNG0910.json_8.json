@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set parking yes. Turn 2 set pricerange moderate and area dontcare. Turn 4 set stars 4 and reaffirmed parking yes. Final turn set bookday wednesday, bookpeople 4, bookstay 4; no hotel named, type left null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set parking yes. Turn 2 set pricerange moderate and area dontcare. Turn 4 set stars 4 and reaffirmed parking yes. Final turn set bookday wednesday, bookpeople 4, bookstay 4; no hotel named, type left null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSqAkKEAgkGAI4AUIIdGhpbmtpbmcSDOzJpdQfSKdun93oDBoMmJxwC1WoIY7HGwWYIjDhEkyspSv/aU3XE+6hEOepNhRo0SwP+IIhoFAEhyO2FM5MXtvgFP4v9QnT78dml5UqxQiL8SzdL+VplfLur531YK6x2TX++oc+ZefIPTmtK0D2bjkQPNo5kCZI9yG1rr81yK8lS5QwIKJg0EoK0/soFf076iUoa4MNe5VscgPcQPeK2RkLZBvt3CICbckz3hWHUpd+1KD0ROZIssAq5LprpX4DKLq5xRxpR9Uc5M3x57qDDTUh/G0WjxyWpbCfpgKljAJR2gbypwtU8EkVbzdCsgmhcLc/VAhFf3ETN5F/VkRo4G6RJh5a+tJFSnRZibHJIkNrHHYb8TtZlBVOnXuVDnAEb98HmCfq0kcvaDkxmwNssrjxq8RV9yix5zHdhcFucyUjoIU97XIu4RLfaChZpjbv5qSFQXTmNfbl6v147fqA/8JMIMyYC/FohoElBSqQtGbEBZXFLAKEvK5IyFD6ClMCCOAIo0PsV7mUrQtak3smszpaWBRP6JRIlnxrJd57VQt6eUoGTT3/Ce8OMSKH7Nfx9uuBbzAWgDydcCWqwkhTHmORSzMNPNHwntYa2RoibkYmZkSf5hNbszfwrG22Iy57yc8n7wO1APFpAgzOEICFFgERzLgqr+Xjf2lSgNxTZnVbxaLwcgdsZIBx86g40TeWcH2i6x+9fx84aoeRXEr8kBldtP1DX7i9FAsWN9YxJ0VER57clCoCjhx88gqKNHRLF9mCMlQj8Zyqbh5lyYoWdXe3Uz6cqG8FiifksGEiz9EWvsnN1GgHGYeC5uNEUQ8Dekv7atHOABqsGJ6za1G5jQJyuKmAOiciDTq82s8Zmq3xbWC/imlLnlpKRRI++oUKWR94gbtEh/62mCbnq94TwUxyhxoteFBH0DE6kdJkXevD6dXnE6qOm0PEK3zEpJI+R+53jtgrMDIfGdUzplTEVxitGTjpuUuhx6wUl5EUoQQxrSXMcSzQOoKkYdotektSzdMcyPe+IjXamzRnORbI4SlihJkYScCDWDp/bIVhvDJ8byE7tv6NzABV7g9aBo+AuDnTLohVUrAzzv/0SSizHjWu9+X4JgNUrDEcQSjGpeNq9719bC1YCSqS+3HJ8CDyTENdYxD8F15MFSqx4wbxLdWU8SSc+S/SHyyplpRy5uKdSZhS0in1biY7FphBZG9DYw39S6D20wFsT2qyJMBQ9iCiqtzgvxLAv14UTeQ8rwNEG4cimQ3+Q4LEUAOE4BOpmp09jPetRJZ7AfbVBntOeVE8ywI8/PTF22N6vZjLVKcdndlgH3Ml8ugj/h7UDrjJObJH4Mhcro9hA4D7qrsnz/XTfa2hfYfPiN9xGiw5ZYLGX0gU48gMyqbQmaJRFzcKhFcZZhxBREXT920/f8ZDSWuDfdafrblFg+xtZ4zbROmOoEzDR7sC5ixPRwlu80P1TkwBghfm9WojInpMHwKu64t3yFAZgnB+srkm9OGo0g6um3Sqd07pAWvSbPWq+JEp1jIKJQ88n4fpamm2Y8/rRWzCHOocGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set parking yes. Turn 2 set pricerange moderate and area dontcare. Turn 4 set stars 4 and reaffirmed parking yes. Final turn set bookday wednesday, bookpeople 4, bookstay 4; no hotel named, type left null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 333,
+  "out": 399,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000258,
+ "latency_ms": 2982
+}

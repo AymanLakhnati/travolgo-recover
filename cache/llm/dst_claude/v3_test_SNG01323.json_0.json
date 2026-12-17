@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks about hotels with free wifi and parking, so internet yes and parking yes. No other constraints expressed. Type stays null since 'hotels' is generic.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks about hotels with free wifi and parking, so internet yes and parking yes. No other constraints expressed. Type stays null since 'hotels' is generic.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks about hotels with free wifi and parking, so internet yes and parking yes. No other constraints expressed. Type stays null since 'hotels' is generic.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 45,
+  "out": 129,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 2068
+}

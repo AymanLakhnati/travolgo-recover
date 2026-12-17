@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and internet yes; turn 2 set area dontcare and stars 3; turn 4 changed pricerange to moderate, the newest value. Rule state is correct.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and internet yes; turn 2 set area dontcare and stars 3; turn 4 changed pricerange to moderate, the newest value. Rule state is correct.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and internet yes; turn 2 set area dontcare and stars 3; turn 4 changed pricerange to moderate, the newest value. Rule state is correct.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 320,
+  "out": 147,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1452
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north and stars 4. Turn 2 asked about expensive, then turn 3 narrowed to moderate, so pricerange moderate. Turn 4 accepted Avalon and gave booking day, people and stay. Type stays null since the user never insisted on a hotel.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north and stars 4. Turn 2 asked about expensive, then turn 3 narrowed to moderate, so pricerange moderate. Turn 4 accepted Avalon and gave booking day, people and stay. Type stays null since the user never insisted on a hotel.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS9gkKEAgkGAI4AUIIdGhpbmtpbmcSDMTLGGOVIDMD7QHyyBoMuGveGcSrddN7P2YoIjAonJoCQUI+wve7Id59kI17qhkQZF3lHzvsoXtY4CJa4oD2aLeRkA1ldO6oYLcMDHoqkwmCnpP6ZlCo0M9TpOXb2mYtu3EGe4qN9Pfk9LYNe4tiXwWfm+0NAV+YEmJbaE4/JiVsTTd4/Dm+22+aNej2NPUDLqb+UoWgacDn+fqe/uRu1FL5SApfjPKLDArhwO+xxEg7eq3bj59mD5IDQh4q+oIn7YEw1I1fDy9F9CMY6/xecnJ/7xnNjLGpMDi9h4enQNmVo7uA1/xuwd6nA3X/qREVcltryygDMTPLILx8mwCAUe2xm0roM53gTlc0fRGfsxe8IXAIMIhdfoBRJ1wKPfY+gx/imH+QnozRo/j1e9MgwGZJl4xIhg3EqM1wh7PccK/ZaNmx8z60ywN5pYctFSBXGwqZ0RIN+snZI8SLlXnyZCUjcAjEznchdhd7uBqdXa128cwDKXIxO3Z1NDgeQ6/9AGr6FNNweqTiEBzfogMlshep0i37EvO/PSciiykah/W8ENMcew1V5n/urBMn6sQ+om2iGKwCbr+x2ddEYnvPvITUqMQ8ek/uTd3phxZa2LJgqvrPVTDNQgdK9y6ThOXnNINvD/Z98L7zhsYUfK86HrQZ/TMZpItEBRt5outMr4zwBRSd+gUkpEcPih4CqovOVGlb1QzXqziYF/vsbyOzrPQdeRNbcZtG5xSFhmWCah0cc5ueOHI/Qf+rddfA105BLL+vB5a+fwe64MqOOCLKU6TGs9vMh5RuF5SeMSJvpPTe548jWWmkOJt0ZfCt0e7nIuFaM3DdiLS7BN61TuBC/PoQzs5hzdTjMd+NefXqYs8QF3POnnva1fiNUvQDjTxDbDuCrkdW+WqtPl0HOd+hjEPCQcSaMBeR8Vc1Ajq9iM6kFEPRGdB7LkFkzJBmp1b9jqxCRvsNIQL0InXQ8dR3SFLzU2/IlaSRd66a5bJ9iYPd1EshjBonnta0T2gg1sZ1uE1peW5tFJXMgvLrTW7ZWrSLCvoRsxb67nDBwdadNU5IJmXK8Fix/C9HlGSyQeSRiUrUe3SFogmNaUfwyFfxnlRbpeTRHM6GqdWWrsDf6pnrLAtR4bitT7BlcbD9ChrKnHTetU1uRHC9KE0fKS1X8SuYPVt4lNFDmRLdknJomBTnLuhe/9Zlj8iMf9quxBQir9rur4zdTgIzk9Y6b1I2eYeDf7fxJ9S/cleVM5E+OXvmCd88aD8IyiGmhP71c34mRK+TA9oZj6+X+3jpCeEmwf0+LOGGVuVdtT/myzM89TLwnUPVlbyF6gf/tFePnbxEVpvcFjH+gsaLs738V7veCDq6WulznQ95OmygHjBPS3lUkbMhrDEnH8mfUv1ubuXY5NZPGN9IbdtQLFL8FlmFgwgAXQmJ/4aBDJ3Nupefs1MXKEdtkiSUGPXJWYsOMB4v3MG03wpLq3T/gJ6V9hPUpwwFSTr9fdTQcmo7IVuPlmDiRR00I2Im4mJnaOQps1aOfJA1kxCsXIo+f2LzT/2haOt7jeoFZI1hsxqyT/jUsrsbBKMUE3a+VPrLPafs1B/k54g6MWDxxElTx2D705NzMMCHKIb272rHmbBQSr6KXXyMm7LQjhQlJ2cG3MxWat+X5ps9GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north and stars 4. Turn 2 asked about expensive, then turn 3 narrowed to moderate, so pricerange moderate. Turn 4 accepted Avalon and gave booking day, people and stay. Type stays null since the user never insisted on a hotel.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 512,
+  "out": 415,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000286,
+ "latency_ms": 2634
+}

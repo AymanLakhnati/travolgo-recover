@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse; turn 2 sets pricerange expensive. Rule state matches all cited spans. No other constraints expressed; system's 4-star remark is not a user constraint.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and type guesthouse; turn 2 sets pricerange expensive. Rule state matches all cited spans. No other constraints expressed; system's 4-star remark is not a user constraint.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse; turn 2 sets pricerange expensive. Rule state matches all cited spans. No other constraints expressed; system's 4-star remark is not a user constraint.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 224,
+  "out": 151,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000125,
+ "latency_ms": 1517
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes. Turn 2 sets stars 2 (later replaced). Turn 4 asks for a four-star hotel: generic 'hotel' is not an insistence, so type should be guesthouse kept from turn 0; stars becomes 4 as newest value.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and parking yes. Turn 2 sets stars 2 (later replaced). Turn 4 asks for a four-star hotel: generic 'hotel' is not an insistence, so type should be guesthouse kept from turn 0; stars becomes 4 as newest value.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes. Turn 2 sets stars 2 (later replaced). Turn 4 asks for a four-star hotel: generic 'hotel' is not an insistence, so type should be guesthouse kept from turn 0; stars becomes 4 as newest value.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 264,
+  "out": 181,
+  "cache_read": 0,
+  "cache_write": 2694
+ },
+ "cost_usd": 0.000454,
+ "latency_ms": 3078
+}

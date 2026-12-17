@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: type guesthouse, internet yes. Turn 2: parking yes, stars 4. No area, price, or name given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: type guesthouse, internet yes. Turn 2: parking yes, stars 4. No area, price, or name given.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: type guesthouse, internet yes. Turn 2: parking yes, stars 4. No area, price, or name given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 103,
+  "out": 124,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 1117
+}

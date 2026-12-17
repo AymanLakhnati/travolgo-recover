@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets stars 4, type guesthouse. Turn 2: area not cared about, dontcare is explicit naming area -> dontcare. Parking yes requested. No name, price, internet expressed.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets stars 4, type guesthouse. Turn 2: area not cared about, dontcare is explicit naming area -> dontcare. Parking yes requested. No name, price, internet expressed.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets stars 4, type guesthouse. Turn 2: area not cared about, dontcare is explicit naming area -> dontcare. Parking yes requested. No name, price, internet expressed.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 109,
+  "out": 152,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 1484
+}

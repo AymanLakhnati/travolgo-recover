@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap then turn 4 changes it to moderate; turn 2 sets stars 2; turn 0 wants internet yes. Type 'hotel' is generic, so type stays null. No area or name expressed.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange cheap then turn 4 changes it to moderate; turn 2 sets stars 2; turn 0 wants internet yes. Type 'hotel' is generic, so type stays null. No area or name expressed.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap then turn 4 changes it to moderate; turn 2 sets stars 2; turn 0 wants internet yes. Type 'hotel' is generic, so type stays null. No area or name expressed.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 278,
+  "out": 157,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1459
+}

@@ -23,7 +23,7 @@ def targets(limit: int | None):
     """[(key, conv_id|None, messages, conv|scenario)] real convs first, then live scenarios."""
     out = []
     with Session(engine) as s:
-        convs = s.exec(select(Conversation).where(Conversation.is_live == False).order_by(Conversation.id)).all()  # noqa: E712
+        convs = s.exec(select(Conversation).where(Conversation.is_live == False, Conversation.dataset == "synthetic").order_by(Conversation.id)).all()  # noqa: E712
         if limit:
             convs = convs[:limit]
         for c in convs:
@@ -111,7 +111,7 @@ async def run(args) -> int:
 
     # ---------------- completeness marker ----------------
     with Session(engine) as s:
-        convs = s.exec(select(Conversation).where(Conversation.is_live == False)).all()  # noqa: E712
+        convs = s.exec(select(Conversation).where(Conversation.is_live == False, Conversation.dataset == "synthetic")).all()  # noqa: E712
         tri = {t.conv_id: t for t in s.exec(select(Triage)).all()}
         aut = {a.conv_id for a in s.exec(select(Autopsy)).all()}
         complete = (all(c.id in tri for c in convs) and all(c.id in aut for c in convs if c.id in tri and tri[c.id].abandoned)

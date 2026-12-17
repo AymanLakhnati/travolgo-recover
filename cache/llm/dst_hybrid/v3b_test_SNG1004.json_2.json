@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars 4 and pricerange moderate; turn 2 sets type guesthouse (user accepts guesthouse), area north and parking yes. All rule values are supported by cited spans; no contradictions.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 4 and pricerange moderate; turn 2 sets type guesthouse (user accepts guesthouse), area north and parking yes. All rule values are supported by cited spans; no contradictions.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars 4 and pricerange moderate; turn 2 sets type guesthouse (user accepts guesthouse), area north and parking yes. All rule values are supported by cited spans; no contradictions.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 275,
+  "out": 155,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1349
+}

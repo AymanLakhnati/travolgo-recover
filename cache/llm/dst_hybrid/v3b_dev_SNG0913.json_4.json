@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 2 and 'somewhere in town' (area centre, which the rules missed). Turn 2 asked about free wifi and parking (internet and parking yes). Turn 4 accepted Ashley Hotel and booked 2 people, 3 nights, starting Wednesday.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 2 and 'somewhere in town' (area centre, which the rules missed). Turn 2 asked about free wifi and parking (internet and parking yes). Turn 4 accepted Ashley Hotel and booked 2 people, 3 nights, starting Wednesday.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS0QcKEAgkGAI4AUIIdGhpbmtpbmcSDPOXOHGNV7Mt79vLgBoM/4s6++yciNCbf9OFIjDhgWTzBPbS1b5QSGRXM9WvaU2+7b4sHizkjxlN3ULwjuZm88txuCt+9aCbouv3YIAq7gZ4t/wbSLqaKSTfjIyMPnlqd+aT6ayu7u3wmaPcObapwGOzAGZi+dcStbm8F7EqL3qC6LFt5MMyCsdN94Pz9oV4QmWnEF07IyhKbjUjzuQ+Pw1fgbLRrx4gsGollhfbwMHg8Q0DarIUYhKJbnKGoQXFAYUtgaeUu2uZpEcVwA2/agZgevVZNrDbk/7wC/vrI9j/+0LEE+aIddS+kv30gPtt9jmyQQXcaDfq2+1Wrt2DU55QaX3c5ghVT1j9OMJNLaEgf1gaPDvkVN3uK7VMAfTxTME0B++sv+rv3RuCF1OxBCdL5lZoYfK7x3mn3r0mK6WXOr848nGsPQ8sE9I2FJRBHHRP9ao+Gy1KTFej02FaGaXdqp33VmT0NKeEfoQPYoGfLWgkEkXhi1aDMJESrpCrzJDPez7kA2M5sy4bKat5kMuG/0CwitY+VTqNQtJNZr4ufCJ0o+X/VeOL5/rG78iaXm/wUaoIncCzTllVx+sZH5SwLTmXa8frFaBM1R4mlzH+8kRAZMtuvTH/Ui/2VfaItmEHvIv0DjKB5+UkydanKd4dkYVOBU43o8g9JBdmi+vKQwKOhNvaqe+/dPSYv2Y8dXYhxnNtgM3z7rB58PpuWDhh0ggomIwNoHskh/8CBlQ4J8uesbRcHr5biya0v7XTuAuF3duf4R98hBfjSnPiDzIOu5Qk5jfr7FEnG66FxaMz68ICWdgUsFPnFIrt6appe8nMoQsqRWmo6UnxBxB61i0YahlLxDJKlI6c7At26aiv5UPmhyNjyf0h+NJycPLaD45ofmha4d/zS/le8EQnXS14O269PRIrdJw+RGi9sOn93TVFm6LwEh9NMQCOP2zW9NS7ONnq2neRvOaoZDXA7pGiS2907UUMWNOezOHhSCtSvl+uf/I55TEEX2uL5pYVhY+ZBl8ht99NIaor8mnHaq+CS4MjstWVRHc3uLRgb//lellmgDGPVQX6GUGCXeFw/LdIe8XkVix20yrBnHVFeKIxwo3RWdsd73vTwCPOvtvPPb7MDjjHw025Fd6lV2wOJy1I/INy8qn2/XWVJP8kKoeuQevn5RkmHbSfUm8uRrxO1TQV/kD7OlYcnMyYqF6LQO/1OvOEYNW/SWNH4NN/LP9rDMu+1j+6cw+dt+ejeq5dSc9uZDsTkyvHoUqAEBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 2 and 'somewhere in town' (area centre, which the rules missed). Turn 2 asked about free wifi and parking (internet and parking yes). Turn 4 accepted Ashley Hotel and booked 2 people, 3 nights, starting Wednesday.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 461,
+  "out": 330,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000238,
+ "latency_ms": 2117
+}

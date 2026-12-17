@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange cheap and stars 4; turn 2 set type guesthouse; turn 4 set bookpeople 8, bookstay 3, bookday thursday. Area not given (\\\"No\\\" doesn't name slot). User asks to book without naming a specific hotel, so name stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap and stars 4; turn 2 set type guesthouse; turn 4 set bookpeople 8, bookstay 3, bookday thursday. Area not given (\"No\" doesn't name slot). User asks to book without naming a specific hotel, so name stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange cheap and stars 4; turn 2 set type guesthouse; turn 4 set bookpeople 8, bookstay 3, bookday thursday. Area not given (\\\"No\\\" doesn't name slot). User asks to book without naming a specific hotel, so name stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 426,
+  "out": 185,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000162,
+ "latency_ms": 1449
+}

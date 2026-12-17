@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets type/area not given. Turn 2 sets pricerange moderate and says they do not want free parking, so parking is no, overriding the rule engine's yes. Turn 3 'no not in particular' leaves stars null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets type/area not given. Turn 2 sets pricerange moderate and says they do not want free parking, so parking is no, overriding the rule engine's yes. Turn 3 'no not in particular' leaves stars null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "no",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkwgKEAgkGAI4AUIIdGhpbmtpbmcSDMI6MWYFAUilHkZ0RBoMru5a2D0WGTd/w++mIjDlk5tQSuKrlX1K598v6UmAQrZGbmOwHPOzpxYsRpvNYC1C0A+pDARyLPWKT6ffw8sqsAd6yND5i8KpN0W2VqasDy1X56z52ChRbzW1ifyMgZBWxhTgR1SNJBMSURjoN8XbwxikvqNjvH0puPn0PAz/OYhYD6nXovdCaOnCCshfyH0zsftllo0woWORbXFrTSC4Y1TozsMLu6OHgbqEhhIN/ZoSRUAmBerlb347Dx+tN3t8GEmpxaSeJ7nz4tCQ60TwWr59HTvsbX1IE5/UlSZ5PmVSJxfQpKi4fab1XEm6JFqZ2RKsodH5xdaHj5G3VegO2Frd7VcWGsLdfsfWjDz8SzkYrfeDbQApVelwxrEZiV1TAry29bEw2K0lqcKkQCRIaKHH9jAwYSdgKhbNcTS2NHPODPYTFmHO5lsUw2JHUTebPNxs3XTD14dNiA/epUpxoSrX0YNhj0WUDgJliGRBmYgTSvqLtdZqxBxYzxuq8sFXZ45iXfrxkgASFAk8GMMEkbwpq67X3vbrWDCXRUfFFu28EatbN9sNhaNVBmbn6JZfD9oN7T+ueF/D4ZLMYEeMhN4f2BmUaLMke8JZhAx4DMjjKUafTc2w8ohWE19cYUbXni7DDnV+2LomTQNR5/a2U+JuElI09XClepOU2A+wkizk/rb+YTpVjNFs2NZoGQrlaZJ5VJ2pncwAg01SNIqPq8bCEKzsOiy5wUJ06nOF42rrjcpbx0wrueYxqmBmBuW3LH1225KsCUfM14oREF1hj74dKhvETnpwjhiY8L3o8peS4Z8S9SEYVHuKNq58EOiABjX4H5+4YSxPZOi6mGwLa/wVZ8VRf5PIYh+qAHRKo3UH/TmbnPvXlmfNXDbpIbAxXRXnVqLQ4ZCZ8WfeiBWgGQZQ6si2fk17eGVVkMTRtywVCCrIdtCM9KNTcb0fDsHtE+SVQmDCa3Chm3aH7C7bvtQJUShDBCW1qHZ7YYT4EaUDiTwNmvpgXpWDxSb+NxTbqKcDathXvghDonk1gLYkE6qQM9tEmoCbmwv+tMFSaOR5FDvxZbMTPJR1cCF1kLrkOEU4Jlor/yYGKLhn0/LiwbiCuWJuxvWiYKOzSNDw3rz3YQeen+yHT4x4VHE4vjbmjAkLyyk7uTlzifu0FZOihOL6MW49j/qNo0QpTfPMbOSuxV4vLcapwHEnZRgtSsqwts6zFnYUpisMrorFGm4TayAISqccVrAmu8BV4EbAL81t4jZpiUKzC86b1bH81woe2P1+23iYZYN3eEvimYiIIjbQrewHnPiWfMs1oq0oz2Hq+I6y4ZrHRjr9lq5VI2t4pRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets type/area not given. Turn 2 sets pricerange moderate and says they do not want free parking, so parking is no, overriding the rule engine's yes. Turn 3 'no not in particular' leaves stars null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 235,
+  "out": 288,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000195,
+ "latency_ms": 2925
+}

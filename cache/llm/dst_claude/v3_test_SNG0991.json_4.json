@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 2 set pricerange expensive. Turn 3 changed pricerange to cheap; 'cheap hotel' is generic, so type stays guesthouse.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and parking yes. Turn 2 set pricerange expensive. Turn 3 changed pricerange to cheap; 'cheap hotel' is generic, so type stays guesthouse.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvAgKEAgkGAI4AUIIdGhpbmtpbmcSDMP8gJz3KAaG5dJKlRoMqwpdWuWOD/UIEm9BIjDWmdcfXH4GxAKSEgNhz5/AxP+x71WA0/3H6PXXfG5LZK+59TYlS65I/q95Uc2YZL0q2Qfkjd5cSpLZVCk6oFrnJKc8Gi6yhvyMHyRTtSv+NiLwzC/y/jf+WCRviivajysa5vKtC9FL01AYqWeZ5hg8pDIStRcdcJxteSLoYmuJq0BbaPpJ1NzV2GxOCQrPW8yGdkS/1iGoOqb3pY03rj1I5Ebuk49r7ctG8DA9upSqUoxie3cozKYShuPohXJfswZImOAWL3CVm0MkOWJjEKUYoV111VCtbgVH5OuaQb4KGnZ+rAhwziYjJML2t2a7/q2OZEzodudIR0pLMOZg5fkMUL9eV+x54Hs90B7IkxlEnmbYzNANhnnU7dr7ibhwQ+b3RYTYRG5do0zaD0lS7z737lCfsqtT7ZAKGrK+pQw6ehE77coSp2bkiqCpyxenvuamdTQShRQsY89+0SR7jETmBrZVZYe6fGWc1qNmbVCESv6QYNgjrzdgirI9vLuGZfuQNvw6qrlaVsXFk/V6fIU+1W3pLwmj7w2n4RV5XHYTtTgYb4wJZtfPJAWa4LLAH2sfYELqDcweY3Exl1qBS8LxbWMUtNoC31Il2U4CLoAQSaJWr4Fk0x7YQZ3Y/3mTPMi0jROfingM2JP3FfIj4NqQsCMYsWQRw7vNnIS+SF5yhFmZt1+E3lrSTMEqUBj8N2HW9AbnbJcPhqA4ajDZhLIrPHCw9tmJgBny8i+DUZ2M0+fKWoPlA6qjmIFVA6mDLVu/nMSPaw0sc30wnG2VM9XyaO6v2nwCCHdYVAbcp9M+ZWRd+y3Ftro71vjzh4ELRDJwWnV0GK5YOOmI0xDPjdChb5zzW+lPW1+DAsZtaWZRu6DNYoIx9cFiRGbRWGbGqGSVd4mzouXy+k143CEesimwCxb5NfzJ51W/UxsI1qzBNLi+o8rtLu+94Tw5tN9NzhV3EzgY+WLUwk0eohWIUarUwijKXBtIhKy2DeBRk6UaozS/Ouja76tcjjfO5eKqfFIWCvEv1R1WY91I10bacgEvwhubCrhKRfu4OvVFKBgUXNdD7Uw3t1bzUkwkq2uZaugOQpnuDZgLa8odUlbzvQRvq71eG2aspk0x+DPPflrqmgsfKXmNBHZqY+QNzWdLzExkV4d2xhzyRmbrlBcnKZx3SKVdrZvJ9oG8m8vW27nVykx5neJm2v+9+VJEVSN/pXg8xMqq80P6XwFCFCd88Z7grN8J4PNs8cWfIPXA6XRvKcJ7T/YAMiA7tW//MjW8AEQ5vB83eonL6GlsdnzKyxH8u5FKCr/Fd5k7mvSKYsccdKcRwj+S/JzAKTqvnUoNs2adq1+r/2+ijCxd8077AAWHZ7xvlwn9zX62/buTGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 2 set pricerange expensive. Turn 3 changed pricerange to cheap; 'cheap hotel' is generic, so type stays guesthouse.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 161,
+  "out": 344,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000213,
+ "latency_ms": 2062
+}

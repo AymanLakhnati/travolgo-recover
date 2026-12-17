@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set area east, pricerange cheap, parking yes (asked about free parking), type not stated as hotel. Accepted Allenbell suggestion and booked 8 people, 2 nights, Thursday. Rule values verified.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "User set area east, pricerange cheap, parking yes (asked about free parking), type not stated as hotel. Accepted Allenbell suggestion and booked 8 people, 2 nights, Thursday. Rule values verified.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set area east, pricerange cheap, parking yes (asked about free parking), type not stated as hotel. Accepted Allenbell suggestion and booked 8 people, 2 nights, Thursday. Rule values verified.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 552,
+  "out": 158,
+  "cache_read": 0,
+  "cache_write": 2532
+ },
+ "cost_usd": 0.000451,
+ "latency_ms": 2561
+}

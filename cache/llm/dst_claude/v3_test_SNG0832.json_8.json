@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set pricerange cheap, area centre. Turn2 set parking yes, stars 0. Turn4 insisted on a hotel not guesthouse, so type hotel. Latest turn restates these and asks for other options, so name is null.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1 set pricerange cheap, area centre. Turn2 set parking yes, stars 0. Turn4 insisted on a hotel not guesthouse, so type hotel. Latest turn restates these and asks for other options, so name is null.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "0",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1gkKEAgkGAI4AUIIdGhpbmtpbmcSDI12OeWU2m6/ay6FQhoMwi71LOe0nnFZ4I2/IjAgGdUTB6co0H9d/2sXyIT+N6bBlVYzTDXv6YvyJRZaUKNqHp0Hgc+l10tYpMNC+z0q8whHmrsAX8GL5DBqRWkoqTTMGCMgHeBcLWe0qLwjsg/wIcaUAEOIBgEq+74xQzWT6c2Xtys7VRD0v528ryqObnVzXkUX2AaG0BO7wxKJcHi8CPs/AMKQmR0W53UE0SQLHiaCWFmi45pZqerBDZ5FnUeYQ+NCS8KgFVw2Gy0xUNR1/SaVxxwVwUOSg5t7qE1pa/RPooKL2fpSTX/Pc6L3MCF1jMCGzR73thoA686+HVFPGz2Gk66qxqR1DE0a3NA2+gqHEEnNWtmWVohq6UI5rb5cqnHUa+2brKTphL+7UviY2GouUBvoSYZep3m/5tu4QdleGTK66chWIBKOHc2Vj6RbB43Vveme4auPmBiNY12RWJZBtIFqOQ3cSGPxHwHapQj1kgmW9+nbuDKGw6OqpfOnYknCxqjwaa2N1IAhTK5K03+fZwlqFzBQWqaxGOn062Jpk53knDr7G7l3pYCg0zypktwg3lT2i/z3mUboY8KaUdC40gqPpwQlnPqVGnTQSEWw5xs01hwNzZrpfT2Q4S9pkTtXHQCKYwKp56EC7FDK5dtZVE8daN/IEv9uo6Ep9RMke51v9uG0E0EqOz0uE+sPLXlvkTNEyHhiaGbXjdP9Y6+JavpDmkQrtWcSWYvYZYJfH4/oMAVLuoJIA25l/NiIiJaV+kAKjqldgHBcRbVIxDJEvzSjyimrFg0srEgSNDGVrZoTuRWeEjzV/oM3NW8sXY1lcJw503hoV4LsOwTGDtYjyY1vnPx0XsS5DhYh9cE4VaqP8kpnyu4pvmm8Nfyn5tXBLwZ01Tb2fIQsA/49zujnFX1RoNAzlsUluG0qkN8LWTnUq0unhBXIaf5e0Gj7GJPxMCaJ7XtV68Ql9UcsUI0pqJR6CysqzuxxvwJb0zPtA4J7+o2aUcLD/eMpWbAEnXTcBeg2xhSBD2Ji0j/iV5LQY1AvgRJV6F14nd6ypftGzthJWQdh+IQsd96qculUhCCKi6XF20uuaGYVeU7ROXt95WekiBBldZ/N7NlCLEnM9fLM3dqb8/I2VMh8PNm7ACyRxu5uktUlejOs01+74HhQ+rrZ2xtNAd7T4u8NgdvdRH1tX9oUct7Kw3zmPFs1WcDtX2yknutbsbil6c1u2oVtcweV/wRl///qsrrgp5XZRLjiVIrwHpP5pHde+Vzf85W+WxceQmjSzFzOSQj/ykRpG8GQpMRUQUJhZDeck6WaPsXAZem4n2YXhu0XD5ST7W9t/4ndo7w+DMMwRLQrf9rCc6J6k4I60TqSGrT8EFAm66iZj+2+7rjS0cvvaFBS8ZLYvI4PTKW+GJP9n8OhzGRaX2hu2Oho9fTwcwJGEK1Xj9mZ8w0UGvRp32M6JSDem6XJtK9ako5PfQKfQs7xkmIesAt1SIDwdEUxT6v4YUJxTc/nbYh4NZKcF3Np0032gklLbdP+5+zk270ki8Iweny1A7aJ531sTYiZzTtrxKJf/2Qql9gebpPtA1GKqCJe97DEf0+J8vVElKfNbSnxdhicixgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set pricerange cheap, area centre. Turn2 set parking yes, stars 0. Turn4 insisted on a hotel not guesthouse, so type hotel. Latest turn restates these and asks for other options, so name is null.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 315,
+  "out": 384,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000249,
+ "latency_ms": 4932
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names warkworth house (name). Turn 2 sets bookpeople 3, bookstay 5, bookday thursday. Turn 3 changes bookday to friday. Later turns add nothing new.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 names warkworth house (name). Turn 2 sets bookpeople 3, bookstay 5, bookday thursday. Turn 3 changes bookday to friday. Later turns add nothing new.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "friday",
+  "bookpeople": "3",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names warkworth house (name). Turn 2 sets bookpeople 3, bookstay 5, bookday thursday. Turn 3 changes bookday to friday. Later turns add nothing new.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 203,
+  "out": 152,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000121,
+ "latency_ms": 1290
+}

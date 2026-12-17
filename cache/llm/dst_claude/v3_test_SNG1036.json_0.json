@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User says they need a pretty cheap room; 'stay in town' is not a centre area request necessarily, but 'in town' maps to centre per conventions. Pricerange cheap set. Area centre from 'in town'. Type, stars etc null. No hotel named.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User says they need a pretty cheap room; 'stay in town' is not a centre area request necessarily, but 'in town' maps to centre per conventions. Pricerange cheap set. Area centre from 'in town'. Type, stars etc null. No hotel named.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User says they need a pretty cheap room; 'stay in town' is not a centre area request necessarily, but 'in town' maps to centre per conventions. Pricerange cheap set. Area centre from 'in town'. Type, stars etc null. No hotel named.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 73,
+  "out": 162,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1491
+}

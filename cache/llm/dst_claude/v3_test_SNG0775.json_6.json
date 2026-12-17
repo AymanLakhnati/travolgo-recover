@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 3. Turn2: area south, internet yes. Turn3: bookday wednesday, bookpeople 3, bookstay 3; pricerange not set (either fine, no dontcare named). System booked lensfield hotel, user asks its address/phone, so name lensfield hotel.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: stars 3. Turn2: area south, internet yes. Turn3: bookday wednesday, bookpeople 3, bookstay 3; pricerange not set (either fine, no dontcare named). System booked lensfield hotel, user asks its address/phone, so name lensfield hotel.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "lensfield hotel",
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 3. Turn2: area south, internet yes. Turn3: bookday wednesday, bookpeople 3, bookstay 3; pricerange not set (either fine, no dontcare named). System booked lensfield hotel, user asks its address/phone, so name lensfield hotel.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 255,
+  "out": 186,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 1606
+}

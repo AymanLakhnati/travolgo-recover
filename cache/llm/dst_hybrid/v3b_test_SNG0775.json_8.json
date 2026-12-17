@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 gives stars 3; turn 2 gives area south and internet yes; turn 4 gives bookday wednesday, 3 people, 3 nights; lensfield hotel was booked by the system and user asked for its address, so name kept. Rule state accepted; no price or type stated.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 gives stars 3; turn 2 gives area south and internet yes; turn 4 gives bookday wednesday, 3 people, 3 nights; lensfield hotel was booked by the system and user asked for its address, so name kept. Rule state accepted; no price or type stated.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "lensfield hotel",
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 gives stars 3; turn 2 gives area south and internet yes; turn 4 gives bookday wednesday, 3 people, 3 nights; lensfield hotel was booked by the system and user asked for its address, so name kept. Rule state accepted; no price or type stated.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 582,
+  "out": 182,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 1820
+}

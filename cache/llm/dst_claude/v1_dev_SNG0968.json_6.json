@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants hotel type and internet yes. Turn 2: area south, pricerange expensive. Turn 4 asks star rating and address, questions only, no name acceptance. Lensfield Hotel was suggested, not accepted, so name stays null.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants hotel type and internet yes. Turn 2: area south, pricerange expensive. Turn 4 asks star rating and address, questions only, no name acceptance. Lensfield Hotel was suggested, not accepted, so name stays null.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants hotel type and internet yes. Turn 2: area south, pricerange expensive. Turn 4 asks star rating and address, questions only, no name acceptance. Lensfield Hotel was suggested, not accepted, so name stays null.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 245,
+  "out": 166,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1407
+}

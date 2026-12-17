@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area=south and stars=3. Later turns only ask whether places are cheap, which is a question, not a constraint, so pricerange stays null. No hotel was accepted, so name stays null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area=south and stars=3. Later turns only ask whether places are cheap, which is a question, not a constraint, so pricerange stays null. No hotel was accepted, so name stays null.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSiggKEAgkGAI4AUIIdGhpbmtpbmcSDJkyNPFDoyok/rIGtRoMkRwWt/kyLe8U0FHJIjC62bb79ZPmvEBrn7+qNUEXzWx6Tu25B5WIP4vz543uU7mBC6+6tiutWT85sfIxDxEqpwcrMqg2uFRdgkGN+ZSej/AhqR7d+F3YiG0QtJj+85X9Lf4UAiD2sF8TUtfKb2EEtAGvt5py+CbWyYyyi0ceQdCfod1T5njGaZM4zkyDWOSZ3gpWDezGfnSUs6PgPoZ/cfNTOzam4GcVCj+zmVPEC0C/q5EMGWkEEzjqzBkL66Kr11eidWblEKYLsP4QksBig82bFVoTT+XP9uBByOUyXwOA/HSDtudVNsOHzY5Ovy/mCmf3v+xeIRuflgIwGm10XcsrRQNESW4c9637ItrLyDAKKeR6iXMYD8hh6nuC2HJhYIUqjXVZYzbJoA32nJSdJyPia8TQBlk/3WL6bLIWTDj0oSOpPiviMmv33AMy8Kz+1fdNQ7xlSQfFE+950d2XVMSMau4p383vIXgUVLStfS0YPHoaEfF2j9O39R64IFAKJpH/ZPD7yqKzdGgZ/hZL/Sb58WC0gfzZVgzLZybgCYycKcld7VuqAgsrCbDrI5U7jHZooIHFX5usBlxK2mvR5a7vJFIPHFmyeQ0K3wxMUxVDpYYUw435fAmosjFMIKTYkQeqLDBWGMAJHKra9xqL4B4nVW61gToAvKnJgJMDUJSyCfc2y30+mdJhCdoO4ztJy8tEcR2TLxDCse03DDAmEtOKBdi1uYdF14YR+jZGz9Wn6TauCvFZeVPRgcA1vwZrTjUTmccfarTLuH7Nqwjmj47SVH2RA9UdOMrinrolZREqpU6RzeVfK9XQ+Q7PDf6j22jwWcZY/RO76S2/Lj9gx1tPN4siqvYys3+TwIR5oBwL6W0PCCwybkFIXqpxFlFPeq4WRygD+iWGk1p/ELFEuPYS6pAK7S5Yr+4dZ6PYyfASSIHmDNITR7bJqewtnc83fxrbFS4CpX9szcv06sCu9JW3f2kS8Ok3bJpTyc8fBUIWJIJX+iwoGHYptd2Gvsnoqd59pdnSePD63LCcfOd9ATun5Sq47PpZl+JjgsZ3bEkQB/ScRc01jvZE7wJN8IguV8V8UHbgBXSMOC2KsAu06Od3O3ApqH/7EAbDqCmr71f8dLj5ih1mffKIVpCKEMiBRIw1Qn8djHScedch2QdatiP76tincjZeatXXLcN2tlLbLflifdAqQBTNvrXPRhoPR7/eR1mS6+MZ6UXdLAruN12ti1Q9lSmlgDtnocUQhNvQg2/fdoiDyE61DDMRKaiUHK7T4kTDsz6IHeWUfM89Vp3w4ovWTIfjvmwkuWfQyTrjcfBwyxhVBxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area=south and stars=3. Later turns only ask whether places are cheap, which is a question, not a constraint, so pricerange stays null. No hotel was accepted, so name stays null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 298,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0002,
+ "latency_ms": 2097
+}

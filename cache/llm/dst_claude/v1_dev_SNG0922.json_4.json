@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set type=guesthouse and internet=yes (free WiFi). Turn 3 set area=east and stars=4. The question about Acorn is not a booking or acceptance, so name stays null.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 set type=guesthouse and internet=yes (free WiFi). Turn 3 set area=east and stars=4. The question about Acorn is not a booking or acceptance, so name stays null.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkQcKEAgkGAI4AUIIdGhpbmtpbmcSDAD75wS79TUYe6LNuhoMu/pay2eEMDrzh44tIjC+KhbOcobFDLDI4/7OTk54SatwkcVaZa5jEwyVCa2pBkguWtQmWUQer/SfDE97udAqrgbFoFR9TP334aQr+UKUELBpHnzKWGCwQTmQDs/Xbaer4IzIYOh0vnYz+fw05X2Z8E48xwn7qsMN+xK6lYn1boU8QzBALCp0z+GOmiv7lwghAwGsPt8fLtMFisWohq2PiF/FthqiyItMqm++Wp8ggzU1TL6bXVu+ewO5FRWOpUYNt5hDwZtGeQEmjM8/TrMnjooj5i6HLEFGqFW1lNR9vrKSBWtH/GtCVBFszmQ7ApQxmUGCAW8Cosl73LzeI4bP0jGl0DsyHuVdX3lUuXZXkAJPssZl0BDHt2pUkaDktik3NKOKiYrNDm4yEHaV2UYnwUJIx2Gc4QijtAK6YdsiG8Ukm+YXlFRMDU1nIomqG6Vu0VYzeRK75i0SfwfJYe7NftpamF0upkeVWz6SRcvxEunGSgRNnomlhnhHtwJsJivTqGJt5uqeU4g975jhafkAsIYC0jg6Rg16Sd+cEURZkBulgRcxY5c3PjKb6wQ4x63QQmdv3Pb5KGtNY/aDhpiDZCFISock4G8vLyPT0bHy/XLR4lbX+2MetwYVwPd/JPQ9/QVB6oHWg3S2hfNxQFpmCspDQIAWaKSLqo1enDm2I1ZmqukRvkeZSiKk+3DDlLf9OcvnPNiQY7bMLLOtq1NmL8vF18zOKVBlI7bpOm7SEHa3jp2sKmn0vRM+K2C+EfN17P+fqthbJ9ZeyM6bznaviLnq2VTcPH/FI+VwnpXe26xkw7lTrP6DL7fS++Dqrd6eH+FNjYCtizVBPfW2EMtENZkkwMVzK89XzC3hetFr5lipZVIT0ZZ+wP92dJorODfTXV+9R8S2iF7a/GLz9CsvzqC5x8OA8sr2GUn4JRK7h7UXSc1E7aVGOXkwBlXbZpZtjbBfdHdP0V3a+opcpQkJeD8bxAkkbS7DQPssvE+3H9/EGdofJkOxt+9/V9ecz3MFmFO9Rlyn6d+0LwANTiB8WjT926CzouSJMIbg4QkvE3pcnoPD0RhfpWgeC7OcofTL5y3WVD+Pf1bCkZTMRlXFTNye7gnM6FHucAEbdmf8WiLNWcQNHzCynqkZIjiOwE/FG5jA4TM8OIYA7jVChddcGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set type=guesthouse and internet=yes (free WiFi). Turn 3 set area=east and stars=4. The question about Acorn is not a booking or acceptance, so name stays null.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 170,
+  "out": 262,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000171,
+ "latency_ms": 2196
+}

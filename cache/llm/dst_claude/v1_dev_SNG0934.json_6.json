@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars=4, hotel type not specified (casual need), area=north. Turn 4 set pricerange=moderate. User asked for suggestion, no specific hotel chosen yet, so name stays null. Booking not yet specified.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars=4, hotel type not specified (casual need), area=north. Turn 4 set pricerange=moderate. User asked for suggestion, no specific hotel chosen yet, so name stays null. Booking not yet specified.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars=4, hotel type not specified (casual need), area=north. Turn 4 set pricerange=moderate. User asked for suggestion, no specific hotel chosen yet, so name stays null. Booking not yet specified.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 157,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000122,
+ "latency_ms": 2127
+}

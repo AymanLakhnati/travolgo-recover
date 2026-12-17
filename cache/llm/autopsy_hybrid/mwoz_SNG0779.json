@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the phone number for the Huntingdon Marriott, please?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The bot never quoted prices, dates or a booking offer, so the customer took the hotel's phone number to arrange things directly and left.\",\"reasoning_steps\":[\"Customer wanted an expensive hotel with free parking, with no area preference.\",\"The rule engine's price flag is wrong: 'expensive' was a request, not a complaint.\",\"Bot named two hotels but never quoted a price or asked for dates.\",\"Customer asked for the Marriott's phone number, suggesting they would call the hotel to book directly.\",\"This is the closest supported cause: the bot never gave booking details, so the customer went to the hotel for them.\",\"No price, dates or budget were given, so lost revenue is zero. Recovery is unlikely because the customer said 'that's all I needed'.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "Can I get the phone number for the Huntingdon Marriott, please?",
+  "lost_revenue_mad": 0,
+  "recoverability": 25,
+  "summary": "The bot never quoted prices, dates or a booking offer, so the customer took the hotel's phone number to arrange things directly and left.",
+  "reasoning_steps": [
+   "Customer wanted an expensive hotel with free parking, with no area preference.",
+   "The rule engine's price flag is wrong: 'expensive' was a request, not a complaint.",
+   "Bot named two hotels but never quoted a price or asked for dates.",
+   "Customer asked for the Marriott's phone number, suggesting they would call the hotel to book directly.",
+   "This is the closest supported cause: the bot never gave booking details, so the customer went to the hotel for them.",
+   "No price, dates or budget were given, so lost revenue is zero. Recovery is unlikely because the customer said 'that's all I needed'."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the phone number for the Huntingdon Marriott, please?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The bot never quoted prices, dates or a booking offer, so the customer took the hotel's phone number to arrange things directly and left.\",\"reasoning_steps\":[\"Customer wanted an expensive hotel with free parking, with no area preference.\",\"The rule engine's price flag is wrong: 'expensive' was a request, not a complaint.\",\"Bot named two hotels but never quoted a price or asked for dates.\",\"Customer asked for the Marriott's phone number, suggesting they would call the hotel to book directly.\",\"This is the closest supported cause: the bot never gave booking details, so the customer went to the hotel for them.\",\"No price, dates or budget were given, so lost revenue is zero. Recovery is unlikely because the customer said 'that's all I needed'.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 323,
+  "out": 838,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.018904,
+ "latency_ms": 8949
+}

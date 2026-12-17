@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"expensive hotel with free parking, phone number for Huntingdon Marriott\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "expensive hotel with free parking, phone number for Huntingdon Marriott",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"expensive hotel with free parking, phone number for Huntingdon Marriott\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 215,
+  "out": 55,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 5.9e-05,
+ "latency_ms": 1327
+}

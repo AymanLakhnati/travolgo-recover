@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants free parking and wifi, so parking and internet are yes. No area, price, type, stars, name or booking details mentioned. Rule engine values are correct.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free parking and wifi, so parking and internet are yes. No area, price, type, stars, name or booking details mentioned. Rule engine values are correct.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants free parking and wifi, so parking and internet are yes. No area, price, type, stars, name or booking details mentioned. Rule engine values are correct.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 138,
+  "out": 134,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000108,
+ "latency_ms": 1343
+}

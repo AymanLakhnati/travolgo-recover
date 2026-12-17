@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 asked for help with a hotel or guesthouse, setting nothing. Turn 2 set pricerange moderate. 'Doesn't have free parking' means the user does not need parking, so parking is no, overriding the rule engine's yes.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 asked for help with a hotel or guesthouse, setting nothing. Turn 2 set pricerange moderate. 'Doesn't have free parking' means the user does not need parking, so parking is no, overriding the rule engine's yes.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "no",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsgYKEAgkGAI4AUIIdGhpbmtpbmcSDCD7NoknU1pzFO9oeBoMTWNZqPYHEDroFncYIjBMPtFTaCZrfw+3CSa3njIVcQvk9JJ3CAQ9h9xbwIEBpBTf3WFd4oXE+Dh90lVVYNEqzwXVXQUDlsfSBZcplbehj0DN4a//Y80f+UyGS/eWKKFk8ZwzKvnqf7PLz/gZo9pXeVwVMasgnVRTMOanznPY2i/+/pDwZFaXpKLv1iliUp+O3DR8qZmHPEsYsS7VGjRt/fTQzYG8Li7fywa6xV/YG6oVsnzzNwoTUOu3rIfaPtdIo77nsTl+l3/aUWXapevLqDL43n4U6twNgwSPOXAMO/bCviTqFsWS2FBgj01MvwHeMly76s467any3ZFzNsKhL8M9iMqfYvJbCFMUyer4neCa8rwwOLuQOzx9Tlqin+iWe9iyQSvWBUPYnWZNxRXxODR4V1zYngTEfaRngs/2sCQtZh7WavUcq5j1wl/KMqaNLY6kVjTqO9w5Oj9hvKyKLuRLTDgO/EQ1GKMTOHs2PSA50HztKdOYgOHjjhDrcEbSakCw4tcZXkkDZvCPc+7X1eUxwGvws+NNoykY+ZXf6VXiJxngdiOlv6QwVprhMEPo5A16CAgI2Hl83A00tTk1xXxbKbMAby6sYxrgr2cY87K9J+zkjZLT1Nglkxyl3ArWRUxyYmLGeUw0UieU52IaW9mk0+HsiV8YzsIENwHoDJsaelfPfdVyj3ZNyLIsxQ9osSMOEB2cGI+uQeZNUErkTCg8f7dMCl5gnCdL66/+gFr6o830HT2nqzpSF5dsbtsq+ixb5+wzt975UsdZSfao1XL+iLVKLy8Oo3RGES6jajLLImwb3ZZiTwkXOi2d6TLVyOcRdma5bZ2VsKF32DJTbVDuuayIUnvfO31X0/vL2/YgjLrOyUvVXkofTzVcFHddvzTO+2SwsOlxn+lME4+J7s4OXPhpIR/sFHQk0FRj/OrpXnISx6lsZ1qaVo5hHt55ZyrEm7ST/tSyLTyj30Y6kDCTVwdCeCpegI4FVptFv/44yQQIQyK4CJ5H1cyy+hpOa4wfwPdhdnShfuG0BYLKOxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 asked for help with a hotel or guesthouse, setting nothing. Turn 2 set pricerange moderate. 'Doesn't have free parking' means the user does not need parking, so parking is no, overriding the rule engine's yes.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 183,
+  "out": 229,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00016,
+ "latency_ms": 2697
+}

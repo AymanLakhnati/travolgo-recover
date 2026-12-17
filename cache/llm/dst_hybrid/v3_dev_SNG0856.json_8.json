@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names City Centre North B&B, so name is set. Turn 2 asks to book it, confirming the focus. Turn 4 gives 2 nights starting Monday. Turn 6 gives 4 people. All rule values are supported; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 names City Centre North B&B, so name is set. Turn 2 asks to book it, confirming the focus. Turn 4 gives 2 nights starting Monday. Turn 6 gives 4 people. All rule values are supported; no other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names City Centre North B&B, so name is set. Turn 2 asks to book it, confirming the focus. Turn 4 gives 2 nights starting Monday. Turn 6 gives 4 people. All rule values are supported; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 419,
+  "out": 173,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000155,
+ "latency_ms": 1289
+}

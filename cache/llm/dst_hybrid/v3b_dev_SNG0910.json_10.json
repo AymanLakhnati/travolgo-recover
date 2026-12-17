@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set area dontcare and pricerange moderate; turn 6 set stars 4 and parking yes; turn 8 set bookday wednesday, bookpeople 4, bookstay 4. Latest turn's bare 'doesn't matter' keeps area dontcare. Type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 2 set area dontcare and pricerange moderate; turn 6 set stars 4 and parking yes; turn 8 set bookday wednesday, bookpeople 4, bookstay 4. Latest turn's bare 'doesn't matter' keeps area dontcare. Type stays null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSgQgKEAgkGAI4AUIIdGhpbmtpbmcSDLXsMI3Zhqj+J/vc5hoMMlnk5a0epSM2EAqoIjAtqW52jR77EOACT1z9tFUqa7+3jFgGezJhYk2TfOm6DYKpfcFA7XTtMtF1sTjm8y8qngfmrY9Bo+jmMuP5ffK1gcY9FGF8IrCaKu+PVwFdlQh8Jk3gBqlfc9oVsp5LzphJl+OpjVSx6KHloTUGVX3YkozumZ1pUwYmNJ6RYVO5VlLIZWHDvJegrSxXImQaOtm521tPt8THriHPywN/md1zrEVERlyOvDql2l07vcMrUis6X6CC4vZVqMkMSgxdToo55XKzhj4+jZ/Hc8hH5b7uJZ0weMBVeN7hCD/faHQI371SC1NEtktY7D3+Z8WKLf8cg/NxVUZHF8VuTlkOb1WogfDG7IELATmLjDYM9PgT05NU2VDlVp8yHiEm9s23leKeJ4zLth44JXKz5BiG3SvHek6oLxRlS20JVM9nc0hdLPywbHtC/xkB2QS69ZTmOejrP4A2UqipzvIsGLiH063uLZwtTrcmfLk5gz0L6cJYpmt+4kNa+LdlDtuRIlzsz8r/HctUUmZ2zGHmbcMCGsjMb0LBe211AccDitFcShFnmDJqGuMPeODbeCnD6GDJnSFbcW6nSYeQzoq8LayN73AxxiOXfJkyI3Faa4k0/FRCBjiQHNpzGEnCq2Tj9qcofw6o4TcRRl2Nw52LBEyxzh26G2zUIUJAP/O+3/dFT96OrFoLy9I3jaRfueFaQG/NkHADhcAmrycl6ij6Ipd+a12Nm364vrACoOZ1t65oRf/78AMhaUh00MossvSRAbE5nYBbifHAUNKs2pJRe3XkXiKwUC2DOU7yoAWzC8eaGtPHVE05q2SBXx15vGlRZktVZPbPyw/gy1Oeq3ZO9QoAZAdH9U72zhv2sO91um9wTOq9YV0F1+oL7UMoCj9YuQfA6VuHSXXK8XKHsgr3zLAMlFwdUMthsIZlhZGcIuxm1RrB9hnDfN97+3DdAgbymYUMVpUsZL3GXSpcpRg95GvgswnAJeO3H48whVhrg7QPqe4Wqi86afDzOf3ZiB9iv1mWXL1fUHc8m+V5HOmYlP1u2zk2wQx0jOawujmROq7FFUCe1w/5g1jA/FG94vrA53l6bELihjAuGdv/WsHT6kFvuTxTz2JCIaORj3Bi++nvk1+vpgkjiQzoNMJG4yOdASR57WCldKRkmlzQKACQrNfMiz7prSaWVK2aeHjDwmUR8qiEkoB3TaaEejysetjdVxEcYaKjIhAkiNvTFDJ7XIC9rO/TNdE2WMPXuKW2hQqqybcLq156Ug4YYRclqeaw0J7PO/sIrCl68kNgYOa8Lj1i5C9n9RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set area dontcare and pricerange moderate; turn 6 set stars 4 and parking yes; turn 8 set bookday wednesday, bookpeople 4, bookstay 4. Latest turn's bare 'doesn't matter' keeps area dontcare. Type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 649,
+  "out": 333,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000259,
+ "latency_ms": 2126
+}

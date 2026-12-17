@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: nothing. Turn2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn5: pricerange dontcare named explicitly. Turn6: bookday monday. Acorn not accepted by user, so name null.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: nothing. Turn2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn5: pricerange dontcare named explicitly. Turn6: bookday monday. Acorn not accepted by user, so name null.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "monday",
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: nothing. Turn2: type guesthouse, internet yes. Turn3: area east, stars 4. Turn5: pricerange dontcare named explicitly. Turn6: bookday monday. Acorn not accepted by user, so name null.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 239,
+  "out": 168,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1392
+}

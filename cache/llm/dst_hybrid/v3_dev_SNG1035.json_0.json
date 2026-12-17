@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user asks for a guesthouse on the west side. Sets area=west and type=guesthouse, both supported by the cited spans. No other constraints expressed.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user asks for a guesthouse on the west side. Sets area=west and type=guesthouse, both supported by the cited spans. No other constraints expressed.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user asks for a guesthouse on the west side. Sets area=west and type=guesthouse, both supported by the cited spans. No other constraints expressed.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 116,
+  "out": 134,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 1962
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and internet yes (free wifi). Turn 2 set area dontcare. Turn 2 asked for expensive, then turn 4 changed pricerange to moderate, the newest value. Rule state kept.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and internet yes (free wifi). Turn 2 set area dontcare. Turn 2 asked for expensive, then turn 4 changed pricerange to moderate, the newest value. Rule state kept.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlgkKEAgkGAI4AUIIdGhpbmtpbmcSDD+eASKST+WAymM8SxoMNkrQJQnLcbOAmnivIjDfYoD6E03as1vj+G2LwBqurFJJi9yaCQE/QzbOvkYprdlSmJm+aKgCzM0QigbF+0sqswiwA/bfsDsyYqIrkKr7SUPhLOiLiwdVhJgiCakSsz4GT/BffrUJvFCchpGzAX89c5Ut1Lzkzmu5jZbrGUS50MesbYWCGQtT+qK7hyniLWO8//yJUuc+mNAlSgS37eBSND0pwbzrIsQ0cyD38vIG/KFFK8crBDRRpCH6CZhhuf5H+Nc/UyDNPHnVSpbaXMb8KJe1dMrHkrJwmYD3Eij+DzYZdywnHTIlX5IjSiTC1R86wNQ/nPn/dvlc7cwJcsLjRi0PyPIEdYr4TyubXSS12xU2+z+ub7hcmpqdLJwygUhOEnojbz+WD7jd4iptO76xCzEIeMobU/Wii88aVV3hVuEGAYEcPgOr3hY0gwV8NpJUjKaAPUa4SfH+4DKxtbsDvG+z/lO+elljaGxPifX2m/d1btHs7t7juF37JVzJO42lTbjTTBMTyDnCpl2wVCvvOzCJ+BeTdoh+dkpATFW0vmNUJ85TveWYbLHdpUWYq1M6SzhP1lYpBcXqKWXii75aPw+j7IC8fU119VY58IRdtGZhSJLTQ3vAW6ynGyHcGax6sAj751KxhjkMvByAtypx14OqC8GgSjMaqQht5SnigOx997asaJ/rXqUhUD4rIsajcHj9qjVnSAVahy4yucX17I6d/lktai7OFpY81LIa3OhA57+J5iPYcl/dkPK2xQOQiZE/CtDofyIgzpxtsrCz9mkW3uhG/aEHo/2Zc/nQEuMunIyV8n0wlTDdMWh0CcTvpOKtpwBL2s6abh+RBT2eyCM0KZnl0OPEqqG7g4QnfMobTcvysBknJSpzHWsPkGxfPZxJ5emc9QfA7QDKeZWD85KvTa8kXJfNcTrZEuStWwRCBI6bwTNuiNqSfqd9kSKNbcDEO+GKPg+yJ3a/gQkPHuU0cyVGg1PchBRgv1CG2BBzA3+vKvtrEiekPQ4YaQNvA3FI0MWRghZ4yqU/tEDJcwmbYWvrnNGU3k9cguxJATbB7ynCF4A4Fr7uDXYVnMz166POA+7AesNm+Qk1ftzeG/xVbyXNa3TxGcC+dhE1lad3ARiwZLyhTCi1wXN0VDLF3GlK0Lci7XqBjbNRxvNMc+BdOjc3HT3p8bdraj3bQjS0sGuOZm5WyDG2PNNT+E0m/C778GB5eQIVJSsuMl2+PylKlq+Fm6BF7m25pi/9n5v3vS2N99K8Icv1tNsMNH15C/wsyFAQNh+tXbmOGp/WlHp0xqovD+9HpLjm81ZcE+YZpK3GSQUuZtMf1iLtMfeBNsGxqp8K/0btJpV2wLaLQ+k9upY/FWU4zOWALj1vdwJGqNWYvCO2uNBz3bzXECl1gJzUck8spQNTVWci+GCZUOMf2qIjoJX/ix4aTsi7VbTu4p5sRvzw7Wd8FbSHR5vQ+B7jIk/+LwavT47eTPlg1aOW6dMoutWaTaU1UfySPl9u7fMNGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and internet yes (free wifi). Turn 2 set area dontcare. Turn 2 asked for expensive, then turn 4 changed pricerange to moderate, the newest value. Rule state kept.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 310,
+  "out": 361,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000239,
+ "latency_ms": 2454
+}

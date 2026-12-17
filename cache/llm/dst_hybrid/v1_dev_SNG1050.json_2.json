@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Cityroomz, so name is cityroomz. Turn 2 gives 4 nights, Tuesday start, and 6 people; all rule values are supported by the cited spans. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names Cityroomz, so name is cityroomz. Turn 2 gives 4 nights, Tuesday start, and 6 people; all rule values are supported by the cited spans. No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Cityroomz, so name is cityroomz. Turn 2 gives 4 nights, Tuesday start, and 6 people; all rule values are supported by the cited spans. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 157,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 1496
+}

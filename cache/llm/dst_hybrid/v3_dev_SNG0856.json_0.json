@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names city centre north b and b as the hotel they want to find, so name is set. The B&B wording means type guesthouse, but the rule engine did not set it and the guidance says type is set only for guest house/B&B wording, so type guesthouse is supported here. Other slots are not expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names city centre north b and b as the hotel they want to find, so name is set. The B&B wording means type guesthouse, but the rule engine did not set it and the guidance says type is set only for guest house/B&B wording, so type guesthouse is supported here. Other slots are not expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names city centre north b and b as the hotel they want to find, so name is set. The B&B wording means type guesthouse, but the rule engine did not set it and the guidance says type is set only for guest house/B&B wording, so type guesthouse is supported here. Other slots are not expressed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 103,
+  "out": 176,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000125,
+ "latency_ms": 2104
+}

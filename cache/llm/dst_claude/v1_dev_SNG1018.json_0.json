@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names arbury lodge guesthouse, so name is set to canonical 'arbury lodge guesthouse'. No other constraints expressed; user asks for listing only, so other slots null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names arbury lodge guesthouse, so name is set to canonical 'arbury lodge guesthouse'. No other constraints expressed; user asks for listing only, so other slots null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names arbury lodge guesthouse, so name is set to canonical 'arbury lodge guesthouse'. No other constraints expressed; user asks for listing only, so other slots null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 66,
+  "out": 145,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1423
+}

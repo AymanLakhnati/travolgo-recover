@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive then changed to moderate in turn 4; internet yes from wifi request; type guesthouse from turn 2. Turn 2 area answer 'doesn't really matter' names no slot explicitly, so area should be null, not dontcare. Final turn 'any place suits me' is not a named-slot dontcare, so area stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive then changed to moderate in turn 4; internet yes from wifi request; type guesthouse from turn 2. Turn 2 area answer 'doesn't really matter' names no slot explicitly, so area should be null, not dontcare. Final turn 'any place suits me' is not a named-slot dontcare, so area stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive then changed to moderate in turn 4; internet yes from wifi request; type guesthouse from turn 2. Turn 2 area answer 'doesn't really matter' names no slot explicitly, so area should be null, not dontcare. Final turn 'any place suits me' is not a named-slot dontcare, so area stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 202,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000162,
+ "latency_ms": 1649
+}

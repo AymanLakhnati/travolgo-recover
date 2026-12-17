@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets area west (West Cambridge) and parking yes (must include free parking). No type, price, stars, name, or booking info expressed. Rule values are correct.\",\"area\":\"west\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets area west (West Cambridge) and parking yes (must include free parking). No type, price, stars, name, or booking info expressed. Rule values are correct.",
+  "area": "west",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets area west (West Cambridge) and parking yes (must include free parking). No type, price, stars, name, or booking info expressed. Rule values are correct.\",\"area\":\"west\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 117,
+  "out": 132,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1877
+}

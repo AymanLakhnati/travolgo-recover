@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named 'A and B Guest House' setting name to a and b guest house; later turn gives booking details: 7 people, 3 nights, starting thursday. Name stays since user is booking it.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User named 'A and B Guest House' setting name to a and b guest house; later turn gives booking details: 7 people, 3 nights, starting thursday. Name stays since user is booking it.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named 'A and B Guest House' setting name to a and b guest house; later turn gives booking details: 7 people, 3 nights, starting thursday. Name stays since user is booking it.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 122,
+  "out": 144,
+  "cache_read": 0,
+  "cache_write": 2500
+ },
+ "cost_usd": 0.000397,
+ "latency_ms": 2368
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes. Turn 2 'No' does not name the area, so area stays null. 'As long as it's the type of hotel' is an explicit insistence on a hotel, so type is hotel.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and parking yes. Turn 2 'No' does not name the area, so area stays null. 'As long as it's the type of hotel' is an explicit insistence on a hotel, so type is hotel.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQStAgKEAgkGAI4AUIIdGhpbmtpbmcSDMY00EcWn2yppf1yMxoM51WVTtp1Syhr3Qi2IjBA9xdqWVXdcG2ovL9TSYyNGDN+OPIBe9tqbVI2+jufxGXCx7Q4LNzPT6xAHyHRf4oq0Qc6ZZ1Gz9ZyO1JhhQW6k/Upozr2HlJu0w7ZT99rXZJ99zBseCPnPBwGACkVBnb3gyuER5EqJ2/1TNwQr738VMTMGK909Hz4iqRJt1rd6YRbaO+yf7yiWF58y+EmyDx43zzkm4jpXttzd6hxuRWS2kiMdfODhOPb/hIatAfQCZLrzQ4o8PqhbpCq5mqrlie97mtahQgCPwDwxRzOxx3USfdtiDSo3zGoafr1uFcGt/qaOpXZZmu2RAkRYeH69uYhXYlVA5MwPmZ57jN+y6BCOzbENYf3Xjz6C2bJ8OVsNsZRKZHfsByslNDjOT3Fna3txblJWtgZhdRVv4PeEo3Uv781A6V6xrXfCOG1Nlu3XUlol0yUsLkstPrx2d1Rg0rH0/fPj/ukRm1tRD7b9h5UTRBgFfMia7OPedPED4RyM1Rj0TUcYWM4HfhVyeIxX+MMSIjRqWXUcbwLCViFrJE3V4cWfPyUy5jfMP+Zik2MpKYhAn1g7dxfwb/+TFibLASTceSTHuP5iFDSGmWy+1xSAlab/arNBwOKCaBUlV9vLkKemkxC4eieUyHelSmO9mIP9/ndFUlOD4kvxSFwYwAReJgY/KzWTHE+mqHE0B6F6Lu6XK/flx1rrc2qtyT7WSnI4+n7qC9yqGU3gojW6hpxTFpjOlNjAxQW4k36QkjxVNziFpQsI/6PMva0uF5BU2TrQIFKNI++wfQ+6uWSJ7lE2D1yb9IMBS//qbpKFW6B7qqNRiVog3Ta+AW/batuNzvkFWvfm98jTsWdauqgXYw/VTWPx9PodH6Q2ALw7dzQjyIXMaaMZaeVE+sW1S7wQ4sWLcbYIx7OE3LDdfN12UpXAJMpl06rfwT3facoOKbIIzgVz2qM2wN+DWnx+Vg9F1X72EZsRvyPiGMrXHmKCjqgu+eWYe6BXzRGeaeTupL2wUubx1TdFfEO7+D5TpDE0KZM2IHqQZkznVTT42YhRV4nFxNuF4K+YZADe2S7bG84AoF+qOM8Pw51XWhBNZ9VjhkFtlYHTfSSZbqxHkB1+kUjmqGUL41OOz3BhTzt3X18W708uBcqtWcOFbE+Hhox99w+/Vke8+JgiRK1ynObt/IAGEgApP0b/qCDJzGv3YFydwDYVFeasfDGIAvNivHn27JLujlxpI4E2BWuE9KJFuUAaVSTgr+LlIqxZSXpcXBkv2/K09SwIV+de5tL2BMFohhox4hFDiGXZzR8SGdAgw2Jqga17QGhOMnoz4sauA9OgN875ZVC/w4OQ71WjSQLYAX8+F6V8DvIwKga5Pgyf0NZw9JU/xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes. Turn 2 'No' does not name the area, so area stays null. 'As long as it's the type of hotel' is an explicit insistence on a hotel, so type is hotel.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 106,
+  "out": 313,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000192,
+ "latency_ms": 2286
+}

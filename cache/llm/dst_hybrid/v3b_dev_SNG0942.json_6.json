@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking yes. Turn 2 set stars 4 and type hotel (explicit 'actual hotel'). Turn 6 names the Huntingdon Marriott, which the user is focused on. Area and price were not constrained.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set parking yes. Turn 2 set stars 4 and type hotel (explicit 'actual hotel'). Turn 6 names the Huntingdon Marriott, which the user is focused on. Area and price were not constrained.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6QkKEAgkGAI4AUIIdGhpbmtpbmcSDPm/4ycwWz0YvRfo2hoMKTiOl8WZ2p1s9qFBIjDAu6cbw8CjLbexXyYneXb2f2M8oHMbMytwfOl7uxApxB6SGGNCVSZggEnWeHhP82oqhgm610hHofpjZk3QG0piiRufwZd3HSgzrbjDWX/2CONePskGZJVWH/XxkEGMHz/O7qgP5fU1IXJAIVbc2PzWnp8GthPHeMlWLDh7spe/BaOS3vrOpMrUqZJU9YJ9QJVDDEV/sD4XAcug2HF9ve9mzvXDnvAnwdJpulgdEbRN30cmpiqpQm6BC46Kf4lQ+p/K4SnJbhMS+0BPPKlxKPPo7qUoM2txnLTHIZglGiZOUGwV1zb3aFe5X6Kc/iwPMoosBp19ylcs2KTy7fuwXonTtEdg5g/qJBL+Kauh+BNLlgzuaAEL3SXuA2jCsZouY96R8MRghjy/4erEpW3wiQYNp37sHJQWEug+EC5pZd5gnW2f68zHqm8xWsiaz1l3HwQ4tC2WIOOQFSCorsjDdnyjbTi03ihceD2TcN9/zu3ZM4PaSYyVBBGvqHCdwa6CkIp1vUS8MUqr9ejPyySyTLHE9PP8dZdSZLudm6paPhgGAt6ajj+eWUnDbcb9bZftboPgmHa08cm6x/IdjVUUipSNmaHCLl2I7mF87FTFhuoQXHXGvAEQ6D+1eUbU1j/0JXwY3f9cYmIOC7iFHUegNQlOAUnRCp8M/wDSlz31M664e1xkTv/pXVT3c5oIbNMlzqtCe8KcG/4OU3EMPpiMCCBUQsw+7KdgvbfLne6BM7VyMAy1sGr+jZzZxu6k/nDgeONWSGZJgLUM7/8jji4KoAp3b8PGDLqtQqotLlPyQuyCNGv44TYlD4hPVnpMok6doWu1aQGZgsEd5DqB40hVlJYHpDsgxe8o0TAvHE3tvSO+ZYn6BOeOvoahLp/t2gxs+fLGQm94GBPDJ5wG4SpaZKxBDSHl/XkkLbkYXABG6TmRZHubNlUQFa/2ZNw1pTG25ZykESVlSPHOATh8Lf+iBWw5k8Zzw13E+LkhYk5auiv2rhMRmEj+12EQPtGV+spAJPETNEcdOOD8Hy2U0CJhCHgKaQROTp9W+OSlVvAio+82l/SaNX17Dl9Jb5b/xVTwfc0E83LWVAmU2/oB3mVjsngS4FBfyXhjK1yB7IwHoe7708JfOD2LAysTaMXy7UJDiko6gKg9ZFK/o0QYQbBJfTDYk3RovLnCmcAyZNkFjjS9p9MGHIbBN0/sXYEA0EXRWCHKusNFGWZfzbtW0jUNk1dTVst7a9iZYOSC+4LX2AC/ZrIoroMXpB8DQ9vplNiOxkjPq/401IeTnCKqhS8x/gtT6VBR5BPs4XGkTKQl0WFAKZOV0kvvbJuHLW5OFp+XV2sjuvDj+fqHw5NmVOku/0LMYeNDu3xz+SFGvUT2GfC8gnQqyxbjHs7T4mfhoz8Oc300ODnrL41a2h7Dn25X4WwTHcmwDi/zGn4cY2ql14XoCkLo5UtMh7teqvTsExiP9l9dO48uwCyq8fXQR2Z2Mz49vqJ2cIzXa9Pxe25XE2RW+9d46vQrMYO/LN3Ga3aLUSw1CNHqCE3Qo+YDpXFjoc9egrAZiEiry5AJcVM91XszJwBnoHKpfWt3DH7CBfU+XCB2IWaAkL08yYIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking yes. Turn 2 set stars 4 and type hotel (explicit 'actual hotel'). Turn 6 names the Huntingdon Marriott, which the user is focused on. Area and price were not constrained.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 395,
+  "out": 403,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000268,
+ "latency_ms": 2850
+}

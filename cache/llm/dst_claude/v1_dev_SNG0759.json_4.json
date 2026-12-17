@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 named Home from Home. Turn 3 set bookpeople 8, bookday monday, bookstay 4. Turn 5 overwrote bookstay with 1. Guesthouse type was a system fact, not a user constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1 named Home from Home. Turn 3 set bookpeople 8, bookday monday, bookstay 4. Turn 5 overwrote bookstay with 1. Guesthouse type was a system fact, not a user constraint.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSsQcKEAgkGAI4AUIIdGhpbmtpbmcSDL6O2cIFrufLtxILbxoMdgk9ctp/4XIeICvQIjBS5UiE8bB1l4LJchyY7D+XYt56fAJYa4YlK85VZHLtgG5WP0EbAZOz8b3IO3e3XaAqzgbG4H41Wyq9A0cowCC1jI91jC+mY9PEbuLhQ3j2ixKs02XU4fwUb/Xe+jjzfM7ptC1nF0xA94PZTgK8PCfWsfQ2O7z/veS3O/vj2aWwCypAg8cO9gh8nrs707aCkG7WbRQLv9qOnUdE/cAla2314Gh/mpLS1709z9e1/YV8NKldlJPR1oSgVpzOSd8jtfi9EKoHRGKCtX4ybl0fm6nZ1tXelgr5svL5LY2ISRS1SKxF53XtyFAUnFqfvoSeZ3RlvuF9S9N1OFyx2QoOH0p6Xp7S+k4n89qiTJAcGGsG+CAHeD77rHmZ4+U8d0hFjJh8pYrYK1+trzALrRu8m4NTXom+27a3k0ugHDTLvUI2nglxqD/zpXIcxwt3enQmqgLqMCBTM9Q3iWKZcBoE463U6j7FQjl+NJfMSBaJKhlLAyonBmgJBUKe7AOR3EMSbU2dPs/azIwyLwiZhvM4Bja5r5b90PKzbILYvuCx/++bi1x+yd1yBuQfPEt7uFQXypmBR8zNEuVXo3kIJ3z4dWTSpl6POGbVZQsukwJBGDJyjHg8cjegUYZYHf+d7iDRkysXDixmi5CWBHchh579ykHDG9jyGszJBlzBXdMo0KLGt60bBQReDOjrTQ3aCd9j9bdLju2WeqNguEggdwOETAdkB+kGRwCx5csWaAwFFjRcSWaFu+GKm8mCeiZegEtmgg2z8RDlUaJfF6V+Y3WivkNk53a4bTMeqqDNGiQsNZgy76ksWcha1J2EwkPLDIinP1so/QE7tjSZfmvUcefxcca+66qkVvA0zPwlQyC6cMFDNO6lzhKOP87ADznac4ZP9G+aXMXuO/KgbKTipi0XROiveUwKclXiuPDK3UHZpzlkcnJDKcGLqF6020BS54iHte16iilgaZv2YX6HFBRvfPKlp4kb9c7ryIv4cDFE+S4tmDxmJSnQv5Bbfcsi40lD43caFzPxTnDxIERv54ikOyoCmOfFJxhceDB87sR/rLNG0NN9ropWY1sJ+mqWnPNCGNuUvoc21culJCXh4q9CKRXchiMvN8JTYtqcN2hP2esLBfpZohovtvPI8SziS1c/Mk19HXQ6ObGhipEpIAyzRKjyVq5INyA6hIGmHs1kAcR1AIQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 named Home from Home. Turn 3 set bookpeople 8, bookday monday, bookstay 4. Turn 5 overwrote bookstay with 1. Guesthouse type was a system fact, not a user constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 177,
+  "out": 282,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000182,
+ "latency_ms": 2813
+}

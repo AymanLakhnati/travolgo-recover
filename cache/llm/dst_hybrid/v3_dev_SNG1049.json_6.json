@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes. Turn 2 gave stars 2, then turn 4 changed it to 4 (the 'hotel' there is generic). Turn 6 said location doesn't matter (area dontcare) and reaffirmed guesthouse. Price 'No' is unnamed, so null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and parking yes. Turn 2 gave stars 2, then turn 4 changed it to 4 (the 'hotel' there is generic). Turn 6 said location doesn't matter (area dontcare) and reaffirmed guesthouse. Price 'No' is unnamed, so null.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxAkKEAgkGAI4AUIIdGhpbmtpbmcSDAyKg3ImIL+eOWe0SxoMU7et4vDt7swLDh98IjBcPb76/xe4R/Bq0qRJYEnQTeuFgtamE8DSc3LU6Q8ohUsvYo3GspmPG5qhnhuzvOwq4Qhq0KF1P52SZSfAtXPqIJIjOFj3VHHk1V+WgJtvVg/cN5+B12f1YBmQUViIsjyQZWAr62lyqWmzawI9peU2iw2iZ4J6WWnmOAza7BWU6BUQZSZzLz4lmh4k6/UCpmfvijPxo1pjqeY+xvKS/Wx3vt0kGkljaz2Ilcpll+hZtFY4JP+GbjgNmL2P+uks161pIoLOKRThOx705iLruajUfSmeKHq38Bwoq9cbxvg48XBDXBYOFzxI+dhfx6TFq1H71wBGLXU4q4aUnF+sISdRwm8q0i1lmJu2X2x4rZsmLB0JGCxQd3IexcWCLXXNBH4ronmH5/aSqV9fPxM694kQDlPOz6eL8me8076XNdyHdiRZtdF4m3slcyN2oAaf88G1WRFx4sYoPU+WXqG0CgePfZZInuw9zwveGRTfa6lwll4EBtOkQ3Yjjf3s3QDPODw8KBFi5+tTUG6tV0rdcBrl5W6ZN/si2WGVBZmWhzYGucjbkPfggesx0nh/iMbeN6BYcYMzsbOF/AOmr5exJZyCBgx0ur0M7L8EfA3R3rz9X1Wh8/ck2p8ZpOYOTkUBAHb8y0RXFaXnk+vj0EYanXHaFHUqDTREvCJciZM4q2RmW6gLnp1lurZRQWAfR6VkvbaedD5bjI/L3S+4KSqeBEpT6jryTZhIKWn/eSU1wJmyE2GQNMSjwk7podRWyxvB+qUMvW7obf1y34mphXU4j6XZeznOUvTColUWILC2HDf3CuPNhOolnQbdcKqQMXi0COXmZx+NuvM/YQ4pcNAvA4MyY2dCUjeYfSUU6YlFESK0of3y1RFOis7pY4bkC/b1NZqFS6UUWs9in/9KuXbe68qxQwQt4E1W8oHPuggelQLIfWZGVROgPZaxKlunL16Ygg2x/ZAznftvVDHwSULPsA7ctxYt1yrFY7szlcPaM+QdKMZ93lazpOMehg7Weh3XEt2LSL4+Mt9ry7hP5BKC7DWPoLPf3iaRhF4mqtwS6AS6XG6GYBU6/zKC7F0tDU20qQ0ZqGak8QnVNaCaloYeenulLn0acm1eSeCk9sj6yzArQ7ZGpN3KcYzNNJOqLpUb2ZwB3GOGXn4bJziw38KaluAK+jqohcpY4ypH7S1gE8fqAAfJstg1kL/Ye5GsZSXlk4mjEGtym9N+p28ebnYRiKJuX5i7fnpOe50EFxUzqFMeOr0YEXn4vbo/4RKwqhMtigwS2hvvBMoDPYhalHf3vYsggOipvqydSdHXDovQ17+YXriv9HhjpaP4r524o0mfYsr3189TcWq6PU8GcSicQx5l1K4910Zs3c5thuXC0a/4uZXvXwws0OdqkV0btPm5psOXulmVmGg4sYZ0cqHfESsBBFkqMOs0aluGXDrXydPkUPjHH1xgUTVAGzN6uG4OLe0ToylDz+q6p87hxAoA6MPC0R+jWMHpabfU6s/sSLP+H0PVI5jJ0Ye2zGgXH3wjepvOAmJUtgpHICUfqnNj3tgRI/9JWBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes. Turn 2 gave stars 2, then turn 4 changed it to 4 (the 'hotel' there is generic). Turn 6 said location doesn't matter (area dontcare) and reaffirmed guesthouse. Price 'No' is unnamed, so null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 432,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000279,
+ "latency_ms": 2607
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: parking and internet yes (asked for free parking and wifi). Turn 2: moderate pricerange; 'any part of town' is dontcare for area. Turn 4: user books Ashley Hotel, so name set. Rule engine values verified; 'hotel' is generic, type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: parking and internet yes (asked for free parking and wifi). Turn 2: moderate pricerange; 'any part of town' is dontcare for area. Turn 4: user books Ashley Hotel, so name set. Rule engine values verified; 'hotel' is generic, type stays null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: parking and internet yes (asked for free parking and wifi). Turn 2: moderate pricerange; 'any part of town' is dontcare for area. Turn 4: user books Ashley Hotel, so name set. Rule engine values verified; 'hotel' is generic, type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 377,
+  "out": 186,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000158,
+ "latency_ms": 1573
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: pricerange cheap, internet yes (free wifi). Rule's type=hotel is wrong: 'The hotel should include' is generic use, not insistence. Turn 2: parking yes (wants free parking). Name not accepted since user declined reservation.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: pricerange cheap, internet yes (free wifi). Rule's type=hotel is wrong: 'The hotel should include' is generic use, not insistence. Turn 2: parking yes (wants free parking). Name not accepted since user declined reservation.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: pricerange cheap, internet yes (free wifi). Rule's type=hotel is wrong: 'The hotel should include' is generic use, not insistence. Turn 2: parking yes (wants free parking). Name not accepted since user declined reservation.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 167,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 2135
+}

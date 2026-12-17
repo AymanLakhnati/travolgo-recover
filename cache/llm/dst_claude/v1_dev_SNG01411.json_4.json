@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars=2 and parking=yes. Turn 2 set pricerange=moderate and area=dontcare (no preference). Turn 3 only asks whether Ashley hotel has wifi, a question, so internet and name stay null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars=2 and parking=yes. Turn 2 set pricerange=moderate and area=dontcare (no preference). Turn 3 only asks whether Ashley hotel has wifi, a question, so internet and name stay null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSoggKEAgkGAI4AUIIdGhpbmtpbmcSDB5mwT4U1GzwBB247xoMYx0fpLuSQ97V+IloIjD9TgWE/AeJSu6j5epDAB0qLzLAtsC1UR/YVcjdoKYY+lb/nqDDDY4HmIkYcxaqQ9cqvwe2IjgfDfIzyVwVZBxqmNllq1H1ns3NgpMemzI2Nfs0s/YUIu3NOz76d+YrLmdGfb/PgjDcMuxebM+BnRzOyL6A9t3KLDU8HwIGKNip4e9t8sXIZJfwZfEu5z6GSIhgizzRUgoHU45h+4FcRrSiZc8G2YFtdhsvhGU9jljuseQaOpt/8hV0S8pmmjSdu0aOe99SshxB3lgzAEEyfwXqSh50CVxqL8eHPGNu23uzEGuEsc42mfnuXvrZpfXlT54MhjdyDReSpqKhjbte0b12HIasrhS4uLEem/HapJT+5VFcC6geYFCgiVTcSykUB7UJ9ottQxnVux/v6i8h4z4aRUSladPj+/2lcirBPPHO2KJE+VdqgoXPrqpl6Te8GmEXj5Ny8ClLXsw+aE4W/B/uwm3sSYAIGskeo2WJ4UnnqSDJ0hdX26OCj6eH+yYuOnpkHIVanKfbrdxo27gXAH7i+B9xCL0JDtI90pZZCkZuINpFZ0nZgZ9H5YWNRSI692oBbu+hAhflH/niGpAMXmeEIHJVjc6UV/10ejUVRKY0CCoYjw3MsowOmNAGHdXy9ndjZRgDvrjapemlkpd2PIE2cNVSvNGTdG1Cf+vfqGEgsN4Wi4S00PkUQNSGK6cjklxGv7/KxIrtpdFPBfCanL0jeGLp6rd+aua7d+opMZt3CgdkObxJgqWufkhTw2QlsYoLj/SE97aA7w6fW7A6hPuKZn+fGfn2p0jFJ+CLwGDps4/v04UKSK6eFSWOuZEqVZnczq3u/MGsRaekvca3/9AEMSmISQ0YPfACHEiU3nFTGzAWI4PXtnJifmv8GrDlUSNpS1Lpwp4I2lStSNTxjcWwzzz4ksM5mNReorMO6nziWQJKIAqhJFigQs0/MSwrQY1S8TqMoUxbWBjtxAZGA444ae9YWjo3XknD1fgFim8jJqXyC1eSx7EkXDKTe6uXY9FI37rOPcneHNV7ZHde63IuCe+aPNxw0/XhsykECDeiz6f8uTOUfqZaGsn/MAmEzWigKx7je2zZFmUUnh0EG8bR2CIy61fR1dVc3PXLYZXeggO9On0W3Htvf0rErtK78tj4mMsIUCGQdt1+C4rp6E78OgSJIuGy7GyvbGHYadx57YiQ+KKt8zae8hWVHUBHuMoB4yW5LnHMvNhfshG6o2iCoDe9KyIvETTRl3VXMBaVuSmmFxi8H0V60E1kcDvYJmHOosHQ5+gF+UOo4L0n1ArVsiS2rjck2WcEhRi1VIL4384Sw5IfsPRCn9p41U9Z7XKwcBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars=2 and parking=yes. Turn 2 set pricerange=moderate and area=dontcare (no preference). Turn 3 only asks whether Ashley hotel has wifi, a question, so internet and name stay null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 140,
+  "out": 317,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000196,
+ "latency_ms": 2035
+}

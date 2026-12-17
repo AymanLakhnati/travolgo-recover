@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 3; turn 2 set internet yes (free wifi); turn 4 named Hamilton Lodge with 6 people; turn 6 gave 2 nights starting Wednesday. Area: user said no preference, so null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and stars 3; turn 2 set internet yes (free wifi); turn 4 named Hamilton Lodge with 6 people; turn 6 gave 2 nights starting Wednesday. Area: user said no preference, so null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hamilton lodge",
+  "bookday": "wednesday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 3; turn 2 set internet yes (free wifi); turn 4 named Hamilton Lodge with 6 people; turn 6 gave 2 nights starting Wednesday. Area: user said no preference, so null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 507,
+  "out": 179,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000168,
+ "latency_ms": 1558
+}

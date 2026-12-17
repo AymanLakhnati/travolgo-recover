@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names lensfield hotel; turn 2 gives booking day sunday, 7 people, 3 nights. Rule values are all supported by cited spans. No other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names lensfield hotel; turn 2 gives booking day sunday, 7 people, 3 nights. Rule values are all supported by cited spans. No other constraints expressed, so other slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "sunday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names lensfield hotel; turn 2 gives booking day sunday, 7 people, 3 nights. Rule values are all supported by cited spans. No other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 291,
+  "out": 156,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000134,
+ "latency_ms": 1428
+}

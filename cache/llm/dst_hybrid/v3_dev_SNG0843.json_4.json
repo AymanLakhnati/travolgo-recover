@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse via explicit guesthouse request. Turn 2 asks about free WiFi, so internet yes. System proposed acorn guest house but user did not accept it; asking for phone number is not booking acceptance, so name stays null. Parking not requested by user.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse via explicit guesthouse request. Turn 2 asks about free WiFi, so internet yes. System proposed acorn guest house but user did not accept it; asking for phone number is not booking acceptance, so name stays null. Parking not requested by user.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse via explicit guesthouse request. Turn 2 asks about free WiFi, so internet yes. System proposed acorn guest house but user did not accept it; asking for phone number is not booking acceptance, so name stays null. Parking not requested by user.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 212,
+  "out": 174,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 2074
+}

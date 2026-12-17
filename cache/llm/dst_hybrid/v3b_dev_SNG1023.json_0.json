@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets area east (east side of town) and parking yes (asks about free parking). Rule engine values match the dialogue. No other slots mentioned.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets area east (east side of town) and parking yes (asks about free parking). Rule engine values match the dialogue. No other slots mentioned.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets area east (east side of town) and parking yes (asks about free parking). Rule engine values match the dialogue. No other slots mentioned.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 106,
+  "out": 127,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000101,
+ "latency_ms": 1229
+}

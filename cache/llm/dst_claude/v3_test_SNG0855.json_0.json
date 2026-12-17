@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 set type to guesthouse (explicit guest house) and internet to yes (wants free wifi). No other slots mentioned, so the rest stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 set type to guesthouse (explicit guest house) and internet to yes (wants free wifi). No other slots mentioned, so the rest stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 set type to guesthouse (explicit guest house) and internet to yes (wants free wifi). No other slots mentioned, so the rest stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 48,
+  "out": 133,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.6e-05,
+ "latency_ms": 2585
+}

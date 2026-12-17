@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants 3 stars (stars 3); 'hotel' generic, type null. Turn 2: area south, internet yes (free wifi). No name, parking, price, booking.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants 3 stars (stars 3); 'hotel' generic, type null. Turn 2: area south, internet yes (free wifi). No name, parking, price, booking.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants 3 stars (stars 3); 'hotel' generic, type null. Turn 2: area south, internet yes (free wifi). No name, parking, price, booking.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 115,
+  "out": 138,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 1409
+}

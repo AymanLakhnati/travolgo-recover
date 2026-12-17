@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants free wifi (internet yes) and 3 stars. No area, price, type, name, or booking info given. Rule engine values are correct.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free wifi (internet yes) and 3 stars. No area, price, type, name, or booking info given. Rule engine values are correct.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants free wifi (internet yes) and 3 stars. No area, price, type, name, or booking info given. Rule engine values are correct.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 149,
+  "out": 127,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1281
+}

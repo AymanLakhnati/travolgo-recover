@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set area centre. Turn 2 set pricerange expensive and stars 4. Turn 3 asks to book the proposed University Arms Hotel for 4 nights, Wednesday, 5 people, so name, bookday, bookpeople and bookstay are set.\", \"area\": \"centre\", \"pricerange\": \"expensive\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": \"university arms hotel\", \"bookday\": \"wednesday\", \"bookpeople\": \"5\", \"bookstay\": \"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set area centre. Turn 2 set pricerange expensive and stars 4. Turn 3 asks to book the proposed University Arms Hotel for 4 nights, Wednesday, 5 people, so name, bookday, bookpeople and bookstay are set.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS0gcKEAgkGAI4AUIIdGhpbmtpbmcSDIm8wEKjysHUopiLQhoM5LpcdGRPuhA65DpqIjBQapnT/uPai54xoLI+43vja+tgiqpswdUV7KZztD7c3Aw09Sn+LBpRDM6redI918oq7wYkGT5ZA+SiDqmsYQiYBg4lGOA3d0r8f1b21Vj4r21/HExdek4lQnQL0dqQDOQR/5XTFrp+BSF+e1W/Hu2mw10ViWAmvLZ3vi+ygc+QObgIwOhgYudnugzLXWQeR96LBFYigD8+TsCWQtGnZ05D8uPcPq4K5WkvCXdTT9aOhl8bUlw2KDATlnephxwArauam8YwGaj35Qc3W0y0enb2xeAcd1XQp06BzPAvVrcnO5WhEqBOyfA3cgW8GWw5NrkfgvPaAT6el1QSYMYJp8GaK7MhPj22SBReWs3ZcMI9Bpi3aPIDDKr67kFe/9GQHuN3o5Hit1x3yFLgg540C/2A0+QY0yEspdGZN14A7gJvAhZnUJg3wVyug9140G0xtDr8SYgje36YdhDpQ1t5m/ssj/UWKUiF8emMptZjR95DYiw2ZYxYQC/F5loqAz7haXTdiCk11goK261ExCsgt+sJaQXXkspsTp6gFeFGXdIq6LPkXrKxUYCwRSRtbOODcTRgHfgKJyjMICRZ0WcbvjkENlGeiJjlMAntfaiqSXfoT6g04/iPoeTH0nRctOeyvNNFXLta/El/Zde+JdiwJaBBTtpashrJmadbMXG53lH/qb7WUP3ir/S6ZoiWWruSk3IhMA1rYRULFNaFkYmviiXFfKpIVQhM9NTfpWKvjZhZN84YYZPQKKj2BF1caE/7tTAyC2GRav5zclpV9705fSv8NR3+hHcB9tQjYCqaGgmaqQzFldlSe4f6jxXQxNTP6McubwM3S9S7OFeBXUh5qCSBuPB6GerKOy6dCm1mn0UHQALHX6GS4V4UqQB3CEqc+/50DqphM/h603h/n1H7BSiQxW4zlI8EABwRYHPEjbmEbaPUYGlfRJxHKgoiPhR9mEtgz/THtXxlwll3mnaiiBcZQ4XixF1Z6247qWzWvIoAujR3LSi7aXmzcUvgP7XpQiE2TOR/TxfsPcUkKhac7IvrDosYv42de+sfSxIZKAaCe/i/1eoeTcZqCFUIvq1EUpew+XiPxmdLpMFt/vlOYBdK64eOCba5WyBiIcCch78byKflIQ67rxs4rdvN5wQio7bqUHAf7I4L12XvNGbLe5bWN3Rv1+q8GAqtl+MQKKU8LQuueHYP79QMWuyixKDlzDm/RjjWtIfU24bIGTeSXH5UySgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set area centre. Turn 2 set pricerange expensive and stars 4. Turn 3 asks to book the proposed University Arms Hotel for 4 nights, Wednesday, 5 people, so name, bookday, bookpeople and bookstay are set.\", \"area\": \"centre\", \"pricerange\": \"expensive\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": \"university arms hotel\", \"bookday\": \"wednesday\", \"bookpeople\": \"5\", \"bookstay\": \"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 227,
+  "out": 328,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000212,
+ "latency_ms": 2117
+}

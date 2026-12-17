@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set stars 0 and parking no; turn2 set area centre; turn3 set bookpeople 1, bookstay 5, bookday friday and, by booking the proposed Cityroomz, name cityroomz. Generic 'hotel' leaves type null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1 set stars 0 and parking no; turn2 set area centre; turn3 set bookpeople 1, bookstay 5, bookday friday and, by booking the proposed Cityroomz, name cityroomz. Generic 'hotel' leaves type null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSyQcKEAgkGAI4AUIIdGhpbmtpbmcSDLqeA795KpUVsY2FQhoMIVqEJ7mU2rl5+PyrIjDoR8hHPA3Uo9VYBWAh3o09SqbmTbPFyhNIKtZQng3zJLit6z2DPXof7pytATvxXU4q5gakDatmDbciN2rtk56ZBF+ESfXbYa7oTrzmqQEj8F0JujpP/sdcMU0TyRa6MD6/D+TjEGQlMBKtjSMhvva/hfGzOg9WVqJBWwa29iAKc9rKC/SpdaMQ8zmMqExol7+58bN2ct6+vx1aXjBtTzzdoQfBr58fXBB7/YouSXPPkP8ugMMgRfhfdF8rnId8JJuTFXyQHjOCcoCGBaLU2qlR8lLH60+KVSAa5/b+zDBOx8TNXML9ttE8PN0Q0hvGbHZzQAzajVmLmqcEMsDNHodBIetLojGPABqvhAel/J7FL2uoZTsw/GBzocG4uJ36T39/WEtqkdPerzLnp2Tgog11kFn+SxNn2c/iTI1+RRNOxB3LPypqWCSqOwfOZdYrLTtTjbcHwpD+cAN+1/mLTSkP81ZNDoJoIw2cvB2y0IVpZrP6Wrq3pw21ilLpfq3fdtTgJybKIYntQppB4B6lL/u7rgY+xjoFqJo0y1Stc6/qKvuA1LHCd6KnyA47p59unvk+dByBG8634e/rrNo258x9Z2gBG1bgVd4w8iACNSNFNK3G4lmu3tLiEzgrLyhocQrDrRmg20P2q43BeYlUgovn5nzdHYax50IpAk+rAiM+RxyhZk53GaK2/PASSr+sUXVOAzJwbo7loNTSw7resU78Ndgnpe3FsmfF8UPXh8bgiAdPcE9CbWXKlAgUHT9L0b3zhIauAMW3UYxrbpgZyXsTq78sAv2MTeMKOLaWOJ3Yo7mH9Ce2Na+vloW+QxuzP+oIQgRJgxoJcxbRpAiKfZafxeoXdpgskNlpIn38U+h+boFFDDXPqcOK6monFeeAB+ay/tJc7GDyEHAZSUsGplSxJZ59zvz+sQe4F7/1U77BaFKtIv9VTvhHSapwPKaEoNvOn7vIm1oBmkmYejTxB1OQHX3jqde2JnbWfoZ8IUx7LS6CxfVhiWos1U6x8SH706pHX7oULGmL2RCOcfWxEoCwClvMPKSw8RUfIwGXFm0KgQVI0UfQ/aCjfdibwI1skcq8Cy4EZGWxgP7zNv8wagBHHcNKzyh1SYu4BubpZESLyhr3ZhLMIi8Lj0ev7oyPo472IynN+CoSXBi4EI3SaYeAFhMVUSWaq5Qn1N4jxIZpVW1S7yqysVzDZ2a8G3QY9rfJitu0s7MByCAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set stars 0 and parking no; turn2 set area centre; turn3 set bookpeople 1, bookstay 5, bookday friday and, by booking the proposed Cityroomz, name cityroomz. Generic 'hotel' leaves type null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 145,
+  "out": 307,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000193,
+ "latency_ms": 2508
+}

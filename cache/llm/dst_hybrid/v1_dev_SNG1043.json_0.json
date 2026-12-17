@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants south area (confirmed). 'Hotel' casual mention, not a type constraint. Parking: user says it's ok if no free parking, so dontcare is correct. Nothing else mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants south area (confirmed). 'Hotel' casual mention, not a type constraint. Parking: user says it's ok if no free parking, so dontcare is correct. Nothing else mentioned.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants south area (confirmed). 'Hotel' casual mention, not a type constraint. Parking: user says it's ok if no free parking, so dontcare is correct. Nothing else mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 131,
+  "out": 149,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1512
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area west and parking yes. Turn 2 says it must be a hotel (explicit, keep type hotel) and wants free WiFi (internet yes). No price stated; the 'no' answer means no preference, not dontcare explicitly, so leave null.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area west and parking yes. Turn 2 says it must be a hotel (explicit, keep type hotel) and wants free WiFi (internet yes). No price stated; the 'no' answer means no preference, not dontcare explicitly, so leave null.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area west and parking yes. Turn 2 says it must be a hotel (explicit, keep type hotel) and wants free WiFi (internet yes). No price stated; the 'no' answer means no preference, not dontcare explicitly, so leave null.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 232,
+  "out": 167,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1840
+}

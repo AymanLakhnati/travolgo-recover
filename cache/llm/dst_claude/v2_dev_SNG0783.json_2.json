@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets area north and type hotel (user asked for a hotel). Turn 2 asks if moderately priced: pricerange moderate. Asks about free wifi: internet yes. No name chosen yet.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets area north and type hotel (user asked for a hotel). Turn 2 asks if moderately priced: pricerange moderate. Asks about free wifi: internet yes. No name chosen yet.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets area north and type hotel (user asked for a hotel). Turn 2 asks if moderately priced: pricerange moderate. Asks about free wifi: internet yes. No name chosen yet.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 100,
+  "out": 150,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000109,
+ "latency_ms": 1468
+}

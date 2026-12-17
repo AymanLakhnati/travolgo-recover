@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set bookstay 4 nights, area south, internet yes (wants free wifi), parking no (doesn't need parking). No other constraints stated; type, price, stars, name unset.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "User set bookstay 4 nights, area south, internet yes (wants free wifi), parking no (doesn't need parking). No other constraints stated; type, price, stars, name unset.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "no",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set bookstay 4 nights, area south, internet yes (wants free wifi), parking no (doesn't need parking). No other constraints stated; type, price, stars, name unset.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 69,
+  "out": 136,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 2388
+}

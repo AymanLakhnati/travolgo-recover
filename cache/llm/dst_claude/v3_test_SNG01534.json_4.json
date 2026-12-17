@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 1 and parking yes; 'hotel' was generic so type stayed null. Turn 2 set type guesthouse and reaffirmed parking yes and stars 1. Turn 3 keeps type guesthouse.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 1 and parking yes; 'hotel' was generic so type stayed null. Turn 2 set type guesthouse and reaffirmed parking yes and stars 1. Turn 3 keeps type guesthouse.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "1",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3gYKEAgkGAI4AUIIdGhpbmtpbmcSDLFhzCUwNjdq6ilGxBoMjeOSdZIKmXvwsTUQIjCystQVKCX1QuQfF1cXcqYS+A7mn3UzmqUmunuMs2bRArv4Nuruxgmt1b9uPEgqVq4q+wU/rJ3z7R10jM5m77LfH3xdlElktAeQ5rfdvBEy5mPnfln6hRLC0q7MSeaXru3ISGpGh6OUJQEcpo0b+EUq/1Onf+VgoPFE4lkU8SN9bgUZWLm1oX3CF7eGqQMYLbNZRGqlttr3yJYgviud86pN+GwvEP2K2wgZo2UwAPdpQYjEUxqFwFsiQ9d0XUkixD6B5evhIdHJ48iO2A4sHbwTaY86uPZpo7CB55RplVoXl8Bwu/mUEvoV39Oq28JzkNDP8hP8UzgsDIEFkRWlX/Rx9GTlfcnSZufx7q0Uhy6Rk2tp3yLAPAqgIpgsbB52GxcVb3oucUs9zuV0YmsJdhcbSr0NIAYfD5V6v+8iBh2dkDxBlPmB86CVs9lNZTTTuDw3sHbieGIWGGoApF5WGgFNiCtzRYz2jUFte/dIUHKavO8cGOCIEd13MylKcSlH4Fd1SEcee+N9XP2G04b7wX1V+mpue/4M61ORusQsMRhg/KhRue33Ffe/GxZqexfQdo5HMVtUO2ylCjvLwXa+xTr/S+H6wJxyRhf/mQp1b6hsE30aiNmQMekrjATRDea0KjEJFVoeOCbcz+Mknr8kSebblVAFAWOPH6c/lMeabKn6UqIvVsHw4APemj5lw7Ur4JxeIBl5tFQ2UJPN26+tm9brmfwnGzDF4P6EBVJqhexLPXf+FFksowrVQ8ZXUqBbjIoVm+idzVzeruryYoh8RcPxODcqVFzuPvaO2Z3AljLFg8JvGnoAcTNLwvc0TJPi5NvNQs/9mrmF/8sSTDZSzO4cqSYkS4uyI6XBdUex7AKt0VmMYl4lbnhV3VX6ZcdTKNjavZqeSbp9GSsKDOefHuPOkp5QnBqXwoOoenmABuqnL9qmU2G2on36gO6i5TV8nIXw3JOJTJ8MA22J1T2erpKvZCnUwfz9/Y5E7bNZx/ACaeaYPjmXh7C9vK/oy0yke7M+ya1Xv13Sy/DH4CdZ5TM6w+By2eoS3irE0DoPk5mmM8VRD+Vl/oCqOiIj4FRbGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 1 and parking yes; 'hotel' was generic so type stayed null. Turn 2 set type guesthouse and reaffirmed parking yes and stars 1. Turn 3 keeps type guesthouse.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 154,
+  "out": 267,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000174,
+ "latency_ms": 3157
+}

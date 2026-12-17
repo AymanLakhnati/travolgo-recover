@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 user set type guesthouse via 'guesthouse'. Turn 2 user asks about free WiFi, so internet yes. Weekend is not a specific weekday, so bookday stays null. Acorn guest house was only system-proposed and user has not yet chosen it, so name stays null.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 user set type guesthouse via 'guesthouse'. Turn 2 user asks about free WiFi, so internet yes. Weekend is not a specific weekday, so bookday stays null. Acorn guest house was only system-proposed and user has not yet chosen it, so name stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 user set type guesthouse via 'guesthouse'. Turn 2 user asks about free WiFi, so internet yes. Weekend is not a specific weekday, so bookday stays null. Acorn guest house was only system-proposed and user has not yet chosen it, so name stays null.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 175,
+  "out": 181,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 1351
+}

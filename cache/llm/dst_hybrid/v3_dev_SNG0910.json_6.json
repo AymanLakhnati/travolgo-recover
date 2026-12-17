@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking yes; turn 2 sets area dontcare and pricerange moderate; turn 6 sets stars 4 and reaffirms moderate and parking. No hotel was chosen, type not insisted, no name, no booking info.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets parking yes; turn 2 sets area dontcare and pricerange moderate; turn 6 sets stars 4 and reaffirms moderate and parking. No hotel was chosen, type not insisted, no name, no booking info.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking yes; turn 2 sets area dontcare and pricerange moderate; turn 6 sets stars 4 and reaffirms moderate and parking. No hotel was chosen, type not insisted, no name, no booking info.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 391,
+  "out": 163,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000148,
+ "latency_ms": 1611
+}

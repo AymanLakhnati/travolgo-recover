@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange moderate, internet yes. Turn2: stars 2, parking yes. Turn3: name ashley hotel, bookpeople 4, bookstay 2, bookday tuesday. Final turn is goodbye, no changes.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn1: pricerange moderate, internet yes. Turn2: stars 2, parking yes. Turn3: name ashley hotel, bookpeople 4, bookstay 2, bookday tuesday. Final turn is goodbye, no changes.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "tuesday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange moderate, internet yes. Turn2: stars 2, parking yes. Turn3: name ashley hotel, bookpeople 4, bookstay 2, bookday tuesday. Final turn is goodbye, no changes.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 304,
+  "out": 172,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1341
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes and parking no; turn 2 changes parking to dontcare and sets type guesthouse. Turn 4 changes area from south to east. Turn 6 accepts a and b guest house and sets day, people and stay.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes and parking no; turn 2 changes parking to dontcare and sets type guesthouse. Turn 4 changes area from south to east. Turn 6 accepts a and b guest house and sets day, people and stay.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSxQkKEAgkGAI4AUIIdGhpbmtpbmcSDP/2a3Ky9mFSG2KmuRoMxIZEol/Zc3XMZsO9IjBwfC1+bh6NhyzKkaGY4D2NCVF/cx9U3PdvGWf5JdZhGbT426wytKZTVYZc3y7Pd+wq4ggC08plwGrBRnqevX7ZswvgugPdMwHSdrfKN0dgaW9aQ9TDBIk7YQ0Kt6PxZoCq+3BQPr4gTQpz+sL/ehlYZ0uDOJGtmhjcIDLLEoflsADmulbkVIqOBVTscTYOM588XmGC2zpDHssV7yKVHweiKFc8h7iuuGVIfelLv3eObqZL1VeaTTA1XVKbzxPMXjDf0skfhcZpaL249XIfqZDoO56A7SG9/AfYMloSJDc972AX/GFTSRx4EG+8v+38ciG6LZC2IS/0uAOGUCafH4FzTkSig6se49TnmK0J/JmpcPsjimMNPDA1QTs4xWiwvr6MzYT4kmFQ3gf7/lL9gb0CxK9+pz6TqAnzIuAkd3Cg+KAHbRS6UzkFl5cTrgZNuOjiqbHGIe6sZLlYi/ggRiBG5MCY9Xe4WkkLhsLyoP2M8kBfBkmwusFEkTjUPqqPPcc13062AldzYhIBfI9TCQMM0n5L51T6escWOZ+nQQ7N4Bp02GR71fZlZQH+KvHnWLR3deJSKp6PHF2jlg/+rjakM2bxNNJmD65IyLoNoTnwa+s/LLeY6gy+KELekO3+Y7ak4KrjDHzZPaOzsX5MQP+SI7AvDWkdKrCuG7UGCyIhrCgD53zxsvecS9IokJuSb3xLlorsK+uDjt2/wl+1mc1jFL+Ji9SxUB9Y/P6mBRffnFqjjN3hpLa0sEK1UboHeg7AXo7QjmQD+UsvFV88mVSrPxcDBB/JxJ3ZHs2fbtXiCh1y/ZF3mz3dtd7MwwSmRg3iUYt8/4hrsOXqDjw/+vDFufqnms+P53pB8HznJ3h8dRtcvWQFpUiXVOKSvooZTPSIdXKWG7sPlA/3CRIYDy5eHw3xlc/2QLWPjPjAz/ZYZv24wczUYO2fNOmmkt4E3aZDJyzNoQDvx6I9GGyS72LrmrU9mkFVwOW4UQZlfOvh2Yf/ZilXqcT5biZ3MTrt8IkjYOfyknckYY4amyN1uLXxVypeJyIVqNta8PQ51vt71NEl9ZoSnXBYzDBw9AKUtMVQIIlz7tbryT5rkjMcgHCSlfWNWsRB24csYpeBNdVfhwkZa9DETEAStGyySnQm5Tk3U081aDhrMvoUGxzCTfPcygqmRsjhGogk5q13M7FtGmyXLEWj0z+/Lo3ssM0CgK0T7h0YAHuZHFy20Wcprw6vpskr9Kx2xrtB+mmPAgdu30uN+JwSRoM6ZTd02rfC57OEJLTUV02URqmCRMXAPWoHn6zJcoh9yG/2nYV47yv2KPkBivLj4QH+H6ivJE0RVTTmLAsw0Yp8QbSlXjazMKSKtOPJTbT4spe2WDgpSYS56ZpKzpP5dYAxjw2yF3ydABhIpMKRjCIO4luW3P8ysciMCHYl1RFv7mogE0DLrnoc7rZt1Vd7QTwNJvMLgJi6BC9VKZgDk2/PuXEDinbXI0cDUgHlylXuGD/u1j3cqPczft9/Dbp+5xq/4Nny365oKBK19gy8lrYBxzaKK17EEF/UbYp0a6IYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes and parking no; turn 2 changes parking to dontcare and sets type guesthouse. Turn 4 changes area from south to east. Turn 6 accepts a and b guest house and sets day, people and stay.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 613,
+  "out": 407,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000292,
+ "latency_ms": 2490
+}

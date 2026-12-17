@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user states east area and free parking; both rule-engine values are supported. No other constraints mentioned; 'a place to stay' is not a type constraint.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user states east area and free parking; both rule-engine values are supported. No other constraints mentioned; 'a place to stay' is not a type constraint.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user states east area and free parking; both rule-engine values are supported. No other constraints mentioned; 'a place to stay' is not a type constraint.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 110,
+  "out": 128,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0001,
+ "latency_ms": 1233
+}

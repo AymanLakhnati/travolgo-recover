@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asked for a pretty cheap room, setting pricerange cheap. Turn 2 user wants cheap place with free parking, setting parking yes. Rule state matches; no area, type, stars, name, or booking constraints expressed by user. The system's belfry mention is not a user constraint.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asked for a pretty cheap room, setting pricerange cheap. Turn 2 user wants cheap place with free parking, setting parking yes. Rule state matches; no area, type, stars, name, or booking constraints expressed by user. The system's belfry mention is not a user constraint.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asked for a pretty cheap room, setting pricerange cheap. Turn 2 user wants cheap place with free parking, setting parking yes. Rule state matches; no area, type, stars, name, or booking constraints expressed by user. The system's belfry mention is not a user constraint.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 208,
+  "out": 177,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 2100
+}

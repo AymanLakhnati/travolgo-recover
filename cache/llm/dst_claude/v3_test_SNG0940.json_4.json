@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area south, parking yes. Turn2: internet yes, price unspecified. Turn3: user insists on hotel type. Turn4: bookpeople 6, bookstay 5, bookday friday. No specific hotel named.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: area south, parking yes. Turn2: internet yes, price unspecified. Turn3: user insists on hotel type. Turn4: bookpeople 6, bookstay 5, bookday friday. No specific hotel named.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS6AcKEAgkGAI4AUIIdGhpbmtpbmcSDJx7MCMREZ2oy9qvChoMf55SukTI+CF0Wq6BIjCCkpCix4nID4ZvaIyQMRkFpKOnCyF44/N8TTOqTSKgPj8uLoXn/2pB9AADYWzh8scqhQcqXY/2JcEw8HRQFqVry4ouuMcOzJOdoDGWKtMrSX3+6yFg4AlNdjkDHb6Y28fRczFubZPXHpiSplMcq5i2c3ygSrmMfcdFUV/LYus5OjptiGoAR164sJjRKJnwrcmEcJ4b25MRVMSN+jtT+2UHdVDpdb/W15ZnBB1mmE85t1miCyGMveMJC4WRqXV3SDp404Iz2HYbpFWYRrgYqlwYkrXbnLpacyDzBiy2tJzCF/VN+gdZjOePdjyaiYkOboHl+cC8THVFQe4DuFF9gdYOtfQ6wChuWBzzmgIdmvZeijSRgUVsis7pA0HSINI4q/iI4wV9EF8eBVFyIaRE8w7HAVIvg8Pps8CgQLaxVJE+mqd0AWiS/6WwmNstekT5JsmUm8BXICipso/qErSE9l66Rf5yEqq9jCXpPxmrVLo2tTZBX7pCgtnjZbD3qxZHo3OUzUV2CxZaEAav1SMmFwwb/3aG9GXxD7luT3hGFl8Ld1ek4n5zSBgLz/dz4C4HUrxSfghC1am0OYzJFeo0uilAGZtXTCqz++ZZbI8dIhLjaxHgZwcLFPFxt7NN9oTh+S/xI8NG7EYbHE1L7KlcTf0SCzrHVzLILjmwJNdNDB53kp0bCHKrVJBjdEW3OUU8XYmDcsWPM7ye3ZZVbzKeQuZYj7nJ+Yn5tHSwPvx+VHHTQvD6x/LPjbmL0POGWnVzBGnKQadS5uJsCwp9w218XAngAj94G8/XxRBEgZ1lzVICosu++bXlZX3Yl8vIV0zYDeyMPchHAuhpkVcUyGJznq/6Mgf9wCkkuwqkL5DO7fJbH8T5vicAMFYWWsyFxGAf0W5uGH9I3wLAy5u95Ax6Tevud9FBArX9HOqpmqRi8UX1XWXKYbIIJYJbmDoO2NkWmhSIboyq5ki9SOgzrb9/siL5Esv5aQqXYYmdZfDsWsxcvUnLDlsG5NEYBx5NEIFgB7AlQjg63WdGyBfWXqiIj7dfJgUTxtIijXYU6JZsFCV0YVedXF0uHLCinCl4UNuuZ6m4nEaO9RxfGkOH2pUY7NCmHCWlGJrH7BHw25HZ3eHSSY5rfF4aYTUfEoWl7P+i2m8aMMHdM4igKfOexM6yPO4eXCT3qC3gY66QYFEXmuUhdfcxKxF023zAIpjJxqoovRZvERp5QxWvzzbpdcWwfTNw1CBedgguck+K35mo4hvqX9iGk/x/plDbGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: area south, parking yes. Turn2: internet yes, price unspecified. Turn3: user insists on hotel type. Turn4: bookpeople 6, bookstay 5, bookday friday. No specific hotel named.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 178,
+  "out": 302,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000194,
+ "latency_ms": 3444
+}

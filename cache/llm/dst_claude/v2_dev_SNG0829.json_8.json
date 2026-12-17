@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area west, internet yes, parking yes (needs free wifi, parking requested later). Price doesn't matter: not dontcare unless named, so null. Turn3 'Parking' yes. Turn4: type hotel. Turn5: user picks Huntingdon Marriott Hotel, name set. Final thanks keeps state.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: area west, internet yes, parking yes (needs free wifi, parking requested later). Price doesn't matter: not dontcare unless named, so null. Turn3 'Parking' yes. Turn4: type hotel. Turn5: user picks Huntingdon Marriott Hotel, name set. Final thanks keeps state.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: area west, internet yes, parking yes (needs free wifi, parking requested later). Price doesn't matter: not dontcare unless named, so null. Turn3 'Parking' yes. Turn4: type hotel. Turn5: user picks Huntingdon Marriott Hotel, name set. Final thanks keeps state.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 200,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000158,
+ "latency_ms": 1816
+}

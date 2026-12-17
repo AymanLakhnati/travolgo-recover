@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants 2-star hotel or guesthouse in town, so stars 2 and area centre. Turn 2 asks about free wifi and parking, so internet and parking yes. System proposed Ashley Hotel but user did not accept it, so name stays null. Type stays null as 'hotel' is generic.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants 2-star hotel or guesthouse in town, so stars 2 and area centre. Turn 2 asks about free wifi and parking, so internet and parking yes. System proposed Ashley Hotel but user did not accept it, so name stays null. Type stays null as 'hotel' is generic.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants 2-star hotel or guesthouse in town, so stars 2 and area centre. Turn 2 asks about free wifi and parking, so internet and parking yes. System proposed Ashley Hotel but user did not accept it, so name stays null. Type stays null as 'hotel' is generic.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 210,
+  "out": 182,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 1460
+}

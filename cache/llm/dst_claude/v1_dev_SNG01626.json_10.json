@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked for guest house (type guesthouse), free parking (parking yes), moderate price, free internet (internet yes). Dates given but no weekday or stay length as slots. Name not set: user declined booking and did not accept Acorn; asked only for info.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asked for guest house (type guesthouse), free parking (parking yes), moderate price, free internet (internet yes). Dates given but no weekday or stay length as slots. Name not set: user declined booking and did not accept Acorn; asked only for info.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked for guest house (type guesthouse), free parking (parking yes), moderate price, free internet (internet yes). Dates given but no weekday or stay length as slots. Name not set: user declined booking and did not accept Acorn; asked only for info.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 164,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1662
+}

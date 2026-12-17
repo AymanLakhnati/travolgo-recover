@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named Huntingdon Marriott Hotel, set name. Booking: 6 people, Saturday, later changed stay to 1 night. System volunteered area/price/stars, not user constraints. Type not insisted on.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "User named Huntingdon Marriott Hotel, set name. Booking: 6 people, Saturday, later changed stay to 1 night. System volunteered area/price/stars, not user constraints. Type not insisted on.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named Huntingdon Marriott Hotel, set name. Booking: 6 people, Saturday, later changed stay to 1 night. System volunteered area/price/stars, not user constraints. Type not insisted on.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 272,
+  "out": 160,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1547
+}

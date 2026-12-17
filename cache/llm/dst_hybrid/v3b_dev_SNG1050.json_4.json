@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named cityroomz in turn 0, and in turn 2 gave booking details: Tuesday, 6 people, 4 nights. Rule state is supported by these spans; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "User named cityroomz in turn 0, and in turn 2 gave booking details: Tuesday, 6 people, 4 nights. Rule state is supported by these spans; no other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named cityroomz in turn 0, and in turn 2 gave booking details: Tuesday, 6 people, 4 nights. Rule state is supported by these spans; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 318,
+  "out": 148,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1392
+}

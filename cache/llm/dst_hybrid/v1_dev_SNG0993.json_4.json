@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: cheap pricerange and internet yes set. Turn 2: stars 2 set, and 'hotel' is a casual mention but user specifically wants a hotel, so type hotel is arguably justified. Turn 4: pricerange overwritten to moderate, stars and internet kept.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: cheap pricerange and internet yes set. Turn 2: stars 2 set, and 'hotel' is a casual mention but user specifically wants a hotel, so type hotel is arguably justified. Turn 4: pricerange overwritten to moderate, stars and internet kept.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: cheap pricerange and internet yes set. Turn 2: stars 2 set, and 'hotel' is a casual mention but user specifically wants a hotel, so type hotel is arguably justified. Turn 4: pricerange overwritten to moderate, stars and internet kept.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 278,
+  "out": 177,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000142,
+ "latency_ms": 1672
+}

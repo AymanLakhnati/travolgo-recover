@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and type guesthouse. Turn 2 set pricerange moderate; area not named so null. Turn 3: parking/internet not named specifically, 'doesn't matter' does not name a slot, so leave null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and type guesthouse. Turn 2 set pricerange moderate; area not named so null. Turn 3: parking/internet not named specifically, 'doesn't matter' does not name a slot, so leave null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and type guesthouse. Turn 2 set pricerange moderate; area not named so null. Turn 3: parking/internet not named specifically, 'doesn't matter' does not name a slot, so leave null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 152,
+  "out": 160,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00012,
+ "latency_ms": 2130
+}

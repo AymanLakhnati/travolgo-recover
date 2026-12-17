@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for a place with free parking and wifi, so parking and internet are yes. No area, price, type, or name expressed. A plain place to stay is not a type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for a place with free parking and wifi, so parking and internet are yes. No area, price, type, or name expressed. A plain place to stay is not a type.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for a place with free parking and wifi, so parking and internet are yes. No area, price, type, or name expressed. A plain place to stay is not a type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 61,
+  "out": 127,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 9.4e-05,
+ "latency_ms": 1345
+}

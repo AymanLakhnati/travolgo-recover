@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"USER turn 0 sets type guesthouse and stars 0 explicitly. Both rule values are supported by the cited span. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "USER turn 0 sets type guesthouse and stars 0 explicitly. Both rule values are supported by the cited span. No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"USER turn 0 sets type guesthouse and stars 0 explicitly. Both rule values are supported by the cited span. No other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 128,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1425
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 asks for a place with free parking, so parking is yes. No other slots were mentioned; type is generic 'place', so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 asks for a place with free parking, so parking is yes. No other slots were mentioned; type is generic 'place', so null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 asks for a place with free parking, so parking is yes. No other slots were mentioned; type is generic 'place', so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 51,
+  "out": 120,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 1259
+}

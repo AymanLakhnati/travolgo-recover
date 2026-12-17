@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named City Centre North B&B, then asked to book it (name set), 2 nights (bookstay 2), starting Monday (bookday monday), party of 4 (bookpeople 4). Type not explicitly hotel, so null; B&B is guesthouse-like but user didn't say guesthouse explicitly in conventions, keep null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "User named City Centre North B&B, then asked to book it (name set), 2 nights (bookstay 2), starting Monday (bookday monday), party of 4 (bookpeople 4). Type not explicitly hotel, so null; B&B is guesthouse-like but user didn't say guesthouse explicitly in conventions, keep null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named City Centre North B&B, then asked to book it (name set), 2 nights (bookstay 2), starting Monday (bookday monday), party of 4 (bookpeople 4). Type not explicitly hotel, so null; B&B is guesthouse-like but user didn't say guesthouse explicitly in conventions, keep null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 197,
+  "out": 193,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1664
+}

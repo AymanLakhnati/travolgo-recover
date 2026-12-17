@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set area south, type hotel-ish not stated (casual, so null), internet yes. Turn3 asked about rosa's star rating, no constraint. Turn4 accepted booking of Rosa's, name rosa's bed and breakfast. Turn6 set bookday thursday, bookpeople 5, bookstay 3.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1 set area south, type hotel-ish not stated (casual, so null), internet yes. Turn3 asked about rosa's star rating, no constraint. Turn4 accepted booking of Rosa's, name rosa's bed and breakfast. Turn6 set bookday thursday, bookpeople 5, bookstay 3.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1 set area south, type hotel-ish not stated (casual, so null), internet yes. Turn3 asked about rosa's star rating, no constraint. Turn4 accepted booking of Rosa's, name rosa's bed and breakfast. Turn6 set bookday thursday, bookpeople 5, bookstay 3.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 299,
+  "out": 200,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000153,
+ "latency_ms": 1697
+}

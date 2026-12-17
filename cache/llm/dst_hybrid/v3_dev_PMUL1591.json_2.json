@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets area east, pricerange cheap; 'a cheap hotel' is generic so type stays null. Turn 2 asks about free parking, so parking yes. No name chosen since user declined booking.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": null, \"stars\": null, \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east, pricerange cheap; 'a cheap hotel' is generic so type stays null. Turn 2 asks about free parking, so parking yes. No name chosen since user declined booking.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets area east, pricerange cheap; 'a cheap hotel' is generic so type stays null. Turn 2 asks about free parking, so parking yes. No name chosen since user declined booking.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": null, \"stars\": null, \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 151,
+  "cache_read": 0,
+  "cache_write": 2694
+ },
+ "cost_usd": 0.000432,
+ "latency_ms": 2950
+}

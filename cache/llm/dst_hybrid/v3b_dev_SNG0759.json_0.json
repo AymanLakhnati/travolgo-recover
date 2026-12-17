@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names the hotel 'Home from Home', so name is set to home from home per rule engine span. No other constraints expressed; 'hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names the hotel 'Home from Home', so name is set to home from home per rule engine span. No other constraints expressed; 'hotel' is generic, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names the hotel 'Home from Home', so name is set to home from home per rule engine span. No other constraints expressed; 'hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 101,
+  "out": 136,
+  "cache_read": 0,
+  "cache_write": 2736
+ },
+ "cost_usd": 0.00042,
+ "latency_ms": 2372
+}

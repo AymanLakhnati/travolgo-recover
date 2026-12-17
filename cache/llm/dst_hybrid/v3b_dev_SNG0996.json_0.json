@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names the Express by Holiday Inn Cambridge, so name is set. No other constraints are expressed. Rule engine name value is supported by the span.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"express by holiday inn cambridge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names the Express by Holiday Inn Cambridge, so name is set. No other constraints are expressed. Rule engine name value is supported by the span.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "express by holiday inn cambridge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names the Express by Holiday Inn Cambridge, so name is set. No other constraints are expressed. Rule engine name value is supported by the span.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"express by holiday inn cambridge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 105,
+  "out": 138,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000107,
+ "latency_ms": 1445
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd like to find out about the Limehouse hotel.\",\"lost_revenue_mad\":0,\"recoverability\":10,\"summary\":\"No real failure: the customer only wanted information about the Limehouse, was satisfied, and left without showing booking intent or giving dates or a price.\",\"reasoning_steps\":[\"The customer asked only for general information about the Limehouse hotel, with no dates, guests or budget.\",\"The bot gave a brief description (moderately priced guesthouse, north side) and offered more information.\",\"The customer said all their questions were answered and politely said goodbye.\",\"No objection on price, payment, trust or language; missing_info fits loosely because the chat stayed informational.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Recoverability is low: the customer had no visible intent to book and left satisfied.\"]}",
+ "data": {
+  "drop_turn": 2,
+  "root_cause": "missing_info",
+  "evidence_quote": "I'd like to find out about the Limehouse hotel.",
+  "lost_revenue_mad": 0,
+  "recoverability": 10,
+  "summary": "No real failure: the customer only wanted information about the Limehouse, was satisfied, and left without showing booking intent or giving dates or a price.",
+  "reasoning_steps": [
+   "The customer asked only for general information about the Limehouse hotel, with no dates, guests or budget.",
+   "The bot gave a brief description (moderately priced guesthouse, north side) and offered more information.",
+   "The customer said all their questions were answered and politely said goodbye.",
+   "No objection on price, payment, trust or language; missing_info fits loosely because the chat stayed informational.",
+   "No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.",
+   "Recoverability is low: the customer had no visible intent to book and left satisfied."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd like to find out about the Limehouse hotel.\",\"lost_revenue_mad\":0,\"recoverability\":10,\"summary\":\"No real failure: the customer only wanted information about the Limehouse, was satisfied, and left without showing booking intent or giving dates or a price.\",\"reasoning_steps\":[\"The customer asked only for general information about the Limehouse hotel, with no dates, guests or budget.\",\"The bot gave a brief description (moderately priced guesthouse, north side) and offered more information.\",\"The customer said all their questions were answered and politely said goodbye.\",\"No objection on price, payment, trust or language; missing_info fits loosely because the chat stayed informational.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Recoverability is low: the customer had no visible intent to book and left satisfied.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 185,
+  "out": 663,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014852,
+ "latency_ms": 7367
+}

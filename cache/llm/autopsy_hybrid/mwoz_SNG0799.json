@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"I'd really rather stay at a guesthouse. Do you have anything in the cheap price range?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"With no expensive guesthouse available, the customer settled for a cheap one, took its phone number and declined the bot's booking, likely booking directly with the property.\",\"reasoning_steps\":[\"Customer wanted an expensive guesthouse with free wifi in Cambridge.\",\"Bot found no expensive guesthouses, only hotels, so the customer downgraded to cheap guesthouses.\",\"Bot suggested El Shaddai; the customer asked only for its phone number and declined booking help.\",\"The rule engine's price flag is wrong: 'expensive' was a preference, not a complaint, and no price was quoted.\",\"Unmet guesthouse request beats missing_info, since every question was answered. No price or budget, so 0 MAD lost.\",\"Recovery is low: the customer has a direct contact and will probably book the property themselves.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "I'd really rather stay at a guesthouse. Do you have anything in the cheap price range?",
+  "lost_revenue_mad": 0,
+  "recoverability": 25,
+  "summary": "With no expensive guesthouse available, the customer settled for a cheap one, took its phone number and declined the bot's booking, likely booking directly with the property.",
+  "reasoning_steps": [
+   "Customer wanted an expensive guesthouse with free wifi in Cambridge.",
+   "Bot found no expensive guesthouses, only hotels, so the customer downgraded to cheap guesthouses.",
+   "Bot suggested El Shaddai; the customer asked only for its phone number and declined booking help.",
+   "The rule engine's price flag is wrong: 'expensive' was a preference, not a complaint, and no price was quoted.",
+   "Unmet guesthouse request beats missing_info, since every question was answered. No price or budget, so 0 MAD lost.",
+   "Recovery is low: the customer has a direct contact and will probably book the property themselves."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"I'd really rather stay at a guesthouse. Do you have anything in the cheap price range?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"With no expensive guesthouse available, the customer settled for a cheap one, took its phone number and declined the bot's booking, likely booking directly with the property.\",\"reasoning_steps\":[\"Customer wanted an expensive guesthouse with free wifi in Cambridge.\",\"Bot found no expensive guesthouses, only hotels, so the customer downgraded to cheap guesthouses.\",\"Bot suggested El Shaddai; the customer asked only for its phone number and declined booking help.\",\"The rule engine's price flag is wrong: 'expensive' was a preference, not a complaint, and no price was quoted.\",\"Unmet guesthouse request beats missing_info, since every question was answered. No price or budget, so 0 MAD lost.\",\"Recovery is low: the customer has a direct contact and will probably book the property themselves.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 547,
+  "out": 713,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0173,
+ "latency_ms": 7438
+}

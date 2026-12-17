@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: pricerange expensive; parking dontcare since it need not be free parking. Turn 2: 'No' to area doesn't name slot, so area null; wifi wanted so internet yes. No name, type not insisted.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: pricerange expensive; parking dontcare since it need not be free parking. Turn 2: 'No' to area doesn't name slot, so area null; wifi wanted so internet yes. No name, type not insisted.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: pricerange expensive; parking dontcare since it need not be free parking. Turn 2: 'No' to area doesn't name slot, so area null; wifi wanted so internet yes. No name, type not insisted.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 109,
+  "out": 155,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 2085
+}

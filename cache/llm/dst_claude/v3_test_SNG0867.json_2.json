@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap (cheap place to stay). Turn 2 set area centre (center of town). No type, stars, or other constraints expressed; word 'place' is generic.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap (cheap place to stay). Turn 2 set area centre (center of town). No type, stars, or other constraints expressed; word 'place' is generic.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap (cheap place to stay). Turn 2 set area centre (center of town). No type, stars, or other constraints expressed; word 'place' is generic.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 106,
+  "out": 140,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 2654
+}

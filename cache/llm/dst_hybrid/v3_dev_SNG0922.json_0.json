@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"The user only says they want a place to stay; no constraints such as area, price, type, stars, or dates are expressed. The rule engine found nothing, which is correct here.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "The user only says they want a place to stay; no constraints such as area, price, type, stars, or dates are expressed. The rule engine found nothing, which is correct here.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"The user only says they want a place to stay; no constraints such as area, price, type, stars, or dates are expressed. The rule engine found nothing, which is correct here.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 74,
+  "out": 126,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 1878
+}

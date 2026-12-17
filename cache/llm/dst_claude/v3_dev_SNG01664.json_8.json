@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set internet yes and type guesthouse. Turn2 set stars 4 and pricerange moderate. Turn3 set parking no. Turn4 accepted A and B Guest House, set bookstay 3 and bookpeople 3. Latest turn changed bookday from sunday to monday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1 set internet yes and type guesthouse. Turn2 set stars 4 and pricerange moderate. Turn3 set parking no. Turn4 accepted A and B Guest House, set bookstay 3 and bookpeople 3. Latest turn changed bookday from sunday to monday.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "no",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "monday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS6wgKEAgkGAI4AUIIdGhpbmtpbmcSDAWOYsN4vK3TTSXAAxoMrgq5xArktiw1/1dxIjAmLuhWZo9HivbZ0pWSMEQ0mveQlgVKIMWEiNPynVq/EIHY9WhK1O6DvgIKBzpcZlcqiAh+bswRokDloVKUE6JVJmDNo6yXT1GGvPzQC4KJBAkyau1J6q/b0tyzu2RIRscnCcen4W1pVXnrJk8R2t5MQsjT2y58/Q9AzcHPE285b1la/9Rezx3GaG23JRjfmdE/IB6iVe4qnhs8yY73xGNvJ3xx9cLGMgT5b2qU1gjv0yN1qcoeqyoHtbDOHwUI5GBULYvOj2vxvQw3I8YBrIeJCulMAah5+iR2HgZhbgoSOKhiKjr1NbPLK1NZlemgLcN+OWfAmdV++X2b5/ZFp9FCik0GaTlcQJCPYHrZhtWaGyEdmg34jo+npDctDdrj5pFf7fNINdSk8nM5kOhQM2vYNQUJly+4yLrc/33/rEMUuW4e6JqAOdsFFui4K578rwdol9bOLHI8wmYY0kuDhDl9cO18sp4tCHZHSzGB/2f5tOi9YDLEmiNfYlprfscNRGxSN/Dn2TZg9wD35bbQg+wkJdp3xfO1LypqUnaeQhURZMTuSkkelkxqvlbBlHv7YvmZxACV6UEWR25OZSd55OdDilo8/xxa1mUVAzKRUQsVbx/kEEubsDezDO6oI/ducZKlAFItjktgjbzLoCmJXbyKBV7OpbK4SBp6EuqUgPNsciQCQTB5WxRcwsL5jqhEUAV7rlMpjrM977MvqdxNzvJtA+C3HC6Er9Pj9LaC7M3xCveV4SeiKeFKSl4BXH+k1ear/Med0n3w8ninhZ3FS8IZanWXFUh6b7Md32UcjHX0KzoyoHto2H9C6YTTIT7dIxYLg8UANq8X294JDbv/HQCbviEXgECHOVOHbLIVfwzb1mdPvKm+lI1+CFhkv7Ljwy6jpVQxcMAWTQMvcVazA0w2oLoPaS1OVyWEJdYuH343P2HfTC6t90vnph9or1l1cTlKRsivQJKWmaCVwptxYZx8Mv5eoS6Af3AC7nUlfAmh/vefXF1tkJ4W93jTkEiA1qek7xSrwI7JVNGiV5jYn8P7cGSRGItqPvnjhyMr7L1cSarIfgqXoujhllsj/yHQmQ+eWnPOjUaI6LzuhBGX/6VCdeEMnkAgzVcfSTgj/ci3A+1LTR5XW2nb/b6uuhO4zYxHvriI0RFx8ErQ8Z6C63DuA3nkwjA/8q5KjbCvZF+DzjAE3FKJyRagiwZUqQhKpR1+ZV9OC7s3ZzQY77sKS+KxJ/JdCF/1lnH53NUuJPxypMPmMSojbxfn+0q2eEOLrtV2b7O1YrBECHoAPcbyc9I3CVi3d8QFpOzYzI7A0EcL13QIbCFK5bixdSEOAobK6v7BZpHpGW4vW+G1MvSVx9jRg9UR7WhFVFGaTwEOX7MAma25iPGd+ZLUAq7gxnqdYVU9O1wAG0gDNaOXaEE6YPN7Jbtn+OXzm8KDZycYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set internet yes and type guesthouse. Turn2 set stars 4 and pricerange moderate. Turn3 set parking no. Turn4 accepted A and B Guest House, set bookstay 3 and bookpeople 3. Latest turn changed bookday from sunday to monday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 335,
+  "out": 398,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000258,
+ "latency_ms": 2373
+}

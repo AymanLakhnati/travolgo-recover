@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names University Arms Hotel (system info only, but user asked for info; name is a specific hotel of interest, keep). Turn 2 sets bookday sunday, bookpeople 1, stay 3. Turn 4 changes stay to 2 as fallback. Rule values all supported.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 names University Arms Hotel (system info only, but user asked for info; name is a specific hotel of interest, keep). Turn 2 sets bookday sunday, bookpeople 1, stay 3. Turn 4 changes stay to 2 as fallback. Rule values all supported.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names University Arms Hotel (system info only, but user asked for info; name is a specific hotel of interest, keep). Turn 2 sets bookday sunday, bookpeople 1, stay 3. Turn 4 changes stay to 2 as fallback. Rule values all supported.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 347,
+  "out": 181,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000151,
+ "latency_ms": 1416
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area west, parking yes. Turn 2 sets type hotel, internet yes. Turn 4 sets stars dontcare. Turn 6 names Finches, but the user cancelled that booking ('Never mind', 'No, thank you'), so the booking day and stay are dropped while name stays as the hotel of interest.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"finches bed and breakfast\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area west, parking yes. Turn 2 sets type hotel, internet yes. Turn 4 sets stars dontcare. Turn 6 names Finches, but the user cancelled that booking ('Never mind', 'No, thank you'), so the booking day and stay are dropped while name stays as the hotel of interest.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "dontcare",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "finches bed and breakfast",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area west, parking yes. Turn 2 sets type hotel, internet yes. Turn 4 sets stars dontcare. Turn 6 names Finches, but the user cancelled that booking ('Never mind', 'No, thank you'), so the booking day and stay are dropped while name stays as the hotel of interest.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"finches bed and breakfast\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 621,
+  "out": 777,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000476,
+ "latency_ms": 4423
+}

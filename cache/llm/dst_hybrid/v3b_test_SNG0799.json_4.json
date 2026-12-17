@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange expensive (later changed to cheap in turn 4), internet yes. Turn 2 set area dontcare and type guesthouse. Turn 4 changed pricerange to cheap. Rule state kept.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange expensive (later changed to cheap in turn 4), internet yes. Turn 2 set area dontcare and type guesthouse. Turn 4 changed pricerange to cheap. Rule state kept.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSgwcKEAgkGAI4AUIIdGhpbmtpbmcSDHtb8qHNPl+o70fJ6RoMU35V2GQLOrehoMzpIjC9OI5K//L46jLk2rerNMDP2Rd8Sw+GqJVOKNRSYG3OvYikVBCETsJ0ru3NTvzqu/MqoAYDMLPQ/03shIPzW65mqhF10jG3DhBuIh1kSkE1ED509agFaAExHdJGK6YWjddUOWlAfhVlOUzWDsnsowTSypOnfICSI3tGqRlwnUzsDC+V3dppWewF/myvVHy0/wZNmKftec75NouIi1ETBNNtXuS14jq7bSPJg2Mdpe20SsQbOKpUZqptK2AOlCPOmMf8N5lx0tjfGvtaMdo0x3ekYpFnGF4xEcWlfdINDOfBOZYg8NiyikGMVu5dZVZ+gJOv/+XZXEvZ0F5ub764dAqQEN2ioOU0I0DMo7GIrWLwMjmb9G7Y2s+lrBSf2BR7WijDFm949onCtjrKSR2u88hwp5ntnuCwVE5jqfjYfNsA+Uvn0o8McWPKv5xaBzv6dxpFdZHvY/sj6WbxMbg97vr6fD4xFdIFj70cgb4aftp3z03XKX+oslttQ2Q4pX2rytBiRuAI/2DyGzRlz3Cto4uF3lHx1awCaLjzlv/d/1fQrWim82ePx11LS9QZmfw6eZej9CcQfHfv31uE2AbDY/hWHR6obnpiuxdeFeWrc8urHj9C7wRjQWFxlgIiic4DGZasWAN+wtCFXI99wd5qRXWRD79USc3tt3CeaPTLa29iuBKKLT1OZWfkXL+PJ1NTBikgZYbE/7jBL2Fsf/6iJ3do5LG9YdRTzIHT7LkBrSegN3OhW4BEK/w0uuTZt411mt97fOqu3hzCj88elmUHwzZIZpoEa6B6Rv09nw+OdjTyJWz+2Lbx77UGcBEjgTH+w2zO1m89p7wYH1aa+8Am2zz9aLS8Amthy8JlBetDUN57793N3zCx+k4gefsRmGiJ6V5AUkmCDGYvoqLdVRSmrGQ2vTyddtnkUnYiasUjt0vuxQWa8p6BFvH9T4WwqfAw2oe1OLJLDPGdyIeF8Hy5GG7oA2HxXkI4V2i80DyFmBMj/XH5R0ExjhNUq5nQj7i2crgdCxIj9l1xKRUMnHWRWwlCgE9zDhTBBwVWAiLgCxLz07NDMqJJjW071aKeCBiRZ8ZJ4hBNv/m2KvZhKGXbKq2Smr63QYjZgrDrW6w0qvPBKKIFORgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange expensive (later changed to cheap in turn 4), internet yes. Turn 2 set area dontcare and type guesthouse. Turn 4 changed pricerange to cheap. Rule state kept.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 375,
+  "out": 277,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000203,
+ "latency_ms": 1833
+}

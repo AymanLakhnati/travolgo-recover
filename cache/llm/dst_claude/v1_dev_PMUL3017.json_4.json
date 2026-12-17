@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set bookstay 4, area south, internet yes, parking no. Turn 2 set type guesthouse and parking dontcare. Turn 3 changed area to east. Name stays null after the failed search.\", \"area\": \"east\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"dontcare\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": \"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set bookstay 4, area south, internet yes, parking no. Turn 2 set type guesthouse and parking dontcare. Turn 3 changed area to east. Name stays null after the failed search.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSnwkKEAgkGAI4AUIIdGhpbmtpbmcSDEK5fne5m52tRlhbShoM4x1T1nkUI5oA9OC2IjCozYDX888zkhwjjBWVRpDLjKQ6iiH8OT3EbDMv7LDcUzN2IkRf2KgKXOZT2ua8m1MqvAgQofeMW3BnjH4/fVm5e9RZed6yFyvZLAVOSfE6X6QEyhNp09+5JzoudqdJQHlwLbnxEfYgI2D7G2X5wt+VUiVG1LA6M/ruWp3mM4Q02zNUFN66jiubnPv1LMv+5H9Ppah+Tl4OK5KfPwDqO/gWJsBW4l8ZsZwJE7o1SBSneh0snT8R6fbCwSeHGoSKx179mEO9mudaObgbqa4rJscDnKxR2NvLbhyfajzy0lBglKPOL1hl6QKdjP045PSU9rNlFNFU/lFmBW5dzOU+NsfTte8XCMwnTFUNc5OUzxNshA/dOYfsdad1pGCh8nTH3+kueVQ0RvcAq54fbRZvKUaL/Sd7nj0VacvCnMw5FqHLJqMJyIkAAuHWbTos7HkPv6H+FVnYoo+FUMBYodi3g0cqcbUFpsbTJGZc67s+CCpiXQlhbSDq5TiV3N0KPdbDeM2WTSKGpnF8RmtzCm2orjVxrykV8JBiTz87L6wBSUtn50WwZQAQDCalSvSLlotFJTTi42GdPRv6oe+MuFPcnzuTE6gbayAghzcc2++2hvO5VB7RX7Oa985HILXgluDGEnpBsiewpzbhlhS4NYyAr0wlwDZQ9Y2UufKdczRwysAaSnPAfyuF4Utaii7fa+W/Mp6lWjuO64G3hQvpp+59Z9SOpLRcMpb4XRnCbI5z5eaMVK9YCzGQ92uWfsPDw/mbiHoATySy80E9hF0Z/iwGu6b7Mj4pNL8fvF60OcYtMHxa2yMZgBNqhBbpOJsHOU9v1/xTALKINFic76C2Yk6FQtZCtpkGzp334qdENy4FtdyGvrdXRcqPBSLAUK3cMdajFh977/i9S8eCpw392OzpeN+fnSHIx/2LPCQqVg70Jm0bgG2E/AMhg1I1apHqRjXAW57pZ4kYp4sLQkm0V40NY5XG44S1Sb3tZLL0DD8VbAbS9VPCH7iQMSih4+PvqJZWNKfzsWh0ne8aNP9RLSeQZuFl3/PxX9EgIeaaxsi3hmCJznhs8MmgwzbkdmdnoPaxaJqw4tZuYU60pbRisNpOJcYJTKBv8iQfoYtu77I6ZFjL4d7o80ejHHIzPC7/8ibdwPLV0bMtKkVMUHbY/0wJz4aqKGv4IdEnODDsWmfTqmi9BBJ652A13l9bdLw/i+2FqGz3m6hSGUwiQlhlk/OPCJKpvabZI3QOnCipgUfkxYNuS5cVbKZhneqmFnpnevztr29unJCymAIJF7eAn3Z9e7iU8w9jf/WZxBP4pgp4BQO7G6CmeOwvICdCO6lvZcPZMSUZzzu6tq1tELWZmKltk/FEbvOWfzwO9rNCq4D59ATA6uar4iEjnakLKyetp6JiEMcYVn1O57kfZSieLrnPEUSg9qM8DvYDMBJlbRqgh043Kvp3I0o/wHP9noqp/lBQGw4y//EV2g6k+mcK8McfFb5SAy/Lva2KqyjMBZ/kp4yUGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set bookstay 4, area south, internet yes, parking no. Turn 2 set type guesthouse and parking dontcare. Turn 3 changed area to east. Name stays null after the failed search.\", \"area\": \"east\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"dontcare\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": \"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 168,
+  "out": 365,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000223,
+ "latency_ms": 3042
+}

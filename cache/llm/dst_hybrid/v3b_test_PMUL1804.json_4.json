@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named Limehouse in turn 0, then gave booking for 8 people, 2 nights, Tuesday in turn 2. Final turn is a closing thanks, no new constraints. Rule state matches dialogue.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "User named Limehouse in turn 0, then gave booking for 8 people, 2 nights, Tuesday in turn 2. Final turn is a closing thanks, no new constraints. Rule state matches dialogue.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": "tuesday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named Limehouse in turn 0, then gave booking for 8 people, 2 nights, Tuesday in turn 2. Final turn is a closing thanks, no new constraints. Rule state matches dialogue.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 320,
+  "out": 153,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 1437
+}

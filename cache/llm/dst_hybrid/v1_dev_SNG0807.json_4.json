@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and pricerange cheap; turn 2 asks about free parking, so parking yes is valid. Turn 4 says 'I would need a hotel' which is a specific hotel request, so type hotel is set; bookday thursday, bookpeople 6, bookstay 4 confirmed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and pricerange cheap; turn 2 asks about free parking, so parking yes is valid. Turn 4 says 'I would need a hotel' which is a specific hotel request, so type hotel is set; bookday thursday, bookpeople 6, bookstay 4 confirmed.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and pricerange cheap; turn 2 asks about free parking, so parking yes is valid. Turn 4 says 'I would need a hotel' which is a specific hotel request, so type hotel is set; bookday thursday, bookpeople 6, bookstay 4 confirmed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 392,
+  "out": 186,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000158,
+ "latency_ms": 1421
+}

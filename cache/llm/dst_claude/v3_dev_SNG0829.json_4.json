@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area west and internet yes. Turn 2 set pricerange dontcare (price doesn't matter) and parking yes. Turn 3 'A hotel, please' sets type hotel. Other slots remain null.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area west and internet yes. Turn 2 set pricerange dontcare (price doesn't matter) and parking yes. Turn 3 'A hotel, please' sets type hotel. Other slots remain null.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSiQcKEAgkGAI4AUIIdGhpbmtpbmcSDKSkgEoPNVF+sf9H+RoMWTb0bWbY/QWelsbeIjBc+o1dD2V0Bpj7r8gFajw2ykwaiFLYpVjQ1NdySPjcdHK3dDk0LAwnOue1MQyPO6UqpgYhcUUz0YF5vli8hrTMbbUC6BQq4bzPFsUrTkIX+5vQ5bZBy5ybI+CxpVBGRiphlGarkpRBz3XbxFm3jMT/XejgPHwGzzhFc6WVYjZrhef1yypRyqpCv4LP5yu7XO6FxeDauQMJqRa4s00MsrT2xYRRjbCBiGamHrfRMZtx32c1e0Y1jMZDhgC3tMk69ozb7yON8cp9N/W+jkTWKvm/WcD3YW8JGlmLSRVZiepWKgeQueTwArAMyx7YpPJJC1woxtklYVdjVqrY5EyJhsCzj81sQsZShxOLrCUtyE8nLY5M/BHcNfBBkvZGOXu0CH1ybz1fBOCRoYoTC+KTzBG+1xeOKPBMJrkTsaqHF7jzmKd1H7Die4J3qk9VY3FH9SHR4Ypb91C76Fft33rCJf44vkN6wJYEk/Um9co+yMG/dpPtDg7OFw8oSsJDukS1D0b4VoSfnzDuf5Cd366Zv25wSjFM5Q/S9qMEreOmCVbD8nkIaWxuh1CHTIa0bY8y0Q3E1JaSzvIWQBzGRsEYYCuMyz6EEfxFPKfhQCwwa5PDW4KfeoF/NGXqFsdehSdD6TfOVSqfSDjtCzM7C/OBYSr4wONQi3MNLh5YtmrKhZINl5NJLOyG+ligYdGJxwpgqoOAmpRUDrPRVHOo/zGOQdA3R+PC33wN9fjZyPy9177vkqftkIxY1Ytgf0yX3qqR3Yc29iOUgZQYcEZjEnNcOVKzY66Kaovuvycd6S3IaQf/WlSuySqXsMiw0NQPoTJgf9wqC4QoUwPrx7JW3Cp/HWCS2F5LiQhMWkv68MkgWlYzPZbUwg9JTQJRxTZvDSV0Dxg5MPBXozIGsxqZFjYlftRv2V+rYT13PMeyu5Wml95l2E9DUeZK1MBFqQaYEYIWQK944qa9e5A/x7/g0ecj7hgbFEdojIv7p5tIoqP+9TXl9hN+YefGs/BZ8yDZyc/uvvsYJxXTwcmIf9oWTW7w4ET/LT6r/oGOhVogrve3dakwppQnnPg06Jeyrkjil5Dqd2zPgmuXtL3dp/8v/lwDM2p+1n8EQqXJVdrmPU7ARVbN932mVSPPT5VSYhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area west and internet yes. Turn 2 set pricerange dontcare (price doesn't matter) and parking yes. Turn 3 'A hotel, please' sets type hotel. Other slots remain null.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 172,
+  "out": 260,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000172,
+ "latency_ms": 2085
+}

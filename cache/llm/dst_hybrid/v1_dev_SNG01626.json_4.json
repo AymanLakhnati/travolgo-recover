@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes. Turn 2 gives dates 4/5-4/10 (5 nights, but no weekday or people stated; do not guess). Turn 4 sets pricerange moderate and internet yes. Rule engine values are all supported; no area, stars, name, or booking slots are given.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and parking yes. Turn 2 gives dates 4/5-4/10 (5 nights, but no weekday or people stated; do not guess). Turn 4 sets pricerange moderate and internet yes. Rule engine values are all supported; no area, stars, name, or booking slots are given.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes. Turn 2 gives dates 4/5-4/10 (5 nights, but no weekday or people stated; do not guess). Turn 4 sets pricerange moderate and internet yes. Rule engine values are all supported; no area, stars, name, or booking slots are given.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 191,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000155,
+ "latency_ms": 1565
+}

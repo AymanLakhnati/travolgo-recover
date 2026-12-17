@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area west and type guesthouse. Turn 2 asks about free parking, so parking yes is a constraint. Turn 4 chooses Finches (canonical name) and sets bookday saturday, bookpeople 2, bookstay 4. Rule values all supported.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area west and type guesthouse. Turn 2 asks about free parking, so parking yes is a constraint. Turn 4 chooses Finches (canonical name) and sets bookday saturday, bookpeople 2, bookstay 4. Rule values all supported.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area west and type guesthouse. Turn 2 asks about free parking, so parking yes is a constraint. Turn 4 chooses Finches (canonical name) and sets bookday saturday, bookpeople 2, bookstay 4. Rule values all supported.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 453,
+  "out": 185,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000163,
+ "latency_ms": 1482
+}

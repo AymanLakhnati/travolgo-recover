@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and stars 0. Turn 2 asked about parking/wifi, a question not a constraint. Turn 3 wanted to book one of two hotels, so name stays null. Turn 4 set bookday friday, bookstay 5, bookpeople 6.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and stars 0. Turn 2 asked about parking/wifi, a question not a constraint. Turn 3 wanted to book one of two hotels, so name stays null. Turn 4 set bookday friday, bookstay 5, bookpeople 6.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQShQgKEAgkGAI4AUIIdGhpbmtpbmcSDEOj8sZmoQxX9IIU8BoMSVi3sIT+aQaAAlooIjBErM9hQhVsHdncqkGa4LjUKlY9etyAFhZjfPkiYpENzt9TltH7Uh3Q2+L8bPdGrw8qogd9jC9/d0fjzawoE4vQLnMvX4tq3s/wVekvA5Oqy97qqqsn+WTKpH3IE/Bub1WbsdNfv5PgNL8v8ttiC20Q7FVd2CJsGJSOe/AzQ+1Az2n7M+/hbkKGI7oE8T7Itsc3SCyfwbO2lotA2ah/JSapbcmLrJ7dkjzG5uRrHrq0W5H3wh/Tr4JWUMZvt2PjEHcEFtiToHcXpApkkMwmwq4eI8ip+X80vJu6sifmu/F+eD+48jz50koal4i/g903EtK8pG6uakN0SXyD77b2Zd/vIftlvq4WCA6BLWezJir3cwa0uSJ72uesEbEnU3M528N0biPmKSud6w7+ycow4K3a+zLPCxqm8kqdj0Hz5ptMNEa4XsiYEUH/ifnSz6x+EV/OU/q/kUNO/2w0laWSgF5hLyS4kWGCzDPsIyLpoO2e+GYtM3ptnb/gsacuLDtjBJ7BSNDMhSHvjiY3NFmIHUFPYVC0TtsyMVmN0wfYIMUzc78hAYGlqWrIG54DovRC4Y8UqDZo5EbRYRybDjooRnGVgk/Ic7tIf+M9hI7a8psEtWCcdyUsLs/bFlBMbExxTPbjsJWVTFWWWyOEnVxSnEsOX29TeLzYTaPfuLqDnKEXJBHXyk+/VslAwG3SVLgSYtRk4POJ9EVOiTBevAEJgjYyYzev3I1nO55DPggLcJhMpgVQLNM+sL2N0oTlAoYYzcBCLEwSiPd84MxwFbVIrESAYmM4HsRTpj5wdpHEll0G3iiNHdLMbckXQAmfkuikIG3PNg/wXNCYn5Yxer+tyvM57jCGvPUt/t/xhh+vOFRC6pueJHlrjJRuNYAn3HCPfnm7puO3VBG1pzc2uCBKy6RUboj0H1ZMFysw1eau2dWlD39JbJMy8c5p/0jMad3itLdVXYXU51NQ9NaDwofeIgzbZO8hsX6NL85r1QJCdkJlXi5NpDxCUAQMwYCvEtSsyP7WvVSm0J8viL931kUSNKnnYc9u0kLLmabJJcSdax2t36IpD7qISZKFBZUrLa+v+tL1Kx10oktSoLoM/XhYAtyvpmVznTZoCe5GeoPBQFkflI5KlVKQGhxVmbPfEhQUkc7cQ60CqtpR6umtGR9OmMit8cfStrDpotma76swtkRzmJS4uJxPo/4goq1eOKt5RzGWqBHZxxQTIhr1W9T7ZyZjIJLD9EBbm24yo9lo6/hnYGQuzEthpuNsXCHF2BbOGGsdlalw3+ChqTlgScJ9CI+rDF0RTHsYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and stars 0. Turn 2 asked about parking/wifi, a question not a constraint. Turn 3 wanted to book one of two hotels, so name stays null. Turn 4 set bookday friday, bookstay 5, bookpeople 6.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 209,
+  "out": 323,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000206,
+ "latency_ms": 2564
+}

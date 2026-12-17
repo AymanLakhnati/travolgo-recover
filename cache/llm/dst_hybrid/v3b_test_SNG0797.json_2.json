@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking and internet to yes (wanted free wifi and parking). Turn 2 set type guesthouse and pricerange expensive. Rule state is supported by the cited spans, so it is kept unchanged. No area, stars, name or booking slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set parking and internet to yes (wanted free wifi and parking). Turn 2 set type guesthouse and pricerange expensive. Rule state is supported by the cited spans, so it is kept unchanged. No area, stars, name or booking slots mentioned.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking and internet to yes (wanted free wifi and parking). Turn 2 set type guesthouse and pricerange expensive. Rule state is supported by the cited spans, so it is kept unchanged. No area, stars, name or booking slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 263,
+  "out": 173,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00014,
+ "latency_ms": 1375
+}

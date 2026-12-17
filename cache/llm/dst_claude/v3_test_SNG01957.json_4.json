@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area north; 'hotel' is generic so type stays null. Turn 2 'I don't care' does not name stars, so it stays null. Turn 3 accepts the proposed Worth House, setting name.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and area north; 'hotel' is generic so type stays null. Turn 2 'I don't care' does not name stars, so it stays null. Turn 3 accepts the proposed Worth House, setting name.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "worth house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3QkKEAgkGAI4AUIIdGhpbmtpbmcSDBJRdiIicBn1xH4rXBoM4W1+eQ9jh1u6BZYlIjBFPbE8GPmJ2ranAdjq6H/mEGY7afwyfTfku6C6YyyVTA6ElnsD9+Sue3GHpfeDIz0q+ggHQRLqGJkKFU7RzbcuiIicG9y6cwS9fHvhG6kfNd7WhbBO5Skam+fUTXwiBRZVNkou2Y0nwv3Q05+Uy7r6ywGbw9Othnp/qHxAjbhmCVK/RCKr5lfcihJ6z+tR4klsSRUnlNPFw0uMCzDmvuzjukLqx7aMBfEJyHe8Qu0SvvTA175Jb3WUTFNAiWmp8B2IrtEFYcpnAT3eWuNjZ567W0drQkA4gthdsMsGBYV0R7W+0qh+MGkqFGA30IRC69D8CReEON1ghGBcAK5tK3RS5X+7WOv//op9qfPNysPfIzGQis1bTj1YpCuv62W8L9Uyj7myi+PWBw8sq38glJ9euftG3XI6eD1CfHPLOt3lUQWb4TTOJQLeoeIkSG2efGvszC61sfiNn10lY4aiukb7sLVRnuzUVNGGznwILKTHoaxzdsnjHtuikR553v/h7CfJsj7JHDGIIAgf2IqDAeRYH2PtUOOi06AVoO5UQPd7L8IXSJtA8fuZdm8US8d0D8QYV1/nkJM4qmqf9s4yLz99cbPOEaVjORdwa3aVDkRzkVp2E/+nPvkgc3bPgh6IRtJjqo0ZDzKZg9asPUFW6gYISX2u/1AHg61R7uJMQ9m7JdJOGbFCo3iyDmvDlRNflSlreeLPdKHLsfATmUE5FNXs1Xtvf6c4Oe53muAdS8A7ZwqTw9CejmkwX8eAxYhLOn2qackEyiV+TAWZ6/Z2Y7AIWfdzJqFo87Vrcm+3BJ5Fcu1I3Mpo2JVnlOgSSlubeSiJe3wp9dWKTAjJaM3YttP3giktmY37fcNweAj5vIqnEprtredRY0pTD6cLWo/BkWo5coVOzJju81KEmpSnqTlZZ/i40TvYFF+9uNLV/9rpCB8OZqL2aSGefA2YooQ1y796BvlnR6K6OG631AYOad4Tra/80RKoKqaQ81jYmq3VYzJvR5EHVpQ62e3PgZEhZaPS3dUQCmwC0wnuVuVqGlgPK+irGvIBYX45H2HZBiLbNu9b/i4OaD7bwOmgUzK7BWn2ZmAPEB+Ks/qU+VO4+/K2DGtZ3p2u+UtupC12neQZthLXZ/A0Yr+NIdT2Ef21HvtHrKIWdMnEPq7zontYSVqPHmnozqAr1eU88Y7N35ufMH1/zydJyItiO/k7dxpwyvIRFDBC2hvInP0D+3eTidMx0ufUb4XdLTdf+cKvgW7GHxoP/u0e8mr884Zvo8n9y9f77aQ3iSZ0vFWDyXiVhX5JDs0zgXOANNbIb9CM7e69a9YVwdNFtLYXG9a9cPqbAkphBTOSNg1b08X9BKt2BqY/rSJ8c8NV0FCg8qVT+badOrHNpE/y2d9XON6P/Zu1dJL7V2Smu0MuxGYDmMiVGyeG2997SyWgsgNu0mWVfmxPLZ/UWqXVG/sE3c4y9JC7I6pa0cRq322kwMcz9IkwA/BOWnTLd4GEk9+gu8S6EIXtjDsGKtprlnVMshF61DlGBTvrYlprezdAvAVBdBSSpIviS7Zxnzl0Yqyc5G6P5zftH5Qoy6oqzYN0Yj4oA3AYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area north; 'hotel' is generic so type stays null. Turn 2 'I don't care' does not name stars, so it stays null. Turn 3 accepts the proposed Worth House, setting name.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 146,
+  "out": 388,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000234,
+ "latency_ms": 2433
+}

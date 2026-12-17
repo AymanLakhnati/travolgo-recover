@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I found allenbell to meet your needs. Would you like me to book that for you?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer wanted a cheap guesthouse with free parking but declined the booking after the bot pushed one property without a price, dates or details; weak classification, no objection was voiced.\",\"reasoning_steps\":[\"Customer wanted a cheap guesthouse with free parking in east Cambridge, outside TravolGo's four cities.\",\"The bot narrowed to Allenbell and asked to book without quoting price, dates or guest count.\",\"The customer declined with 'No that would be all' and gave no objection.\",\"No price, payment, trust or language signal exists; the only gap is the info-free offer, so missing_info fits loosely.\",\"No price, stay length or budget was given, so revenue at stake is estimated at 0 MAD.\",\"Recoverability is low because the customer took the phone number and seemed to want info only.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "missing_info",
+  "evidence_quote": "I found allenbell to meet your needs. Would you like me to book that for you?",
+  "lost_revenue_mad": 0,
+  "recoverability": 25,
+  "summary": "The customer wanted a cheap guesthouse with free parking but declined the booking after the bot pushed one property without a price, dates or details; weak classification, no objection was voiced.",
+  "reasoning_steps": [
+   "Customer wanted a cheap guesthouse with free parking in east Cambridge, outside TravolGo's four cities.",
+   "The bot narrowed to Allenbell and asked to book without quoting price, dates or guest count.",
+   "The customer declined with 'No that would be all' and gave no objection.",
+   "No price, payment, trust or language signal exists; the only gap is the info-free offer, so missing_info fits loosely.",
+   "No price, stay length or budget was given, so revenue at stake is estimated at 0 MAD.",
+   "Recoverability is low because the customer took the phone number and seemed to want info only."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I found allenbell to meet your needs. Would you like me to book that for you?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer wanted a cheap guesthouse with free parking but declined the booking after the bot pushed one property without a price, dates or details; weak classification, no objection was voiced.\",\"reasoning_steps\":[\"Customer wanted a cheap guesthouse with free parking in east Cambridge, outside TravolGo's four cities.\",\"The bot narrowed to Allenbell and asked to book without quoting price, dates or guest count.\",\"The customer declined with 'No that would be all' and gave no objection.\",\"No price, payment, trust or language signal exists; the only gap is the info-free offer, so missing_info fits loosely.\",\"No price, stay length or budget was given, so revenue at stake is estimated at 0 MAD.\",\"Recoverability is low because the customer took the phone number and seemed to want info only.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 442,
+  "out": 808,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01878,
+ "latency_ms": 10041
+}

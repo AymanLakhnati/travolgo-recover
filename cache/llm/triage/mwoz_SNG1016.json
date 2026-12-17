@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"cheap guesthouse El Shaddai, 1 night, group of 7\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "cheap guesthouse El Shaddai, 1 night, group of 7",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"cheap guesthouse El Shaddai, 1 night, group of 7\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 256,
+  "out": 54,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.2e-05,
+ "latency_ms": 1431
+}

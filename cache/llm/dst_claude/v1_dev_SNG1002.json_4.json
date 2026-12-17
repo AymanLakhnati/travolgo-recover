@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user asked about Huntingdon Marriott, setting name. Turn 2: booking for 6 people, 5 nights, Saturday. Turn 4: changed stay to 1 night, overwriting the earlier 5.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1: user asked about Huntingdon Marriott, setting name. Turn 2: booking for 6 people, 5 nights, Saturday. Turn 4: changed stay to 1 night, overwriting the earlier 5.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQShggKEAgkGAI4AUIIdGhpbmtpbmcSDO7a+eBCBXuY6by4URoMvjSJ5Nd5ppk5pDCZIjAdLSucTUqCbnkYUXb3buWlCcD6IBkxgRPNEqy7aXrORTCzZHCtnlnW1J1LTF3TbiQqowc+BlFTo2McF0AyHcHRW4Dby6m3eB7QRr/jjSkZDbAZc03/qm6FjZSp70amsgn6rjPIMFivjHm5g14O/Q7Apx+n3gQCwkF5qnJRDz57IQrWizPzajxZUECNz2CtYQx1+E4YvwzQgJz9j4VbD7y4XPse5s0+QSjch9JxYberZe9btSsx4rTUHc+rAw5zHOLElnq/AKTIKOKt55vzORD5XuQO2YzbbTi9amFqe2PQLYMYobEPYDRxYoMohqZjk5tu3QLXKemdokpQtBuqW+pESooomY+0a9OOct8/gyO27FWOWyvYmGcyqnOMQehHM7pcdigE9ViqU0AMuhSyFG8hK+vN6UuYaFlYf75Xh9S+++Kfmb19n9mID1tQJnDwqyBoctjYVuWYWbu5CZRH8qE6CiTWxkNTOMsmIoaJPJfpMFsjqjmhZjxy+ZEuTg45lDW5nHn09pMiWk9TuJZh3HPQPUafTiyD1zlEhmG29omIW3aDDZTlSpKw3jwUk2RyzAe1hZ4SCPbKvpCz+5614VXOKcxZnJwSZ8Y5evz5v2dOLSEcm6dEcoU7AAzUTbInXuqEg7yrnJn1r3Uv+6/ImHxq1V4xg8vWK8jgQn/Nk31m9dr7vszdGDFZLYAKzIdpvSf1ANVlHYe6GhooQGYzFAMlzfMR2OzWLJN/rykbT2SIs50IGySwOyJuykrl7Cb6zYwGNohjB8vRou10Z5BqKKlYrs/dAlwPvqdik2SVoF0LYkFQbtfKChGPa97C4cNz8EqIG35IVDp5oSmG8P9zo+K5FzfRhidSObBtocLAW5rouj43I+AVW5oNlXjojNNOiP/ST9T98C7D4I9OcKl8sSn63rF3VD/6yWavGNwjRAsI7FdnPp+EFf2h9+9Yj30UDF++ngPvx31fM3aTVo7aQSL70Kie3Fa2VzXEY5vmuM/M94ZaBMz0tzc9ggJzwMLZmvTQeOKqauN148OO6Fm472/mGFC9436KR8aj1fQBA+NAMm0RL9QxePrA9oT1XdgvXKrR5K45iSBy9MUxHOnv1U1m+ybPwrgz8J+ILvQY1ICiyFlmmfRUuWpVx2UXHv5d1yDt0F9/FgM7AYwEsi8Xtf5/t2WT2wjIfnze2B8gYHOF4TM4hhytHacmdBsJTmoQCHFNsdewaio5FUmo0CFRBCrXAaQTj7JmUHCsyqp7wRKjj0obTF2xHBWSpVAvLMdaFSWmkDHmBX8+esLLGvbBSL3O2IvW04b8GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1: user asked about Huntingdon Marriott, setting name. Turn 2: booking for 6 people, 5 nights, Saturday. Turn 4: changed stay to 1 night, overwriting the earlier 5.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 224,
+  "out": 319,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000205,
+ "latency_ms": 2129
+}

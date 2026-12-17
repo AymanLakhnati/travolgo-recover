@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet=yes and parking=yes (free wifi and free parking). Turn 2 set pricerange=expensive and stars=2. Rule engine values all supported by cited spans; no area, type, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet=yes and parking=yes (free wifi and free parking). Turn 2 set pricerange=expensive and stars=2. Rule engine values all supported by cited spans; no area, type, name, or booking slots mentioned.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet=yes and parking=yes (free wifi and free parking). Turn 2 set pricerange=expensive and stars=2. Rule engine values all supported by cited spans; no area, type, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 241,
+  "out": 160,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1321
+}

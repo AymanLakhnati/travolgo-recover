@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 sets area south and pricerange expensive; both rule values are supported by the cited spans. Casual 'hotel' alone is not a type constraint, so type stays null. No other slots mentioned.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 sets area south and pricerange expensive; both rule values are supported by the cited spans. Casual 'hotel' alone is not a type constraint, so type stays null. No other slots mentioned.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 sets area south and pricerange expensive; both rule values are supported by the cited spans. Casual 'hotel' alone is not a type constraint, so type stays null. No other slots mentioned.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 144,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00011,
+ "latency_ms": 1303
+}

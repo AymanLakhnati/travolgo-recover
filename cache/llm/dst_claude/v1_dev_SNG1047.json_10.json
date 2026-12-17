@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets stars 3 and area south. User asked price cheap then accepted expensive, so pricerange expensive. Asked about type but no type constraint. Accepted Lensfield Hotel and gave bookstay 3 and bookday tuesday. Bookpeople not stated.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 sets stars 3 and area south. User asked price cheap then accepted expensive, so pricerange expensive. Asked about type but no type constraint. Accepted Lensfield Hotel and gave bookstay 3 and bookday tuesday. Bookpeople not stated.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets stars 3 and area south. User asked price cheap then accepted expensive, so pricerange expensive. Asked about type but no type constraint. Accepted Lensfield Hotel and gave bookstay 3 and bookday tuesday. Bookpeople not stated.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 183,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000149,
+ "latency_ms": 1651
+}

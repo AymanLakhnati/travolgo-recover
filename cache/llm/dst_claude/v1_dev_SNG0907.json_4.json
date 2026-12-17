@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area east. Turn 2 set type guesthouse and asked about expensive. Turn 3 changed type to hotel (explicit request) and set pricerange cheap.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area east. Turn 2 set type guesthouse and asked about expensive. Turn 3 changed type to hotel (explicit request) and set pricerange cheap.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS+wYKEAgkGAI4AUIIdGhpbmtpbmcSDDkOGnPG0Ibim/MMiBoM7/yIAqWsgZ/kmE9NIjCZyuXTlKUv4gYRicTlSQTA2ZLKTQWkanbXjE6++1FHCz1nH+0IrsT6HTJpBXGFc74qmAb0U4ncmcsWoY2TxMCmL1qDp6uqJ9kiHh/0axdgA+zUeCk14qM2x77LIZONW48V7S6JAAwPFtB7XSDdktbCA2b5/bEtNVHEULTrgWmHWChkiaEI7fMyiUvC8ZXC99xwWmet/ydoWe66i3ipwvVdesO8zaFs1KHg9MsiHsBuUPcDax0ABuG7jZXhT+f6AwO8eS11BuEbWIDYnYvSrvzXA2uNNBGckmScAtX8K9cGJPSKo7Zkk4Ad9MtR5+dKDydWlq5Jfg55uMr0KCGQFeFXVMAvt6drQBGy/nFuz+3iQPUF49XBW/QC+Xm1rG9w5m0Lk9dj2x9wI58kMh4gMt3WRHWI5ZkTchxbryRUpkkl4s5I6VfbWHW8ut01TfleznGN6xPlayjoRRgf06/YWnmy4A1jbgJbY8umUBGjICEJoJJo9wSi4lk1XnTadk0NOqe3yscph6IOrZjoFQYBhR+VTTadKX4oUDcL5oTygKsDKacGyV5xaNNwgBlxyfZSKRXZyfFEF0mN6eXnDOPz23BcK7U/CB+K2Ny4n63xKHeb7FHNCa4Lo9cWBeMdz/+RIfqjAnBbHqZxemCloJe9UMLHdga13vdZuDWGkU0Ne36yNopjdWs/7IsWsZS9RYI0Sg7JwIzuZZWd8jelRMCNp7W0Y+1ux0h0ibI8R1HRrRzYVc02BJdA3e4hkZufxeXbHX6leItbbQCZYAqKfRubgD1lXdXQJsu6QUz2/ZecEQjN+qbGiohF4iWH3ufLo7e90+lsFLshvGqKIBLwT+i4/z3+v7LSwjkBRIOISluMdaMhmYDCGQaqX/RoWeXN0AypkBsBBA7JAN80tb1XAWA61mbRajtiQw9fE3raHNBJxd7FPondlDpMlbj5TuUAb2SqCtdLkkHZOTZbPP84TViq3QQKGQmmDY4TnvhiuSlx/aJvCQQQNu3IZuIg4nBF2EJtQQXIZlRHxbAk4TmONbgrLLih+WjmqCv6yXbJSrSBt9nVFSPnYrknq51jfYuz2jMMyFHK+Wfnjio70+ihYo+LbN3g6WAfdCYWckKRrt8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area east. Turn 2 set type guesthouse and asked about expensive. Turn 3 changed type to hotel (explicit request) and set pricerange cheap.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 186,
+  "out": 254,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000169,
+ "latency_ms": 2348
+}

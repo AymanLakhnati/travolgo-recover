@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"can I get the address and phone number for them.?\",\"lost_revenue_mad\":0,\"recoverability\":12,\"summary\":\"The customer asked for the Cambridge Belfry's address and phone number and the bot never replied, though the customer had already said they did not want a booking.\",\"reasoning_steps\":[\"Customer wanted information on the Cambridge Belfry, not a booking.\",\"Bot gave a vague internet answer, then pushed a reservation the customer declined.\",\"The customer's final request for address and phone got no reply at all.\",\"Total silence after a customer message beats missing_info, which needs a vague or wrong answer.\",\"No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 MAD.\",\"Recovery is unlikely: there is no booking intent, though sending the contact details could build goodwill.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "slow_or_no_reply",
+  "evidence_quote": "can I get the address and phone number for them.?",
+  "lost_revenue_mad": 0,
+  "recoverability": 12,
+  "summary": "The customer asked for the Cambridge Belfry's address and phone number and the bot never replied, though the customer had already said they did not want a booking.",
+  "reasoning_steps": [
+   "Customer wanted information on the Cambridge Belfry, not a booking.",
+   "Bot gave a vague internet answer, then pushed a reservation the customer declined.",
+   "The customer's final request for address and phone got no reply at all.",
+   "Total silence after a customer message beats missing_info, which needs a vague or wrong answer.",
+   "No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 MAD.",
+   "Recovery is unlikely: there is no booking intent, though sending the contact details could build goodwill."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSkgoKEAgkGAI4AUIIdGhpbmtpbmcSDIO67uLIFvBWbHLJphoM+b3GpQZHCXkGj9f0IjDN0n+DsXj46zTowrgNlojwqcAIZ3PHD/bo04Kso7gP7+zfn5Tb+8/ooBeFkHUGbZ4qrwnEeC8vNPr1S2M2vYMI/tDt1hb/yr1bLOSCIK9ehuNzkwVuiVJ2GU0xnXjR5xyJVjWQ+QijcB8ll/PRMiEkwc5Fs5lXqdWANC/RhEGb3RWzkK/41nqFy1grGltafeRqHpf5VndV/s85EPeGlT/qcPuoXNvoNTon48sYdSziYwjopBKapGYzzydHSiXFzDY9XkHxQSDbaVnakjqvlAp3lm9dZvnsvZ5itmxgkENJiYbivN5Df4o1PciHU50RvaXtHeb9WyaFmscN06TlCbzBOFdzWQgvXYo2Ozg0Jiibo2ptM9zFZ7QbkFsV24RQPwoHHKuhPnTcZqrRTCZO285ufRjkB5csOTxvFmJY2XKjuIoZ77Nk8umCWbiGoZ86+oBKi4T4jUi5Ouphf0RWdm0btQS5f1AiKtjuxmDHpbUeUg1ejJOpOnjK86Ydq4F1ltXHHJPhSxJJOmMGdmpudEZsUja59tOqQ1gFarMu+2aWwJeqGawfP/i5frzu/QyBFVh/P8r9r8unHJXB5kD8jUpKQqtUDQCjHUVsDWNmqhj9ahfyJrw18gTH70DVHoqa9gMtOJe5g7GSIGAcPf26xqEJCCyfBL+d33Mm5MSuVsDm9qXjUuwwyIuEJwDMzwQLpej6F2Nh5H0P+vfX012HtSLy5h97jgd/0yEb7Dlhi2JSLaxaJ1T29LKrCQDnMzdpFFpUiidotsV3G6KeE4AQujkVbOITi9d6TS8/tei1d7SzgifLo71PbUbhS3R0uYBgJyzP/8Fs6RLB/kyUZsuoBad9v6KouSwmAnoDMxmlRI3PJtJo2zYjCdomf2mzoPb5FKwGd5HeNTXNKBrj2SoBQwtX+yMsD4Al4CuU70OG1BfDI645EMxF5WKYmwKFVP1Vxo7eSJFrBsETzNzmPGY8qxxAn6qPMKck8/ocBVxO0Np0ioDawxHBYMpKAoNR1zV/asb1zt8jAIxw3xaAx1zw4fcI5CWk+kZBj5pUpzy1+y5q84K+GV9Pd6hmWNCp1sdVwECuOaMaycpg9DaT01dZNDYW4rhe5H6rkzRw2XhjYSdDQRAN+JjfbgNzJUYPJyb8XMRJPdnDW87l1/T7ROIovRw5St5dBdo9J5EJ73K8DafSpQARbzkQ4SzjCA6kwGFRyNqB2ryp9N4K9jwuor6LQ+xSS0u7+TvJI/psnkDhkf//Kqe3GNaaPZfxxxQUq8SX0uQ2gJ8E72LZEIzmqEwa1nmHUW4tK3tLAcH0nMtwQe9TL1hdL0LCzrQzuFr9T/hp7wtrkTJUouBRMznBRpgNBWt3SyolbPGFWPvTPTk0TfZbxnMIGYDI56CWk8otBjUV536+w+BIjofTTnQvn7jkszYZJRZi5emY8JD7xZFuVsSJOZ7wIq5XDycF7fXLYmw4EaVvvPHQ+4kXaXwqbH78mGEAejj8Pd6ghbDjC8bKDG5f2YXoaDRAgJplz6aHWlRw1W/SAYqCeuBkbTcLd+y54zJguuUzNGwTNMNOvYmLMUYgeR7ejPlNq84SHzYEHB13gJXB53sjvz6FZjSlCHnuWFP2TKZeWSRjWbKsTCNRcQRNbNqsZHGatAyZGbtfNYcpPImZyxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"can I get the address and phone number for them.?\",\"lost_revenue_mad\":0,\"recoverability\":12,\"summary\":\"The customer asked for the Cambridge Belfry's address and phone number and the bot never replied, though the customer had already said they did not want a booking.\",\"reasoning_steps\":[\"Customer wanted information on the Cambridge Belfry, not a booking.\",\"Bot gave a vague internet answer, then pushed a reservation the customer declined.\",\"The customer's final request for address and phone got no reply at all.\",\"Total silence after a customer message beats missing_info, which needs a vague or wrong answer.\",\"No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 MAD.\",\"Recovery is unlikely: there is no booking intent, though sending the contact details could build goodwill.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 264,
+  "out": 540,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.033166,
+ "latency_ms": 6030
+}

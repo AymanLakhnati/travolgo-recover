@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area to west; a casual 'I need a hotel' does not set type. Turn 2 asks for 4 stars and moderate pricing, which sets stars=4 and pricerange=moderate. Nothing else is stated.\",\"area\":\"west\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area to west; a casual 'I need a hotel' does not set type. Turn 2 asks for 4 stars and moderate pricing, which sets stars=4 and pricerange=moderate. Nothing else is stated.",
+  "area": "west",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlQYKEAgkGAI4AUIIdGhpbmtpbmcSDDDoYQDQi/kWLiwOuBoMUT9aIuYyWKSeOLZoIjCNj0p1RjXHvX6WZU9XPNUUe6TDUiIMLZ+QCXtaPAKGx/aaInqKFk+VuFlBS7ubDysqsgUdtusXGQhP9PYzxdw7wPi7KvJHYYRoyDKdYR+rCFCdjG8qkGP+Dn/w7NntWSLNRYgDoUqNhEyIxdhS8qkYXYE2xGT5uh0OZTIY9Mx3nVlNirDGXEnZe6+f14kaGbzmn/dFYGGi5PVV0FpbKKbkbOg7jRSbZKZTmOpHwi1PAUYRSUgOtyIcFrNNTzVSU9FSx3hYhKszo2k2iPU4fPsyMfi48x6846eB/8tE2eqKJNebJ565fQrkeqoC2SnuRcb7ynWQEq+krldxZy4VfTmJdRMZLc6zKgoogQEiTLciFCHD9dIkFfqM3AAQeOvnZCU4yb9rSXKOfY0xkWrEH+8XpF8d6NiRaDPgRg35sgLfcDXztiCRWDH9+/Quhmdm6Z8oF+ovfZUO2obBlFlSjNEcq55jDryfED++uVoPyYBXLtvI3KYwU9sC1sECR5yB501Xvsagv5SoGjUNYuriOtjyI2OxeRvQMuoTh3FE1DnbqXrGW0izmI4MF/PTLzPt5vF3J6a0+ev3qIR0v7q+I1aVTdbn2UssALWGbVXkjCUyTaMT6rJ6harsYffmdIoD2sa9J0RfdUf+RVq8SgoPGHq+JUpFc5QiWWkpZLo94t7iiD5pnUVDrnWyx6lUv37hGDrw1eL4beDz4zL5ijao0kIdGPeb8vJXaWVELlUSzFJQruleZO9XtsRREOPuSEzzbXuknIbWBDxUGnJHpitH8bDmA4L8KEXRY09YQMGsEwWHE0kJOyDaLcruc/ViWynSgNYAN3az6HXNTAJPGitc7h58cJqxGrbnbSTZXmbfYNCAl12qtR99VCpFpeHoC1JhJT6/3hUByPPSbk+OWyblCALdj2S10M4eG8e7ynbDbOpgX5ubxv5qgU36CE4S840afTFSPMdVaBppTiQwx8FTVpxmU7hTxIwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area to west; a casual 'I need a hotel' does not set type. Turn 2 asks for 4 stars and moderate pricing, which sets stars=4 and pricerange=moderate. Nothing else is stated.\",\"area\":\"west\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 111,
+  "out": 223,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000146,
+ "latency_ms": 1627
+}

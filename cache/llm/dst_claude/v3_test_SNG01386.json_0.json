@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names the specific hotel 'a and b guest house', so name is set to canonical lower-case name. No other constraints expressed; type stays null since 'guest house' named as part of the hotel name, not an insistence on type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names the specific hotel 'a and b guest house', so name is set to canonical lower-case name. No other constraints expressed; type stays null since 'guest house' named as part of the hotel name, not an insistence on type.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names the specific hotel 'a and b guest house', so name is set to canonical lower-case name. No other constraints expressed; type stays null since 'guest house' named as part of the hotel name, not an insistence on type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 47,
+  "out": 149,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000104,
+ "latency_ms": 1452
+}

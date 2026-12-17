@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 'stay in town' sets area centre. Turn 1 'pretty cheap' sets pricerange cheap. Turn 3 'cheap' repeats it and 'free parking' sets parking yes. Belfry was only proposed, not accepted, so name stays null.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 'stay in town' sets area centre. Turn 1 'pretty cheap' sets pricerange cheap. Turn 3 'cheap' repeats it and 'free parking' sets parking yes. Belfry was only proposed, not accepted, so name stays null.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsAgKEAgkGAI4AUIIdGhpbmtpbmcSDB1rSI0Ifx+2UPdSjxoMq3F/AAbDL0MF1iZtIjBzHMlX8pTNXFfQtwfQsSFTfG9UGowO4hKIso5QKRqPspB4UuUTexz4fUZFQerhnTYqzQcLJaJaX22w7ysqATeTlaMzePYZk2BF5e337nZJMhGF4LA39O8TrCUu7mBx+eL5SZ6Z/nY5jSuu0ZDuBd9K9pDq6yMnSFhfUAVNmj3b8F6rIeb//6MglCkdkr0CKw4kOsvEIImcY4mp5MIRqhrUp+ZWQqOwy+23lSbbwRdw5pGTI5J5NpZ/ZWwBwg9PYyRzbb12mUqUgbBNSE9F4GdTsQzi1LBRinqiRcCrxkGfyU7P6kH70YGCy/vnKFgYXW9TMuUqzn8LWVP7DV075MaIKuUPwLkphVaCenVhOkfZc+qStvquat7u5ewylkge3wLpAZTw0QUIgoN62jSbUYHAIzuu3OUyYLrmEnCID7sWLR2sKBcKUxI9QdcqAkkKhAP5nSAKo91OHEYAXMwIFkwH6YTDQjAe6BOlkILD1H59OblCKMUO8MdoNbcNyG2eIprxvN+FiiYL0bY/bom5cnOOSOJnAaETijpB1B/hogGLSDxgAaSunqYmTZGS5sbSFWvXxqCpC+GjAaDXsm3/1RMDIWB4vXpOrLwZvt47ru+thEDYwYEz7K5BO+jxiiSshUIO9VgwKZ5PNSyG3/fa/fHLpFYQlo8aEJPHPnZHj4P7wx3UkSu0YRfgxOdR03Qu6Vf1HCoEySLmTMnFf0ANmQ1STSWbXIgOt7RvvnRtMhhYVujUQDq2p5mmeasjNxhQPNKWxfiEaNLDIr+dqfTOhvqoxNAodMYqFrnZzAVPM6nHST3ZNpAe79JMkAXJabeRz/62kqCK1UqWUVMSdv5csWIi6jhBmYOm5mDQVs5CbI3e6oqRnnL6bHX5uWSw1rO4Mz1ksmkYCgCb322wP+2p7Fo0ZA3bCwRjXgyp15JWIryR6sZ1LVsMho+5c7ErAvEWGmtwsQgPRT/1sMbOVSOnxv4NlQ63tdmiaR/qbjryOTJcV/oqrDHkkA7FMv41ER9dRIQ8FSMjY3it9dvjj/fY4Ttqi/h2pX6aNYnVgOQXT1lBYPsNttoKB5zGYqr7JDYiYZLV7cOpV1j2AfACAr2iJ4+iW93/9QnhImffcqr+22g7zcdiMUxyp0yxx1ce2jizF3ZIpV9GjxVjTKLFK3j4DPa6qo5hr9aeAZwt280/rRN0dqgyqk0sDIOtXxayMGOv+Pb0FR3SAT8bU+4pIm04CsN9Pk7eB3gWWl7cIdr0UG7udEEd7OQ1y2716dmX5Nt68pS6WPqmROfPUy6UbpoHdD09i8ekRdU2Ga8keG/rgWy9LqODOhFWhEZp8QDbYl2SMre2diYJFme9CvhQNScH29w7GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 'stay in town' sets area centre. Turn 1 'pretty cheap' sets pricerange cheap. Turn 3 'cheap' repeats it and 'free parking' sets parking yes. Belfry was only proposed, not accepted, so name stays null.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 142,
+  "out": 333,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000206,
+ "latency_ms": 1984
+}

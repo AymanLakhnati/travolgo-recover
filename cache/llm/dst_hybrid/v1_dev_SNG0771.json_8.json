@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes. Turn 2 asks about cheap one's stars, a question, so pricerange stays null. Turn 4 books for 5 people, accepting Rosa's, so name rosa's bed and breakfast. Turn 6 sets Thursday, 5 people, 3 nights.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and internet yes. Turn 2 asks about cheap one's stars, a question, so pricerange stays null. Turn 4 books for 5 people, accepting Rosa's, so name rosa's bed and breakfast. Turn 6 sets Thursday, 5 people, 3 nights.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes. Turn 2 asks about cheap one's stars, a question, so pricerange stays null. Turn 4 books for 5 people, accepting Rosa's, so name rosa's bed and breakfast. Turn 6 sets Thursday, 5 people, 3 nights.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 540,
+  "out": 195,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 1455
+}

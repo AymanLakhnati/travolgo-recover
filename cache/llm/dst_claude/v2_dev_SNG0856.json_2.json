@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"User 1 named 'City Centre North B&B' and asked for help finding it, setting name and type guesthouse (B&B). User 2 asks to book that hotel, so name stays. No area, price, or booking details given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User 1 named 'City Centre North B&B' and asked for help finding it, setting name and type guesthouse (B&B). User 2 asks to book that hotel, so name stays. No area, price, or booking details given.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSygcKEAgkGAI4AUIIdGhpbmtpbmcSDCoUujnz5uN0ME6u2hoMdITklAAS8VTect42IjBOOeei5G5Xw3wC3HrZeFnXC4+9xxwlEtGPkNNNzieKpGSDWT3w+sjO2b6UdHSRZzIq5waFyS2Gdgokn8g8+wrvT441uGIitb6YjmWaOnu43+IBkMqcgnVXRke651fEWwaKy+1yJVveb+l7MLHo1lNDm5tEMBU6CmUw9JBawXg/Oju2wLnI+PnG8YziWUwHhken+h5VpN9ywuumlfr+AFDs/4LZsi7MDwzrUW4Ml35b9OeXZH44LAQxw4h7ng9k+D5Cg0bpT38j0+7RtAwDyCgHZw7ksmVaFBaC4BUK5lCURKu9TFIwTc3qdwAuFRtj1uB1IxAI7Ym2+ZzVCrJNklPrriRYouvbZiOkcDthvMLpwU3mhfvvBeur/iCTRaK5xRSMjuM3zqt1jHVfC/UCxFBD482n2VyJGeGYKof7ecUrEBg9lhnFtJRkfmR653k1GKePHrkxssYN4MMCbybyH8hyTTnWnCUH3pD4T/inTNJkgcI2NeFh8hEi6J8jFHOv9njK7ObR+GFc97yFqVrqlbEpHYLsikTH5w7TVUhRoNID0ubm91aSXHKPPIjXGd3q+l6CfU4tQPZIoQZL2p+GAFSPBTjs8MawEV95vUqBAKMK9+JIs7xBJGl4Gl2lh3IQg+datiuYDxstFXNF4tH3PIM3Uo6OoOr4gK+HfPTLhAeyz65Pvy2jd2jLj5jVdhD0+W4rGaBUZeoS/no/ZucbHgmEwCKA+0hIeKLX6LUIlnijqXFBxbh8GF+cL1sCMani0OSrmUntgUeXbAD1CqikiZJMjMFvmuv/4uO2TTaw8QgXP00UPCjhSkvmC6yoP8xmJfacJuXFkewJurkwtDjpS2pyS16HAkgjSdRhXwXtqcSJmrO4SvM8CtdZGY/56KR3Q1YXx74o/0jYDDS6eAPWIF8ltFiO959O34d1hhryyONkx2Lf4aTUQdR2LQ7J/5JcDsZlU0f/ECSOferXzKI7AXg3B98s6L4AxxMDYkKHK+IU/jbRaureUIL1OzYF/i2M7KKv6N6gL9RZxB2o9MpY4dbmWBBc8gR7L8FDq53Dq6CRnoYNp2gN7HQ4HNV26eXNNjlqJkaNf4j4zxN3o3SQxKIdOb/AYwtwd4Qa95MgaMv9fSr+C2smUwDo4e4ZJzqrM9gH5raMHMh/cV0iObX+L11vRKFo4zoiPrFg6TEC1kJ2q5jF5HJrneHQX4mxFcVxIOoYurIdTKN77DOjGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"User 1 named 'City Centre North B&B' and asked for help finding it, setting name and type guesthouse (B&B). User 2 asks to book that hotel, so name stays. No area, price, or booking details given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 107,
+  "out": 276,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000173,
+ "latency_ms": 2080
+}

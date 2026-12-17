@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asks for a 4 star place; stars=4 is supported by the rule span. No other constraints expressed; 'place' is generic so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asks for a 4 star place; stars=4 is supported by the rule span. No other constraints expressed; 'place' is generic so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asks for a 4 star place; stars=4 is supported by the rule span. No other constraints expressed; 'place' is generic so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 88,
+  "out": 128,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0001,
+ "latency_ms": 1336
+}

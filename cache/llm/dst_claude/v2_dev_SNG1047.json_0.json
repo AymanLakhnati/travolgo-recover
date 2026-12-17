@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set stars to 3, type hotel (asked for a hotel), and area south. No name, price, or other slots mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set stars to 3, type hotel (asked for a hotel), and area south. No name, price, or other slots mentioned.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set stars to 3, type hotel (asked for a hotel), and area south. No name, price, or other slots mentioned.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 50,
+  "out": 116,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 1402
+}

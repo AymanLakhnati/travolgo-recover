@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state checked against spans: moderate price, 2 stars, wifi yes, Ashley House chosen (ashley hotel), wednesday, 2 people, 3 nights all supported. Type not explicitly insisted on, so null. Cheap was later replaced by moderate.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Rule state checked against spans: moderate price, 2 stars, wifi yes, Ashley House chosen (ashley hotel), wednesday, 2 people, 3 nights all supported. Type not explicitly insisted on, so null. Cheap was later replaced by moderate.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state checked against spans: moderate price, 2 stars, wifi yes, Ashley House chosen (ashley hotel), wednesday, 2 people, 3 nights all supported. Type not explicitly insisted on, so null. Cheap was later replaced by moderate.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 602,
+  "out": 179,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 2119
+}

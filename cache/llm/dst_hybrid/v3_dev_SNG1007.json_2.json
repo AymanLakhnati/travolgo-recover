@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets pricerange cheap and stars 4. Turn 0 only says 'find a hotel' generically, so type should be null, not hotel. Area not expressed. No name, booking, parking or internet.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 sets pricerange cheap and stars 4. Turn 0 only says 'find a hotel' generically, so type should be null, not hotel. Area not expressed. No name, booking, parking or internet.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets pricerange cheap and stars 4. Turn 0 only says 'find a hotel' generically, so type should be null, not hotel. Area not expressed. No name, booking, parking or internet.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 204,
+  "out": 147,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000121,
+ "latency_ms": 1498
+}

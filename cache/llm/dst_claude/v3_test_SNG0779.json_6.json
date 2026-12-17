@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes. Turn 2 'as long as it's the type of hotel' insists on hotel type; area 'No' doesn't name the slot. Turn 4 names the Huntingdon Marriott, setting name.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and parking yes. Turn 2 'as long as it's the type of hotel' insists on hotel type; area 'No' doesn't name the slot. Turn 4 names the Huntingdon Marriott, setting name.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnQkKEAgkGAI4AUIIdGhpbmtpbmcSDHRqgaZmTMZ/P3Zg/hoMKtj+xj3FSG3tLKz2IjAuzhFbsUbFLEVgWYBA85JK+cjzp4WehJHW8gKtoAahE+ZXM7iYgy6QiGX27t3XmjAqughmq/MaxBpToGi1730ROpQQt7PFFjA6Stz3dhCumicrSncfmSuQgL4iK0sFguWIB3clLPVYYVpiwHJ4lmMSDHXgDjrWnbNjsykAnFk0OpJmCaki+XLK+M8IDXMOAOmPnNqp2dMYFO2/DWDJTSa+HATE0FvRi6BIO6Ftr3j76jQYFlrTsa6I56ycuDIvNnGdbvoQja1gIwXH+ltxAZwx2MPIooDXgUJpAqhkVEtVAL4+NPLZiS1rIg2mG85ASEPEqreMreSK8dpD4zF7/Qyf+WhAPzFt4l+QULt5tY3DdPYaIcCnlTMZKwvMZmoIveLAvPxVkncILIbg+kje1sMevxR3QuVSDbqH/2E1yM4gMQFKiONEqK0C+5jgfKTYfPczks5UG0hg0EyOJwUjIB/XHg9fYe/TQMf8X27CiZGuby1CTfjgJFVtRmlizO4fIDXlNoxbqd4VoOY7DQDKxvi81t13kVZe9IHWpBXQ/RdZ7XAJL2M+c4wMj9LoErlX3+4ydrMzLax09O3KbmE4aea80OFweC9y0h6XoZey8NuOx1N0IzRuTJa/9fj9gOH/NtqmdDyGhFmVyl8DbDsu30EYYn8H8/nye0dN/aZbJZnSXw6xaVyKJw2QjRh3uFMY69THEWA2/vDg0rLaclyitZ1Hx0DhHw4MSZbqO5JdZ6p3imoVwvP3z5sxugda1u4LrZNm+hXBEGPwRnm0BVy8S65ITBKC4pp03KElxMAERKK4Dmto3+aC8ATFxT0nTHawX1AkMCCyYugGFr2e4XAu6irLuoq9dxJNXdLoOUWMc+8XN6FB21wRugbsLBh6SggP7dVjm5a+TzshhUgXNfKFERTovcIcLLH01ZVul7U26TCBm2mXpqlLisrDX2I8URHQwdEoyzna7GT1R8r45heKyQMSPisMjD9I2vlQ56AZ/nnPdPEYEuk5KMO3vRbRvDHkl2jZOev0K8kVG9GZWmjpBQ++Agh2wwhuPJIR+ubt9xHryDy0LbwW+MkDXAjKmqPFuAQrZ+QQn+tyYaf26yEhxf99mnpRr4GAog0bifrFcb5Mvl6jfkZdl7wRmIZYc2yUksWinQyZ0QpPiItqlpOOU6EkJKTcwHvwjasH8s716zn7RBRASpz0yNuuFjiKHWRNuiLF6g3K808CeCUpYGJfszN9Oero1lZTssaBQ5SSIt82i1hRcmJCNiYFh5p0zzOzNslg5dEh1jP7wvDctwjuy11BOh3StEpHbxlvIcffjHtIgGSGhpLPRFiwQbZTLKGppVmf4itKDxhn2aeeAFTSfnRUBIqJjY3xuD/QY+s+Ei/DiXGRDdF6aoZkIe4TPyXjXdZwmvC+cObY/p8G22sBBLij1HPM4+Mb/AvHcYDktvThc0KEEb/eTtn0TdTgPC6V2W4qTfV2AXaZvDfuVwgPWk3h5YauHFVVIPCTraTMWRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes. Turn 2 'as long as it's the type of hotel' insists on hotel type; area 'No' doesn't name the slot. Turn 4 names the Huntingdon Marriott, setting name.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 226,
+  "out": 388,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000242,
+ "latency_ms": 3152
+}

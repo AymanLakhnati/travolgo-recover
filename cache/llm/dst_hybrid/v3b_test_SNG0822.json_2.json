@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user set area centre (coming into centre of town). Turn 2 user set pricerange expensive and stars 4. Rule values are supported by cited spans. No type, name, parking, internet, or booking info expressed.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user set area centre (coming into centre of town). Turn 2 user set pricerange expensive and stars 4. Rule values are supported by cited spans. No type, name, parking, internet, or booking info expressed.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user set area centre (coming into centre of town). Turn 2 user set pricerange expensive and stars 4. Rule values are supported by cited spans. No type, name, parking, internet, or booking info expressed.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 151,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1297
+}

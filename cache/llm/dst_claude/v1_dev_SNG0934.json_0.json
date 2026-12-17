@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set stars to 4 and area to north. Type not specified as hotel-specific; casual 'hotel' alone is not a type constraint. Nothing else mentioned.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set stars to 4 and area to north. Type not specified as hotel-specific; casual 'hotel' alone is not a type constraint. Nothing else mentioned.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set stars to 4 and area to north. Type not specified as hotel-specific; casual 'hotel' alone is not a type constraint. Nothing else mentioned.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 44,
+  "out": 129,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 9.2e-05,
+ "latency_ms": 1873
+}

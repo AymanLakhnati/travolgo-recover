@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets type guesthouse and area east. Turn 2 sets pricerange expensive. Turn 3 changes to cheap. Latest turn corrects back to expensive, the newest value wins. No name chosen, no other slots.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets type guesthouse and area east. Turn 2 sets pricerange expensive. Turn 3 changes to cheap. Latest turn corrects back to expensive, the newest value wins. No name chosen, no other slots.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets type guesthouse and area east. Turn 2 sets pricerange expensive. Turn 3 changes to cheap. Latest turn corrects back to expensive, the newest value wins. No name chosen, no other slots.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 276,
+  "out": 160,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1393
+}

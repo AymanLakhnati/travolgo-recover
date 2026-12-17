@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet and parking to yes. Turn 2 set type to hotel (explicit insistence), area and price left null. Turn 3 accepted gonville hotel, setting name. Turn 4 set bookpeople 3 and bookday saturday; stay not given.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet and parking to yes. Turn 2 set type to hotel (explicit insistence), area and price left null. Turn 3 accepted gonville hotel, setting name. Turn 4 set bookpeople 3 and bookday saturday; stay not given.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS7gcKEAgkGAI4AUIIdGhpbmtpbmcSDJXyc2pSAX26c0mgMxoMt+QeCbRD1b3DxT7SIjCotf6gd7GqD164B9z5Ll1DEcKznXOYvDR7y0h4O1/it557aPoe5LjynDl47y7OWy4qiwekZ78Tdr/U3MBBGwv9UhSLgMk0sMSqIMUbx0LXMzLlHzbJfyJclyPskoOCixiFuZMpHp/2UxHuO7PhjAgmyiDYi1vEq7WZxM103mGonlnP73PyjdknI08sEA6fJN4h3dFDE/jc+A3ux85cLlWQXgwU7SiZ8WOxXc4srKwk+p2CNTDQ46wogPGTu3RMadQWcQkWv05r+hS41ePVPcW0WbVryIFpnzBZlH4jFeY5GMoLnRDwdjUIAXz72SE+o3Ahsw6ufcqgJJ/FHEtLuHRSPLWtOaKMrUTmJR6jq9/hmChYJEN5wYXlYLQeuAiVC+Qd7ADeyn25niHvB+sG2bkgaf0bQ2KoskqGKnsJ4oEzE0NWrQCti2C2fgICoWLq+0ldLHm3IFUPVJ8ehmv29jVEWSv8aYikyd9Y/akk/5uRoaQpHb9POq/gfdgB9ZWNmyURC8GE6lswDewGwcEbT4as4nqU5e/cN5E8tLAAnvrQmc6FxP///ivmzFVsre7eVm8kSshH8AZ78QMqdYvUCexrw2WJUzu6Lg+uQi+YbhYtNKZvgfkLPE0EwJExrLmMcw8LrJebNUwy36nTO6HFpd5YdTzs+lr/8994gHVjF01ZLLsNgu6vVYHrkXALDdTGPsLSaIdG06beuEPaeI97RRzBYqztlp81DMOY4wApr/Tj8ttYtBxinL8lHKOgszPXs5dGBb382+zyrFPDeaxosKfp5JK19DtAg1Dl/ig6xjNuVDL4ksIM/SuSgW0P9m2Kivzm6PRFXWg9sjoAHmhRKaCUb3NgVisNnAJSt1D86fnCQonxdZQnjEwiCceCCu5ozm4gWSVVVDGCPVhUWUU8u0c8bK7QZcQrhz/eV2JmU9Js6azx5e4OTLXPIQbl7gZRxvUxjzyT3/oKdxFE+GL+8YLuOFekqw63bB/dSFTRPNgXM0oMksPC5pMk2j4/tp6SHJZ8MVMsZVx6PqbXZjWHI0tnOLoyAgb2+gTTecMuhqEPgPLEbMEcjrmnmRKISQZgHBsYzR7pZthE16gA/mUHlAkYS3F2DkMmCj8q0/5LzvzhU/aOQLFpcmc2UlvmWn6IEjOWHEkqd28JrycMsz9f9YOWzTiFKKaRoSnDahoHVSTBRIAR/Ns2QXEZ9VC8m75q9P7dHlFGrCDTuEmBtYvNTtAJgWfYZ/BBuVLLzsXhlJbyHEykd+ttGI77e+9lO4haGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet and parking to yes. Turn 2 set type to hotel (explicit insistence), area and price left null. Turn 3 accepted gonville hotel, setting name. Turn 4 set bookpeople 3 and bookday saturday; stay not given.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 205,
+  "out": 324,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000208,
+ "latency_ms": 3518
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and stars 0. Turn 2 asks about free parking and wifi, so parking yes and internet yes. No name chosen yet since system offered two hotels without user selecting one. Rule values all supported.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and stars 0. Turn 2 asks about free parking and wifi, so parking yes and internet yes. No name chosen yet since system offered two hotels without user selecting one. Rule values all supported.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and stars 0. Turn 2 asks about free parking and wifi, so parking yes and internet yes. No name chosen yet since system offered two hotels without user selecting one. Rule values all supported.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 247,
+  "out": 159,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 2017
+}

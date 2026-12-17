@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state matches user turns: 4-star and moderate from turn 0, guesthouse and north/free parking turn 2, Acorn accepted turn 4, 3 people, Friday, 4 nights. All supported; keep as is. Internet not mentioned.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Rule state matches user turns: 4-star and moderate from turn 0, guesthouse and north/free parking turn 2, Acorn accepted turn 4, 3 people, Friday, 4 nights. All supported; keep as is. Internet not mentioned.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": "friday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state matches user turns: 4-star and moderate from turn 0, guesthouse and north/free parking turn 2, Acorn accepted turn 4, 3 people, Friday, 4 nights. All supported; keep as is. Internet not mentioned.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 526,
+  "out": 175,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000167,
+ "latency_ms": 2217
+}

@@ -8,6 +8,7 @@ from ..config import settings, ROOT
 from ..models import Autopsy, Conversation, LLMCall, Triage
 from ..schemas import (CITIES, LANGUAGES, ROOT_CAUSES, CostSummary, EvalReport, HeatCell, Kpis, Overview,
                        SankeyLink, SankeyNode)
+from .datasets import MULTIWOZ_NOTE, MULTIWOZ_REVENUE_NOTE
 from .revenue import BANDS, band, lost_revenue, recoverable_mad
 
 EVAL_PATH = ROOT / "data" / "eval.json"
@@ -43,12 +44,16 @@ def cost_summary(session: Session) -> CostSummary:
                        p50_ms=int(median(lat)) if lat else 0, by_task=by_task)
 
 
-def build_overview(session: Session) -> Overview:
-    convs = session.exec(select(Conversation).where(Conversation.is_live == False)).all()  # noqa: E712
+def build_overview(session: Session, dataset: str = "synthetic") -> Overview:
+    mw = dataset == "multiwoz"
+    convs = session.exec(select(Conversation).where(Conversation.is_live == False, Conversation.dataset == dataset)).all()  # noqa: E712
     tri = {t.conv_id: t for t in session.exec(select(Triage)).all()}
     aut = {a.conv_id: a for a in session.exec(select(Autopsy)).all()}
-    # abandoned: pipeline's verdict when triaged, else ground truth (pre-precompute fallback)
+    # abandoned: pipeline's verdict when triaged, else ground truth (pre-precompute fallback).
+    # MultiWOZ: the text-derived label (system booking confirmation), see app/dst/outcome.py.
     def is_ab(c: Conversation) -> bool:
+        if mw:
+            return c.gt_abandoned
         return tri[c.id].abandoned if c.id in tri else c.gt_abandoned
     ab = [c for c in convs if is_ab(c)]
 
@@ -94,7 +99,9 @@ def build_overview(session: Session) -> Overview:
         cell[k][0] += lost(c)
         cell[k][1] += 1
     heat = [HeatCell(city=ci, language=la, lost_mad=cell[(ci, la)][0], count=cell[(ci, la)][1])
-            for ci in CITIES for la in LANGUAGES]
+            for ci in (["Cambridge"] if mw else CITIES) for la in (["en"] if mw else LANGUAGES)]
 
     return Overview(kpis=kpis, sankey_nodes=[SankeyNode(name=n) for n in names], sankey_links=links, heatmap=heat,
-                    by_cause=by_cause, eval=load_eval(), cost=cost_summary(session), source=cache_source())
+                    by_cause=by_cause, eval=None if mw else load_eval(), cost=cost_summary(session), source=cache_source(),
+                    dataset=dataset, revenue_basis="assumed" if mw else "quoted",
+                    revenue_note=MULTIWOZ_REVENUE_NOTE if mw else None, dataset_note=MULTIWOZ_NOTE if mw else None)

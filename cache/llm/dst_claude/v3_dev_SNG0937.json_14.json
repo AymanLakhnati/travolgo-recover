@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange expensive, parking dontcare. Turn3: internet yes. Turn4: stars dontcare. Turn5: name huntingdon marriott, 5 people, 3 nights, Sunday. Then gonville, lensfield tried and failed; latest user asks to double check, name stays lensfield hotel as focus.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: pricerange expensive, parking dontcare. Turn3: internet yes. Turn4: stars dontcare. Turn5: name huntingdon marriott, 5 people, 3 nights, Sunday. Then gonville, lensfield tried and failed; latest user asks to double check, name stays lensfield hotel as focus.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "lensfield hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange expensive, parking dontcare. Turn3: internet yes. Turn4: stars dontcare. Turn5: name huntingdon marriott, 5 people, 3 nights, Sunday. Then gonville, lensfield tried and failed; latest user asks to double check, name stays lensfield hotel as focus.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 496,
+  "out": 206,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000178,
+ "latency_ms": 1625
+}

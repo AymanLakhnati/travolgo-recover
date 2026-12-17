@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes. Turn 2 set type guesthouse; 'not important' leaves area and stars null. Turn 3 adds cheap as an alternative price, so pricerange becomes cheap.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and parking yes. Turn 2 set type guesthouse; 'not important' leaves area and stars null. Turn 3 adds cheap as an alternative price, so pricerange becomes cheap.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3wkKEAgkGAI4AUIIdGhpbmtpbmcSDBCHAIvCINmRtLVJbhoMTsW9klzUsCzyY7LyIjB5T2EBgF6PPpZfcSJ5gIgyPnTP3jl36ZRwtuGpQwuqusfALjgca3QROnYTfzwjYwkq/AiVK+9/hjQ6hxKuEWT3nEhgvFdCkjqMqUuK8Z9zK9QctNJis6YFB+XHW50RRt96O3a7nfFhoOxwigWHNuopKNFhOgsMyfK9QbRjgbtNRb/YfNf2YHQ3KIWaY+NNkwBEB0/w9KqBbQxwTADtKm+rFLcx3BD6bs0mr4AR/RMa1pUQ6aIKvnp4tPmCCApZanzMLXFF2A+F3pIYq9LaSgCFpJQ4Y92ztUX9Njv+4pWzP0LL5M6TBhBNJjvnYzOnw5QFGWlmAn8KglHwL4ft9j78b3+TQpLdXPi6+Pw5JRlWXoYoB7zbwmpCL902v29ARuJ71d33UCLF8VYhmKSsK5G9KTgIBgbqUM8SL2HX0QNAtHs/UU+pGQBqhyboMGikuKpySC5DkXsKk4Tk6ZPpXZd78OO6jBFKjQOTtFkJE2iP9cxWQ01lculykbW2dGgEqQNN2TTNPV7PeSMRRL1XQ4I/+jp0oXkyPCHeCcTH8MyQClqCwIh66CRjH4CumVrcjYYUoXmkFjBc7RUJVoCd3H06mhhT+mWbwaXqB6UVGOwlD7K0snMpMnvX6SBbvw+tkqbnPuKr3Xj39nOiKFiSD2y2MF1iE/+b0xU1VU8tEl0/3c97tjSfdZAZKqaJ4YxJ/En6OjaHVkchC9ffarnpcFSuGGayH3cwCfPdajxE1ODW9UyoxQRPXxYooC0UhZFCxSb51GGWgfKDO8fZQ3/1xyPj8UePWARJBZwQKVp5XnxSktfrJiLIqVgQUrE+Hfr9xAq/sf9t6uc+P5LiGu7UxMXoW68i7UZ22WZoibTET219gb4q8xk6eU3sVuEe4k1SUTgmdtVqmik4YLLAMH4S27r9tdkQK+tZT6/nP3RRboh8uMr15SUYSDdQjWvnd/Yvh/WddQLgVn+3jrWWblEVKFPHfRotxSzcq1EGDDAIYm5uV9UmI69pcu6LWVlpvT2b84MFNasirF43VhTzEtdtMDctPEYJ4yC6+j3MusNScGppXXJ7/13pEIXq82/9Cyk0tmAxi8/kpPq1q7sg/tOd94SGtB5mvfZ89TiEhlv+f9EJjwmnk7I1jeZWAkWoI50gPf+kdVhWKYROrC/twvlCEeyiu8632icYSLDjcPriFDL+x+y3Sm/ayMW1Q8VA/rloMnPvkjS/j+jGxVwOE8c34vq8aH4JQ4Ynuw0mGNBpIcGWfvJDoP6Z6+4Tz0Vf7kjI+M8RrqWl8F2nbbPcV+VIX+cOLeTsh1igZwWjWIhjRUz0uhKFbMe7Mk2OE4suXfj6f43SvKNOAccMmO59uKZjTvS64Xatta1eiGD7JxOdFSa/JQozSPl49ED6i6pJc0So9/Q48kQtbwshgZqMARwAMxyE4oDZjUnuvqDtM5HrzYoIov+6lr5gIZCV6mJEmY8dvyQ4Yk3CUTZDxO2o3QFRpyEkbp/s18r48WRew69PONFDUVDqYCHzPKeIB+G2z+CP/h7jTL8gJm2jZMmCGbNssHnzTCOQOOp21FoSJ3dJ3+na6eTF/wjzfhrOv9nd0/DfaxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and parking yes. Turn 2 set type guesthouse; 'not important' leaves area and stars null. Turn 3 adds cheap as an alternative price, so pricerange becomes cheap.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 177,
+  "out": 396,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000241,
+ "latency_ms": 2442
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area=south and internet=yes. Turn 2 was only a question. Turn 3 accepted booking Rosa's Bed and Breakfast for 5 people, setting name and bookpeople. Day and stay were not given.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":null,\"bookpeople\":\"5\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area=south and internet=yes. Turn 2 was only a question. Turn 3 accepted booking Rosa's Bed and Breakfast for 5 people, setting name and bookpeople. Day and stay were not given.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": null,
+  "bookpeople": "5",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSrAgKEAgkGAI4AUIIdGhpbmtpbmcSDOYbN4GtjQ1VYLa6BxoM8jHlWeCfURZnXo2bIjCNgpz+lb1tXOAIACzehh5MIqg2fy4C4u4iJ2xDB26Ri6EQGrQpYQ3sjKV3DVBNskYqyQfHla55YsBwdZhDvm5+il7XqskCo5LarFXQ/uxCt8ByFOFSdS5iTtqPM1XmUvKtbDPqIDu+w041uVZtK21yTrI+936mafZ8icdzNPiPUlWob9q6KSaQk19/xCzKG+LOz9nOROvFQZZmPCNvvxcakzlBb1I4xrtrGW0zJOPXbmrQW3qjHeRjcmKce61AHK10EhjxLQXYo/1XC7lEposefb6Yasiep1gaY/FE3VyJDQ75/volgyHGKtFH6+MZnDMYsgjrM0iKfcqbWIEWMGUeySvd0n9TsDdEDwKB0W0+AHToMgN8fy/qd8OFLVjztRBiVcX/G+BlT6n/YjubYyXNe0qsGKfB2ngyGsMKwXVFY2E5nZtPoPfQRJaQ+kkYq8Joi32SxHuIVNrUY56R5BcRTmlt+hOkmTWkDxorma/xLhbLZo+z/8kYBrhBvKtFthejPM0UTwUG7alPKZWUIfhqkEMLQ0FlydpJTRi0DIXNo4JS6gio4Q1iAX2OVdvxw/VNjMVAt6FSKsR12kbl9RP5KAvSgcp/+yJSAqqnTJNAMwysnQy89HZQbFF6M87JRu3YxtBNGoUVPW0W5wNGNvU6x+p171dUtG4ZjPRRoV8jUeHXVJ5oraLScFw8waQoNnLpSE6rajJ0aQ2A+82pr4XhHowqmaOJY+N6ZzBy+RIRixrsgj4SjBBA6Iv7HcbVymZxqd6GpXeDGEAoRHLyYnKKfL7NOPmgkrcx/v0yCljE3u5SunOUrgZjlf38futFibySPqK5emtyKID0Yy5C5BCII33IDV5Vy1Qa3/I2ljiEO/0tKL5xcLkOpTuAGLC49/2xu88ue3mmrqy+31twNUTdToe4tNXmfLIPFKog0iPIocNSHfVvLi3VWKP7yNrgul3o4JFjybcnIWGAexKxUc31CP0GDtAX8rojBl0VwUZDW2VYEGoGSrh/3kBm8K3tAC2BuyONZlLIojF7oRQ0XyRGuabXI0PfU0X+5XlOJQ+28nrlnMAwth7C3DsZmNBx9sjuZEE6XWRLUAEv9NEyHNMIEfnLg5GQ7RGk000BIHkuzRBQDWcBzYd/+ZtKqoSVwqoskpfbtfXocefv62O6AH4ruffQF5Pr3SLTPLiXgEp381eNpFn6DC/nucg0B60IFa7/8Dr/cuG3xbtRuobsfzCOrdzkm7pJiSW5VGITBYb8VsKQQtr0Wz7c4FJ821N/nkpDqJ/+W7dHV4wucL5SzOydbK6sdjuz31xG6JnYlW/5Q3QQtqQLcZxTK7EpTMirD3m10LM8E3G741Ie40IYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area=south and internet=yes. Turn 2 was only a question. Turn 3 accepted booking Rosa's Bed and Breakfast for 5 people, setting name and bookpeople. Day and stay were not given.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":null,\"bookpeople\":\"5\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 197,
+  "out": 344,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000215,
+ "latency_ms": 2893
+}

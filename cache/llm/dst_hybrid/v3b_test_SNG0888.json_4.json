@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange moderate and type guesthouse; turn 2 set stars 3; turn 4 accepted the Bridge Guest House offer and gave four people. Rule state is supported; area was never stated by the user, so it stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":null,\"bookpeople\":\"4\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange moderate and type guesthouse; turn 2 set stars 3; turn 4 accepted the Bridge Guest House offer and gave four people. Rule state is supported; area was never stated by the user, so it stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": null,
+  "bookpeople": "4",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange moderate and type guesthouse; turn 2 set stars 3; turn 4 accepted the Bridge Guest House offer and gave four people. Rule state is supported; area was never stated by the user, so it stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":null,\"bookpeople\":\"4\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 167,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000147,
+ "latency_ms": 1529
+}

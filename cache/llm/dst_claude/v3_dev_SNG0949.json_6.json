@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User1 set type guesthouse and area east. User2 said expensive (pricerange expensive). User3 asked cheap, then User4 corrected back to expensive, so pricerange expensive. No name chosen; no other slots expressed.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User1 set type guesthouse and area east. User2 said expensive (pricerange expensive). User3 asked cheap, then User4 corrected back to expensive, so pricerange expensive. No name chosen; no other slots expressed.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User1 set type guesthouse and area east. User2 said expensive (pricerange expensive). User3 asked cheap, then User4 corrected back to expensive, so pricerange expensive. No name chosen; no other slots expressed.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 276,
+  "out": 156,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1980
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user set pricerange expensive and internet yes (wants free wifi). Turn 2: area doesn't matter gives area dontcare; wants guesthouse sets type guesthouse. No name, parking, stars, or booking slots mentioned.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user set pricerange expensive and internet yes (wants free wifi). Turn 2: area doesn't matter gives area dontcare; wants guesthouse sets type guesthouse. No name, parking, stars, or booking slots mentioned.",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user set pricerange expensive and internet yes (wants free wifi). Turn 2: area doesn't matter gives area dontcare; wants guesthouse sets type guesthouse. No name, parking, stars, or booking slots mentioned.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 133,
+  "out": 169,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000123,
+ "latency_ms": 2022
+}

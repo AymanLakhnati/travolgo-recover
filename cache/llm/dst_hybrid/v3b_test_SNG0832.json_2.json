@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area centre, pricerange cheap, and 'hotel' is generic so type stays null. Turn 2 sets parking yes and stars 0. No hotel name chosen; user asks for a different option, so name null. Rule state is supported.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area centre, pricerange cheap, and 'hotel' is generic so type stays null. Turn 2 sets parking yes and stars 0. No hotel name chosen; user asks for a different option, so name null. Rule state is supported.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "0",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area centre, pricerange cheap, and 'hotel' is generic so type stays null. Turn 2 sets parking yes and stars 0. No hotel name chosen; user asks for a different option, so name null. Rule state is supported.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 267,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 1731
+}

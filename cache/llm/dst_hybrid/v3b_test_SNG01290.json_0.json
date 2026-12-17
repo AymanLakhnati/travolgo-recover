@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 states 3-star hotels and free wifi. Rule engine stars=3 and internet=yes are supported by the spans. No other slots mentioned; keep rule values.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 states 3-star hotels and free wifi. Rule engine stars=3 and internet=yes are supported by the spans. No other slots mentioned; keep rule values.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 states 3-star hotels and free wifi. Rule engine stars=3 and internet=yes are supported by the spans. No other slots mentioned; keep rule values.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 135,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000107,
+ "latency_ms": 1819
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked for info on Huntingdon Marriott (name set). Latest turn sets bookpeople 6, bookstay 5, bookday saturday. Name accepted for booking, so name stays huntingdon marriott hotel.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "User asked for info on Huntingdon Marriott (name set). Latest turn sets bookpeople 6, bookstay 5, bookday saturday. Name accepted for booking, so name stays huntingdon marriott hotel.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked for info on Huntingdon Marriott (name set). Latest turn sets bookpeople 6, bookstay 5, bookday saturday. Name accepted for booking, so name stays huntingdon marriott hotel.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 149,
+  "out": 163,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00012,
+ "latency_ms": 1641
+}

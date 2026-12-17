@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"hotel in the north of town with free wifi, 3 people, 4 nights\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "hotel in the north of town with free wifi, 3 people, 4 nights",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"hotel in the north of town with free wifi, 3 people, 4 nights\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 342,
+  "out": 54,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 7.1e-05,
+ "latency_ms": 958
+}

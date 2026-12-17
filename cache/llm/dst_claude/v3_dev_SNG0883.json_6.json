@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and type guesthouse. Turn 2 set area dontcare. Turn 3 changed pricerange to moderate. Turn 4 accepted Archway House and set bookpeople 7 and bookday saturday.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and type guesthouse. Turn 2 set area dontcare. Turn 3 changed pricerange to moderate. Turn 4 accepted Archway House and set bookpeople 7 and bookday saturday.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "7",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS0QcKEAgkGAI4AUIIdGhpbmtpbmcSDFtBnrffaIEBum/pMBoMGZi3zYuSoSzPCSPkIjBeoKU18uDY8ravgb9UVA6kdJVpqABNP4LZgOhrAO4QH3EawXrSj93gIceDyv7No3oq7gb38VajW0ngg2ryOZi8EHO3fBZtBB+x0ObQaIUaTYEpxtPRd8Lp+8zSZgyV6e1ke218vuJs28T+YRw87KDhr+n6jw8Rsl6PZw5GvTSlh6siW17Rc+6IhEKWf3UZW+g4kK7dNvG6d2pyiTsgos4NyZtrGNAsZMecSXNlkXtxOxbpe6u4GFkP8eaxLz2lx8NGy5e92NrBbq7VS0Gff5kMdnFd9nT1I2fb1EXfxYpParsjDPtqBstpnuXgA9ngLVA7CYIe2ylKas7MvPNjQu9tdXV0Ne8vYmr2Sy3QEnKueoyITSQGK90jgcXYwg0qfhXyxo9wXiOhIh15TyvZ8bEUjEKAxPmqQECd/bPVh9g+G68/CNLtpwC9wzKbLgcT9h4egZVy0kJNofg4NO9pH44rzqaCI1Xa0WotD7XmYKTzPB7yYF0KQuT7LJ0fNZ+KtevtOLUQbCa2Y2Z2v6WaEbMPgrGpDJVNXGo6ysmCd9neGNw1vdWLGHT34LLdZR7AENu/0iPSRoRID1OmQQkhM96UXsDefZebOBVu9v/S8Vq0h4f/mr80cIOSpN59iTc3ZQ1M+swWFCTPRHi3zKbteddazJ+j+l3638RDfznfmJ757lPBjXZcUr4mQnWhUpbRYDEI1bsQ4u3jCP05kAeg4X0NA7ghpwudJvC7ZIMzmQgfTnxUpMhwYVSuQoRwLAV7pJT3WdF4VnrQws+4jknNloJrhAyuto1G1J7dJZ0+J4/koChEPsQ8OEaGntfVRxsZrEh7mjnsXYyS43KwufY64rg4B4/Vjmlb3l2GWnUSCmuzL7rYmgWjYRGAlrrAYgASalS2hDSe1+ofPVKloN/EJMMPIpJsChkULF1tIIecyAYX0wIC+KJguEF601Y6oPNCExDsHiEab6WQmcxGrWoZK1Rq0K5F1Wb1LYjpdOFM8EkfaAA8dF1sKt0MjU7N42UOzWRBYDigh7ZcsyFz1HgMxqSXPRgSSSj+09fPUQXF1d1ySa1vIOH2cbBDOBEm/f2paP7sxbVqqUHU1tYPerI3l+SplaAWCelXjoQ4wWJ6T9MENdaeOh04BlxUq5dMaD4RS7dPHUrKz3XbKs8kCDhMlSlIyrT8hoVoXzaUumLkyZWBlFOsnGrTEYqa7S99i5B6dL+r/36fNVfPAUCsvD8KWrlFMxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and type guesthouse. Turn 2 set area dontcare. Turn 3 changed pricerange to moderate. Turn 4 accepted Archway House and set bookpeople 7 and bookday saturday.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 248,
+  "out": 303,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000201,
+ "latency_ms": 2553
+}

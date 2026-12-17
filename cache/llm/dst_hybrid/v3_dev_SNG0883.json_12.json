@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and type guesthouse. Turn 2 set area dontcare. Turn 4 changed price to moderate, replacing expensive. Turn 6 accepted Archway House and set day Saturday and 7 people. Turn 8 set stay to 2 nights.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and type guesthouse. Turn 2 set area dontcare. Turn 4 changed price to moderate, replacing expensive. Turn 6 accepted Archway House and set day Saturday and 7 people. Turn 8 set stay to 2 nights.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "7",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQShQgKEAgkGAI4AUIIdGhpbmtpbmcSDACfeT4OhTPKPGeXKRoMsp31TKam+yUANvOLIjAURqQKY1e1M40XpqzcUhqi/av9nzIP2Msgl6iKuQfeMujUrHocKQ5NhipCeHFvrjgqogeOnYsrwqpOEOpe3irvL6zhn+HRILIqbRhFtWjG/naY1Q+h91XgrDSi3rE/R25cJp8wFCHRq/Ri3k5V0t94E/5S+dO1pvU9sa3/UKxD4SE2rdv+a0HDAZFy+w4cT08kBTJ7KG7xpDXpgXDPRZXvREoWT31Pjbl2kH80yep0jhct/f6b+UhozxuxKFcnO1h0ie2/DLutPe/oRokfq0jNk5bU1p4vHLMGGYcGjy5D3je9zoz13rqlMqI0QN8oXCfWPLpCFQbdLvHbN4Hd+ELZB222h7oMlj8vvMBguUHDH6fBo6Q+5WYF+9Sa2+tLz79DllsscxinZ89C9RaQSlvzRZAeAfiPEkXke8w8t6CwlKdlLFAGYi2U1nV6XFG2++0RYlNy4wQoRDQiRKpNG7e6qc91UQ018v0bBrrOdfuO7eD72Zfx944P0yaC2sC1II1rUy6H59WtefN+TB2+gzXi3jVlbjHCvvdg/fichClY5rIRBSax7OmqjIfpEfR7xf1OJgzFIcotYuYRmgBd1X8vlinBq0avg9w9wKiphAXQ0FvxxbiOV4q/VOw/pWH/WAJuYecgUnk0NoRqsM78EoCY+E2ppmCF0RSpp8tQyoJDl3804CYSw+Qzmmwkb3zsWJhcTJky5ue6caImlvXKwcpcLTdXukAiPAQMGmH7GiUmZ61LrMYFEoNNQYGDzeHQiimK8XkUOKMbSPDqXOlyrawfteqDRgNpGD3+xxHnZ/hP4UwWXoKB9oGuld9hrcPfVgQ+nqzQlfs9irLs3tjM9gRopHj1siQWATEnYn8a0D8y9LYdD32rJIWg2xkFwAEcnkibImkD/7clq6H7ti9ohRtR5jt5k0Kdg2LK+oT+MuBBjKvtjFt+zV20DXc/46Hz3kJbdUsvS8PhBahgAbFcTQMUR/uvIl9P1pOUoBG40rbFhtACXc/swKU7HJWJjla/ZV2GxnbV0mwAVuN5T5HuisugIRRzdIVC0cO0E8xIh6d2ivHGlDreFTWzpXkBl8wPsSb7AcxpiNwZLFXIFN0o83iYC+35b0CXTnqL3pL15aNobjlVeyZtlFA6tM7GtzcF5Uz/Qz/czXcT0IEznzrrU8nLLdnhagSnrvlenN/lO1kcqdU/ocBrALYnhAjXbuZ6m0TXHlwPU7STlO1iq1YPivghbGQO5793uKNf0HjFlQ4fOP2aWjfpXqY1GYUE9+DYoDvps6BvsOmHvutvZwMHKxF2HEhcbF4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and type guesthouse. Turn 2 set area dontcare. Turn 4 changed price to moderate, replacing expensive. Turn 6 accepted Archway House and set day Saturday and 7 people. Turn 8 set stay to 2 nights.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 667,
+  "out": 338,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000263,
+ "latency_ms": 2382
+}

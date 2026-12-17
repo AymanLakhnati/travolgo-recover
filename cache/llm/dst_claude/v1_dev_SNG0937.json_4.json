@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set pricerange expensive, parking dontcare, type casual so null. Turn2 set internet yes, area dontcare. Turn3 set stars dontcare; parking stays dontcare. No hotel chosen yet, so name null.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1 set pricerange expensive, parking dontcare, type casual so null. Turn2 set internet yes, area dontcare. Turn3 set stars dontcare; parking stays dontcare. No hotel chosen yet, so name null.",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxQgKEAgkGAI4AUIIdGhpbmtpbmcSDDyM3XrG7sw587C4qhoMB12SQw8L1JbuJR+tIjDd3bhgE8kUKybUIfkfihAIeWUQQlcvNliRicHwBHwBQSC94O/8k33Mvfu5VrsjRgMq4gdINpebglZFAhY7I0vMqAhr2u4Hgz0kPZIWz2xPQtVN6UPxJPobJAvZg2+U61AKCceSlKx2mJ+70uHFnnQRNPjv2OCwv40BiitxbYB3Flj3eROG+zKDInWp7J0blWUVs7AK3FKEH2b5jNV2wpptW3KjRAa87dZlCekx44b/W9w9jbZaAnztRP1hwKEK324jPxNQAJzNli+7LJb1YrCta/946oxIPNNR9ytkxzFro9YDIEk6u9mJRqREJCGAN65vEuyTQ17zmBCTP72z9jlCdsnL4e+9l91OWBZw92hIYUQx3cT1fvrT5bbNFs3UeTrkxC+QCWLVpoL59Is/aAjHgTDIAY+VJZgoIWak9frLSDrueezMWCW5lRIzbcRfFAdouNgJn/seBDP0SX1Z/88VL0qHTExtAwv/NUqpF5o9kLtNYdNteP+OyuwvJilvtFQTqXsSvkXeKYBupyRqNGhhHA9AbL6W0epB0ZCZwuUa/bmzPKjexUXLdQSak2pI/AzUytNT29B6Dy6SllmHdCT2+G97YdIJQDHadnByIoWURksFI+G3yFtOQ4oL+ky+7R5i7NGDUBH4RCN+U+nI7Dg0va611IBk0q74WI6UNc22txDOxqm3UTs345FX/YVevVhMGrRakobjnaTbXv5X0O1YK5MqDUtqMaXlUzYMT3NeTxwV7Aofv8ECGfxbNZ33pa6mJhAHXJEh1kmIy9mYuENXqLZfjzElsFTXIksQZTbQ8QLk6KyHHuiUzoILJiQpKKNg0wA/hK/1KVUCDPrDkp9WTvNp47jDxkSpkQ3lsaaJg6j0F+knl2EmnoOZzE+7Pe5oigfWMA6uKaZuem3/zR4O3AR1PBFHlxPbWjFZ39t3WPG/9l4k09W1EypQAO6AGJvjrIg8uUUuNct1OmOkTsXFIJnS82AtzM2X0gI3JpZnbOHDdFo8pyXiqwSTgirKq+W02HzeAtAyAGie/fbKMhjRfx/bUK425Ya6KnFmn/vik3nJ0ZH9ZS6Y+IQCoZ1orRxnoKVCVDVIkwqYrwR9dwdJK6tap9oJggcihvhtxMJgwvy6C83I9CGMKAmsRgWW46ONmSA8MZcXmq0jqaoeHk0JIa7/R/u5SXKkQ98leAPop09U+/U7rGsfiAG3WuvnFZiVzoAHPiSgFHilpAtvMCt9qxDWcOe8SHfmBa1ga/IOSTNIizNjXQHDRqG/DffdEpH75w9iy0H9nOSBuN7xihW5Qt/H52Cwq4HySKpA/lHXGQe6RU1aqkTYEff+cHDeRVGtcYYukgO+zcW74e8S1LEmQIFn3cVImI/TN0ooMIya15N7LsWPGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set pricerange expensive, parking dontcare, type casual so null. Turn2 set internet yes, area dontcare. Turn3 set stars dontcare; parking stays dontcare. No hotel chosen yet, so name null.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 198,
+  "out": 340,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000213,
+ "latency_ms": 2230
+}

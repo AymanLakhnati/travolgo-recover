@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants hotel with free parking, so parking=yes; a casual 'hotel' is not a type constraint. Turn 2: area doesn't matter gives area=dontcare; price moderate. Rule engine values are all supported by cited spans.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants hotel with free parking, so parking=yes; a casual 'hotel' is not a type constraint. Turn 2: area doesn't matter gives area=dontcare; price moderate. Rule engine values are all supported by cited spans.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants hotel with free parking, so parking=yes; a casual 'hotel' is not a type constraint. Turn 2: area doesn't matter gives area=dontcare; price moderate. Rule engine values are all supported by cited spans.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 213,
+  "out": 165,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1545
+}

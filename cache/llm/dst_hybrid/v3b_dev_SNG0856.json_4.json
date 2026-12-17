@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 names City Centre North B&B, rule name kept. Turn 2 asks to book it, confirming name. Turn 4 gives 2 nights starting Monday: bookday monday, bookstay 2. No people count given, no other constraints.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"city centre north b and b\", \"bookday\": \"monday\", \"bookpeople\": null, \"bookstay\": \"2\"}",
+ "data": {
+  "reasoning": "Turn 0 names City Centre North B&B, rule name kept. Turn 2 asks to book it, confirming name. Turn 4 gives 2 nights starting Monday: bookday monday, bookstay 2. No people count given, no other constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": null,
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 names City Centre North B&B, rule name kept. Turn 2 asks to book it, confirming name. Turn 4 gives 2 nights starting Monday: bookday monday, bookstay 2. No people count given, no other constraints.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"city centre north b and b\", \"bookday\": \"monday\", \"bookpeople\": null, \"bookstay\": \"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 274,
+  "out": 169,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 1656
+}

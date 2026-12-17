@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user wants free wifi (internet yes) and moderate price. Rule state matches the dialogue. No area, type, stars, parking, name, or booking slots mentioned. The word hotel is generic, so type stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user wants free wifi (internet yes) and moderate price. Rule state matches the dialogue. No area, type, stars, parking, name, or booking slots mentioned. The word hotel is generic, so type stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user wants free wifi (internet yes) and moderate price. Rule state matches the dialogue. No area, type, stars, parking, name, or booking slots mentioned. The word hotel is generic, so type stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 130,
+  "out": 153,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000117,
+ "latency_ms": 2123
+}

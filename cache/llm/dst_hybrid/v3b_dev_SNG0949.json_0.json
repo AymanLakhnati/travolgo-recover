@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asks for a guesthouse on the east side. Rule engine's area=east and type=guesthouse are both supported by the cited spans. No other constraints expressed, so the rest stay null.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asks for a guesthouse on the east side. Rule engine's area=east and type=guesthouse are both supported by the cited spans. No other constraints expressed, so the rest stay null.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asks for a guesthouse on the east side. Rule engine's area=east and type=guesthouse are both supported by the cited spans. No other constraints expressed, so the rest stay null.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 131,
+  "out": 145,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1330
+}

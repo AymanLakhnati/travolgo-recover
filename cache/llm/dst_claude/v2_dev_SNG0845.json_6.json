@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set pricerange expensive, type hotel, parking yes. Turn2 set type guesthouse, area east. Turn3 changed pricerange to moderate. Turn4 set bookday tuesday, bookstay 5, bookpeople 5; 'either of them' is not a single hotel, so name stays null.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1 set pricerange expensive, type hotel, parking yes. Turn2 set type guesthouse, area east. Turn3 changed pricerange to moderate. Turn4 set bookday tuesday, bookstay 5, bookpeople 5; 'either of them' is not a single hotel, so name stays null.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSkQkKEAgkGAI4AUIIdGhpbmtpbmcSDHfUexvH5w3+DYtSBhoMkmB7wV9212StgqbOIjACe+ag13N2WZ2v3c49EyxhC/nTjm1fhH+f9ltKeVxePE9vNckws/4nVuk+hBIHk1QqrggnSrXJPVVeRl8LZ/aPkfZv8iOjbBdrKqExjkmkil+Tmcu0DEh5BOpeHplG1jtrYJX2gvLUHEpEOLIbhN1UUwET+Hm1nirlX5Mv9vw4wLYcUjC4GKjWS3e0HSfym5PcMx+0G7kBoUqlUAFWyxSsyxl27SjqIy+yF3ngF8Q+yY3YLLhhLjHW/sFL2fRZFLOjaUG4vqdZjvheUOJYY9+KpQNoJrdkjyRIIHByqjaJ9bew4SgEV29QFexca4wc7IKFa327iFGV4AlCH1n1T9GXKRLrcF6LNVrU1fJq2hOBle6J+CBhzNmXPWqr7eFMkU+9nyn4XImLF55qz5SaQERssZSUlcpkFHvcNuzlxHjymr6XUQHGHaQ08H0ZQhDqp1g0Jnl87Aw6zwPEE56aKBeYKv0QTvYbA8+Xb/+sFLox7oqTVylVi08txf3H8h0Jcn1FAaA2VLSdzXbYw/yOe+467ai3oQaFhcgDqUM5MATPdb1kkHT9H84RzQOHsjD4H6sk3AHoRAAnVZ5Sf6SIIEdG3ScRZnSycqAFz34ox9hZiHQ++dh5cl3M+lFjML+jpFZtJYthd0m219v9rJNo/37nz9MhAkCY2au0/1vTPESjcaFvuqhVUQesP5j5E0nSA0AP1alkfxjgC0fn0k4Bno3GjmUaycgeFoKD1wnongH+OyTi1yjI9PelgLdrkqxFo4Ke01PDp/w6pE+4rtcm374vOJQmQ390BGzfk494m4tu1iWz91J60EEYwwcKwrCEpqZ9Haa42R7fIS2O2I3y20oFiay1oHDI0PBQBONQgfcKGBVIls419F3Lew+/MkOtDPbMCCQdfs7E3U8lNj5buhL3Udj9qpfJYsZSkeDQS5vjbiDB4M9n7x9FxZ3nS2zNfEIKzoDe2O/nlL7Ju8Nu+v6pcdirC7Tjy8O0sFfck6yPaOvt66WxmBCF9OwIwnqOxCVD4Uwnk8l8jIjl7bWGeTqY5Bt9Dvk+CuU8mM9E/2eSiYi3xeEddpHSW64aFXh8mMwHGQ2wPawybY/llgAb6XgBDhJ0QU/KyWkZRRH+WaVqaH0X0WtHoXUg2xo3mGp2Q8IC/xtZSjcgxTOl/d5qQq8wBmv6UpoC3kwn1adGFAs9yW7CwIv4n4vNiDijK5ZGQSxemltoSLAS0bk8agc0+CrPPveJN28AagJHt7sMgQV0v+CssitpmihJyKY8WPSjFS/Uy27voXl8W6uDNubW8hWtDxiQWFNGa1Q5Xgx/yaa/T52xRqhvDpeVcC2yA4WZ6XOwsBR3fJSq3nIJZcrX81iX3vGC+yOZGbtyj1q0CrleqRFEyhR97LSu2redwWwUmeyH0U2qw9Zun3vXkRomMlpxpo9HzJrDBWGkcaHSIcIHuI32z5k/xX0ZfbzZU++g0KG4seor1zu1qFoUppfRRgDmHxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set pricerange expensive, type hotel, parking yes. Turn2 set type guesthouse, area east. Turn3 changed pricerange to moderate. Turn4 set bookday tuesday, bookstay 5, bookpeople 5; 'either of them' is not a single hotel, so name stays null.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 261,
+  "out": 404,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000252,
+ "latency_ms": 2380
+}

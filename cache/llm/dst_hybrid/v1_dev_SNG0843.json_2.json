@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse, correct. Turn 2 asks whether the hotel has free WiFi, which is an information request, not a constraint. Internet should be null. Weekend is vague, no weekday given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse, correct. Turn 2 asks whether the hotel has free WiFi, which is an information request, not a constraint. Internet should be null. Weekend is vague, no weekday given.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse, correct. Turn 2 asks whether the hotel has free WiFi, which is an information request, not a constraint. Internet should be null. Weekend is vague, no weekday given.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 175,
+  "out": 151,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000118,
+ "latency_ms": 1412
+}

@@ -162,7 +162,7 @@ def to_offer_dict(o: Optional[dict]) -> Optional[dict]:
 def lead_rows(s: Session, min_recov: int = MIN_RECOVERABILITY) -> list[tuple[Conversation, Autopsy]]:
     rows = s.exec(select(Conversation, Autopsy).where(Conversation.id == Autopsy.conv_id,
                                                       Autopsy.recoverability >= min_recov)).all()
-    rows = [(c, a) for c, a in rows if not c.is_live or True]
+    rows = [(c, a) for c, a in rows if getattr(c, "dataset", "synthetic") == "synthetic"]   # live chats included; MultiWOZ not
     return sorted(rows, key=lambda r: -(r[1].lost_revenue_mad * r[1].recoverability))
 
 

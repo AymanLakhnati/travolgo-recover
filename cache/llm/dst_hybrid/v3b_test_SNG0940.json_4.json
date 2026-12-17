@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and parking yes; turn 2 sets internet yes and no price range stated; turn 4 explicitly asks for a hotel, plus bookpeople 6, bookstay 5, bookday friday. Rule state is supported; no name given.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and parking yes; turn 2 sets internet yes and no price range stated; turn 4 explicitly asks for a hotel, plus bookpeople 6, bookstay 5, bookday friday. Rule state is supported; no name given.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and parking yes; turn 2 sets internet yes and no price range stated; turn 4 explicitly asks for a hotel, plus bookpeople 6, bookstay 5, bookday friday. Rule state is supported; no name given.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 414,
+  "out": 168,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000153,
+ "latency_ms": 1459
+}

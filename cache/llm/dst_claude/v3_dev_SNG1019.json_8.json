@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn1: internet yes, pricerange moderate. Turn2: type guesthouse, area centre. Turn3: pricerange changed to cheap. Turn4: accepted Alexander B&B, bookpeople 4, bookday thursday. Turn5: bookstay 5.\", \"area\": \"centre\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": \"alexander bed and breakfast\", \"bookday\": \"thursday\", \"bookpeople\": \"4\", \"bookstay\": \"5\"}",
+ "data": {
+  "reasoning": "Turn1: internet yes, pricerange moderate. Turn2: type guesthouse, area centre. Turn3: pricerange changed to cheap. Turn4: accepted Alexander B&B, bookpeople 4, bookday thursday. Turn5: bookstay 5.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "4",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS2AgKEAgkGAI4AUIIdGhpbmtpbmcSDLHM0xpINA4VuuVokxoMSoZzFuvhDij623apIjBZt2DRHF6JI71T08fObAeBJbUGwHbVnxhgQ+MTL0Q052sdIpbXML3ejLFoZMeNSyAq9Qf97ryEg7/6z2QyIoYHyRWZS1VPeaceV0aFvCQw9bWdyppxr2vonAk1jMGT++hCKat+4axLu88bW1yf9zVSxFBuFueITt/XmmtLR2v1FzOweG1uIAA0aTFXgPQNQjs1IOpRc8Yyk7VWJLLVnJ27YHVWkdNGBS5zQ5+RR7dMtZWakK4/nvv+BmotGMSWM0gdjgDSyriVvS3IPZyQpdyT//rdZEg4ynYVqKw9vO17aGTY+OcW55MGZzfwvi0yQrWPIf2Lgpsfu0ce5XBvDytsUeeYno6pgFNAkujvxhhaZyHRsV2c6k6obn6YTu6LaJtx6Oruf2DO/dPKH7xiXJti5gJgXirsmXFBUiJSugzFkQBPzeFOgjNPUiyp1oPxuTMP6IfOHCQwybkSqFiRl33id89+wRE4srEtbHwNgpKaQ6IsPu6ARRxmqJYtOjD2Hb7Y1dSAXrKxwJfVt3Tkq4orfCXOBNUvhgflM2NQGLkw54ndUbAGTTZ/OBsO+iZAu+I2w13icZjIcAswthr4yKzuA9GvlEKAqASC2MIt320J44AsCDlSUIbKBmDXHuGwEpBfuxP5dYMge19VWzcH/Z7GdKYSE55Ou4gCmHTpHDouEKERM6/OpagvQDRXD279Xm3lT1GZmriz+1MJA3RDihl63M9bbhFIubAz8j7z79cqHE1027Lopi+/neUIbm1RiCwR/aUOB01TeZDRow0FmmsjHqqHoLE/tMmiNAq6h7xLKQzX5mvaat4AjmNXC9QdxoPeFShLLKdVh7QQtRY5hD2KGV9t8cbJ/6rlYD3juoxGRVij+6X/Kq+vhgrHxF2dAE0EG+b1wuKyakEYdGz3wfsJayhXwNvVlk34NTszsfeDrsLJ+7pE5dcQduM9lxVfKGhM70NaiK3+TWgq1CxbHMGIiIA4iD5qeqmNJn/HYswt+AgUQLEnbD4lNrUSFyGmds+yjPa1q5MYAaPSGy9eeXWnKkV7hAKtMbvnF4O9GiVAkZ6n/Irgmi/pT9qBgBkv1rSKOqq8MAnAW2jCtysQu67BICGu9KDwwwJzGYdVvylKKz0Rm7JNNy8AV3ZhXAzVrQuqKDrC5jTQJa4f1QBWahrpXCv0tbXBabv02gWzlRYQ8GxgC7K1Arbn7oC+umWzCHTs3Yu1Mn29hPkx1kP/udd4/JnMzY/lhtzNKWIP7Ep/kADbaQTc3mwsTirgMyPa2xm8CN4n5dOtU8glbT1AYeafBzqusm1Gzb7OmSlJScpQGjAMT95x3fXgyBgC6cY4N1bghDi39Q281NK3Zkmyu8UfEO/Nb+HQraYlHXy7kKOg47CNNao3zlOaxxQ7nuF07ZYljVGGRBpu8RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn1: internet yes, pricerange moderate. Turn2: type guesthouse, area centre. Turn3: pricerange changed to cheap. Turn4: accepted Alexander B&B, bookpeople 4, bookday thursday. Turn5: bookstay 5.\", \"area\": \"centre\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": \"alexander bed and breakfast\", \"bookday\": \"thursday\", \"bookpeople\": \"4\", \"bookstay\": \"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 313,
+  "out": 398,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000255,
+ "latency_ms": 2778
+}

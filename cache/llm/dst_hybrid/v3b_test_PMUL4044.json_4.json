@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named archway house (turn 0), then confirmed booking it for 5 people, 5 nights, Wednesday (turn 2). Rule state matches the dialogue; no other constraints expressed. Final turn is thanks only.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "User named archway house (turn 0), then confirmed booking it for 5 people, 5 nights, Wednesday (turn 2). Rule state matches the dialogue; no other constraints expressed. Final turn is thanks only.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "archway house",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named archway house (turn 0), then confirmed booking it for 5 people, 5 nights, Wednesday (turn 2). Rule state matches the dialogue; no other constraints expressed. Final turn is thanks only.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 325,
+  "out": 155,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 1479
+}

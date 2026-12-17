@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap; turn 2 sets type guesthouse and internet yes (free wifi); turn 4 sets stars 4. Rule values all supported; no area, parking, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange cheap; turn 2 sets type guesthouse and internet yes (free wifi); turn 4 sets stars 4. Rule values all supported; no area, parking, name, or booking slots mentioned.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap; turn 2 sets type guesthouse and internet yes (free wifi); turn 4 sets stars 4. Rule values all supported; no area, parking, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 285,
+  "out": 160,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 2099
+}

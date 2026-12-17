@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars=2. Turn 2 asked whether Ashley has wifi and parking, which is information-seeking, so no constraint. Turn 3 set name=ashley hotel (accepted booking), bookpeople=2, bookstay=3, bookday=wednesday.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set stars=2. Turn 2 asked whether Ashley has wifi and parking, which is information-seeking, so no constraint. Turn 3 set name=ashley hotel (accepted booking), bookpeople=2, bookstay=3, bookday=wednesday.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSuQkKEAgkGAI4AUIIdGhpbmtpbmcSDBrPEPox5VUpIIIwKxoMRoZrPbzUfgSXM2d2IjDFRonTtBtapWTQIrAuvjmrspvjSSyiCRJ4cshXdMBVlDPqryNm5syi5tGWcApRzI0q1gg58NyD4PTOBDC8kbMTGIKYAyVZb6DOaFADMjFpFjPSwvUxhzrDa28N0AVpUMmMKm2I+cWjB0skmuCCfNUZJ/SNqcuDsUXD5zjruzsk+slrTdD/0M2wGD1H4FWUBmi3a/5A/KIEBBuThYAkZo/KC0aMc7zf398gGmCvYGXsg7bMRcDVyr2O7ySIq6BbeFcIG6HTt0o70jxT8/Jr6q87OlCZxEoswMNH6KlO8a8lx4bCSt/s5v6l/bOCbVVH52EhptAcUG7dEuFC3zGwpBSmp4pPEg3XgCcodK88+AB/Xe/dyZyL2uHNBnhD1ED1Cs6BdQ2Sgyol8FetG3DevSGkZ9O7+GjDsb6/sSPb7Mgj50npxJyVlcmebPtAwRSGGXQjiw213buru63huCDF9Upu6rSRhe0vbn6TgP6G5C/T8V8O4wFJxYWhwX7hRs1xAnUVhhll5+YQfRLwbcnuDFUyr6Pgx+L6n9T26mrjhKSTfFdobeuDSGqGI0T50frqtoB8vtMyvMa9HDXNzE1/cjvLgbCHDtjHHOlQAuRiFeHqn/uEJkay43R6xPuaX2sGwh7MNQMIBdzIHHcNhhSiLbBMbOrh+qJfzR8FmAyMmNsrFTnXeXtnC3Fc6keSdT1aG+JxO4QYQ8GzyWWGsXyXm7mjXqk4eUrwqPXPnoeyyxr8ccBdsCTq0wgwI7btWquwY4byjxg3OF4aojHimhUDtTsj7/Tj88YGOdpTCLWEh3Meh8cERwNrtLdIUvFWwwNTyvLp1ftIinqwF+X1ReP1YxypSM8ZSJ1is/2Ho1FXB/KBPJxxJSDtloG79CSn7ArdIO5eaLR4FaTXqnrSPZlUh2IlMReBnI9Ktnjq7fvDw93mrxsydKS+w1BpxeISisPVrskbGA6cZAroVKlWyoxzOFi2PVxrcbYiO0GTW6GvZyAZldkYJzVOGOBj31G12XgfL+rKXkUo/kMnmsJx8RGAsGMxmOtQP8j824YLFGohUI3RJsMVitSc9m6J6rMZ+5CEBIvXoIRwzk6q+LcHyvgL2O217I48uGAQi3P2cEDjD+rBX14GpSNlxkrCONpxDlG5lW6dMoyYg/4Ldp/yQo7xmRBO0Uw/m6taOYab3D+ejtUHx2NlEEgC0agrQHt0P/vVvTV91LkcsgBWMdmj3HNZO3fusTdzaPyB0utGpVDkmPqSVNdca1db/sDjDS+AbYJn5CG9Zsmz88zrNwHH6mJHVbknN/sgm9H1LJtwkSJBU3jXJ/5Mx7vuz2YY0/wx5AX+66qb6cDWDNhULK4qJd/OglNi7I8HbCwXWyvL1jgg8fTfr9+N3Q1GErrA04yAO6U8HHSl7AWzh2YSiuvY8Vf7+QCp/aNDQ4D0eV9Xy/dqtzX2Dna4BcA3auKdbEfY1+HsCzB/PQ7wwu95QcigYL+9Mh+1R0iLECJHq6yECTW1neaMkZFidiHkfwJFu2Tnd2XUQf58DqmDP2f8vRoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars=2. Turn 2 asked whether Ashley has wifi and parking, which is information-seeking, so no constraint. Turn 3 set name=ashley hotel (accepted booking), bookpeople=2, bookstay=3, bookday=wednesday.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 177,
+  "out": 404,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000243,
+ "latency_ms": 2578
+}

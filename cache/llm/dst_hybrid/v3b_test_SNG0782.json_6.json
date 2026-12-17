@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 4 and guesthouse type. Turn 2 set area south and internet yes. Turn 4 chose rosa's bed and breakfast, 3 nights, Friday, 8 people. Rule state is supported by cited spans; pricerange and parking not expressed.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and guesthouse type. Turn 2 set area south and internet yes. Turn 4 chose rosa's bed and breakfast, 3 nights, Friday, 8 people. Rule state is supported by cited spans; pricerange and parking not expressed.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 4 and guesthouse type. Turn 2 set area south and internet yes. Turn 4 chose rosa's bed and breakfast, 3 nights, Friday, 8 people. Rule state is supported by cited spans; pricerange and parking not expressed.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 616,
+  "out": 188,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000183,
+ "latency_ms": 2826
+}

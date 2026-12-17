@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange moderate and stars 2; 'the hotel should have' is generic, so type is removed. Turn 4 chose the ashley hotel, so name is kept. Area was only a system fact, so it stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange moderate and stars 2; 'the hotel should have' is generic, so type is removed. Turn 4 chose the ashley hotel, so name is kept. Area was only a system fact, so it stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlwgKEAgkGAI4AUIIdGhpbmtpbmcSDLfo3GJiKU1bAqlh3BoMke+CzLhJ7KHr1H3oIjA01DVzFBiOc88dVhaXumWY/6Gbe0iTTYmic8ujU4Z+IDKJvegTcAZEHqzAFVBCJBwqtAdBfVBPd5LXEMFpdLTyDtPWF7HEqEM7Mz/roLgS0iajWxtpsyAgdFQvNQ02Qvg0hXaem4Caf9Nf6XxrDx9tW+OgSZK3EeMk96SAFCCnN7HFjaxRo9cTjYJEYMSlOxIBkOlqhB2rHYDvHL5lROBnZ/vchVgKpkXGQ+RhaPoea2zIOA/IeL1njy52txTZHGS1XsiD7R9sGlYWmkbwLvbDzcfe0ynTsu1BHTUphmvJlblnGOWRnqmbY/Iwm5Mi3d2RceSd/YRCZr7zfkdNr0wSpRRqU/plLtSEdAUlUE6W9ieWpIaw+i3vIVyn038hI4y572qkPojKesWqbp5KXXxlLMbm7oiCdgL12cp0QuXHkjIWEtpPJ7iEjNFoRW/GnWGnxN/sVnrof5YMd7V4Uy7CdfrFChdCxGHlToZRyqNKgQkGevr7W6YBrU7nxDkVeCTMzorLlCPJ6mAC1AQbZO9X9bWIjVdm3c3N/f1qt274Rb90BJf90UD1cO6hR8Cyd/vSHjixAEhqTlhmsYUDdWeS8A7rnU9NLS591FsuPcmutnMFAbzHcqOz8ooyeXXRmPNHEa6skH8pdehVG7tpmTEStakkAGNZihQFzUT9/khIgnt7TodP4NITIITpg1V9GdsrDHY9DBsttRpA1zFObqDkFwYXVzJFDj+9NmcRU727dRUzMz6rp1gLqY2ZqQ0ccB56JWRl3ar+2tH+LuoUtA/Ymgd91WXpPMirZaHhzzU08CXrUYCNh4LWri0qdKPMXAKvHMfHVRNHsK2kAALz71vQtuALpz2wxzSI/ePd77uFwXjs46Rckr7u5yEMAgSGRfJl9vrzHq8W0MLUghvelBe+xUyXEeN2/Yz2AMerVxz4NxfpS1FKk7qpus6tL8eeKWWy8kuCkcv2UD0lm3ygBhZ2r8AATeP7e4na+cV0rPmSDDNVtYWCY0DJoRY784DxiGTtWrhX+RP8M7z8+Ab1n+9UWb2ityqqMIvclgtAizI56i5eSZ+xwGM1ZWBzJnOttJGECdAIOIKdUwWv/lYnwYQ55UOxDFH5GBoLrgJHRbtjVlGSqIp46l18AYBaww1r1XGf+PNKsGUyovBaYSBCljwmIC9Wn9jITwazMuYv0/prDexjrXwoXgh13S7+kWkFUa1IcRueq+K/jM9e+Rmk24gIRumTULbZ0d6bPnHReB3j1GcRGN/nWCMduBWmh2pLMWN4dvuWcywSaWsbYfejrmFzUEK/3sOEiTSFTkx6TujFLLx32HqBKE8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange moderate and stars 2; 'the hotel should have' is generic, so type is removed. Turn 4 chose the ashley hotel, so name is kept. Area was only a system fact, so it stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 418,
+  "out": 306,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000222,
+ "latency_ms": 2072
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set name to huntingdon marriott hotel. Turn 2 set bookday saturday and bookpeople 6. Turn 4 changed bookstay to 1 night, replacing the earlier 5. Other slots not expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 set name to huntingdon marriott hotel. Turn 2 set bookday saturday and bookpeople 6. Turn 4 changed bookstay to 1 night, replacing the earlier 5. Other slots not expressed by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set name to huntingdon marriott hotel. Turn 2 set bookday saturday and bookpeople 6. Turn 4 changed bookstay to 1 night, replacing the earlier 5. Other slots not expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 430,
+  "out": 171,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000156,
+ "latency_ms": 2052
+}

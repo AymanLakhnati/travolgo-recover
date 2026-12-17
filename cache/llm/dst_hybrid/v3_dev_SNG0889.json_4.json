@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type? No, 'hotel' generic so type null. Area west then changed to north in turn 4. Turn 2 moderate price and 4 stars asked. Turn 4 parking yes. No name, no booking.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type? No, 'hotel' generic so type null. Area west then changed to north in turn 4. Turn 2 moderate price and 4 stars asked. Turn 4 parking yes. No name, no booking.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type? No, 'hotel' generic so type null. Area west then changed to north in turn 4. Turn 2 moderate price and 4 stars asked. Turn 4 parking yes. No name, no booking.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 152,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 1288
+}

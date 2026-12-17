@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars=4 and area=north with type unspecified (hotel casual, not a type constraint). Later user asked about expensive, then said 'just moderate', so pricerange=moderate. No name, parking, internet, or booking info given.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars=4 and area=north with type unspecified (hotel casual, not a type constraint). Later user asked about expensive, then said 'just moderate', so pricerange=moderate. No name, parking, internet, or booking info given.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars=4 and area=north with type unspecified (hotel casual, not a type constraint). Later user asked about expensive, then said 'just moderate', so pricerange=moderate. No name, parking, internet, or booking info given.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 142,
+  "out": 157,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 1398
+}

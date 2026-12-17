@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north, stars 4, and a generic 'hotel' (not type). Turn 2 asks about expensive price range, which counts as wanting expensive. Rule engine values all supported; no additions needed.\",\"area\":\"north\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area north, stars 4, and a generic 'hotel' (not type). Turn 2 asks about expensive price range, which counts as wanting expensive. Rule engine values all supported; no additions needed.",
+  "area": "north",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north, stars 4, and a generic 'hotel' (not type). Turn 2 asks about expensive price range, which counts as wanting expensive. Rule engine values all supported; no additions needed.\",\"area\":\"north\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 207,
+  "out": 149,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000122,
+ "latency_ms": 1411
+}

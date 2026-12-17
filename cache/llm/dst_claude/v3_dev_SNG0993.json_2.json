@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and internet yes (free wifi). Turn 2 set stars to 2. The word hotel there is generic, so type stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and internet yes (free wifi). Turn 2 set stars to 2. The word hotel there is generic, so type stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6AUKEAgkGAI4AUIIdGhpbmtpbmcSDBdIlZoJezjqC90pXhoMbg3CaZ7+GbvM2tQfIjBbxq7vj1HA4k59b01FGA3c7UpCzLE09DpN1U+A2rXS7YVecqD6vZZZ1KF1JaV7OocqhQXg9srNIm5vfrxqEsfBTbpxaNaAE5o8j/TSp1mSRwOKEbmR1hNazwP0Ha69jQt4oFoVcntcXwMchcX9VSFHEo0TWO7sirsm8naXyeKuXRezPn4NhmN39RLxwZ112qS5+nLpHJurs4ATngv4Do6cJUFS/McUFJ4EOzKk1q89OiIx+fvQSF4h4acfE+0o7qUi6BqYr25ka4/y9xsVx7hi1zx4v0lUjz2Z99M1SrpGUdXKLXjFVql90zWNwu0nVN58UdtJVP2zqMfwnf6FA4QNE1lvI7T5ILl91aS+CgaOYhL5dtm4l21ksV0p5vG217fxWt3DfHZ9Eja8quFEcV7oc844gM9meE4bCwfuW7bMeCX9pdfpXXb4nN+OcjZde8nIlcY+h5FwLlavrZtEboLnSV0Lk9bCdWOgs8mdxAjiVIa64OwiTpOJzzRYYO1hJjD8vDIzDpgFJ36eoIHzptwTgcKmMSuuc+B7Hcw3l9cJ6poC6t0Tt6/bFOhEKfUtAq1teZBKJNZIIA1mCO9GXHarP/EXUm/X8RPImTUhu7wfzqCQ96P1Tr06Nk6KWgJmRgi0hJRQ721LFweMN9FG8lNUyTgHcpLdHgRab79RciisozuM6yhVQUkshOqEwXrc8vd9TjVzwXhOA0Yc9dgAl+mi26uba6xWsZLv07Dy5bJCC+9LHl4fqOf49iwJaqc9gZ6qZAEF+3tVBOxRtH9ozN92OzYGqkQTZccNRxbebR+pLm7zbs7Udc9bN+XfN5piwMKLutKGN/+aH4Sou1rHTgCWYGl4BiYCc0COvZujxMcb05vM+61DuD2vTzwZ/8LtxpXjpNKwVO0hcTbViYykujmXdAf/2Km+AzsYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and internet yes (free wifi). Turn 2 set stars to 2. The word hotel there is generic, so type stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 106,
+  "out": 184,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000128,
+ "latency_ms": 1717
+}

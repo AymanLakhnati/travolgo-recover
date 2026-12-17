@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names the Huntingdon Marriott Hotel, keep name. Turn 2 gives 6 people, 5 nights, Saturday; all rule values supported. System-volunteered facts (area, price, stars, parking) are not user constraints, so they stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names the Huntingdon Marriott Hotel, keep name. Turn 2 gives 6 people, 5 nights, Saturday; all rule values supported. System-volunteered facts (area, price, stars, parking) are not user constraints, so they stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names the Huntingdon Marriott Hotel, keep name. Turn 2 gives 6 people, 5 nights, Saturday; all rule values supported. System-volunteered facts (area, price, stars, parking) are not user constraints, so they stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 313,
+  "out": 179,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000148,
+ "latency_ms": 1342
+}

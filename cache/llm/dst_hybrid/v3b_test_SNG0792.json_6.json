@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange cheap and stars 4; turn 2 set type guesthouse; turn 4 set bookday thursday, bookpeople 8, bookstay 3 and asked for a recommendation. Turn 6 accepted Autumn House, so name is autumn house. Area not given, so null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap and stars 4; turn 2 set type guesthouse; turn 4 set bookday thursday, bookpeople 8, bookstay 3 and asked for a recommendation. Turn 6 accepted Autumn House, so name is autumn house. Area not given, so null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange cheap and stars 4; turn 2 set type guesthouse; turn 4 set bookday thursday, bookpeople 8, bookstay 3 and asked for a recommendation. Turn 6 accepted Autumn House, so name is autumn house. Area not given, so null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 535,
+  "out": 190,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000176,
+ "latency_ms": 1617
+}

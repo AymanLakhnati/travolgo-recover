@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Stars 4, pricerange expensive, internet yes (wifi), bookstay 3 (latest), bookday saturday, bookpeople 3. Name huntingdon marriott hotel since system booked it and user accepted. Area not stated by user; type not explicitly requested as hotel, so null. Parking not mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Stars 4, pricerange expensive, internet yes (wifi), bookstay 3 (latest), bookday saturday, bookpeople 3. Name huntingdon marriott hotel since system booked it and user accepted. Area not stated by user; type not explicitly requested as hotel, so null. Parking not mentioned.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Stars 4, pricerange expensive, internet yes (wifi), bookstay 3 (latest), bookday saturday, bookpeople 3. Name huntingdon marriott hotel since system booked it and user accepted. Area not stated by user; type not explicitly requested as hotel, so null. Parking not mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 651,
+  "out": 198,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000189,
+ "latency_ms": 1972
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User1 set expensive pricerange, south area, hotel-type not specified. User2 accepted Lensfield Hotel and booked 4 people, 3 nights, Thursday. Final turn is thanks only.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User1 set expensive pricerange, south area, hotel-type not specified. User2 accepted Lensfield Hotel and booked 4 people, 3 nights, Thursday. Final turn is thanks only.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "thursday",
+  "bookpeople": "4",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User1 set expensive pricerange, south area, hotel-type not specified. User2 accepted Lensfield Hotel and booked 4 people, 3 nights, Thursday. Final turn is thanks only.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 239,
+  "out": 155,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000125,
+ "latency_ms": 1816
+}

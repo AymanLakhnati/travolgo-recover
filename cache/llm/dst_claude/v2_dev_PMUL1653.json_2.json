@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets internet yes and parking yes. Turn 2 sets pricerange expensive and stars 2. No area, type, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets internet yes and parking yes. Turn 2 sets pricerange expensive and stars 2. No area, type, name, or booking slots mentioned.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets internet yes and parking yes. Turn 2 sets pricerange expensive and stars 2. No area, type, name, or booking slots mentioned.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 104,
+  "out": 135,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 2169
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 3; turn 2 set internet yes and pricerange dontcare; turn 4 changed pricerange to moderate. Turn 6 asked about guesthouses (not an insistence on hotel). Turn 7 focuses on hamilton lodge.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 3; turn 2 set internet yes and pricerange dontcare; turn 4 changed pricerange to moderate. Turn 6 asked about guesthouses (not an insistence on hotel). Turn 7 focuses on hamilton lodge.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hamilton lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSyggKEAgkGAI4AUIIdGhpbmtpbmcSDOxIRekK9lKPsrcL0BoM+9mj3djkWnX4gXiBIjByA+v/ioGwx+Al3XnHxu9TKz5a3Rr8pN7Fn8P7BMRPS5rvTJAn3L0/shygtCJXExQq5weKRroOCBUySFB6uqsnp2aZ7hcstUnDFXjHu2Wto5Yu9R0CSsR/CTyTAGQtvfqzSbrvvaCe6Npwb2e+I9ROXuOyhfGvc/0PASmqz6SMoZTIEyzjz/+PftoHxIBiWb3D9DoWqZGo82Cc4Aow3qXyVsvQD51vZn88+KKk8FwAMmLyk1Y70r9C6H65t9Pl2QA4vllJ84tjhkPfssPYZln5NET2bSnSWgvgSOGfeoEWWHSElYWH4ENEutoEmrJSf+3hdB4ykLSNBZrHEmELjyYwMMOD0PtVpRTPn91qd8ZLHWrMXzdyQ7iHSWpIJ/3HasJ0Iglakn77ED8VePEXdhAk7pgHR5S3rosdSZO+lbBr/L0h4OdIMmZe9Sa8xsITEQfx+R6uNxVJTMXjX3OhuJLyyVRf5HrydBlKcS9MBoEqlZfSeDlLdTrFdU+anF4ywEoUWCgF/1xtYJOw7uEJVL/1VvpCd+egwgo36Wi2EOEyPk8EsAE/XePDQgA/JJ8iz2x0hXncVRdtdo+YmxZXVmnuGZ9ulJ7oSABBRLfBcbBwQcCZLINFdaIb90XMjxmko6Hyz+ohm/aAoO9KfhRadQ6DkMfOl8xHSrFvX2m8gx9695WABNZS6LA/l+LMec85dGjOCqFV8N2ZIEzR4jiL2Y8qsm9CQ4HlHLRuJtbh/cCcc/sg1gGa76yKGDHufukvQsrq0O5VTHjFrhuQ39J7Ewyp++JvVFdJi3PE0uk/TZpqJutQ9ROkcpdOaSlogBBHzkaizQ8BdsklgFc0KdS0EeBPoXWhU4cGCdyeCgVZarupu4QaOd6y8q2gnG/wniuCUWoVu7gmfDa5gDfcN0WdMJGrlb7PLBhmRcNOedgP9JL058UW7B0CvEA/V/EvsYOTVBtYCVN9t85N0eho1nror/de2f1PXfsWMvqwjBm9GT/itlNfHZ7s+79kXuvumyyXH7mx/XUVHml0DSMYkZLi5dRYqd6cJlPTUGtjdBQXkMRMQk7Nxo2wBaVmp3hAAPkvgYyFThMor0WNnX67A2/IsuBb1bXNaJ3TOd/7a9qQ06DdGSwZ5yhQB2RXhuc1lqZPC6UPsNTtVo7LejmeyRnjDYFAPoE7wA5OVz2tZrt5cRM04MS24XTsyejRAaCOlh1JyRQS2o4P2raA6PpPZ6Z/v2ZTNMnuMV34anE5hqbiMEPic371LSuuykKSOjUO77MwLihyzB2TGw88wQWlJdSvy4FmVmkMiwm6rpBhV2BrioA+sMXQ8EsSGj0qBNUozjOw0lBxVVzBi/9GqRQ+TcRYzmUo0w2917KSXTu5R+tt6IlGngQLUdkc3C1DqQkYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 3; turn 2 set internet yes and pricerange dontcare; turn 4 changed pricerange to moderate. Turn 6 asked about guesthouses (not an insistence on hotel). Turn 7 focuses on hamilton lodge.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 374,
+  "out": 352,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000238,
+ "latency_ms": 2285
+}

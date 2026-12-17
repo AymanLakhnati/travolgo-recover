@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south, internet yes (free wifi) and generic 'hotel' (not type). Turn 2 refers to the cheap one, which the rules capture as pricerange cheap; it asks about stars but gives no value. Kept rule state.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area south, internet yes (free wifi) and generic 'hotel' (not type). Turn 2 refers to the cheap one, which the rules capture as pricerange cheap; it asks about stars but gives no value. Kept rule state.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSuwkKEAgkGAI4AUIIdGhpbmtpbmcSDPKZEaEFempzIg1eNxoM35PexxPp2LD8Pu9bIjCNXy3iGeVIWwncmMoOEaNsHuWdgX5Yh+vFxDUh7V17aUIoP4EGIk5JpuS3wjsIP80q2AjbvOFdL3LzC4ySr6bPL8k6zedRhQX+Ax7hrut3UuKSoqmfjoCPPbRpTy+i/AhfrW1p+xP0j+Hyb7J5u+1Mcz1nX2z+Y/PJImnAUV0BGvYqF2L61rlyOE53hdLlcZ1+L4I/yV0qLVRg6KDxbw4uZVR32NgwzBcG/2ZEA0vXp3wfMmvJihU+WK8SdSSBjLxZZfqMtgT9rjV+w5XFm9Qd5J8UFNCtCYhP7PSH5MULkU5fAlwRSkLVDcL5ZN0vX1YDFsTiEDs7bt/YOa40KTWIRun3+9ouHKtDU1KYogQK0KwGz+TY5melEzbGcQNLta/yeziGjvEbdZPkAQQOwDBvBYIU8FYwGLtXQxGEoWHY3kKHH8zLYhFE4cMM3KhyTY9B/pWR4nxa1rFtwoWIt6A+yA/NEV9dauWmpM/dZhElo2t70vcIhrlnwTwcxEhTg0zQkZfKceM361unrYK+jVe/cFULqeiWBSqoptqrHLLZdacQeVeRRK36uAGeaDu7o58cm1UncJ5c+LnyhgMtv8IABrc2gmscyD473rkD6Fl2DRtUkscLccvlo1/Dtivs9dZ+Rn4tkhKzXtc1UqPuZ/sdPYCYrCa/4q2YTOIbmHgVPylUA3+ibNjQuG5wK4tcyzJ+fOpRPjATgr+RGVkwWfIhxCeG0lCl0KrEEjLkUZT5+vSgtAFwHtbgZHPh8UUaOr+FsFji1tn3T4OgcS1DHexaorN24vXqtDtvA7qn52+IQvA6JEgGHjDDYNYTZQ7TS7b3HhlkyZJq9W/ws8U1norT8pxTJ+1UYv0x5GHucOWK0nCFXtxRwVWiVWtNvqdvJKhyppHEe3l/Y61ozeknYO35Zrcchabu/u3z+MFp2QYLSUq9l/QSGQE1+20aicjDfEWnuNHvcNf/vsWeg/B46BPMM1J6PkRXCxfDmaYhiBMmjy+ZFNLJBGtJnDx7ZNF+NAjJ0WrnbvBLV80aBWa/nSlKUWZuJ/S5Uj5vAs7aPE8HyNGrcdN7idRHM4zwexcG3ecx890F4UngHIdk0bmnswNa1VeASD8T2vPSsDAezoQIGpanhIX06Dt+wpqzHmWlZPL7aNSHm9PVHjcAW1zy0lXLtzMV7Q8Z8ZNogJ38/ymnzAdiiqDuScK3YR0GezZynUtRpTMs1IOtKUtRKcPZKF+157AlYx+VLF9xwXoGln20oeP2frvXI9dqbY6OcqLOI1an4wlihRcwlcH96MM/1TcPDqeYhRDIwn8p7sZVoEFgPGHAlgUYjNnMeT168BwEOZHMoqyos3hOzUDl5MnlanICSxG9Q7+y1J+fTk8+zoiZ/R1WGt7BEL+sZb+kJy3zk4lLCAIXYM4zQLa9s91IybRDjUZZDR5MlpWr1uAnUfJkHpHsTEE8q1oLd7Ytr9hzrPWynQaqgcJoUwkU4eRoeU1LHf4lmO75IQwF3apSdwHR1HZHkadBr9bEoi8qqtDeE2Nn4svLsFtbqZ9idxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south, internet yes (free wifi) and generic 'hotel' (not type). Turn 2 refers to the cheap one, which the rules capture as pricerange cheap; it asks about stars but gives no value. Kept rule state.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 219,
+  "out": 370,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000234,
+ "latency_ms": 2154
+}

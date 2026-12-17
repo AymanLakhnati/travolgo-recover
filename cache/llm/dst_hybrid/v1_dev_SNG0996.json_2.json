@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asked for info on Express by Holiday Inn Cambridge, a named hotel, so name is set. Later turns only thank the system; no other constraints expressed. System facts (east, 2 stars, parking, internet) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"express by holiday inn cambridge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asked for info on Express by Holiday Inn Cambridge, a named hotel, so name is set. Later turns only thank the system; no other constraints expressed. System facts (east, 2 stars, parking, internet) are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "express by holiday inn cambridge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asked for info on Express by Holiday Inn Cambridge, a named hotel, so name is set. Later turns only thank the system; no other constraints expressed. System facts (east, 2 stars, parking, internet) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"express by holiday inn cambridge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 171,
+  "out": 162,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000123,
+ "latency_ms": 2022
+}

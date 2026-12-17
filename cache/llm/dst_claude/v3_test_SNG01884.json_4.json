@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area east, internet yes, and 'hotel' generically (type null). Turn 2 set stars 4 and parking yes. Turn 3 gave no pricerange preference (stays null), and booking details: wednesday, 1 person, 5 nights.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set area east, internet yes, and 'hotel' generically (type null). Turn 2 set stars 4 and parking yes. Turn 3 gave no pricerange preference (stays null), and booking details: wednesday, 1 person, 5 nights.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSqgkKEAgkGAI4AUIIdGhpbmtpbmcSDANZlogjxrQXaGNsqRoMuXxA8uuh3R+WG3FgIjCmxXZCcVWNDTDTU849u76ZF31dz7cdJJ2/4Oa120pBe7CLANTS6niUs/nl6V+eo2UqxwgIEkp7E39y7LNukKTVdovNeTpIwXwBUKbShIdDwYiJ/w1AHliTDgkobhXk8GzyqJkXmW5dwJfAem+HUtJ6j1UqVURkWqBmbmYukLTK+EcW1ThY10xZeMisINydvZO9HT8N+TxJ0T21X7Ofv3TgBbdUtnMeIg4jlc8KOxdvodYNd9MObvjBtHZYq/ZztfH0Pb5TpNxIREexazCVxaXQj19qiK2l47aEz/VaOt/Y5JG6mHU1PVKO4Xpg9y4YMyhIcl/DLIiby8PQ29uoOS8Rsv31dQGC0fnPsP2BqlxfVdzxwJyx9QFv1RdeAJrxfbcQ0vwZz5JNrqcMur0/kdFDQL8I/sl4SQBnrepNCZWyXKqrc9Zs6Kmv+a4Bm/pJg/F9zlIgOnq4obLn0dFslSd3Tc7rAP8wrsoStHYFpo8Zmc4sX5XG95D9r36MYrTmkl1i2E/eRw0ZN7eoBO6K49B/CxGPd/xIr7PeZFNcaa+pYEKO1pxm7MO+Oi/J94AyF0D0UZCNaFVJ8EqkmsVRPcTwqFRueiEhBrqXmmlszwpAB0AmLkmSncIfiVmUzCGdFf49LZ729M1euNpszGSCgVl3iRADZXVKg4c0AS2ynS3ZAqgUiEQRkE0887eVtO1bVrA+G2eDzByCqxhw7VRVMSSXH6GavSM2OJZv1bDq2FQA386yMO0pTCPV1dr6XdwWE4mvuKYbhDQvElaPFISDBHJeI/MJzO9V4wpnfZRgRhXSC8rsSQ+0Yp5sxrr1DQCwB2cMFSo1eK+kPIOzMqWhDDy1RL7tZ1wX5VaQTEYvmlyCqgqOhVc3/UeKdJLNuLATBCJXIp3j18r247Dv6FTQnZklIKYh/zdL42R6B55pOPvGAtYSidRRhUqpaE7PZuWcel7jAerINzsSrwcHHRFDzdZuaCh0QjvqF93gIQZ8vkN1sbnV65rXvFRNFL3VYlEGFwuKB635LX2aiZKZgkXAA1s+HuwW4ok4l15uiyQUgsEny34tEWA1r49BL3Ch4Uc9Cw5hn1pXfuEL7KMQvfn1xr2aAQ3JxyBs+IrMRcsO9r//qeqU3KYH/Ps3oVrhpSa2uAv3TBugWOlyqKLKHYgdLWdu21DNQPeoy1yJrrFCG9jsp5ha2F1mCgsHIw6EgEmeA5oZhfMgPCalwg4tQjMZRkFZ1yIerzOAdglgdQNEB4gQSOBGXigGgnwsHHKTXD8SRkSwwksIkAXAwnIU11h3T3M66Dm+WWLGSLYmZjor+9aTkA2ojWtQRXqyaJ6vm5ItEpDKqV2gwciJ8yBJObStMTkMc2wgtkfTMQeNMKOvO8bVoJ2j0p+O6wKnx2jUqGVZLRRtsePA+Q4/e18vfWX46wNmdpaNAIX3HEqIq70DSV2KyEd4uOlivW1Iactk8IZ7vl3ImkWURFeaH9F/lT4fChfthAna2LpPq8IhkJIMp9mL7MLG4lMS3v0IT4oYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area east, internet yes, and 'hotel' generically (type null). Turn 2 set stars 4 and parking yes. Turn 3 gave no pricerange preference (stays null), and booking details: wednesday, 1 person, 5 nights.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 167,
+  "out": 377,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00023,
+ "latency_ms": 2288
+}

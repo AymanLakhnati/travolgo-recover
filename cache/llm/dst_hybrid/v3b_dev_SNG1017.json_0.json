@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user names the Limehouse hotel, so name set to limehouse. No other constraints stated; all other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user names the Limehouse hotel, so name set to limehouse. No other constraints stated; all other slots remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user names the Limehouse hotel, so name set to limehouse. No other constraints stated; all other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 90,
+  "out": 121,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 1481
+}

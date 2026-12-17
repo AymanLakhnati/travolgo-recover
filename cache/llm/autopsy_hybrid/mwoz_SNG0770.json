@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"I'm sorry, but there are no hotels that match your criteria.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The bot found no cheap three-star hotel or guesthouse, so the customer accepted a pricier fallback, took its phone number, and left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap three-star hotel, then a cheap guesthouse.\",\"The bot found nothing matching either request and offered no close alternatives.\",\"The customer had to raise their budget to moderate before the bot found one guesthouse.\",\"They declined to book, asked for its phone number, and left to contact it directly.\",\"This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 MAD.\",\"Low recoverability: the customer already has the hotel's direct number and will likely book around us.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "I'm sorry, but there are no hotels that match your criteria.",
+  "lost_revenue_mad": 0,
+  "recoverability": 35,
+  "summary": "The bot found no cheap three-star hotel or guesthouse, so the customer accepted a pricier fallback, took its phone number, and left without booking.",
+  "reasoning_steps": [
+   "Customer wanted a cheap three-star hotel, then a cheap guesthouse.",
+   "The bot found nothing matching either request and offered no close alternatives.",
+   "The customer had to raise their budget to moderate before the bot found one guesthouse.",
+   "They declined to book, asked for its phone number, and left to contact it directly.",
+   "This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 MAD.",
+   "Low recoverability: the customer already has the hotel's direct number and will likely book around us."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"I'm sorry, but there are no hotels that match your criteria.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The bot found no cheap three-star hotel or guesthouse, so the customer accepted a pricier fallback, took its phone number, and left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap three-star hotel, then a cheap guesthouse.\",\"The bot found nothing matching either request and offered no close alternatives.\",\"The customer had to raise their budget to moderate before the bot found one guesthouse.\",\"They declined to book, asked for its phone number, and left to contact it directly.\",\"This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 MAD.\",\"Low recoverability: the customer already has the hotel's direct number and will likely book around us.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 682,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015908,
+ "latency_ms": 7725
+}

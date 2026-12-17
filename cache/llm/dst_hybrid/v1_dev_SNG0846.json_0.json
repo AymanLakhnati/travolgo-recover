@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for information on Lovell Lodge, naming the hotel. Name set to lovell lodge; no other constraints expressed. Rule engine value is correct.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for information on Lovell Lodge, naming the hotel. Name set to lovell lodge; no other constraints expressed. Rule engine value is correct.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for information on Lovell Lodge, naming the hotel. Name set to lovell lodge; no other constraints expressed. Rule engine value is correct.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 89,
+  "out": 132,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0001,
+ "latency_ms": 1152
+}

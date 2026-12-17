@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set type guesthouse and pricerange moderate; turn2 stars 3; turn3 accepted Bridge Guest House and set 4 people; turn4 set day saturday and 2 nights; turn5 changed stay to 1 night.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn1 set type guesthouse and pricerange moderate; turn2 stars 3; turn3 accepted Bridge Guest House and set 4 people; turn4 set day saturday and 2 nights; turn5 changed stay to 1 night.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQS1wcKEAgkGAI4AUIIdGhpbmtpbmcSDC+3J2Gq53uM5wf6rhoMUty+6zsPwQkeJQGWIjCQPXwp4woUuQMCYqnJl0K0RAkVHxW4y9gEUqj/W+QS5NCiqhbYbNN5ku7nXHwI8kEq9AZsy3dEwcRWaaGf8+E2hEViTrpp73W3WaKCBdHQsK0fyNV5OARtxi9Rk8GS67ER+8zaTreKsqkZwajrrs2QXCTcwsqm+K0Mm2Lese4qBgGHofo3SF4yV1X2LsNu3Pf6INj59h+a1jc6s5CkTO7NyrVGhD68yBtNe4NEl9igQoWSa3KMJWgeoMyGx3kHcc0W+3ufqfjW9MyKRxdfHLhD7uhEcabdvEPhG0+XNR+4h2eGyc1L2l/yFAuX/dKbhuSjdLAKj7wM7DOQcmXXeuR4d76Nv1JReiaMn/M00N8PpTaJAlLhG38gVOBhECu4TPaV7QcU1qxUPte28UXJUWSFSYv4q30Dy6PtGl8WFgTpLicolGAGjJhWEDFVU3PI3qWecEpptbS2X8/1KRNSHPR+abokyJsrdqcIH4xqMa52rDsvimAQuEoc/uDwhbaZcJb9LkUaMe0CDZplhqIsTq3NnI7BbYqHXl5ULaU3l0528BQ4DXibuUQffieJdjyekTUap+y8MWtNk2njrVQRtK1NcHkgH3NZkRdU7nzfMguW5RE/zZR7R23NjZsXdlbfLsZva78gCTbLv09o22QVCsr8WQc+F97Q1snjDjqsmwf1g6Y1Wdi2Pi9UUF6jb7b2JUcsGnnRSg8Mnb7V5xTryCsXk0BUcc/mum8Y2wYg9b4tCE6VOitkyC6GYwcnrai8Lso0DvJFKE1uu8d4bYGDbif5PrTjNvOcf/2ta0qYky+Oz/c5EdnSNgTrpusmtvAlLoE155DJKp5Q64K58DQ+CQBNX8kjV0PtgCbanGcKNZBFtM0mIsaRASFFG+RWzBFmsVvrTutlB8AiITBcaKse2oNhkljYpwZQO5AEouUoDXPyUAb+yJPsQA+MIhKgNfeiP2A8K6TsoDY7psoScvL0glLdPPPlMvrxj5ozl6A7Wj+KeFL441G4SbnuqK4i8IMVKHd9I7DONmeY2JY50LCeYsx2XOwbK5vQuZGWkEW8aGBrYHbltBZrsl2O/ZgiOni22hOrDP9dWyT04myfNvHOzbIlMOANgEdLXruvpzKoKzWMDQwsfJUSwCewfyGZG+2B1ojHDVKFe69X4xvFVHQU0tLCcJsrIs1ylhJMu6NRIvP12mO0Q4kLWC9ytTkGzEr7H6pzBUH9ZQ6NfDgj7G4WpyW1R4t+fvuPFhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 set type guesthouse and pricerange moderate; turn2 stars 3; turn3 accepted Bridge Guest House and set 4 people; turn4 set day saturday and 2 nights; turn5 changed stay to 1 night.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 259,
+  "out": 323,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000212,
+ "latency_ms": 2612
+}

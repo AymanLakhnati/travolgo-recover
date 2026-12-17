@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and stars 3. Turns 2 and 4 ask about cheap price range, so pricerange cheap is kept. System-volunteered facts (Lensfield, Bridge guest house) are not user constraints; name stays null since user did not pick one.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and stars 3. Turns 2 and 4 ask about cheap price range, so pricerange cheap is kept. System-volunteered facts (Lensfield, Bridge guest house) are not user constraints; name stays null since user did not pick one.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and stars 3. Turns 2 and 4 ask about cheap price range, so pricerange cheap is kept. System-volunteered facts (Lensfield, Bridge guest house) are not user constraints; name stays null since user did not pick one.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 166,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 1296
+}

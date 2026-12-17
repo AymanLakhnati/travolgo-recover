@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking and internet yes; turn 2 sets pricerange moderate and area dontcare ('any part of town'); turn 4 books Ashley Hotel, so name is ashley hotel. Rule state is consistent with dialogue; type, stars, days and people not expressed.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets parking and internet yes; turn 2 sets pricerange moderate and area dontcare ('any part of town'); turn 4 books Ashley Hotel, so name is ashley hotel. Rule state is consistent with dialogue; type, stars, days and people not expressed.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking and internet yes; turn 2 sets pricerange moderate and area dontcare ('any part of town'); turn 4 books Ashley Hotel, so name is ashley hotel. Rule state is consistent with dialogue; type, stars, days and people not expressed.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 377,
+  "out": 183,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000157,
+ "latency_ms": 1611
+}

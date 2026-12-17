@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":14,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Yes, they are all guesthouses.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer wanted a moderately priced 3-star hotel with free wifi, but the bot could only offer guesthouses, so they took the contact details and left without booking.\",\"reasoning_steps\":[\"Customer wanted a 3-star hotel with free wifi, later narrowed to the moderate price range.\",\"Once the moderate filter was added, every remaining option was a guesthouse, not a hotel.\",\"The bot confirmed 'all guesthouses' and offered no actual hotel alternative in that price range.\",\"This beats price or missing info: the bot answered all questions; the request itself went unmet.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Lukewarm intent: they were just browsing and may contact the lodge directly. A hotel alternative could re-engage them.\"]}",
+ "data": {
+  "drop_turn": 14,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "Yes, they are all guesthouses.",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The customer wanted a moderately priced 3-star hotel with free wifi, but the bot could only offer guesthouses, so they took the contact details and left without booking.",
+  "reasoning_steps": [
+   "Customer wanted a 3-star hotel with free wifi, later narrowed to the moderate price range.",
+   "Once the moderate filter was added, every remaining option was a guesthouse, not a hotel.",
+   "The bot confirmed 'all guesthouses' and offered no actual hotel alternative in that price range.",
+   "This beats price or missing info: the bot answered all questions; the request itself went unmet.",
+   "No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.",
+   "Lukewarm intent: they were just browsing and may contact the lodge directly. A hotel alternative could re-engage them."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS+AkKEAgkGAI4AUIIdGhpbmtpbmcSDIGSGeJWGC/kYjsawBoMlOkxD8pkNX4LhBxkIjDXEtd4W9q+vpWsjQVz5XQMzZOUc5TomQJtct+8cXJz1KGup7KeIOd9zZL8T+Onxb0qlQk7GvAlwJAvcsNeMzikdLoU+JJcXS15Hu0uxpQU6ia2IIjZ/W+dARY3mHmYssVcqMIECFV1aNBzNl6WaieFVgaDGXCdeY+icP6Qf3v4U2ZKR3wCuZTiWOe33Prbvemqhh/CKIZBzogxJXh7NmvJL8FK43ryVoVdG5bI9qyzvYl3Q/Nz+s3NzoiVAyyQbz74S1mKZZTTZUyFuIrmPOZFJi10n3u6L4NWE/KTkmoxB+9NN40OhOAT9+z5xrI1hdEQqMQ3Te7dm4sQi6/6AGb0NttK3ZHcTn9cOS3ZQUYuFrZy8ftCDkJsvriuz3ziS+hiVH+cH/cOklYMGox4qhHZDUUScnYNdhWilofat1gVRGu2BpUg+vB00ir/4OvrELVOYggVRjyqPHWiM4aWFfd6Phd9IdDlfa2p7kS6CSquusMwUD0nyMkfre2SlSYG0s2WISRPMHDFF9F/WEIQwl0cyxfHipOMOilP9OAcMYAhwDDwLfGtP29dxo8FW2HoKRR8nzEtqaRq+Rp7L5PKMT4/nRGzTyq8JX0RxFwNx52rT4D53u8bZSIEF+VK1e/GaeXSR2eUAXRpD/QMLBOCdU5+daojVW/e4f7KPK2fL73/3lRLH0OLRoNJ6amOaJFKSTo8xCI+BwR8vej5Ii9KeqKAIu9tU2PMHOJ07OELO2KLJ2XulwnGO2JB/zp/d0i4r48kCtNHZU7301leS+YbqfvLtKK5jqYun5C5sUwdytr2I0ZElYMyf+B2dmV3T4+qf7quXlhPLPj74EWFUCo6r73c6qJUc0dM4XEEbw+kaH0XHhrzI4vds/TKbIFT94GJ8SG8nFKAFBQxBp30TgyLKkt3ZX43ld9DijNDfUHquuq17wT/aHURQ27zxvbY5N3XdTDO/lbZrfBBr3UFI7dfwfkYcriDh6H19AIKkT1pKYd4JaB+A/TuP2bA12GIsr2sp3ZSfNaei4Zi5rkqiMr1z1XjccMDJbb190TMV9kat0OFW1BMx/B+hL8RgKvLJudq5OJZUFv4ztNp4JjtqyXozAOqHDWEaHhGL1nGfxnEvK6xAuZ9HRey2t234UCHwk7839fD2nJ/NnUpCA+cSVZtTnlTLMxc7YQscTsJZR9CaWqSqxuwjcE6siXTNrzwXVFjzxOpWrOTdFEjGl70yJtyKVPg4sBLpM8EO+U0c/oljKg1q89OdJJPBmPhjlNUYklKKIoasvW8YEEymoPIzxTUdKN5lw1oKdVJ0s98dtnUJ6c2OGlc0j2Yvn953pK7LEUPOTKPkmq8gGHrDEnY1f4n5ySeBBUEA/nTSWSq/vGhI6IsiejCrqrGFV0HLt4B7/nkYbFUHaKAabcRbZXKkvYqVBynxIR23Zvy2xcBip0Zu1eK5s+zKh/5pax1S/2WFzG6H+YqJyAf20KnXLHeRkOy9OiOlotbOrhnCLZSi6crOmTpiWz7MpR1JjK6j3lTrq5G3dLgIsNjSJKoLDuKadQgbL/G4hxCWd0SIEPv0oY2vlmGR+OCfIT+6juX7omcq6QVsDpSkmQ4XbE6AndBAc5GSiBWt8ff3C5dgoUYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":14,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Yes, they are all guesthouses.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer wanted a moderately priced 3-star hotel with free wifi, but the bot could only offer guesthouses, so they took the contact details and left without booking.\",\"reasoning_steps\":[\"Customer wanted a 3-star hotel with free wifi, later narrowed to the moderate price range.\",\"Once the moderate filter was added, every remaining option was a guesthouse, not a hotel.\",\"The bot confirmed 'all guesthouses' and offered no actual hotel alternative in that price range.\",\"This beats price or missing info: the bot answered all questions; the request itself went unmet.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Lukewarm intent: they were just browsing and may contact the lodge directly. A hotel alternative could re-engage them.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 552,
+  "out": 579,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01464,
+ "latency_ms": 6145
+}

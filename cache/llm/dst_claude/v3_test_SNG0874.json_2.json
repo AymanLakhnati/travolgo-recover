@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 named arbury lodge guesthouse, setting name. Turn 2 says yes to booking that single proposed hotel (name stays), sets bookpeople 5, bookstay 5, bookday wednesday. Area, type etc. not user-stated; type guesthouse was only in the name, but user did not state type explicitly, so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 named arbury lodge guesthouse, setting name. Turn 2 says yes to booking that single proposed hotel (name stays), sets bookpeople 5, bookstay 5, bookday wednesday. Area, type etc. not user-stated; type guesthouse was only in the name, but user did not state type explicitly, so null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 named arbury lodge guesthouse, setting name. Turn 2 says yes to booking that single proposed hotel (name stays), sets bookpeople 5, bookstay 5, bookday wednesday. Area, type etc. not user-stated; type guesthouse was only in the name, but user did not state type explicitly, so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 133,
+  "out": 202,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 2492
+}

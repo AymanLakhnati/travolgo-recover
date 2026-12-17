@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type=guesthouse and parking=yes. Turn 2 set stars to at least two; no specific digit given, and no price range was chosen (dontcare for price not stated as slot answer, but 'No' answers the price question, so pricerange dontcare). Stars is a single value; I'll set 2 as the minimum requested.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type=guesthouse and parking=yes. Turn 2 set stars to at least two; no specific digit given, and no price range was chosen (dontcare for price not stated as slot answer, but 'No' answers the price question, so pricerange dontcare). Stars is a single value; I'll set 2 as the minimum requested.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type=guesthouse and parking=yes. Turn 2 set stars to at least two; no specific digit given, and no price range was chosen (dontcare for price not stated as slot answer, but 'No' answers the price question, so pricerange dontcare). Stars is a single value; I'll set 2 as the minimum requested.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 105,
+  "out": 193,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 2463
+}

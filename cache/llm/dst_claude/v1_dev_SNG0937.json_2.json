@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, parking dontcare (not required free parking), and a casual hotel request, which is not a type constraint. Turn 2 answered no area preference (dontcare) and set internet yes (free wifi).\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive, parking dontcare (not required free parking), and a casual hotel request, which is not a type constraint. Turn 2 answered no area preference (dontcare) and set internet yes (free wifi).",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSoAcKEAgkGAI4AUIIdGhpbmtpbmcSDGaK839ak7Lr/UkMoBoMUN/8Av/imzTmnDiUIjCS/VD8rNOKk5RxkdLk0IhrrzT1xwjSrf0JAjjI2P+C7uB2eZk1qO6q9Op13i9URoQqvQYSNbL8MDhjmV0PezA0vClgThpQ6E0UqTBVlH8/nJCxvznkUkJTVjb5BwNUEvNdJe+5GfS/sD+Pp/ZucEd7J447mkprmCUy8QZPAUUU3PBSM8J+hV456ldUfSExDG3TMvKa4Z7L2hqukF0OPXNYzOGZ+FcTLWjY01NptP//uMmjetbWphJdDRzzheW2eC5ycaLIHZDG3fIRVvVruuzZubQKfLKPHH8/GnRjEmhvYwRegBDKhE7lnhvp+xCA6Hbx46fuL46d1rU3ak5hcw8QncdQXomrLQ4zkvVMl90GvAflF78Yy3I4g+Zt33QYkUP1P+RJ1IztBj3sVrUrBHY5XL7FfABzu2wxxN4Q19RBEAaTeHktMCngkjkhNVMc7VSnpUypWBNvKGbFAw/auD6+3a4q03lbVjv40bt24VcE4Uz7vaLMwa3Fa3HGxrF4AN2/djx7pGNxCTtAoTXP7h/+ooXEkVUqutE05zjIaCl1H8M4DxaVQ5DkWWjPif+Krh/gCOYF4H29q/lw+aHnUgmUNGCHs0IG8CTWICw3Fy1/aUhcjcYaZGn5+wEIV/h0H+L2cG66h1OetdmDUGZnZMgAZPN2T3IxB4HoTyADtmRpID7NWmgh4h+n3akjoCoNnUQGWuKnK128hJwy+t/QiIzavHyv3cM9uBt6oE6auT5dii33TMeBe7ADd10eSfGlmOQmZDga07EbcWvkOIfouIfZHCS9ySvmn/5T3V6p6wJ6yPqnIg3m8X7505G27ARiNq7NogTRL8NSM7MvQF9snkjEu5VhAx16aZ94h7Dc62309zIsGat5MOcvMOri0hpSJQ67EBaP49V9aWhRFzUuuEod1CULKNoL+KwchnzO3sX80REFUSpqo4rUwoHh6SjYKZCie1oK1AQa5DM91PJP6rCU7RtPqG8g1cyH4FBzvq4BfKhX/XplWalf0wZ/WVFJZcTcaAr/SjfYQG/9nLS8AIFEYojf3PhBkm5d7ZzTJmmkfgNhuNQcvMfF7xAij7YhzrMLePunAjTVmuCuJhxgX2DiUC9PuapNIBM4A460XMpBvxXRKSd84ltzwE86QsqxKYhw2RCiqqTf9zT3M0KuK8c5GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, parking dontcare (not required free parking), and a casual hotel request, which is not a type constraint. Turn 2 answered no area preference (dontcare) and set internet yes (free wifi).\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 109,
+  "out": 265,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000167,
+ "latency_ms": 2542
+}

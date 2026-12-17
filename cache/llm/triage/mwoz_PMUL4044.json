@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Archway House hotel booking, 5 people, 5 nights, starting Wednesday\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "Archway House hotel booking, 5 people, 5 nights, starting Wednesday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"Archway House hotel booking, 5 people, 5 nights, starting Wednesday\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 160,
+  "out": 58,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000166,
+ "latency_ms": 1264
+}

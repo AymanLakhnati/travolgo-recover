@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: type guesthouse, stars 3. Turn2: internet yes, area not set (no preference). Turn3: name hamilton lodge. Turn4: bookpeople 6. Turn5: bookstay 2, bookday wednesday.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn1: type guesthouse, stars 3. Turn2: internet yes, area not set (no preference). Turn3: name hamilton lodge. Turn4: bookpeople 6. Turn5: bookstay 2, bookday wednesday.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hamilton lodge",
+  "bookday": "wednesday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: type guesthouse, stars 3. Turn2: internet yes, area not set (no preference). Turn3: name hamilton lodge. Turn4: bookpeople 6. Turn5: bookstay 2, bookday wednesday.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 247,
+  "out": 173,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 1492
+}

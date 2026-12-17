@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"USER turn 0 states area north and stars 4, both matching the rule engine spans. No type, price, or other constraints were expressed, so they stay null.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "USER turn 0 states area north and stars 4, both matching the rule engine spans. No type, price, or other constraints were expressed, so they stay null.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"USER turn 0 states area north and stars 4, both matching the rule engine spans. No type, price, or other constraints were expressed, so they stay null.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 108,
+  "out": 123,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0001,
+ "latency_ms": 1377
+}

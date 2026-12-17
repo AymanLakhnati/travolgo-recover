@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and type guesthouse. Turn 2 set area dontcare and parking yes. Turn 3 accepted allenbell and gave 7 people, 4 nights, Tuesday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and type guesthouse. Turn 2 set area dontcare and parking yes. Turn 3 accepted allenbell and gave 7 people, 4 nights, Tuesday.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS8AYKEAgkGAI4AUIIdGhpbmtpbmcSDKxgMx91O1DrsWRdoxoM+mmpTIdn9ITKidrGIjAiTEIL0nO65X0/EdiXr0XniElxRq1f9bwg8hPwdT31GOh7uqYtCHgdU0b305TtgaMqjQYpC97YDemDUnWjdBOcZjIeMvnfFXk91cgDJ+tBxMvEM9uR8gZAyzNYisq1ocPiFSw7SLO1xDmwO3hrECMGTACZtrZoI44rmzsXpiNzJyhyPgX/riYvWCbIhpPiigKTp8/xbbzgFxnZhNeqzQPvRgbzLQ996pfPqX2edAOI0RBhM4KYhAmK+mSp7tGeyLVA7qRxct7an4yzEBGN7v2kAbrmeKIbAmjXw4E9aDWd/CKilwO+usakFyJpCcpcVbxWxSJmHIFmH9H/uHnDKeMObCaZAZ1XpVKb1jFNImHrr2AMA5DPNNW0E14bx4sR8BljIMqC0mLjEUYjQej+PFFydxda6eHKMB6oLsd7anAfuw2FVYV1hruiTsTkXISYApLn8ZdGObkeWYE/Ycw9yfmZvSI8Cau91aG/NrH41GF6ufO4CHlI8nCVOzQy4vZe/yxfr6SldsqhXTFypTWmhBpMzs+83feFr0DTe8v8s4kPHPe9zpI9JytzkRpqo7NOIubHSt7zHmwWbQaPIfSo1zBQPImwtbcgmYhU7DVLJCADb93VmsXoaSsIAYYIemrQUHw6k+xFuUbjdil6budMhhGN4LqyV5puk8xMXGlzjNq+InywHta/7pVbR3BTq7pL48GSZi/NLglh1wUlxZsMXB1ZrGydbwOI97QrgqAphrBB/pXEKQGEWHgrtOKovHvrM9iG5C8NvseCWjdZYZkFi6U+yWhaNs68MnYh+027XMmwakwxf/sv5jJG/bZNmxkQMmrDGFhYWjdQfpj0sabvSNnI+ae1nK6JTr9jGrrxJEu89cHGpEyy1WmGR+/zexu/H/+QsjkPAJ5qktKpoC3+vXrbnjxm5N/TELT7zbxOZjCU+WSOGN+KyP8ph45XN8tm/6WrgKbhpHf2rfVskKHmEhXfd+lqBbaaTTMZcy+yIeTCaoiAG8CphJsFXgF2zhsnmvdaLptYSsOfX/0InsvOofuMS6MUVkcn9cgGAYv7rdd1U+5iuU3ir+SLN2fbM6BIiZGVWQjAxaU83hm+SAellZcYGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and type guesthouse. Turn 2 set area dontcare and parking yes. Turn 3 accepted allenbell and gave 7 people, 4 nights, Tuesday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 177,
+  "out": 264,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000173,
+ "latency_ms": 2016
+}

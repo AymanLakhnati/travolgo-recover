@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes. Turn 2 set pricerange cheap. Turn 3 set type hotel (explicit preference), parking yes (wants parking if possible). Area no-preference is unnamed, so null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes. Turn 2 set pricerange cheap. Turn 3 set type hotel (explicit preference), parking yes (wants parking if possible). Area no-preference is unnamed, so null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSngcKEAgkGAI4AUIIdGhpbmtpbmcSDK3riLlOZc0OSdXzlhoMNQoduPsOVImsFl3TIjCu9oiJmSTqlyAqUOQSAxTEgrSfKqQhmKsD2d97AiYf8ZrKT2I5EwCcHGbEYZTynBQquwZrTZFhYetQ0k4/wq1Rq7jwQQ6K7nQarHqpY8SBeIMouDwG2Km7V8LUXflq4KormW/BsJsrAECAFOE0+6jrb8vqoMJmZs/jqgi2Xtfiu35fGM90Yngb/b8hWErWdOheAgUP5gLFHqhfGKAxgYuGkDR4O1q4FIaKw4dz4DjwD85xm/0LKVa4wHhHL8Q8V+47qUq1FTJ0nmEAKnKxAcMyNSskfnzssRI3Q5sH7n5hfjh/ctSFTMZ6Yo8E5ZjnJUlAy50vso2X/4zEJyrXzl9QdptuDdWeY9IlRUaRchGShyBr+XTK8xnhLegp2oIBbHAXM0ofQQMtasidX5sVyjwIGCYT8DnWSvZx8J9TciRgZ2fTWDs6T5K5KzK+WXXfoUfWnK13ym76WhUPjKYNPgbrvA2IBYn0V3i+f0o5On13wtU0SvXfPjeANZXMrrAWBdB39lAyKzpzdfeITm9PtDz5FN9FwiWrQZctN+7XArMiLRDeR1IhEgWxzwmd3GhjeB0uD2uSWOSpbSrwfJtWbHQd5n06FBuXGEf/svx+wfnpTtomrHAYFH20T8koGQITueAPNsesr4dL2naZZQKWOCaCY6l/RWsATP1GMtRheFsfuh7XXDRD17Nuvjb33ffFrt1HccXeNWTT6kDJK7hmdfpgUxZOAfYLXbbrWx/9OYrsvEn8a2wdPuvRq1Xlxk4J0YOkX9N6AdjEFtbvII3lp3TdaptWUAG1Zq8XTL/sMTX8djVsvoBHsKnIr+2BeBbNZQ0ao6X483YqLcbmew2qkQzXf64l4M7VsVvylLQF0WRO4AQ9MSz3k0ynJr96rAIMzugcVNFQ//Pi5bYa7XoLJtC2fzRXaAuHmc5HQoc7A/qo9wYXvpQ4d0vzWVF4f9FcC65WAPrBezCP6a9jFXn3ejuOgHr81wj+sqPOxoKF9+7z7iJXAQwpUQBTnw84gTqVh1NppgA9Ey9Jepjb3+FMJQY+C/R/cFFDymw3ZajMpOI+VnS0VAKfH6AjKnxdvfOyJEmhJJCwPyExupPk3c1mvJOxyZkHqV2GsxAK9k7JIg0gw0sjpdMR/N5ohOXXAcuFYnKYI/iF2w5Ok6mf1zzETBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes. Turn 2 set pricerange cheap. Turn 3 set type hotel (explicit preference), parking yes (wants parking if possible). Area no-preference is unnamed, so null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 165,
+  "out": 272,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000178,
+ "latency_ms": 1999
+}

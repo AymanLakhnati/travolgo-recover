@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state checked: west area supported; price dontcare named by user; type hotel explicitly chosen; parking and internet yes requested; name huntingdon marriott hotel accepted by user. Booking fields not expressed.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Rule state checked: west area supported; price dontcare named by user; type hotel explicitly chosen; parking and internet yes requested; name huntingdon marriott hotel accepted by user. Booking fields not expressed.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state checked: west area supported; price dontcare named by user; type hotel explicitly chosen; parking and internet yes requested; name huntingdon marriott hotel accepted by user. Booking fields not expressed.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 163,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000163,
+ "latency_ms": 1532
+}

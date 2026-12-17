@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes; turn 2 set area east; turn 4 set pricerange cheap. Final turn declines the proposed allenbell booking, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and parking yes; turn 2 set area east; turn 4 set pricerange cheap. Final turn declines the proposed allenbell booking, so name stays null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSzQcKEAgkGAI4AUIIdGhpbmtpbmcSDPV/pfG45Lckc9lJVRoM+84evqfvc3sidOEHIjArgbHMzWeZA9Oob3JJAaQjbwYtuUlDXYbpq53K35UAVNVth996ChYXbUn8/jzeHooq6gbq5M5JEjg4WMF8ke28kPeu1qGeTQtfGDv3PLNksmwYuMwjXcXRAIc69UOT/sKBTeOog86R/s+e6hAOADjzEKuEoB5FZFAnrretvRxUXCAi5TtMGtdfXznzBUw2zJ41CtOkB91BEJqBCKdAWvK69ZqKubi+2kev8W473AaNZW2sL88tIeKGhkg7Oy/jMKrTtIL1o4FV6ORgztvP7bwfWSprw5mAO90abOHoox/5GUywnyuwXSmdxy6Gfi4nL6CHq2vcafgJmLCKBhzGbMSooM9QSUlZwhQg4ID0PrXFH1ESIRbkdABgSy2uZWgxvKAhvOVoaSIL2N8X2mZ1vb372wyCJShn/GfMaj3+X46RuacioTnmeOVA+D42KENG+5V3QV46fntMV92WQLChGlc2kG8/MGNydzcQHtbQTgLwNE+jjpGf51lh7v9tWx24QjML8mytT8OmcwCc4Lfpy3hEtnDANHqjN9ltYmDh2e73RmRO4CjGXaaA51gs3d2YVpxxeSJsI7VH+jj3Pvi/tBVXouCqnKW6ZjUYR2qMFbRCuVYnbHjeC8Qgr8D6pSJwgNGJ1OhQujMh6YgJ3/sV48SVaeyzYYfYhSNyrXzV+cIStO21ZLVP/dVruBlHS/oeM9BiwHMdN2UbVm/PTzsODzFrudrj6oXmUG/mlBK3XaRY5Dz9df/ie1A0AL7PXJA1wjIeWlL1iGqCcaYlQZuNDNMetAqFkGok8EvnCt0ytwLBULjGfq5Ya3bGl6Xcoidqmep5z02Was/CS4jNhVPLCqS03+IzGliuYW595gi8BSIr9pk4agE4Apqlj0oPF/0leKTOXVACwIhN4Q7xYrBGEDycBYSch0QcjC6v8mbloBNuHzoxBfXNPh836TR+m1RIreyIs7xaQUlnUbYsmvreEeO+kbVsFGTl4Yi8F8E/+HeWuMIsxm0fRTY8aiAf6xVXgwJjR+41AWEmr5P4HLtOAta/vgA0d9swBiLQlkh2aDbFgmJvqL3GuWvC1hC7/5VWOmrdyn6+seEWcqHml+C6HsbXONnRUb87vkGv5AXjGnLdPaTPiyb2pifHc9YtlesSuBR5/oRATVJymCWaIuoRkj7GHLoZD06Meip2FEvzGfy7Xa4PGGxgM00Jniblxbx4ZFdaytu4JoPbdPGf4mSAGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes; turn 2 set area east; turn 4 set pricerange cheap. Final turn declines the proposed allenbell booking, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 367,
+  "out": 263,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000196,
+ "latency_ms": 2358
+}

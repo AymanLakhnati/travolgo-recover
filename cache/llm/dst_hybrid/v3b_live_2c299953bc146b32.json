@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Only one user turn. It states cheap price, guesthouse type, north area, free parking, friday check-in, 2 people, 3 nights. All rule values are supported by spans; no name mentioned, no stars or internet.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Only one user turn. It states cheap price, guesthouse type, north area, free parking, friday check-in, 2 people, 3 nights. All rule values are supported by spans; no name mentioned, no stars or internet.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Only one user turn. It states cheap price, guesthouse type, north area, free parking, friday check-in, 2 people, 3 nights. All rule values are supported by spans; no name mentioned, no stars or internet.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 307,
+  "out": 155,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000136,
+ "latency_ms": 1996
+}

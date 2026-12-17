@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User wants free parking and wifi, so parking and internet are yes. No area, price, type, or stays mentioned; casual 'place to bed down' is not a type constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User wants free parking and wifi, so parking and internet are yes. No area, price, type, or stays mentioned; casual 'place to bed down' is not a type constraint.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User wants free parking and wifi, so parking and internet are yes. No area, price, type, or stays mentioned; casual 'place to bed down' is not a type constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 61,
+  "out": 131,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 1341
+}

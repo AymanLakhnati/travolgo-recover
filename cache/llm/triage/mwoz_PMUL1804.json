@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\": false, \"language\": \"en\", \"intent\": \"hotel Limehouse, 8 people, 2 nights starting Tuesday\", \"budget_mad\": null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "hotel Limehouse, 8 people, 2 nights starting Tuesday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\": false, \"language\": \"en\", \"intent\": \"hotel Limehouse, 8 people, 2 nights starting Tuesday\", \"budget_mad\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 152,
+  "out": 58,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000165,
+ "latency_ms": 1454
+}

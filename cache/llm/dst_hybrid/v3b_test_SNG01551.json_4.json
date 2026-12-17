@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 asked about 3-star, turn 2 agreed to 4-star and asked for free parking, turn 4 said yes to 5-star with free parking. Newest stars value is 5; parking yes. Generic 'hotels' is not a type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"5\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 asked about 3-star, turn 2 agreed to 4-star and asked for free parking, turn 4 said yes to 5-star with free parking. Newest stars value is 5; parking yes. Generic 'hotels' is not a type.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "5",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS+AcKEAgkGAI4AUIIdGhpbmtpbmcSDCM2QBuJpA+14bB3qRoMgisn3FWDpkhKYzlRIjDFARK1HZMwh6beAPJxFko6Zh/+qd5rBWDpNSOZdc89eIs8F6GTJquZXJ5SV/uwQY0qlQfe8c42j90C8RuOTxesWc3bymQQXWRT0JFVitDViQWO+LecuslECyPdFR3gNmGfwU+rmo6Bt6w+Ea6E+8x/k6VhcdaWCFLHQgpfwxKDlwb6TRj6wAhev8DxdR1qyKDDflEHCxPn5f7Y1YPb8MgwSs37pp7xVwE+htDzhRsTxetjZt59thrTf+ITi5FvzIfmrd3Z3+di/gLbo4UMntJdNnKzMnjOrG38mwKJzaCiQ4AFccfceRAn3wQyTzPiGBfwirxoL8le2y588eRLiHzwKP5qIJT0V8e578S4u6CYnIoItAl3O0eHz5rUYCwsYsFC82foUxNab12mZHxhRLZQTngJ0Fb7xlnaASWdhE6Gr09YvDisOj08F0GCVb2qec+0v251FFJiZtz5dp3VjMNY7G4SdabOaXcyUSgfxclXuQoe4N4n2Zc4QXViQ91j0kuh8F85VKHEeDsfRnpZAodQ4nSylv4PA+2clYIxTtZAyahTpZKSPawL8ySxGDsm7UzpKHfeUu+Z6CWoRGYCl93rvg49r/MIR5RdKcUyiv7Cy25henJjLo6ybCMFxsc/neFp6PhX49+/ljqS8XrpDBPEKrwFIfexP1wNw9jhf5WmibUe/MD8H/7KrIHrbgoOUR3SyX4lGy49ieH1AQVM22qJYs/Olrrp9f2LpGS7nhyMhbppwT6EsbeYIklovBJwPF9ltmidPt/ZFpftP1i7NDQH+tyS+1yQIFGJ0YZnaY3z79JdnUuu9/dtpyZcnZkxREouNXPHjQEg3zCbvRs/9scKVt21findTimCt6UWF7iPnJtvjCwGcnhWKotAIDH3PYGuSrMBOdXrEvnlFfpFhSZv1kUW8Y7j2CXYrfWUofsdYDqmCY6F6Iwl2RgF1S9a8ZyYmHMz9GwKHn2FFXb282qbuy+Jm2gp0VxPQUesx4OkJ60/GObcX2FiaxEWEVKW6zj/pRgTdayR9MPs4hi100Zb3C9aS/H1PFP6NlZuKkwOoM6QYOrkOq6533p326f86+8kQyEQzrs4nekKhLByT8hUfYFhVlaGlcRIXyZTLfZrkKtc21uA6MmBT3Oydg5yRG9Aw55YK6uMe4oFEG+Eh3zrAjOBgupdT87OWtjEuLJ4Qzm5IO8dvoOiYg9RLbY1522RpH/6mUllXXZ06cH0Dc5ySLHsRgXsV98kEP1AtdV8MT8oyKaV/iCslO/g+7APMJ8kEdXJOB47PhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 asked about 3-star, turn 2 agreed to 4-star and asked for free parking, turn 4 said yes to 5-star with free parking. Newest stars value is 5; parking yes. Generic 'hotels' is not a type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"5\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 252,
+  "out": 315,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00021,
+ "latency_ms": 2039
+}

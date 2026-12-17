@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user names Home from Home, so name set. Turn 2: user asks to book for 8 people, 4 nights, Monday; this also goes ahead with the proposed hotel, so name stays home from home. Area, price, type etc. not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1: user names Home from Home, so name set. Turn 2: user asks to book for 8 people, 4 nights, Monday; this also goes ahead with the proposed hotel, so name stays home from home. Area, price, type etc. not stated by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user names Home from Home, so name set. Turn 2: user asks to book for 8 people, 4 nights, Monday; this also goes ahead with the proposed hotel, so name stays home from home. Area, price, type etc. not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 121,
+  "out": 164,
+  "cache_read": 0,
+  "cache_write": 2427
+ },
+ "cost_usd": 0.000397,
+ "latency_ms": 2319
+}

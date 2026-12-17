@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars=4 and area=north from the user's request. Turn 2 asks about the expensive range, which signals pricerange=expensive. No other slots are mentioned, so they stay null.\",\"area\":\"north\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars=4 and area=north from the user's request. Turn 2 asks about the expensive range, which signals pricerange=expensive. No other slots are mentioned, so they stay null.",
+  "area": "north",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSyAgKEAgkGAI4AUIIdGhpbmtpbmcSDBnakzqkf2qtnsvumBoMRwOWG8LJJpzWOC1oIjAV8fVfUIw5fpCq4x1AZqJcl5OGaEGBm2PDNeKL4RLoLkkFM8w9+LRB+DchcBXia0Yq5QdW07U/83J6X28shkZMP0ynzkFTvTVFGDWmO1RFKsjS6R7gNQVzSaCyrG+8ELGj3ri78Yc2NPt2Q6NajvnI3gqi2wctXXDrqIZ46loLBA91nbqgSbsvZBeF3HfUwGeATS6vmC2atjSlhlTUdwWT8wQDESsIe+mKnpoRoYPFUcajPAyM7bFx1EXaRgEdeQ++CwitgYdNzehIoxKPLA69Vz8X8CgHETETqcrWI9+FQpfqrN0VowDK3sZzCQx/59JnSGlboMUqDG11RTNctIsiFSTaGUDtV9AE7IKAwwvRoITFlvT+ewqtzJtj9Tom+axEH5RDfeIoYWbeI5KID9Lqsnr56xy3Tg7o4FhELP1ORKEK5EhaWObC8IHtjzt/dPOhJkNJTIC9KukDxKUW9xd9nqhgYwJp73cJuGCDHt5MAbjROuE9QNy9VectwUj2S7Satj1T1ixLk4BXJdMM8BAYWz+tzJ+jnI8czcX4n/my0/rsmySVnD1dgahBiTVZ2zEBI3QkXYXgQGdknB4vmb5UpHC6Sykr6S6ehGAVocXc3AC8xQMaDDugYv4oYlmsCswqcEL4PFCrsgAyCW+8D5NlrPsYN/yW5mQnkVfQ6pWh6WxqOSkPd52gwdtg2kwXEEniKui7jtwTaljAmXV+hUwuIh8VuchUWqEo/ebMCG0wBFGPJFVWA7JJxS9t3CiCD/42T1J8srNkKcP5slnk1+PlwMK5Ecf1nLuGsEIAx+EcG43akv/sR/u/wxzAK038nAnru42Gl7jW2Ijs/G9pmezbObHFIjUGtZF3ocRJZJ8wfkgBtqABq9YuJQEQhEEcojrvidve1oLUmw0RXCJ1Pf7jUqXemeQJAjR2Isk12PUl/lNP40bBONjaMir5o0dAk9MewDVt+RFldfJr7xg5OCzeRBPVpFr87THdy/X0o95YCJjlrCEdAcv4atzFZdvrs/ugRKG4ehiOXReuIZHYknAw7VWqTDqixb/NUf6c6EFkG7AVnMWbxK5sR7Y+JSMi41dgKce9HbqHPg6MfD/vnDYE3nc3mm7sAUMvEZbuZu7M9Z+dELlyD/LC0V/5iUq87pboQX+OCC4kWGrJ7PLMvye+Tu6WOMKt7lptpQLEN1FSabnNyMVYsuVRoQLai4AjPkdAq8vi+J2jjxJv4Nn5ZyxOQUVBrzjaAExo4ZqrtSF/N1jgqrKFQvS53xqgIZ63HDnxeRO/n6wOCqUKwKHYB0cguC6qsY7ML3bl5KS/1qaZZOfDoCMG7oV7mN/CEioZd9jrMyCn2jet48iABzmd3TMcntD+sW2HBplSjJf9OyuxZc+0S7s8jm8oGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars=4 and area=north from the user's request. Turn 2 asks about the expensive range, which signals pricerange=expensive. No other slots are mentioned, so they stay null.\",\"area\":\"north\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 207,
+  "out": 289,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000191,
+ "latency_ms": 2001
+}

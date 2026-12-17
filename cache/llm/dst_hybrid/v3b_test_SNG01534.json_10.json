@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 asked free parking. Turn 2 set guesthouse and free parking, turn 4 hotel 4 stars, turn 8 Sunday and 2 nights. Last turn asks 4-star guesthouses. Added bookpeople 1 for traveling alone.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": \"sunday\", \"bookpeople\": \"1\", \"bookstay\": \"2\"}",
+ "data": {
+  "reasoning": "Turn 0 asked free parking. Turn 2 set guesthouse and free parking, turn 4 hotel 4 stars, turn 8 Sunday and 2 nights. Last turn asks 4-star guesthouses. Added bookpeople 1 for traveling alone.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSlQkKEAgkGAI4AUIIdGhpbmtpbmcSDMbDw8m3a5Zuy1LEVhoMKkeSmS3dPdgGKw0+IjCbOX3cFLoY4Nh5+a2kyLViBsocZvTkybXv5V/afEmd1Y1BtQSj8o4VHAk22AN0yyUqsgj688A2mxotLxT42fyam2gGo3Y4WUk68DwGSd3M33Ka0REAzEN3fzub/RwoOgUzACpsZZo8B3pmgrt80Y5YDBGKZrta1xuKfwdpcgChjkmYh9sqehvs+mtinZDAYTRZofUXX/wCD4wPlEEXAKP7jhMN6jW3Z80NVaZwBZ0xDq6OgyyHP+Vkk0jJ4mj3FE3wWNnOy+O7YPHO+EDAyLXKSNQjl9ZscBO4j1VtXsFn5SIZaMFIxMPuDhOouP+EnjAeB6CnuUC/nwoQV2DpFM52kJdjeUJIoHwmBKwwJDIRwyZgysFP1TT4JNLydb+ESr6zOl+/r1O0qWF0dzdVF1fsKAzm/YIQBABS4ahdiHW74AmE8Gtz/Jd8buDvH8BPu9v4w98SCLD3L0GnaVKgmS1idwVKIole0s93glFg9m1Sart9c4DxGlfJYFdTyWRa8bgEwWYtHVvJVZmsspMjspzxZ9dvMBd+BkuLPJaAmcFr46prSt5xhug2QTfQGmrqbo0Y4MzMU19kCENsnQyx1u+4p0q0UNnXNjd6gUuwWaT2vtpE93akj6DCBiimdquPPCvDx4qrrlR4EktjhVlSCc5U31DGkAAUVKThv5qsy9BMYNRUSN3uXzhl5mSMMsCbPwETxnywoHrsKrgZcyGsuF1cSU9457R5BdzJD7yKdfrLX3ZazmSN4dL0qNlmkxz1pe9nlYKC/+5ospS9mV0domyhBlDpgzFsTe2S62abGYr2lrr1D7RD+Vg6fmFHEBG/MVmYSdKyEbc42nZigk2rxia26YQXS4dy8lx9R5YWAikDLIkch83ygaq49FNiEV8z798etRse0UZDQlkc8txll4Jh57111TsJlIY4be74ilGinhIQXsO0XkWE3o1g5L4HJSCo49G6hMe4ZbFPQyAfeC4JanrZtjGxWv+LZf5zqrO5rpLZgOlzbaxY0sUOp8DNLbZwGDviwzszXy3bHBP/dsp9ulkm3J4uSbAnPkUql/MU+Ux8bpmSFye9NDKI3EVAIor9MH4St/22dmD5Ea+zNESkguRKIItEgRfMgjjA9NMvD6NnpLz5Q1HU3Nk5xPDKF0oATZc2REwaWcaF0/0Dd4IdErtVvbdH4uPdQArCNFnW92BXEXpmo16OUvzdpfXgivrZmqpZZrOle40UuoBwzaa+ihRE+HXWf3uDkxbGDT70luE98fs3h0b/h+P29EEn8BUUJE7p7m/tQ/X7f4RaEAjAt4J/DCJ20PLy1IbxqfAC3ml29hUGhJfnBcGS7HrW5sPU7YA7M5+7UUQFb9vFa4zDxYjkit8eu1z1faedtYBOSiwWTVAINXt75uSdtzvWECuqK+wNlPYUq/NmEjcopYNnBZvB5lkiK40+7oKPRwzIFImEB/oxd7oVuJdmRKLvDWr1fb13168rU61dDIGKRXIg28Hi8HYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 asked free parking. Turn 2 set guesthouse and free parking, turn 4 hotel 4 stars, turn 8 Sunday and 2 nights. Last turn asks 4-star guesthouses. Added bookpeople 1 for traveling alone.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": \"sunday\", \"bookpeople\": \"1\", \"bookstay\": \"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 510,
+  "out": 408,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000282,
+ "latency_ms": 3348
+}

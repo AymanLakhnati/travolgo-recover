@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north and type guesthouse; turn 2 set pricerange dontcare and stars 4; turn 6 asks about internet, so internet yes. Acorn was only proposed, not accepted, so name stays null.\",\"area\":\"north\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area north and type guesthouse; turn 2 set pricerange dontcare and stars 4; turn 6 asks about internet, so internet yes. Acorn was only proposed, not accepted, so name stays null.",
+  "area": "north",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSqgkKEAgkGAI4AUIIdGhpbmtpbmcSDBuafdlbylQ14y1JkhoMRWC9P62IsIav9w0AIjCgLrciBELDyd7mTw9/lEoen7v7aMmdua2l1rIBHA5sobvAfsEJYKTpFfQIohfdW14qxwgJzieLNLP1CVwlRKJh7A6UP2WnzQGfYP7XeDlRFwhmFvrzVWFMSMe+Giqzq0N0YIhVBDrYvfpuvCTblTk0AQa/NLkfgDctXGMBTmsZn0hdlMXX+YN718GZ2nPz5DKJNph8iXYl9dXWmidgGuFcTXlfNzC4udLd1I88k2p5gFwH0Ts5VYEkazxomDD/p5XK5mGX/tSHqVsYIiRqz+1897uBZhupUv8oHx6ixjPUsq9cgAPFa4+QtSK4I3xH7qwyGgkw7KPzUnUYMRF08vv5wo8LD44Io2D6aPIkcOaK/rR8BDXqq01wsx8j8QPRJdTnlqDfl9oNfg3BIrNWdA78sfM+Fjzlqp+bnRcMCJ8L4tkTdFEAyvZyom8a2/0/uSCXiDvWsLWBxojwTr+vFFPYTa+33lrm0tMLrUOZBcHQ9GoiuaNcsUbNreF4AWjSRvbkNhP/WOGMwWOBQOBMHJio72TeIIF4TIqg4Iet0lypbIuFv/yIcMuThGrNfFO0AIHR9YeHMivey5f+RHcXlDbcqL+fRh7K8xcFMhgLbuXQLosev8Is0uEh8YLKlB8iQhqBRNLOoBgwlzn6YWCespCSNIG2PncO7o4qxLI0BRJ/Lt/+o/KiGzlXFrPifQKTw7AU6OCUihXpoWMu5qVomf0hvTeIKNj7CJyFvKpO5EEv1Qrfm05sj/FZpr+imVeDiIBf3qGKtSnjQl/qcbVe4j0k9/4Qo2NpbCm/Sk3sh6h/8BV2OiIVHSussHO9NLM/tJQRpQbQFRmN9WPJiSYLB2ljA/+EGU8ptIzNEJe3rs3mtkr8q3I6ERrKotzPPH3LY0+L/MFJLGBg1GhqrK9sJkS/tS1muof2hXhoPPTrJmFnKRCEavixkL9m8QF8893IEb8C9/uW9S6Kejq0h5Jhm2l/uiw3YubP9aaKRm4t/MMe7Zvk+0g3b1QylMAixWLnk3m/ZqvQyu0gwmTk3w1LEz4MFrkbgy2gZRSqjZbh7hqahDendTj0RIug4OUw9Vv2oLrRTn1/fHbh/q09MerBEQ3W7LxpjCzuYu+4ia5vl2QDAhZ++Y65uU7sMgV7KuQlVhRfG8NrGZF8Vl5pA/n9vd+nint13gZgB4v5C8srWksxsM5BUAVCa3kaYT0q4/LtT1O1oR2EaP9f/NN8djGLNtwSddFUS7xhPTJ508PwRxgck4Ff0ZcMT4tySPLomwWQCOfoSISCXvSZxZI6s254FBGIOUX3VVoATJoyLdtJ4IONTUW5xEmE/bENAPNln0LYGWl48eCW7d6ldCLjmwQkKqAZTe2kwUtXtUnFfhYzJ3vXMbAmjV+SLG5qQsXar4n3Rhz/ozxP8rT+JxYsKtiqiMkt8eg7vYOUQn1QRxxgtCnIwctPsYNBfgyJZPoBZ+oATT4Ub6BaOG8pEqvEUJNsbvw8BNbiE3HvE+D/whr8p+cWI9pUMwiWVjpkch4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north and type guesthouse; turn 2 set pricerange dontcare and stars 4; turn 6 asks about internet, so internet yes. Acorn was only proposed, not accepted, so name stays null.\",\"area\":\"north\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 370,
+  "out": 367,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000248,
+ "latency_ms": 2089
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set internet yes and type guesthouse. Turn 2 set stars 4 and pricerange moderate. Turn 3 set parking no. Area unspecified, no hotel named.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": \"4\", \"parking\": \"no\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and type guesthouse. Turn 2 set stars 4 and pricerange moderate. Turn 3 set parking no. Area unspecified, no hotel named.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "no",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS7QYKEAgkGAI4AUIIdGhpbmtpbmcSDGrKyoQBrekwY0ya1RoMw7oPBtSHpFRqqxeRIjB6fArJM4pJV0YX6Dk/CUF+ENUvF5oiAPmB+AGymKTkXlFI3Jpexc8GjBnpa+OTHrIqigYjEDsCN0XbziCleyQ7hzJmfjd98zsX1gMmOzaT3DtpJstQG+qSCwcncHF4Mu5U6WGSNvKm3e9TR3Cf2er1QJSQQS//uNoYKIASXxo48+tSvmrWmKqfRzQiwVHwoQxA16NLBjpX4xlaFV/7YZjjHVs90yYbwJEJsGCu5SvhP3GixVcEmxI7p8GRRXs8wL9NqtDO/zAbJgJxlNnTlidlawberhjiKw9XRv69NuOD/51Wq1g46qRH9DXQPXsm6YGoqw1fsSa3XfH8vdOKu7jSenk0jiq37C0gozZevcFQ/56FgUY/m0MH6/FtmtplNMJHXejs9agp5JsPhTRGpvfvF9F+FCbZZKhoeCY4sIIp9zMpsYHwg7WBytyD2T8URsDWCoc1L9lPibrNrHXfCBpyl9/DLfjXSS9QkXJh9ZaKjX1HxJ84A1qsCi0cLiORMDMb/ZF0h2tJ591SiI6A1v3Ajudkpj1SGiy90/cLZRwIF27K+yI5xNvZWhaNF4gRCeRT0TOzlVx3TjiQMgBn7SnzBJgIga/QlP/FULbG5FWgyoxASHQE9VAFOCMImBUHG8aK/yetzz0nBM25eBUqtnffM5uOpzo8xcSm2AOTc/w2nZX/oM5v/2KkW153jYIgrQtke4n1OFeS61atVBY5kR5jZ5v6NQPjky4MiCSnbECoNPXYaoCTGgeIcmRaBd8kH0hq5P76Ws6POBn/gjAe6EikQXFwOOv8rfwPTr4LrD5XtZb5a0WYcFR1tB3vHDdIbn2UvXW/bKFKWJSRE9ksQMFv96Pgttyd0DvmHMMvTkcHk+LKXCTP4O8jPb3d9ZGMjA7VKF/85qEr3KJaL5/IiVPIkXFk3LH/QQa1ktEUzvpCcZAIUSFj7Z4IBK1CLoFGBe0tUt4vXU/NI3NxZ08c14PFhS8e30L+YtizJZD9b//VOLxFWXzJRHWRQCfEe2Gk8tR9fKeO/7JE49WBlTLDbaixiyDWl44xLSuXoZOqe5fzUobdebCsh+VRIwR5HgAc/5cjjcILWlV4mTRadkaDGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set internet yes and type guesthouse. Turn 2 set stars 4 and pricerange moderate. Turn 3 set parking no. Area unspecified, no hotel named.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": \"4\", \"parking\": \"no\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 183,
+  "out": 252,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000169,
+ "latency_ms": 2164
+}

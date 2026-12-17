@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type=guesthouse and stars=0. Turn 2 asks whether the hotels have parking and wifi, which is an information request, so parking and internet are cleared. Turn 4 asks to book one of two, not a single hotel, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type=guesthouse and stars=0. Turn 2 asks whether the hotels have parking and wifi, which is an information request, so parking and internet are cleared. Turn 4 asks to book one of two, not a single hotel, so name stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1gkKEAgkGAI4AUIIdGhpbmtpbmcSDFbbcayKgzpBtsxRcxoMQEE/Oze5ImOWD1VqIjBxxRvUUT36S4xcVxzR73uRl4DUj7WcUtwlWVhAdscpR0HWapurhys41AUsxH44Obgq8wiyz+LgsVCsWRR6F8tU5WQaowR3eEkAA5zrhqI3fjXzzi4p1xAwPgD82U4pXAaYkZFMOQ85ur1VuioyutWQXAdkArdsFYcXYIgYHQVp/t9frei5wraS4zTnV+ox8D0tg1AAAUWqmgS/wfcRlSxiMBK0+1PHkACA4MpE4E3Idkcix9dktB8Fq4D1Dcer4ovho6jjluJXz8nS3imU90bejj8DbMr/61LLSgMR7KuUY3u4NCzS1LTHJhwtFcmtYNHjhq0X3/gMzSMm1UhNhkQ7wzFqSH+g3Y66dKoMVn3xXPhLUkk0qkDlgLsUnTC/IAT411mHVADsCx4SEwjD2118qpnPg1dwQdDUjehUdk1MCAA+IWZYLpuo1VYbSgsKZq9FSGtt2iML0p++7FbocGVuy1ANhkX2IbGv2DszwjFsCdsZD3m9M80oniMWa2dd4a8W5KBr84ch5BBiv9MZwmC4Y91DY3+f8wwl4uLr/xmLj4Sh3b12XO2DIdHTK/49gWErsF6DWwrdEuH49XrdwsmCwMpv6BZXOBTpoYiRzGzTtut5zqB/vC/G6SKGroeaQ+FB06SLrArbKyApt7JgKduFfO9B+LdrIm7Mhk9SDgermRBSLpPcsWrJEd+4tyD2IsCbeF1k0HqHDSwRSXh3KUcEw8cW0kQLLSByzg47GoKqQCTfylceECViHIlzop/LxtrmVvEw8ACel+6f+yefyViQYzPJSgrlV8COr5OKu8+ekBdS2G6E+NXNFjSA7czC/1qwieCqxxT1XoSRU3LbAJZErW8T2igAVDkJiOMe5VUTmjdKct0SRUZNDHtMdw69EtVnQwDtfvGoWNjRSHSmWxrKna8Ey9kfdXtQEtrszFvoqXcteU6uU4I/jaowA7Mjz/Ej7bHiFrLORZujIDEOvzc578EqqLXIQ+kBPrI9hMs79CKsNCgAK0N57cW5Mk+K5V5R1oV/2b2hNKpLJ75i+DQZjjhcfmoD0zlkkoP9CrK4bnH1sOCb8DMR7/oOrLJ9thV8OyaFrVDmO/Y035VO0kwfshLkqpaTJsR9lFwU3TkuEwbxKWOzZyQpR+i+6yl7wUJJErXjQLMhTJnVEthbqVhXgdPaLT9v5gqtykfMIdLNJO19BIG6HqqIDyWSlPxBVirwz/vHCpKUoS7thN6aiu16LpU8IUW0SWfjVRwFh1dVzttT3c2Wxe+S12ACr8tSC+a55ESrol0cIL9sbJWoj+GE5Qkutv98B/ffBoWm5OKT3bvwPMdb3Ss8QE+BtMxiXYx+vv0SAsQ/25OAjFqKcKb5HfNLoi8mDefc+0v3cO6Kfrp1aVyfVW2zCS/+Dq44em0MSbEjTE7I6Qk9KZ05vXdT+m5JpWrsfIvU9Nobk3ZtL6xh08ifAd737FZ/jbEIl+ZcqTkNP+HO409JCT2eAepfKSbaMh663uOxwHH2JiUM+NIBrrf9c5wp+WM0OlJx51yTn6aZ8FnMN27GtwUz2b+BAlzxA137xoNWwHjF1cMamrRNX9s87BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type=guesthouse and stars=0. Turn 2 asks whether the hotels have parking and wifi, which is an information request, so parking and internet are cleared. Turn 4 asks to book one of two, not a single hotel, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 290,
+  "out": 369,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000239,
+ "latency_ms": 2894
+}

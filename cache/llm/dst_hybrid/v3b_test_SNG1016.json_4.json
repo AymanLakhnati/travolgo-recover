@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names El Shaddai, turn 2 sets Monday, 7 people, and 3 nights (later changed). Turn 4 changes stay to one night. Rule state is supported; name, day, and people remain. Area, price, and other slots were only system-volunteered or not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 names El Shaddai, turn 2 sets Monday, 7 people, and 3 nights (later changed). Turn 4 changes stay to one night. Rule state is supported; name, day, and people remain. Area, price, and other slots were only system-volunteered or not stated by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "el shaddai",
+  "bookday": "monday",
+  "bookpeople": "7",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names El Shaddai, turn 2 sets Monday, 7 people, and 3 nights (later changed). Turn 4 changes stay to one night. Rule state is supported; name, day, and people remain. Area, price, and other slots were only system-volunteered or not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 345,
+  "out": 178,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000151,
+ "latency_ms": 1379
+}

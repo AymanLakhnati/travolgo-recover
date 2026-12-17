@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets stars 3 via 'three-star rating' and generic 'hotel' leaves type null. Turn 2 sets internet yes for free wifi. 'Not too worried about price' names price as not mattering, so pricerange dontcare.\", \"area\": null, \"pricerange\": \"dontcare\", \"type\": null, \"stars\": \"3\", \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 3 via 'three-star rating' and generic 'hotel' leaves type null. Turn 2 sets internet yes for free wifi. 'Not too worried about price' names price as not mattering, so pricerange dontcare.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4AYKEAgkGAI4AUIIdGhpbmtpbmcSDCq4uD42RsA+oIz5vRoMf+z4/TjWvlqUw2+EIjBsLxxQIbOZKFc31B9SVHcpcJ998FSkMeCd/h3POf9sbi+KmNnPKYPe6Bt4gyz0944q/QUSFNuCm286nkn3mhbynDvzWOCbg6Z1fkBV+YdHB/g5ElTgwHyL0RFcwMfY8ucfAXUMj76xGSKUwzc/KFwenK7ndNcLOAZOQ8vHMxCE7ijFd6glTfjY38kVhDbuLEehPQnvKou36FJoTBuqfVkoDPX6PA3Hc8le2COMRs2h4tK+Td9yITsq9DrnWzJlQC2MAvuV/RiN/wrxoxpwCUz9nHdvGiekTiR1LrgztZtDuqP67Ue+en0aRPXX4ZxaHD3NmZRImeDmvobyI96Sy7dTeRD25TOXpuBv8NzbIjAtw9eaiej7NrITyGV5J+2zcm+UqKcbDAuQYB1n3ZxcIwk4QAQCIqNAruZsf9oIYBA3na/FLyk5g2stzpZ7xhYljMn8ZTBeqbSTiwE8tzeQxG0F+FkS9KBEo1PU1HR8/8rOQ3y1JwkGaFYTJZFehMFkCTRO4e2mHBQrrRVVFQNNVCu0tg7Xg50DMctexq8TMC+bTfy6NRnzQXrZ+Ol2rkhRoDBwBSP7EeFOZEc71F1wA9BRNjPsNdIjCJ7wZEwM9OiLB9l4euJo7JDekMtkfPWjWHRaML4GGof2PqMAJ5oXbySEOVZ/ACVpnwKLuzILCjWAmE/+RjSb/jdaX8LHK02oWNvcca/nHZjhw8m0RDznWGM9nZzV6VARWknOTaCGB85KOdGKH1b+TvZcbjkdN/C4ySYQw21r+kN/yevGSn9sELSmWDn2egP+cCVB4c+i0VRzQQcdBcbFo94aZoC8eEgsqtr6OtTU4doTl+JGgSoLQVvM/wBeooB107oyqj5Gl59uI2rh+slz4Hcld8KZZxljyswqG4Xk6IbU4DVIUQu1vRgKrCexEETjm16FPCQWKU0SXkT8dY/aqG1UIOTAdVbh73QF4HcfM8bvfQtQK/KWtZmHW5rXQQzmG/ZUGx5LTUVMdK2R1WBJIqjczpy+ktxXK9j2M2yeiJVCHGWr+oQQzvCuscZc66TxEUYJJIBQIeISiH0mcWlISV2N6RrOPfHFvW4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets stars 3 via 'three-star rating' and generic 'hotel' leaves type null. Turn 2 sets internet yes for free wifi. 'Not too worried about price' names price as not mattering, so pricerange dontcare.\", \"area\": null, \"pricerange\": \"dontcare\", \"type\": null, \"stars\": \"3\", \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 196,
+  "out": 254,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000174,
+ "latency_ms": 4166
+}

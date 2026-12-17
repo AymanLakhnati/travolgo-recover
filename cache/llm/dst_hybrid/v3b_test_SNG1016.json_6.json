@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets name el shaddai. Turn 2 sets bookday monday, bookpeople 7, and bookstay 3, later changed to 1 in turn 4 (newest value wins). Name confirmed by user saying 'Sounds good' and booking it. Other slots not expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 sets name el shaddai. Turn 2 sets bookday monday, bookpeople 7, and bookstay 3, later changed to 1 in turn 4 (newest value wins). Name confirmed by user saying 'Sounds good' and booking it. Other slots not expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "el shaddai",
+  "bookday": "monday",
+  "bookpeople": "7",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets name el shaddai. Turn 2 sets bookday monday, bookpeople 7, and bookstay 3, later changed to 1 in turn 4 (newest value wins). Name confirmed by user saying 'Sounds good' and booking it. Other slots not expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 407,
+  "out": 179,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000158,
+ "latency_ms": 1486
+}

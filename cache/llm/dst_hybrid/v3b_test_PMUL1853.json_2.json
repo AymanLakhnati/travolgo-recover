@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names archway house (name). Turn 2 gives booking: saturday, 8 people, 4 nights, and yes to proposed archway house. Rule state accepted; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names archway house (name). Turn 2 gives booking: saturday, 8 people, 4 nights, and yes to proposed archway house. Rule state accepted; no other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names archway house (name). Turn 2 gives booking: saturday, 8 people, 4 nights, and yes to proposed archway house. Rule state accepted; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 264,
+  "out": 148,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000128,
+ "latency_ms": 1278
+}

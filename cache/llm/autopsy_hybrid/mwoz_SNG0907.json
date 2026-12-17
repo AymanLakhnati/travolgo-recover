@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"How about a hotel in the cheap price range?\",\"lost_revenue_mad\":0,\"recoverability\":30,\"summary\":\"The customer asked for a cheap hotel but the bot offered guesthouses, and the chat ended with no booking and no stated intent to book now.\",\"reasoning_steps\":[\"Customer wanted a room near a conference in the east of town.\",\"They first asked for expensive guesthouses, then switched to a cheap hotel.\",\"The bot ignored the hotel request and offered three guesthouses instead.\",\"Parking, wifi and postcode were all answered, so missing_info does not apply.\",\"Price_too_high is ruled out: the customer asked for expensive options and never objected to a price.\",\"No price was quoted and the customer said they do not need a room now, so recoverability is low.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "bot_misunderstanding",
+  "evidence_quote": "How about a hotel in the cheap price range?",
+  "lost_revenue_mad": 0,
+  "recoverability": 30,
+  "summary": "The customer asked for a cheap hotel but the bot offered guesthouses, and the chat ended with no booking and no stated intent to book now.",
+  "reasoning_steps": [
+   "Customer wanted a room near a conference in the east of town.",
+   "They first asked for expensive guesthouses, then switched to a cheap hotel.",
+   "The bot ignored the hotel request and offered three guesthouses instead.",
+   "Parking, wifi and postcode were all answered, so missing_info does not apply.",
+   "Price_too_high is ruled out: the customer asked for expensive options and never objected to a price.",
+   "No price was quoted and the customer said they do not need a room now, so recoverability is low."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSzwoKEAgkGAI4AUIIdGhpbmtpbmcSDEaY5aU53fq5txgRrBoMU4yDAGn1ccx33V6eIjCo43/h1XsumysYiivb31ooRSRCr5vQCeTF/QH7mc0bGwgNp+e6S8EK80r4ViRRZs0q7Ale7w/WJUmAXJJs7siJeJoJvZwtnsRv1lXPTIxjfj0ncZzYpkW6NQV7aa6IWoUGjhAQNcAAboklD28tbB5f4M+5hGi8cgaeZF3cfRukAk0sIKGECIS7Ja+o3Hf77cTHuaxuCp8WdvrrsnKB/7XLZ4Nls3VnJc/hBOKRX+/mAgXCRfxaA4O7nbr4LFHx7vdZoxAFzLSng7c2ytA2Rj4N+RfdGwPOqbJ5gWFMl3uSzDSiI3vCvA+VpB4qnTPT0x727oMZS7u2WaPPB4DICjs8E+/rxTefPXfcrq7hmMlsycqHp/5t08+PS96D4L2bSO53PogtM6vvq76DRhGVPwEx5CoOaovRqbRABLT4XiNE5+GMi6Vp35vLgnnXJprW+Ld4NWyjKxv/mgj8qkI85CNMcTuuuzqGZyPwTL7kt949idPM2SfkKVpXY5RQQvjrSoUwfQLI731obTAN/raYcaMBk5Pfx3OD/BAecTgSrPj11Ie2GGacENlPyoEDfTFnVBlr20MujjRQj8t6BMMSDAxlIa70j/ygFgBo5TQakh84hnsWkn9fmparcfD8L+5Uu/26VbTyWexJd1LPkCKDQTynwJRT3M1yAumCYAUA4lj2y3dIV126dAZ+nncN8weYkACea4+n+7lGEoJ0lqcuVuv7TvkJ29NYJdYbj04VkQHqiM1gywHVLJl/bhNyFll4s5YhXul/5gAxaGFl1X5Szed1N4Z74Ku26pSwSQqHOIqneOSZ5HxZ5jhfSIT3kgARx4tP1+f6NgyCwclUZZpD9tPdNHKVG9EuHGp6/vPhR9KAyK+vJPHXUXeBZUiJu2BJSahJ173pOVtj7KBMWE/7dhSsfe/HICA0p13I9n4S3N4lB+2vNOh6jNehIOnMlOBcaQOM9Vlggc2d2u+YBU9srEkEobyyUCximo7s9zlet10ErM0468jpvIrul36U1a1JJoPRyQZONHtSAq6bsngW6iqRJjMTJElDqeW0tybRLQtO6FHy9mUpdyD5Ad4sm56J47Z8FC1SDn35RVKFEV0UqsT3OPoH0MM4LFW9hpXugCUgn4hKD8AxyCdA7jHWp9W7Q8+psh8ffAB+ZjBfhDC/RU8cvto8o66UE51g39z/vl6D4W8wl7JaE2mQBUFkm27BNvg3zReIwXonfCDoLzjL+QYrRAmcHuwhOdLZDNIhySUqv5Yf4Rgmv1nVoFQbPNs7SIahhJ+cH4hFOSux6oD9Oo2DxDKWSynRVg6cyNTAH9/VIPr6TOPnHvPa3ww/NaDfqRZ2xYMTuict6nyNWJHI1sHzgeq4N/SVmH5BlADU9AR2JZCj9WKYrUOxh/RH7GUrxKUcYKVQXvlVTgqKsXEp54rh4L3tC0YG02mP2yEY1ig9D6JUBT8am5kaBpyLsrWKziSqFO6bw4znjyJcicjaWYSTibkJ3mDZfDMnkAPJacLYV/a9z4d8HM1f8qgS8+3wd2Ex0rudcH2dkgMOZPjp/I3dpON0WULDsaOF5yaoNyc6YM9SGTBqwugxNBwSTbBhztfTuh8QuneunpsSU98NM3iX31PhA3ZpdoJwTC3p4S+V/oVd7C635bAlO560p5oSm8qlJlxGtaG+MM6Yfl1wG2QLTsrRd7kmHbq2IotxU1JAUjZLhp1Z9v4h8vMjsQXlqSN7DXBgBmgtiUnaevHOXWoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"How about a hotel in the cheap price range?\",\"lost_revenue_mad\":0,\"recoverability\":30,\"summary\":\"The customer asked for a cheap hotel but the bot offered guesthouses, and the chat ended with no booking and no stated intent to book now.\",\"reasoning_steps\":[\"Customer wanted a room near a conference in the east of town.\",\"They first asked for expensive guesthouses, then switched to a cheap hotel.\",\"The bot ignored the hotel request and offered three guesthouses instead.\",\"Parking, wifi and postcode were all answered, so missing_info does not apply.\",\"Price_too_high is ruled out: the customer asked for expensive options and never objected to a price.\",\"No price was quoted and the customer said they do not need a room now, so recoverability is low.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 558,
+  "out": 553,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.014144,
+ "latency_ms": 5520
+}

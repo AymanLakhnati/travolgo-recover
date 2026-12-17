@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user sets stars 0 (zero star rating) and parking no (does not need free parking). The word hotel is generic, so type stays null. No area, price, name, or booking info expressed. Rule state accepted.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user sets stars 0 (zero star rating) and parking no (does not need free parking). The word hotel is generic, so type stays null. No area, price, name, or booking info expressed. Rule state accepted.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user sets stars 0 (zero star rating) and parking no (does not need free parking). The word hotel is generic, so type stays null. No area, price, name, or booking info expressed. Rule state accepted.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 119,
+  "out": 146,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 1435
+}

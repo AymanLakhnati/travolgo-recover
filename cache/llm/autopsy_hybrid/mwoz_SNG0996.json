@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you have information on the Express by Holiday Inn Cambridge?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"The customer only wanted information on a Cambridge hotel. The bot gave basic facts but no price, dates or next step, so the chat ended with no booking intent.\",\"reasoning_steps\":[\"Customer asked for information about the Express by Holiday Inn Cambridge, outside TravolGo's served cities.\",\"The bot listed area, star rating, internet and parking, but no price, availability or booking prompt.\",\"The customer politely closed: 'That's all I need right now.' There was no objection.\",\"The rule engine's price_too_high flag is wrong: no price was quoted or disputed.\",\"The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 MAD at stake.\",\"Recoverability is low: the customer was only browsing, showed no booking intent, and the city is out of scope.\"]}",
+ "data": {
+  "drop_turn": 2,
+  "root_cause": "missing_info",
+  "evidence_quote": "Do you have information on the Express by Holiday Inn Cambridge?",
+  "lost_revenue_mad": 0,
+  "recoverability": 15,
+  "summary": "The customer only wanted information on a Cambridge hotel. The bot gave basic facts but no price, dates or next step, so the chat ended with no booking intent.",
+  "reasoning_steps": [
+   "Customer asked for information about the Express by Holiday Inn Cambridge, outside TravolGo's served cities.",
+   "The bot listed area, star rating, internet and parking, but no price, availability or booking prompt.",
+   "The customer politely closed: 'That's all I need right now.' There was no objection.",
+   "The rule engine's price_too_high flag is wrong: no price was quoted or disputed.",
+   "The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 MAD at stake.",
+   "Recoverability is low: the customer was only browsing, showed no booking intent, and the city is out of scope."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you have information on the Express by Holiday Inn Cambridge?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"The customer only wanted information on a Cambridge hotel. The bot gave basic facts but no price, dates or next step, so the chat ended with no booking intent.\",\"reasoning_steps\":[\"Customer asked for information about the Express by Holiday Inn Cambridge, outside TravolGo's served cities.\",\"The bot listed area, star rating, internet and parking, but no price, availability or booking prompt.\",\"The customer politely closed: 'That's all I need right now.' There was no objection.\",\"The rule engine's price_too_high flag is wrong: no price was quoted or disputed.\",\"The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 MAD at stake.\",\"Recoverability is low: the customer was only browsing, showed no booking intent, and the city is out of scope.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 236,
+  "out": 670,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.015196,
+ "latency_ms": 6589
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names kirkwood house, a specific hotel, so name is set. Turn 2 gives 2 people, 5 nights, Friday; the user asks to book it, so the name is confirmed. The rule engine's values are all supported. No type, area, price or other constraints were stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names kirkwood house, a specific hotel, so name is set. Turn 2 gives 2 people, 5 nights, Friday; the user asks to book it, so the name is confirmed. The rule engine's values are all supported. No type, area, price or other constraints were stated.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names kirkwood house, a specific hotel, so name is set. Turn 2 gives 2 people, 5 nights, Friday; the user asks to book it, so the name is confirmed. The rule engine's values are all supported. No type, area, price or other constraints were stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 295,
+  "out": 176,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000144,
+ "latency_ms": 1648
+}

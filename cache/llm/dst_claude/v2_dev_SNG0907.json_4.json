@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: area east. Turn 2: type guesthouse, pricerange expensive. Turn 3: user switches to hotel and cheap, so type hotel and pricerange cheap replace earlier values. No name expressed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: area east. Turn 2: type guesthouse, pricerange expensive. Turn 3: user switches to hotel and cheap, so type hotel and pricerange cheap replace earlier values. No name expressed.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: area east. Turn 2: type guesthouse, pricerange expensive. Turn 3: user switches to hotel and cheap, so type hotel and pricerange cheap replace earlier values. No name expressed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 186,
+  "out": 153,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000119,
+ "latency_ms": 1476
+}

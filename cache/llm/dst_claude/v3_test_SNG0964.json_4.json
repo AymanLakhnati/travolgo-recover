@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1 set area centre. Turn2 set pricerange expensive. Turn3 user says yes and picks Gonville, so name gonville hotel. Type not explicitly insisted, so null.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1 set area centre. Turn2 set pricerange expensive. Turn3 user says yes and picks Gonville, so name gonville hotel. Type not explicitly insisted, so null.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "gonville hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1 set area centre. Turn2 set pricerange expensive. Turn3 user says yes and picks Gonville, so name gonville hotel. Type not explicitly insisted, so null.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 195,
+  "out": 147,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000118,
+ "latency_ms": 4007
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area east. Turn 2 set type guesthouse, then turn 4 changed it to hotel and set pricerange cheap. The latest turn asks for a recommendation without choosing a hotel, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area east. Turn 2 set type guesthouse, then turn 4 changed it to hotel and set pricerange cheap. The latest turn asks for a recommendation without choosing a hotel, so name stays null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS0QcKEAgkGAI4AUIIdGhpbmtpbmcSDKPxjp+4vIM542LYFBoMNmPw7DukbdHD8tauIjCX78P+7ASoI/+iu4uEGzXADEGQOkazOLRxZRqUbGaIUe/QBFnVv0BYuZPiQQiSEggq7gawqzqT5rDvd2UKrZm1GiQVPwB6JwO9oW8b1a9Ox2L5c26glVhlxjFiA3Sac3qS9L2BGP+L4debLE1Ne61PaMp1tDJ4SXwbHupZhzPplhu7HbsR9Ya2Qv+XPYensbiuGcvnwuczTu5qyUt2aHGT40ERRcG+dPwL1Jdoik2nEzf8/ay4J6otKv2BN5YT1xyMfwvQUph2A86mrm3NICC2Ua3lpuulVYMikmfhTP8ujq5pNFQ3qL9+Kdp4CqzlU5oeEPepGe+I7gTgTXquWAJ/x+39ms8rl6+gA9bHi5JvsIa5/W3XNX89BQa1pbf42lgtzrWqq/wqnArKGPk9EseRLAGUPo8iFobcp2eiB39eERBdJPCwoPjePBSVrnaaQAMo8ZWO0x4Z6yAW3eRczrRWULIkkrEZ9Dh+8tsj1IMbBawtnFcbHFPI84bd5KMIlzMn5xme4tWGy6g6nWVMy2epv1UoejCqRtDhH/An0WYeg8orWvBvBZlxd5KWLz2KfQPPiNmpqiwPQNwOCBjI74x6E7dKc93G4Q9UVklka3AhPpoFS9dyCSOZuuoDWErGmL9bRpXatOk39r9rdGoN1TVI/ZQPZyH9QZeb8n8VoEQgfnyjSyPDXk3BSscq2SQ0gRItu3FdybvznQZD54bsXmKLa598+Q38SuBqp22gQgo9mjiYyPKMD+FUDH/WSz7j34alfZzxMBxHEJRRhZnYlkHoYJhJNLQVosTdnwYeNyP1oTxue6UsOXfSEsmFiwQXAsjilNpnSg4aP2D/2SNkuUJFRuYl8VGQ1VqgThtW9Vx12/RQWc20uzLqP5UfqsI+cECvEt80QVE2h9/6BtUGxg+T3UjttnTFMXmt5Afj4SInSdJJuZUoJTYOrORY/uf6zoIY7e6MMKLrk/KhxlSA3rF1JKQpmTpiZB0ZYsTz36h/2dAw/mP++g3XQC3hT7+BDtXpliXVFrE/QPw3x5Eo7ZaGMFZhB2NgOwJHPLlibz4H1PLNqznczWtWkDkWDEbTG29qg0X4mxVOaoRdsT7HUr0BdgB8RrF+jDhYxsB2QMOuopSNgihKLEPnjA3AAkpiHT91teSkm9xrArGolA8HzsOIbsbEG+h/fb/zrGqjc8uV8IvSzvLP7ASDtWSjrqFK2ll/Y7fAxwsjwlsh3UfJio01LxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area east. Turn 2 set type guesthouse, then turn 4 changed it to hotel and set pricerange cheap. The latest turn asks for a recommendation without choosing a hotel, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 248,
+  "out": 283,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000191,
+ "latency_ms": 2663
+}

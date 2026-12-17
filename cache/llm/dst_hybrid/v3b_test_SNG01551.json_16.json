@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 2 set parking yes. Turn 8 set stars 3. Turn 10 set area centre. Turn 12 chose Gonville Hotel, booked for 8 people on Wednesday. Turn 14 changed the stay to 1 night.\", \"area\": \"centre\", \"pricerange\": null, \"type\": null, \"stars\": \"3\", \"parking\": \"yes\", \"internet\": null, \"name\": \"gonville hotel\", \"bookday\": \"wednesday\", \"bookpeople\": \"8\", \"bookstay\": \"1\"}",
+ "data": {
+  "reasoning": "Turn 2 set parking yes. Turn 8 set stars 3. Turn 10 set area centre. Turn 12 chose Gonville Hotel, booked for 8 people on Wednesday. Turn 14 changed the stay to 1 night.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": "gonville hotel",
+  "bookday": "wednesday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSvAcKEAgkGAI4AUIIdGhpbmtpbmcSDEORroizCbdchZkMUxoM8eZv2ofR8ZAlcavLIjBwT3FXP4hegRXgn0JoBEAiwP7gIvQ1AkBIDFTr6SwrWaVahZWv3dJ4WsYAH9Faldwq2QbAcBHS2gThlVuakpK2nN8ehluxXYverWxhc46txrP12DiuqIXt3SjPLPpGT/3AC3JNqoEus+dDwwXRutC7GWtthM1mvRaH/wfafyoMrRMJ4uNMUjKqA3ztohKt3bT4CRYlc/Kkqs+/XsN9LE3oSlBs/dPuJQY+Y/RgLyuACg18HtfbMKJTD4jUzanset4+59L1jkjXe6H3xBJ7wIfU3n3kzRfGB7fD8m8g/6neVtRT6aqd7XlRPejmaA8pZSq71U5vpZXItrfRQ3otiD8QigAy8jmXQX9QohAU+y7hIZQ7rXveqT6QKu1I9cMx+/8Eat8gdqr2IgA6mfHwtCJKI8KiYe3j8IiYfoEEvX+R4alXarVAH3nIgjhEpnA6M8yVIYG/CxC8CwOOP9ar7fC5xmQPlRzluDv2z6z9DCosTXv/HXq3t/dv905lM6E2tAG2b2Cw+vdRCDt8R/fWtKGK49B0IoT0lrmvd6L3Co+KUSS16p/RKSiAqqU3bXEc9FyVIeAhXiOv/h226Cl/2j/o22gwWPJL+R3BkRT0f6jnGNWM/a5SB5Idp+gQAbZe7zNPtualzB4SDqQlscACDlE7qVmPMxlo55Ws2xTwhNqDrjTAYTvo9IEw3KgxgQ5RtWyrcYgWbkemeTQ922DOTjvXY7UXecCk87CQGo0sreMB+WuR/AXEZDQGMspoZjjPD+PVwb6xBsuOvxRuouRAODXVemnESdjEKDPjdnEx5ALY3XmYxuO5GuaKjmBzPIUajltNrEscDYLiShLhz+TYuDgw2J7C+2Fcse1hjMR5pHsysI76JldFK5wwtcawWyQiaJO352syJeEDH8RJV62Ruk9rIDZOl+bdI89FzfpjmhqY8HFMbPxYosu7nKNVP9PCJ59+o8UJgLCrgfSWrtkYJOSYWAJbenS0wG54znyM7j34YXOKIO3jAheEkkSAJUCEWvRB43V9VZ0f/So9pB24k/BDanoFQZg+05xXP1iFBx5Rfbxy6/qcU5kaEXQTx88ZDY//xOlAXa+eYOHCEDlGVwWikMsR083fXivYDQDuJIkImxzD8U1vG1iH3cIOJeJceGPKDG0pE9eN6atLUGZC1vqoVffTFcumO1AN7cta4x4j2ZCnerqpY4JgY4cQaBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 2 set parking yes. Turn 8 set stars 3. Turn 10 set area centre. Turn 12 chose Gonville Hotel, booked for 8 people on Wednesday. Turn 14 changed the stay to 1 night.\", \"area\": \"centre\", \"pricerange\": null, \"type\": null, \"stars\": \"3\", \"parking\": \"yes\", \"internet\": null, \"name\": \"gonville hotel\", \"bookday\": \"wednesday\", \"bookpeople\": \"8\", \"bookstay\": \"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 800,
+  "out": 303,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000259,
+ "latency_ms": 2183
+}

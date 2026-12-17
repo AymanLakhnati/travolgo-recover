@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user sets pricerange cheap (explicit) and stars 3 (spelled out as three star). Rule engine values are correct. Type: casual 'a hotel' is not a type constraint. Nothing else mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user sets pricerange cheap (explicit) and stars 3 (spelled out as three star). Rule engine values are correct. Type: casual 'a hotel' is not a type constraint. Nothing else mentioned.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user sets pricerange cheap (explicit) and stars 3 (spelled out as three star). Rule engine values are correct. Type: casual 'a hotel' is not a type constraint. Nothing else mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 124,
+  "out": 153,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000114,
+ "latency_ms": 1603
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet=yes (free wifi) and pricerange=moderate. Turn 2 set area=centre and type=guesthouse. Turn 4 changed pricerange to cheap. Rule engine values are otherwise correct.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet=yes (free wifi) and pricerange=moderate. Turn 2 set area=centre and type=guesthouse. Turn 4 changed pricerange to cheap. Rule engine values are otherwise correct.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS9gYKEAgkGAI4AUIIdGhpbmtpbmcSDDx97d5Ijo6WEbJ0oxoMXS9IuEcX4e48tvPYIjDgpfBzbG7h9WDvYg6BI8dcTI3feShufMQXDZfMAwPRfBe2UjgJ/DflbxkqBZUhi0AqkwZgkFaTh9MFibC5/m9Shl8YiZBd3m2E9PkM78UpCqYtPif2JvyT3q5ajei2PMBpb1lijRMY03dIQ5Ut4a4Q1AMux5YJYYPRRa5/a4KbYYdXQnZE35m275JfZRUy3yIeztsMw3gZfz0oEk7ZWlS4diSEos9WYY6yMUrfFtdMEOBXNjrtpAW63EoLrzPtG9+li+5VVM4ItqWcgDQUgk455I+gGo9pe7FomodOz+IYuudJrHZpaWYiyLiJLCPX7AWF9eX6STMzhmzbLdpBgNIeekyYS/anlubYH2tj3Q/qmWgkki2+DqsqjzgZ89YNudYmDGiTQ7ZGiVaQqjxwLgANd1ZJCaOdU6d4W317zahP8JcX19d7RM+b7wjX/qZQZawjwT5npHT1dglKKZelVzsPg3HmWQDX8bBsXoig+8jm387QfW7nvXBC7cWuOEOaWG7x0GWqLp40bZmkCnoBRSF+1SslG/XmRMi6GBYRk2KVq4vu/ZkCFlzmiVlMZv6ypDYnalppP4L3EfkJZK4FvCNRCb6ssu5ufdAweoD1Z1U2poQeHRFm0yzJcFZCFBs7CM+dA6QQ1qaBUXm8PTJzJL2EJFoL1kRmh8aOG3XQvXcIBrILa80A9zCUVJfZByKMlivONnjhUblfNz1iDewsXf6RhRgPvDB8/eHbwrsV5EXWLTG+fp24dBIHZO7aeUYtBJ2cCv5j4Ql3kdQaI1FIsAAfMhHqPUu6m2JaPGYGrxS2v+FWZBtMiP1uoXsY1jRWCvoJTv8aqJozvIHCkQMR2K/Cb+nG9kX6j53s7SsZNYb0PMVTTU7A2OEB92Nkr20u6eGhTV5utUocPHdyGuZ1JYYzZiuW3/NtV051REk9xw65RWfj0xog5W+vQazbPn8CYlw1spwAKaosWuwuieCgsOp3ZV+GAAR1LF/MLO1d9ATcmqLalnTflZPenFWhwuGViBSVO4DFI/CQZ0Fzmc26Wa1Zu3WACA9BxcpKOxRMeS1yKVKP4tP/PXRbVVDhgvvOS62U9H93ujJN9zr8+ItkaWLScJtOQJcnGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet=yes (free wifi) and pricerange=moderate. Turn 2 set area=centre and type=guesthouse. Turn 4 changed pricerange to cheap. Rule engine values are otherwise correct.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 268,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000194,
+ "latency_ms": 2012
+}

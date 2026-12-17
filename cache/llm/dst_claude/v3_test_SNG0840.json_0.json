@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User wants a five-star hotel (stars 5), wants free wifi in the room (internet yes). 'Hotel should include' is explicit insistence on hotel type, so type hotel. Close to a mall and restaurants is not an area slot.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"5\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User wants a five-star hotel (stars 5), wants free wifi in the room (internet yes). 'Hotel should include' is explicit insistence on hotel type, so type hotel. Close to a mall and restaurants is not an area slot.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "5",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User wants a five-star hotel (stars 5), wants free wifi in the room (internet yes). 'Hotel should include' is explicit insistence on hotel type, so type hotel. Close to a mall and restaurants is not an area slot.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"5\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 64,
+  "out": 155,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000109,
+ "latency_ms": 2562
+}

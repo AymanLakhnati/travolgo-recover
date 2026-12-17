@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, area south, and type hotel from 'expensive hotel'. Turn 2 says yes to booking the single hotel the system proposed, so name is lensfield hotel. No booking details given yet.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive, area south, and type hotel from 'expensive hotel'. Turn 2 says yes to booking the single hotel the system proposed, so name is lensfield hotel. No booking details given yet.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5QgKEAgkGAI4AUIIdGhpbmtpbmcSDEquEkHDkvh2HYCfQRoMUAVDXkfnX9MsBLdYIjCBtfOE52jDkfZfuKIgc8j5USHPxeE1qS88oDV3zO2JLR43IoOlwh8NBntRO2+hLFYqgggEEfDlsa0DfQdHJOTVzZohm4eCFWhnlT1AnCvMPM2g7aX7GAIc3O10NgJSNjAXT1rPo5ZmUNe/G1guYL/aapyn7sSvbIgVhzC8iPxvBh8YQQaDcJG2mr5ZpqC3/lHRHDrdMQV/Ec5DH7PYaySKNGMho32cwF75otAs6A5zqG6Fvh4lu5PrF6D3MWQqQ8BtxoOSzflSfal0UQwX1jaTxmmeGPLFHzlVFE1SmIiGNPrWQPe6oAumwI0LuhHs78cJZ1LzvMYH5TlpLkkHab1pozzR3yvk521Hr4IdefZr2v/YR5ModgLihcZ3k5RACwXy4z8eTfmTsxCH1/QkDpmt5SaMuUact4qiynJ4aiwW6oYkFnDE2d1sd66QcFXyNQHZSXebWO0d6giNkKzJG92XyPh4mUg2dyrIZ3npyy3yyadnMeL2RXyHOP/BmYw9Hc1CfHwVY01BHlLjFKvfdeqU7pmgAfm5PTnbufTEDx+uEB4MVMfVzHwTber6GIaKOWQNd3w1BsDvastFSv6jNXjOK8A8CNioSdweN1hFIurmwUcXPN9OTRgDMcwgL+C38fYGsR+sOXSmrT7b7zd6UFlb+iPz+6oBLzj1asrx/sFT2Gb4HQepNYNsdO6a8g8MnT7liFaqDkVUBeRt+QOZfio4WQl0Mpt9V+JRswcUWvjOU7LbyqFrM1HUlH7lQDg/UU7JEclz6HNWdHrYI78I3oSDeDZMEJjo5BlZf8k6jwd28Na2Vauwf9U+IEvQWBZ3GgBMwax3OJNTfF+7l7m0pBA2uzGHD9csoZYdyAqV6mih7Vu6of4YDaT/BhifHVXwTmx+vYV97PQ3C74NTZry0Tg/MJk1HzpnK28WCbhNfOV/jzHAThhGoVxSY9gnpZreTJK9jZ3bGk2MiIGC8bmwOaCjrouC63iOwOjBU72kC+je1V7Ye2Yp5LiUmbfNy0ABASEg5RQa/kXEZ3hPtt82mwurSKcQHkODqjXoJ9tjCfVCeQb+vLu0CcTPtIds2/NlcthBaT6u0nIf/+20gLGgF+9FWS7j1ececyLGmegMqfJVWUmmC86YaEXIl3LIbuc9LqBrCTey1idDhB7saOUMOInic6sa3uTzyEBJpjvoTQTAtnaIO9zRYBil2myvcShMfDT3yvuvDLgXtgd0ez0OFo9ckpmHvxvHP1BQRj+hkvQ3GGd98WlHguAD1LdRMwPIHadIofSomfhaOj78TCbZPXW9WrMNS9C9kcxDfB5ODjikiSVYTx6efxqpDpwBiRG/r7Fw2fbIGEBgbJa/gmGJPfebG1tvifeqnBxRV8ppU6rj2xqgGT7FunedmML85OJfguSp0zhvUo3x9PrpkeL7RnizY3EMU0QYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, area south, and type hotel from 'expensive hotel'. Turn 2 says yes to booking the single hotel the system proposed, so name is lensfield hotel. No booking details given yet.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 347,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00021,
+ "latency_ms": 2087
+}

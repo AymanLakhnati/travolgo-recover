@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 asks 1-star hotels with free parking: stars 1 and parking yes. Turn 1 asks for a guesthouse with free parking, preferably one star: type guesthouse, confirmed. Turn 3 asks about guesthouses, consistent with guesthouse. No hotel name or other slots set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 asks 1-star hotels with free parking: stars 1 and parking yes. Turn 1 asks for a guesthouse with free parking, preferably one star: type guesthouse, confirmed. Turn 3 asks about guesthouses, consistent with guesthouse. No hotel name or other slots set.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "1",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 asks 1-star hotels with free parking: stars 1 and parking yes. Turn 1 asks for a guesthouse with free parking, preferably one star: type guesthouse, confirmed. Turn 3 asks about guesthouses, consistent with guesthouse. No hotel name or other slots set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 262,
+  "out": 185,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000146,
+ "latency_ms": 3204
+}

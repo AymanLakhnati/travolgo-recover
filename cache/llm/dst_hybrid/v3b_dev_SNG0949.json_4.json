@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and type guesthouse. Turn 2 asked for expensive, but turn 4 changed it to cheap, so pricerange is cheap. No other slots were mentioned.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area east and type guesthouse. Turn 2 asked for expensive, but turn 4 changed it to cheap, so pricerange is cheap. No other slots were mentioned.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkwYKEAgkGAI4AUIIdGhpbmtpbmcSDMTQCno0UQhQ0fmLZRoMlaHsCIaRIZwE9JIoIjCKxdY0RWryfGL4F/rJl9KrhBFXRM3pBDpQD7ydsx64jAP0QedG/UpEHynCWv65K+IqsAXxec60mD7FLAKvFN0yWVXRDKL6M8ObSTRnVZYYmIJ4zvu7zXlhEwRExTnsyDNAv9IjU1fAuRntDAVo8O/haVdqUUPHEBMF5iaShJNaHQZLQuO0Tahz5gAdvgwjGBvgxzvY7dv97yBkL+UC7ntzmp1itAnGQ0x3C5+1F+8F64NWA2QrEQ+wiud7VO1b5auN4vnGjcFgS8oWmdkPpasFnuWDkRGnVH5jgsZwaldY4USrkfzDtK1K4uFzL90hj9gNZ4e0RcEsAm5rgBqqyc2UFMuV13KZPiUlZUOgsp/m1sU1uJ7dsd0ZF0vEPbRO4K39Ep1vGeSIo8EjGGwj9O6MgG1jUz+OXG43gLJSM176GAeawT/S5/i25yQqAvkZKZ7YesMr/2XtLCaNCctsD7W9Gae5oVhiFIQJ+KgzRn3Ms2+4QfLrY/zdWw7FKXJm6lsOYB7l2dfSjS6zvVGRDuHgTmT0/VhKZv/t1kwl6+PttXCMXN3J5468i+jI+rHrTcsZ875r+oW4iQT6M9s+AcE7QJjong3Uu7+i/w22qr2mr2IwR03XSD60TdzUpWNn9zYicQKweL2qfegm/C7+Zbtd+UA/xCkD0JcAIEZaij/wGLRsj6OAzNFq0R8X/oCuDmjHR/m8RlZk8CvzlnmPtLLeybQ8c+YdX4aSAsFY0MLpQK7+ypEz04MwVd+3HZlQ16G5sIqYQkyXi0kYWK5K3I71Ps+X9lzENZW+bSciv/cbVAp2+S/hNT/lNJKADrRyCYgHr3AQgcrCBWW5RW9+kmPCTBNFCujR2NQh3O17r1InsNqYVvzImLOPMuNaJYW9XlNs1ZXQLFyaIp7Xs44hws3y/QQHGpueolneC8HPZtKPsPmblIZBY6sinan+Il2eTPrWikayOHT6hBJ9ZDsuHQbtmqAgGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and type guesthouse. Turn 2 asked for expensive, but turn 4 changed it to cheap, so pricerange is cheap. No other slots were mentioned.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 299,
+  "out": 208,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000161,
+ "latency_ms": 1648
+}

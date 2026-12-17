@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse; turn 2 expensive then turn 4 cheap, final cheap after turn 8 correction; turn 8 asks about Autumn House, so name set; turn 10 asks about parking and wifi, yes for both. Rule state confirmed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and type guesthouse; turn 2 expensive then turn 4 cheap, final cheap after turn 8 correction; turn 8 asks about Autumn House, so name set; turn 10 asks about parking and wifi, yes for both. Rule state confirmed.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse; turn 2 expensive then turn 4 cheap, final cheap after turn 8 correction; turn 8 asks about Autumn House, so name set; turn 10 asks about parking and wifi, yes for both. Rule state confirmed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 643,
+  "out": 182,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000183,
+ "latency_ms": 1506
+}

@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":12,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"There are not any expensive guesthouses in the east area.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"No expensive east-side guesthouse was available, so the customer reluctantly accepted cheap options, collected Autumn House details and left without booking.\",\"reasoning_steps\":[\"Customer wanted an expensive guesthouse on the east side and twice came back to that preference.\",\"The bot twice said no expensive guesthouses exist there, offering only cheap ones or a different area.\",\"Customer settled for Autumn House, asked for its address, then ended the chat without booking.\",\"The price_too_high flag is wrong: the customer wanted higher-end, so the unmet need was availability.\",\"The phone-instead-of-address slip was corrected. No price was quoted, so lost revenue is estimated at 0 MAD.\",\"Moderate recoverability: the customer may book Autumn House directly, or accept an expensive option elsewhere.\"]}",
+ "data": {
+  "drop_turn": 12,
+  "root_cause": "no_availability_or_poor_alternatives",
+  "evidence_quote": "There are not any expensive guesthouses in the east area.",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "No expensive east-side guesthouse was available, so the customer reluctantly accepted cheap options, collected Autumn House details and left without booking.",
+  "reasoning_steps": [
+   "Customer wanted an expensive guesthouse on the east side and twice came back to that preference.",
+   "The bot twice said no expensive guesthouses exist there, offering only cheap ones or a different area.",
+   "Customer settled for Autumn House, asked for its address, then ended the chat without booking.",
+   "The price_too_high flag is wrong: the customer wanted higher-end, so the unmet need was availability.",
+   "The phone-instead-of-address slip was corrected. No price was quoted, so lost revenue is estimated at 0 MAD.",
+   "Moderate recoverability: the customer may book Autumn House directly, or accept an expensive option elsewhere."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":12,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"There are not any expensive guesthouses in the east area.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"No expensive east-side guesthouse was available, so the customer reluctantly accepted cheap options, collected Autumn House details and left without booking.\",\"reasoning_steps\":[\"Customer wanted an expensive guesthouse on the east side and twice came back to that preference.\",\"The bot twice said no expensive guesthouses exist there, offering only cheap ones or a different area.\",\"Customer settled for Autumn House, asked for its address, then ended the chat without booking.\",\"The price_too_high flag is wrong: the customer wanted higher-end, so the unmet need was availability.\",\"The phone-instead-of-address slip was corrected. No price was quoted, so lost revenue is estimated at 0 MAD.\",\"Moderate recoverability: the customer may book Autumn House directly, or accept an expensive option elsewhere.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 661,
+  "out": 727,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.018036,
+ "latency_ms": 7578
+}

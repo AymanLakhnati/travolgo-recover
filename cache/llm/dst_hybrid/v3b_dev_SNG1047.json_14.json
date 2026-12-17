@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south, stars 3. Turn 6 set pricerange expensive. Turn 10 set name lensfield hotel, bookday tuesday, bookstay 3. Turn 12 set bookpeople 1. The final cancellation negates the booking action, not the slot values, so all rule values stay.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set area south, stars 3. Turn 6 set pricerange expensive. Turn 10 set name lensfield hotel, bookday tuesday, bookstay 3. Turn 12 set bookpeople 1. The final cancellation negates the booking action, not the slot values, so all rule values stay.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south, stars 3. Turn 6 set pricerange expensive. Turn 10 set name lensfield hotel, bookday tuesday, bookstay 3. Turn 12 set bookpeople 1. The final cancellation negates the booking action, not the slot values, so all rule values stay.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 708,
+  "out": 560,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000378,
+ "latency_ms": 3549
+}

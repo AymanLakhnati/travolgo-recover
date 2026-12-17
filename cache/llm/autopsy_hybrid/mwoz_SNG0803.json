@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you have information on the alpha-milton guest house?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"No real failure occurred: the customer wanted information only, got it, and left politely; the bot never offered dates, a price or a booking.\",\"reasoning_steps\":[\"Customer asked only for information about the Alpha-Milton Guest House, with no dates, guests or booking request.\",\"The bot gave the star rating, price band, address and phone number, then never offered dates, a price or a booking.\",\"The customer thanked the bot and said goodbye; there was no objection, no complaint and no waiting.\",\"missing_info is the closest label because the chat was a pure information request, but no factual question went unanswered.\",\"No nightly price or stay length was given, so the estimated lost revenue is 0 MAD.\",\"Recovery is unlikely because purchase intent was minimal and the property is in Cambridge, outside TravolGo's four cities.\"]}",
+ "data": {
+  "drop_turn": 2,
+  "root_cause": "missing_info",
+  "evidence_quote": "Do you have information on the alpha-milton guest house?",
+  "lost_revenue_mad": 0,
+  "recoverability": 15,
+  "summary": "No real failure occurred: the customer wanted information only, got it, and left politely; the bot never offered dates, a price or a booking.",
+  "reasoning_steps": [
+   "Customer asked only for information about the Alpha-Milton Guest House, with no dates, guests or booking request.",
+   "The bot gave the star rating, price band, address and phone number, then never offered dates, a price or a booking.",
+   "The customer thanked the bot and said goodbye; there was no objection, no complaint and no waiting.",
+   "missing_info is the closest label because the chat was a pure information request, but no factual question went unanswered.",
+   "No nightly price or stay length was given, so the estimated lost revenue is 0 MAD.",
+   "Recovery is unlikely because purchase intent was minimal and the property is in Cambridge, outside TravolGo's four cities."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQS7QoKEAgkGAI4AUIIdGhpbmtpbmcSDP6sF2+EoqjVsOLKQBoMjaDu7VN9OI3wHnt9IjDT0I3YMp2JRpvIStOUgdocz5kWLSSnXpu85R84xE1HxEzHmJhm4gyg/mvcj8bb5uwqigpxut91lRirPfYEFEDloVIMHw7JQhfQhUnB/fBpixT/q7/8usnaHdZxnLLvCGOid4+2qKLyoDpv5EjEhyvhck9/qiyTEkpUpjNYgJohidYG5tBl9V9ckwlrUoX66fnpFqPep9vDit09//skEAeQsYta4FgwJPBBYjPiYUa449FzWvlti/A4+18hVvEndy8yQ2StDMYcnMYt8DP/1y27pE3Zp5DxPkDeY3QbfVW+aQAivuYY5swb+qL37fRNO4kgbSp8N1ybUUv5vWHzQr3AmhJjaYJVUR2cTe5lgCMpoMRSECe4zc+G07aPhqhko7ZGHmui6ZDo9uWIAUdJMKZRgmTcUYOlkvWFd95pZsRTZTMm5kXOLj2P30fKocHYhGnBnktt9FeqvSmHtHdsL1qQnHscZ1ItrCfsW+vX8zUsor/dFYekHch9xGdsdds4WH3hgfqFTwF25E/z+AZ1y6/r4kMb7t/Sfjn+g5LjzmAmvSBJ2qOVWNhDAsOEF+cfGJYdL4VQ9A879RUsHi+oF/K9vnZXdGt6G91wrhcC20EBvy46MBb5pgkL13H/3WnNcoh9a7U02O4X2Aj9D249GaPBt4iW7ykLIPt76/nX4pdGebF1woZf/gaRz7aZ3NdFCLcpcxVpQ5sHOGl6WkfnHS1u7tJCIZRpgxRw3JYJaYjElhLLqILWz9wbsRca/WkzvOgCVJp4kTztdH32n9lm+5d795rjkv/VqraHliaWpNVxU/A0JCUp2NnR7Kb4IXC6a3c/f+SYBGJN7Iz2Maivxr9P17zaa1K+NBlY4cegR2dSGS+awTpaklJFXGMNUieqOX4IEoKNZ0aP9kGs7pbfT53aQYvvKznI2gs7Ps8zQE+FgcfQGoQjP0PPtZNBchDqWCQiHVl2h1y8FBrinQHgXfI4GCstdnpcgfZvcTeSWIKUhSp3fsXSBRfigvpXAYg3+LO7FFqSeAHfTEfs0qoteLEw0bthj7Gnss5Hd/sVZOlevTjF09uC9N2IgfUmjk9F6YgN5wQesViyLODmLjA5Q//rvY1cEYemBJQYtDR/iAq+A2yWAcM7KadWc6sDtrM7BT/1gq9g9K8kI013yAJY72gUkeF4FRWrV5rwG82cDZCBoGpEPFxcYTUsONwBhwqV8YOTv7Hia1pQLEo4+XpFmXaR4VaWLl7+dm3Ik8UbDvG6A+wnm05WyWnYQG1Q9cLtgZg57UhRX3o8rthByVnFYiSUo/Llk7WKBShFncGGTahpeDMDWEkUav4IZ5J1uUhdnGzIQBrWUTA/6srjUVy9yQ7ZZd1u8ptkFIhJSU5daIkhVae3g/FqrBLkepaVzyAiWF1MiuXM1e8+iyCQj621IEy8XHd8O6jl0Ejf/HIxo/RmJSevrz1wjzjQ33KnxutCJM4S5Bhkc7JjhghyD3j0oD+R40qzbRu233hYhMkhVUTJ5kGqUlb6wc35l6yb64KUpzz/2AxFGgbnEFfzPrIShFiNyeD80XKQIN6k1STFicleXGXYXgX6uVeiQHdbpjiIKBpc+/l8YdJfwJE4s+5mLXK7bGcgClkXOfVck7KLwhA6DjQoj0chqQaprfvfe4E83esG4FsV3DXZg9+ltfpnlkYl31+MXDEoAYko411IgzGQqSejeqdOC8t7xNq3RONAbWE3uF28ELcivYxb4BSsO9KktL7PFg9i8Lu5wfKWKktouCh5qrS97xHhvBhgXRIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you have information on the alpha-milton guest house?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"No real failure occurred: the customer wanted information only, got it, and left politely; the bot never offered dates, a price or a booking.\",\"reasoning_steps\":[\"Customer asked only for information about the Alpha-Milton Guest House, with no dates, guests or booking request.\",\"The bot gave the star rating, price band, address and phone number, then never offered dates, a price or a booking.\",\"The customer thanked the bot and said goodbye; there was no objection, no complaint and no waiting.\",\"missing_info is the closest label because the chat was a pure information request, but no factual question went unanswered.\",\"No nightly price or stay length was given, so the estimated lost revenue is 0 MAD.\",\"Recovery is unlikely because purchase intent was minimal and the property is in Cambridge, outside TravolGo's four cities.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 198,
+  "out": 613,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013904,
+ "latency_ms": 7171
+}

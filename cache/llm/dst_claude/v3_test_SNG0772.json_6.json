@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set type guesthouse and stars 3. Turn 2 set pricerange moderate. Turn 3 set internet yes and parking yes. The system proposed Hamilton Lodge, but the user declined to book, so name stays null.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and stars 3. Turn 2 set pricerange moderate. Turn 3 set internet yes and parking yes. The system proposed Hamilton Lodge, but the user declined to book, so name stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShgcKEAgkGAI4AUIIdGhpbmtpbmcSDOyKkqqJl5ssc1aCFBoMqWTQhO9u3yMHtAiXIjC5WvWt5mhd8Pdap4gcRNhJxM1rDNJFDODjG1nzXWlWcbC82mjlg/VjLeN2RDVB2oIqowY7AB3W2pUOkv5houxeK3UmUwD1ZcYdPGslWR/8dlBjCMevMoHIa9GfKrx/xs7WfLCJ+t/8nemHklmQp8wpPjmSBvyNsoV7TCJ1yNbJiUHorz5s/GRCH9XUmx2YtojixSkskhP2yXvUU5iQxyXFJ44GqKm6OxHhW/OLImJsTKJTACDdA7kZu5wro5MvePvQiTups+ByDX/1/f8sy0qpkMDrm1unZSBsP9SC2t3U3J7dJ/Q8/BSewsobCW2GKFiV6GOdDmpGQ17BKWEQVW4jLzVZ7oLqpPU3Hu2MRU7tMFxLg0hnDbg5HHTG7FWQgilZKaZ/3sOMrJLLh4xVRzw7y9pT3/pjc6DbE5fpZ6qZVD0OfVGZ/tG0mzhMaA4Ib8MDrDvelWsD8P2+z9z3sXDS1pS3Om0QVZY49GQfDjM9eyF0Bkr2fGX5aAd28up6ck9hgDDGVCJ8JtDVmlMP21nrM0i83SBVI7RDJDSPwX99pU2VWfGpra+egiujP9Hhef62cqDcvtO06rSsNS15uOQbk0Nx6sqVu1WyHro0rAzY5DLZ4NZCbfRkRFNu7fJ4IXgOZfQaWP/xuCZePBq3gFedLEQ2M7V1ti9i0iN9RBRJFAJYAa5sMT1+eWVvr67QAG4fWgfmRUwe/q6TNZXkB04okZR9MGszrcfXE/7Glv6c2mcHe16q0GpgrLOdVrWBahm/f3QqY0Zv6CgPOLQlZsoF6JXCXXx+kG0VFNdE7XlLd5TvltEFgbO5J9XuOn1fxYzUPdxEvd/oETe2lGFA7pQK2/5cexxvTc1FIc/JjcW9n8qRoTgoQzhFH9BOamGpf9BeQggqL0xB/T97TfNG4py81XhRXSxZKn9HpUKSVKEtjTjmsHZW2uCb88unJ5iQvF75bFrDR9GBfkxL7BKoQ09Sy1paxh3pqNELWLcqyYn9vogqyVq/pOX3LqaYUWIpZ6yv0drIBDOc5kXkJLcM2UL4Pqg+j48lAsZ1fKYzy3iGkkKKbQdlcJWLL5uvXtD+KXKIFAyhSUY2tS7JApOOel/YYuN4axQCHduKVttJn5mwuCzMl1T5PhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set type guesthouse and stars 3. Turn 2 set pricerange moderate. Turn 3 set internet yes and parking yes. The system proposed Hamilton Lodge, but the user declined to book, so name stays null.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 226,
+  "out": 274,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000185,
+ "latency_ms": 1819
+}

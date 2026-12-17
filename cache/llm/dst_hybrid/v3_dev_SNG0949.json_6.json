@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse (explicit guesthouse). Turn 2 says expensive, turn 4 cheap, turn 6 corrects back to expensive, so pricerange expensive. Rule engine values are all correct; no other constraints or names given.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and type guesthouse (explicit guesthouse). Turn 2 says expensive, turn 4 cheap, turn 6 corrects back to expensive, so pricerange expensive. Rule engine values are all correct; no other constraints or names given.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse (explicit guesthouse). Turn 2 says expensive, turn 4 cheap, turn 6 corrects back to expensive, so pricerange expensive. Rule engine values are all correct; no other constraints or names given.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 171,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000151,
+ "latency_ms": 1620
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names El Shaddai (name set). Turn 2 asks to book it, giving 3 nights, Monday check-in, 7 people; all book slots set. Area, price, type, stars, parking, internet not stated by user; system-volunteered facts ignored.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names El Shaddai (name set). Turn 2 asks to book it, giving 3 nights, Monday check-in, 7 people; all book slots set. Area, price, type, stars, parking, internet not stated by user; system-volunteered facts ignored.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "el shaddai",
+  "bookday": "monday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names El Shaddai (name set). Turn 2 asks to book it, giving 3 nights, Monday check-in, 7 people; all book slots set. Area, price, type, stars, parking, internet not stated by user; system-volunteered facts ignored.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 310,
+  "out": 170,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 2171
+}

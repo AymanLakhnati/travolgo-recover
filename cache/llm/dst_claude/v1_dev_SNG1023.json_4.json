@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area east and parking yes. Turn 2 set pricerange cheap and type guesthouse. Turn 3 accepted Autumn House (name) and set bookpeople 1, bookstay 3, bookday thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set area east and parking yes. Turn 2 set pricerange cheap and type guesthouse. Turn 3 accepted Autumn House (name) and set bookpeople 1, bookstay 3, bookday thursday.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSzgYKEAgkGAI4AUIIdGhpbmtpbmcSDIKjRacthv/OLe1JbBoMH+0kjnOT47GbstrzIjDwcb1DYTfZxn4HPvWtgD0uC0MOfZ8Vlm0eYTXvdBtYQu4ukuRowMnSF9QTH3kw6d8q6wWJE6HC0PODok1hT7QuTnF2x7tKMey4CgeB1zsxoF6l566A8tT6cuh6+Nn/+rp/TEeOycIe64Ky9IYxQidr/WPDT8sNr2jyOjFsl+DgSbKxvQdpfsXFbBBVqWMFJK1Cv77gC6AQmwg9P96itMUCG7s4YRRCATyMJucJtT+ug/jqv3v53mNBIEMWI94pRwjy22p35rriD+14O4bUev5xwPhXlbepnbkUV+JrfJT7o/0/iiP6c+sTDCcLE/RwxiYjHOHm7rFXd4qJazwJOaWFhFYn6w+Ok542UsYj5W4U+bWzT+BR1p8xPmMU4m0dFKbHsjl60Q4qtv8QGvCYEgnMd0MJrHtds22FfCWNNYk+XnJ/iXTXptcwUaAkr2xQPyun5QuL8ZwngWrU0nb1zRBXyaWMC2YOObUJ8OD5dC6Z19xkT+3xGRKtZCDew1WLbRHyfzsUGuWNgLqlTW5alOIXNp8yATZjfX6g62uFgIsmoR52z2b0MO6cCXkTVHBOs40nS0DX7q3I9eG5OEl5WmEgj0SDc0zYy+8HO0c8/O2vM0tLOtQ8aaHfLfrkVYJyV6FNOis2cBUjQX5Osuns36/P0qZwmG07jnM6ZOI3nvmAqmdM3hGHdVDed51fIcbK3ZDbVeJYCUjbla4QCF8VGIrfeh0J4hoGYBtx5ckWATCtm7oC6qnRKdj+6Ffa6dgU3Qvf/A2eoBNcpYuc9FUx5WR0V61TisFMlEM/IPfqHGzk7aDnNUWmUTr3DSLsWvmAUCue4QcTWALx3fomCDAvjUBmmlhuKhVDbqeusWfaRS/CH+Ap4/poCgUB0yLRvFsXJ6DhCxSfUVArT4yq3/poqnkvQbXmL1apw1OnQBj0ZTzdUBNKCMZ8wHOAP7WOSTsbmI1klHolTLPT472h7SuGmxHU46JtIwRl9a05j3BdhUvCRLMxcaqfvYdSJ+hrsZhjhtc/r6on5ame8xjH0oJKgynxIznLVVifggJlcHynI/AYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area east and parking yes. Turn 2 set pricerange cheap and type guesthouse. Turn 3 accepted Autumn House (name) and set bookpeople 1, bookstay 3, bookday thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 188,
+  "out": 263,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000174,
+ "latency_ms": 1666
+}

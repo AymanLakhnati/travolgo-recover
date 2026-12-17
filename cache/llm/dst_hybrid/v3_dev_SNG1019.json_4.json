@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set internet yes and pricerange moderate. Turn 2 set area centre and type guesthouse. Turn 4 changed pricerange to cheap, which overrides moderate. No hotel named or accepted.\", \"area\": \"centre\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and pricerange moderate. Turn 2 set area centre and type guesthouse. Turn 4 changed pricerange to cheap, which overrides moderate. No hotel named or accepted.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjAgKEAgkGAI4AUIIdGhpbmtpbmcSDJM4HakWCEDs628HyRoMpNn/z8rR10meuepjIjB4KJT4/3F8uFhsJaV/33KFCCcdZ8+QXOh3FAJZBh8M7ZSX3GgFkKVG7ZS/kGOv+3UqqQeNUS48Mh1SjH/dyFb48+KxbnSGMRk7L4wEWIxLnieE13IFaFpmLKeWOwW2F+RqlpYXfR+JJXMlY10J/eQddubN5s52h32mPXYGTWTKiyOxHSdeZ0Favz4FpSS3jxK3lCcgKu3z1eWB7dRpicXjlbBOUw4km4bPOUTjhXTRNz5slUzRZpTzeRNDMA93NnCdtTem07x6vV1mJUaAFXN4+w8hTWNuBoWSMGIGfI4/6DKYC7SsOaDC1YVpYI0EQKpLoA+u4cIrrbzdbo2EAWylT1veXy0kXdeGvT5x5/ETllb6kT2GruUJmP9n3sXDrLeIHIbdS2FZRBoGvACrHlmVhzwDrrrHqukucw/RLRxWjYqgox/sccqtIYLK6lFt3OyJuMs89kZcZB72xhiJSDUJ4Fk/yxsq00SLbgD1X63CVTQWCM+EHylPXerBsGYRrCv+94HT+WboqoQcJ1PjbIWgbAwGwgLsvEKHVpRDKP2R0GiRtrMDgx6kAz/NdzqRy1kNc5Y9OK8NUmzE9u2QIlouzHlkh840N33zmo3ac4YtXDSlgTjvxgGNVBCTdSdUBu8YMdDQLiz6Esv8Tr0AMb7LhN3MnJMXZl6X5/CNv8Sk0jeRamCAnpmhDvro/Ys1tP3NCHFVVDq5B30fYX9zxcC5SFp4wX6jVIzvzjIWfa/WUUn55Hqn0twbMgvTh4B6ym2qrmzlE6d36dzHeuUMcMWUyf3qcGRpiZpt9T6k5UwiWj1PaKnT+zD+E6+EM4Ln7pN6zNNyK8dr+edcYVr2vbyFEMJrfjoXXk2ZrvkQAyatYtyNqFFDv5q/LC8FKRLFfzxkzt4h7Xc/GpDovGhHc2CZPICjF5M64Cx1pJOaQNO5Vb6nPON2A0172e0FZjRihZW+01tmLeXJOKQB6nmL7vfQ3RGVYohCXcXi0FqODHMIpvVsKjxk34ZrAO3Rh43fbb5cXEootOZVWMRF2sYN9WoWE0PJO5pbgKJYwjiAE8+fyhIXH2lA5Bn6ArTqUFiC/51MX3GjYXMHlSoQcDIHC4wINxgtj7oozk+TfvHRHKS6zRwt9/Sue+mwtu244pYxQTEBHjasI3jMk8EuxxCTU7P1b7Ulhk3HXVo9K8NLB+6HCJm1BC3RjOOPQLnxyy52Dn5tGL+sQweYdaLwJPVn3BZ67Oz8JYSeETPTvBPhjsA6FHWWUPd1A1YYqp3k+EDBQ1zbf0KH9p6BpyxApNKcZTM8Qhez6+dHFwjDWomjGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set internet yes and pricerange moderate. Turn 2 set area centre and type guesthouse. Turn 4 changed pricerange to cheap, which overrides moderate. No hotel named or accepted.\", \"area\": \"centre\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 327,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000225,
+ "latency_ms": 2036
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange moderate. Turn 2 says area doesn't matter only after 'I'm not familiar with the areas, so I guess it doesn't matter', which is a named-slot dontcare for area, so area dontcare is kept. Free WiFi sets internet yes.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange moderate. Turn 2 says area doesn't matter only after 'I'm not familiar with the areas, so I guess it doesn't matter', which is a named-slot dontcare for area, so area dontcare is kept. Free WiFi sets internet yes.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange moderate. Turn 2 says area doesn't matter only after 'I'm not familiar with the areas, so I guess it doesn't matter', which is a named-slot dontcare for area, so area dontcare is kept. Free WiFi sets internet yes.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 243,
+  "out": 176,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00014,
+ "latency_ms": 1426
+}

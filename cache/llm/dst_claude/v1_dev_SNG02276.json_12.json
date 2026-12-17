@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set stars 4 (not a slot), area east, pricerange moderate, parking dontcare, accepted carolina bed and breakfast as name, bookday wednesday, bookpeople 5, bookstay later changed to 1 night. Internet wifi was mentioned as a requirement, so yes.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "User set stars 4 (not a slot), area east, pricerange moderate, parking dontcare, accepted carolina bed and breakfast as name, bookday wednesday, bookpeople 5, bookstay later changed to 1 night. Internet wifi was mentioned as a requirement, so yes.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set stars 4 (not a slot), area east, pricerange moderate, parking dontcare, accepted carolina bed and breakfast as name, bookday wednesday, bookpeople 5, bookstay later changed to 1 night. Internet wifi was mentioned as a requirement, so yes.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 451,
+  "out": 192,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000164,
+ "latency_ms": 1478
+}

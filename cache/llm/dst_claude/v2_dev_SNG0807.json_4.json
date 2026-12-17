@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east. Turn 2 asked about free parking, so parking yes. Turn 4 requested a hotel for 6 people, Thursday, 4 nights, so type hotel, bookpeople 6, bookday thursday, bookstay 4.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and area east. Turn 2 asked about free parking, so parking yes. Turn 4 requested a hotel for 6 people, Thursday, 4 nights, so type hotel, bookpeople 6, bookday thursday, bookstay 4.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS8gYKEAgkGAI4AUIIdGhpbmtpbmcSDHfwQu/S+mCCq4ioohoM0Ei5R3p2njdYv+8/IjDFJ5iyMY8VgZ+ur4Ty603Vyw/Yte1Sk2A3FkkQxSqNwKrKDLPhJ+UKCzOTtCvj/FAqjwYF1SwoQVneqD8SM2TaXaggR8H92P9VAdJ2nPM93k1Cyt9nRHCEviHOpzUFPpU3MK6tzaEH2g3qzl4tWUA+OhRwaH3R62UVOlP7Lc1hngqB7zpiRntdEz18kF1nGqhfc7pzUJ/CDt96pG6WqPWLFM9PqtzxIB6n/EbKRajAQVikDnnz5jF7NWT7Ln9UYp/X06/YOrAelWpitUDkWar+lTeUhX1QZsXrtG0kkRSKYsIZCcKdVASbMQEo55wuRdkIlwgIT7pf3SVtaSOa9Az9HiUBfh244EqsMLq8ihwotJWBNLBGRwZ8GfGS1/J9wJbamUzl23nf2KIYaOGnX8LXZ4O1yC/AilpaA8vX2PO3kGg3Csx3Ta7iZo0OmTssJpDLmBRJgKrEcUE4ziSm+V5bbgrj0v63kzPA1hu28vH5gVzYbgS3AU+mpdWLPVLAoGcTTa980P7TZCmc0tAUp8PhaRRKqBSmUZI1hR/oPZRod4FxNuqp09REwXUVd/Pt6jvfCXcNRvG+XiiThkKrnjHjL3S87K3UlVYzd5/Kg+FgRatYHobxK7Q1VX5gTVVjEz6glFuaT0E1h8rpcuayfdwxywzO+7N1DwEoO/kRVI5vJmOGIgjIP3+XaGmn7tSRcakH5WGiIcFaue6rIA8NICgTWT3/TonlcQU5LcowBMQGFjf1tOyyZe8QBQlm1EK6VS9c/vUVmxas611kAa9n1awyEUSDHEbX5A8cUPxRUzsISBxHya++mNS46RjEJARVsv9nyuTkS191/wocYkd3YSPod+DLxhKUHPP7cm0Hw1x5A/66dtZVAwASVqK5VW2hCb8SzTRZO/HDPfGxLGDZ9aJc7c20Ze6UFBSBjXSuBhYkLEcjpmnedEBJOhkShQKo4cQ4O13RB9YAEIMyo/q0WvQNERmJW03/KFAK0Xf8Wfd+EOX5x3eF3RI+SnpS5haWA6POlPtvOqCi0C7LgVGG2QtDLYvo/CGTOd053hVExQoaYFna8ZxUDGAeE1ARaU0I+R2bcgOeMTv7B3MudE5opgnAWYEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east. Turn 2 asked about free parking, so parking yes. Turn 4 requested a hotel for 6 people, Thursday, 4 nights, so type hotel, bookpeople 6, bookday thursday, bookstay 4.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 168,
+  "out": 275,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000179,
+ "latency_ms": 1789
+}

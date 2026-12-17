@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names cityroomz, so name is set. Turn 2 gives 4 nights, Tuesday start, and 6 people. Rule values all supported by the dialogue; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names cityroomz, so name is set. Turn 2 gives 4 nights, Tuesday start, and 6 people. Rule values all supported by the dialogue; no other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names cityroomz, so name is set. Turn 2 gives 4 nights, Tuesday start, and 6 people. Rule values all supported by the dialogue; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 152,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1399
+}

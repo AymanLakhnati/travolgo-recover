@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area=north and stars=4. Turn 2 asks about the expensive price range, so pricerange=expensive. Hotel type was only casually mentioned, so it stays null.\",\"area\":\"north\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area=north and stars=4. Turn 2 asks about the expensive price range, so pricerange=expensive. Hotel type was only casually mentioned, so it stays null.",
+  "area": "north",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsAkKEAgkGAI4AUIIdGhpbmtpbmcSDO43NzGTb16mJ9SZBhoMlPJwRp/Tl/bkSmPjIjB0IHO1dg6gm8lCfSe9yhSiWYIW4AUWMVCPOA/MpluimxCe7S4lNAN45WogKOAqBCYqzQjbeA+9YhCIhWMLuBRD778E2hn+u6Ua71LnMR0Md7a04M7BbqXAcKWnmqgXj9RDtV1uFj6pCXfNb2j7tnH59pPEUhjcnNhFhAJGEVc8Osl4h3sYZ42w2EJfpkt+1jbWTx44TzIoZmboxHwBuLUD0ZcO3u2Tu6/ek+0LKCVeN68/7+6n24MZxcU877lZ8CikUGxl00IStApw6AI9NV0+d47qH8xjAp+owiYp/SmbJeq1RypVd0Riw2A5fIBxRVn+UMGrdsrpLPmrEe0EDK+Rkpa9t24DpEHPu9G4LxA9AhjPMduZ+iGlMNhLPa7lrhMlASnL+CG6MyplfTsFhArpYM5pOofrw4int7wZuIyDfXW3vBt6xsHKhmJfnMAg+gKBAfJxqyGL5GNRBcv3MbCzD9ojE4Wf+nosADsY/ZaN/EHMu6old6TI2zeDPeI23j8cD9HlG9vt71+dEaoSs9AXyjpsazch1smbmUKkdERwXgMthLca6zm9YSzUz5SUrqMjrOdGcGGBc9Kw+tiujJ1/qwToZh/Wq1ZKsiIWR1r7v+anDiRGrtmOptdG6PzwAF9F37vh4+j9ckti3X/B59husMo3rSCM47EpeZXGmeCp7vMvER/0+DxX06mcpeZwj6YyI9mlFvU5sQ28y5NdmIxVqLFlgD47lPI8DKq9UpTEKmrwnC7d9lv36f2POCZ0MY/D4J+PE7/h85zwTZwky13xB68zuG+o2vC/NgPeX2Sh4vrwxMSqgkm1Q8TEfSLBhOq8OnIR5TbEFkVsp77G2Kw/vnh0IE24+g2WcSzKwKGztSMljIvRAlpGNw6o6oca6fO79IMlVwjx1ypz1iOu2j8XVpTcV0zzLtIp569mZHShPNX27AkZCLDyFoSaKwck2h+3rgcmp2pW/8OvF9qVLNKZiJUuLecgTFp4N1Eh1u5U1JmDlYhIglFfA+CX9jVT6zTJW2wtfFJ5A1BbLU7QEmLo9q/O0lWh5UdtgoZeTW6z19fqzO9Yg6Q7Sr84F33djE2WI4dhpya1ECURZ8GU2MV+ag//rKt50DCHUVTg8lx8oJaal41IQ41lX0FEXy+L2maPxcNWexNYs9ZvrrBjjTM+GHiHo/gPYYG9DtCI8giFLEKE9oLqiTqFdtm+VFD3AjxoGP8PDs2QU8PnKUcz//OVMfgVfPjb75AbK6ikTrwa9UudiubWRA756hrWDdOGTAkqReEdEdXbl9xqwudDi/vOW4AmdC4A669yeGhuYbs+/D+nxMstgAKbculQ1HtGNfCc5h4hQXhbAFNo5vqz0RyVBnlq9Xx01Qdlqq3IfjM7oajAyi+8GxtHWg94i9SOpX008oORaZFyQjOCfK1mH/FFlR1J9jDD1eUagW+1Oiq0Fl7Ag69X8Ux9SST6Jzce4MvhnG6h/YAl5YkMr1viwK/uYeDJgjaSRYZIxgPcnZVtesNieJbq1ZHdkMbJiDndYvcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area=north and stars=4. Turn 2 asks about the expensive price range, so pricerange=expensive. Hotel type was only casually mentioned, so it stays null.\",\"area\":\"north\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 110,
+  "out": 333,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000201,
+ "latency_ms": 2221
+}

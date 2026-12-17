@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I would like it to have free parking and wifi, though. And of course, 4 stars like I mentioned.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot suggested Archway House without confirming the required free wifi, free parking or 4-star rating and gave only a vague 'moderate' price, so no booking followed.\",\"reasoning_steps\":[\"Customer wanted a 4-star stay with free wifi and free parking; budget was open.\",\"Bot proposed Archway House but never confirmed wifi, parking or star rating.\",\"The price question got only a vague 'moderate price range', with no figure, dates or booking step.\",\"Missing info beats bot misunderstanding: the customer stayed polite, but key facts and a price were never supplied.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.\",\"Moderately recoverable: the customer was friendly, and confirming the amenities and a firm price could restart the booking.\"]}",
+ "data": {
+  "drop_turn": 10,
+  "root_cause": "missing_info",
+  "evidence_quote": "I would like it to have free parking and wifi, though. And of course, 4 stars like I mentioned.",
+  "lost_revenue_mad": 0,
+  "recoverability": 55,
+  "summary": "The bot suggested Archway House without confirming the required free wifi, free parking or 4-star rating and gave only a vague 'moderate' price, so no booking followed.",
+  "reasoning_steps": [
+   "Customer wanted a 4-star stay with free wifi and free parking; budget was open.",
+   "Bot proposed Archway House but never confirmed wifi, parking or star rating.",
+   "The price question got only a vague 'moderate price range', with no figure, dates or booking step.",
+   "Missing info beats bot misunderstanding: the customer stayed polite, but key facts and a price were never supplied.",
+   "No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.",
+   "Moderately recoverable: the customer was friendly, and confirming the amenities and a firm price could restart the booking."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I would like it to have free parking and wifi, though. And of course, 4 stars like I mentioned.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot suggested Archway House without confirming the required free wifi, free parking or 4-star rating and gave only a vague 'moderate' price, so no booking followed.\",\"reasoning_steps\":[\"Customer wanted a 4-star stay with free wifi and free parking; budget was open.\",\"Bot proposed Archway House but never confirmed wifi, parking or star rating.\",\"The price question got only a vague 'moderate price range', with no figure, dates or booking step.\",\"Missing info beats bot misunderstanding: the customer stayed polite, but key facts and a price were never supplied.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.\",\"Moderately recoverable: the customer was friendly, and confirming the amenities and a firm price could restart the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 476,
+  "out": 685,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.016456,
+ "latency_ms": 6867
+}

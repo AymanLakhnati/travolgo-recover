@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1 sets stars 3 and internet yes. Turn2 area dontcare. Turn3 user goes ahead with Gonville: name gonville hotel, bookpeople 5, bookstay 2, bookday monday. Turn4 changes day to sunday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn1 sets stars 3 and internet yes. Turn2 area dontcare. Turn3 user goes ahead with Gonville: name gonville hotel, bookpeople 5, bookstay 2, bookday monday. Turn4 changes day to sunday.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1 sets stars 3 and internet yes. Turn2 area dontcare. Turn3 user goes ahead with Gonville: name gonville hotel, bookpeople 5, bookstay 2, bookday monday. Turn4 changes day to sunday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 240,
+  "out": 176,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 2262
+}

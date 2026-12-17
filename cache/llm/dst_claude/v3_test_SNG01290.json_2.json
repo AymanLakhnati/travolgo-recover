@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants 3-star hotels with free wifi, so stars 3 and internet yes. Turn 2: user says location doesn't matter, so area dontcare. Nothing else named.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants 3-star hotels with free wifi, so stars 3 and internet yes. Turn 2: user says location doesn't matter, so area dontcare. Nothing else named.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants 3-star hotels with free wifi, so stars 3 and internet yes. Turn 2: user says location doesn't matter, so area dontcare. Nothing else named.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 121,
+  "out": 143,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000109,
+ "latency_ms": 2346
+}

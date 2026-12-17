@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets type guesthouse and internet yes; turn 4 sets area east and stars 4; turn 6 pricerange dontcare and bookday monday; turn 8 sets people 2 and stay 4; turn 10 accepts Allenbell, which the system booked. Rule engine values all check out.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 2 sets type guesthouse and internet yes; turn 4 sets area east and stars 4; turn 6 pricerange dontcare and bookday monday; turn 8 sets people 2 and stay 4; turn 10 accepts Allenbell, which the system booked. Rule engine values all check out.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets type guesthouse and internet yes; turn 4 sets area east and stars 4; turn 6 pricerange dontcare and bookday monday; turn 8 sets people 2 and stay 4; turn 10 accepts Allenbell, which the system booked. Rule engine values all check out.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 727,
+  "out": 191,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000195,
+ "latency_ms": 1434
+}

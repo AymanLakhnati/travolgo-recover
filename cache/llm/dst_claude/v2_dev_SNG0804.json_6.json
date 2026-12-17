@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 named University Arms Hotel (name). Turn 2 set bookday sunday, bookpeople 1, bookstay 3. Turn 3 changed bookstay to 2. System volunteered area, price, stars, parking, internet, which are not user constraints.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"university arms hotel\", \"bookday\": \"sunday\", \"bookpeople\": \"1\", \"bookstay\": \"2\"}",
+ "data": {
+  "reasoning": "Turn 1 named University Arms Hotel (name). Turn 2 set bookday sunday, bookpeople 1, bookstay 3. Turn 3 changed bookstay to 2. System volunteered area, price, stars, parking, internet, which are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQS+AYKEAgkGAI4AUIIdGhpbmtpbmcSDI/kH0KIXtawqyOP1hoM/tAsZ4+qGZyNeNhnIjC0y1834hQz2gvCGXTBLAyeXG5YP2eLL0Hn2HFZ+1M5HIjP3fect2KLlcsMxSR50g4qlQZjCepDkrqzR58py1h01E6apPe0qCPz73bXSXFTLEubV1FJe/UYlUNcQCF/MuPgkcA7lufiztPng7Xsupa4GtZDPIxZNlIJTZi5Stj1ERHUmtu/u/pcsESwGaeaIpwqb2EVTxFMKh8KZPKTvaCl5D+BMh1BBKdYbQ/Mx1wSmX7Z48UONxK8cLKd1QM0Yz3OmduCUAmx775cTHgtm29EOSqEamwWpaD90muz8p1BVwac0H716Zd2gd31Y7kh5smlBbhnV+P3P+RrF8WqGOsG4i/NsY67vIuXGM3yH+JD9RCOC9zKfcZoMHefAqj9yIhJIAMuql67Z7GSDX+IEY2TODayhY5w2jBpG3+9s4Hgqtc4MFxXZCj07GVqBrZGv6AIOWrU8kUYJnuy6WfbhGqwCMy9oWYgpXDTtU09FX+arWo2wPSgZBnDlg5a8Oy6PhFZZsfv0eJmIxCgBLiIpBsiuQa71Mm4sB5HS4FucUZb+SF+SOr1C+N+NAy474EvPbUEH+SoTpJch4FC8KoDiLTtnqAcWVKYqDPuGVWERbUSAtUDdXPbQFzw7k3h/lIW6oDyuxIfJePYLiu2lGBJ9KjwOVGep5PzFveMHtwnCwUMCmqcupq2Iu/+c1QkHehBtuwwyEpM8Bm6U39TjSidtWJmoXhW9D8NF7gNqzclCZWEw4Qz+7YVA7/rwrahHUjcat5ZFJpFfYgshvdlKgCGn06rg95t8AHO7T9Ji50Ij2ZSNdySuZxscV75kqStu8JoqIkdGJWccsDNFqZmh+mytgfnJDgfl3fAEAGMCuEEWsxrEftPFuP8iI37nw5RBnzMmlmhrA8z9q/Sfpp0ocbr2MqbOnA9teGJ3ByqQSFarhvYf7q/VWpmM4isRq9QNk/NLmBm2IYCTubVHugna/gtqGz8bHeAdu6SNA/ek/gGCarO8LUjBMbmjM7g4Q1Qoje7Yv+lX82+PWtDS24PCVyBmVvivw68vie2R3jKAXgITWdEvHoVWgIe6LNRfek0kodca3IUXeYvcILtPQzQ7ytKniamJALUADR8FsAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 named University Arms Hotel (name). Turn 2 set bookday sunday, bookpeople 1, bookstay 3. Turn 3 changed bookstay to 2. System volunteered area, price, stars, parking, internet, which are not user constraints.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"university arms hotel\", \"bookday\": \"sunday\", \"bookpeople\": \"1\", \"bookstay\": \"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 276,
+  "out": 274,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000189,
+ "latency_ms": 2030
+}

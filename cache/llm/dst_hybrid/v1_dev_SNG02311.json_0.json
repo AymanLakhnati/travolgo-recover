@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names arbury lodge guesthouse as the hotel of interest; rule engine's name value is supported. No other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names arbury lodge guesthouse as the hotel of interest; rule engine's name value is supported. No other constraints expressed, so other slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names arbury lodge guesthouse as the hotel of interest; rule engine's name value is supported. No other constraints expressed, so other slots stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 98,
+  "out": 140,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000105,
+ "latency_ms": 1403
+}

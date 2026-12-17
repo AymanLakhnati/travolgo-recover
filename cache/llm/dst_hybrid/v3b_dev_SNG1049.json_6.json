@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes; turn 2 gave no price preference (null); turn 4 asked for four stars; turn 6 set area dontcare and reaffirmed guesthouse. Rule state kept.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and parking yes; turn 2 gave no price preference (null); turn 4 asked for four stars; turn 6 set area dontcare and reaffirmed guesthouse. Rule state kept.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnAcKEAgkGAI4AUIIdGhpbmtpbmcSDJh/LuaZL7OcgJRZsxoMEbwOmSKVm/eCV2vlIjAOYGMT9eo6vaD+91N7IwGFrIxdhzElKGlQ+5W3zsXauO2Vxc07wgdTVXyzTEDSHZQquQb3KS3L9bGAYQJARCwQe/a1ImI2xkBv28UrrxgQv85iN7z36AETsoAy09AUqQggDLb7PM26JIaNcgv0ngeCZf3IWZh5PIbynJkYXufuFrfttByLGNy3gq5GcvViAG5LKLjvVPiPuC/LZ3bJ1iLeQhydWoWCnH4fJE3dfFvHupDZH0vVY49UgtxmGZ6WNSiDCsE2Feu8kdVqpTfp0Nv32D6yo3BoPqZOvHDAaODpQMdAAtnm8lXWfNGa2PGM/8leS2p3FUwtyBvD2nlayi/b0U1wG/jcCpC6ioWiBB5CIsy3LsSx6TL3D8bZxGJHQ1URwRL7L7XAORmcQmWkU67k9kdyYyepdKc9hRsxBl9UOZ7dmFriO1jhGzuXzumynEUG4KfzGN9Je5ff8L2xb+jWBt1hExLPNCHpBlkwgcYV4+d7XE2rHC52AXSZot785hFqE7QYgVOSPMqNwES2vj0Mx4RXcKsAz56iDLNgovJExmlxTtKsrzh7UmHH8Sp7isCmsw6sZfh0m/UKWxVbVGp0xoWbYVmxzzDMnYnugveC5CikZkAoi/HZryceT3qYLAIxjuEnEF1X60foceli0rEyJr7bngAGgVtcZdrO0TkWcNKOeLA2tMcVTqcvI82V+R1x5d+Ix7y9ebaCZwGBda2jSHbv2O6xumd1NN736uv9VqNnYVXqd+QlYwD6stTujhDQgZ6vPZoKDFKNfK78gsWvbdyGJYc6X0bvDbGH7QosjkEQwwLQLFdRrMfrccASaSzroTpxdzyLc8eNhenI46Pu4U2Ocaj4p8oj9MbDFUfuV3rRfi7pr8HMYlsqOam8Gk4+7xN7TD3MFuEQOXCq2ZlfX+GS13zoxB2GmIe7+E+66SvGW2ryrNSd3nFJFG5oVp4tAj/pxoGh1DmFOgIQ+TzDBapysv66+J9BkPR/PkJsAOzHOfMeeOa2ARkOyWb3JU7VepnIhEsjZfTbK83HMQPz9jaICXnM/NEw7iS5KiRQooFu/D8LS/onavb2t08OAMOOvKxd9RmHaklFBgO0KRgMN5V4CUCniBd4bO03I2hhFSCxR1SWBSE/wwXl3gr2C5r08mGiVAvAe6AZJ7QYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes; turn 2 gave no price preference (null); turn 4 asked for four stars; turn 6 set area dontcare and reaffirmed guesthouse. Rule state kept.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 281,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000204,
+ "latency_ms": 2084
+}

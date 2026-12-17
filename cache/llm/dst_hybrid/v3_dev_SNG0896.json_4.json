@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and internet yes (wants free wifi). Turn 2 sets pricerange cheap (cheaper side). Turn 4 asks about parking, so parking yes. Rule values all supported; no type, name, or booking constraints expressed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and internet yes (wants free wifi). Turn 2 sets pricerange cheap (cheaper side). Turn 4 asks about parking, so parking yes. Rule values all supported; no type, name, or booking constraints expressed.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and internet yes (wants free wifi). Turn 2 sets pricerange cheap (cheaper side). Turn 4 asks about parking, so parking yes. Rule values all supported; no type, name, or booking constraints expressed.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 296,
+  "out": 165,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000139,
+ "latency_ms": 1915
+}

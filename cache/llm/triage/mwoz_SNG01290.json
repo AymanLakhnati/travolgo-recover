@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"3-star hotel with free wifi, 2 nights from Sunday, 5 people\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "3-star hotel with free wifi, 2 nights from Sunday, 5 people",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"3-star hotel with free wifi, 2 nights from Sunday, 5 people\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 286,
+  "out": 57,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000178,
+ "latency_ms": 1290
+}

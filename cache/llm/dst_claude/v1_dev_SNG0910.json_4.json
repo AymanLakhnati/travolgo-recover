@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants hotel (type hotel explicitly requested) with parking yes. Turn 2: area dontcare, pricerange moderate. Turn 3: asks about stars, a question, not a constraint; no stars set and no name accepted.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants hotel (type hotel explicitly requested) with parking yes. Turn 2: area dontcare, pricerange moderate. Turn 3: asks about stars, a question, not a constraint; no stars set and no name accepted.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants hotel (type hotel explicitly requested) with parking yes. Turn 2: area dontcare, pricerange moderate. Turn 3: asks about stars, a question, not a constraint; no stars set and no name accepted.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 195,
+  "out": 165,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000125,
+ "latency_ms": 2014
+}

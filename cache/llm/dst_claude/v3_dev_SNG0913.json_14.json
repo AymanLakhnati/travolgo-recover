@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn1: stars 2, type guesthouse-or-hotel asked. Turn3: parking and internet yes. Turn5: bookday wednesday, 2 people, 3 nights. Turn9: insisted on hotel, area dontcare. Booked ashley hotel.\", \"area\": \"dontcare\", \"pricerange\": null, \"type\": \"hotel\", \"stars\": \"2\", \"parking\": \"yes\", \"internet\": \"yes\", \"name\": \"ashley hotel\", \"bookday\": \"wednesday\", \"bookpeople\": \"2\", \"bookstay\": \"3\"}",
+ "data": {
+  "reasoning": "Turn1: stars 2, type guesthouse-or-hotel asked. Turn3: parking and internet yes. Turn5: bookday wednesday, 2 people, 3 nights. Turn9: insisted on hotel, area dontcare. Booked ashley hotel.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSxQkKEAgkGAI4AUIIdGhpbmtpbmcSDDeOl7gElX4Ahk4JnRoMijZlRvsMjIEH4XXiIjAU3FFJXD+VCn/GRC59tIqCUSI8LzrydkKZLLvPa8ESRrOIQ6OtZLXUATwq61JHFf8q4gjnFki2VeZ/v+VCJLdpmx1m+ZKsqYrDKxVbOgcoXfCVEWqLCwzSd4fa9DLP06/cefkXvvtnprF22SPc1inc4lwrloPQM+ubHYS+06aLFVZe0LBNsQj+oirBDLbmLm3mIYBVZ/HHU5UcOdjOPmawcLInbzuMiYqCKeyhA4PCuUBDnfL07xXn4Gz+HIzl7qRZJrHaNJaiDYwYq5T+onkW7U/n3oE7VSjUUTPGdzE24oQp6GSx9FhFtcGoyHhbq0+mUg6RtpEuNhFh5dNhckMtdMB3yvoKa6DsViCfHw2i85n91WDptmCtbeXGlEf3CZYQ8oCoWL4m4HAjZDE1OQoJiBM84PsG/ceX6kyM6J1WmDlIJ68pqiJbdZ2/bRDMygFwGKt1Wem3+HtZGNublTN9VzXqYd8dX+6dfvPOWPghTRjmadrlvwfeYP5bPGsLBt+lu47fJ59KpwYAx/6k8wjwMIIynQwRyoV29zy3CLgQ+VfBepmD+BLjq3EMqERQUyL74GtvAarVVG9FMmHBG5p50SbIDk2rDXzRaJKHvDS7GbWW470hWvxh0kbQMu3Jem3uVzKiaBjw0mHS7uWFPdxagsIiadf1bOV+h9SJhIIPEehs5A4HQEJIbBSFMTeutz1qyUcI6eeP1q9eAHOH//A0LYoukztWB6nq6k8827t2pyzZ3PSZnqGp8SFu7Xw8WgwXZt9uuKAEDOgISJbo5M6UKYG3drkw07BfgagwuslrqJ+2Pq7EjyXGGIqyjCJkbMJzjFyS1aOmFMwOdVE8P2+5WtEbbgck7Rgn7KBYSvP9l7Y943BoboFTph57oOqi8Ozs1h0FAy8EEFl1QDAAWA7B6CvXZZo46zsCUoyJxt/ZPX9+SJtK3FADShy+ZTLFvCa+e+kjG0xABFwMoFOeApO/tUW7ifhq9BhAtrMCfpDkEfqVuJPmbZRCpNmZzJm6ESeGg7VO4nPlXoFEF0MqxqWYdrh31wXXNY+P/1MWA0+KcFXkeJm78MglY3QhmoYnShalAgE15rsKtP16QbT4pRTSlip1qrh8nHDAVYBSZqxI5jPxHU0ItcjnKSm9WoJxnUqjfWv05Vg9A97uJJ2X26RbMG/01PmW03Fdyxp8eSAW/u2xWeQaH6zi5tQnAdQb8NQZIryzQFYjLL0pf+qZ5yy+F5GLfBYpYG/+QCs10n1mutllvlW7z/Tb4B69tBP3rrxB0v8QLshXWkkyNLlYAiZaGfNNRS2F2bpWUeUlcdJxO7PpKpjuVWlGgK6GePM+Wfl6gmgV+Z8/kmk/Tz5lJ9axUy0TCyEwWn6dWpD62RAKZVkDwOmzgnY6cBSuQqB3y4054KS3HNrNpYRxvb4jk5qMNvNZvsyrz8s4rOWSN1u3h+R51srCjJSxQ+cqoLIYaFqXlH7Td7LlDvAFukBR1zZzUKaAdSTbCZtKayE+C3Le6A2wixEnjVzgKdSbHCPvIn3QDJ2DPVg6oyUsYkKobIPhsNWt0hoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn1: stars 2, type guesthouse-or-hotel asked. Turn3: parking and internet yes. Turn5: bookday wednesday, 2 people, 3 nights. Turn9: insisted on hotel, area dontcare. Booked ashley hotel.\", \"area\": \"dontcare\", \"pricerange\": null, \"type\": \"hotel\", \"stars\": \"2\", \"parking\": \"yes\", \"internet\": \"yes\", \"name\": \"ashley hotel\", \"bookday\": \"wednesday\", \"bookpeople\": \"2\", \"bookstay\": \"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 530,
+  "out": 422,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000289,
+ "latency_ms": 2989
+}

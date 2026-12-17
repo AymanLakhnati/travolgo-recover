@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange expensive, parking dontcare. Turn2: area dontcare, internet yes. Turn3: stars dontcare. Turn4: 5 people, 3 nights, Sunday for Huntingdon Marriott, which failed. Turn5: user wants another hotel, so name reset.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: pricerange expensive, parking dontcare. Turn2: area dontcare, internet yes. Turn3: stars dontcare. Turn4: 5 people, 3 nights, Sunday for Huntingdon Marriott, which failed. Turn5: user wants another hotel, so name reset.",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSrQkKEAgkGAI4AUIIdGhpbmtpbmcSDKjolQ134BsOf9z9bRoMXmMYAhGSt/YETohiIjA2VKSD/StUOzoYV8ZCBrXOY+4tXZR0g+wvuMFC+CcQ1Sz0HO7T7SVGP0KfBPxdyM0qyggZ+Wjwu0Wy4dEFuDLgR/UpCadOG55o1iWogM+6sKyaN/yXreFiW9JemHuXTtyUJoQT9lsqwsYgE6fEiYfPGWkuYdEpJ6BSmd6WiNJpy+dnVYK/G/7Ic43VInM6xL/jfJ376zvWgY6XU7N9URDMsrASeJimOdG06aPSrBsnx8YJIWrMU2C70z82Se8ykAVPDX+MHKLYqMgCsja8kWy51XGopnJ1xGc9do4lUexlB/qFxGPTCjNP2O2aShtzF/G1M8MkKN+9iOZFP4gd0W1plG6//TYb6ae8cK0qsL/3OG/Riozza2UUGTrzZCgXrOoucN70SrcJbcMEFPaUgK9OaWYo3N5t6KLrQ3dn+fkIy/GZvPz9Cf5YNWa2BWh73e5KrKDGv5Us6XkygpV5zWoG87hn5dvzo8JCVmV+ub2885VbdUacZl0nchpCzOnveHGf89wh/GPfkKffSk+TylzGxh1qtq/jo8RZBztLzhlPkHCOYv7qIDWxZKXCKKSys6Vpris3ig9DatwQJpj3Gsju0cInaVSSLmD/uxaz2PiVK0ZZunLOD4qklfpk/uIddQugWJBrCGm7XIUKrXk8TiM3CVLZjK0Ttd12/G9Is3PhrWybgHRhiWmDM/L5NwQKyePf6ro2850hfCQYHhPNGqhz5ACzYJa3WsTTDlszPe5sIn6eGjGkNriOqml7vYTYIS6U3CG6yv1noo7n4rjlot2HZkhDvSOJQymGbF1upmeLD9HdrSt9W0rJNcra0AUIHTZAAd5CBjeRH5GOJtabskSLk2MJYan+0Sf8ySTJuS19QdMbW/Q2TPU3J6lrFPWc47hH5AWVwJnCC48GTnZP7x60Y57NkqArAmItoPMZhlWUBRHcdEzAlBz8VLjtIgacy/FaaMKhfe3iyE6oL0Bg4HHvYw7eKVXnYdxaW6cj4UoiAisC+/oLK8e+n9ZTvqyEBeyn62LNX5Zt4K8L88M2NryIFHw1k5aaS4YbSngOhg+Wjl+VXVgH0vWgZgQ5ybiTsJ/0CaU1p0GbhTHlB+RASzbgVcAqcmiY3vvIEeOrI6r3CYM3D0Q5xsEpl94+AT2QA97BegYl85lXLTxd4xbi58MZ4d+CvJ/UtfS4GRrOXnY3LpK69uwu7K/Cf9F7GxBf+/X51IZVE9T4NUe99nRX082zFP9qNisnynuQ9uO/S7ALoB4dx+ol6BNc6t6qdrIb9VPmgsFASWGlWUvALqyj+R5tMiaL+nz1H+3YN4meQ4tG7dOzJBfOUmtYHXMgK72RT1X4EtNc6Wg3ImGAbY4BJoLck5LmqaEFUG68kPiMEzzyGklUA8qZvY6UavDRjdV8NiSini5XhnIho2DqElF8j9r7cYXDaTk/W6zw8rsGVtLumvhC7HZICXnfsnRzGlmUgnQb2Fljp1r0nKsLPs5CxDAqdwCwlZiPPv3F2q3NY1te0NSME7OxyMQ2RPDSlEQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange expensive, parking dontcare. Turn2: area dontcare, internet yes. Turn3: stars dontcare. Turn4: 5 people, 3 nights, Sunday for Huntingdon Marriott, which failed. Turn5: user wants another hotel, so name reset.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 345,
+  "out": 391,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000253,
+ "latency_ms": 2442
+}

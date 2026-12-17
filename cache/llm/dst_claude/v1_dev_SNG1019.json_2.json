@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"USER1 set internet=yes (free wifi) and pricerange=moderate. USER2 set type=guesthouse and area=centre. Other slots were not mentioned, so they stay null.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "USER1 set internet=yes (free wifi) and pricerange=moderate. USER2 set type=guesthouse and area=centre. Other slots were not mentioned, so they stay null.",
+  "area": "centre",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsQYKEAgkGAI4AUIIdGhpbmtpbmcSDBCmwzSQzME0ldDeBxoMDnYR3TwqCD14wsM7IjDQts5HfLmqPvNQQZuJlthVdDYdWWkXOmCwiwZRviub3/zpfkpI2DaK+432ioO5+vkqzgU1DLET0z1ZUmi2pP8RdolMNWRS26DNpZMROTA/+Ln8Qq+GxrMTHV1UvXdY3CTxu2NAGxx/vboPpeATX1E1Zo3MdzDfuPWvYmXcGK7oX/M04bP6bUE63QqYDW4ymyX4yRoXBNguKPNUYDuXb5SaIu8IMKxSG95Oukj5rKsZwmuw6z0dGHwnEH5g+jkUuvGJDOnYwWZNV/F8fiNI8Xb8VEfdgleJiwNRmLF+0oewIkMJn7IWD7x0UFEhFIfkcwhpxiWil2BkHlRnezzmcW4s6r15naggVgJE9OtG5Xuih6QYROPdvvFcRYZG7J2UO4rAoJ9lXzDhnEDkqiWSbSsn68T7lRgZewxHydOIOfUlwOXtlwaDi1NnBUJb3pQLXvbg0lWtA0MBb1kPti4yUaVE+DdjN1O8PEuZ0VKG0qSzsVCq2F/OMzMAEVY/8xACMLodKWS7mAgiFqBR4X1evCzeehOjIw+g7TvWbGH5ty7NaNQKbWZvugnqk87C8A3mK0ugjvRegkBOYtGbLLq0/Zms3Lyqhl1TBrphY60DqOVPKalQE/D8mlbxddZnlwfOObKnUq6+exmuX32Mg516uxgZLYjEXCBjmzB7NxAGe9bspFA9tDH4kg9vhqOuap1lP6OnVbA9mvkA5evxtqvKDs1Hw2KxqtS1gsCDhkAPu06RXBZu4d28Vf6J8EqCAQoH9NEYkUmELry1Gxn6LeGMNN9zejY2XeP5CjRVycjRUYV+8wFymq65iuAwLipk3fbwZ0FRiV07spqeehb9EZPxM22yceeFnp3Zbwrxiwnm0O4x8gpij6/A+wV2aIM2CeczJrFyKezv13lLWOgxQw0xDsAEpwe5l88feoIM92ktZoCBy+SlsOm29OJNArfo3MVDdWmPMhVwWQq6wXRLsa7LThfi5+9kAbYqyzwF6HX14z2kbh7zN0YMaxyganzFTcgIdzLAGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"USER1 set internet=yes (free wifi) and pricerange=moderate. USER2 set type=guesthouse and area=centre. Other slots were not mentioned, so they stay null.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 105,
+  "out": 221,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000144,
+ "latency_ms": 1453
+}

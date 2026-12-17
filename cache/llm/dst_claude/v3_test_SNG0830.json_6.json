@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse; turn 2 set internet and parking yes; turn 4 said area doesn't matter (dontcare); turn 5 accepted Acorn Guest House and gave booking for 1 person, 5 nights, Thursday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse; turn 2 set internet and parking yes; turn 4 said area doesn't matter (dontcare); turn 5 accepted Acorn Guest House and gave booking for 1 person, 5 nights, Thursday.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSpgcKEAgkGAI4AUIIdGhpbmtpbmcSDEOAjoN0XxSvYGMCYxoMs/TRaobyUs1ejzjMIjCZ/BYzezELJewHRj1VXv8Kr8FyEYDvyF13qqKb41vNzqhUIwfDuHcVK80cN+clNegqwwZUFyMu3ZIJQr1+hPCOb4v8siwJHG4EB5aSDr0kfr71BYgWyvVohLwX1r3A13bZA5PSLsqF8kZn8B20wLTpfjhgnALu5aRD8IZQzw4OhTimpxtoA6A0+C9EFiEyJLHKH0BUUudETltBXmzKkw3ZIOBXiWJ6A/V83wHjsU2I96XX1d6M7qrXV9ANLbncmEelyH5T4fbWhgbJevAmohgAtZTa0EjNYBY8sSPYAR43QKvoNHN+3AQextp4ULczE/YwZ+23uBwnWyw5kX7xmpL4QsvwKDMcA26aUXQT0+SfsIURWbbCoC6ZQKKR1cKDmeP6qEYMe9xqeVWVsgTK2yZi2a3L+WqbC5e9FgAaer96/QGfWJitftfG49sg4gG3mO3I7MpiTOnaUSFsMcBKguiwrX17CkJuMpk5XoFvLJ50jN+BjqfigbEfXom6HrTvBMb10F+bXl4EkE0zmGO0haSOQt3J0TfKIhLwR6lYUdv//dIM8Lc00B702l+WfFLjcvvHQ58Bs2Ul5ArPdk/j5mdURRPQ14n8N1p3Lo6Sl9MbkycHSxuC3CA0+WiOGISKWppjAsgm6fZ7nZdXX6ibMkmsawYmRC+Omr1lCxqCdCtWj+Lwe7HZ7nzU0AiUKYMM7MM+C01ULr2TBxbxRQFBq6bzkSig8YpxrqE7029XlcUTL71SMIVSMBKgpVR9Ub+ZnIL87+Qcm5sc5lW3Xbo1uIlworsmiYA3fl761gj+1z/Ku4Jp0QuZWaNtexFMZSCYBMQX8LVkEITVG1fgpNCxCZDvDTZo+w9F/d91ssWyV0ZC6irci6crmSMLjc5IytKXjqMYgEVXxd3Mp/vshXyWKtDmSI7a6b7PvWQyToehvsxm/uTA0HIZu5EoO50A5QRbXlbaTScBgS9mNEWwTGNsQASsEgIgr5byBmHxvzSr3t5KjICb4qk0IdpRxLQI1SGzM/SgjflKcxzf9ugA3BA3QC2P0wG0NprsK4YlFVJB6QtKci7zvbobtxbjj+AT1j5rx51Jp/4AM1yl/KpVSVO7K5EV8Qaw1dI+0elr44UU2Qplc9cQxvhoMWStyJuOfdRL3/19KT9yZCg4wqZMg6NcuylVU1ZAfcLEGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse; turn 2 set internet and parking yes; turn 4 said area doesn't matter (dontcare); turn 5 accepted Acorn Guest House and gave booking for 1 person, 5 nights, Thursday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 209,
+  "out": 292,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000192,
+ "latency_ms": 2817
+}

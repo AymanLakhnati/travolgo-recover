@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 2 set pricerange cheap and stars 4; turn 4 set parking yes; turn 6 set bookday tuesday, bookpeople 2, bookstay 5. Turn 6 asked to book the hotel, which the system booked as Autumn House, so name is kept. 'Find a hotel' is generic, so type is removed.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": \"autumn house\", \"bookday\": \"tuesday\", \"bookpeople\": \"2\", \"bookstay\": \"5\"}",
+ "data": {
+  "reasoning": "Turn 2 set pricerange cheap and stars 4; turn 4 set parking yes; turn 6 set bookday tuesday, bookpeople 2, bookstay 5. Turn 6 asked to book the hotel, which the system booked as Autumn House, so name is kept. 'Find a hotel' is generic, so type is removed.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS4ggKEAgkGAI4AUIIdGhpbmtpbmcSDGfabIifQt8cUBcMhxoMSTPWRiyFQXQJTlVlIjCHrYagaU922tMcewTADtz2QoOPrho9nmmVFxVXKDnIfjtwN3+NWDrO3Ux3AgmBfT0q/weQcSZIGcnMcSLa9mGYjynbcw6KgzP6E0IUjvT7WIE/QZWQ3F0VQNQu9Fgz9elhTfeduFSm+btlVgAaxvy2TLax6HAz2wOTuG6hTAOzFsRASQctInoJtx0M9cS2D/PX6ecJXgdILXYZQiYkfV8Kf8Bf7JsMOGpmetXbsFoxsTZnQk53Qj/v1cN9eaMFRMKvQZVY86W8pofMQrBpmCyJffF4DKb+Bx5Jwf9eEHwvIwNckLIYoKkZMJcZv0/wL7DF3AJz0wgmLHeFKgUzASsG8Ioe00jAa+9T8kDHahzjZTdEnnubJYHjPEv1RYFmdOzk2SUy2vhRdJa5v7TsvM7XoWZ8ixh69Ht6mrJj2XrXm8SHXYIT5/mQvt2CcBGnIzVTRpyvl06XkDZe3cTeeruc4rHxfnF8Zotps94gtay01AavIPnrFkQwRNXUTVSen6XfBYfKbTp9mD4aeS217qGbxlvb+Mp+hr7rSXLqrjHPpl6Y3y3UjZOzSGzOX5r+w4Ct3J58j2668Zv7lER62jflbtk65lfCVz39bkWrWd2PVGTjGyzOSyOiI0f/WNyLJAilj9Embhw2LuKHyn1gr27D3XFHPE9O4jABKA9nttbHR9nVUgoY5OWt2sjYnUHWH+Sx2u4fwmh1Hn7pcWZSaXeLWfMYLVCJugCI3MF1xBDWRexcmY+EjG1TmzRHiDHdlQSzQNccdmXFSyoVz5sUw7tHvHMbGbtwP9FeNy9I4MdnAn+hVvy0EbUJCh+QE2JfhoJSrBz/l2BxbHw5PN6DT3lGxAdqupdKLzIn3k8+WIl4VsMsD0ggGVuH9OCLpKjSDFh9IqpBInQ9yhv9CSOlK+aJnM2uC6cY/3Nou/mASfhb42iMWUJYDHnwRCvuT930F1hCeL1tNoSKjGXJq6/JyD54KFcAQD+X7sHjlDGzglTXtB4kO8dbUQKD7k7xEPzP/LWiqNm3QydrMC9XpVmzMczz5zQK4OV09oK+vgEHxPvpm3fcAl23xAuiNAVtVH6iwDZaKv2ONzNqGtribxkUVIksD2VL8BzyA+22byU2qNk5R0V8VVYpyAUH0vxkjNhqioACZNyAAYhMl3+z9w+9z2+z5xgv3ul3cTyx5y+lTo/h56F31zDS5l9x6TCrUeV5EbKARx9JrqbLRug3yGyoKD2blXRutCrR45qxA7Ozolth6O6E2cm6S90eP1GULlO/Arxs+g5NifXW5ogJgPy9xc356w56FtUgQhUUvaCQLvDd2hPmP1GX9WzwjAYV8EVttgMbuItJTm4ocTkEJ/lFtHIR9TY24d+EWKNL288iIteIwvId5JI0ZeeYC3Ysv8cQb5noqSHRMTmZRKiPrRwI2IFmTj0YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 2 set pricerange cheap and stars 4; turn 4 set parking yes; turn 6 set bookday tuesday, bookpeople 2, bookstay 5. Turn 6 asked to book the hotel, which the system booked as Autumn House, so name is kept. 'Find a hotel' is generic, so type is removed.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": \"autumn house\", \"bookday\": \"tuesday\", \"bookpeople\": \"2\", \"bookstay\": \"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 598,
+  "out": 368,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000271,
+ "latency_ms": 2641
+}

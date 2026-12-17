@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area centre; turn 2 set pricerange expensive; turn 4 chose gonville hotel; turn 8 set bookday sunday, bookstay 3, and corrected bookpeople to 2 (replacing earlier 4). Rule state is supported.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set area centre; turn 2 set pricerange expensive; turn 4 chose gonville hotel; turn 8 set bookday sunday, bookstay 3, and corrected bookpeople to 2 (replacing earlier 4). Rule state is supported.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area centre; turn 2 set pricerange expensive; turn 4 chose gonville hotel; turn 8 set bookday sunday, bookstay 3, and corrected bookpeople to 2 (replacing earlier 4). Rule state is supported.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 505,
+  "out": 177,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000166,
+ "latency_ms": 2785
+}

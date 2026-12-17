@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asks for an expensive hotel in the south. Area south and pricerange expensive are explicit. The word hotel is generic, so type stays null. No other constraints mentioned.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asks for an expensive hotel in the south. Area south and pricerange expensive are explicit. The word hotel is generic, so type stays null. No other constraints mentioned.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asks for an expensive hotel in the south. Area south and pricerange expensive are explicit. The word hotel is generic, so type stays null. No other constraints mentioned.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 139,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000109,
+ "latency_ms": 1352
+}

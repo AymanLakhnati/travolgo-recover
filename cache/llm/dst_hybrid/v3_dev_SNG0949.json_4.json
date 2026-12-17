@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area east and type guesthouse. Turn 2 set pricerange expensive. Turn 4 changed pricerange to cheap, the newest value. Nothing else was stated by the user.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area east and type guesthouse. Turn 2 set pricerange expensive. Turn 4 changed pricerange to cheap, the newest value. Nothing else was stated by the user.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSwAcKEAgkGAI4AUIIdGhpbmtpbmcSDDKic7H+aJ+VwaGADRoMnc7x8Vg/2+e3YEwzIjAWC/NxGY3Orhj6nBd5glEaTUd8aet3zZbaP/AeFX6ZrPtPBEmNjKBRl9QWIvNltQQq3QaxrTJfL/tQKUtOat4cXe50gCHg/Bh8DVUUtRq9x74V2lpOCzyVz4zAerckiHEFP7gnWLvrxNLXYRmfek9sskeuXn2fMQ8EIard/hkYZP8Lv4W7Rgnpa84HVrMWThSPxrQP9maBHg97+Pw0C9oxKw03I+TmAhLMXINb7yOkyBj4uVT9OSHoZEK9vMuql7hJFJvGW2pUMGDZM9cRjeQROaqxSAXGsRsV1JZ9WvEQJnCUKM1DxvK7j2t/c8aDV8Qndk7FGHG+ErAxT9ZfmJ7Z1AZ3IrtGZwZ5a+hCvCof4ULz0rb/GZGpSOwqKDy3mp0LBO0fM5SzQtozj+BexBmQF/+ZyvNok5eHU9LxB/w/1v1FuccysFm6G5+cxwuJpkUJBqLmIK92mMmTaRWc03whTOjf7kg10mWlpCiocNi4fEqowgdgu5bpRflztVb5r5VceHn6+k2EkppO8kFbLnZZ7RtWqUXBYIZXXPqWw2BodVUgjAExAG1LGilj49OBSuusCIUarAjaNdgYY3aAZrAmDDDx6FEm2RzKMiQAh5RQ1r3OVV8tTUPLokaq9ebX6s9qwnWPaR4/RFejou9hFn3499zHBUfzfEnRIYA6Y+U+ZDMp+36VVlFAE79x5L7yrqaN/d/KqIGlFNVMF0gMpHH32/GyNHgsCD+kRORVlrFCgZHuwiVGxEPBFT5GaM76coSQpTpayEhqrzWbKqYQLqXue1tyC2xruWVVFm0hnH9pYAafev6jhNvLLdhvymWPe5XdsxLd+Y32zDDqGff+wKLLYEIFU1kZLgD35PRg4sCGkWCLy6q/lI7ocEvxVQkifnCKBcWiIJFJzHNnBg5JRFCZ2s6Sy1KwwPT3v1V3zKlivKlpG99bYXtUWNwEx7zobCxipwk+EpA+GEGFjyAtY1AJs2MczYjSCV0et6fasU4mgIY4bZK/XVeRFRMPat0BbJMlg9D6yhMg5DVr+/QIl6YGpzJolXTOU69XU+E14MdA6x5qC5dv9fCmKCF/oZoJiyXBFFg2z+WbnQgpUpfxyiENofiNQqRgssMYKg8IBCxfKfuUlHDAAyRwE3/kDqQ2XDM+YJQcq+/xv/KybhDfaYBHqdBGj8vkAnUTNgdWfwwvXVItqrwiKr5Q+CqzgKQls34YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area east and type guesthouse. Turn 2 set pricerange expensive. Turn 4 changed pricerange to cheap, the newest value. Nothing else was stated by the user.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 299,
+  "out": 279,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000196,
+ "latency_ms": 2096
+}

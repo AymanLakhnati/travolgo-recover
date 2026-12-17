@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants free parking, so parking yes. Turn 2: user wants moderate price, so pricerange moderate. Area unsure, so null. No type, stars, internet, name, or booking details mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants free parking, so parking yes. Turn 2: user wants moderate price, so pricerange moderate. Area unsure, so null. No type, stars, internet, name, or booking details mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants free parking, so parking yes. Turn 2: user wants moderate price, so pricerange moderate. Area unsure, so null. No type, stars, internet, name, or booking details mentioned.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 114,
+  "out": 149,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 1430
+}

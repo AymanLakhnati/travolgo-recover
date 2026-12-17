@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user names University Arms Hotel, so name is set. Turn 2 gives one person, Sunday check-in, and 3 nights, so bookpeople, bookday and bookstay are set. Rule values are all supported; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 user names University Arms Hotel, so name is set. Turn 2 gives one person, Sunday check-in, and 3 nights, so bookpeople, bookday and bookstay are set. Rule values are all supported; no other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS8QgKEAgkGAI4AUIIdGhpbmtpbmcSDHRISKJhmpKwdyXqhRoMgxGe9MTCS63rM8X/IjA0wDJenc3XD+otbqJvpfnQgdchWMmmEc1WxjhtkDm/gduAm+Nf+IEOCQqrfw7gLPEqjgiqLvBTs4tJHt4ge2Iw+kWKv8M2KaPJpn7ZTF7sNUdPOrklWgxUw7KxObogq4n4zuoXNGOQK984bgGgsEMpMA28UPKuRdXSaUJwsBeW5ZMsPZ2WUXWomp1S9SdFTww7PU2dG97p/xe1E5EXAwCsMHMMmpwCKICWTmf0RHDlJpKivU79QwZy8FsZGB87LQ5NA+sgyKGJpRFQjiTI6UfvY2qqMeH1rD30ovpYL/TDtnni1IlOECoHzsxJJaul4px0tssVkCQWgdn+JFBfPfhk9GNOx1zQBWR4OGO7OfhTm1I8V5qCNk3ADrPpIhNhda9UpZeyCkpfw3xrgOab56pm/H35yKgGa5b9cjDYwxSZ2W1fWOCeJk9Xq3qRy+WiOiMJTfdTjP+Lp65JD2YJkmoGzIadS7prbS9OBNa33MK8TLopM7JSXVha/EWYJMJcq58KM7cxpCRJ1z+GPdkasGi+EKaBLC4Ux9gFZS1OjhFifOhHnyMfQucJ2FWf2odFM323kHz6p7HWqF5PXaGlzIWxqROfanWem3AbhFzvZx5JyqOeSXNEYNSoeeeg3zz8GrKbwZXhxX0yzbuDXlANenTUtcxdr2hmTyV3P64r3/QO3uv5mxDMQysTTt7wHKmhm8sy5nYXhKs7/CzN5NiCYdvk7LMyIGVBdTR9flV2OjDggZY+RMN0jHkE9XlakpZdDPFhad+tRHdNV9Fa4q0NfzN09+/uxAfXiUcSiCU9tPJ0hAf24liRSFE5KTucp+vjXMX/m1WEH1t9NQt8+hIH7pItCOaUubVLxP2fOpMiOIDBUY3KFShmj5+OzUzfRu1k9uG+dFGRUBm4Ms+UBfMIebhJw3phJYjYWIgzPDweYiSj9InsEc/DoQHaLMMb4h/Ip+LUwM2H1U7JZKz6i2A4svShNVpCpd5k5xfpiCOWt2qmmOMWU59E6v6e7RE9j4TkovEm1T+ROotz8yEsa+wx7BXEjM/xpiAgbeqpz4kYINIb9QI3O/ydKB3nZjUfCcBKa/Rxe1qGgpBPck1XTlFaT3Ixzu307nP8OQMhpS5Yf3cLXDsqyEfttAV6F25NPAg0vsrUvoDM06I4HyEN3ZzDaQu4CUWnkpF12VyTvWmMcQmT2OuSW/MTAMY3UyEqgI2yuW8wdp9qbVr1rHsNoj1VPgmlQc0ri0vtnAb/6mfBt5aenWDJt07NYYoOyfYeU7dv3zUiU7Mrqbbh2wOpzwsTU62DUyFzIfM2fPc83ZL4kGD740AAb2oE/Z8VpbM3RN+EuFPihbJachLX61L67QxGHYSYSJFiTvegRJCGIIyVWZbpQLKDs0tA3rUCu2deR1r3XeD0sFKnPT5ZppsBC+ckg8z7vXDLRkXMmpW+c29vROgt+xMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 user names University Arms Hotel, so name is set. Turn 2 gives one person, Sunday check-in, and 3 nights, so bookpeople, bookday and bookstay are set. Rule values are all supported; no other slots mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 285,
+  "out": 339,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000223,
+ "latency_ms": 2093
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive. Turn 2: area dontcare (no preference), internet yes. Turn 4: stars dontcare. Parking: user said it need not be free, and will take one with parking, so parking is dontcare rather than yes. Rule engine's parking=yes is wrong.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive. Turn 2: area dontcare (no preference), internet yes. Turn 4: stars dontcare. Parking: user said it need not be free, and will take one with parking, so parking is dontcare rather than yes. Rule engine's parking=yes is wrong.",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive. Turn 2: area dontcare (no preference), internet yes. Turn 4: stars dontcare. Parking: user said it need not be free, and will take one with parking, so parking is dontcare rather than yes. Rule engine's parking=yes is wrong.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 334,
+  "out": 187,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000152,
+ "latency_ms": 2122
+}

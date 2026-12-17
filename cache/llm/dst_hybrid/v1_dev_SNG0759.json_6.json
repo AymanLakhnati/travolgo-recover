@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Home from Home (keep). Turn 2 sets bookday monday and 8 people (keep). Turn 4 changes stay to 1 night as a fallback after failed booking (keep). No other constraints; hotel type not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 names Home from Home (keep). Turn 2 sets bookday monday and 8 people (keep). Turn 4 changes stay to 1 night as a fallback after failed booking (keep). No other constraints; hotel type not stated by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Home from Home (keep). Turn 2 sets bookday monday and 8 people (keep). Turn 4 changes stay to 1 night as a fallback after failed booking (keep). No other constraints; hotel type not stated by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 390,
+  "out": 163,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000146,
+ "latency_ms": 1673
+}

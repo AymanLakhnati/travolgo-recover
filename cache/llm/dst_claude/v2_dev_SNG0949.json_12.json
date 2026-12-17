@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set type guesthouse and area east. Turn 4 changed pricerange to cheap after expensive was rejected. Turn 6 named Autumn House. Turn 7 asked about parking and wifi, so both are yes.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": \"autumn house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and area east. Turn 4 changed pricerange to cheap after expensive was rejected. Turn 6 named Autumn House. Turn 7 asked about parking and wifi, so both are yes.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3ggKEAgkGAI4AUIIdGhpbmtpbmcSDEdZU8YNgCyjzyuHUhoMBBYM212aDDsSDECKIjActF5s7uANdUvTxWzZcvdt4m4UOZfNA19wZXzNVKa5VJhdZwjj3uuc4g/oATa1fjIq+webGME3XTnjwSLxo+MV0jREh9Isq3IERxMXQ4Tx+q9+/mTe2aslFYmBZrNPbJ0RanDiKgFHyzkbAM/6L5xkTqZToC8XTUmRHxep6cNvhjinweI3LixiSA+nMup+knBGLE8vosp5aNH0ykho5oHLGCeFNdAka5GQq/bgrRtiKWt0iDGRsv+K2i97KnYY8Jrf2cft4sKEjbKCSqZg+kUkZ6nYY/otEi+bnPQx/Rb+mwpBLGZzDfa8Db+ZeaHjNXE6oRzIXEN/MkOqar9jljK6D3OV11LAM9IwfHys6LGTlKdLF+RKWVg1Kls3LUQLWDpgyvnY2tDKTX9izHqzpaCnRbrvtQjuQeDs+GoNIh5AL8Tt/H/hEn5W1NRM/MzZt7ENjC2BnmyjQKcOhcVHR4t27sYTwzDo2VzGluCEU9SY1KCDoiViUiSpUHU7DWuwKWi+OpT4peGlCGd7L+TNJrDubsvLc7DWp1tCi0Yd1Sd4qaoBwEbcn6UhZZDoUQA68LHmV0F/GRI2sVNWwMj/BK6gWreOh6uSmTifqzpkSd2SxxEa5Q5wKzc1mwiuEkKAP9LuAzXiXPhW1eZjViTo6VPmwFlbxQfH4u3aLCmqA7+Q6kgYg6FI6UMpuIdWSQR/8TWQkZBE8vMTKaMhexzxxy2wOcJoYdFNDY/6DNaNgKOMqeg2nd3PE5GQjh2/UiloDi5wU3AM/fzO6YM/bXMvdenpC4kQ1mS+EJec/x6jZEpmsMTCP3JOjbSiIYo25OG9dEnVIPEh1N8NyKoXeL2Lt3szJumQGBWOoUW4ag/GM0KRvOled54Hn84Cgu+aQLLX25t9+VeWMgLmuXt6Q6mps1NVOSU5mzh0KamPchXpdR8h0U9K+HqRjxU0QrnNPp2COMtBICko5YQqhjNqLDe0P4Wf0hO6Lzj0uBWaDkH4kUt6wFPaMYjUfM/lHJwK63ZXrDX8/KF25C1wsj2gvJqLUcNdf5fLphGG81uYKMgJ3tynwJyLjPbngKlt3TVPzw2zNs974DG20nEnMTewS6w6Y4u0ECB0xtpD6A94WSg0OW3vsgrSzqg5HTy3iaYTFxFZ8GJwmVS1TL9NaaPHNMnADmUm2+gB0XIyqB1e+fxUbEegjrDLWVIhN+4i1fd4oqTNOXWJ+PJ/BrJBHjpAWCiVv5XGWZCysDqbu1UZb0b0nLq+UDto5xKhLN2H/qUZUlfkNarINAOXxrI4lDHr7EZi6fk0XfkegLM91V14ueO9FLD6oCUe4eUG74+a53VC29xCmtT8uyVuTGxEKZRCIKIc3ZZPltXXAmuGXBlhnzL1d2mDRguicnqX7lwSdi9MtT5r4973m9vzd4VFzMop0q9ihhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set type guesthouse and area east. Turn 4 changed pricerange to cheap after expensive was rejected. Turn 6 named Autumn House. Turn 7 asked about parking and wifi, so both are yes.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": \"autumn house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 499,
+  "out": 335,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000242,
+ "latency_ms": 2372
+}

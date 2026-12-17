@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area south and parking dontcare, and 'I need a hotel' is not a type. Turn 2 only asked the Lensfield price, so no name. Turn 3 set pricerange moderate and overwrote parking to yes.\",\"area\":\"south\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area south and parking dontcare, and 'I need a hotel' is not a type. Turn 2 only asked the Lensfield price, so no name. Turn 3 set pricerange moderate and overwrote parking to yes.",
+  "area": "south",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSiwgKEAgkGAI4AUIIdGhpbmtpbmcSDDukMZOCtJCxzxslNRoMGeYmGF/RPIbbYYsPIjD40yfP1emAH8u5KF57u3eVgwiSnAUNOZMYgXF3u8cbAiPauVq7IqmClHEQLD+Jk0UqqAenT2peDpayN41Sgj0nDTc7XDhEhnxIT5yNRgvW5ygB3BpRZ50mFLnDWtTPmqm+UTQ/KK9bxgWm9wAFMoesnGddX+o3KJouX4u8A3A889JxfzVeyw8GZ+ILQh66cj1ngqug4x3GEHwa/V37T0z7I37PDrVilmW0pllBmhUz983PrPxMMuthnE93AI767zXQHQyEkV5A/gDShh30dXJnhpcPLw2PVLkuzsUo5Ky3nzvIdW/L7gkS3WeQ8iZ79YvnvcToapF2NxNMQ2qBsCfQIdURx/FXk66jllwXqQX658RvkLFerrlU/vyM4dcoJ5HTvhKTsnicQtp2eS8eMjy/tSKKGeswGRFv0T6zDLvdzu53qURhzT0HxFBO3uJm9FigCXC+Z1aNlIdUKYlFvxPT4w8HWhx2JSSPFVzeEohDNUlheSVO8WnFhVV6SdlAHo3spU787X3oSiiUS0eXDBPpi3ohI1udak6OLawarr5l5jSLXP03GVzGgAz2dS3pejOekmrDQ8WhsWgcGJe2TvlweLwDlqkRVWo02Uu6wtun7IWcbwcDJ68vnZrzdU66GaFuy4Vo6B4xu95kTo5Y1qgK70/9jBTVxN9rU/VWc8ZdYTsVhlf6IIhH4rj7gRkEkM2KhYCBF9XC3t7Vq3wqv5Ku7iOrcyT4TYP/HBRSrtiE0fU7LrPvbrttShbQZIqNMQLPIS0Jfw4aD45NCEm5y/7x0AA7pssQjRQiC9bXEvDYIGkh2wf0CvSbKpWNeeNYfc70H7JRO590MKIv3o77eD8D6DwHS6R73UkmeErVUc7wyZifkHnaimy2tMRGA1GRc+yyBP4K7bQvFzwjnstnhYIjs1GpfX1ivbHZ6gyzBWCStciU21Z4C79YrWqAekTnSgAV9vQIqNlttk1fuSMdveBYZjZWlSUN5zmkZGP84qDasMCWq01JdiMslqQ/IrG8LOpnCd4N5aYTsamIQU7ZA6sQsWGoMUVfwArLOtqhr+BTWHS576s6YxVRFo9eGZM0T5ZzSSGMIO9LP/fFDhoL42jmtli7U0WHebVUk0gQOA34Y1gNyK2xLUyuEQ7RMYp1C0AsKJUb69LiizDUQJBYHTcwQrrMD01L+B+5X4gKnOnmNYnWyTQlvLluwTad/QDY2VIm4xBDNz/7US5iix7XvF/lk9y+L8Vkc/jzOyARzg2y09hrvKpQtSfVJPvMxGGCNwHOqOCf75z97xQvIJs0xGDXUyXiYsA4Rfuo/IwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area south and parking dontcare, and 'I need a hotel' is not a type. Turn 2 only asked the Lensfield price, so no name. Turn 3 set pricerange moderate and overwrote parking to yes.\",\"area\":\"south\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 185,
+  "out": 316,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0002,
+ "latency_ms": 2148
+}

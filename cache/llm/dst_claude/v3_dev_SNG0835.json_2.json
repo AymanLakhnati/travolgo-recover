@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user names alpha-milton guest house, so name set. Turn 2: user asks to book for 8 people, 5 nights, starting Thursday; bookpeople 8, bookstay 5, bookday thursday. Name remains alpha-milton guest house since user goes ahead with booking it.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1: user names alpha-milton guest house, so name set. Turn 2: user asks to book for 8 people, 5 nights, starting Thursday; bookpeople 8, bookstay 5, bookday thursday. Name remains alpha-milton guest house since user goes ahead with booking it.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user names alpha-milton guest house, so name set. Turn 2: user asks to book for 8 people, 5 nights, starting Thursday; bookpeople 8, bookstay 5, bookday thursday. Name remains alpha-milton guest house since user goes ahead with booking it.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 138,
+  "out": 186,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1547
+}

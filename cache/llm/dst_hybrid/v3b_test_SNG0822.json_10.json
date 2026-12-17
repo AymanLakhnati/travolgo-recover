@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state supported: centre from turn 0, expensive and 4 stars from turn 2, university arms hotel accepted in turn 4 booking, wednesday, 5 people, 4 nights. Type not explicitly insisted on, so null.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Rule state supported: centre from turn 0, expensive and 4 stars from turn 2, university arms hotel accepted in turn 4 booking, wednesday, 5 people, 4 nights. Type not explicitly insisted on, so null.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state supported: centre from turn 0, expensive and 4 stars from turn 2, university arms hotel accepted in turn 4 booking, wednesday, 5 people, 4 nights. Type not explicitly insisted on, so null.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 666,
+  "out": 167,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000177,
+ "latency_ms": 2111
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 set stars to 2 ('2-star') and area to centre via 'somewhere in town'. Rule engine missed area. Type not insisted on (hotel or guesthouse), so null. No other slots mentioned.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 set stars to 2 ('2-star') and area to centre via 'somewhere in town'. Rule engine missed area. Type not insisted on (hotel or guesthouse), so null. No other slots mentioned.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 set stars to 2 ('2-star') and area to centre via 'somewhere in town'. Rule engine missed area. Type not insisted on (hotel or guesthouse), so null. No other slots mentioned.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 107,
+  "out": 150,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 2140
+}

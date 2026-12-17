@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants a hotel (type hotel), expensive, parking dontcare since it does not have to be free. Turn 2: area no preference (leave null), internet yes wanted.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants a hotel (type hotel), expensive, parking dontcare since it does not have to be free. Turn 2: area no preference (leave null), internet yes wanted.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants a hotel (type hotel), expensive, parking dontcare since it does not have to be free. Turn 2: area no preference (leave null), internet yes wanted.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 109,
+  "out": 144,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000107,
+ "latency_ms": 1340
+}

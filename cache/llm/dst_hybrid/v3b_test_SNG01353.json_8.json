@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state checked against spans: area dontcare (user named area, no preference), moderate, stars 4, internet yes, name a and b guest house accepted by user, sunday, 6 people, 3 nights all supported. Type not explicitly insisted, so null. Parking not mentioned, null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"6\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Rule state checked against spans: area dontcare (user named area, no preference), moderate, stars 4, internet yes, name a and b guest house accepted by user, sunday, 6 people, 3 nights all supported. Type not explicitly insisted, so null. Parking not mentioned, null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "sunday",
+  "bookpeople": "6",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state checked against spans: area dontcare (user named area, no preference), moderate, stars 4, internet yes, name a and b guest house accepted by user, sunday, 6 people, 3 nights all supported. Type not explicitly insisted, so null. Parking not mentioned, null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"6\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 531,
+  "out": 184,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000172,
+ "latency_ms": 1735
+}

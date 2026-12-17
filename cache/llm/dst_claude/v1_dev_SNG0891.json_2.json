@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and internet yes. Turn 2 set stars 2; area not specified (no preference, not explicitly dontcare as a slot answer... 'Not really' is a non-preference so leave null). No name, type, or booking slots.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange moderate and internet yes. Turn 2 set stars 2; area not specified (no preference, not explicitly dontcare as a slot answer... 'Not really' is a non-preference so leave null). No name, type, or booking slots.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and internet yes. Turn 2 set stars 2; area not specified (no preference, not explicitly dontcare as a slot answer... 'Not really' is a non-preference so leave null). No name, type, or booking slots.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 119,
+  "out": 163,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000117,
+ "latency_ms": 1595
+}

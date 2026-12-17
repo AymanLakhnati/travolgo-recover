@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 names Cambridge Belfry, setting name. Turn 4 asks about free internet, so internet yes. Area/price from system are not user constraints. Last turn declines booking, not a constraint, name stays.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 names Cambridge Belfry, setting name. Turn 4 asks about free internet, so internet yes. Area/price from system are not user constraints. Last turn declines booking, not a constraint, name stays.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 names Cambridge Belfry, setting name. Turn 4 asks about free internet, so internet yes. Area/price from system are not user constraints. Last turn declines booking, not a constraint, name stays.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 274,
+  "out": 154,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1395
+}

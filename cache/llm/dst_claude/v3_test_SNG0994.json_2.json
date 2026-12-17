@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set stars 4 and internet yes. Turn 2: price doesn't matter named slot -> pricerange dontcare; parking yes added; stars 4 and internet yes restated.\", \"area\": null, \"pricerange\": \"dontcare\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and internet yes. Turn 2: price doesn't matter named slot -> pricerange dontcare; parking yes added; stars 4 and internet yes restated.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 1 set stars 4 and internet yes. Turn 2: price doesn't matter named slot -> pricerange dontcare; parking yes added; stars 4 and internet yes restated.\", \"area\": null, \"pricerange\": \"dontcare\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 163,
+  "out": 149,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 1921
+}

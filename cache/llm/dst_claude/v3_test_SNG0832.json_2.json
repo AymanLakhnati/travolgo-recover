@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area centre; 'hotel' is generic so type stays null. Turn 2 added parking yes and stars 0. No single hotel was chosen, so name stays null.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and area centre; 'hotel' is generic so type stays null. Turn 2 added parking yes and stars 0. No single hotel was chosen, so name stays null.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "0",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1QYKEAgkGAI4AUIIdGhpbmtpbmcSDEIsRLq9GOcRaEHZ4hoMWA2/frd8yUoW9bnWIjDNE7YvFgUtLqVADfdWu9uJ1KBDmEiMuPWrw2ALpXGyaDAvk4lvUg/mji3+ATmSgx4q8gVGrDJxUVYp94dfVSVwluRkfkrGR7CrKdyMjf4D/1NoeAOfBuTlqes/ANBsUK/hWW5tfNvcjHpH/VuX+W2Q5suvggQEhFCj3RcZ+MvVAXOVNB8tSW6f3onSs9l3wTUZ/HCVpjM5vrpM9m1vzGXVsuob/5QNajwV0L37YRDQ7NBO7Z8ZLmAFmPU/i/T2L+7wOqlE958fiVZdYDaIozYL5KMbWiv1boMFAoKvHrfNguTO4xSAFWhC6tEXfmyZ/KyUBqOMEDax84ku6pD8miwL0ksEQL96B9B83WIxaZDlX3kH54OkwRaRadWui007HPP0HJvdTie14BF2Urgd+hXY/13OIITOzoyyqxeuuN2n2vJTNdUqv7bwbEWL41mDmJzdOkXEwMFo/ksRhm/mCETyf76+tJYtNIjq8GSO+U+s/A/ycBtpVswL49hKx0fyPeowcsuLavceYIgYuselMaFpAO/c3xo9wJUWQaYx4pUo5eM2vWzFGjW5Pdpby/INukys+je99AbTAOskgET0r9YWwGbuMrqD5A9KNsAT6vgj5b9GZO+nqJXmKOuSTVLIroTcg80ECOjUdgfHVceDoTcHnqsmXfXhjP5ebXcEZmWtqAu/nFnk+IKaxHUb1aRC+zMwR9UCBwchv0cy2g0+CEFC6QmNrtGsJKshRYG7etjv/Ah2z19upAYzn3/eQnsdYgXgrPFOvptOcoNbD0YXQCNS9VNg9o5k/DuY0BXV8wsphMuXgliTqi8/aevyxBmhxGeFrKqCQFzMSXHSzHnGp7bSUZQE/Mo7xrvPE64muKR2YaaNFsT3qs5fxNWQFbnmq7c77wC9No6iGoCNNFi60CvXYEO3MTv5TtCfhoehiWmkkHjsP0QUFTb0TGdpHiY5hCsozmN7ujgYU3snpmDZZkFXNKmy1QCzRH1URHNhs4yMwjarEX5GNHvbb8i7vzwLpKYrdTpIRads+j4jen4vIYlZQLlkWr8/xX+2F04maGzbelLUkXZSGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area centre; 'hotel' is generic so type stays null. Turn 2 added parking yes and stars 0. No single hotel was chosen, so name stays null.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 130,
+  "out": 234,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000155,
+ "latency_ms": 2349
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes (free wifi). Latest turn asks about the cheap one's star rating, a question not a price constraint, so pricerange should be null. Type 'a hotel' is casual, so null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and internet yes (free wifi). Latest turn asks about the cheap one's star rating, a question not a price constraint, so pricerange should be null. Type 'a hotel' is casual, so null.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes (free wifi). Latest turn asks about the cheap one's star rating, a question not a price constraint, so pricerange should be null. Type 'a hotel' is casual, so null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 219,
+  "out": 149,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000122,
+ "latency_ms": 1672
+}

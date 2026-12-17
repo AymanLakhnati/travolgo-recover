@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user set area east and pricerange cheap. 'hotel' is generic, so type stays null. Rule engine values are correct and supported.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user set area east and pricerange cheap. 'hotel' is generic, so type stays null. Rule engine values are correct and supported.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user set area east and pricerange cheap. 'hotel' is generic, so type stays null. Rule engine values are correct and supported.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 116,
+  "out": 125,
+  "cache_read": 0,
+  "cache_write": 2694
+ },
+ "cost_usd": 0.000411,
+ "latency_ms": 3008
+}

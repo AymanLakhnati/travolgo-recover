@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east. Turn 2 set parking yes and type guesthouse. Turn 3 accepted allenbell and set 1 person, 5 nights, thursday. Turn 4 changed bookday to friday. Turn 5 adds nothing new.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and area east. Turn 2 set parking yes and type guesthouse. Turn 3 accepted allenbell and set 1 person, 5 nights, thursday. Turn 4 changed bookday to friday. Turn 5 adds nothing new.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS0QcKEAgkGAI4AUIIdGhpbmtpbmcSDBoAxHxcla5R4zGKHhoM0Ol4gFGn4LV6tVogIjBAnaVQS0nnbWWZVZ/105up2KJq1IZxSVNR+sX04JSrmkuDuQtNXh9qB/F0fxwgQeYq7ga5yE+XywVXHCnRPHN0jWTYi4LPWzSVj6yNp9AGdmz/H3b3TtoF6zuRY4H+Vo9rN+CkhHS/nSlLfMMjqGs/8CmWhSabS1SmcyPaTgGLytnUr2lTREVR/NsjCeWBiJ1v267fmcZ6QLSW441NOBbOMcEi1EqtTO4uAjVcQcilfNAu5Q7SmYFhzJ0e67prwEMmbHsw7olGGNXqpf0WyP+XWeLcm1YPPk4knsoWgxdewhS8IFXhUjHBR5VbowxryWj8onhRunKeGgKome1QGwnlzcRoyV8PHl/OE1H+z9jDreq9fdN4nbi1TgDgfy7rgy/rtR/LdHqOqBP9eWj7m6P/w//TSNBh7BIFPWxTAwL22gss0noEfNjzQ+yU0MB6Mtqyc6UyZbMU1+0cvv+7hGhY5hsiva5K+7uzoyThFBPwvwcqRa5kp2jV+6bGIW5pbxB/5LCQ57kUWehFNVlnVH48ZWkWhKtrXuUI8uzd8SLHhioWHVT0/2YlK+KvF4U0QQYisdnN/iw12pZw7q1smBUzB8JluZD0Ja4T4a5UVfwUzoR9V5FDvF9oOgaHSJSlfNtcmes1K7SphDmLLwQ0/TejqwtDG56fKbGJOQzhoioHbDs5gm594eWU6+Z3d9WINnAwX86Oyr0tTJ1At44MIHZT/QR47xgEqg5GUyAa673tJjUTO/SlnCv2ZZStG32dTGQrvbFxnA6e/TSrZlxnxn4m1/ID9KGHSrII7dASGHWLjiyfW8BnGWBy31DCTNK/IxHEdYWrh6JM+x9e2UlLjzXOTfzd9SfsWU5GKwNlhCHfCuhJVpx9QjnwiA+l6VJ0PzzuiTpSDyivr50J67Wa3m74UUrnOxb6Be+jdCiBVKICDmeoXKK32kGma1AAlZMpdmr7QQP6oF+KlLH6P7mvhmrWvTekdT4AIjyrqq19U45Yy9gnKVVdJbflpDlQQndw5RXNDGzC41m8HwoAF3Su+VJFm8BU+njhpa8OQ5Zypa+d3mbiW+CYbuwgvjofkOPAIT1cu+gm/6tGzw1Bvbj5RaR7KC8SX88Wj+ehiy5yiIJuYHPXIQ4Y1b9HLAG4TMevv2ZQ8dq6K/pxjH1aG8KSPfo3Qjqmwmj05rep4e4LD5aV6bXe569y4qCVaUW8jn+PN3+ito40MoeHtex9gUGBRCgUdRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east. Turn 2 set parking yes and type guesthouse. Turn 3 accepted allenbell and set 1 person, 5 nights, thursday. Turn 4 changed bookday to friday. Turn 5 adds nothing new.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 233,
+  "out": 332,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000214,
+ "latency_ms": 4004
+}

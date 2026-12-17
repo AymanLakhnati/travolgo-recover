@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and parking yes. Turn 2 set type guesthouse and pricerange expensive. Turn 3 changed pricerange to moderate. Turn 4 reaffirmed wifi, parking, moderate, guesthouse. No area, stars, or name stated.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and parking yes. Turn 2 set type guesthouse and pricerange expensive. Turn 3 changed pricerange to moderate. Turn 4 reaffirmed wifi, parking, moderate, guesthouse. No area, stars, or name stated.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and parking yes. Turn 2 set type guesthouse and pricerange expensive. Turn 3 changed pricerange to moderate. Turn 4 reaffirmed wifi, parking, moderate, guesthouse. No area, stars, or name stated.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 264,
+  "out": 179,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000141,
+ "latency_ms": 1470
+}

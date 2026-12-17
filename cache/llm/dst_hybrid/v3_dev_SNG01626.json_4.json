@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes. Turn 2 gave dates only, no weekday or night count. Turn 4 set pricerange moderate and internet yes. Rule values verified; area and name not stated by user.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and parking yes. Turn 2 gave dates only, no weekday or night count. Turn 4 set pricerange moderate and internet yes. Rule values verified; area and name not stated by user.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1ggKEAgkGAI4AUIIdGhpbmtpbmcSDBgf/cC1UzRFYJE2ARoM3mFIg0CcFurNjH8mIjDBoA8qpq+sCX5UEzBJ+q8XSyalKDPK23XtmsC/VW7VsAFrPvx+ZsGK/KqY1mgNkjwq8wfdq5OkZwk2DABdOQo+XwSxp/9P34lxNW63hFug2/5QGxUdROH3lBkeLzAzqpKwa6yzlt2Gq0UAc0oxnprZ2S4fUAfExNpj3PX7y/NcsqbgslUk/WCuXh8nbpIMrhjHkqw4sqKW2ds/9tpAH42JdC/agyJ5wiHdS52DWgiw0xWfbOX2RLBCekElJ9V+p/piw9DTfUzguE+Fc0im0mJZkUo5MpbwLp8nm7K28fY0cqGsZaBJUlNFLDqsWeIYRNoSLmnXyfSn+zXzjxsBSLEE06JeoPr2FVpNtHj2CLEjWSQE2PJ628zUIqpwt4ghr5ym8CNIQJy1an58rwG9LQWAUooeqgsflVumPfTW8fIZpGxRe5J/eWcfeJTKdCnXmKA57Pkm8lcYSV8WhnacWKtRjMnMeeOQB1LmeIyHn5XFfZcqBfNCQpdwgE60q2W1cPVsX803HxUB9Hqe2OjiVN2NSmq463JcJTfN+ec6vbL9dfRVFoFOSLvWUTbuJc+GYzh/xHtPmUdGCXSnXi0GHylqaCvRVOZt1IYnjjoFCgJ8VmlMDFmof0Rz9I+CGPMEGTDg3h5Gw9Uyic4G1yhZK8WH9sH7t/rwDilarZT1vEPE0FAtI49+SxKCFOV7oxOwsS2GZEo2+8tus18W+iZGq2RKqbGO+VoBB9eXNP7u0XO/5QF6TFscfG5csG/lAqnpDZzuyNZ3wUdu0xlYkBJ7aeQ1NsKALXkdbw/FgxRecUlTqaOpBeLhYdclpHw2jzqlhCBo1Q1kGlDz5Ucq0Mb6VOiA1bbMFJ/CNHBaE91R9GwpjkCe7qv0sHOcgdOkJ377c8vGSHOO4K5NxLJwdcpRe8XTV95a5kjV11R5AYwVIEHPc2/JoC8NznnmAFEXbe1wN3x8j4Rh5eqHdNjEZ3FCTHFJFMd2BRczAVNnBYB41qRjF0UTdiN6EUoOT4W3M4vjP6klK5rmYqYb8yMq//DOzIhk9TI5fwbszrsntEyXd2ehzwtBq0vg5T0bm8pjnumwEANTCzpSpDD+TMzOggcMcbfTzu9xUQOjb1jCUvfxD+pWYUrfXRz5Y4Y4ixv+SYm7NyMMAoLQQ5jpTFUOta6lSAenXe+cCoVEoY3IDz/0cWkQO36cQntBtDwIZYbZoSqc5GbzbJk4b0YHEmleUeKgqfDv8JkJZD2F4CCRXgoBU5YCbequJLRi3q2AgkYbhwon/MC4vXC9tT9PEHiTg5Cs45A2DX0+PkCJHso/fvzB0sF/apP5H/uWsWMkBTt37dhXt+dvZv4t8gzuI1aEacgx+fb0bSD0MSQEnVkHYnd8XZE0/paEs5+UBLapy+rOHRo2i5XtUY7pkwQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes. Turn 2 gave dates only, no weekday or night count. Turn 4 set pricerange moderate and internet yes. Rule values verified; area and name not stated by user.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 362,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000242,
+ "latency_ms": 2577
+}

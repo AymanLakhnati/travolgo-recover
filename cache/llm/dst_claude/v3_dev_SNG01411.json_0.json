@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 set stars to 2 and parking to yes. Hotel is said generically ('a 2 star hotel'), so type stays null. No area, price, internet, name, or booking info expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 set stars to 2 and parking to yes. Hotel is said generically ('a 2 star hotel'), so type stays null. No area, price, internet, name, or booking info expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 set stars to 2 and parking to yes. Hotel is said generically ('a 2 star hotel'), so type stays null. No area, price, internet, name, or booking info expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 55,
+  "out": 140,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000101,
+ "latency_ms": 1287
+}

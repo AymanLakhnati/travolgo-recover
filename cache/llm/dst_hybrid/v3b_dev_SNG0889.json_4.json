@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets type-free hotel, area west. Turn 2 sets moderate price and 4 stars. Turn 4 changes area to north (newest wins) and asks for free parking (parking yes). Rule values all supported; no name or type constraints expressed.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets type-free hotel, area west. Turn 2 sets moderate price and 4 stars. Turn 4 changes area to north (newest wins) and asks for free parking (parking yes). Rule values all supported; no name or type constraints expressed.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets type-free hotel, area west. Turn 2 sets moderate price and 4 stars. Turn 4 changes area to north (newest wins) and asks for free parking (parking yes). Rule values all supported; no name or type constraints expressed.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 164,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 1531
+}

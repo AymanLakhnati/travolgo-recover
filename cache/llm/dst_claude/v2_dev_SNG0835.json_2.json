@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names alpha-milton guest house, setting name. Turn 2 asks to book it for 8 people, 5 nights, starting Thursday, setting bookpeople, bookstay, and bookday. No other constraints were expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 names alpha-milton guest house, setting name. Turn 2 asks to book it for 8 people, 5 nights, starting Thursday, setting bookpeople, bookstay, and bookday. No other constraints were expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS9gcKEAgkGAI4AUIIdGhpbmtpbmcSDHU0K4iuaUq+M1LejxoMzR/Bm4QmCxhabC14IjAyq7LSV+HZZheWf51RvkCsuK1olNSjQ624NHOqzT2rKctdGK4xpmRlT4olw7eA2TAqkwdC10YnlU6aqtJCoBLFM4O86S4ZwXq0uRwrHfH/DuNcUuZ+ny1SzhpEoZwZg86qRp+3Dml7VlfC1mJsLKO7h3azWJ7j0GAoXvsP+5ekvabgdvPK2/ZTy4rry+AJz/T08dtm6zTatSDLGWt+4jct4Tx7f4lQV7OAD91gxM5YzEVidaZyXdaINzm2277mhWswB9QKcxTYcsNJdVQgMsIn5pmoPrJuDyB1FlMNi5ia3BEuTxzMsjnz5QIi6p8/0+OvTvud9MYxfw3xHMawMDzCqod39rMIL9RWBaonP6FFqhL8kRDi6hlig5Sbd9SVF0ruP3lWrCOOdOeI0ShrmmWFjFhXGYSmklq/9dLIKu1Z2jvw/D/60PeQgLw7Xw8OmaXJJzITawFAHAy0nKCWn7fCjWDHNvFVFBeRr9YOhaGw0NlwY4tfN9l/eWiVi7nweUaKilgXQ5t4QYCegd6D7+4FFYzzj+0rP3FZeBATq/rWWDUkeP4ul7TLGtPLhn6bHGHYHRmbpkrdZjQAhez3rWsqvFs4V0EqyZ2XnB1VZHT86K0ORAIBocXP5ncWVNv26qQZV4rcRLkqO8tqYpA7eWRULbZqaLH85IiSfgo2w211MfCA2su6Yv53jxJF29gdp6P52lGBIEGW7xWENglB9XUA6EQ+fP3i471JCh4zYYiEA5FrXJSxoUrDfBSfCJ9BpHFnvcdqHPd1/fNB+qu3PS44zL3hBMLkL53fOwquMQIGtZnYXgzslbooo8NV+28m5ycEmHiJwZeJ7XueHk1ezYecT5Ef2ggcYtkqRbdCKLIi9IJk6bgN9a5p3KUjP4Gdq1Zpr1bsXs3jOsIaNdNeOykyreDfeLMHedVc1B1FGbe44e7tu+GqUPk91jqjO1eBgfxX1mjCD2VkDKkRCpX5OXC+qhkCKsvDCsR8RKinL6ZCV+AnYtZYueK1n6p6zYtuc28ih+KxPuS0wEQEqeqGzUZYPTefgZvfYkxVELvquANIhyrl7Y6Is7yUsJpvVU3mM5D1+/bBaHEJF+qMq/fSB+0M0/sX4Rx3zXLfuaFvQwN2H8qvM02jRpzCsrdIZyWhqSqNfoERPeRADtJh3oqn6hMHq8V5nkp2G/63aZKiHMXYSAuGLhqcnbV5xUNc8R28Z7iUwHcS7QspQi7c5xLJS6VKX0oqBXTJd/NmixIOHvMst6rvvaJmiGHWSjCU+cMQCSZrE20a14YYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 names alpha-milton guest house, setting name. Turn 2 asks to book it for 8 people, 5 nights, starting Thursday, setting bookpeople, bookstay, and bookday. No other constraints were expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 138,
+  "out": 312,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000194,
+ "latency_ms": 2105
+}

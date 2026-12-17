@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user names Limehouse; rule name limehouse is supported. The word 'hotel' is generic, so type stays null. Later turn is just goodbye, no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user names Limehouse; rule name limehouse is supported. The word 'hotel' is generic, so type stays null. Later turn is just goodbye, no new constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user names Limehouse; rule name limehouse is supported. The word 'hotel' is generic, so type stays null. Later turn is just goodbye, no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 164,
+  "out": 138,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000112,
+ "latency_ms": 1852
+}

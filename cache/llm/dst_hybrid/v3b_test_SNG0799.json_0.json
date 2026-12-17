@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0: user wants expensive price range and wants free wifi (internet yes). No other slots mentioned. Rule state is supported by spans.\", \"area\": null, \"pricerange\": \"expensive\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0: user wants expensive price range and wants free wifi (internet yes). No other slots mentioned. Rule state is supported by spans.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0: user wants expensive price range and wants free wifi (internet yes). No other slots mentioned. Rule state is supported by spans.\", \"area\": null, \"pricerange\": \"expensive\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 153,
+  "out": 128,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000107,
+ "latency_ms": 1328
+}

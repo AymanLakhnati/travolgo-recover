@@ -27,7 +27,7 @@ def health() -> HealthOut:
                      live_enabled=live_available())
 
 
-for _name in ["overview", "conversations", "winback", "price", "coach", "live"]:
+for _name in ["overview", "conversations", "winback", "price", "coach", "live", "dst"]:
     try:
         app.include_router(importlib.import_module(f"app.routers.{_name}").router, prefix="/api")
     except ModuleNotFoundError as e:  # router not written yet

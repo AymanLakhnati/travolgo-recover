@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3 and pricerange cheap; 'hotel' is generic so type stays null. Turn 2 asked for a guesthouse, setting type. Turn 4 changed pricerange to moderate and said internet is optional, so internet is dontcare, not no.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3 and pricerange cheap; 'hotel' is generic so type stays null. Turn 2 asked for a guesthouse, setting type. Turn 4 changed pricerange to moderate and said internet is optional, so internet is dontcare, not no.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "dontcare",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpQgKEAgkGAI4AUIIdGhpbmtpbmcSDE9tqM92tHbqJ7+lBBoMerZwSkWuf0XeDMKdIjAhVgSulUQE3qUOJGN2qWb1AH5ojkY/nUYrqB8oj0mDxH94fgOKqIQyEfE44tpSVSsqwgco+dfGS7p6bJuT7oFdh5ppm3sS4LkPNk+KcopB1Le6Yj+Y1DPyAWlldP+nBkYLtLEo35eUZ+/pGvl2fxP1olo651jXyHiB/AZRAQioccW/VKUfZch+iXMRPKmljSF/ciF2lMgad2syK4GjyDWdk3hV76Fa3pxuaXLUhiH0EYKHV0bBS2yC+gWyIadAIFuPl4di08b3irfKhYxuGeL1PZamek+jZgYRwvX36sxent+B3h8TkB2uKQyJP9ryFY0/p1QIPlmF9MbTAZom1p58nyQk9oMMVQmevOYNXTcCZJO+R22ACBfzhiz9riraMrM85kKvNvjQ+X0Gq4dvH38+Ymu3PkuWj9Nku9/uhPFTj7LKxQhhkeaLIYa9g+COub1IpU7gkAiKPyWaUsJ2UqFHH7AaJNU+7yWxWs+BEWTg6gJcZsvWuyVb0Ncft7uDVthD154Db+QbmtwTT2o5vR0722TaHm4thmIK8NN0WujV1e/UQrsBd+mg5RLN5pgzey5LuIbOMVEcHqKJmjcPV/E1uibI2zxjHSmQeya3AwCY8GjFC9I/jlWXyF1UBGXzlkulsSWdLTYcPajQGigNXjdNobBae8rTTcsct0O4mWBBgm4DZr27H/gxJw/AcR1gORIg65nkzjEhZV0dCWhxjSsjr79o5RzNdB3iCuDsipIO5KtDrWNq76Uq3f1/ZFbYGN/ju/JSp/VykmsOL/ENeFVogseE/pdkCef1v0eOWwUMyyLdL6TOQkyiL3Kci92aqHYI1hrJrIBW37CyB2IhknWnfcNkG7swGPCcScmRoYDh94pnn6JuYSErWbOArP1HXlG6SGt45axSXewLqkduukEF7uMm+AI8WXi+iB3akaVdfTuDuS0lcFMcBWMzcS3OvihOyGJ3aCVcbW0UL7tWu1qnr7rvLgYabvoqY/eoqEZaavQwxuGfVCGgkyxP8FEHBd8ck5hXdTk1mG9xFL0r1x5dSUufNiqla6SYAq1N+9H8IsUNvr7cbFXojV1A/D+iLGwZkcya/kZe8wU++mWPQE+KnrSshwGKroBDvMLEUhAhLuRHC3JBQh/1CweyLOtLEK6yfX2LQQjOjBPu7/A9VNcO2pXUSsyUfA2tkC399bQFwDsAoU3uHhsS4V0yObOLhF+SUzpPHjE3uj1qw/HGE5j87iaaz1CaX3fi/c6kD4RX2PH1ntkwnkpvXEtDiz8NTMeyENvxrQ6RFvSBxMs74ufmIB8kEy6hHFF6A/dANa66mvARS2z1WKwUuG7PkzCss6S7bp23hBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3 and pricerange cheap; 'hotel' is generic so type stays null. Turn 2 asked for a guesthouse, setting type. Turn 4 changed pricerange to moderate and said internet is optional, so internet is dontcare, not no.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 339,
+  "out": 355,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000238,
+ "latency_ms": 2317
+}

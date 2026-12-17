@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes (free wifi) and a generic 'hotel' that is not a type constraint, so type is removed. Turn 2 sets stars 4 and expensive. Turns 4 and 6 set bookstay 4 and bookday saturday. No single hotel chosen, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes (free wifi) and a generic 'hotel' that is not a type constraint, so type is removed. Turn 2 sets stars 4 and expensive. Turns 4 and 6 set bookstay 4 and bookday saturday. No single hotel chosen, so name stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "saturday",
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSlAkKEAgkGAI4AUIIdGhpbmtpbmcSDAqE6d/yHcuCdvichBoMrb2PUdg3bmILAjExIjDxsQW/g6OmeQnYtZvy2lb+tQb3KooQYBslCJ6yFH+0896CtEvB2+x58eBCkB9oXLcqsQglMC23mxqoHqkSdbEQrdQVv3/qg8IswveBsuE4a2GE2kw1Jnv9tKQi7H+RIjUyHU7bti6437HoVkItozn6BTaIhUu3/vfyHYf8mvHBui/elSUH+trDrcEKgrMtZqxyYnz2duakMJzS9W+ddHpB6bvzggSZ9k9FN2/0KU7hBjGCMOHHpMBaf4zQOAesfPRfFlR/QRKVdp3nW88/XWE/zWKpjtxExmj33IsSkLFBIcPYq3wDAfq4gesjfPomug8Mp4ryazftjs1HIXx77jUM7f0MEh8S4+BCQ0hge1ZaRd+hYa61o2JRFMNB0GpWo1gGFmmxEDh9cWg37m1murlWH9wqU0TTEmiurNa8dKYzUoqgfjXDTuo6CNZDVhswp07G/UHIhpiob1qX2iVkqu0oqxxYZyktGksjVfyuRR+WVBSS9q9KfC6tM8buUBuBcliFYVjxMQgxoR/5qQQXNykZB6oxeLabqLDSc8d36XpZGLx6bSBSVwA+YjbFSbXDb/y65+qrtuI1PHmiAIxHa0aCHLQgcdve7A2zkqQPhGLWQRfTt4tm2aVFIlntQx/D6vJsQUE3O4BEY40jEXtJRVE2X4QWOYVQhzEZFrGRAk72rOomh9DinINhhFDJp2kdBDr8Yquf3ipqAoj5iPzLs6hS5yWHbATR1Tp6EFw54m4GiZzbspwwKB8J4df7+TPlzLawY2EY6NsGyb66L/+HTNr/eOpjbmGeqrLJDcRVvqHvp5KySJ+fJjuaIkHA+dnAssfUjG5Ncb3QrXIINtorWV1L6HFWs/mhFoBS4oYzQ7VcjpF4o/50GNqcDM9AqxGlgdLQ0+cc32yIKjTfnnAglir/qdkDPofs5ZfOxSGiPeDb/9oT05m7shjI+X/2aU8jx04VNqXZ1XrX9c9tEm9tZffPsi96mr/gzqki6mEydvXcM9DwkKpKW3cXBddyN5DWEhQ8no4n8feQ2QliGN7inBd2SyxcF5jsYSpP3YK7GGsGiywyURYIDzJl2QGmlVCDLVPXp38lsXmZyu6MqV8LGVbJn5l+KrjPcmeIdcjPacpi4vaWsk81/h4DPP1USRnN99S6E785wEizjoqsAMUfkTgh+Yr68qYnZJT4KDyWVYmaQ1jKkCdUItGv+vwNHZf7+16MpH3sIaGnRTWva4ba6Tm7EVMEiMGIrYzaecr87KcXf3C9A08nOrrY4OQSQ1FBoTkY1TfizX+VG/TdHxaMdJgJOP6+HUJghaSa6byYy2OXWnwQopWCs5L9dinusNPng47zPA88BRtg3CTdl9uUZA0RnFOQUHbM8nTN8Qr/qzeVyaXfTW4QyIAJ2VQnRZiAxqouTv7RLxUVMy3LwLvGi6gtzoHKTWKxsjqiZPhyygBejZW7jvh5oS4SrnC9WnsurP3/RuytgaplFJPDmO5LHSKOfW1d3BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes (free wifi) and a generic 'hotel' that is not a type constraint, so type is removed. Turn 2 sets stars 4 and expensive. Turns 4 and 6 set bookstay 4 and bookday saturday. No single hotel chosen, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 484,
+  "out": 397,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000274,
+ "latency_ms": 3766
+}

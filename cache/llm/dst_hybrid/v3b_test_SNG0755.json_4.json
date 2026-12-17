@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes; turn 2 set pricerange cheap; turn 4 set type hotel (explicit preference) and parking yes. Area answer 'not really' is a bare no-preference, so it stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes; turn 2 set pricerange cheap; turn 4 set type hotel (explicit preference) and parking yes. Area answer 'not really' is a bare no-preference, so it stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS7gYKEAgkGAI4AUIIdGhpbmtpbmcSDP5RXg+k/6PZ8FRpnxoMsPaXn8r7IgCmx+RlIjDoPZZCgOKyONUOrXGKykzQ53d5ztBiE9Yt8hJaP1N2kYumjJlRx5vFzUmaejrTNwUqiwbLdjnpwoVaIxBGlkmnoaX6sE1NveEkjZ3nQ22BD7/+G3DqD7DezpmhTeRuz3Y9yMkvx1gBYrphaQfKDnwT9wDTS8e2spJUHdxnggMgXcTwK3y74B8u+uOR9WbiDDly774LicTAL6zS94YXxsyViE0EOn+hMEuqOezP7mYp2UEZyI77NNsprubfeL5k3a2JV79SAubDrbYxETL0c6mQQVc+BqG9Vlm5g7ZeJm2zsWt6J93cd5UO8CqJkPcbMenrBMHE6uxDVIVMgib/X3A3exmcjFFHPBd2RzOzlpRqsl/O8j8QfQrAtAq1Fv5WFXEBE1WbsA0lPpFHtYRNDwSGeuEJLBCfMC6VJIL5Bg8fOl3cKB60bQcjVWe5NeEsbW5dTQAuKLKsWsNQMM5lSjkPX8+UBvaBHG9kUy0NeDBKwS8SluKVXvzXfzbOXOW0uCUs4Sl8sY6AXqnUWwASqXAHG6OkjGqVWgngqEIIGl90kLAjSYu4v8GLIxRe2qa4gDeymBVzv66IKMLF8atgYaw681Wapqe0RC0adJ7ykrLtYKey2RnpZWBrudREFD0FQ1HS1TDONzM7vwblw+7EDMdj9gw1Mr83VXizIhYRAT3z/NvrYd5uRi/4maOFevyGVHl+JDreUlTVwelB/Q6cN/hD6KQho6MIduz1st6YL59iUK9GI8Ir0bZhlLRZHJ6iyP85+P9dGWfxFEpWGoE/2XDDSuLRgSskXwlkEI4BkiN2v5uQF4/cqgExVZehFxdNNmi432kZEj+M+8mdYy26Kx2UNMIw77BkeAVGKsSUVZy7RQ32mWuUWi4QoASTVetSyWMBxae+KXmeTspjQHBxWJhAWoytlQLflg7GQ8p2x/XZgzjOOsI63mYaTARYoXcwiAevxKCsPJx7ZDPCWQ3kiTFYNIlrpIlEHPM/wEvB0xybEpdc4xfR6pGEk8Gwe6yktNlBEEjMPj3i36rNUXVi3oib3pBiTSAPZ2okxTQ/k5520w3U/O4FbBSQ77GsLxLYfjCcOK5FMRPIhDk+7YLUshgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes; turn 2 set pricerange cheap; turn 4 set type hotel (explicit preference) and parking yes. Area answer 'not really' is a bare no-preference, so it stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 293,
+  "out": 246,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 1830
+}

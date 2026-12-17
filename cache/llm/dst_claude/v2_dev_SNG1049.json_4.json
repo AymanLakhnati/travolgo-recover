@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 2 set stars 2. Turn 4 asks for a hotel with four stars, so type becomes hotel and stars becomes 4 (newest wins). Price was declined, so it stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and parking yes. Turn 2 set stars 2. Turn 4 asks for a hotel with four stars, so type becomes hotel and stars becomes 4 (newest wins). Price was declined, so it stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSzQgKEAgkGAI4AUIIdGhpbmtpbmcSDI7HotNEpUx0vw+1TxoMiA7FcwMBmnXjJt8ZIjDWwG0GFc41skQASarJwX7cEsc2Xg3u5YQTchPGnLBBAo+23KbOcZGvkoh/pcZIHDYq6gfLiUowluNWARrXiXj8qEMcgX058EXnojoIdxaUEoe/9KIHtUKUDE6DuD3ZKQQHbZ/7okvKbL7fL/iq8kOEh246lDC4/ilkfeT7jwwPwN32sP3jO/WeKriS6Q1ipDXyDXGke7vbCOM8b01d9F81bsBTF+5nMxrNffLCEu7GxeCFYnrdJHeHuuSaAj6SQx6i5GsPIK8WnCPSz5Rvf4uilQyXuReidJQA3jcV42vXuF5ajS2R0FkdAVGNwOv4sTvTYksyDStWUEYmx1jHRu1np2TpRQ22OiunU3nUq0atWKdMEkv1lTAJlfDYOWIAVBsle4OtPlESNQWsoINkr7/W2EKxmKd5s0nz58cu9Dd6Wu6g/iflbS48MXSIAC+qePoSysvAz23Ou1F1Oz8Jhhc2deDzlOcMw9V7bKjIjx1/dAd2mBYufetWDyEARez4+TvFbNZ3sbiuCmCYg7hRBObSUZxATXStC0cm/HxVceVH6vfSfxGzUhR3NTVRQdCvhILeZQ449KEfJLitbwGiKabfa25x+3yA4BBOSFbDOnfmZKY5t3ummyE+zmNepwX2LeIo1TUDPap2zwsK5hwjqA5cbSiRGklmBonOfwRpl4neUqIDR0ALmybO/rxGwClDIaemRYgCllXlrCGUx9OSX0oVVB3BSvqarKV5xAQosfWE4DIcq8iqya7SMdiIshkPkgTl7N2CENTw1i3InsU+az8eXtTY6aaMU/Nolcci8GvEifhINcHsyTkr0FCvS7SKlZGypI9zV1m0eeCi20QYUB5iTs3VaP/f2QKG5j8N/FsUqXuE/08VWRbtFhUc5pbrl4fJN1fGwjAq/EavU8Kg9qCu5N3BUpzB12sUimpyc6Z82S//6SWiSCjFIrftuAKXQkpMw83vRts/h0Mbf4+iPnmS99EYIFrsJ2tEEig9WKAaeNZujCJBZnNFPbq2mYOmV42ULUXv4ujZ/olE+NVXo4pJiFZWJcSWEIMZfq6Fr0VY/bAWAEiqwHl00b5HRTlYeXpc+PPm/n+SAK/t64im47DdszsuZHTJC5lsQ5YPU1/zlOxQrV1Rl7+aX6oDtuzYpThlnDItvqAU0t8QDRJh6x4I06rNlibu+P0cXCtH4vmpWyVY9Hv7II/p3rzsPP0A2hP1aQnaCLXG0QYoQEtWB7eCtAhc2rEDYs7M5GNjSAyb63Rs1WO1hKtSBmNwbn/H6jTkXicXJMdgC57BGaZUPwvJ4bjcxkfDUo8fBjs2VUMRCWt+zGTBHPKhFsE96WZgJ0h4cFSIlthBDGT9HJTPtv3mB9NKD/20A8YNvnDgeCJ/LeysfvnanHnK7GUpujoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 2 set stars 2. Turn 4 asks for a hotel with four stars, so type becomes hotel and stars becomes 4 (newest wins). Price was declined, so it stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 165,
+  "out": 348,
+  "cache_read": 0,
+  "cache_write": 2427
+ },
+ "cost_usd": 0.000494,
+ "latency_ms": 3205
+}

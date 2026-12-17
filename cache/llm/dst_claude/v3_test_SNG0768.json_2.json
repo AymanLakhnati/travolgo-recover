@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set stars 4. Turn 2 set area east and explicitly insisted on a hotel, so type hotel. No name, price, or other slots mentioned.\", \"area\": \"east\", \"pricerange\": null, \"type\": \"hotel\", \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4. Turn 2 set area east and explicitly insisted on a hotel, so type hotel. No name, price, or other slots mentioned.",
+  "area": "east",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 1 set stars 4. Turn 2 set area east and explicitly insisted on a hotel, so type hotel. No name, price, or other slots mentioned.\", \"area\": \"east\", \"pricerange\": null, \"type\": \"hotel\", \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 136,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000106,
+ "latency_ms": 2056
+}

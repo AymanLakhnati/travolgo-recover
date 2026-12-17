@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and parking yes. Turn 2 set area north and type guesthouse, which overrides the hotel wording in turn 1. No name, price, stars, or booking details were given.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and parking yes. Turn 2 set area north and type guesthouse, which overrides the hotel wording in turn 1. No name, price, stars, or booking details were given.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjAgKEAgkGAI4AUIIdGhpbmtpbmcSDFHK8QWWSBqluz09ihoM35PLXZzu8c1KgKSIIjB9cW/J56sk4qa3yGDDdbq5WPQEsplR6jMNlD1cHjhqYhDNz0vvXqPJpBKBXdZFm30qqQePWzQ/J0kpJ28JLb7VRL3cmm7oYq56Y9Dru4Hmq1beWX8nS4yXzdfZ5C3A1SKjaN4CGvh1siNxckR+q/7TgfBUB0kPLwWuUBof7V9BdDppuwMwUB/CoW8e5HU5LrCXeEgLb3L0pbgw8ot+zzndgNMiNsC2vS85kXfTwcbuSEFRu+SsiDuytpbnjjnnzN1olN2bYkBBKZlGPY0ok2Ol2A47YvZrlp6I8Tg5cMyOrtG+pPTv2TBVU92NLCVCYp2FbMEXDnui/vli/YJdMkgM9z2EJ/1Z0RsRuq43ZumvRd811NQGKRzn1Hjt7VdvImncMeBsNqn3qb13z+qe4EIeZ5P7Sib/3LpIVodpMe1r/a39LUMDE3I5zZq5yr9dXtnyWU+BwP5B+5x1mzBpxFHTCWJJsSptS0RrbzWXWyblIgBYs7nBaqRcn6ew1fEa8MPqyq+Chm3z2/X0e+IkkpnpcOQzC+MQ3g6RinaPrFgS5goJyMBEdwh0ocHsNAtCdDypM37vfJcBqPFiZ0lOi+SVvBPGwYfPUO9J+7fXQkiVQGLTxGbHZaj/K+UYr6f93OEbGgGn2Lk8dZ+xadLe0nlerMeMV0QoW+PMNzIi8F646u7eH69gXPZIz1jTKPx4CYkLdAPnXJ/5zcobpev41SGbpi0OC88bhlNQ1J5SRtB7BkvLEM+P3VMb2o1ASiFJM499cq3tuXdbqTsknibr4NhrHn15PxAebezW8+lwk/S284QsZTtjxY223g/7mVcuTOjwLzk8h6wVTnAVSkBNB8K7wF1k6n3f6ZTt4cA9cLtqpUg2DZEywSb30MEn+EvA6CgWcu4noinqLrLKQbF0Z/FR2YGyW3qDw55DIffFvvKAgSQlzh9w58zop63qdwyg2O+TsfrEEuSOBtoGyBa+NbTM8mke01s+UND7QO311QHo3fbXWmLjex2t4dD7sCUuxUeREwOG1PG8BZPychGEKtLbr7B1EHmKUPj1bdXZhRwyuvnFHjKXZfaiMzpI1rcxwGS8N9XoXOrqpyUCth5oerjvhtGaGkXFqqPlrLZYuGlLARQoodaKpg1X4Qeq+Fgg3HYQj3sRaWtRj0bWbVYnoXCxGAkKRILb7T65eOHtde5H9RCRVx1eu2jJiVo2xR8et2+PT+W1IZLAJPTqfkfI7lF17ckftdYf1/BxUMYjngRO/uB45B4EM4DbERpdQewnZnPXEgYdy8Y58scjiYfRbbyyRLOzUbt9jaT2FqvLGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and parking yes. Turn 2 set area north and type guesthouse, which overrides the hotel wording in turn 1. No name, price, stars, or booking details were given.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 108,
+  "out": 289,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 3340
+}

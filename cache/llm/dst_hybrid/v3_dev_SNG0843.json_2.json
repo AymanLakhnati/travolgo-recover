@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asks for a guesthouse: type guesthouse is correct. Turn 2 asks about free WiFi: internet yes is correct. Weekend is vague, no weekday given, so bookday stays null. Acorn was volunteered by system, not accepted, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asks for a guesthouse: type guesthouse is correct. Turn 2 asks about free WiFi: internet yes is correct. Weekend is vague, no weekday given, so bookday stays null. Acorn was volunteered by system, not accepted, so name stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asks for a guesthouse: type guesthouse is correct. Turn 2 asks about free WiFi: internet yes is correct. Weekend is vague, no weekday given, so bookday stays null. Acorn was volunteered by system, not accepted, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 175,
+  "out": 175,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1513
+}

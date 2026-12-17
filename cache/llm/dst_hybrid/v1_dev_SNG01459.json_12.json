@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet=yes (wifi). Turn 2 sets type=guesthouse and area dontcare (doesn't matter). Turn 4 sets pricerange=moderate, overwriting expensive. Turn 8 accepts Avalon with 3 people, 4 nights, Wednesday; the rule engine's values are supported.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets internet=yes (wifi). Turn 2 sets type=guesthouse and area dontcare (doesn't matter). Turn 4 sets pricerange=moderate, overwriting expensive. Turn 8 accepts Avalon with 3 people, 4 nights, Wednesday; the rule engine's values are supported.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "avalon",
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet=yes (wifi). Turn 2 sets type=guesthouse and area dontcare (doesn't matter). Turn 4 sets pricerange=moderate, overwriting expensive. Turn 8 accepts Avalon with 3 people, 4 nights, Wednesday; the rule engine's values are supported.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 666,
+  "out": 206,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000195,
+ "latency_ms": 2045
+}

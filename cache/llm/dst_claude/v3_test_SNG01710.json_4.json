@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named warkworth house (name set), asked to book 3 people, 5 nights, Thursday; then changed day to Friday. Other slots not mentioned. Name remains warkworth house since user is booking it.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "User named warkworth house (name set), asked to book 3 people, 5 nights, Thursday; then changed day to Friday. Other slots not mentioned. Name remains warkworth house since user is booking it.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "friday",
+  "bookpeople": "3",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named warkworth house (name set), asked to book 3 people, 5 nights, Thursday; then changed day to Friday. Other slots not mentioned. Name remains warkworth house since user is booking it.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 144,
+  "out": 148,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000113,
+ "latency_ms": 1497
+}

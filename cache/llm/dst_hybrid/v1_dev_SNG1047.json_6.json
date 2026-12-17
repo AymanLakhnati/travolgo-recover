@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars=3 and area=south, both correct. Turn 2 asks about cheap price, a question not a constraint. Turn 6 sets pricerange=expensive, correct. Name not accepted; type not stated.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets stars=3 and area=south, both correct. Turn 2 asks about cheap price, a question not a constraint. Turn 6 sets pricerange=expensive, correct. Name not accepted; type not stated.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars=3 and area=south, both correct. Turn 2 asks about cheap price, a question not a constraint. Turn 6 sets pricerange=expensive, correct. Name not accepted; type not stated.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 304,
+  "out": 153,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1295
+}

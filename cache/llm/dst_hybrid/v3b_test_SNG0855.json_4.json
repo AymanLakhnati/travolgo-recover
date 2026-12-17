@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and internet yes; turn 2 sets parking yes and stars 4; turn 4 accepts Alexander B&B as name and sets bookday tuesday, bookpeople 6, bookstay 4. Area never stated by user, so null. Rule state is supported throughout.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and internet yes; turn 2 sets parking yes and stars 4; turn 4 accepts Alexander B&B as name and sets bookday tuesday, bookpeople 6, bookstay 4. Area never stated by user, so null. Rule state is supported throughout.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and internet yes; turn 2 sets parking yes and stars 4; turn 4 accepts Alexander B&B as name and sets bookday tuesday, bookpeople 6, bookstay 4. Area never stated by user, so null. Rule state is supported throughout.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 523,
+  "out": 197,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000178,
+ "latency_ms": 1680
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 gives stars 4 and wifi yes (internet). Turn 2 sets east and moderate. Turn 4 parking dontcare. Turn 6 accepts carolina bed and breakfast. Turn 8 sets wednesday, 5 people, 5 nights. Latest turn changes stay to 1 night. Rule engine values are correct; type not stated.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 gives stars 4 and wifi yes (internet). Turn 2 sets east and moderate. Turn 4 parking dontcare. Turn 6 accepts carolina bed and breakfast. Turn 8 sets wednesday, 5 people, 5 nights. Latest turn changes stay to 1 night. Rule engine values are correct; type not stated.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 gives stars 4 and wifi yes (internet). Turn 2 sets east and moderate. Turn 4 parking dontcare. Turn 6 accepts carolina bed and breakfast. Turn 8 sets wednesday, 5 people, 5 nights. Latest turn changes stay to 1 night. Rule engine values are correct; type not stated.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 703,
+  "out": 219,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000205,
+ "latency_ms": 1750
+}

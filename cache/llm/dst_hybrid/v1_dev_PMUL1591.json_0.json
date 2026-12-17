@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user set area east and pricerange cheap. The 'hotel' is a casual mention, not a type constraint. Rule engine values verified by the cited span.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user set area east and pricerange cheap. The 'hotel' is a casual mention, not a type constraint. Rule engine values verified by the cited span.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user set area east and pricerange cheap. The 'hotel' is a casual mention, not a type constraint. Rule engine values verified by the cited span.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 116,
+  "out": 131,
+  "cache_read": 0,
+  "cache_write": 2532
+ },
+ "cost_usd": 0.000394,
+ "latency_ms": 1853
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area east, type guesthouse. Turn2: pricerange expensive. Turn4: cheap. Turn5: expensive. Final: cheap, user says cheap is fine. Asks address of Autumn House, which is a single hotel of interest, so name set to autumn house.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: area east, type guesthouse. Turn2: pricerange expensive. Turn4: cheap. Turn5: expensive. Final: cheap, user says cheap is fine. Asks address of Autumn House, which is a single hotel of interest, so name set to autumn house.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: area east, type guesthouse. Turn2: pricerange expensive. Turn4: cheap. Turn5: expensive. Final: cheap, user says cheap is fine. Asks address of Autumn House, which is a single hotel of interest, so name set to autumn house.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 370,
+  "out": 177,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000149,
+ "latency_ms": 1436
+}

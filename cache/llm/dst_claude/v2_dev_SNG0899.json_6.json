@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named A and B Guest House (name set), then booked 7 people, 3 nights, Thursday. Later turn only confirms check-in Thursday. System-volunteered facts ignored; no area/price/type expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User named A and B Guest House (name set), then booked 7 people, 3 nights, Thursday. Later turn only confirms check-in Thursday. System-volunteered facts ignored; no area/price/type expressed by user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named A and B Guest House (name set), then booked 7 people, 3 nights, Thursday. Later turn only confirms check-in Thursday. System-volunteered facts ignored; no area/price/type expressed by user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 220,
+  "out": 156,
+  "cache_read": 0,
+  "cache_write": 2427
+ },
+ "cost_usd": 0.000403,
+ "latency_ms": 2338
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets pricerange cheap and stars 4. Turn 4 sets parking yes. Turn 0's generic 'find a hotel' does not insist on a hotel type, so type is removed. Area, name and booking slots stay null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 sets pricerange cheap and stars 4. Turn 4 sets parking yes. Turn 0's generic 'find a hotel' does not insist on a hotel type, so type is removed. Area, name and booking slots stay null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6QUKEAgkGAI4AUIIdGhpbmtpbmcSDBP8wABdDrIrBlVcFhoMkz+yvcKfGO03hkbaIjDK7fhiQetdn3bWgJaueAE0O8GSd8V34i+R1dm1rp1wpeEMvmkUEP80RBhxB4KSkmQqhgUFOhCd7YsZadQkDLJ3WxOhLfkrTSTV3dMOAXroh7cFf/37JW5RnOzGuBYb+noiVh5u+eKwKTPkMEHhDIgaoyKEvbgDzmwj4d4IrflbaquwlzrPif0771NRwnXuviwVID3bg6PR2944BqjBueWX4c8CQWplOlcUvuDwRz/iynrjdgFrisUNGmwC/bTNTvwfU/2KUpNk+mMrSYz0OwESA8yKSj8cI8bXA8VNDI/JfJRmOqT73Hyyz7tzC2n055A8ygBPTC97tfJE2Q/sOlAB0P8/GZGrgdQ842tEENSvqlBHu9ls0iqzIeMdR6DiJPuunMiq4aBwqfCa7pS81zHTqV1VS/0x8NMKojdioTuDbkPKgFcK0izXdcoYSrs05R97OUdXeOvM/Z8zSeVMbuDVvvb6A5yvHuHdCZj3x0DFuhD1za/yZEh1T32c3w6IuhIwUV2Yt95afDLXcIgihUNkuGX99LVz4NKSryP8/BcTEPBkJ37UVVrNvxCdIxJEYia3Hd38lVBV2YlkL84LtM9zuMcXhhJo6E9jHCPaY+fnS4R8ZoZRG8X9ZmGeJSoUlVZ0WKA6bvdcsmBDuHLpiIGXL5/Av2PBjp6ZDtocAvvD6ZmUyIvY7IRzBcp7g+cbAfrND0mMPfGVBEE7f/+5OS1f3jFkteY0yixCpXwKN26c9/1jpEhlYJp0kB4Lh0y6RL//3tIJfRAOeqftHUaxsvnsse3OuHQFX+b2V0j6OY469KBM/2h31kFUZ9+cwWaVdkSZwuKOfdAXc4WqT3311AOH3ohRlWBJ5wlu9QBhUurEQFRRcTpm/DglAbzTi0cg2XQcbswYVAs0NaoIQ9xZ/VOEBO5LQAgZO1ARGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets pricerange cheap and stars 4. Turn 4 sets parking yes. Turn 0's generic 'find a hotel' does not insist on a hotel type, so type is removed. Area, name and booking slots stay null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 282,
+  "out": 203,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000157,
+ "latency_ms": 1583
+}

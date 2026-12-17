@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking=yes (free parking). Turn 2 sets area=dontcare and pricerange=moderate. Turn 4 asks about 4-star rating, a question not a constraint, so stars stays null. No hotel accepted, name null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets parking=yes (free parking). Turn 2 sets area=dontcare and pricerange=moderate. Turn 4 asks about 4-star rating, a question not a constraint, so stars stays null. No hotel accepted, name null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking=yes (free parking). Turn 2 sets area=dontcare and pricerange=moderate. Turn 4 asks about 4-star rating, a question not a constraint, so stars stays null. No hotel accepted, name null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 292,
+  "out": 165,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000137,
+ "latency_ms": 1493
+}

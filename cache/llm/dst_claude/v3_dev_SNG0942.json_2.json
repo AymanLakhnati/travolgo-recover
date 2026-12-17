@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set parking to yes (wants free parking). Turn 2 set stars to 4 and type to hotel, since the user explicitly insisted on an actual hotel. Area and price were not named, so they stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set parking to yes (wants free parking). Turn 2 set stars to 4 and type to hotel, since the user explicitly insisted on an actual hotel. Area and price were not named, so they stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlAYKEAgkGAI4AUIIdGhpbmtpbmcSDPwCIVNnxRFGIWcprRoM+rSW9N9wNfe38k9iIjCB25GZTsusspFKwr8nhgDVg5JpDrxCwmqO0zI+86OZadtYoaimZ9GcSrNalFG+xrgqsQUDpNoY6v1oWlzBkdFGgdTlLBBGW3zF5WfAwfDV+Mj0TVAyZqgsP+t/9VOHxPstVy8NYdGBK59Srash9aTMmnHb+aSYB3+LYHtYH1Q6fGQmfl9pouOKgy1j+u31y2B9okILNgop+BP/JUQ8BE3hpKx+5q7GlZ82tC2E+ULz+2hHmY7K4U7EXCAxq8ypJZgH8Bl2WGE/XFo3Lf5eCpP5nMAfFPtiLwzjLC8eve1mVQNWsXIOfFXXTCNpTNSqzpv2/vysCTzXMTuJTZipvAwcgD6SePCiK6iOGbExN2eL9RYuZY9gQmDVxXB9gOsD9azt3xTIdoJBfD8lmG76Pc/FGe6dkg+Lws6BlX+ED5mnyLCZEOXFLr8bGa6U6dF7lDNSRfSmmnPeVtTTicQCc1dm7kISowUKMTGIENWvtpcEFPqMh8P9kCgYUcIX8yHf51skrNRwDfIiv2An8Y+gnqjfUkrVJ/90ApFa4h0ZbmpM/ta7SRh4cEGs8S/UP2Y+YPYzLxM/7wqkWsEM89PArGlSFB1ZdILuNu2HEDcTBwdTazkcKWu7NKMAIDEDZZR5iUFvfvu+82riem2Xk/WXcTIQx25KOC3k/yG/i1FjePOfvwpatwt2HywxjJ9jPzmR1uF3q2MmrQMYVeDiAiV7Ov5XaEmuQv/J56V0UwVz5jKXt7pdFp6D8I3m02SVteZp6iT2ALY13LLjpHHh4DeTJf9Xzcs/m7+YIEf99VDUDwLxr3afm3k4++F2Ax9a/F/rQEkzsNedqlPl33dV6EceGOVjEUtpS2RZ2Qg6jk3TOpyLchTWPsMRPpjUlddKB/qBBItszcp0gQDCSDrjjs8QqGBVRt4bwtZfC/lF6Fw3R4ibr5NNUZEganzFUsx6DcdpUSJbQOAv6ESuJ6xAIsQnkP9DAAzlVhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set parking to yes (wants free parking). Turn 2 set stars to 4 and type to hotel, since the user explicitly insisted on an actual hotel. Area and price were not named, so they stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 120,
+  "out": 215,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000144,
+ "latency_ms": 2209
+}

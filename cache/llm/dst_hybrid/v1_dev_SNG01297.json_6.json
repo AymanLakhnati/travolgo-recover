@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap, internet yes, and 'The hotel should include' is a casual hotel mention, so type should be null. Turn 2 sets parking yes. Turn 4 sets bookpeople 1 and bookday friday. Name cambridge belfry was accepted by the user via booking request, keep. Turn 6 changes bookstay to 1.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange cheap, internet yes, and 'The hotel should include' is a casual hotel mention, so type should be null. Turn 2 sets parking yes. Turn 4 sets bookpeople 1 and bookday friday. Name cambridge belfry was accepted by the user via booking request, keep. Turn 6 changes bookstay to 1.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange cheap, internet yes, and 'The hotel should include' is a casual hotel mention, so type should be null. Turn 2 sets parking yes. Turn 4 sets bookpeople 1 and bookday friday. Name cambridge belfry was accepted by the user via booking request, keep. Turn 6 changes bookstay to 1.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 488,
+  "out": 211,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 2272
+}

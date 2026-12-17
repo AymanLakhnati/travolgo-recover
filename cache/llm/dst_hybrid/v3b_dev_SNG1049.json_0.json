@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"USER turn 0 asks for a guesthouse with free parking. Type guesthouse and parking yes are stated explicitly; no other slots mentioned. Rule state matches the dialogue.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "USER turn 0 asks for a guesthouse with free parking. Type guesthouse and parking yes are stated explicitly; no other slots mentioned. Rule state matches the dialogue.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"USER turn 0 asks for a guesthouse with free parking. Type guesthouse and parking yes are stated explicitly; no other slots mentioned. Rule state matches the dialogue.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 117,
+  "out": 142,
+  "cache_read": 0,
+  "cache_write": 2736
+ },
+ "cost_usd": 0.000425,
+ "latency_ms": 1785
+}

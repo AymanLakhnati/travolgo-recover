@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User says they need a hotel on the west side: area west. 'Hotel' generic, so type stays null. No other slots mentioned.\",\"area\":\"west\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User says they need a hotel on the west side: area west. 'Hotel' generic, so type stays null. No other slots mentioned.",
+  "area": "west",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User says they need a hotel on the west side: area west. 'Hotel' generic, so type stays null. No other slots mentioned.\",\"area\":\"west\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 40,
+  "out": 116,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 8.7e-05,
+ "latency_ms": 1196
+}

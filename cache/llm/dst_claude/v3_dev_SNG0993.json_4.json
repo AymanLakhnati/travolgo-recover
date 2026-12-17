@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and internet yes. Turn 2 set stars 2; 'a hotel' is generic, so type stays null. Turn 3 changed pricerange to moderate and kept stars 2 and internet yes.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and internet yes. Turn 2 set stars 2; 'a hotel' is generic, so type stays null. Turn 3 changed pricerange to moderate and kept stars 2 and internet yes.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSwwcKEAgkGAI4AUIIdGhpbmtpbmcSDNUjeo77a3vmYb183xoMmqgLal+6PAL9zEZUIjBGSZoi1qGFf6w18Ei3NivCh05hiVdhKZ1KZlqFHSSKZKCqRQScaLw4UxQFO5u/tiUq4AYRo+esWq82KHUqLXl7NIXxbs3kAJ7OeUDAPcuV7i4vYz5zb40B9r2J3338f9WvtZ96bfP0cgR+UBNZHy7GhaRgIsUOQY8ftM6udWEOhI3r6O/vjQdZSIi2v1xRibF+AOwURHFvERC8EyESUZM6/+r6XbVnSo3o/KxRiU6DTvJ7AwgmFvVPNchsS/+S5jGXsxp1KGZd+sH62fI4xF1oXaH9VyVcPRCDgbnDiYbFJTRx3PbvR6oRq9tQ/RolaUYH4EsDPbAednCqXI9oo78TuevokH9YNGlKhtETFCT3rsKWqev8tFdzokn2VeYeqB1Tw3syZzeJyJt09iMxziH69Glkk3lh49J/h2aNfP8QWHZznRGNAKGck523s3mgZ0UHa/bUcsOrPU04jkOW+YTTpbO1skymk5f5+bJtbx38JZTnrux+5VTTjy3CGrMPbd75Ks/z9Y4OyZdJBF2fQaof669UFzF46rB0MloCs0jxnah4mEb2b1XjqNbQ79BQgpnhPhRVlVGIcDfd4ML8IL97L2iWn+Q2OSU06az++hMUf+G+pozgADZIxifta8Xwse202FHh6la+Y1pzbRLrf165y1Wh/qqpYVtOHy5UEcNqZ+xYO3X7GTFSVMjnXSGO3BptSskgPNCsRqJsmcMjQNMyS8hp7n2QpkNF1YSMbVZV8ZeG7rtCxWyaILQaZzVXftj37Z0WxcuTIjoROercsrXPffsiEQK3GCvmeT8VunPXebThh2YHYUM4SAeCgBthJbosJau/i6WWNx/S4xHF0LI8w27G7VX2bN3RbHUWufKEmFJJ5BpCQ6u0so5WgnBe/181mOHceHZaaU31Np6fd6OJWbJW5eCSR3TLII9gO2Wfqt5UvBwQhn6s/lcHl6RnQjWNtS4S6erPyFqMWdEPJtWY3OpnR9zBKpGy3uOFMhQ+2lmngX5xjKNL4yufcGvTsO23OilFmQlj6rm4Utki6O9grDzBzFroT6SuusYePkJLHMYpQFeYFG4UckZIuTmBOioi3sRCAhO2h5I6TNIQePKLEYrYbG7be/7OeeEvaszpN4Y7EzTRUJhLQPud409ozLhuiEXSAhRlY3OM1y2vSBMK6oHpglRBD0ONv1r/zrq5B+h7oDJB3Pwdlt+t0wInbKYl1ScYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and internet yes. Turn 2 set stars 2; 'a hotel' is generic, so type stays null. Turn 3 changed pricerange to moderate and kept stars 2 and internet yes.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 178,
+  "out": 286,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000186,
+ "latency_ms": 2470
+}

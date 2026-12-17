@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names City Centre North B&B, so name is set; the B&B wording also implies guesthouse, but the user did not explicitly state type. Turn 2 asks to book it, which accepts that hotel; no booking day, people, or stay given yet.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 names City Centre North B&B, so name is set; the B&B wording also implies guesthouse, but the user did not explicitly state type. Turn 2 asks to book it, which accepts that hotel; no booking day, people, or stay given yet.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names City Centre North B&B, so name is set; the B&B wording also implies guesthouse, but the user did not explicitly state type. Turn 2 asks to book it, which accepts that hotel; no booking day, people, or stay given yet.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 157,
+  "out": 164,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000123,
+ "latency_ms": 1404
+}

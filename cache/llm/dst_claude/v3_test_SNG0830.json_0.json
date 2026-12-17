@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for a room for the night; no area, price, type, stars, parking, internet, name, day, people, or stay expressed. 'For the night' does not give a stay count explicitly; leave null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for a room for the night; no area, price, type, stars, parking, internet, name, day, people, or stay expressed. 'For the night' does not give a stay count explicitly; leave null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for a room for the night; no area, price, type, stars, parking, internet, name, day, people, or stay expressed. 'For the night' does not give a stay count explicitly; leave null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 43,
+  "out": 136,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.7e-05,
+ "latency_ms": 1864
+}

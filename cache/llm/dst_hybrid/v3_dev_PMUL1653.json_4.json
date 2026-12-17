@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets parking and internet yes. Turn 2 sets pricerange expensive and stars 2. Turn 4 accepts the proposed express by holiday inn cambridge and gives 1 person, 3 nights, Thursday. All rule values are supported; area was never stated.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets parking and internet yes. Turn 2 sets pricerange expensive and stars 2. Turn 4 accepts the proposed express by holiday inn cambridge and gives 1 person, 3 nights, Thursday. All rule values are supported; area was never stated.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets parking and internet yes. Turn 2 sets pricerange expensive and stars 2. Turn 4 accepts the proposed express by holiday inn cambridge and gives 1 person, 3 nights, Thursday. All rule values are supported; area was never stated.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 514,
+  "out": 187,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000172,
+ "latency_ms": 1629
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user names Lovell Lodge, so name is lovell lodge. Turn 2 asks for phone and address, no new constraints. Rule engine value is correct. No other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user names Lovell Lodge, so name is lovell lodge. Turn 2 asks for phone and address, no new constraints. Rule engine value is correct. No other slots expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user names Lovell Lodge, so name is lovell lodge. Turn 2 asks for phone and address, no new constraints. Rule engine value is correct. No other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 159,
+  "out": 145,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000115,
+ "latency_ms": 1880
+}

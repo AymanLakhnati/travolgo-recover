@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User 1 named arbury lodge guesthouse, setting name and type guesthouse. User 2 said yes to booking that hotel, so name stays; sets bookpeople 3, bookstay 3, bookday tuesday. System-volunteered facts (north, moderate, stars) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User 1 named arbury lodge guesthouse, setting name and type guesthouse. User 2 said yes to booking that hotel, so name stays; sets bookpeople 3, bookstay 3, bookday tuesday. System-volunteered facts (north, moderate, stars) are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User 1 named arbury lodge guesthouse, setting name and type guesthouse. User 2 said yes to booking that hotel, so name stays; sets bookpeople 3, bookstay 3, bookday tuesday. System-volunteered facts (north, moderate, stars) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 137,
+  "out": 192,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000134,
+ "latency_ms": 1425
+}

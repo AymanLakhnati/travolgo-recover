@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: cheap room sets pricerange cheap. Turn 2: guesthouse sets type guesthouse; free wifi sets internet yes. No area, stars, parking, name, or booking mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: cheap room sets pricerange cheap. Turn 2: guesthouse sets type guesthouse; free wifi sets internet yes. No area, stars, parking, name, or booking mentioned.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: cheap room sets pricerange cheap. Turn 2: guesthouse sets type guesthouse; free wifi sets internet yes. No area, stars, parking, name, or booking mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 104,
+  "out": 152,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00011,
+ "latency_ms": 1283
+}

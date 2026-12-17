@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area north and stars 4. Turn 4 sets pricerange moderate. Turn 8 accepts Avalon (system suggested) and sets bookpeople 4, bookstay 4, bookday saturday. Type, parking, internet not stated by user.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area north and stars 4. Turn 4 sets pricerange moderate. Turn 8 accepts Avalon (system suggested) and sets bookpeople 4, bookstay 4, bookday saturday. Type, parking, internet not stated by user.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSpQgKEAgkGAI4AUIIdGhpbmtpbmcSDCqagplv8XZ+1076sxoMcCR8VorShCjLgW90IjD4yTPGkA6ARDKLyEpp/OHoc4IPXoOZpPzH77zAXBNOh1El3793dGPPlyvIln1jqJ0qwgfU3QEA4sgQZxQ0tre+J195Io2bYVB+5Ak4UkhIqFKx805YgmF7M22Qmbg0FJdMV8FYiSvP7+bwhPmioq1Jyi+XqZMqmzOOgqCjtDnqU1UUhEaGGSQgS4qd/Hp1Qd+hSP1lDhAKY6NlzJVttyKFPo4urk82N5ylrcihcec6d313mNzzpq9essbjGax5wxv2RBS/NXMs9lNttiOH1KA+JPJYsM8h7VgZUol423jx5GcpjHfVYLFbtv4ACYy0+aR7ghxWI9ru26Hws0Q2gHUCNiRedk2LC10tJjip6rXK2WRuyMbhbeGAISL5sjAglDygUhphygw4mv1cUuQzEgZSE2o8XKCnU2+POG9v5Q7XLV8vRk9fADcoh4tDpHzhMCnr/Y5dUPDQvqb/Iy27Ccyy19p5jL5bmqumMyS/rRP8o1IB3iSGPpqOyzRcRKz4WyuFLTpHPBY2k34KOMii+uv4riyWGy7hcJCaLW5V85A1KfAjXS00NbyIoMftdz8edmuOX1gE1O9XlplcBy9Acwi/DUgpCY0+3SFSS5PTaExMxaQ6PPwmJSDEwdr8XwMvuVIy/yrfTLDG+L3vN5p8sfghu5AaCwt8jOqieEh48f6e/QpQ7vTceVCYuej+W5kehYfS0YKk1HU37FCyKi4cEZIJ6FekaPBPdhniTkD3KJFJj4gd/Gs4lShqPJquwlnz/+9X3WL1iSv/dsnoKj52FuwElPehTfQBV8y0vOeQbDFiXI/3RnOym+SI4s814bxICOM/ImuhSdWe0WQOQDea1XzCCr/B52mXtJeTZBEtDM9l8Ck2z4hpvA6i2x+9llwxWPKVmiwfAjWVR1CZlespkwRM1XWKY2cfjcbQ42OI73eBzHfKjqu7XRmsTCoFzRsQjz1quttnnhdvoVv3pE3xWt3i4vj1J8TBcwJ+Ix5f/Ertul/62bH7EP2xYN2BI3iX4qGVruusxV3SBW0OkgU6YUwboV4Fvafp4OiaHICr4oTib/YaeTPTpnM2V+cHaF3SWpqrt7FXxSIACPYDDm9dZac6ZDReBYj3L6iDqTLn+W9GyAY/EyjLu7vca4UePQXn1lmy/bwflHxJgDjjZi9h7RslrlRH6dlgIfnVcpLLNT7ens/fmes0zSj8hCB6fG1zkd+vQBkCtaW1eoLH4aKTasLUI0v8QZjd6mdtw7lO6xMRrLKcy86ZSbeGigqSW9XcdN8kRe+yNWlSVZFTUBFEMFTEL1cYXUWj5fepxHXQkvgz1YplcrJBoM1m6vvS/uaYl1zptDBX+hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area north and stars 4. Turn 4 sets pricerange moderate. Turn 8 accepts Avalon (system suggested) and sets bookpeople 4, bookstay 4, bookday saturday. Type, parking, internet not stated by user.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 512,
+  "out": 344,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000249,
+ "latency_ms": 2426
+}

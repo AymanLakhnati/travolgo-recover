@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"As long as the Huntingdon Marriott has 4 stars, I'm good to go\",\"lost_revenue_mad\":0,\"recoverability\":85,\"summary\":\"The customer was ready to book on one condition, a confirmed 4-star rating, but the bot never confirmed it and no booking followed.\",\"reasoning_steps\":[\"Customer wanted a genuine 4-star hotel with free parking; area and price did not matter.\",\"Bot suggested Huntingdon Marriott but never confirmed its star rating or free parking.\",\"Customer made booking conditional on 4 stars; the bot sent no reply and the chat ended.\",\"Missing info beats slow reply: the stated requirement went unconfirmed from turn 3 onward.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.\",\"Highly recoverable: one confirmation of 4 stars and parking should close the booking.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "As long as the Huntingdon Marriott has 4 stars, I'm good to go",
+  "lost_revenue_mad": 0,
+  "recoverability": 85,
+  "summary": "The customer was ready to book on one condition, a confirmed 4-star rating, but the bot never confirmed it and no booking followed.",
+  "reasoning_steps": [
+   "Customer wanted a genuine 4-star hotel with free parking; area and price did not matter.",
+   "Bot suggested Huntingdon Marriott but never confirmed its star rating or free parking.",
+   "Customer made booking conditional on 4 stars; the bot sent no reply and the chat ended.",
+   "Missing info beats slow reply: the stated requirement went unconfirmed from turn 3 onward.",
+   "No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.",
+   "Highly recoverable: one confirmation of 4 stars and parking should close the booking."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"As long as the Huntingdon Marriott has 4 stars, I'm good to go\",\"lost_revenue_mad\":0,\"recoverability\":85,\"summary\":\"The customer was ready to book on one condition, a confirmed 4-star rating, but the bot never confirmed it and no booking followed.\",\"reasoning_steps\":[\"Customer wanted a genuine 4-star hotel with free parking; area and price did not matter.\",\"Bot suggested Huntingdon Marriott but never confirmed its star rating or free parking.\",\"Customer made booking conditional on 4 stars; the bot sent no reply and the chat ended.\",\"Missing info beats slow reply: the stated requirement went unconfirmed from turn 3 onward.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.\",\"Highly recoverable: one confirmation of 4 stars and parking should close the booking.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 309,
+  "out": 754,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.017168,
+ "latency_ms": 7974
+}

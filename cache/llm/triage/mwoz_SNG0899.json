@@ -1,0 +1,29 @@
+{
+ "text": "{\"abandoned\": false, \"language\": \"en\", \"intent\": \"A and B Guest House, 3 nights, 7 people, starting Thursday\", \"budget_mad\": null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "A and B Guest House, 3 nights, 7 people, starting Thursday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlgYKEAgkGAI4AUIIdGhpbmtpbmcSDGOq5X/7ySzAOigYhhoMxFHvd5yMoTsPH02xIjC5HixIENQlp6bru9jCe7LRqlowtrWn0nm5VdYu0kWwZaTLeyUgITIIR2GHRJPxfdsqswVOgjiT/WM5/MlUJKcGSVHkqrQDp0VyuYDY7e+QmtLtjKJwwxsE1/MAHGWuQtQZQr+ixwADDh7r129kqx6UxvE0oQh5Kq8xNZN4ylTJYxlaArtalwjW8+GNDuvYaMCPAIUkYNpoJ9+nEyql9RBdj7CPNxOqMuTKmC40eTYLpm8PUwImMxDBsgysIrpEmBchkPZpg1VwBxNsQw47QXe773tkgZde/r/2W2SPMFhGfunHcfqcHefgWj0Ip67kJ8WQfUanHJ4WXSleUhwrXTgRfeTF05ZQN5qFE9NuUNTjOqVPznHbYSVa2TcYGgx4sQR/yQlV2Iom26rg40KfyDfU76jgiBqiVgb6pRbAwJhlOCuRLJNFL/lzh4whIfjj+4+8jTudwdrEmI23/Rei7Y71s4NBZEuHfSw8Dni/SSKKk7AwlBEB/k/nV23ktu1E9fepfYctBY1JkI1uGbmELAMPe8RD7Dhn72jUgRq1uLQFZWLBd2ZNqkXhc7rK64ANuxkI7YCoHdwTW124kwVKygQg/iTVb9gztUW6xZ0dQe1wvyxRxLcIzqeZ/RW7N8KRkc+DJeG0OVtKODmJh3HMF9lcR8GV9i5pZYxDD3Hr6F3Bo2BYQ6ivdFe4ZPfIzdG40ayaTpIG1R1StdBGHkYEZyHaH+bDLqSdaIXwom+Y8CPH583SoKAbygHPXAu57zDzCDIjLKN+ptgFZM9dj/kq1qMA6BZrfh7KDXKw8gBSvWMq7xWMBWzAqZFzeWCGtdKtBvUbXR+IL6Qn+777Ci9klO9HvUteu956gUpUNSpkrY05rZ+/RQmKmnE/faNb/KRg2o18dlkdGQ7E85NiORnWvtIimi72A9e3G2fJye9UKqDUE0s2N4I1uqEdZZj5oo14PmCRxIqTSB7hNjf/VvJlgUxj83tvNucPGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"abandoned\": false, \"language\": \"en\", \"intent\": \"A and B Guest House, 3 nights, 7 people, starting Thursday\", \"budget_mad\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 209,
+  "out": 116,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 8.9e-05,
+ "latency_ms": 1163
+}

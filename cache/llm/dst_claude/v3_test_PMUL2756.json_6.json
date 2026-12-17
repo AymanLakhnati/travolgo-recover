@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"User1 named the Cambridge Belfry, setting name. User2 asked whether it has free internet, setting internet yes. Later turns only ask for address and phone, changing no other slots. System-volunteered area and price are not user constraints.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": \"cambridge belfry\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "User1 named the Cambridge Belfry, setting name. User2 asked whether it has free internet, setting internet yes. Later turns only ask for address and phone, changing no other slots. System-volunteered area and price are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShAcKEAgkGAI4AUIIdGhpbmtpbmcSDJqf81y2O2Johc39nRoM0ZTp76gjU6zDvgIBIjAbLQF2ako5TPRHoF5YSaY+tbMKUyL7KAtIhBC6N6wQ75eaJFTxUttlXTTkqyecZvsqoQbbcH7Sa9y9yFX0l98Hh/nU72ZwsAbBYn27nbwRaAMMCuOKGQT8MhBVL2GFoMg6Z3cairf04ELc8R9LpjNp+AZSh8TngLpaBgryfLg+bPO+vYSLSxQm+GPv90WP/bhL+7v5iN0o8XW1l9KS/+bIIacgy7yArrwaAOjF18O6sjaPCF9WpBXdD7wWCvIeLV9CH2CRk8Zq64MffHIyM1UTYpZNVseV7uavvfN3LQCqgTN9j56inHuTIAmyB0HEKdfHbMIxALAjy/CBbwHRC7DglY/2URBudLKOgVq8fdpvvJPs+Kxv7RNNQFtudGfAhjZ/mraXMsYoZgfLTPqlK721LtURm0+fuoSRKEvmYQb96D3TARQQBDw9OHpxkoVIzJeq/qrQGa8+K0oXX1Lk340I15Amk51WIcvVnnds1jhAvB6eSswzH8m4Zg6vVlrYWLmWdkTwhee1Kj6x+kamIxJ1fl1ayJGIfqS8bJBmZULkklJcEvTMCcgQk9IzMt+uss203ZhQ8Z3RR4j4/SaJq2Js8wGxIKkXOroV95veweT93DimswY+HQjFP8hdJaukdaji0bjzTymeJbPaUWmERHiVFKSAGbE5LfYq3EVmLU9Dgg7lpeaidvP5RVmG6ZY5cE3Qn/6KjrkMdUTKft/2ZR5L7CC6CZxdz2aAZzIbeng2cx+2BLI93JYwyS0YlBv1IZqaGiF4eX+XwNeEPows+0hRKYy5nK2EsIoeXqW5Rvl+QOklrzuQdDo0Zh9BHwRq2WbJ/7I4XY8/FdqpnvcCG9znrsVuL4IZd45OTmHU9xiCIlUKQ0HdslT5X6qiprpM7UJ73j4ad3HQeiF8zdQNBvrIewSJWBqq01gBQGmTJf8qyF4W42DbCE+jQJubx/XzlUcwFkq7fdg/B8lp0gnANa7od96bXJ2PFNCaCow5jSd/eI3jbbFBZc5CP1BYnga1Cm1uiZ9WK+1ZXbJgqdW1Y149+yBo2gQ7WYX+nJx96nmu45t5vUsuw12UVQ1/8ehEGYJ9Hg+4+sCC121RGdCg9981JdM+c+eNjUZ1jKEs4HJHxTIBepsYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"User1 named the Cambridge Belfry, setting name. User2 asked whether it has free internet, setting internet yes. Later turns only ask for address and phone, changing no other slots. System-volunteered area and price are not user constraints.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": \"cambridge belfry\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 256,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000173,
+ "latency_ms": 1767
+}

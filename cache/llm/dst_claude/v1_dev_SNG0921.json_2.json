@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: parking yes, internet yes. Turn 2: pricerange moderate; area any part of town means dontcare. Type casual 'hotel' not a constraint per rules, so null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: parking yes, internet yes. Turn 2: pricerange moderate; area any part of town means dontcare. Type casual 'hotel' not a constraint per rules, so null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: parking yes, internet yes. Turn 2: pricerange moderate; area any part of town means dontcare. Type casual 'hotel' not a constraint per rules, so null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 115,
+  "out": 145,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000107,
+ "latency_ms": 1579
+}

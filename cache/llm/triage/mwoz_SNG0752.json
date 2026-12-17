@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"guesthouse in east town with parking and wifi, 3 nights, 5 people\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "guesthouse in east town with parking and wifi, 3 nights, 5 people",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"guesthouse in east town with parking and wifi, 3 nights, 5 people\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 241,
+  "out": 56,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.2e-05,
+ "latency_ms": 1036
+}

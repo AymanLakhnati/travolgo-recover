@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets type=guesthouse and internet=yes. Turn 4 sets area=east and stars=4. Turn 4 asks about Acorn but does not accept it, and the system rejects it, so name is null. Turn 6 sets pricerange=dontcare and bookday=monday.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 sets type=guesthouse and internet=yes. Turn 4 sets area=east and stars=4. Turn 4 asks about Acorn but does not accept it, and the system rejects it, so name is null. Turn 6 sets pricerange=dontcare and bookday=monday.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "monday",
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1QgKEAgkGAI4AUIIdGhpbmtpbmcSDNYR2mItBJFNHb3a1RoMBy8RSTYvFP6Dl6b8IjBrlOn/wQJ5gEUX9jX1nN9IJakiKo7wgh4i1RgSZVIuyaNn5NBIBf3F1frLWKxgsdcq8geOjS0aqymRauZH2Xq+kgZp3xxMzdMmiyY9+BE3C1+shM8m2KawJljpJOEh1eWTcp40REtI1nqghMXg0Y2FGZv9NO9hQt4ZGlAvnnDli1qRjJMQ3NRhpqGGCPGwCsHqWb1TtnL12NKVw0XACDUm8YDuMRCzufyM5AmvO46U4qjK0NMZQTzOiZcRIh2v/BcUrrFNsXrh5mwEmunY6hO8/wrjf6GZryYxsZjXUujoL4yKyhx3YH/3kXNV1KMFf873zIwGhwO2kulvLuqFh3YZ8Xn7oZ8o+HCO9nHeAOckX2FPmRgOMsSyxt9JfyskXYdxxf4sO+6xNlNxkVVEA8wGGCqhGkS6GnGUA3JIvFho3Vdx3LqBsWww+q96ff5Gx5/Q4/SHInxim8jqJmvcaylyOOYdkMTwiwpJveehN9mjV0mTLyTo5K6yoxxwgCYQqRKbYK77DN4VhhjwKUHaToYF0FZ+D2doHijb3YArDvYyYmLMnFukJGC4PjCg6WMb+piHLEZyDvp6rhkKsMU+x2qaYPb+Mvq/lNz3yQ3p7mcwtxecJR5YEYqjH3nLK0BLlkEbdJ0+IbVtnzSCEkhY5rTKxOoN7dwcy/jnIOrW4qJGpPr4ZWBNMzLsF+r24X6ggaA2oMl9S4A+pjOnPEPYvq8yRuSmCtA+a2P3tLOtXlZqhcjZVuygQMAi3CWWpWUJuPd4b+ZkhD4WBDW4y4cihfL/n/4umKVvQns4UT3yoBx3ISQgUdiYQgUUKv3XJI5KGPwyJYXgHo7C6QLI/dxL/HWj6Q8/pcg/VeCDxcqFxnRPDxyTNCUtDfLKIBXyUZSLM7aawuMuyu099Q8qeUGdI92Am8du2broQPCTr9M+TiQYUZgRfqAWObgG4y7EGk+tvJuHgkQDv0erSd5T/y20Ike76Mxi95jdH2mSx7sATGWS/nrBYg5GFDYW/HCGi4ULhJzUi/bEFkc1r5J4QfNUWyMK6r8ZSt3eIYgFA+wy62PIv23+DrlPFh5HCgF9cSV/wMZNvulxaqWQCkXLkP2hc1xLNSf5IzB3tf2cTv17N6bRLUspHYlVvAfypoBWU3nW2s6rSnZ+BCKlkxFSm4IJPD+IR4CS4vnx1rPEYkko5LvpogEkYAAmXvvIjChFYpoyJhR6xEZ2+BXXx7u2o6OCERjk6geiLUqEuXHTQGtyHWnjjUi4XMeuxybp0js/BoNLYwz5bnQxH2oLv0UyBWENEZCYxncSsK7Y3cjbgAvhV+nCTZ77u4DR1WniliCjR9g6oAjyJ8LljcKC6BhUP+o84OpE3YEB92detouXyoNXwwIkdx9KAXtG+ypMQxc37CbmOsWX5EeDwRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets type=guesthouse and internet=yes. Turn 4 sets area=east and stars=4. Turn 4 asks about Acorn but does not accept it, and the system rejects it, so name is null. Turn 6 sets pricerange=dontcare and bookday=monday.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 489,
+  "out": 360,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000254,
+ "latency_ms": 2890
+}

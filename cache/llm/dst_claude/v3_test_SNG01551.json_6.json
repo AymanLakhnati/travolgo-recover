@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars to 3, later changed to 4 then 5 (turn 3). Turn 2 asked for free parking, so parking is yes. Turn 4 set bookstay to 1 night. Type stays null since 'hotels' is generic.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"5\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1 set stars to 3, later changed to 4 then 5 (turn 3). Turn 2 asked for free parking, so parking is yes. Turn 4 set bookstay to 1 night. Type stays null since 'hotels' is generic.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "5",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQS/wcKEAgkGAI4AUIIdGhpbmtpbmcSDM44MESjknO5UIyANRoM+JPtSVtPdkDszd+vIjA7x3Nzqb7nQLf1geOSoRVF+aUKETapsl3k2YrLuE0VoBXhT+pyGcdXbgBKXaJGlWcqnAdeXj3i54l50/jWDJsbDyOERylTE23Ac+T3OKHcjrbLmImFcLiDu7lf+dtYncKvtKna8RIZwVl+w6WdAqSpZK7k+M6yhpqY/vnEmPI7ffca0v5ms/bYCmH1lFVUaPb3XSatGsgDvGh40oBBx3Duqy3jSGIXzAaHCdy/4Mv8QTFCVPWmVR5y+7VBbZIgmnfw+dxKucIfQceRe2/KnM3A/j1l0sOkkmzPGA8QyYROjNFU3AAmI6+kBk513AYjQExmb1qOyXqyXHwLCQXpzwZnj4x7HXFtu1dDz6g2mR8Am8SyusPLYfMOnAru/fxK7dsy+L1m5iuuFksJowd1ZHX6ei6YpXIPEvP6bH9CizTdVa/kX5OfYmCEJgvjeJpjka2XBJ7CVuG1aWZz7iua4FvRcKe5xGnxkSTavTO5o1v3tMOOdG1EGqSm/geTfg2AubcLwhL4fK5UtUi8z/vLrF7C0nLelANxtZU3Qd/CnMszHuyHn7E2SH77AEdgH4LL97MTosWuQMjD5RBf6v919B0fqXdEfIEx+QfVuL7wcaTX1koBQmTOm4Q6gkEZ70M88b95qgAGeseuBRPgzG0C/3zTp5zg/VjjNcvSNls8fKg+Nz08ptOZlrbCWywrxnIowSChBCfB2wWtPELPUujhuQ0fjCkY1uj+rnKp1qRSSnV4Gc9Q6kbQmShVj4b43ghP9SQhJx1B9ge5PsSw5+wWV8v86WTpXK7krGeMbETlN+ewIZ4Dpwl1g3Rbmow02fICMJTJ/fIvr/MSm4NzpV8ddq4Rd/Ad+OfMud1APKrMAkA7HrXYSlQu2THrTK+JnWSvhlYwabxK3q2T9aF8Uns1UlW5EwhxE+QeOCto9Tc9gNsqgamVeU587KY4ZmGZ6a620aW/F5Ac0mZeUaEG1aX5Xvha18JsDV9mDZITQhKRBcSbGm+sLGjw4VeRhmXS5Yky0Pau/a+NWYJ7BzdQkmCbPXWqOMBu2p/1R7AvpMmMMWGXQ7j06VP2sVqBsTe0P0oHlspiN/dqdpeO9C4vapYtfDa196aMP0X6ffsNyFtaeWCQX8+M+D9m3gUKcSdc2tkC1rOUICEBRMIqzz0LXubFbkQcie6jr/q/6Mii+X6vuFa3AkgeMafE/DRptRCBFs+U5zpszhs63Cgkg+Vt7aWN7fX8gRPh2EJTpzz76pK8SZhbqeUYk5BJxkKoCSaJoEsCPq4cNYMP1wYhLjGeBR+MTXcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars to 3, later changed to 4 then 5 (turn 3). Turn 2 asked for free parking, so parking is yes. Turn 4 set bookstay to 1 night. Type stays null since 'hotels' is generic.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"5\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 226,
+  "out": 334,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000215,
+ "latency_ms": 2291
+}

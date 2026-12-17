@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 4; turn 2 set type hotel (explicit insistence) and east, later changed to centre in turn 4; turn 6 accepted University Arms and set Saturday; turn 8 set 3 nights and 3 people.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4; turn 2 set type hotel (explicit insistence) and east, later changed to centre in turn 4; turn 6 accepted University Arms and set Saturday; turn 8 set 3 nights and 3 people.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS8QcKEAgkGAI4AUIIdGhpbmtpbmcSDP2Xkrh93Y3s9vTqRhoMK0HHk7g5RUsO0gn8IjDYxG3NQ9Nbz03po5VgKJ7YwNFe29jz+OYP+OfjuDEY0oPtMvzZ0bcnGOW0+TR0jgcqjgcW+gyUWNr+YmBJMco8EeolY6nuR1eP4c5dAyYjtXjQbePCeXr/jQn0qcmLYRPpUvrl4Lg6L+uTK7AYPYyBT0XxyTYLb9XNCzRINEVteCQkRNodO4FjeTky8BKgTQfnd3FFmIWXjydnZHo5gxPEa0Xa9BgTVGR6r6lMgABk3lajOjENbcqajtUMY5dnTVm7eW21u1LKZJnBeV3Sd8Bg1uU/G4+2CPCF9C7nH43EGfeF45jQxAXGsK8tgYgER8fTLs9GbewrFcZsJ5tfr2ypCKkbw4Yjd7xUjDMb+3AMvtZZR/eWS1D7I0WQ1zANNYJ5JqI1m+m/5PY3yS5xdL+UylAarstXmQ1tN/Y1sqdOMJbTjcloqI5+fV/FaBCcrCtFlDNMgNMJ37E4Y6oN2o4eMmZBIzHJjpcd9SYaeaptQH2Hwi0jNgjl/tooCy7eSP6ZbPzYh4PCqQMF6ZUHHZyZOfywkbSeRS3CNFDwgsLAMVAXCD5iYHjlcaw4IhSpR9qB4B/uxWtvoJdLADiHNaKEsooykRk1ztZzf8JAOjj3Wta8MaB2GFrpJEq+gipx6Yx6f2ClMjrOe3NJZ2H89QpQL7iX3BAFwDKwHHxgEA6FByQACgm2bupACv3HWEWdtne3DuTRzFXC8roEfO2IeCxYxm+4cPCmfKDEv1UvaAR5q/Vuy/SqkhxmwL4O5LTVxzkCpKK5LtRT1co60Wm/YMGRr/d7KN/CyzsYDqB9bsub+hxu5wWtyuNlSkWZkFLQq5Sn2gkbcZlK4bHll3q6foktbWP/VT/4LkFFBMqFwmTpmi8sBkOMnJyJSsNIwUFTLYBQfqBVRjlNURkavNM2hn3leVS004RnIi179K3cYLEA24NWr78xH9FGUDIlkZytXeNjrWuNdWGE+qmREDOlv0Bz9X1JuHAiqzcCazoqdfirFAh3U44FqLn/NbyxpaPJHS7s2feY3M2CXzZy7SCGAazGzRUaG7QfeN+ejZkjEc4xaojGw2PO4dsbh5d6Yo1dF7EokvZh3dpy8vutMW3PafAgVNTQhstDA/7WJZkrAcehwuRixgVSleXYWyFPWIfzJ3CIdhHVDKiGrY1kS+QRhNxhkeTFlP9aj9FzY2ISsvQ9cmSOtYsmu1n88f7yxaDvkYlxFGYqCoQGBKSJPLAFiO9g4JtAlp0Nxqx50khKYY8rzYo1h/jV1M7/MNkOCnQKnVioGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 4; turn 2 set type hotel (explicit insistence) and east, later changed to centre in turn 4; turn 6 accepted University Arms and set Saturday; turn 8 set 3 nights and 3 people.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 597,
+  "out": 315,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000245,
+ "latency_ms": 2646
+}

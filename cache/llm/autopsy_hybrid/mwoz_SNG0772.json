@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Hamilton Lodge is very popular. Would you like to try there?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot pushed Hamilton Lodge for booking without giving its price, location or details, so the browsing customer declined and left.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 3-star guesthouse with free internet and parking.\",\"Bot narrowed it to three matches but named only Hamilton Lodge, with no price, area or amenities.\",\"Bot jumped straight to booking, so the customer had nothing concrete to decide on.\",\"There was no price objection, payment issue or distrust, so missing details best explain the exit.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Lukewarm but polite exit; sending the three options with prices and details could re-engage them.\"]}",
+ "data": {
+  "drop_turn": 6,
+  "root_cause": "missing_info",
+  "evidence_quote": "Hamilton Lodge is very popular. Would you like to try there?",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The bot pushed Hamilton Lodge for booking without giving its price, location or details, so the browsing customer declined and left.",
+  "reasoning_steps": [
+   "Customer wanted a moderately priced 3-star guesthouse with free internet and parking.",
+   "Bot narrowed it to three matches but named only Hamilton Lodge, with no price, area or amenities.",
+   "Bot jumped straight to booking, so the customer had nothing concrete to decide on.",
+   "There was no price objection, payment issue or distrust, so missing details best explain the exit.",
+   "No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.",
+   "Lukewarm but polite exit; sending the three options with prices and details could re-engage them."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Hamilton Lodge is very popular. Would you like to try there?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot pushed Hamilton Lodge for booking without giving its price, location or details, so the browsing customer declined and left.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 3-star guesthouse with free internet and parking.\",\"Bot narrowed it to three matches but named only Hamilton Lodge, with no price, area or amenities.\",\"Bot jumped straight to booking, so the customer had nothing concrete to decide on.\",\"There was no price objection, payment issue or distrust, so missing details best explain the exit.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Lukewarm but polite exit; sending the three options with prices and details could re-engage them.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 334,
+  "out": 699,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.036626,
+ "latency_ms": 7514
+}

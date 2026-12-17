@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes (free wifi) and pricerange moderate. Turn 2 set area centre and type guesthouse. Rule state matches all user-expressed constraints; no name, stars, parking, or booking details mentioned.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes (free wifi) and pricerange moderate. Turn 2 set area centre and type guesthouse. Rule state matches all user-expressed constraints; no name, stars, parking, or booking details mentioned.",
+  "area": "centre",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes (free wifi) and pricerange moderate. Turn 2 set area centre and type guesthouse. Rule state matches all user-expressed constraints; no name, stars, parking, or booking details mentioned.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 244,
+  "out": 161,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1421
+}

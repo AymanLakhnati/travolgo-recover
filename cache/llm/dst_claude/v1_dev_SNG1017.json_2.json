@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"User first turn named the Limehouse hotel, which sets name to limehouse. The final turn is just thanks and goodbye, so no slots change. Other slots remain unset.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"limehouse\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "User first turn named the Limehouse hotel, which sets name to limehouse. The final turn is just thanks and goodbye, so no slots change. Other slots remain unset.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"User first turn named the Limehouse hotel, which sets name to limehouse. The final turn is just thanks and goodbye, so no slots change. Other slots remain unset.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"limehouse\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 135,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000103,
+ "latency_ms": 1262
+}

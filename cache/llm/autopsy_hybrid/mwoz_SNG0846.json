@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the phone number and address please?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"There was no real bot failure: the customer only wanted Lovell Lodge's contact details, got them, and likely went to the hotel directly; missing_info is the closest fit.\",\"reasoning_steps\":[\"Customer asked only for information about Lovell Lodge, with no dates, guests or booking request.\",\"The bot answered correctly with location, star rating, price range, address and phone number.\",\"The customer politely ended the chat: 'That's all I need.' No objection was raised.\",\"No price, payment, trust or language issue appears, so missing_info is the closest fit: the chat was info-only.\",\"No price, dates or budget were given, so the lost revenue is estimated at 0 MAD.\",\"Recoverability is low because there was no booking intent and the customer may contact the hotel directly.\"]}",
+ "data": {
+  "drop_turn": 4,
+  "root_cause": "missing_info",
+  "evidence_quote": "Can I get the phone number and address please?",
+  "lost_revenue_mad": 0,
+  "recoverability": 15,
+  "summary": "There was no real bot failure: the customer only wanted Lovell Lodge's contact details, got them, and likely went to the hotel directly; missing_info is the closest fit.",
+  "reasoning_steps": [
+   "Customer asked only for information about Lovell Lodge, with no dates, guests or booking request.",
+   "The bot answered correctly with location, star rating, price range, address and phone number.",
+   "The customer politely ended the chat: 'That's all I need.' No objection was raised.",
+   "No price, payment, trust or language issue appears, so missing_info is the closest fit: the chat was info-only.",
+   "No price, dates or budget were given, so the lost revenue is estimated at 0 MAD.",
+   "Recoverability is low because there was no booking intent and the customer may contact the hotel directly."
+  ]
+ },
+ "content": [
+  {
+   "signature": "CAQSvAoKEAgkGAI4AUIIdGhpbmtpbmcSDNB0JbB1HTXFf9pNzBoM4xx4letEpbJEqGuhIjB9lXTN+GtQYJGDn9ReBXg+O5C/VlcgoFVXxo+wo5hqDdV9L1F1jhwWHw3JFVLObo4q2Qlqh2WxE7U0iVDFztmFFR1gzyK1UffL//ZHvN0M+PZm0meIweARe/EW0vYGzf/tg27noUxa8cA62KdpjfvFe7mXLALxcKzGdM2USzNpFl0jkAXy6cRUJ6JkApS2nk65sH/B2Sv/KpxImjraNvB+BFTAUwo1vl1AyEEvrcmTLb110kI8HSWg2tW0A/jg51PTLgk+mf4Qy+2nofuQvy3vcXwIFFoFXc7vENHUFZOriFy/m1V8Z5HNS/dQdpufYflNnK3SPSPIgnIw00yoi8wHT0xFk7n+UIIXovyDh9QZ4ZIs+XWAfKAL/1AE+4YrMd3hR6tf7EPzr4Wg7WXUba5Tpu3ztR2YE5TZDQxa9hnhdZ0DymmrcDeW2Wadf4TbHONyZwFnesIHRRg+V1vKfSy+OdamBtcmrn7YMoV0cjrMj1REID5YUxrmUgwKdvbkMXLhGj7ndh1F5J+RjRqDQoq4MWSBh5HjYS3p1KkFV81I6HUKtMm+TA433437F3a+RwmI7Al/fd5FnkPgpmxH6sMbDViOdrV/yqBUlOr7UYQBv3qi05PDJGhOm0FO3EZtwHkoWJA/pE9IeLgQSi8eR64mptESgPaiTcbtM4o56xzoCdQpxiGMESOe0C2wWI7SQ/iz6HKsq4iRch8lxnXLlexzkPrBPqVqc5v1ooTdC+1nhk7LwMcJzXE/9V5jR60m3WTL8s3bZymwkFb5h0ES7k3S4JinqbEiX0XL/kWwJq1E6mF00QWOjgSoN1QjjgtYKbvKrqtBMcDuYHkafam+rTamMCviG6nMFwHWfih7woXIGksQFreyX4VjDpYhypWi+888oiJ57kG72UhksHTkb9cJbwABmbivaqoMo3Y3jV0GkYVGJ2CztWwUh/Vd4GLCPBZOraRnsDTcNSMxITNrkUPzqPqOEqsOTEZ1aQo9mhLGk5xSdY670hAB7o+DoRcZN8hbjJUdbiUC7JqCiWwf0GBg/AoRwBCBsYMDdzxlhlJp51oHQOqa6Db09iDwSRzlTlkCeRu/ZIWIo03Oe+ScmjBOCbmjbdXMHkh5aUxg9JqVCRZys4Y7PDoiYgrai9HPbD14H9H7ua87MtCkSo6srrS+QwiiT2oVBMkdxAHbfC79+26WfC6VJcDsmqIGJJGoCFC6nzvb+hcg1NCl6s9+4nOutWJLrdtlzt3riP90aomdB9BmDqWfp7jiOs5mHO23c8waq+cqo35xesFgTKnW+IxuMNT8wwtyrRaUr414tJ5s9k4eVb7epEgZi3vRLVrou31IH+bBXJJiR8I7RhI+stTu0Lceu/EsyJheqWWEmXPAZBcy9kTVYwSToG53SIAA5Bd6MTWNiuCIwWnHllOLIxM/byUohKKeat2E0BBb5vcrPdbYgRtXDF8i6EmMSuhEnXfMDQHK3N+EJ5V8FwbfjePKKUw/2VutO4eSFD6lFbCoUpG4iPEuqhK4uTUslxzroAm2vKmUCIKh/sh1e09yflsgshtx2DFxYbGS+dV8bhUwJLi0GDKPTCda5DRtMNMsvN8ZFuLLrTV7kgnF1Y67e/1MmkBxOjbs/tzguCm+RUJwrL+fem+KaSOWPjTZnKISRlaFgeYlegGb2Sju0L6WS35aSSNfyK3GLlsSlkeFccWYcaepgN0E3cToZiDKsBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the phone number and address please?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"There was no real bot failure: the customer only wanted Lovell Lodge's contact details, got them, and likely went to the hotel directly; missing_info is the closest fit.\",\"reasoning_steps\":[\"Customer asked only for information about Lovell Lodge, with no dates, guests or booking request.\",\"The bot answered correctly with location, star rating, price range, address and phone number.\",\"The customer politely ended the chat: 'That's all I need.' No objection was raised.\",\"No price, payment, trust or language issue appears, so missing_info is the closest fit: the chat was info-only.\",\"No price, dates or budget were given, so the lost revenue is estimated at 0 MAD.\",\"Recoverability is low because there was no booking intent and the customer may contact the hotel directly.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 249,
+  "out": 553,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012908,
+ "latency_ms": 6100
+}

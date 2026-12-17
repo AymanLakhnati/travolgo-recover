@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 names 'a and b guest house', setting name. Its type is not stated by the user, only the name. System facts (east, moderate) are not user constraints. Later turns only ask for address and thank; no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 names 'a and b guest house', setting name. Its type is not stated by the user, only the name. System facts (east, moderate) are not user constraints. Later turns only ask for address and thank; no new constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 names 'a and b guest house', setting name. Its type is not stated by the user, only the name. System facts (east, moderate) are not user constraints. Later turns only ask for address and thank; no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 151,
+  "out": 151,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000116,
+ "latency_ms": 1516
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set nothing concrete. Turn 2 set parking yes. Turn 3 set pricerange cheap, area west, stars 4, parking yes. Turn 4 asked about internet, so internet yes. Final turn accepted the Cambridge Belfry, so name is set.\",\"area\":\"west\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set nothing concrete. Turn 2 set parking yes. Turn 3 set pricerange cheap, area west, stars 4, parking yes. Turn 4 asked about internet, so internet yes. Final turn accepted the Cambridge Belfry, so name is set.",
+  "area": "west",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvQcKEAgkGAI4AUIIdGhpbmtpbmcSDC6Eb6lAz88TT1QWQRoMqNgOLHXUot2SnLqQIjBbn1p2Ui4t9KJDGGLZWznzlbIMHzzgHGeyyF4fAUOxxNGxXIoYv/uLqN7n6n3us8gq2gZ1XHnNJt2zlHnXcXjFmFbbPV2CeMvP94elHdykRmmK0WLxRtOms+yuabBGbNkt3vLVkbMoNGhuNOLAtw8mvGXwYHcNcKKmmvJCpzO/F13xawE64zPBk74Ffn1VgUTqpb2QacubA0ML0p9Xia/BAIilpZqlWz4SifG4j+pjFt1zrucmdq5aJDs6W0iWKNUtySA8oI+hVutwnQ9+La31EyQzNczK+6yZn9G3SaduBmgCABmfx6Dvy49HN0GyYucxHFzqdCKmKrPvMcTfuNItRMIBDWVxy2X8xVRJaszH+sD1aRQ0dbYjm7z9vge+Z6QoFUOb82RsoG+zCcc8PC1U0ORKM2bEqZ7FC8HuMsfuiJTRPfIza+Dnoz6fYP8o4qOKQC4GKKXHtnt6SuKHmhLdkXDlcncqhxzjtQI39dPtEYp4WzCxGubYSJ5JtAH1FPM0gLtz/ILZGQW4PGGDpw1SE/VJdjUirIG1NIHk1XvsrS9IBvkwOowt2Jwyu9Qe7L13e/O9vZ63mysivkPkOme8dtDC2JJzVcSKK0f/4+LuPAinBGMHPIWr++d4drBs/hYZMoI0QFv1R+OO0B2PMbJGbqbkCfcnF1IlsKCyuqOOYTukui5QADqlcpqWnuMPoSjH7L3NCppwl0vTg0VvOHXCJ2HB5lsRAsbUydCAKP40qJh2w9pC4JUJmyR/mbrAfqjKAv3om7nyaSeOWqD1yTevYV9kKO5MSh7n2KUYGeMGMi64b2IMpyY83Y5bOzZt2mVO0tBSFgie5pFj3szRr/tRoGFBzAaY+FFTZVhn3rBRLp7fzptGxwdY+BG5OYPl5Z9aJeI6WIZGL+/TZrd7bUC9Dv/eUxyfYQrxAZ86c0Jk7IbhE5TbfA4W8Ev33vVo1pSFpo0ekr2gzsmIV+1wBP16buNiN6YNt3Y+RnqmOu9PpTR7Mp3g0GQhsXxG5xIkQpTU+ErG/XdZxdH6y0VUlrLU3VNV1EdCrsa4ld04U+GN88xSBvB1lFR0OLJJ9e7NoVMwaeTgUj80w8YDXgOgvWY6NA34upzeliPAbu2SQExDh5iS0uPXRa0qsCwtmhP3h72mK9fJ8UxPuJjOYJ16vXcnQQIbujn4X/N7kTpIKxhmV6AxC84o7gxcnqeGyIgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set nothing concrete. Turn 2 set parking yes. Turn 3 set pricerange cheap, area west, stars 4, parking yes. Turn 4 asked about internet, so internet yes. Final turn accepted the Cambridge Belfry, so name is set.\",\"area\":\"west\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 320,
+  "out": 310,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000212,
+ "latency_ms": 2025
+}

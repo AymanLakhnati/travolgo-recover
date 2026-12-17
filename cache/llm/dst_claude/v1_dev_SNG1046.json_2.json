@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet=yes and stars=3. Turn 2 asks for a hotel and rejects a guesthouse, so type=hotel. No area, price, or other slots were mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet=yes and stars=3. Turn 2 asks for a hotel and rejects a guesthouse, so type=hotel. No area, price, or other slots were mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4wcKEAgkGAI4AUIIdGhpbmtpbmcSDIE9Hrq75pKIdd32sBoM8+afjMXf9wQPUv3XIjDsZJu+JYZcDOmO6pIj+N4ZaMMo9ZoJCxWAllxT9zMQCNbtxaNwIA7QZw35VAWBs1AqgAf/ghPDQZNGxFa1lb+V0oTOzKN7MyEQaL0+jIG/mk6AUpu7l0xAvCYtVaVJwOBcsMA9QZP2AR15cZ7xCBmBLp5yXZC2/C7k/Kwpkfo4r9Hq51uq0OOGW30Xe9+J4nXNuYGip7KMLFzlmI9wJSurmtCYrRd72AcUr2myNkV0hvqLimptqcb5AO8aYi6trty00T2nRPkm01BzF93xkJOETnD+HqJJR87WPA40Kn9Mw0AguR2WAyCAIvEeoDC4s1Uto4YbZrHUARQWL3CXI1kejqq1+ULicOPR+CMjyIbCFl3b2E32fDEeXux6FRqGkrAgNSWoXE5SP4x+nOYdgEmiQBY3nV3WsnlUK9sfWu2BZUVFCWt9LRS4YrKFKEfJKIaG9z4w1713RlkavCf+psJbUXAOIiVTgEtJnfSDqmnwOShfWZs4y3Wlnw6LGwiPtYG4rM13re3l5Zj5spVRGfcQiUZsd68aH33N/0PsWBfwX7Ha7W8JID6OmwfhTTxc5sit52chIaNAXrtxZSZ6OH4gKHxZyEE/3P85zMTjGphTfASGD/TFR+mu09pChUD5ZB9m+lY8agoaMNq1srYYYyJBcFZGh5M/WqeACXj810tm6OJK6VFJcRFzJrR0iPo2ddWMHY/q9azuZUPbf521iwAUrNoxes2gQ781ECvhDV4YJ5OS27JhfwoppPyAMCJv3O0KYpcPXEBrvUVEAPcklQc52HiUTULBgSYS4KYM02rbJlVxhFiljuJffvCaaRs812LdfiI6wjCaE5Au/bbKRzYAOMdK986A/772XGQLuEEJVn8M8POUmXEIZ4aMLTEVnjjU+ozEb7lAESwYRY0DkF+l3WMRk8iBoGz3vh2NdepAskryZes4TN6gEurXlhDeG7bc8L9AIexhDUn+fq6rajacUgTJRMNK93qFnWehC9Dj2Hcb/eR5piifsjhPWBauJ59aikukv4g5O1/ZBxgZS7ld/LiuusXBBxiFZzzYf5P0baje+nHersErlATHmbqM3Rt7DmDIkTmt4zHBbxSWsPJrDtFkCg16mbh3FOBm/zhDOWd6MIn0kIswknWDPGIhf1PK7a01Lvg0UszULhw/qjUVBd1EjJOKrOUcBo4g9tnRr0pIo2aNBZ1Qigyou1Cl+byeI/1HlMZzewJNRPsCe9w5Azhp2wdd6xXQvsh5XVO+0PSn8xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet=yes and stars=3. Turn 2 asks for a hotel and rejects a guesthouse, so type=hotel. No area, price, or other slots were mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 139,
+  "out": 287,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000181,
+ "latency_ms": 1935
+}

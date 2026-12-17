@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: internet yes, area east. Turn2: pricerange cheap. Turn3: asked parking info only, not a constraint. Turn4: asks address of Autumn House, not booking; name not set by user acceptance.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: internet yes, area east. Turn2: pricerange cheap. Turn3: asked parking info only, not a constraint. Turn4: asks address of Autumn House, not booking; name not set by user acceptance.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: internet yes, area east. Turn2: pricerange cheap. Turn3: asked parking info only, not a constraint. Turn4: asks address of Autumn House, not booking; name not set by user acceptance.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 224,
+  "out": 151,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000121,
+ "latency_ms": 1317
+}

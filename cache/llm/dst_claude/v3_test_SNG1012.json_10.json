@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse, stars 3. Turn 2 set internet yes. Turn 3 set name Hamilton Lodge, then turn 5 set bookday wednesday, bookpeople 6, bookstay 2. Final turn: area dontcare, and name reset to null since the user wants another hotel.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse, stars 3. Turn 2 set internet yes. Turn 3 set name Hamilton Lodge, then turn 5 set bookday wednesday, bookpeople 6, bookstay 2. Final turn: area dontcare, and name reset to null since the user wants another hotel.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSpwgKEAgkGAI4AUIIdGhpbmtpbmcSDHnFUmkJKhjefbRR0xoMCR4jHwiMu10HjRk8IjBqCXKhNu0oNBZvkjthxpFQ26/OVxolWtBaNH+9F9U8j7wjsAadSTB0S5s971zq3jwqxAe0QgiVQMMjaNFzF2UDOodv5Gic0OmxUbmlvvKzJ/sfczoagM1LJtR0BQPgptrewNyTf+w3Wyv5EVIEfPyWrXrRan410HQsoT6ffafk9yyjm+IOi5lVwziNN3ozmNnpRadCycNkiolhCwmt4HB1UDWSO5tvr5hV2+u6CdhsWNe7CCxgcLNQ4W85nrA9meUMZuVHIBdJolDhoIunD/vj9RXti70RToaRtFlYHNOZ7+YsCbfOFQO8wVWOJqGuh2F/u3dw+EkteBgIZFrzi4dFpL+1bonJNGa1ZTMwmKL0bNJM+fTvXiKzCavDDkkPOnYSSiDPuFyI7O9gSh44efVC268DQ4C+uCraWr1iNORB4u05WoJwIuI8X2XC38/yfjBaRx0GUmoxNJNyOlDbltTk8BQxRQkSSAJZTE2xoWDRRBn9iXcEA+IgGd5rgDpDHlrogl2H4juO+gvmLwK6DMJFXMYW5ldmtWSpFA/gVpv5dsStgMJIYedHv0FpIIdRzDXgXt2tDmitgECuGa/mdRsFYdLhTwMu6xXE/A2IZqeWL5anYzsKWNusjjbcBh7qtJVawK8H1hd93huJ1t3TbKIawC+rm6kjoTa9pn9klzQOx4vqmUleQJtzdWM9SBE1oKHmx6llIdWP7y1geUvV/PO3eJXdXBTA8fNJer4uGGrQ/jwIJAVyt49+4AIpaNpiDWXnkUBfBib8JnOV1Fbe0x3+VwB677YhjURz1/b1W6aeboy0mJs/3YW+dqLiWIlmnc9mp0DfmuZRCmXaOILAXIFENd86CoPbJSiHCrKyCt+NF28hCUw3g6qYFV732wi+qMZ0SjbVJE1UeMg213HhmHngQOyo31VElDik9RGjyBlbW1B+9XHPz8kQDjMeeLvzjQlnyCzjW0Ju2u//sGmIHVfIztj6niGFYCm7qdkjye2zM5xNE4eR6MdoLKH0yjwC+a4PWhKIF8oreTVOfx+WZxhEsGf9eAMs1WURzzDs/VXjssRfIWMKCcEweIShmxsdALgCRXTmKU4+6X7Gd7H2DBtG38uMAGfbkkR+vDC83hzrGYltg/Bdt0f1jL0pvzf2wQGBS+KS77td0Bi9fyKwp8rSFtZAPOXgX0TBXeUmlsjjxHy7OCOcO4NpqXCiD/78z6SywkRJlVWJcgcGO9Km7Gi7ASDsX9eOedFbHwkmwRIEa6uwley+J7vpQlYMWd5QYmXEu39RkM4ypbTiVjagQFTNh4QpqvROwbRMxfzcShjuyR+3Gq8Iel/CRtkE70y7GyH4mrHF1eX+GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse, stars 3. Turn 2 set internet yes. Turn 3 set name Hamilton Lodge, then turn 5 set bookday wednesday, bookpeople 6, bookstay 2. Final turn: area dontcare, and name reset to null since the user wants another hotel.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 371,
+  "out": 357,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000241,
+ "latency_ms": 2507
+}

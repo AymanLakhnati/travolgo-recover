@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you need more information?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered every question but never gave a price, dates, or booking offer, so the satisfied customer left with only an address and no booking.\",\"reasoning_steps\":[\"Customer wanted a moderate 2-star hotel with free parking, and later asked about wifi.\",\"The bot suggested the Ashley Hotel and confirmed free wifi and parking, so the rule-engine flag is wrong.\",\"After giving the address, the bot asked about more info instead of quoting a price or offering to book.\",\"There was no objection on price, trust, or payment, so the closest fit is missing information: price and booking were never given.\",\"No price, dates, or nights were quoted, so the measurable lost revenue is 0 MAD.\",\"The customer was satisfied but showed unclear booking intent; a follow-up with price and a booking link might convert.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "missing_info",
+  "evidence_quote": "Do you need more information?",
+  "lost_revenue_mad": 0,
+  "recoverability": 45,
+  "summary": "The bot answered every question but never gave a price, dates, or booking offer, so the satisfied customer left with only an address and no booking.",
+  "reasoning_steps": [
+   "Customer wanted a moderate 2-star hotel with free parking, and later asked about wifi.",
+   "The bot suggested the Ashley Hotel and confirmed free wifi and parking, so the rule-engine flag is wrong.",
+   "After giving the address, the bot asked about more info instead of quoting a price or offering to book.",
+   "There was no objection on price, trust, or payment, so the closest fit is missing information: price and booking were never given.",
+   "No price, dates, or nights were quoted, so the measurable lost revenue is 0 MAD.",
+   "The customer was satisfied but showed unclear booking intent; a follow-up with price and a booking link might convert."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you need more information?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered every question but never gave a price, dates, or booking offer, so the satisfied customer left with only an address and no booking.\",\"reasoning_steps\":[\"Customer wanted a moderate 2-star hotel with free parking, and later asked about wifi.\",\"The bot suggested the Ashley Hotel and confirmed free wifi and parking, so the rule-engine flag is wrong.\",\"After giving the address, the bot asked about more info instead of quoting a price or offering to book.\",\"There was no objection on price, trust, or payment, so the closest fit is missing information: price and booking were never given.\",\"No price, dates, or nights were quoted, so the measurable lost revenue is 0 MAD.\",\"The customer was satisfied but showed unclear booking intent; a follow-up with price and a booking link might convert.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 348,
+  "out": 694,
+  "cache_read": 4262,
+  "cache_write": 0
+ },
+ "cost_usd": 0.016124,
+ "latency_ms": 7565
+}

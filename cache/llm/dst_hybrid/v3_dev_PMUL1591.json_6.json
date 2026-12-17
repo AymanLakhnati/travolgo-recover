@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and pricerange cheap. Turn 2 asked about free parking, so parking yes. Turn 4 set 8 people, 2 nights, Thursday. Turn 6 accepted the recommended Allenbell, so name allenbell. Type stays null: 'hotel' was generic.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east and pricerange cheap. Turn 2 asked about free parking, so parking yes. Turn 4 set 8 people, 2 nights, Thursday. Turn 6 accepted the recommended Allenbell, so name allenbell. Type stays null: 'hotel' was generic.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSvggKEAgkGAI4AUIIdGhpbmtpbmcSDB9qEJk/S+KNd8VleBoMJ+kTweZsfWcV7DbSIjBSEcWRfDOgC2Ui/1hXnb5g4NvrJcvqCe+5mxLNX/TltP3cy4dCwTLyLO2sCTPnvicq2weN81bFhgHu5oeVUYpNeebi2vkQFDngsB2YL1epDZDeY+oWf7PvIEy8Fi2Gt78tYx9aSjyHip7bWGHBPqCrtyeQN2dlID8fe16giw+IUnRekO5NAvBakBxaZtACszdzs7vA2SBnRabFJYxhiJlVjjf3IDADIC9a4+p7SqhxzwjfGNh8FKmVDgRl5dyXKWFNUXybLSmf0WgUc+YLra/Fm7O88BqtGl0i9AU3y6SO7Ln2ZoLNsGZ4k+X/ffP4FKUkwPCXIZkvPLGPSvyQagcl41KTtHJY4FPbhAxnPKo/5MI5OzmuUzgvrCeR6cf2kb8M2B1ObUdZH5YRylopWjcNMSd+BkSJQkY+IUAObY3gyV7y2qq8P9AGYSnLh1ahuuaEgO3pw9KGHDkNx4qu/Lx+El2vdZjH2FpB6jYzqLoRDqFEMrKwrwRFOElqMxsEsO9Md6TiH1FF8q6xmiP8ecASJnYOgT7uWXFjg4nb/guv+2TA2WHUgOtFyPW1UeRHMZRqoOx1UMOhPjwM3yJkjeFY/qQeKW3SoVS/gA0P4Mn/s0nINdWXquH1+ZLRGiFaHmKJtS/38chOo0kKJkusNyoI1VAL+1yBHrHlikiUs91k+zz19SHXgRH1VuAwT6iqzODecfJL/PmT300UKDa7MhycLymTFegYrmhMNQWYisnELoU7WZUvSte600kSmiItW0/csWaZk7I8PEFmc6Ai0wAo3V9AVUB2StZKC9AMzDcMOXTlR3UHbgYlzen1/1MOz7PVYaFlo7MYcdo6NTObq03CaNrEIADzeun19o+LFOxx1TEH7WOrvv12aTtUaTFM9kL/OAdeV/gIxXIcg68dFSAYxnFyNCC4iBqq5RYUS4BMjXck37GYodS+sgTojy0FklmWQZSyyzu8CkBwFjRcNpUckAQ+flOE8uQkztxyh8TIvxP9al4W9dJK0SqJ2/h8+JydAd1qfU4EBOOv3FsbL8FBmUbAk2wTATL+ouCoWtqz90TGS7wj2DtOQmXIIznJsyjd54Z7OlIGd2l6EKytLh7IVj3hR6bGCMvn/aXH4DGNIK9OvLbGU1WgO53tqOwfSmtt/23+0b3U5UKnPZkFyLw6OwajYjMUTD5GWl1wRXWNmFcy/8TUrnqPncL/mrnvkFabKYa4QTwmTfLz27oYuKvjZQ0GPwBoBLVRWFPkhhn24lEeOjw1Um0Oq3W+DitijYB3OjcCQmw6wGZ2LRmy1iI428vMioIt4lkRA3XVaDIKUtw3hocSQHGdGpksmatcv3Vm/MwfOJbLKsaVvOsQQHw9fhlRgbxNR6Y10QmGTa8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and pricerange cheap. Turn 2 asked about free parking, so parking yes. Turn 4 set 8 people, 2 nights, Thursday. Turn 6 accepted the recommended Allenbell, so name allenbell. Type stays null: 'hotel' was generic.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 500,
+  "out": 357,
+  "cache_read": 0,
+  "cache_write": 2694
+ },
+ "cost_usd": 0.000565,
+ "latency_ms": 3201
+}

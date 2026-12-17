@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for a guesthouse (type guesthouse) and wants free parking (parking yes). No other slots expressed; name not set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for a guesthouse (type guesthouse) and wants free parking (parking yes). No other slots expressed; name not set.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for a guesthouse (type guesthouse) and wants free parking (parking yes). No other slots expressed; name not set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 45,
+  "out": 122,
+  "cache_read": 0,
+  "cache_write": 2500
+ },
+ "cost_usd": 0.000378,
+ "latency_ms": 1745
+}

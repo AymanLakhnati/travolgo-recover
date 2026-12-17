@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area north. Turn 2 set stars 0. The user only asked for the price range and did not state a preference, and did not accept the proposed hotel, so the other slots stay null.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area north. Turn 2 set stars 0. The user only asked for the price range and did not state a preference, and did not accept the proposed hotel, so the other slots stay null.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShAkKEAgkGAI4AUIIdGhpbmtpbmcSDD1ibDvOokr6gaVpFhoMtfosEwEptHW9nHOhIjBYND57sdtZVfPUT6HJ+Bp1bq/xSxu01uQbXF+vTF7BwczabMxGTSq1YI2p/cQnVUEqoQjk4fcrO/9BEo5MddcxeqMYH6KP7SDoPSRxi9VK034YxYHB7rsKBBMRiBOyVeWERk0S+E7J4VV6sx+LZpLtsF6/ECg9TDpv3PXjzxsF4+b1KKxICD6//hiOtNORx7JHrX5kaZG7g9N49W3npJ15oJtR+uucAahLFEl4j1CQlAOkMEJmNzepRYWwDVmHwiTT0dRnYI2/bpuMuOvCqgd7Ha7qtDBbF/hEiboStpD/Cd41VXJqkPeDEBM0iPPK0xYIcY1clCe9PetW/UTjWCZwp7mCn12dLXtyFJRwKBKvr0bKd+49Qq1lafxjj/QKkYS1epkvoAS4tPr0EsC/CBn9LsnYrOzsqoyNHDkvU2SFbPOTPfrWDDO/XCsYz4JrvLjwxHpAiOG11wuqSDn+VPHyORX4N6qTFaiGv/xbegtIT5aPUcs2BUG4l51clyA1pJ9/oh7oZYoSkTPlX1YYFHSYrBAxspuDgN2BhdzSnAGwYe7kAzagAoH/T5/RrPTMAf/vBgtuzBlWomDmkRuldQrujwACYE/F/EyxfRYBDUZ0FcHFS23ixtpfv8cD7o9dbmSCGeJQFkNnHH7DAd8yPZzD/byaWAWUb3qsNyTnNFnboKidFuYw/6Ez+dXnK7N4oudtaikZPqUh7pZCW6yQBb08vyKsMA4WrpW8V5LnqyZeiY309Yt8qUymakHXrBn4w5vvV/Aee3y4yAxxjrSzW+QZWwWXjnkmFpp1RuVFhjqwAWdKvPYZQTBT2C7osoMQx7GCmb+oLotG9rQaVf1tYAm1dODvYJIhricU53uxb+UAB9jXGGNrz0H1EXe7OF99wMk9y2OJ516SfqoIISOlNn0qZCVUrozinjta/POUEzHaiZ9Iqdf5W+EA9MFUWvYz18URmByHO9Q15uv/3zMRRViJvibg/iYaZT40juAdz7U9+UeT+8T8KtzuOVjHckQz8R8mmL6LZYF1pRXPLBXm2Uvw40wUcnwS/u4LmzNmVLpIaGhHdc2huBaL0LwXIPBcjxoK7WjIrIXRIE7Dfr51ICGWo2zjCqwByvFEoYIxJFUQY5KCDav3gf0WZRc4HuMvGW1LDChFytpushC8E6Uzdwu+gH6X+D5qd+5nsuX6FmXwCGZDesg7OgPtmm7gSqU+UO7ZcAf1Wv0p+koP3Ghk+1/kn1OfJLh8lgK4TUMLmBRq7VZU0RFSqOD0je3pJ3K2cdLm2PLP7uh9Rn+i70og7nOAWTHJaoHR/4cS5d9l94fc3lQKQJmANipCGVCwrxXZanKHg63ZcFN+tWpOGCZUDH3B7Xw4O6YUYi8EEYQgjJ+SoaFPRsbAUR9/0Cs/5RFKOzSbJCEYpwtD61RDKBqWQQzyoC9K8YMhSnUi51oBbJO0jFxP/hHWGJldgPyphnZgBx6YREZkGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area north. Turn 2 set stars 0. The user only asked for the price range and did not state a preference, and did not accept the proposed hotel, so the other slots stay null.\",\"area\":\"north\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 237,
+  "out": 299,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000198,
+ "latency_ms": 2807
+}

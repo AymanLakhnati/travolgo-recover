@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set pricerange expensive then cheap (newest wins), internet yes, type guesthouse, area dontcare ('not really on the area'). Accepted El Shaddai as name when booking; bookday tuesday, bookpeople 3, bookstay 4. Latest turn ends without changing name.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "User set pricerange expensive then cheap (newest wins), internet yes, type guesthouse, area dontcare ('not really on the area'). Accepted El Shaddai as name when booking; bookday tuesday, bookpeople 3, bookstay 4. Latest turn ends without changing name.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "el shaddai",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set pricerange expensive then cheap (newest wins), internet yes, type guesthouse, area dontcare ('not really on the area'). Accepted El Shaddai as name when booking; bookday tuesday, bookpeople 3, bookstay 4. Latest turn ends without changing name.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 486,
+  "out": 190,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000169,
+ "latency_ms": 1602
+}

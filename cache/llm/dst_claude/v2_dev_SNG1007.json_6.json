@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: none. Turn2: pricerange cheap, stars 4. Turn3: parking yes. Turn4: user asks to book 'the hotel' (single hotel matching, system mentioned 1 hotel) but no name given; bookday tuesday, bookstay 5, bookpeople 2. Type hotel implied by 'the hotel'.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: none. Turn2: pricerange cheap, stars 4. Turn3: parking yes. Turn4: user asks to book 'the hotel' (single hotel matching, system mentioned 1 hotel) but no name given; bookday tuesday, bookstay 5, bookpeople 2. Type hotel implied by 'the hotel'.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: none. Turn2: pricerange cheap, stars 4. Turn3: parking yes. Turn4: user asks to book 'the hotel' (single hotel matching, system mentioned 1 hotel) but no name given; bookday tuesday, bookstay 5, bookpeople 2. Type hotel implied by 'the hotel'.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 238,
+  "out": 201,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000149,
+ "latency_ms": 1616
+}

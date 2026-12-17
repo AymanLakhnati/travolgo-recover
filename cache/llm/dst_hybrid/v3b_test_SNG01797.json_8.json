@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state: name warkworth house (user named it), bookday tuesday (turn 2), bookpeople 1 (turn 6 'one guest'), bookstay 3 (turn 4). All supported by spans; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Rule state: name warkworth house (user named it), bookday tuesday (turn 2), bookpeople 1 (turn 6 'one guest'), bookstay 3 (turn 4). All supported by spans; no other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "tuesday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state: name warkworth house (user named it), bookday tuesday (turn 2), bookpeople 1 (turn 6 'one guest'), bookstay 3 (turn 4). All supported by spans; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 351,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 2294
+}

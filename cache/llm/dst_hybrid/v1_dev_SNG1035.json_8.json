@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area west and type guesthouse. Turn 2 parking was a question, so parking is null, not yes. Turn 4 accepted Finches (name) and set bookday saturday, bookpeople 2, bookstay 4. Later turns added nothing.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area west and type guesthouse. Turn 2 parking was a question, so parking is null, not yes. Turn 4 accepted Finches (name) and set bookday saturday, bookpeople 2, bookstay 4. Later turns added nothing.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSqwgKEAgkGAI4AUIIdGhpbmtpbmcSDNF9G3h3sfxj9eGyghoM4IFTPi9fQHWTXmMMIjD57dH2nSSGvAV8EUJTaXARTbYFMPbjkkYsoA2LiYLnVIW4uQZ2AwVjxqf1nmeTWfUqyAfYseLBWj1WSzNpk+dVPiZ9COXPK2wsfA6PFgN/lCDe6ULB8yyC9P1870Q4pWTbUqJJzVcD9L5UH2AUcJnQaKmlXKLLugacHJX3ca64rQUGUwS1uZHNcsX2k54tgNXa3+QDeL6mIPNtIu0NTwzu/oXDVoQ1OyCjlprKifEyCWJwxIIIMlOenznm8oez4ac7lC86k74spYNvi9jW9O47sWO20dzvTZce3USPwYf8vWhglx9Z3OCQDUQG5qTLJGW5QhshCI/TORnjIZAHSwduLqrgZUsDG2+2GfjsG7WDUjWMyvx8OxpXrnt99e6292Eq7Yg2s8OLcDTZU2BpHmU2UVJuvw0BKVCYMZsfg0L4UZhNfjWcw6FxGvXl/tT65/yQgbGl8m1iHy54wiUTKLxD9VVR1GCYpuzyrksvm+95YijSQtWIOy3kq0TjvtjkmzPZIqMOD4FQ/EpYylBCKxCc7Z4oBa5O/iDzTCaJ2kiL0jkif8/oZ9U2zQJp7QlgnFzzKqTZapxOGjp+CbA+MXm5ejVAZMXYXHmd9G3eTRDc0CvawKodQYCS1Ih+2MfuzN+g7fLML0CsIfy9ipqxcqk1YZ0M6wJtudfrQyKDgnNhh6/8yTrHVqidJpF1Ow/aocbpctkZVPL/0MgCjSwL5ntlhQrAPWoXuxS64GzzkfKIUg4GYlZ890GoXGB306Ac6XfbzX5pM9Q5kdtP/I34CN1BS5Pspdo4NKnde74axl/4qQh7vfTVZlSLS6Ww3g0nJK0RAHTKH9Qi6mjHV/A7Qg9zRvrJrTO79mc5bEpFLOeFGzfVNS749+JJlJq3pGLSWMx8Nkcm5SdqZ9OL80PysPvTQBWscG3zpYyf2tPZ7ZzSPN5cR/B52Vch9eKwTB/yBaXN72s3CCxKbjIfNk9Fy2rWvv0I4zSgCQomRcl0P64EzferXvC/g1eNhZ9hmMu3RBe9aq7EVwLl3y5ex3sYEbHV4naq/cHOemQbhe1MoiPUneeK6K17b69hX/VDR551bg7dERMd9bAmmUFYXcOur2XEOXHVmBZecZcxbtepwrUMERL5/OWxcjbPe5wCuOOi3wmx/oYqmWW842VHHYjl+wVrrwHniHyi6//d2SG+01VJWhsJJW5IzbEvMGCG7HCeqa25OTK8iIFRXtfZQAkdpFdZyPKHwAH+LGH7/jKNn0dkBs1PetRUwftdPlz/fkEkowdI17Ntn5k8UoEO9JglBqsSOsjGI07oiqETSt0xgHvCBJu8UYRbqtybvFa6h3f1xkO7jPY0dNVJOEmvxRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area west and type guesthouse. Turn 2 parking was a question, so parking is null, not yes. Turn 4 accepted Finches (name) and set bookday saturday, bookpeople 2, bookstay 4. Later turns added nothing.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 546,
+  "out": 337,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000248,
+ "latency_ms": 2678
+}

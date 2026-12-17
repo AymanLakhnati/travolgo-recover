@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named arbury lodge guesthouse in turn 0, then gave booking details (wednesday, 5 people, 5 nights) in turn 2. All rule values are supported by spans; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "User named arbury lodge guesthouse in turn 0, then gave booking details (wednesday, 5 people, 5 nights) in turn 2. All rule values are supported by spans; no other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named arbury lodge guesthouse in turn 0, then gave booking details (wednesday, 5 people, 5 nights) in turn 2. All rule values are supported by spans; no other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 158,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000142,
+ "latency_ms": 4121
+}

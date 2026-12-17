@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"guesthouse with free wifi and parking, moderate price, phone number\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": true,
+  "language": "en",
+  "intent": "guesthouse with free wifi and parking, moderate price, phone number",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":true,\"language\":\"en\",\"intent\":\"guesthouse with free wifi and parking, moderate price, phone number\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 317,
+  "out": 52,
+  "cache_read": 966,
+  "cache_write": 0
+ },
+ "cost_usd": 6.7e-05,
+ "latency_ms": 973
+}

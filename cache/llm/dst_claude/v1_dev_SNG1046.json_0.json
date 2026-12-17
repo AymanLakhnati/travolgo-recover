@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for free wifi (internet yes) and 3 stars. No area, price, type, or name mentioned. A casual place to stay does not set type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for free wifi (internet yes) and 3 stars. No area, price, type, or name mentioned. A casual place to stay does not set type.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for free wifi (internet yes) and 3 stars. No area, price, type, or name mentioned. A casual place to stay does not set type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 66,
+  "out": 123,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 9.1e-05,
+ "latency_ms": 1237
+}

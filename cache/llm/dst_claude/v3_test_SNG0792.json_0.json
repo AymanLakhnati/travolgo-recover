@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User asks for 4-star hotels or guesthouses that are cheap. Stars 4, pricerange cheap. Type not insisted on, so null. No area, name, or booking info.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User asks for 4-star hotels or guesthouses that are cheap. Stars 4, pricerange cheap. Type not insisted on, so null. No area, name, or booking info.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User asks for 4-star hotels or guesthouses that are cheap. Stars 4, pricerange cheap. Type not insisted on, so null. No area, name, or booking info.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 69,
+  "out": 135,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.9e-05,
+ "latency_ms": 1278
+}

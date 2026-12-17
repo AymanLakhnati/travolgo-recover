@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set pricerange expensive. Turn 0 said parking need not be free, so parking is dontcare, overriding the rule's yes. Turn 2 set internet yes. Turn 4 set stars dontcare. Area and name stay null.\", \"area\": null, \"pricerange\": \"expensive\", \"type\": null, \"stars\": \"dontcare\", \"parking\": \"dontcare\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange expensive. Turn 0 said parking need not be free, so parking is dontcare, overriding the rule's yes. Turn 2 set internet yes. Turn 4 set stars dontcare. Area and name stay null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS2AkKEAgkGAI4AUIIdGhpbmtpbmcSDAKzy0weKI2Zxm9uIBoMMtoWaWk2Habyn4kmIjDorbm22EL2mToZTEETt0rYfi74Pa2v5fQEsDS8ywnJLomjuiE2D32XiNXw+fDafYAq9QjL2YdbadFn/J68ea40UCEkcRwIr/htEaBr3qh9a2xYdU9lqoVcivJJAHrz/CHt0/r/RpGxjGMz/VnQTipr3MdHr7o7gCV4+CxxhZS6W2NYX0HshQeMsOPpfaN6lmO0qmxMg0sAdTjFeDPcgUASqYlz0fBxCqFKpd1SNZgw9v2hlttcu7NPg89uWt8xi9Kvc7JUiH7sS7Y34E8UhkvgLAc4ceKlTwx6oDQrRaCsSDDA9XWspWniOxcIm4bdwTNx8xVsOrFh9JQ+ec/5k+mR5BVwcfV4CyBuLrVfu+psdY4QucWRhSehU/EY8RPPvVWS1M6QUGuv0ycxuMGUISFVc+f6bIZsPj/U+VA4QVEGAnoRGabLE3firOBYR/W7pcwqGF9mlWqRgfuCwUAr3Bkd3H2ihqB8YO3QkIPG2Jq/6caMy4ypYFRGcLCYq5gjCku9l4v7jf/7Bwqj5sutuRu/OgGGXdJFM+TY9T/72h2WnYLgl2yK9OER4essuUkCcoNWONmYrRNqv/4qL4Vkpo85AR6j4oNfdhHpuagm3Nkc72I3tXeN8UpOnM662kIsmahO4VYQPfmGoBPloKW/16m/Y7yif7TkmGddamZrOvAij7MmunYj8QlKqk2M04xpJ7l2Wdd5IX/YoYRDUG9v3Q2SfiScsikaFHBeTLV/FvOKAxTOLocmt+OfJuLCbIdabZfSUBVh7I4+o0U66VZblkXKW8lW2AGi/sbD9b4kFfbB9yKWSNbaCEIstuAV72azwTcfWtmJqgqGnJwLMBElcnzRTnqG84ek0rq9thpE0CLUlapQbtKPTwSSPT02U+95c5kEDQJubXxA+zmkZZbNzIGyZu/1pHJ0IxKl2OyQrxZGv3dyOLdCjd9hbYlL6K3jFfr3Uo9J9KVGSG38/R2RrreRZFrXZf43DRYeAgR3ntjklRX0W0aGuVpxhqC4foPrqUMiaetW2ZaxqfiMmUby3rS60c2kGDA48yFtt7GGJmFMZM0st176jw+HYrVdR0Y984DnygCfTwFnYbtmxtfpZ70D2AcnNg/ZKGKaML9rwN3CfIpRIvOP3OuzhVVrjkD42i57fu7QfuWhLQZ6ihSLEf2xlA0nE5ogz+AfafQB9Ilpb49oH+V2L5+1D8vH8Zxhx5JpJKOQpkLMsFhVgXrtc2VpLtBHlrpLOPgBcdgOQCeG58Q4gs19EU+cya47a9SZQyt31uUIghYy2bE6o9FESQbaSFM4Na2XabWKR5juCxOjiJAUDJYzRTSNcEJ6ybijezmz3LOi0n3kuiOJdyc+NMN+XrGT3qhqeHnMCRRAGzCvgQFw2h0h4+syscXuv/MGUryvErQEQx2d0c8DWzoYuA1XR3Pfazt28B061UCp+6O5wz6KEgoUHsrB+z3VUMdPUpikgI7+wAh+Wyfjs8DMKOoeRHufNPzjknZtbrnCuuRwcEkzdWJ9ZvuhowBROehCJQi3PIMbtWmdaOV7HwnRUl2cAf+WPC7naKxGaCNEIqFhyONi2nYjROqbGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set pricerange expensive. Turn 0 said parking need not be free, so parking is dontcare, overriding the rule's yes. Turn 2 set internet yes. Turn 4 set stars dontcare. Area and name stay null.\", \"area\": null, \"pricerange\": \"expensive\", \"type\": null, \"stars\": \"dontcare\", \"parking\": \"dontcare\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 334,
+  "out": 392,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000257,
+ "latency_ms": 2454
+}

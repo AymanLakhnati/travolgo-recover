@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and internet yes. Turn 2 set area dontcare and stars 2. Turn 3 set bookpeople 7, bookstay 5, bookday friday, and the booked name is ashley hotel. Turn 4 changes nothing.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange moderate and internet yes. Turn 2 set area dontcare and stars 2. Turn 3 set bookpeople 7, bookstay 5, bookday friday, and the booked name is ashley hotel. Turn 4 changes nothing.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSqQkKEAgkGAI4AUIIdGhpbmtpbmcSDOO0ucbk4l73KhOMiRoMyyFfs7avNDoOtlEVIjC4Bs8M6sakJUVTKhMQRrGK0aljmqJ/ZrJPXUES+SRftoDTrbRqh0oeHLg1FLkrqh8qxgjCsUxRGzCnIVmB/ZdKCqUJP4D+pRrafHXRohxPAMt8igfg/5Cgj2acCjndjfXRG+C523Rf0QEgrVbhl0QnDETZBdgo3GhIb8KnBj/UDOiBA+QrqW+f5vJjs/U59Lbw1u/18859wxOWr5ZndBhA36azL2B11KYWYb6fHvVttnp5KAeoH87XiNsvTGW76hvUnMgl9JkZOAfsHuHhHwAkDHEf+wotqijrdFKnqIxoZ0h2TviNksy5gjGyKfjdYh194+E2/rBvCzGs920cgygTKiFvMqpB0UTkGL+NLRTgiNd8tPuGrKbvUR4QUWfYx2D1FATQQUBwcTtWIiY4iDbwkPU4jNxTnkuDZKDlWuPp+dWX+uJAjn8i4YzncMtQKoNTB78thgSDARsAO3pRHdM7JF98bJeMA7iIaBEfjVwUJzqiuZBwClUo2CBqqI/0z+uE1/GVX7CdhRtBRta6Cb2LyUniZHjicvWZCHqTfyHZ+cSuo2Fz1PiG+6U7b5omT2oAavK1i5wIb9+oBFlZZq9hf7lH/cYDJ0QXDeSbo+zXnMiYnee/aDVO0FuhU3+C27nDFyLl2C3EWvH03FYaHj5A8pxu0oGo4K8H/1JpxFcLXa4tLAn3QsBs/NC8c3cp5AndQGqA5F+NDvTaEmo+Iw5HWXoO/a3fSCUiCxbeaQEhiPTh4Pc2qUzMkHH+/zsvoNan1h6IPv7Kifm8+hzzyG/lVGNVqacdC58ixkc5L1Sos8HILnWPKFKmHwAnOBwPfKeI4envZvHUnfVnfLGio5OtG7Ex5Tj2DlxRGs91H17vYMlW6d6zp5nuhEcgFXCnMtxGsiunwRs4JOuug3YDrqvnYrJ+o8dppnZ83jsnuxqT7087vZymJQVXrDJdj4fd4f7gUQXqLN5/uqWg0gk1c/RbE4PsHns2ekSf0Chjx+P3nNwiQ0O8hzrIftHdeTLFAXbg1gPVQKhKNPo8/4ONfbVMGzeHGxuV2h7y0LiLfvqhPAgFCgi9FmSXKY6pruGMCr70m1ThcSvUWibh0rLTrDPXRUbO/jPNNU2RfrDp5vYx1TGdkE5LTkVMF30LMh4C0IeShX4+2oGIQhBcxXbuo5T9I6yTgxCcfxPNl3MF+ZgHnuCJgg3iyotHtDcjnJ47QmhqqwioEgeV0/dcHyui2qITb3WBBt16IwLg8YOJWGvNEL1S8FLI+5Ix784WSTGU8sFEhlcwLsmMtPrCcNeX+ZBUFiC8sNEb5lz7zm+ZGURBpYLOtyjD/8bpCEHrkkpKA1MNumkujE+S4hR/7a5TYpQ1pKkStCSngNqrN/kfd1m8dyhEWYxgHCnyYwdD3ADt+wuVMTxRIyalDIA7R6EY+f6eNs3zw74RxCd1LpDnBLap08nuT22Ge9rrwoLpgjvqfXyvD4Rc3bRiMkYMyCM/uj8T8QsrQ167SmEA86nJs5G6Zq78u9e9k4DD+RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange moderate and internet yes. Turn 2 set area dontcare and stars 2. Turn 3 set bookpeople 7, bookstay 5, bookday friday, and the booked name is ashley hotel. Turn 4 changes nothing.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 263,
+  "out": 400,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00025,
+ "latency_ms": 2927
+}

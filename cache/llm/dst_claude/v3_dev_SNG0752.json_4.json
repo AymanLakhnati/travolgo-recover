@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets area east and parking yes. Turn 2: price doesn't matter named -> pricerange dontcare; guesthouse type; internet yes. Turn 3: accepts allenbell, books 5 people, 3 nights, monday.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 sets area east and parking yes. Turn 2: price doesn't matter named -> pricerange dontcare; guesthouse type; internet yes. Turn 3: accepts allenbell, books 5 people, 3 nights, monday.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets area east and parking yes. Turn 2: price doesn't matter named -> pricerange dontcare; guesthouse type; internet yes. Turn 3: accepts allenbell, books 5 people, 3 nights, monday.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 208,
+  "out": 172,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000132,
+ "latency_ms": 1392
+}

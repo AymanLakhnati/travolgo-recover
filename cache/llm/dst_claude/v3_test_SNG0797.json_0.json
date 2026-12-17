@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 asks for a hotel with free wifi and free parking, so internet is yes and parking is yes. No area, price, type, stars, name, or booking details were given, so those remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 asks for a hotel with free wifi and free parking, so internet is yes and parking is yes. No area, price, type, stars, name, or booking details were given, so those remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 asks for a hotel with free wifi and free parking, so internet is yes and parking is yes. No area, price, type, stars, name, or booking details were given, so those remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 57,
+  "out": 138,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0001,
+ "latency_ms": 1478
+}

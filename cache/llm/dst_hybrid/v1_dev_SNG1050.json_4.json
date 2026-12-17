@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Cityroomz, turn 2 gives 4 nights, Tuesday, 6 people; the reservation was made, so the name stays. No other slots were expressed by the user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names Cityroomz, turn 2 gives 4 nights, Tuesday, 6 people; the reservation was made, so the name stays. No other slots were expressed by the user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Cityroomz, turn 2 gives 4 nights, Tuesday, 6 people; the reservation was made, so the name stays. No other slots were expressed by the user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 318,
+  "out": 147,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1501
+}

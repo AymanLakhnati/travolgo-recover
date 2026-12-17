@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange moderate and internet yes (free wifi). Turn 2 sets stars 2. Turn 2 area: 'not really' is dontcare for area. Turn 4 sets bookpeople 7, bookstay 5, bookday friday. No hotel accepted yet; 'book it' is ambiguous with two hotels, so name stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange moderate and internet yes (free wifi). Turn 2 sets stars 2. Turn 2 area: 'not really' is dontcare for area. Turn 4 sets bookpeople 7, bookstay 5, bookday friday. No hotel accepted yet; 'book it' is ambiguous with two hotels, so name stays null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange moderate and internet yes (free wifi). Turn 2 sets stars 2. Turn 2 area: 'not really' is dontcare for area. Turn 4 sets bookpeople 7, bookstay 5, bookday friday. No hotel accepted yet; 'book it' is ambiguous with two hotels, so name stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 399,
+  "out": 206,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000168,
+ "latency_ms": 1528
+}

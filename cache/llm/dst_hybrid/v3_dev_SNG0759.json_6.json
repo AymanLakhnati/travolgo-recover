@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user names Home from Home (name set). Turn 2 gives Monday, 8 people, 4 nights. Turn 4 changes stay to 1 night, newest value wins. No area, price, type or other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 user names Home from Home (name set). Turn 2 gives Monday, 8 people, 4 nights. Turn 4 changes stay to 1 night, newest value wins. No area, price, type or other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQS0ggKEAgkGAI4AUIIdGhpbmtpbmcSDOEcqxAB3gPvkGBy2RoM+ENZLDvpQCQEhNNpIjBV0BCaEm8IAWFs/N37QvqsK7jnoiNbw9CGfb8U+gVw1ncYziRsxDF1+cFKi+bwxX0q7wf/vQioJz+qguVoImrO8hgu7SxCKCoMxmKFD6eICNOZAenxeecUvQl0hYYseKUvKSgUSYQlVTjSv4liDLclDuY8Qrdn+tcDWr/bOyzFUT+o+fdhkKlMBTkBqRsTAnOsCS6VzH7aaL2vZQ1papPECP/WfBr/eeAFLemTwmAZ3s/W+HgyGQttIiQy0sGuea/uXUdFV4zbrcENDBy+I9g/qmcc58ZgHmq1FdyzolpWHS08o3cAA2ofnX82pWsSHW1Ubz0kLuOa455Ae900kgnl+jhGE5VUB4HB5k2cp98MMWrde7ZNQgpUt91ZU418HTcxGQju2osDwt4CfrswNnf5B4FCoy4VweykxFCFTUrbvLChReGmPfXowxs70MW29cjHPz3IY5H5l3izKf4H7ZOeb7LcAvr6IbYS2B326en4lJPhgrx1ennohKNF0dzg+KgeEgaJslYDhHuvfGJKQPOp6eJeucWE0vAYleHJHhFJmVFEUJr3uhphL/YQutpNT1sZgZTQtnRghwa6vqhmwNUdMov2Y9uAyWuKl3xYqeZ1dHK3OexZ3D+qu6bC/78mogV6M50JlWMNbFbIJUoNa35izm1AwUGeMCJaGiK6VxTuD7nVPFbLIJhPkZSrzXf4/6Ft8pfzQTozQQwklZIPF2GBZFp6BUJtz5UVJsDT5CX/Hs3dkH7IbJqL8YkDfTuqeLINZ375SB16AIlZ/sQOExXTeWCLoBZaE+Dg/AHvGC6+j1+/AfM6OZSCHyI/HKoV51zM0OUnZXGY5ADBdRTJqk1KTZRv57ru3947Y/p6ayhsA+OBx1CJyCeEQrgQ1yPaBDeoGyMcD3Ym3kMzHsme4+uEONC8Q9uUev76VBNIbfaUs4TGXmENKiF7Z8YlibhBMRscNivpa7340tcVJmu53Fr0x4sH0FFy1dUnnBI3ga7D73fUDBBenRiIEZZCuLOAKaxWZ9ULskaTL2alcf1IZ2guuaoMLJtDlN8pOwhVS4BGOeXxLr3hk9Qp5S4+biGNFBvQY3+Q/plXW3ku8IiLQy9qi6l1FuJitywT2cbar4fAonPg8NmD7Z26r9zUy2Q6WMJOdsBPHCT63s4QE16/cANZMjZryskZ4s9SApN6J95djhS4DMCcwiYepBszM4tn3EROBJMNjOxNyu9NLELMT/XqpHKy8VZGrrC2xgl04iWVKHF9ql9XPUz89nAbUJzft8OHA3Zf0yacl55bgmC9z4FKieMg95zpEBgkKNFaf6AzBcknvWPTkjYlcobJsS2/L/6KIlASdi/j8P5om/HFp2sk0V8tMENg5Ru9kUiUaSyfzfPrW9ZjnLcStmak3gJM19Y3HxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 user names Home from Home (name set). Turn 2 gives Monday, 8 people, 4 nights. Turn 4 changes stay to 1 night, newest value wins. No area, price, type or other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 390,
+  "out": 338,
+  "cache_read": 0,
+  "cache_write": 2694
+ },
+ "cost_usd": 0.000545,
+ "latency_ms": 3216
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes (free wifi). Turn 2 sets pricerange moderate and stars 4. Turn 4 says no preference for area, which names the area slot, so area dontcare. No type, parking, name or booking slots were expressed.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes (free wifi). Turn 2 sets pricerange moderate and stars 4. Turn 4 says no preference for area, which names the area slot, so area dontcare. No type, parking, name or booking slots were expressed.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes (free wifi). Turn 2 sets pricerange moderate and stars 4. Turn 4 says no preference for area, which names the area slot, so area dontcare. No type, parking, name or booking slots were expressed.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 287,
+  "out": 164,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000138,
+ "latency_ms": 1747
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: guesthouse, moderate price. Turn2: stars 3. Turn3: yes to Bridge Guest House booking, people 4. Turn4: stay 2 nights, day saturday. Area not stated by user.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn1: guesthouse, moderate price. Turn2: stars 3. Turn3: yes to Bridge Guest House booking, people 4. Turn4: stay 2 nights, day saturday. Area not stated by user.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: guesthouse, moderate price. Turn2: stars 3. Turn3: yes to Bridge Guest House booking, people 4. Turn4: stay 2 nights, day saturday. Area not stated by user.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 206,
+  "out": 165,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000128,
+ "latency_ms": 1374
+}

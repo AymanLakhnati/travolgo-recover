@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names the hotel Limehouse, setting name. Turn 2 says yes to booking it and gives 8 people, 2 nights, starting Tuesday, setting bookpeople, bookstay and bookday. Other slots are unmentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1 names the hotel Limehouse, setting name. Turn 2 says yes to booking it and gives 8 people, 2 nights, starting Tuesday, setting bookpeople, bookstay and bookday. Other slots are unmentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": "tuesday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSjAYKEAgkGAI4AUIIdGhpbmtpbmcSDJbbGk7AVbp95+baTBoMfKbe+hIeSs/i1rMoIjDlEleerAyY+fEQPCTMDizR/JZVpzGNx9YJfTpMeHchjR76cEsQJBGAENPz7xNcDqcqqQVM3yeC8bkvNDMkR2M3YpkGschziafauv/JJKvXTmV5cI1B2VTzQXqGVnSTSYH9AQvdgIiWiHwSNGK6+fjNI7TzU0qukJK8vg5VhBwSISsONtT6KtnLm9QlMMyHurSlHJKzbysj8Y8jtNW8a79xhe3lyzdPI/flcPLUuZeDsODpLHDoDCBvKGIdDbRsopwvZp/Pdc0iDn+5bWf4i7Vy+96NUfeIvpjC7BIXdR/L58NonCxRYHXsOGgt/jVyy97CKlud5+LhqfveyLi8BV10Gbs4iRhHNFVmYjxg8IJ34i2CigMVGFHM4CZZ+aPYX/CVZUfA6NtrMy4JbYP4Yxwy+Uwl55Jm/ZCfDbSwvFL16trQ6Si8u+W3y0hz2sZG0iLGKjmtjhmEsRi1ej7zFQqbxtzifMPtR59bwq7xeC0jjqKAy3R4/xQLm6Imq8nngGD69IpX5m1m7Jj247qtennNPYkCgf8ekpLdxCDwQ8c73xGXXmgQGaOJ2qXV1kUuK2CGuS/RI1inNwDIGQjkk6OyW850V6FHRmZKa1pL0fSPUqnUsiUpQ+Tcz2RRg9EVnEsNBPrjwuPhVBnv1lqLz4fEx19Fe/mJfWR2+byTY8rm1oN3SIAPu8AkuZ2lFixL5n/UryrW2oYbS3f5rEIbukY3gm/OHFUPtJN9ymFZvhE6verUUn9CxTJYLo5iDBGwUOEQioxuTdUo/rg5VNgegNRsBXKE4RRky8NF7YgXvWe0f0n+PwO6C9JBIQo6hHbYck2omzS4lHo8q1SCm6O+/oM1t5RO1sT2EAi5csvCS56o1spvdxc3oWKshodvMTKZvXACDqLTAAnkiukmyuNByapV4PFQdSpKwtBdYQ1SEfLbA14Xg4Nr+WXyXeQQQqgPwP2aCDgqOaLx9B8MZAEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 names the hotel Limehouse, setting name. Turn 2 says yes to booking it and gives 8 people, 2 nights, starting Tuesday, setting bookpeople, bookstay and bookday. Other slots are unmentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 113,
+  "out": 228,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00015,
+ "latency_ms": 1640
+}

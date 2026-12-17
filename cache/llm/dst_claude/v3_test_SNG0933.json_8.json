@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: internet yes, parking yes. Turn2: type hotel explicitly insisted. Turn3: user says yes to booking gonville hotel, name set. Turn4: bookpeople 3, bookday saturday. Turn5: bookstay 2. Area and price not expressed, stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn1: internet yes, parking yes. Turn2: type hotel explicitly insisted. Turn3: user says yes to booking gonville hotel, name set. Turn4: bookpeople 3, bookday saturday. Turn5: bookstay 2. Area and price not expressed, stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: internet yes, parking yes. Turn2: type hotel explicitly insisted. Turn3: user says yes to booking gonville hotel, name set. Turn4: bookpeople 3, bookday saturday. Turn5: bookstay 2. Area and price not expressed, stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 231,
+  "out": 187,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000142,
+ "latency_ms": 2109
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 3, area south, type hotel. Turn 2 asked about cheap price. Turn 4 changed pricerange to expensive. No hotel was chosen, so name stays null.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 3, area south, type hotel. Turn 2 asked about cheap price. Turn 4 changed pricerange to expensive. No hotel was chosen, so name stays null.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5AgKEAgkGAI4AUIIdGhpbmtpbmcSDGDpjZ7xOBfwF10ZxxoM0ECt7d1m51gW5n6JIjAaqV2FZ3XVU3o0HtpApGRlIZ/sVgkKUgE4p/hSvT/l2bmFcuF5aZVuZHW7cPH1YwQqgQjSL8hVYE9mmEnO2i1evaWDt2xVU8Skzik9EaZzU+06UqBMUU2c7AJQfwlSlvSbNbYdNj616F+a57cV7M/tEfDpLxs10ivEBGKf2xukM1cZ18ryvEaafNPQh9Yv/LCjXuZfJCKBWiQihWzohkANxkCEedWckerSlOT84NNQe70B+RD4TtfTCsFcjXR5ZWSBcIaBrTd+1Ut/i6ZJAD1Pm7Nz0bqnqo8xbDH71S9wg1j2SS87swHgZAW7/j7wszKwg/XwJRNbPZBS7uUKzZ5IZlPiawnHEx9xT0IXKgWlUa4ni3kJDFvQq6zO9gYTCDG6T0HgcoPkBz0xWjdVlXhTBmSMlEB+m4qBwgMr9pNz3xCF13pCS8640s9l1BBFFyRATA1QeYKpALOtFO/feHnFgGsWXMQCzNEIsYdo1tnrEECl0RBLZCtU+KSD3xlj81gh6AzImQ2BkghSW2eVZiO9gyjPER1MMJgm8LRpoql+GUDEWfyClcTJkCPqLPEZIjUph41LZ7qDduRJxBMCIcI1NNCHsOMt7ixAVnJaMfUAhPkEBZc/55wLj1mguE1v2jc6Rlgrfr4JjBHCpyB7TQz+qwLYV+qZFduxFoyoop6j3bKaz91DWHvuFMNc3/5w7bWS1I58o2KVC+vdIbLai5daWvsFAohIFh9PuhIxMDjbz3uk+i+iqMc34nzSADKrT3JwG2vHTYigi8Kt/8G6HSUqz47Nf+jLY0gp8DX3GySyav+hr3p4MxU4NfKI97Azhms3udgUF7Efkji6fwLeUVCAQ9IsS8qbDLJA0N3zLIyoyFE6BKPZKgz4CE2hw0USrgmMn2LtShcGL6gY3fJbgNbW8FtUHVQw95HSro0ULm26kb0981WpENaJHth6ie9EE55W72tiPaqNpSLUDs9MN2TbJRAiGWjxanCNIGoQw6AEbCGcVahM+OCDLrZaS9bSs5mM3htCgX+/+2Mf6IbgP7ypUk6oE3BcTXUSf1VzP1T7h/sI/nOl2o+7jRranwesyPauKiEOS0trc8MV1yf5H291zjle2tDtVPO0uxSv5e2ovHoiNtZiH6CAyEccu9DoQ7PJ+BHSgAgUUPbK5wsbJfudfLpWO5WlrbrYnW2a1+BJ7lvrO/oPW0g6oG3SKfCOH0SYX59owPr7R7uuYUyTdj093qalDflU8EciYiptw7wS9JINpN6p3njeeJoCW0XmdP4i0r+ANRU75Xj2HBqZdP5xFrlnsghP5Ldv3m1vtBo7MgpYX9wIysEUQgCOrs8EQA1/1CDgcsVL0Way18ogf4SWLb1knQcUaNlqwTXV9ZBxiaU6TvsFqymdArphtlHOpmgvS5G3q+m43Pzg8Jn6o3BNlu/uehgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 3, area south, type hotel. Turn 2 asked about cheap price. Turn 4 changed pricerange to expensive. No hotel was chosen, so name stays null.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 202,
+  "out": 350,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000219,
+ "latency_ms": 2467
+}

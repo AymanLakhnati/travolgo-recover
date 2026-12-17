@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 generic 'hotel' is not a type constraint, so type null. Turn 2 sets pricerange cheap and stars 4. Turn 4 wants free parking so parking yes. Turn 6 gives bookday tuesday, bookstay 5, bookpeople 2; 'the hotel' is not a single accepted hotel, so name stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 generic 'hotel' is not a type constraint, so type null. Turn 2 sets pricerange cheap and stars 4. Turn 4 wants free parking so parking yes. Turn 6 gives bookday tuesday, bookstay 5, bookpeople 2; 'the hotel' is not a single accepted hotel, so name stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 generic 'hotel' is not a type constraint, so type null. Turn 2 sets pricerange cheap and stars 4. Turn 4 wants free parking so parking yes. Turn 6 gives bookday tuesday, bookstay 5, bookpeople 2; 'the hotel' is not a single accepted hotel, so name stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 479,
+  "out": 202,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000176,
+ "latency_ms": 1427
+}

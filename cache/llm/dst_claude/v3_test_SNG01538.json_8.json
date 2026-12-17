@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 0, parking no. Turn3: area centre. Turn4: 1 person, 5 nights, Friday. Latest turn corrects day to thursday. Name cityroomz was proposed and user is booking it, so name cityroomz.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: stars 0, parking no. Turn3: area centre. Turn4: 1 person, 5 nights, Friday. Latest turn corrects day to thursday. Name cityroomz was proposed and user is booking it, so name cityroomz.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 0, parking no. Turn3: area centre. Turn4: 1 person, 5 nights, Friday. Latest turn corrects day to thursday. Name cityroomz was proposed and user is booking it, so name cityroomz.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 248,
+  "out": 167,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1322
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets area dontcare and pricerange moderate; turn 0 sets parking yes; turn 6 sets stars 4 and keeps moderate and parking. Rule values are all supported; no name accepted, type not stated.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 sets area dontcare and pricerange moderate; turn 0 sets parking yes; turn 6 sets stars 4 and keeps moderate and parking. Rule values are all supported; no name accepted, type not stated.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets area dontcare and pricerange moderate; turn 0 sets parking yes; turn 6 sets stars 4 and keeps moderate and parking. Rule values are all supported; no name accepted, type not stated.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 391,
+  "out": 158,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 1370
+}

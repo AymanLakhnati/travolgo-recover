@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area east, internet yes, and turn 2 set stars 4 and parking yes. Turn 3 gave no pricerange preference (bare no, so null), and booking details for wednesday, 1 person, 5 nights. Booked allenbell.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set area east, internet yes, and turn 2 set stars 4 and parking yes. Turn 3 gave no pricerange preference (bare no, so null), and booking details for wednesday, 1 person, 5 nights. Booked allenbell.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSkwkKEAgkGAI4AUIIdGhpbmtpbmcSDIsEoQvEqk4QIOcKeBoM/uapQLnoHi7BBzXCIjDNLVxHdnZglqRlc/3kLO7PQSpYhMYBEG8gQ9X/25I1VKRz7YeIzMpkqgChCTM5+GwqsAhxyVMsliR7AnGFaB1oRQLxSCaC4aTChrZDY+F/FMYXU6hBfEo29HBNbbw24Lc0yPNzIdqXxicSPUvU4AUnuIEP46qTaPi8DIgZ7W5SFi7sYpg75Rn5xfs0q+/oyXRMmnuInv2TMboZjoyCOCdRltmdasZGpEJAuo+kkyi2/oQxPFyRnNaExe3XO5mHViv1pPoIh05WtDV3wth38UhzTHw6Pjnrqnje7Q9lFllqPy2AYgkg0TG5m5nJSI47kE12T1SBF6qjyCeBdycnbns1NoEaHp2ZI5IP7X03CkV5/RoKT1rtr9ilWvScXWQqxs06Tzi7k/y9dG+g1/wqm2ZWz1t5RUeh5YOBha+WQ1fYpVWVbpkjWCK83QtOr2JgF2CmBWuDBjF7YLIv982+JXyqmR3t9ORAt8X4l76d+ykFCLBGfpigs+aMdrZTfpAtRLBERVblvytlOwANJZJ39g5VZpxDwTkPeXPX+M0rbpEAra68fI2Usgu4lfBoq8wqezA1XO3PwYKdYU1ujhgFvr648xuNqNk/+l7M0jLEpq24DAV5Pln2LjX0EvXJMF7lZxoWta973nz6aYQfdO/GE57q0PL4+T5qhCXW1CSQbtqH9Lf2Px6E/GnX04K7UPuUhKeS2cPUP6B2Cc0hlwRsE2krECIalUEd1dvU+hNnsCeGQmuxbFTvw+ITqKD+ECHWAUUehPpptYrUt3tZQ4z1iRr8qMQmOqJEQemEgfeHJoRURkF1JlJALpAlbsi43M5OKWQwJ3IkDJNXksSsMg+wV62Qtp2jXJjvALfmqqf1MIuCKWIV1j4h2H5gf2icryZbzptACa4rG4yvv/7NLYTEwu26He1knQhxtiI9wS1JrNMp4ARE/eLUjDmrn33WTnfxs0J7e19y6aVHKlxBphy7e9ECutiNfrDaI29lFoLENlV9iASAeR/nLpHdKMHKAKQFsHHxrflbC2uGYi/yRuWDGeUV39NNKk7A51oQd5f8lcL3Zc/7b5IOBmlcmW39y9TEuSM9F1u2zKDNbo96pHOjMVOeZAIYXtMTnOA5cGFn29fP8rqrafq3h4UW0EW+YYH3bSxKfwgnjCRbMG47KpVdFo7riKXe5egzcR74257Obej3oFmm0jZNPDzfG+2OF6G+Hj67x1UCgUR82sQ6yac+XjcR1RZrDYCO37D/1EGlOhsIFOUl5R7JL+pwdnpthPhdWAot4G39NqSa9ZhR0cmSJthCvqm03sJLcTOHQdtHKFrvqMgjpQqg9+o9MovejLUbBUmDruWXq9IWNpuuK13mEaBq6JE9HhiMJbUArtwHANNb2KvYadUSV6DY1h/VDz/VoKY/cgBulWhxGJuUoLRrjbagGNH33wo/3tXNmPrY0Dm2c4qmjAc0KTbgTA+dSdvdgnqo+IrFXslt0wAFI9g5jC/xn1y0GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area east, internet yes, and turn 2 set stars 4 and parking yes. Turn 3 gave no pricerange preference (bare no, so null), and booking details for wednesday, 1 person, 5 nights. Booked allenbell.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 225,
+  "out": 363,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000229,
+ "latency_ms": 3009
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 3 (\\\"at least three-star\\\"), no type insistence. Turn2: price doesn't matter -> pricerange dontcare; wifi yes. Turn3: declined booking, no name. Turn4: changed price to moderate.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: stars 3 (\"at least three-star\"), no type insistence. Turn2: price doesn't matter -> pricerange dontcare; wifi yes. Turn3: declined booking, no name. Turn4: changed price to moderate.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 3 (\\\"at least three-star\\\"), no type insistence. Turn2: price doesn't matter -> pricerange dontcare; wifi yes. Turn3: declined booking, no name. Turn4: changed price to moderate.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 252,
+  "out": 160,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013,
+ "latency_ms": 1991
+}

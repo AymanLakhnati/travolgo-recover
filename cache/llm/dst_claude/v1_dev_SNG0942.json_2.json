@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: parking=yes, looking for hotel. Turn 2: stars=4, type=hotel explicitly wanted as actual hotel. Area and price not stated; user said they don't care but not specific dontcare for area/price though 'really only care' implies dontcare for those.\",\"area\":\"dontcare\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: parking=yes, looking for hotel. Turn 2: stars=4, type=hotel explicitly wanted as actual hotel. Area and price not stated; user said they don't care but not specific dontcare for area/price though 'really only care' implies dontcare for those.",
+  "area": "dontcare",
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: parking=yes, looking for hotel. Turn 2: stars=4, type=hotel explicitly wanted as actual hotel. Area and price not stated; user said they don't care but not specific dontcare for area/price though 'really only care' implies dontcare for those.\",\"area\":\"dontcare\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 120,
+  "out": 175,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000123,
+ "latency_ms": 1527
+}

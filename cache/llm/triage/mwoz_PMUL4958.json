@@ -1,0 +1,24 @@
+{
+ "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"3-star expensive hotel with free wifi, 6 people, 2 nights from Saturday\",\"budget_mad\":null}",
+ "data": {
+  "abandoned": false,
+  "language": "en",
+  "intent": "3-star expensive hotel with free wifi, 6 people, 2 nights from Saturday",
+  "budget_mad": null
+ },
+ "content": [
+  {
+   "text": "{\"abandoned\":false,\"language\":\"en\",\"intent\":\"3-star expensive hotel with free wifi, 6 people, 2 nights from Saturday\",\"budget_mad\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 187,
+  "out": 60,
+  "cache_read": 0,
+  "cache_write": 966
+ },
+ "cost_usd": 0.000169,
+ "latency_ms": 1311
+}

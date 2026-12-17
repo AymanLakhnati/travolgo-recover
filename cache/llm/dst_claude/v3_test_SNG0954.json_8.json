@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and parking yes. Turn 2 set pricerange moderate and area centre. Turn 4 changed area to north. The last turn confirms moderate pricing and asks about 4 stars and parking. No hotel chosen, no booking details.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and parking yes. Turn 2 set pricerange moderate and area centre. Turn 4 changed area to north. The last turn confirms moderate pricing and asks about 4 stars and parking. No hotel chosen, no booking details.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlQkKEAgkGAI4AUIIdGhpbmtpbmcSDMRq0llZuE9cF0sjVhoMm7yoaJEXZZCUvhMgIjCefraJWvFVFeQLs2oJPtCWDftS4RNUnAxnZEZwa+TEoXz95cuGmXqhtG3RtO5nEv0qsgi33OsEiUbQW71bcRaZYZ7P+3JAo94Eoi+GAM4hhic7M4XN3UQYVgpwh51TC4KIqdsSyt3cJvtg5jicjUhUga4QjpUku4CsqUtkEYWQF0jKKtacS+BqtuRTu1pGpJZK4p9wc7hRd988CZhtcWq8WABzLiCNGga40yD85MX67UMjruLu3NMfzUVtUXD6EWw/XrMfqoJeftAV4zi/RQGppS9wwQ70Q86vOeX5kP9fblu84vPn5ObVxW1Dvu3BM0TlXOqLMqlRRMIj3gK6dhIn/lC8ZPdkrDRoL3KT6WF6ZV7IyoQIiUQ+D8IB70sgha4RZ1qEIPxVIHzCV4Q7HRp2EptNA79Gf6hvN0Zb35RlOOGH6EQ7p/TTlrnSfWTIK5QSX6AW8qPJmUEquC48Vfh7B7HG7+QjYaJ87TdIQA6uLjzS2UhYAvXEjHS1I80r1OK88erWyPLvyCam7cqS+9uC9MKV4hzkeyWe+Hsw3nRPoPSUQ0vFQMQMiEWV+kH4zztjYvT53n2jH7WktdX7tFlx6O8PuuOI7+3tgCBnfwv13oGizcAFEaH3+7e4n3m9RtCBlk1GpVthBwNB3YRy2sGwUECsRKGPVPxro3sMeRiJPTCX6zxsqk/2EyhLwT5gA9Go6M2b6pRtc6+D4JXAtD0D1dP5GhpkR63MyYmRL3H8Y6rgOfXZu8zPLCIMeRs8kWb60AjZ9sB5PhhJNqBkveqHDM2atbQDGuvMhPUR8ltLaDwyPsLxkTTm2UFa0LIDSdyGfGGvQcexFCrzzj1Yw04CJ8mYLbKYBIHzOQL4sging7ZQtp5yF2hGoZXaOhKMASqAVmqvK96CdwsbTZ1/rnLt7ffKBFmBMxkiAbyo3lGSTQf7TRMH7zg3i4bJ9DssbE59I0onoPZXgCG8QbUtq2o29gZyprImlsZqYDJrl/SZ3cfD2gVTI4l4ehcnXrdf/bWeTERyQoG5hHLmYU9qfvv4b/eYq3pTYeqBzCse03Tf7ovl46y6LwCWVwA4Bu0n4LZuwwwqynCrBkbBsLPiSnKXOZM+eU8dqWv+eGhMQD2gq41xlJyQyBbPUYvDPmTuLaRzVcVY1sG75Uj3vy3sfk+45Q4ZI1P0oCFWZ4zhjv7j6KUVLDSRLA++C50rduxfSBAGKZQGtHvwrPn2lhN8vZ7mcrKpSOVBJZ1iRAIRWlFdU3Xh/peVN77IetgCOXKOQoKXxD6MrgFEdpvUoFpwJKNHoJCg6hwjs2hqzGxYoCmJMrY+eGtWadJ/M+FcRR+n5BzZXqv/uZRS4USUQDmgzBe5QY35p9kxTEXxZySRaiJROO5JuTJz4l+Qnq0T8E6V4SejEKF7pWqobX6KXyUJojFg0FlJtNFdUGYqH5p2lV8GfkoY4VowBAqRKK3oEalBhzq9YKXyF3Zsy8/3KHIuKG+OVQ0k8qEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and parking yes. Turn 2 set pricerange moderate and area centre. Turn 4 changed area to north. The last turn confirms moderate pricing and asks about 4 stars and parking. No hotel chosen, no booking details.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 350,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000235,
+ "latency_ms": 3304
+}

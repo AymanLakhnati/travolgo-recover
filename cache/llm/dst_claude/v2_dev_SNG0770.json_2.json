@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set stars 3, pricerange cheap, and type hotel. Turn 2 changed type to guesthouse; stars and price are kept. No hotel name was given.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 3, pricerange cheap, and type hotel. Turn 2 changed type to guesthouse; stars and price are kept. No hotel name was given.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvAYKEAgkGAI4AUIIdGhpbmtpbmcSDFJBBylWjzq03jO5IBoMwr4mIRbJOW92zFKrIjDAmuMQG871QP/J0UELl7WTbCAERobYWkYg2BzC5Uss5GOogZ0hoMfp/is642XrVQAq2QXqConMgrn97+fsCL9Zen9SvEEU/kzZ8vRFuQpITqMlPBer+gYfvHruencMCMIsFtspCOkJF7WNntwcAJAUTHtXKX5itIHF3hlkPFOgHY7GEciG3fKECAVWoTJ+Yiqc5cRQN9eE2TZW21cf3j22T/RPTbX29ctcxpvQ+ZozpO9htuOWl6JFYZoODP52xsSj3xPISiKFlE62w/vW9V+9FEbSQALqju5uqxqc1CfT22sWtGvb2A5SgvVhceUBL+vJt1PxAORmjmDDJoEwjaL47BhHhQCy0U/OseCseipNaAuCHDbQmZLCbQv+2/we3DDj4iBeiDYMXdyCWBlSqRcY2cXsQpsH7zb+TMMeab096CArUZerRhIjXPGldYpi5YaDlQ/+tuXf1/myjW5it+SV0Qy7mjK1M2RKFoyDgYLNqfY63Vw5QFnN2ABiK50oOD2IwvYqsDAr2eri/32QrZ3WRrMeZhf2+RXF5YfmHcWS3cl5RSoqImi8WHnVixjM6D9k8XOnkbTHUn1Sic9K0/qVeeTNtyGnBQIFR845s/jV4BaEZPNsN1OUXCa6iHa3OzHOSybXtqPr7u7le8rD48WDoAhC7gXsyfpC4kO5rVIBy5KA9HP/Okmw/ls/9kRYoxsvQ/szw59CFcDg/vTgRqpbznen6XCyzf9rXFoeXMbUejaS5k40Di22joJu7r0jkcuIs7tZXoMyhEz1J4n1OKYUoBtsqseXUCfhamRmYzB8wpmh+5KfJTGglJxdWp765kpClVjNpzM5ErC/++MxO1bCRbe1TZTW4J142JJcy0zSkbmW0LVxo9D4X1GTPmijlCAqNOIiOh/juG0Yney9ygpkBuIUvhO4rzFenk/qoQYEWgE/ZSjZwryDoldjVC25taOPUkLj/jK3Y+B3s4QfCzkNdpVFZgj4XOPwTvDd7Lea3D1FiYGkqmGTau1ZwSHeQPwVPGuqPRJIIEeY/IgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set stars 3, pricerange cheap, and type hotel. Turn 2 changed type to guesthouse; stars and price are kept. No hotel name was given.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": \"3\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 117,
+  "out": 234,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000153,
+ "latency_ms": 2089
+}

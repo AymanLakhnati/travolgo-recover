@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: stars 4, cheap, hotel-type request. Turn2: guesthouse. Turn3: no area named, cheap and 4 stars kept; asked to book Autumn House for 8 people, 3 nights, Thursday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: stars 4, cheap, hotel-type request. Turn2: guesthouse. Turn3: no area named, cheap and 4 stars kept; asked to book Autumn House for 8 people, 3 nights, Thursday.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSugkKEAgkGAI4AUIIdGhpbmtpbmcSDMMs6/A284A8yXxgLxoMN4Wypsn6yx1yun89IjAd0BQ6kpn4uJ8B9wmaRn9Cy7OUpVAi5+FMMfyY2eQ/Q56+8RH1X4V3/7v6ZxQJF80q1whq5WWy6Xng4ofhqzAWDZizfF0w5+6EBdjxSo8TLqruc4O1ymmXKrbOGRKCgqtrF2uBKbvyaA3NnPrZgCMXic8pewFFUgPFIuN1QVUl1DJZ5yTToUu6mr10UIzV5p9olk45grI3cfUJnud08jv/JZPEQza8L7uGSmDSjeVRCUL3W0h3YFsWt4jD4lvnpTwygW3Nfrgp1fxLLfjhmDr+nNjPGB3668UJbYsGefNrwuHRYZLAJvWSkQTR2ayN69iaWXOvmhANIR2/X4mKMXa+gr1ulfH4egMPmT8sA3Nvq0aKN/PeSih44X5xDGmxhuPPWZa3FjhnfjK8R7f70vxA7Rm+wHgowpl7S6MM5TTMhvgRh1FnmECi9lNTyK8x7NstlU99ktv5NtOedbkFEBF1xSPEJXPdONUHpZinHulaYPI5y0dcPcvmWiW6RUo53DAhibjGkV76uf2KCR7wsLlT0FJpXsIUoLr63VnBQ+3/pGcZX2gOTYdYt+Of0toGTqJdTfTx3alESjrrwLMSCypffJ2jROcXZL9HeSMwRyP/eTCfovybOEE9AKaRX6RT+a0ajus5Pf9h8qC3Y5xLknVPOq8DaYPbv+jFZVds6iHcXBFlx/6jARPiv1IiK9xOsKB6+Za3kHDB9IV8dQINRos726Qc8Et6Qs0U/fnd7gxLefmdOJSjC11KwoJ18MBpfy9/FeJd9JV+YwQ+FDlEB3i/oIihrwJ4dmxKau0OBmlcoiBTZwWH8Sycuo6CGezbpnu5GoOL6CyAz3Cb0a+d9Dw1oqN0dnv3q7hRtzDoKCMbRelmO1cjAQ1AkZWSv0bo4OJBzZTn1uCqWkqp3KJ3Z5Q00Gw2eupGZAKw0e/AhQ67SwpFSALb8FuUjZQpwPZZKGbZ4jJqWw32r+C1309RS2/PESavkR/ru/JKtcQVESsTkRnknnd3Wxt1Jrdnp7HfeQ4ydYoe1C20I/scEOwNEpvp6BzSRW+660/8V6U6Gg7Ef5jeeslMVYKqWzL8tzZWUL8EaTxiQuDIf0ojBkwJOHWFRB7fcP32jJPxZ75TrbyuNNlUhtrpL/+a51zncR4XiAha2vk6mncSf39DTmXbeX4NciPKFdQfGItYawsvAVwJOwpghnwzBjQlvqR4Yexi25P4SyHbuLUfzPuXl4R3Adi0tvECQ5awYuIXSYN0DFtoLujsvnBgpsFzg0i1S4KZWU49V+Zi/exiyDjYC13yvxWhtlXLhg3tWnnVys3Kev8nI+/Iy0/AtIBo8GgrLc+Tw7YVxOdYtRwh97/bJ5cqSeSmfp0UUO+wEzQLcnhewf/mF5OsynvoXUrrhw2iVEfRgJSD/yY5JD6UJcfZ37HuaCVhpjsMlHAVXdH80aYvXaw7RbhdIoMtmLnaDf3KZy38zWp6BjxUJkniPGVxY5VM43ZJucdCN72giovpD9e23TGtXDTC8aFu1e2E9B1poVuzJxqlLRnjwA1PnDSTGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: stars 4, cheap, hotel-type request. Turn2: guesthouse. Turn3: no area named, cheap and 4 stars kept; asked to book Autumn House for 8 people, 3 nights, Thursday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 254,
+  "out": 379,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00024,
+ "latency_ms": 2481
+}

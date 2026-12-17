@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set stars to 4 and wants free wifi, so internet is yes. No area, price, type, or name expressed. Parking and others not mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set stars to 4 and wants free wifi, so internet is yes. No area, price, type, or name expressed. Parking and others not mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set stars to 4 and wants free wifi, so internet is yes. No area, price, type, or name expressed. Parking and others not mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 82,
+  "out": 123,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.5e-05,
+ "latency_ms": 3269
+}

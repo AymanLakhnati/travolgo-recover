@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 3 and pricerange cheap. Turn 2 asked for a guesthouse, so type guesthouse. Turn 4 changed pricerange to moderate, kept stars 3, and said internet is optional, so internet dontcare.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 3 and pricerange cheap. Turn 2 asked for a guesthouse, so type guesthouse. Turn 4 changed pricerange to moderate, kept stars 3, and said internet is optional, so internet dontcare.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "dontcare",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 3 and pricerange cheap. Turn 2 asked for a guesthouse, so type guesthouse. Turn 4 changed pricerange to moderate, kept stars 3, and said internet is optional, so internet dontcare.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 196,
+  "out": 169,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000129,
+ "latency_ms": 1432
+}

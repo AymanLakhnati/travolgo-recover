@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names City Centre North B&B as the hotel of interest (name set). Turn 2 asks to book it; turn 3 sets bookstay 2 and bookday monday; turn 4 sets bookpeople 4. Other slots were never mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1 names City Centre North B&B as the hotel of interest (name set). Turn 2 asks to book it; turn 3 sets bookstay 2 and bookday monday; turn 4 sets bookpeople 4. Other slots were never mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names City Centre North B&B as the hotel of interest (name set). Turn 2 asks to book it; turn 3 sets bookstay 2 and bookday monday; turn 4 sets bookpeople 4. Other slots were never mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 270,
+  "out": 170,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 1406
+}

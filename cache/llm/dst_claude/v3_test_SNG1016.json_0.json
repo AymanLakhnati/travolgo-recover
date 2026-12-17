@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names the hotel El Shaddai, so name is set to el shaddai. No other constraints expressed; all other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names the hotel El Shaddai, so name is set to el shaddai. No other constraints expressed; all other slots remain null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "el shaddai",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names the hotel El Shaddai, so name is set to el shaddai. No other constraints expressed; all other slots remain null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 46,
+  "out": 120,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9e-05,
+ "latency_ms": 3192
+}

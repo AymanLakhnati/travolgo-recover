@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn sets stars to 3 and pricerange to cheap. Type not explicitly insisted, so null. No area, parking, internet, name, or booking details mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn sets stars to 3 and pricerange to cheap. Type not explicitly insisted, so null. No area, parking, internet, name, or booking details mentioned.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn sets stars to 3 and pricerange to cheap. Type not explicitly insisted, so null. No area, parking, internet, name, or booking details mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 50,
+  "out": 132,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 9.6e-05,
+ "latency_ms": 1237
+}

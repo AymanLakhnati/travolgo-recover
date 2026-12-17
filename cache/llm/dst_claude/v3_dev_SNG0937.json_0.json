@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 sets pricerange expensive; says parking is optional, so parking dontcare. 'A hotel' is generic, so type stays null. No area, stars, internet, or name expressed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 sets pricerange expensive; says parking is optional, so parking dontcare. 'A hotel' is generic, so type stays null. No area, stars, internet, or name expressed.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 sets pricerange expensive; says parking is optional, so parking dontcare. 'A hotel' is generic, so type stays null. No area, stars, internet, or name expressed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 59,
+  "out": 143,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000102,
+ "latency_ms": 1545
+}

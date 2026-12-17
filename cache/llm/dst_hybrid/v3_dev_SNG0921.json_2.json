@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 asks for free parking and wifi, so parking and internet yes. Turn 2 sets moderate price range. 'Any part of town' names area as not mattering, so area dontcare. Hotel is generic, so type stays null. Rule engine values all check out.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 asks for free parking and wifi, so parking and internet yes. Turn 2 sets moderate price range. 'Any part of town' names area as not mattering, so area dontcare. Hotel is generic, so type stays null. Rule engine values all check out.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 asks for free parking and wifi, so parking and internet yes. Turn 2 sets moderate price range. 'Any part of town' names area as not mattering, so area dontcare. Hotel is generic, so type stays null. Rule engine values all check out.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 262,
+  "out": 169,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000138,
+ "latency_ms": 1652
+}

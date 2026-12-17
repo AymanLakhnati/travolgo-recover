@@ -1,0 +1,39 @@
+{
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do they have internet and what's the price range?\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The customer asked for the price of the Acorn Guest House but got only a vague 'moderately priced', no figure and no booking offer, so they left without booking.\",\"reasoning_steps\":[\"Customer wanted a four-star guesthouse in the north and said price did not matter.\",\"The bot asked about price range twice despite being told, so the customer had to repeat the four-star need.\",\"Bot suggested Acorn Guest House but answered the price question with only 'moderately priced', no figure.\",\"Missing_info beats bot_misunderstanding: the earlier loop was resolved, but the last price question stayed vague.\",\"The bot never quoted a nightly rate, dates or length of stay, so revenue at stake is estimated at 0 MAD.\",\"Moderately recoverable: polite 'for now' exit; a follow-up with the exact rate and a booking offer could close.\"]}",
+ "data": {
+  "drop_turn": 8,
+  "root_cause": "missing_info",
+  "evidence_quote": "Do they have internet and what's the price range?",
+  "lost_revenue_mad": 0,
+  "recoverability": 55,
+  "summary": "The customer asked for the price of the Acorn Guest House but got only a vague 'moderately priced', no figure and no booking offer, so they left without booking.",
+  "reasoning_steps": [
+   "Customer wanted a four-star guesthouse in the north and said price did not matter.",
+   "The bot asked about price range twice despite being told, so the customer had to repeat the four-star need.",
+   "Bot suggested Acorn Guest House but answered the price question with only 'moderately priced', no figure.",
+   "Missing_info beats bot_misunderstanding: the earlier loop was resolved, but the last price question stayed vague.",
+   "The bot never quoted a nightly rate, dates or length of stay, so revenue at stake is estimated at 0 MAD.",
+   "Moderately recoverable: polite 'for now' exit; a follow-up with the exact rate and a booking offer could close."
+  ]
+ },
+ "content": [
+  {
+   "signature": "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",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do they have internet and what's the price range?\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The customer asked for the price of the Acorn Guest House but got only a vague 'moderately priced', no figure and no booking offer, so they left without booking.\",\"reasoning_steps\":[\"Customer wanted a four-star guesthouse in the north and said price did not matter.\",\"The bot asked about price range twice despite being told, so the customer had to repeat the four-star need.\",\"Bot suggested Acorn Guest House but answered the price question with only 'moderately priced', no figure.\",\"Missing_info beats bot_misunderstanding: the earlier loop was resolved, but the last price question stayed vague.\",\"The bot never quoted a nightly rate, dates or length of stay, so revenue at stake is estimated at 0 MAD.\",\"Moderately recoverable: polite 'for now' exit; a follow-up with the exact rate and a booking offer could close.\"]}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 323,
+  "out": 791,
+  "cache_read": 0,
+  "cache_write": 4262
+ },
+ "cost_usd": 0.038422,
+ "latency_ms": 8414
+}

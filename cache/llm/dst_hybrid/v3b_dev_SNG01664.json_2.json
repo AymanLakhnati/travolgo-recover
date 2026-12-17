@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes and type guesthouse (user says the type is guesthouse, a valid guesthouse constraint). Turn 2 sets stars 4 and pricerange moderate. Area was explicitly unsure, so null. Rule state is consistent with dialogue.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes and type guesthouse (user says the type is guesthouse, a valid guesthouse constraint). Turn 2 sets stars 4 and pricerange moderate. Area was explicitly unsure, so null. Rule state is consistent with dialogue.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes and type guesthouse (user says the type is guesthouse, a valid guesthouse constraint). Turn 2 sets stars 4 and pricerange moderate. Area was explicitly unsure, so null. Rule state is consistent with dialogue.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 284,
+  "out": 175,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000143,
+ "latency_ms": 1564
+}

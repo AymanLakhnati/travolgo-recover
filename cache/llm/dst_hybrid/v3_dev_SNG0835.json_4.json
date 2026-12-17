@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names alpha-milton guest house, kept. Turn 2 gives booking details: Thursday, 8 people, 5 nights, all confirmed by user request. No area, price, type, stars, parking or internet stated by user. Final turn is just thanks.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names alpha-milton guest house, kept. Turn 2 gives booking details: Thursday, 8 people, 5 nights, all confirmed by user request. No area, price, type, stars, parking or internet stated by user. Final turn is just thanks.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names alpha-milton guest house, kept. Turn 2 gives booking details: Thursday, 8 people, 5 nights, all confirmed by user request. No area, price, type, stars, parking or internet stated by user. Final turn is just thanks.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 174,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000151,
+ "latency_ms": 2015
+}

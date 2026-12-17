@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area north, stars 4, type hotel (asked for a hotel). Turn 3 asked expensive, then turn 4 set pricerange moderate. Final turn asks for a suggestion, naming no hotel, so name stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area north, stars 4, type hotel (asked for a hotel). Turn 3 asked expensive, then turn 4 set pricerange moderate. Final turn asks for a suggestion, naming no hotel, so name stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpAgKEAgkGAI4AUIIdGhpbmtpbmcSDGb4yYxl+9YhcKBtBhoMPj6obfGkWJDmwgfpIjAWUG5qOXN9RMSA1w9fAW1p/fqqabx2dS0wJ4Fs2e8L8wmbKX6mvl2+FBMLlYRXi78qwQf2uqITioJasyGv/ZlAE7dy2GchFQS7oz4nmOyUJVKoMB3LYe/o6edIzdDlWc/S2U6YMqRzi0faG+iCZVEU4CCmWA7wP//wtxopiPrpGX4Uw2ax3NVd5J5D/XEvT5uT/9GUSGM3Y8JbWdjIjAKqrtxzP9K6Msu+cgPGfxNNuWsXbXRKNrmmrMw/nlWu0tfIMRUpayXahFwL/qZd2H/ly/QsWexb55T6vSB4LorUChzmBhO8t6Wbf9//3OM71OoRth71akHp8GIfie5bCbLLQkMfI/+u0LNrHbYUuQ8+BuiJwDmBwpIz0VYukf+4y9Ai3dcbAK3sjgi69eKRYziYfYBL5w4K2y+k9OtU53xOd9CfAtzoZ9j2hfw1KgizNejjz/qAKppB6Gzg1CLvQLtogIJGcL3QPu0K+Bt/e8Yv9XNaZ6tbTYUL/p2WRJyxiRNfquAKTh1Ba+uKtUiBSdQUfjOjHvaGsLGlob0GjzRU3SBJb0aYRkkjfpFmbvuReYGyZY7Zwu7DDkIlSepBdjyqPIbmUV+bkXWm66OyZ3JL4yzu67AUV3C5ApBmkU45CFCV5QuAMmxhW1m6rMlNSIU4U/8E/5sgCoLK+AScYZN9rYB4SFs9/Wl0A2FrMPC0tvwKa1j6k3OL7bX6fcc+7dvyzMwYBXWc3+5TUVstn6T65D5nDaUlr1uvSBdRv1JTXsAotVAOezA5vXtYttZDUtL6JHf75WQK7/qqOonz6vHyFqSmE8YSELc9qExjqqUh0ITFkijp+RGx01ArS/vXlMPhINs4qrMuqQYV69eOsYOj7HWyBATkaVITW9cCIawSxWOCfKwPEuDhbsqZayDXAdgOV8Fu+kd5pHE3gnOOg3ppoqqlBEP9DrZPG2T2pPBsmThf/7E5VmRwoVmwZU/TDXgqY12mgGFMOIDoWqM3Lg2SOHXhp9k4roAsILTD9lWGc3U5bmSt11O74WREe/yIVrxWA9SiQHFw1sqEMeHeYB0QFLdw0Qkw6TKppJEE+IWmuIKAyan3PrqIYi0e1L/BUy+7k3viSeAhWQDXClcymgVMpXSYnblodAVJDOg+6yXB9zt68/h+coJEcZqIWuyrsTTfcJGAOneO0BlgSCaYIiq0RtLjjL7Xo+500k6tPeIkwB08kmY7+vpWA+2mwMif4D2LGCrYcrLhzZVzRQ2S/dBBbdLBUJuWqVCaQDwK1IN0THBmmxrgEC5r6f6VQUZt2+/gJT19tKu/wctHhzMWHxzB1vysbkPBctMHey0D0VAodU5WmUvCGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area north, stars 4, type hotel (asked for a hotel). Turn 3 asked expensive, then turn 4 set pricerange moderate. Final turn asks for a suggestion, naming no hotel, so name stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 200,
+  "out": 324,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000206,
+ "latency_ms": 2074
+}

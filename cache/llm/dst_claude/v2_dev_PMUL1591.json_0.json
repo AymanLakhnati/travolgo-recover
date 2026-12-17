@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User set pricerange cheap, area east, and type hotel (explicitly asked for a hotel). No name, stars, parking, internet, or booking details were given.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User set pricerange cheap, area east, and type hotel (explicitly asked for a hotel). No name, stars, parking, internet, or booking details were given.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User set pricerange cheap, area east, and type hotel (explicitly asked for a hotel). No name, stars, parking, internet, or booking details were given.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 46,
+  "out": 129,
+  "cache_read": 0,
+  "cache_write": 2427
+ },
+ "cost_usd": 0.000372,
+ "latency_ms": 2536
+}

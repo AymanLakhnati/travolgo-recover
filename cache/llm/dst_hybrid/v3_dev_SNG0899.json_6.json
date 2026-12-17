@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named A and B Guest House (name set), then gave booking: 7 people, 3 nights, Thursday. Rule engine values all supported by spans. No area, price, type, stars, parking, or internet constraints expressed by user; system's east/4 star/wifi are volunteered facts, not constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "User named A and B Guest House (name set), then gave booking: 7 people, 3 nights, Thursday. Rule engine values all supported by spans. No area, price, type, stars, parking, or internet constraints expressed by user; system's east/4 star/wifi are volunteered facts, not constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named A and B Guest House (name set), then gave booking: 7 people, 3 nights, Thursday. Rule engine values all supported by spans. No area, price, type, stars, parking, or internet constraints expressed by user; system's east/4 star/wifi are volunteered facts, not constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 375,
+  "out": 181,
+  "cache_read": 0,
+  "cache_write": 2694
+ },
+ "cost_usd": 0.000465,
+ "latency_ms": 2561
+}

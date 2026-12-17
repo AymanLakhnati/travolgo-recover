@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes (free wifi) and mentioned a five-star hotel, where 'hotel' is generic, so type is removed. Turn 3 changed stars to 4 and set pricerange expensive.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes (free wifi) and mentioned a five-star hotel, where 'hotel' is generic, so type is removed. Turn 3 changed stars to 4 and set pricerange expensive.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSzQcKEAgkGAI4AUIIdGhpbmtpbmcSDCRlpaxxXpEeeMcMMBoMXtwivsXQ5dP1GztrIjB1oCM3qFKuAmaEd/g0ALSBlzKKRxsFD03ELq/ZME66VIeL5wLGbIMT/r9BHwc3NWAq6gbHeNjA9ynZU81MayC6T2YTdgtATLuAz91EGLaXuGz9QFQYfLs+qQV3Spxfktst2aBxu4U8YRcxm+Cb/tTAV1Ujw+5A7itQEKW1TAUAzXn2i6BIt2cUj5JLozGfPxz706qInzxPehBx6u5judP8aZOowQ6qU3e/bKjMMGQ660IzsKBHyiOLSuo+WgZfSgSKMvdjawPC/F7K1KRi5KLbiMoybYwXTN4wxO0xJgIHHJ9HVa+q1SV3WpPoq/VQlfTqq59NiscnHKMXb6FDFEutkAoq8r5pOUDcRLoPDkzWNQAH2JcsaWLSlMxAbHe8Be1Lb0nCVucb0Io7k9kWOD3knvkj9b2Bvc0C2sfAV44MxbfIvBDepxzfw+0qgumQDVfsD/H0f8oBlxyYtKFBqervqEKxa8eN2upDWRTN4APErmv3YLs3lOOvzP5y26cgmPcYxSX1LwcO1tSNthhnpIiJQP47G2ed2+JTj1XRS6Rz0YD8Sbo6EyR0TmoumgamtfgU6vDQUQJfwt+rZ8+dPkIs74BqiJmeJ0G0PbghdN0oAZOZxWPyphe6j/ET5T746t/r6VA9ROlowMv3RoMqKuAMyGqotuV9CInHkRrab79lC9XHUYPley51zsdgANuHkRybB7yfQMMIIhpEOWbd7/8SJ8l/6yaL44S2Pqkc6yP4U3aj2p9Y3j4TxRZf6MItHRKzB3WuShOAQDf429caDidXrIjFcDy8ySHdbHhg8Z51O4s+03ndVXl9m5geg+/sEO+UX3X9QqO1M9Ho+1+4StWAbTiLoMXPNeFhXQa2ZwdiZG/Qbvsq2m5W7iREbVHj2RZvNNnXFr+tbJLi1Xo6nr76nQx94uwPMtA1LR1EFRYi7HLZtCrwAaqLumCEH4uEIx8nMx/Lr736G2H8q6c+s5vsLHZsgh20VLZXeDtORvr0FAXkxD9GOTqZs4w1ihgZJYyoow+IoCLZj3fe8O9dR8Jve94fnWf89sTnvotjT7k+cMI26OQVG1a3fFVbG3+liyFIXlOqVuctGtlcNQU5rGNGefde5u514VevpUFSoGKpU/rDdI/id9kMZ/cO6NlLLQRhCNhLT9gXlLe9s2RrLWN/Glb+M6GeElJ+b4S7JvWHl6vShqC6vD5+/KSZKVcT8gl+JbHVqfeDz1PxeMMMGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes (free wifi) and mentioned a five-star hotel, where 'hotel' is generic, so type is removed. Turn 3 changed stars to 4 and set pricerange expensive.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 263,
+  "out": 274,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000191,
+ "latency_ms": 2949
+}

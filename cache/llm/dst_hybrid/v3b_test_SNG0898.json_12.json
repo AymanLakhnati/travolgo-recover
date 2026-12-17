@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and cheap price; turn 2 set stars 3 and area dontcare; turn 4 changed price to moderate; turn 8 set Thursday; turn 10 accepted bridge guest house, 2 people, 3 nights.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"bridge guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and cheap price; turn 2 set stars 3 and area dontcare; turn 4 changed price to moderate; turn 8 set Thursday; turn 10 accepted bridge guest house, 2 people, 3 nights.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "bridge guest house",
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSuAgKEAgkGAI4AUIIdGhpbmtpbmcSDOMiiIeX3uZvUsHJkhoMKjO3Wx4EUdBZcnijIjDjHL9fKBKftlTKxpHWU++69dPckkcRZx9STShulYy0u8mxHHpsWoOqS5157wDSyygq1QemA+c8ew0XogRSnkl7r6JgWPgVN7l0XEk2hZfkPxxmDufhoQnreRHxCdlXYETziNvFDZf8y+J2PT3uHN8b9Mu4rGhNfIfnz+EkTcThmJihrISQpOm+2za472Q9kx0PP5350hVLmFlNdV1tqSeZ5hCTwa4mwYFHVm4iVyH0Ml/1d1V4QdaB2z6ZUpsVXpMGYj8O7fk7cEXjIFan9udK/906KevqOTlP+LrFn49mh1pY2W6JrXfXtZ5GXc6RixtmU3NrJIhdyD6ziw3KISMD48sLyIe9fMG2XkH9y46idgmsO5yJh7PByXkgzOLkTZyMYGPm2C6pKyfOuJ1sjW6yHneL4OaevbBB6sYq/SgQyvUJ0RV3JJHYycKHLcDGdOJ379CeEwI7uLiCjbMo+mSi8Xt+UICPazJjmNiMcYA6lKmeE/PVnwCeCQ2mub1/2ZMw5vtkXODEN2pxHw1O+s1U5ek3hKJ9fWc/1S8qCjhg7eOrXyBWltNeIpg9RO249UFZxFcprgfrtEI1+0rP9hgLmAn3S623penckLp1IuvxyvPevc82RAugGA2EFHNPaBS8U8v8oe1f68cxLXtXl5Hv0aVPIqKiMC9CQIT1gVk0puk1pfKUD0S2wUu/2F6h1YCB37QB18x2793YbJYTlUiIZRD6Wz0mCmh/cEBRX4eIb54vfHj1F5UKLlmAw0eb2YAD7vRNIlVB0xUJCFUX8s39Aue8JfRzaqQ3evGpSEl3ogmUqj3aThMI56CUdgcZ8wskpxoH6/YqvMPJRVFrJ4QKBRpPZ6I9WFR1k1MMGJ9Zvb3O4Nw//kEExPX3bk9TrdD6MjF/RGFdGbGtCXP8EgDjPquxy6ELZNlqC0PowrViKxlWbPqyclYFD6l3Km8bnQYA3+2HQrRZ4OVh0+ttEvERYkyyLr5hN5nb+EFGCuN2G35RSRtfMbSJjdNOc1uJLh1yLa6n6Hj8Wqa42WgShJXfP5aYPOH0z1tl3BXGqdKbyQ0F8YV+eMU58ye029/9y8V4uFX4oPp9NS7vfNU0gBg0Z+bqdok/WRGaDw1JQR5p+SIrRmsaMfgKsSkDpYNODJk0h2/3unsTIJrSwJVfemjvCYHakMjEFqARTA/h7ks2U80tD5bkTvLWemGx8wARLm75SzQudZD/ehBWg4jwevfgUpwTVDISkuFjmkOkciDQXZLxM1BJt7b4dUH/5hTmdfTK7oG55yaukz+8xPDW8trfI19Zs1pgIXF33zaurxIaVPuN85q8Tjt/1IWTKp+Ze0fmMcl7t1Motq9D0+ddPpmI3RPJLR+4tBsYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and cheap price; turn 2 set stars 3 and area dontcare; turn 4 changed price to moderate; turn 8 set Thursday; turn 10 accepted bridge guest house, 2 people, 3 nights.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"bridge guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 708,
+  "out": 345,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000271,
+ "latency_ms": 2709
+}

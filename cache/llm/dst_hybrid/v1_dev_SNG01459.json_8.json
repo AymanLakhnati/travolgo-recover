@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet=yes, turn 3 type=guesthouse, turn 4 pricerange=moderate; area dontcare via 'doesn't matter' and 'any place suits me'. Turn 5 accepted Avalon and set day, people and stay.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet=yes, turn 3 type=guesthouse, turn 4 pricerange=moderate; area dontcare via 'doesn't matter' and 'any place suits me'. Turn 5 accepted Avalon and set day, people and stay.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "avalon",
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS2AgKEAgkGAI4AUIIdGhpbmtpbmcSDG/vnlFjohE8pRtbYhoM5Sp8NHaQdg2k/4LdIjBhrNJmtN3i8Nec4hTcxcmDtDDlNDtjkWNeO/JD2Ss2MFHwZ2rSAaTAGMKBhkxKq6cq9QfEIZBllR/KigKE/oztY9oSLsxK6yOCK9s3ZdCv7AwU/kqEW9pLR7xLGhdcj/x4xx4sVdcuQbV+c2HD/ihn4mBmANEIpTmXvEKal7k2ftezjynL47OOXATvea0pcFe8Oo0Nou9IXRf3kVhWf45tWTUQU3GqfeEj52aXKt5TG788MWpxxZf3tQrgu994MSvVg20ii4FUPJ/yHlsbfj9NoAVT+0oRjxgM6qavevCzoTkcteF2O4V1fxYtbdj4o+91757SooyaNdP5lM7tYzmVvxG/y2NGc3t+d8zD/30ur8pNHnHfQicUV7cKVHGHuzKDQ35fCI+gD81c4lQ4ksw4itPuHAFDCu5j2xDrxYFGDoeNBnaXGajoIIloNqTf/WH58dIdum7D4fVxF2QTsKuUW2RYU4O2kgwpnnSkyjn/bdGZvCTv/xJqR2gTPTmVLTIVQ9LPKxmh0NIP9jkj0b/WFm3KF+LdisNDho+kiRsPAxE/BgFj+z0ysaLM8QYNjYkV5xOhVuodtGtbDNugblRPmuyFAkNEqavh8E+V9CryGp5tgrHaozlb8KL/CgtLXAIBt2zaoEq9ZFBKq09xO2m83ILMEIQPwYWqq/0TU+I32097inx+G86P8Q3CaeEthSCPtiZJlqldzM0rz7Xn/P6bmqRWtVE6gHo8TpVts//NvvqwBCyqZ1MPkCrL+JYeTlTcWy52bqWelTN/EtE+ACBwrH3m4d7mr3RSAe3jxATILoV1J4jicfmMnK/aJT59G6H6RXTOsusiRUPAgQVIP7n3ujBnIRVIiHir2LqhBf0EYNj4bVJruV5Py5/87G+BHWmxxg7OVMnenQ0El7p3bsviPpsWt8EGWDMXgN66X4xvIaH62HgtMY/P47vo4QQZKVVg5jyJcjYGavtV3JZlGUL/qLMHsSrORJPO0qUOOBbwd5kbwAQPHTgosiNBRe/xgPj7w8ziyDPr8RPW1Avv0oXWaiNl7sjVXChyGNf3slAUAc5H9m+2plHchy8/vjYrR0975a7SsCKp3BHMix2jd0Uclu4fE7pRXDMZGo8VybChrGA+uG8OHs09Vp9XPvEE1d2879FMWZX/BMU3/3xxe1wJ0dyIRbHs3lF7efvzOi1J1Bo5SWJe9ClU91S9cF4nocnnjgPOZ8aN/SG95CSYuN32T8x9e6vPs+uJexzUzNVOxLzoU79mjzai4+Jz2RQgF5WkQy4Ph0ksVYohmIZS5c21jOC/zbzzxRzFD5Zn+ebvQY0LUblbrNgixXUDUPh8WXsDeA2Q5gwTmWpGAl4AD50QuXEIuHqYRFoFJY6qgLxZpE99SgrxW6LOzLhUsKf79jmwMg+Muk9kEBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet=yes, turn 3 type=guesthouse, turn 4 pricerange=moderate; area dontcare via 'doesn't matter' and 'any place suits me'. Turn 5 accepted Avalon and set day, people and stay.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 577,
+  "out": 361,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000264,
+ "latency_ms": 3150
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area west, internet yes. Turn2: pricerange dontcare, parking yes. Turn3: type hotel. Turn4: name huntingdon marriott hotel chosen. Final turn: no booking, call themselves.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1: area west, internet yes. Turn2: pricerange dontcare, parking yes. Turn3: type hotel. Turn4: name huntingdon marriott hotel chosen. Final turn: no booking, call themselves.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5ggKEAgkGAI4AUIIdGhpbmtpbmcSDNpTBOcc62CShreRABoMVlrqA3l1Ju6xsSjGIjAENXKlwg1Fhkhr0z+W/B7KVS7UH3LjWqa/RfUNfg0UPgOJ+Ss9MEgsb2aY6R6bJIMqgwj5HNoCZ3QWuPIxrew7enTAlZP6sZ07QnpzbBrv7rP5p1sR6kX89nuc52ouFiAR1O4G0EMer9fuoN8KzcOvmr8mo+w98UHkmkAWsHR9nDRKzckGVOmc6+5k95xPQgrKds7bT9aIIvhQYCDFgZnULSho/LajfWsmBmyo5YhKbiBDAVrSR2IEYd5xjVHJ2u3GD2ogQimyDVZFV7OCSsrm06hegNjhfOZOP5sMz62zCitLtg/0Axc4zjKTqnunFhoumHOt24lzzDpUABHyEMiDR8I+1rsPZuSZOVmyWywtBZW4TvEgrGjUdbuJ/srkhPCiMWS9+M/wrxaBtgDHJ4PHteTrct/3geCovb48SruE3CfcmW2EUuKSFOuAeOvngtyCdmJV3picPVSrXLafg6Hw8pVzu+gQSiRb1XAkbAtLUceJDwZNzgc7Woru2I2Ex+JK33OngYAHk8vZ7CSuVkiqX1bDNRC54N53vsdoRi3HTGuZ5K5aL8qvKgmBfzs4PtU2uZOzFilKTBDTszMwiEMeuJGwnQ4tlTwzDQefFFxj652pe+R7Kkq8SS4hYAaD0hUbGC1JTaH+NhBxgv9cY2OslsfFozBhhen6R7AO+4GS8DqP/qLy2dMt6gU2I2hBu8os5s2qlGOdiwDwHQxiYUX1sbbIZAVv4DhX6DOQRYLw82RMsZmMfmUMbdQOBfoSuxgIbmDJBuHFpo7j7vkL73nNbK51fEoMsoaCz9CvKUni6y1Isr/JlbHrGeyGTczYaZF+BQ9rOJ8lD4d/KQ3NW/V1zRiIC94q/TVbbjZdxRHT2U3BIJ/EVaUabC+l+N7qWAGBuScgXkSIHYEzzj9DuVAqu0tXm18kQPkdACshLCoJsuc527PRr4rRwRk8kXcTDJSuwSpnhiQ8EYY7O30zswLduvzE1uwtPjHsNPXzTeCPUZrKzq6YJSnWaAS3bLH630GIKaxRk5WVvaZ3KTqI5nLScpxqm+wvg1TNjKiH5OC6SrE1isDverRarVFOOtJBC1+s9Lr1hLFyNQCK2ShwwjDEsm4/TXGnR9Ym2j6po0sfvUGOI0Oz5yXq06rncdj8FPaK005nnv+ULj4J1NFqWvnUgcroEVoai8bs6WZ6HVB0kfX6RQoZZOi5xEfCEosLi7AQXl0tz0Y00AC1hqBf/O4AszGmu+ScCtMfr1ZaTyddD47fLdXuTM+/g8hi707ggMrCW7vm723mnNLMUa5TModgwYPsAdOM8cO5gLOqMX1HNA45J3aLKSCT1sDnwJzJMUaBZqgRsFIxEGpDxasD5SSw55wY3j7s4RzWZ1LPRxNvqvveej3zmToVasHjeIppxxJH7EYpy1g3vcoQRucrAVzelRdiVPJqGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: area west, internet yes. Turn2: pricerange dontcare, parking yes. Turn3: type hotel. Turn4: name huntingdon marriott hotel chosen. Final turn: no booking, call themselves.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 352,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000235,
+ "latency_ms": 2595
+}

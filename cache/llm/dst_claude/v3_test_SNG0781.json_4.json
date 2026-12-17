@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named Warkworth House, so name is set. They asked about its price range, which the system volunteered as moderate; this is a user asking about a property, so pricerange moderate is set per convention. No type, area or other constraints expressed by user.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User named Warkworth House, so name is set. They asked about its price range, which the system volunteered as moderate; this is a user asking about a property, so pricerange moderate is set per convention. No type, area or other constraints expressed by user.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named Warkworth House, so name is set. They asked about its price range, which the system volunteered as moderate; this is a user asking about a property, so pricerange moderate is set per convention. No type, area or other constraints expressed by user.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 188,
+  "out": 154,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000121,
+ "latency_ms": 1993
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area west, parking yes. Turn2: type hotel explicitly insisted, internet yes. Turn4: no stars preference, not dontcare named. Turn5: asked to book Finches, bookday saturday, bookstay 3, name finches. Latest: asks info on Finches, name stays finches; booking people not given.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: area west, parking yes. Turn2: type hotel explicitly insisted, internet yes. Turn4: no stars preference, not dontcare named. Turn5: asked to book Finches, bookday saturday, bookstay 3, name finches. Latest: asks info on Finches, name stays finches; booking people not given.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: area west, parking yes. Turn2: type hotel explicitly insisted, internet yes. Turn4: no stars preference, not dontcare named. Turn5: asked to book Finches, bookday saturday, bookstay 3, name finches. Latest: asks info on Finches, name stays finches; booking people not given.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 277,
+  "out": 199,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000152,
+ "latency_ms": 1620
+}

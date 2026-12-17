@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names the Huntingdon Marriott, so name is set. Turn 2 gives 6 people, Saturday, and 5 nights, later changed to 1 night in turn 4. Rule values check out; bookstay becomes 1.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 names the Huntingdon Marriott, so name is set. Turn 2 gives 6 people, Saturday, and 5 nights, later changed to 1 night in turn 4. Rule values check out; bookstay becomes 1.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names the Huntingdon Marriott, so name is set. Turn 2 gives 6 people, Saturday, and 5 nights, later changed to 1 night in turn 4. Rule values check out; bookstay becomes 1.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 382,
+  "out": 169,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00015,
+ "latency_ms": 1548
+}

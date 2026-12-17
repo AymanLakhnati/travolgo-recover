@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names arbury lodge guesthouse, which is a guesthouse but not a type constraint since no type was stated; turn 2 accepts booking with 3 people, 3 nights, Tuesday. Rule values check out against the dialogue.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names arbury lodge guesthouse, which is a guesthouse but not a type constraint since no type was stated; turn 2 accepts booking with 3 people, 3 nights, Tuesday. Rule values check out against the dialogue.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guest house",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names arbury lodge guesthouse, which is a guesthouse but not a type constraint since no type was stated; turn 2 accepts booking with 3 people, 3 nights, Tuesday. Rule values check out against the dialogue.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 350,
+  "out": 170,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000145,
+ "latency_ms": 1326
+}

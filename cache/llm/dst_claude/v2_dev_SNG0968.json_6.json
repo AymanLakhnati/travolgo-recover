@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type hotel (hotel that includes wifi) and internet yes. Turn 2 set area south and pricerange expensive. System proposed Lensfield Hotel; user asked for its star rating, address, phone but did not book or accept it, so name stays null.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type hotel (hotel that includes wifi) and internet yes. Turn 2 set area south and pricerange expensive. System proposed Lensfield Hotel; user asked for its star rating, address, phone but did not book or accept it, so name stays null.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type hotel (hotel that includes wifi) and internet yes. Turn 2 set area south and pricerange expensive. System proposed Lensfield Hotel; user asked for its star rating, address, phone but did not book or accept it, so name stays null.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 245,
+  "out": 168,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000133,
+ "latency_ms": 1755
+}

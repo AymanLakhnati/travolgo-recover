@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: pricerange cheap, internet yes (free wifi), and 'The hotel should include' expresses a hotel preference, so type hotel is valid. Turn 2: parking yes. Name not accepted; area not stated by user.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: pricerange cheap, internet yes (free wifi), and 'The hotel should include' expresses a hotel preference, so type hotel is valid. Turn 2: parking yes. Name not accepted; area not stated by user.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: pricerange cheap, internet yes (free wifi), and 'The hotel should include' expresses a hotel preference, so type hotel is valid. Turn 2: parking yes. Name not accepted; area not stated by user.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 159,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000131,
+ "latency_ms": 1949
+}

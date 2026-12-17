@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set pricerange expensive, later changed to moderate in turn 3. Turn 2 asked for a guesthouse, which stands. Turn 4 set area east and internet yes. Name not chosen by user.\", \"area\": \"east\", \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive, later changed to moderate in turn 3. Turn 2 asked for a guesthouse, which stands. Turn 4 set area east and internet yes. Name not chosen by user.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSuggKEAgkGAI4AUIIdGhpbmtpbmcSDDG46LowKWABAdjqoRoM0IvawA9e3BMxam6OIjC8bTu9lqTjDRipdD2G2sKGkmnIMekJQ4OSMCm2vk3oMItR6xBoZPNymC26XsbBg6oq1wc/8U3Jz0Hch3AeoyJM7c6xnjPpc+diwm7xb5eF2k7/seoElGlZg5vWiOeDg1UpHb+Tq2FSbItJSczKtpQRIoMVbDlBB/vgV9sfX4n3uC5aiOjL4UaB9s41zYPgoKU8NSyVpGvPBBdPkUowq4BPle83llOhEojxwKoqSAAEP3uuzsNL6B1v+t/LIToG+q8h1AOXnUu/sbYOed8h02Jri54sGiQXf10EstG+FsZKbBrecHhSWeU63Wk7qo74JkJnI3s4WCSYweBcvU7Sj2pSMkXPaHiHe6+Yvdiq0oqlieaCqBNzr7MsoP+ycfNOmbIV7dBqhGn9cBH17Izws6tBHX0cec3DcJY3boTg2/Wyuei/v5DDtaRNIS0oz1fkQFadTLmzK/664V7d/wcz7LLIlbkkE4TWYLidot6yiHbSeK3zlYSfTqX/eY7mnB627mB/DqgEAL91Xpl3f62yS5fC0QK206ehSyRypszBb62PFPcbShvFZxKwpfJYuPNdHz6lV7R0tc423RXopV7XYZWZgj3dHUe0ztOO4rScaVCKoiDiMgR7w4eDp83/gZoPcJT/9daVHRLT0edU8KepDZh6PthZ7ySyPfI8tVuuZyKI/2/0p7oqQTQv5IxmGR6f4l1W+LABznL9lqigLFfAUNf4sEuzF5WNQbmrc8LlGqvf3i8D2Sc7XeKKPUfgtDIPsHZU7mVdiCY3+ak7xGZN3mpHxo8u3U6HdKTs6An07xxcJqZ93pqZQZqUwnOW4zqQs9k546MAsjcr9K0yto/fb9O1fE+XREM/8dntUnN+kc+K4eYzVwbcMTsKZAmKtt255PTAZTKI/z7hIgCZ83mA0wGHPaTdtwyx2d4+z8TCSpGHmxLONuGANGyOh58AGVQ/ySGo6i/2nEOXjGqAOGpXPrFDzxXIKbOkWU76qtUGnf8oxr65njbQm1gb1l0VRBQcZdCK+Q8jIHxn43mNa2/lITdRDbV+lJsn98uFVUnYv8KNqXwqZdv/8mSx0x+OOl9Kt/zrfrruZ24jcPxKkCHu3ETlzlLLmpPNFQpjYFCizTxeMO5nmv7U57NZjywPkqwuQ9owfiDwTeJNRO050GaYrtSV0ofZyD4tuAvGwOiueGX5dG9lLVL6TTGFlx5xakUHotoLayTUsw7KrlHZ0H8P4t05gYJgWwXkJwqEo9UwtBfzpBeXCWg0qJFPss3S/xgH+8NJzctC+FgsSCZm6ktYis1/+1ZAJzVbpqY3Rfai0ljqA3sdf5Ty5lhIBK1UGARfcdPs4YXkx80U1OzmdkSyqeNGsUnAQlC9Nq0b/hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set pricerange expensive, later changed to moderate in turn 3. Turn 2 asked for a guesthouse, which stands. Turn 4 set area east and internet yes. Name not chosen by user.\", \"area\": \"east\", \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 359,
+  "out": 334,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00023,
+ "latency_ms": 2414
+}

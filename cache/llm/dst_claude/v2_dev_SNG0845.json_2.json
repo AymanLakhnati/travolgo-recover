@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, parking yes, type hotel. Turn 2 changed type to guesthouse and set area east. Other slots remain null.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive, parking yes, type hotel. Turn 2 changed type to guesthouse and set area east. Other slots remain null.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSigYKEAgkGAI4AUIIdGhpbmtpbmcSDJDIcVwJjKl1s4s2BhoMSc5Ews6Gb1z2pULhIjAYRCaMdBdE+6LgqVVx6TToFzycA/jGg4sltB/rkwUpDpyOFTS1lKzw26jPd96cGUUqpwWyDgt8HiH8u74cXBlvmwZv5dKHZ08LBo4QqvUpMgpo8dYkkTfFheLvPTGWrXAerkMwnGCdnyV9FeWeqlugyxga8cnR5cPXNNtXKRsrdmUa+3VwzPpNSlb6OYX9L02GZw60+xoEYU1wmuL2DmAx8iBYHbxZxqO1G2eDUm8Dmr3K5aLMIPVVN7gdndgQBgTQB0BfSH6Ta7Js63UE45ePus7RbK+2s0Iqdw2v8GAx8QbCMuhndBEHGbSqHjzPZANWx/zEQdfUYH3ktCKUkverLiW/CtfCrHRlX46fKwlieTSm4G5NsFxUModCULn22qA9bVA6dH9+4HVzN9vAnlIoSNTlF4tpkcY2yFvfs+DTM6PbqtKLhck0Aqp4vG/fCQlz1NkMnXjAp9bq441lCGEGqrJ86q7//I989kGo6D5kJxiRlXLAVj8cJivbL3pbhDHFlUhsBgCdosj2eFEwm3CFDpXXtSoTikSLT4IeoXhZ9Z5eNtLwFNyfSLNr7GFA2r01Eb6iKg0yfEgPuXwN8TrU1anKIUppLcdBFVXb2ncsMiph5ayezk2mNt2cSH0/c1JTkyhzT2cQfW3g6DB7gHYIovclI0885BMSufAd/sO/prtJMQgowyIq65nMA2/iSruaP8FhsN3ZczfOhRlfX/nk77MtPfhtPJNSM0+wKHslfp8orY4STbn2cxhr5/tzehbJHZkwFkPZ6ziuP8wNjd+PbQtyvnCSJdEpRKiMI3wEQ5PM9XlW7D9HNiu/WyZnXdbZun+sM2hBjbz9yo3jChBKsfsU2iTKr6qJTVgq1z/rqBhJ/W45qtD/oRtM4IJqwW4Lbk3nZV53L6XLkl7fdaceyo7b6AK5NK+8Ui4etVg1JoUTVe3qRGWlnAxSupK0MeKLDAfppFVxC+ZeGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, parking yes, type hotel. Turn 2 changed type to guesthouse and set area east. Other slots remain null.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 105,
+  "out": 198,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000134,
+ "latency_ms": 1518
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 2 and area centre ('in town'). Turns 3-5 set parking and internet yes. Turn 4 set bookday, people and stay. Turn 5 chose Express by Holiday Inn as name. Final turn sets type hotel and restates the booking values.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set stars 2 and area centre ('in town'). Turns 3-5 set parking and internet yes. Turn 4 set bookday, people and stay. Turn 5 chose Express by Holiday Inn as name. Final turn sets type hotel and restates the booking values.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSgwkKEAgkGAI4AUIIdGhpbmtpbmcSDLzRJnSwdB8zAeDdpRoMiVai5PggGSMr57VmIjAbNJO5aHPNc9kbKMj3bviUUZNUPEb7BfJ9mAA0ZXpTWBamBMTf/ZZ++/WLLOo72foqoAg2kFO+ffBp1m8mQH+6k6F/KSjeabfVqLKVZ8SAA/UkbruyoWOu9+wV89EZrBdWlfsEvUvKiQjrevgKaXydB/+9+qiGu+UPArrCScADbyQpxbxrJEJTftWNRrdYtQTuhQT3Ds5wivoKWyxGOGym9L/PXi+IKZjOIJzKNrZdQIbMt3tEF6CMBmDy+mzBRSQTRfi6eqbjPw9SQj86fsHyS97bUSI9mVS56WDZyghJSoy1I0ThSXS3RPNnzmhXO1LBfd5vidZiFCg6UhYG9RTXcE0nws+n8CL2wMoWPM8kbFLFyWv6Lzk7CdhhL8l0efQvA4877p1RQxEb3HXeKzz4mb+Py9/NK3KHcAVigi4bxC0wUOrk3IuGW6u41TQhqKfI0Cya1JfAthHJxlzQNtREW+IvRxrK8V+YynT11dmxx/3wb3Oy15hV4cvt0C77bGYwau2GIjLjgQqTkp4YTXQKW4gmCLVMg46qBuWZPqP+VbHzB+tsPgo/PPM0M7GfKRKa8wUB21vTtktCSISm7QzBKWpq6uOjK+ErKYsc9MxBMiTuZiFT6YEZHYDYDQaI661arcmGu8h3wgaHWCTpr9CBQvKi1VMnwWdzgy023YpBWh4u9ERPfzMZUE28n5mvYiV4REHDCiEYg4b4QKTAUrEUtwik1id09btD/Q5Jm5Jq8kIr+uGHrc159pcrXhEiRN7azlSBiT2LbSDHOCZChNGq/i5WlT9IvXCf2mwp9Y7OQiGES25Qd3x3FETi7ENq6CCTc3k3CeECIDzt2yyweJCMTO9xp2Qkt0yP8VEDGQDlsMKxwWddlSFDa7jveIciaF6ZSkBmloFTLqxHjm3ct/tl0tP6xu3qPrl0iN0H6z/IJ/p/Zr8y3P7eaq8DArJcoLNTkQSq1jqMOHTiXLspVOFZv+qSW9CWQAPm6E1ccDZYq/D6AHeP3wAadN2WSJ1WlXCd9oHJ7a750X8CVoP6cs5QtjYKQylTJG9dqtGs2VN4oGIrmBB3wrsvswQXHw3u5GubDv7gCqR5YeWl7jAzsjXrOod1YahZMAz6SWP+FxCkqC27tzms0meLWbzMYCme7Vf7YE5RiaAo7qfYkNOK+s5HgZH40r8Y+jMUYKcuuImXdZcFHTNaox/JsgjsVY2heBx4jQcntoK8+KRmNAZtSOqQYqMZiQ1+H/5TQuxvxwzVIDBPqCIhdqGp0lhJPCDGWTPnl+uLQSefiXQTw1L6kaqvXIObqFvEP59ZHoq+6CGb+xtTQ6KGNMXyM1+wHk3N1gbTKeFDg+UBxg/srE/BfkvhFE5+U/k7G/CK2KKDwSGpHt49HBWWiAKnHDYVq0tqeYuk9YIwiVfasnfY+bQNfjdrAlS2zCNZHSScrQPlAY7hzQCP0W5V4fNVeLzARkHIj20ApAUYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 2 and area centre ('in town'). Turns 3-5 set parking and internet yes. Turn 4 set bookday, people and stay. Turn 5 chose Express by Holiday Inn as name. Final turn sets type hotel and restates the booking values.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 416,
+  "out": 398,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000266,
+ "latency_ms": 3095
+}

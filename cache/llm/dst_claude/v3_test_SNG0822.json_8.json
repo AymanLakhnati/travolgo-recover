@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User1 set centre area (implied by coming to centre), expensive pricerange, 4 stars. User2 asked to book University Arms; name set, 4 nights, Wednesday, 5 people. Latest turn asks for reference number, no new constraints. Type not stated.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "User1 set centre area (implied by coming to centre), expensive pricerange, 4 stars. User2 asked to book University Arms; name set, 4 nights, Wednesday, 5 people. Latest turn asks for reference number, no new constraints. Type not stated.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User1 set centre area (implied by coming to centre), expensive pricerange, 4 stars. User2 asked to book University Arms; name set, 4 nights, Wednesday, 5 people. Latest turn asks for reference number, no new constraints. Type not stated.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 345,
+  "out": 175,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000147,
+ "latency_ms": 1484
+}

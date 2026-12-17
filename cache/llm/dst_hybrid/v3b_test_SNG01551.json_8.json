@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets stars 3 (later superseded by 3 star in final turn, still 3). Turn 2 sets parking yes. Turn 4 says 5-star hotels with parking, stars changed to 5 then final turn says 3 star, newest wins: stars 3. Turn 6 sets bookstay 1. Hotel type generic, not set. Rule state confirmed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1 sets stars 3 (later superseded by 3 star in final turn, still 3). Turn 2 sets parking yes. Turn 4 says 5-star hotels with parking, stars changed to 5 then final turn says 3 star, newest wins: stars 3. Turn 6 sets bookstay 1. Hotel type generic, not set. Rule state confirmed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets stars 3 (later superseded by 3 star in final turn, still 3). Turn 2 sets parking yes. Turn 4 says 5-star hotels with parking, stars changed to 5 then final turn says 3 star, newest wins: stars 3. Turn 6 sets bookstay 1. Hotel type generic, not set. Rule state confirmed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 378,
+  "out": 204,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000167,
+ "latency_ms": 1740
+}

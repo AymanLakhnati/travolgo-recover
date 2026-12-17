@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, area south, type null (generic hotel). Turn 2 user says yes to booking the single proposed Lensfield Hotel, so name lensfield hotel. Turn 3 sets bookpeople 4, bookstay 3, bookday thursday.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive, area south, type null (generic hotel). Turn 2 user says yes to booking the single proposed Lensfield Hotel, so name lensfield hotel. Turn 3 sets bookpeople 4, bookstay 3, bookday thursday.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "thursday",
+  "bookpeople": "4",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive, area south, type null (generic hotel). Turn 2 user says yes to booking the single proposed Lensfield Hotel, so name lensfield hotel. Turn 3 sets bookpeople 4, bookstay 3, bookday thursday.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 190,
+  "out": 182,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 1783
+}

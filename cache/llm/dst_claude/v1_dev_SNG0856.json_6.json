@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User named City Centre North B&B (name set), asked to book it, then gave 2 nights stay, Monday check-in, and party of 4. Other slots unset.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "User named City Centre North B&B (name set), asked to book it, then gave 2 nights stay, Monday check-in, and party of 4. Other slots unset.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User named City Centre North B&B (name set), asked to book it, then gave 2 nights stay, Monday check-in, and party of 4. Other slots unset.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 197,
+  "out": 135,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000111,
+ "latency_ms": 1216
+}

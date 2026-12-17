@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets cheap and internet yes, later changed to moderate in turn 4. Stars 2 turn 2. Turn 6 user chooses Ashley House, so name is ashley hotel. Turn 8 gives Wednesday, 3 nights, 2 people. Type is not stated as hotel-specific, so null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets cheap and internet yes, later changed to moderate in turn 4. Stars 2 turn 2. Turn 6 user chooses Ashley House, so name is ashley hotel. Turn 8 gives Wednesday, 3 nights, 2 people. Type is not stated as hotel-specific, so null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets cheap and internet yes, later changed to moderate in turn 4. Stars 2 turn 2. Turn 6 user chooses Ashley House, so name is ashley hotel. Turn 8 gives Wednesday, 3 nights, 2 people. Type is not stated as hotel-specific, so null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 197,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000178,
+ "latency_ms": 1562
+}

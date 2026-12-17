@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 0 and parking no; turn 2 set area centre; turn 4 set name cityroomz, bookpeople 1, bookstay 5, bookday friday. Final turn asks for advice on duration without changing any slot, so the rule state is kept.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 0 and parking no; turn 2 set area centre; turn 4 set name cityroomz, bookpeople 1, bookstay 5, bookday friday. Final turn asks for advice on duration without changing any slot, so the rule state is kept.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSwwcKEAgkGAI4AUIIdGhpbmtpbmcSDNXvD8P/39RrmKPULRoMdnE+Y1dWM7J+PsQlIjBoPqYR5Qu/SEs8HXGMNtXAk/S8uzcUhOD/Ivwrq8tEEnurE23Je59tHZirP//F8ZEq4AY12gjaAZdhE1V3lETv4dnheoTDfI+HHPvh6HPvxI1YYFaHcbjf1IHN9+hlWgb8QbEfNa7iV+LUeFjD+a8HFYq6Kyx0w1IcT/kVIWKJSTaUqocMabvksN/f5xO/dOWdMa5N42lKlHNoGQ+wkK8y+aHGVqB6Cez5BcBWWw3NnGQiw+aiz4LsGpidt/TzI6nek90RxeleikrahhpKOMLdhzncGkDS9VI9eSq8pjaMUYoxGJYFi99Y5Tn54HO9ZSROK4C+7lfdwnj0gB8PfZJ1bkd7/Yw+ydYC3u1f1DBab7bJ5sDWFwGOarX/GYyD/ClcYnrozYQjCe1IYABAS3wITFDxDMXdwjnd0QYfRE/aX+KJRhWxhFV+6mdZXWaX58mQtKouImP9ZlWR6gUCJDu2e4GfvLNqbSl+L+EcjUYDsq//I+iZvIY9gkhiREOliCEQixZAxWGTGKwNGksbP8LUSPGBUPdEwr1kNQ01SmOUbOrbnXH6NaM5QRtQxyDMtxePiYjBeiphTSNShkgewSVPPr7I2kjxlu/Cs4xqjcCkshKPmdosw4O3m96QZoSNjTNZufCYfF1PhiwVzKcB838sJhfigdSRvNRmuarMEYBPJkKSP5/9llseP1Js0XvW6uPOtBxiLC8laiMWkEcl+CkodQzA4cqo2MOwPPG3nXlFpKmfS/mUyBgydCswH2PQggmXZBFfLKv/lf6sL94a3aUv11SO8GLGZL7/qyddUerItU4qzPbPFI7sfAymymKMpud2as8KeOzEF0iXjahfHrBXw4HrYMF5Z9QHrmucEc+pSDvB8N9wX5pbuxbhGnURKFF8HD03l2sSvhg5GPK31+cjIPKZMnywlEcGYXUpyhdw1K7whVseb+u20R5x0mj7G1n9QA2TwUw59yjAiNQ42d1b+uobeUzxwKyzIPFU7yO6Sp3pUzX9L9FiKiCQLlODn95IA3d7+wi0meVlkHOB5oU8dR5IN53quI9Z6fVZt+tGzLZ8dPfoKBjUKW9mjhn+LTM/7gVJFXUSBcT3nXw2VZohGoA9uCdvaedkAl9NPqW5+jm8kLtnqYUM9cIjeTJo2VGpq6QUJFN9SEjeM5RkQfwclg4PFSFW1bDiiMu5POnVE784WxCtvwQJEHykPvnStvIg12cYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 0 and parking no; turn 2 set area centre; turn 4 set name cityroomz, bookpeople 1, bookstay 5, bookday friday. Final turn asks for advice on duration without changing any slot, so the rule state is kept.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 423,
+  "out": 290,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000215,
+ "latency_ms": 2126
+}

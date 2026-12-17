@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0: user wants free wifi (internet yes); the generic word 'hotel' is not a type constraint, so type is null. Turn 2: area south and pricerange expensive. Rule engine's type=hotel is wrong.\", \"area\": \"south\", \"pricerange\": \"expensive\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free wifi (internet yes); the generic word 'hotel' is not a type constraint, so type is null. Turn 2: area south and pricerange expensive. Rule engine's type=hotel is wrong.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQStAYKEAgkGAI4AUIIdGhpbmtpbmcSDLdvVenwCNct+0uxQRoMO3sAI1KIpwtmpH2TIjDnc27ax0CaiPIBBoLYy2CXtL5P3Vyc2e5BybI4BcrYkyAcutqm8hpkCLhe3Y5AWuoq0QWu/SAS/Ec2ZmioYVnX5XEd2ehUCLwqjeIiWdO0jl5iEyPTd708upfefoTMaAcK5pKI9X++YEwn5aye9KU9OpneZYIj//CaBFMmtItgaVnT2uv11uPVYWtaj0ZPmE7zJLfMcOziV1lBHZEXTnaX2GWrNUp3LMPxdR7f/a3AMKmDPiHYCDz5iIFM3NQ2kWQN0/h24GHUSSvvEEpWiLRxZwIgLqCyeXWakQR+zIKq2uYVjbLprZ+mtLqlomJWRn64UYLt4yCBQjMUuMcX34IvJy8RebQ6PjYJebxYpT8jtVBm5UQO6elFKn6Hh9aZkCJ8KXN8oykr8UafiRqI9enLBFmzZPXDOykJPT1+78hGL1hanO+X/Yea7wrUh1SEbY+Bx0cr6YGWm9mKqyX8Ay4qC0k6MwYOOHrzFchLTAOb3ldl0fzXMCqLE3PnK8EbtWcgC8oy+s7sORAg2EDJ8Ywr0XYkIw+CdpO/kM+9CuMvcTaZkZouYUVLyWSZKrdM0+CcbzBXiS995icaavkhI0SAkNGHwKr/X1l+pIhAKGR6fT/AqY4VvMNH/ABsT9mRJLpvITXSSMOVUSUX7cEffU6VN6qM7j/EyLNfDOl9Gkpk63bxxZwSUyGFK7UicTThWmxSYAPJnXmpzZQlGAbjZrcMZfQ1S1AGpOZvbEPyoskIos+MWv7lyImETbsuscBGiFVtgZ2JJytgUFYb1cCd5cfPsJgvaMpkKDtcA1qnAqXaCpe2JR7+CdRETy/qstbWmQk7aVcaBGGiGZ6d8girT+p2PRywITUrFRlH80pj0Ar/bv7gsobkBtpwFO0zLVtbSYe5zPgniujPV+vIRxWNZsflmhiCokqg8CVTTsmDJY5vkuSSp0dm80lfezmx+eToiDnRdGZz6G36h9JubCyMAE2OUEzxQM3SQ0d99u8KJK8r+3Jz3lwkgf8bI1nONPwEcJzbasAgGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0: user wants free wifi (internet yes); the generic word 'hotel' is not a type constraint, so type is null. Turn 2: area south and pricerange expensive. Rule engine's type=hotel is wrong.\", \"area\": \"south\", \"pricerange\": \"expensive\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 240,
+  "out": 231,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000166,
+ "latency_ms": 1883
+}

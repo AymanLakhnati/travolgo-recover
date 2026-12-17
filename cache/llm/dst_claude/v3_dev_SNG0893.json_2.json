@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and area south; 'hotel' is generic so type stays null. Turn 2 accepts the proposed Lensfield Hotel, so name is set. No booking day, people, or stay given.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and area south; 'hotel' is generic so type stays null. Turn 2 accepts the proposed Lensfield Hotel, so name is set. No booking day, people, or stay given.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4AYKEAgkGAI4AUIIdGhpbmtpbmcSDCWp4BExGw6ix9CTKxoMPrOq7q49zvcFlm97IjC/e8/VzsJAHguZxM661JE51S9zwevFy9u4xxoGqA1fKML9CezgOoOSkjz9KEs6dzIq/QUCrwiI6+uf8RDlhcZFpMnPHn+3rQJFJ2xT6FSVBOdvAJyNOy3gEzMak0KTg5fxKo7NLtK34XRbp/WGsCGk+zOmQTUd0DQla4QSRyPYpRzOcwjC5HksFxtPx1RuAPXXCe+0WEoSwnW7vZJHWhXJR6urEQJNv7CjDVCLZaRRLg0jNbPQl5kTbnoEySdDPLKgmFpPFuz4KQVTa+IDPwebE6XIgmZCZH8zHn/6OBtRIxsam4AHYum03pQfXMDAy9TISFrpOH+HwuiuSy9F6V3eCmMU9vjniy7hnMC93bw5XC19W2PpvEctQIm90hcqv9n6BVo0eDUNGwIZs5Emfh6ttM2o3ABEyTk2KyNorl/mfPibpgK+3sy57AywgV4wKpB5tVXA4dsF3zszIVnik15hVXJTMv5DFQMfgGze935nHF4L49aw7M25NIbB46OumJK4k1Ym0I/YqroeRB/SKHlHckyIA8ZlkvFoDVbHU1AE3FSL5trmcM4i/CLaSvyjCOX6QNr0sK/WpNm0FRwVwvSiQVNDconCy9oizrNYqepdOBFqJ1m8OnkL1OGN8je9XplSc9/a1xaNo4VpJ18rdIDNgSpjrA9rIxFTV6ASNm1kI1xL2UKJ4V2azFK8PGVGOMRkgCblSaXp8KTrl2AZDRpRuDMyr3sDkloGow7uKbU6TgMxLlZO94HumKxwziXDjFwSYCT7WeFnaqpECysg5e8oTRUfHjtE8IXTj0RmLktEYWsexHMqoLCqPy18HmI0wBYSheEq6JOh3iRaegsrwlw312y0DN8JbtEgxuhgCbqBLtT8O7Ycsoge4AawI+aTSFhAk/O0I5w3TRdC9Wcq7HHPX1t44COrfvVZO6qoef1Afaqao2pmvXgb6Fpn4XJk5AMlMRefrcOz3YLSCpxeIMPx+VRZovQaFvXrG4x7ZrqYYd7/uOoD+tcE/IZf5/P3W4f7bMXcEM4SZOI1E2a4GyTgKz5ZTc+30J84YbRs1NCGhnRN8j2NXes6L/NAJZbhSAoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and area south; 'hotel' is generic so type stays null. Turn 2 accepts the proposed Lensfield Hotel, so name is set. No booking day, people, or stay given.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 250,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000163,
+ "latency_ms": 2393
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names the A and B Guest House, setting name. Turn 2 sets bookpeople 7, bookstay 3, bookday thursday. The final turn only restates check-in timing, so no slot changes.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 names the A and B Guest House, setting name. Turn 2 sets bookpeople 7, bookstay 3, bookday thursday. The final turn only restates check-in timing, so no slot changes.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSxgYKEAgkGAI4AUIIdGhpbmtpbmcSDN5i3dlTuKBIFmoVOxoM/e27dmLNgH8pGPHBIjC/jmBIHzFo/9ce185Za+NybTetkczK/RqhENWY8Z9m4E98A/+jvqy9qYOXK0tOEgsq4wW0+Y+qNaVqFbwEESiIObqZNQ8R31PINj20MzaeZRItSn+UBbwuR3mBVYCuVLdYvcW94Y3xCXyAHANx0IUQU7/uZP9g9ZjBnlipUiRTcVaS3tmg5WCwqKX10VJOzm280UelfsfMY05y3tGHehmqh+E4rm5V74h+GhW2YSzLQHu4ZqXOUWXcOxUvA6+rlnartRvKLMsUAIe17q8Lw4327CL6+mT+gtDQqUCoIRd6JvWsBegexjBZO58ttOAF/CeNhteOQmAN0JVtmgtGOKfOYfVfO7dMziQ/rRWbGsIPL95fAe2xLiKfJ+0rpgdXJsjWJELgHR2qQDq3I1RvNBRfmq9C8ulGzlcy78UwnACIYKsxOotKPUFOY+T1BlSBvgMMw4Fc4bejv4exYxqr/vV9NiP8s21hT0OQYj36XOBi/gNJWjmXWxKMr5WtLKozcdvKvXlA/bDy6DIJtmWBvcQa9wA6M43jlzRYrsDeuay8rmg2sM2cCjswIBgfGbSmFeIasn+/gQXkvY3ZL6ld8iWPuz7p0ODWhyZ33aQuwq2Ka5utg1Yp1HxRP8KoKIf0G8WOzD2TE9clWPw3tgNHwKCLfVUHfj/XWjofmaq3J91mrsaz/m/i1YKVl1rAq6i/v3V6u0XVqxARNwJDWKnas/beFfDH23Q8PVfD2SjHHkhc/UMWmNGMTjllKv+6tp0wUhONWQf8R9skEpdYdGEMZBeV2RgWapqq8qIR7FE7Hk7IJW8e4w3dH0/+nDxGERi/wPoSyTkhfZdSO1LH/Dt/ZQf0h+2KIDh6Vs4sRDMpXTE9Tp/CoNgXpHAZWSlVf5tI2ZFo3G6jNDE3f2jvAvbsHLImOv7szTYDk5dEv9d23zX/rXlioQHLQLEVHvKAEGKhM1IEJ8ieG7v2JAzHeCbVlylevvq0rNzEzSMj6Zx/eInJok8qnXS9ah0Gkm4PA5wqlCWvX2Iil0cO1t7mVtnko1nE9cGILhMvGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 names the A and B Guest House, setting name. Turn 2 sets bookpeople 7, bookstay 3, bookday thursday. The final turn only restates check-in timing, so no slot changes.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 180,
+  "out": 232,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000157,
+ "latency_ms": 2644
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set type=guesthouse and stars=0, both kept. Turn 2 is a question about parking and wifi, not a stated need, so parking and internet are reverted to null. No hotel was chosen, so name stays null.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"0\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set type=guesthouse and stars=0, both kept. Turn 2 is a question about parking and wifi, not a stated need, so parking and internet are reverted to null. No hotel was chosen, so name stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSuAgKEAgkGAI4AUIIdGhpbmtpbmcSDFh1LP9wyisv5FiaexoMmjMUxF+B+lRtTdIMIjAdrHUsDoQnbK7l3ipq4/GObuzq4Hnpn+G7Z3raOreK4pLHKtmxpnamn2bi9tqBseIq1Qc2in1rn6+59Qho8Wlu8N6LXwDyoyy7gAzRVnt1bM2x46uScXlDKKgYxrQ7UmxGblZyL8Jervazl/zXqxvTqP0VTYwhdx/Gdo/fxYtwRRdgUatNIqzjW/JjhPoO12mtaXSixRpFNkbYl7kaTNjwtCUjRX6uXgp+oreNLDVCkOOyvpxIL1w6PLjAXMHkng7Z9+UQ6W1ry8T4ptYyL8zbIUy1X5HaSjH6tjnCpbOz+4mVuA8Sj0A+MSjzF1a3Sf8Hn+o07zXr+Ie91T64p89d7uiNJf4bsbfLGJzFciQRNGU/R/ZJWQ7am0D9lpAVpGY1ykKwaBckJgKEjSl+e5njZiW/LLsBwyyCb40ZxQ77gVjSUoAZhOaAdF9jaCeeDijO8iw0GuOxWMqzZNG81X96YpjnuIv15+P44F5EQgqwS+pBXsCG/yUeAJaIdoRJco4rMBndmc2sgJcgP8/Z0JDdzkU2tRy+pEuXJuLSzxeB7m07cj1l6ybNotRkoa6ZOsI4X09V5FrkxGHIFVQgrExe/8ZFtfqJtX+5QvJjKGPI68I9FBGQFXGPPOWMXEuk9hobJduEmEh2o1j7/uJ2yfH/XXO7cZQfdKWKJg/Z9UidXznT1RVE61maePfcv8ig5rMTvemePqoqrv3nchwqWW5yDSylro7kuwgFXvtojQlou2fxs9k9yqaLVy0s94OXLEb1a64t8iqoSwhGGagJF4fOCOvsEhcGT/FtIMdaVWCNtPqXQoK6/D6L3+k0ZT++20bvcgR2fskxHeh3jzYJQ6AbxBF9EbKwBJqt/zD00r0DoxHal0kMCrwuDxPvbkeIR+tRhxL4cdc91q+5hwghrPG8wrxF+uMsNEzEdCo3ZT0rTW5uHdyZtUoNYtnT/dpuAkd9AWBHiKl3mAC4NCZvwQ/naubghMQ38ouFjbxKdY3kOvF41+EBbSxrPCUel/8xByZ8Ep14px3LDTERkXOUN6pjrOAo0ucKEcCZPtRQshQHKNeJIqlXgK1lY84ZEIUBKU7jLkLbBuPAgIg1tPR5BrwMHYO7boV2Qbo5yCRVD5+cxasSfszBxyHe/9CmXp7sWHM+KvWDCQsDVMeIvwRjWTwBg4Qb2AlmUJ8YKt8o7WgxdZaf2GOvx3ep9X4NxKbbJPUWzNUj4KHis4Hm5ZI+8KefTalr5TId2ghuvzfNh1zGeiwzgGo7eLuAlmSYW4lfRh/VAPdw/D4Hw7Ilh+7R+zxtLGBXIIkJxRIUJXhP620oAnEUAb2Tm++Lo5yal9apTV41F7a07fZYi0R1Paio3fe6InCyigCXkgwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set type=guesthouse and stars=0, both kept. Turn 2 is a question about parking and wifi, not a stated need, so parking and internet are reverted to null. No hotel was chosen, so name stays null.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"0\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 247,
+  "out": 303,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000202,
+ "latency_ms": 2249
+}

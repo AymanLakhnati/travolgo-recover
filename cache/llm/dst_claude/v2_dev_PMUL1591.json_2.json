@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap, type hotel, area east. Turn 2 asked about free parking, so parking yes. The system's 4-star and guesthouse details are not user constraints. No hotel was chosen, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap, type hotel, area east. Turn 2 asked about free parking, so parking yes. The system's 4-star and guesthouse details are not user constraints. No hotel was chosen, so name stays null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSigcKEAgkGAI4AUIIdGhpbmtpbmcSDE1IKfT0C6ibRFmSvhoM29AEM+S5HlA/ZhOpIjDI3l5pzJ+tQItcOl4i0PpBlvwU3lDlIp22EPBqGim0jY9/jsxG0/wvsfUphmC+nacqpwZf7DDqf/5LeAS4P4PAneKEh8d9zcnohIwcANGVLb50GHEg4XQxDiO+/H6DZKFFpW8GuIFah1an9zdDdA6PHUM3dc8WO/LE/au5pZTl3CfZ79jWhrMg/s/+KIX4S2RH2+UOqlnfDECXAyZqYSaBWcn09DRz663WoPkBT1hsr4fett0Qjr+upIvPBdiTWK/4TROudj0QwhiGqk79Bm2BwTRs0ZcWEZSp0KlWC+CwbNxizA4XCHBypVrUfEnw0o2vAfPgbKuX/WqA4wdhcDCd0F/GBJbZd1qCPqMm5LdgXiLfzktFBam6WH3EK+ctbRukkuim+RhhKgF/PgIg4RMPCVUY6OpzI+rFezgQwFwNKveuDIbhk5eD6D787atr1AUtH8ptBUbLHyPTnfnNjS8KB/mPOQ8sdQ1HOA8KDvWCkm69EiMIHqs52Bj2kTj7Wt9KEULmLvJ5Lwp/MIqt/sbIOnXVF3c85JTUQDLKxb7ipUxJk9MzCtb1SLUqlwslAlWWP7il36z2P75wM5/Q71+JEcCUm+f5rsi/CM/S61L/MxMwtrRvCztDJ1RRFJVrnZRkBAZpBbhE4gJ68zna+pLlS1VaCEsGZDOKKqMP/ApBPXiylbNDyhYrfmXbpFTc9GG3Z0FQs5/WHrHu5ppaYGYRXmwPk154oHpOx04BaBj9zcVh1Cc3oYSNxDtPQVBegLaHsvYPFT7mWdb8taXQ3wZbmXaX8pwtPCfUB1TXf3zTFC0OGeQdHZBwpBz0+B/oWAQcdAdx5wXuinUmWwhQM+DacmhoWIfRRpLW1C0J3MDu0Ga93YNNwvT54thg0CMt22s1eZkgDM63P9myydREvp4iAc5kLkR9p0pCMwhpALt5zeUkzESug2n/r9SzTW9aTDG/z7MIKeOKArF9t1sFWPYrQMP5tVY6FTVLPHbCKgwTGf1vgJKt9+h7LCno/D4VUnkEO/x2BeVV9kPG7szKZYgGWXv1FJBxRD5qQ/sddD6VnoTR+ClbtE1prvWTwSlURoritGDJaegD1G9tETkZXyJFfp/Gu1w7wcdzDMjvjiXcwz0lJs2t+VyvCeYYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap, type hotel, area east. Turn 2 asked about free parking, so parking yes. The system's 4-star and guesthouse details are not user constraints. No hotel was chosen, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 104,
+  "out": 273,
+  "cache_read": 0,
+  "cache_write": 2427
+ },
+ "cost_usd": 0.00045,
+ "latency_ms": 2421
+}

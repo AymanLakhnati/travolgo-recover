@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: wifi wanted (internet yes), cheap price. Turn 2: area dontcare, stars 3. Turn 3: price changed to moderate. Turn 4 asks for a recommendation, so no hotel is chosen yet.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: wifi wanted (internet yes), cheap price. Turn 2: area dontcare, stars 3. Turn 3: price changed to moderate. Turn 4 asks for a recommendation, so no hotel is chosen yet.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS9wYKEAgkGAI4AUIIdGhpbmtpbmcSDKI7Ubde06787mT/XRoMPLSLs+EEpHx1Lh4FIjDTE16DwpICKSr3MmRoHmDHMkobxpLYEsK6vFVNaxZWRkXJ36qxyv5f1LPJz4nczVQqlAa//0EYFq0GPW0G/rFrSWawtLsF9+Uzu9WiHYJZ8Z+q54RBCJ7jtmjVsxU5hoThrkwYSO9f80dn5nrq9rgbA2vb70X0coTlNBkhLSqW5Vl8H42dUFAzNUk/CNFsx/91GGytU5QEI0kry+ubaWii45zVgdU8yAaLtSA5CNYKI8wq5uyecTaiaWBzjuC9/wN5ufLXC++THr/XDKeJ3UiZXh/E7CLx7gluK6kHNDsX6iuiPoyE231wlEhk2GcpKXPXis6v+D530xQCp9rDeNGOOlR5OFoXGTRgkYAF/XhTV1yCxbxaJ80LTV9YuKnNhHovKr9xoHOacYkL/6Vip9iRX/JjpzVpN/Nc7BRRHNKQucuPvH24Fq+d3NXg5bJGyyzRb5eXfXWhnKPfitjLg9wtCCLH2NAqVoKgzkuC2H+OPZCX1hZ4rUKpCI2eKJRjELxlMLOJDpP3BzW8ZuO8WiPncKnOqSCJN1H0TBwkDYcnXr8L9IFimb7IVhmsPIA2Igw4bauP6Yi2KEgLfwyynw9cciApj/Ct/FEuydFh6PqPBqudkNE6YyCf9BcN1x5VP5nRNuGSuel+3g6JUQ8a3kN9Q2MXtrRrebt68yWNo4QvsRaAIRm0NRPRGRYvKPshwXXcKVicx+Npnv3cIcNcz+ruq3UFY/RWOF+EIHY/o215ahhArqnAGUx2D5I4YsMLUUSpPB5PIjfmq1R80j4lvhy5H2JP8KoOQ4MLSNp77he5SrOtNdryZUlTtohoxsDPUnFC94IqIfA5abTbM46czfldg0JJYkuFmebKcH/oe/1qmqHgcCYwA7WWZmwpuATMZGSaDfh58CT7DjmeVe9dkLgz1SypMm6NfIyrxGoItk0Q44rQKIVUHEm3LmW4xMBiWRu7o68OrnD4p2Hshso02bDRqI7p3uxyvnoDtf74QETIbImxvWFcDHhps7faQQJkwjT+KAgWsVDsj18tbCrXLWSWm8P6ZpWfbi6lvPIVoWgwBd5ROz5wnckVhiUoQyCammeRqCqyDXI/ZsdZvan9c2DooqZf/i9OQxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1: wifi wanted (internet yes), cheap price. Turn 2: area dontcare, stars 3. Turn 3: price changed to moderate. Turn 4 asks for a recommendation, so no hotel is chosen yet.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 233,
+  "out": 260,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000178,
+ "latency_ms": 1968
+}

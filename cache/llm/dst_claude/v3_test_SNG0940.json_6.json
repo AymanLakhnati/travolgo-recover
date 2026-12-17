@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area south, parking yes. Turn2: internet yes, price not named so null. Turn3: type hotel (insisted), people 6, stay 5, day friday, booked lensfield hotel, which user accepted.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1: area south, parking yes. Turn2: internet yes, price not named so null. Turn3: type hotel (insisted), people 6, stay 5, day friday, booked lensfield hotel, which user accepted.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "lensfield hotel",
+  "bookday": "friday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSxAkKEAgkGAI4AUIIdGhpbmtpbmcSDFRaZ2xeG4uk0ggzIBoMoPZN/5rIY9hOXK/CIjCvCuGFLWj/JbQlR6Vq5vvV21ke9qQQz+e/M/Zjsq89vOi3vKtcrPUsngsmaao1I4Yq4QjB5CLyyefvFD4qKJW5LF7tMW5rW1Sal0f9sY0xpC8i3y7YkmqCP7nc5fjzbof4EM/RZRC6wH6E4TJSuZslBjSq10srHlzstaXc/Aj9Kbc0dq2tyK6vdI45fJsLwMlcllYH3GXM9NOEyqFBTR4RwhY2WofDI/CJRzYmprfJSn660H92SeYQgt5IboML8nLFXzjItdVap0zOjfbIzUE43WbKZeMpYA+iZ6DUAxA11QmL9nPsPLKfvkCpHRNZEjBeLsVqPl5wFP8vI9KF+ZYa+GKBo+kEu+MjEvw/XcCsJk/vIlwJTyug/b1ZvVLu6Gp7xe8m6rpx3NUTX1JJoO0HSmxRzOQWuYh0nJP3TCNU01U+WM2h/2TA+aMtUYQ9Un40jEt/mpSt5nW6lN8XvR/GPzm3BNw25WnzD0AAZgHEKZdpqHFPS3RSA49Y5fQqmI4v8ohiFI5M3JiE8jcNph+M3sNpLEkvmUAWw4ZTS7ebtrCmcdaL62kYxJD71PehJHUw/OwrVtTTGq5lzLi0fhBwUyIOyHuwXAcHGBuwVoFnMccKJWwVaq2SjddfoEBCrSSlPzLUTk7lkvuhXBCJ62kyVm27jPhfie7bqXRh2iF3SLqZYzxH+rxi3gMowQI031n1sjQ0r8Kcmwmw6PQwt4GXAGKAMrGNNvUYA4VBVdEVafkjV4RLmlJh9Fvau91KqQWlVV5nkYax9OonnhTq2V9I1jPwqO01AC3dtBZh7bx0yXzxxLwhdh1vPsfzp5DTdTTb5wyMcpwrBKLdzwQeQWBXrAkQ1GZGrQ87/15FiZR90yRpIEEu8qkvgcb8Tq3w3OaK0ef7JPP0/7wCCV0/lW+opiPnD/X+5NgQOy7Sxs2JchDj2tyvKOSavN3q8HyVVPTyuOHJ43o4AtY3+fyNpnRXo4phb1dYZwh+/oFbxH2fy5GIlvR2UvzPNdAgqd12sh+oYnkT36bar0Lnc1LDjmpupleCTmIf5xPm1HXABQLOAjfL0bsjX5lf+wPfNK0mPWupoMohs7OTuU/xWUeKtQp3h3PFmMBexvk0MO7/YoEx3Wg7+0fMkl0pH5hdm82xdy6Nx4woilYzWzHxizN5bsbR5KJQgI+VwozrFPwOlphiUEpNawrseRGOgZr3objmq9GlhEUfMFtXRlBW0eLWRCbA/JR8F8/Leh9+y7xSjx0RMehPTwowaAgSXvRg9fpcMnw0dzeSxUP9fAZYh/XiRcUk9To0Ou14bYlNNFHJDTQgLEJONsMM7JGQ7NrN6StBzr53C4BoUOfZkErAUze4hfAgVdpwlpY5ynEP4vgRK+dcvtMDnFEP0UxvcF4KO159m+4NVztEgEV8Nw6t1nYy0ci7KVmHsYdRffIzYbHgVmQkqdmdVbL/SoAWxOv8As656Gg0pUa//BSbsw5tslqK7bJXs5rRvaNayNmmnWpGi6d3m1Krse5iOjnMhMFFKnaHjdgE7VpCfQZTkgje0aoWZm2FIexH7RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1: area south, parking yes. Turn2: internet yes, price not named so null. Turn3: type hotel (insisted), people 6, stay 5, day friday, booked lensfield hotel, which user accepted.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 249,
+  "out": 363,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000231,
+ "latency_ms": 3053
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: area east, parking yes. Turn2: pricerange dontcare (no preference named as price), type guesthouse, internet yes. Turn3: user says yes to Allenbell, sets name allenbell, bookpeople 5, bookstay 3, bookday monday. Final thanks adds nothing.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: area east, parking yes. Turn2: pricerange dontcare (no preference named as price), type guesthouse, internet yes. Turn3: user says yes to Allenbell, sets name allenbell, bookpeople 5, bookstay 3, bookday monday. Final thanks adds nothing.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: area east, parking yes. Turn2: pricerange dontcare (no preference named as price), type guesthouse, internet yes. Turn3: user says yes to Allenbell, sets name allenbell, bookpeople 5, bookstay 3, bookday monday. Final thanks adds nothing.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 252,
+  "out": 192,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000146,
+ "latency_ms": 2046
+}

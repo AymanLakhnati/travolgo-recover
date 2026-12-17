@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user asked for 1-star hotels with free parking, so stars 1 and parking yes; 'hotel' there is generic, type null. Turn 2: user wants a guesthouse, so type guesthouse; parking yes kept; stars 1 kept (preferably).\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user asked for 1-star hotels with free parking, so stars 1 and parking yes; 'hotel' there is generic, type null. Turn 2: user wants a guesthouse, so type guesthouse; parking yes kept; stars 1 kept (preferably).",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "1",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user asked for 1-star hotels with free parking, so stars 1 and parking yes; 'hotel' there is generic, type null. Turn 2: user wants a guesthouse, so type guesthouse; parking yes kept; stars 1 kept (preferably).\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 110,
+  "out": 171,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000121,
+ "latency_ms": 2774
+}

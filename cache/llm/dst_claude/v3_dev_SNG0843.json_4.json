@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse. Turn 2 asked about WiFi, so internet yes. Turn 4 asks for the phone number of the single proposed hotel, so name acorn guest house. Weekend is not a weekday, so bookday stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse. Turn 2 asked about WiFi, so internet yes. Turn 4 asks for the phone number of the single proposed hotel, so name acorn guest house. Weekend is not a weekday, so bookday stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSyAgKEAgkGAI4AUIIdGhpbmtpbmcSDBJOFwO+gfZ0wTyNvBoM1aeQ6h4RVeEhASljIjBVa5ArCFRCUk7DEaQl8VCOh4v/QdKZEFDEKZFVl5KHyRuzlTVnzUqoMQC5TX0ByMkq5QeSAmNOLGJr0to2BN44/529TVGYv7jph9OAq02m4zqM4qfQKmuERYoEcDbDR4czLS7FndAhNoUPcDxVp8zhIJwLrwfOIKV0v3QOUe2ZpR/2Cah3oR/7e7o3UExZlbpjPLWNwZ9FLPMsZeMtNLwN0fUfJ+E0ciVU8MO5WFDW+NEpDdn6HIbjQ6KsiDuNh6L1juYqaIlPEQtu8lJVOMFL1SZldUYP84LdFHpu1x+SDCeWuXG7S0MYM2nlfSpwkp9lZ4cjnukjbVWJu9sueBOYe1GeweDsWQqgP9Ehmd79UC+t23VzLzp8RYWT6bGgmNFAjyT1ZkmwjF6AcUE5VSwPHYAbbN3u3hLB2ugo01/Ip9hlTJmbRYX7UxhYqDAu5mOdWy/9u4bPg2xN/1a9Vwn1Ab4KWhCWvH2IioRMt1a2jRntGLfst69ghxUaeBMAfrLarsXNGRbDDXqSfr+Xsyzl28aouu+zTX5VBD5jkMXIMGiga1q581Hh2jEjoftaKEOE1SNjd3ICdPwm+PwKltjq60h6mq/xdhgyV2oXrQNd3jlLQ6dPMKeud6ttFNWkxd4rv29wsFU4VqFbCPmOwOT25A72nCklwsdHZTvDzSRZ5CiTrPiftnG5e5yAhnmRWikQejFJ9fTVnZhEcAM1DDZpS+DV4MLqg8Sxy20BTwCg+5PrgCvKzDb9+lLxueknRDyvlvyzwWhLpnrY7+A5nqUBV7lGyZ2jbz5Q/nLU48tYzVjwwNjcYkZCVPNJjHVUQkPsUgjtD+8TPd/rwG+UoCcqattxkQeToKI5pqu/mxjdXSIusA7rh4zbMF3ZLaRHHNekYh1I+bOHvkbo8zDL669m9V5AG65qjKO3gOEAobnAChaRZqbKayaRC224d8WqRFa/YW3AdBcXlrNVzM1GCKADHf3siOAAr81kIZInvBm9BLfH18ax39AzVRvCfpnFlm0zz9IKasRv63rdjFQdkUzRSQirT/CFnMN9tXY7GQSrTtESFYNA/ZFjWk8BqOpc+rNJyJgfhUYyr5+Us08xmSDqrVNNWsY7b5SFlgrUhmF7e0Ta5FtlOCCWjsxCwfbEcuGuAQqAQU+lwwbYVRCpPVxYzx6EIF8vO8KMZR+X7v0E5AnWR+oNrl8Irj/8ack6e5TLKG3/IRLjGgPY1zoBBD5skCIZqI6rnaQxfrQQnx8BkiDTtCLMJd2lD7KO6Debd/uU6yhrWwACteWB0u6jl5NrCn5/P/iSyjuPqE42YKBCk2ccgG9mD801+8KlqhI23HOezrXECd3L6XAqG3wAPJoyOHktQrqX2jrDOrcnfxdEIeU8ID+pOldUGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse. Turn 2 asked about WiFi, so internet yes. Turn 4 asks for the phone number of the single proposed hotel, so name acorn guest house. Weekend is not a weekday, so bookday stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 139,
+  "out": 332,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000205,
+ "latency_ms": 2044
+}

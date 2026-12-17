@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set expensive then guesthouse; turn 4 changed price to cheap (newest wins); turn 2 set parking yes; turn 8 named allenbell. Last turn only ends the conversation.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set expensive then guesthouse; turn 4 changed price to cheap (newest wins); turn 2 set parking yes; turn 8 named allenbell. Last turn only ends the conversation.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5ggKEAgkGAI4AUIIdGhpbmtpbmcSDEWM52ZPqQpsicHB1hoMbElHge4QM2xDcqfIIjCH4EdRDgo18iXumnlo28UKh7X/WwB/87nVUPiYnu9WQaABYvOyPVPuYIILv2YEFzYqgwhpBtLaAQN0vW5F0WB6VDengtFRQeWwaYeXoD2w7dKQY7n+TYhnvyp0xne9bqV8a+RfUl/BSO2bhBL8f0SZt/W0GeiAKwr9+p9RsSJBCRuzH1l924jZjATNknY8IUfF+YX3JIBjjQL/QP3P8RmPucvq8nsHW/1sN4lnsXaZC5seMSH9efIyKzb/mFLkUzECJGQ8JqdKKR4aqKpbUtdAiy9T/oFvMh18UdpVrzOMESkV39OrEDyKZhQcBGPldd2ts5mRidZogCLM0LoDTnDSIQ79QpaFxknZzOOBLQ+0r+Zo8mjV76IyVPfu43s9Cuj8NBHEr9MG3eRXTTJwKq4cBB2gP0RkAtvNhlXIPMP8Qh4qh+/vYgF5tk+eUblhAi5DUBUdkyXq1ofh71Bpd6fsSPsEvHr19LlIEPEZdVw+lz1XrUk9etpqmq/RdDIv+fACQo+1eDXBlxoPFE0UgsEGjtFjmR5oSuFv/X2Eyes/7daVlD1qoPDiq5VD5PxoXZemPq35KsSwtpO8KGz2JTiw7VeLUYG3VmIgAqPalPDf3dKgYXMeDpxnhsZ2T2blD6+VBB1aSQy0BxchISwugbPfAo9fTgF5xfTpYVzILkb4vnadYCtiNyhkqnLUqgUWOY/CtrqQ7IWuA+j7wFtZJoFpX/EglKPap+OoG0YIFOjrTgI5DG44oE+uLbu8hpinKD5XCf4kOOSWKkP9ZGi3rC7UCdRiu7aEN6NtfCHwStSG/1CE62vfre5pnoD9qfDdNAG7r7KP/MsozdYb+s+uzvQoaR7cDlqNkB8t7JFGsDbCf5NFGWiSfsjm8nbG/oeKwi4M8e0KkUXKOpoByZwCWIynkzBd/m8hS5Rd6HPyomFjpmprRn3c/j93MUJiRAtg4eeMlrXBYZg4TYfvxoB0rb6cMmMgNN+Nf3JQBxNF16KnlLpL9vSXkvRj89CbZWG69WYIMZAKHlKLFAy9MEqBo0qd3cVuqEpplNhF4FScomqTKFdB8yANQbC3RE3Cx+Wcd7qtjUVzULhnH6awrb4/iTj7mqfwpcp7PgOmawDCyhdaBOxJK9Dv/nMXmuu8Zpo0CKoE1vqE5w4e3WxsPM+ki64MjiVnFRKM7ikuFQIzi/RvPmKEzVfquGt8/9ZBbF/D+exsx0TU2unxUycHjbeh/TCfKrn5SbPkDbyrGjxHo4Fw2Eza/K7csZ0h6gxbYQC6wHSEBX7epKAlWNAg9LUjSONgj5wdTZHjqtPrWd4SE0f13m3ibWRFEuKcoOApst7c0Ajg7fy50dmCZR4Z9Hu0K0/rOIMbYYRGPAWQkVT4nicLnueHGRkXZCzV/W855bHeX++JfN+YeicOPCWO3KKPyAeqwm9NoWAoGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set expensive then guesthouse; turn 4 changed price to cheap (newest wins); turn 2 set parking yes; turn 8 named allenbell. Last turn only ends the conversation.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 438,
+  "out": 351,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000247,
+ "latency_ms": 2219
+}

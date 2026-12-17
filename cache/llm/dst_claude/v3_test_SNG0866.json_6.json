@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set parking yes; turn 2 set pricerange moderate; turn 3 set internet yes (asked about wifi); turn 3 'sounds good' accepted the Acorn Guest House, so name set. Latest turn only asks for phone.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set parking yes; turn 2 set pricerange moderate; turn 3 set internet yes (asked about wifi); turn 3 'sounds good' accepted the Acorn Guest House, so name set. Latest turn only asks for phone.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5wgKEAgkGAI4AUIIdGhpbmtpbmcSDFyGU/VgBZZXM2+x1RoM0+lG/2urs2Zh/EfvIjDDKw4j0N0H/sN5sbtVJeBLE9SFw7Z/rqoEnopNOd9zP5lOfZs0SzsXsSSf9CjkNN0qhAhKuMmjTZDW1JqkAnMXrMgFlRdKOa/RMLIVI/UkIJIK6WPrSEU9P0INM5M5yeaECZwPBbV0LQcJVOjcQhANT6Yl8Jn/uF4G1wc9v/1XK8TsR2ml4SHf0vLxHM0AXgy9GzP8KxzxBd5KDfQsnqogdyb+9N3hV3+ILIJClbMceFFdhq/GRJ/oZaeqxq5vM5wjiftn4tR2l10XNi+pZDhKLjEBR6dkx0JzwZRQxLr3QDrXXH2MwY5zGH6RD21HVxv+yF8yg33iUc2J/nPDiyNubzspiu3sHcOj+oSyLquabOFiXK45Tius3Vf2D21OYresPKx+AUp/zSDneIP6n+lLrPsQ2N4J9Df5xD5qWkGbu2Rc42OJK1E/wkT0tiVdAyISzWc9DzqLqoWjhiBP9X7dufgEVDHrHHyZcIIWrRX2GaHG8xlp4SVpyy4qCCQXJWxM+bhhJMp3q2NmnejCDqlA0Evaz1WJoURKmaGLQ3jmJRUF0YWCQ22R6ZWkTijWr5GTPPIN4DMe+7Gjjsz3+fOOxj0nvoWumEJkVyXX3YBJ2YNBT/WDS/HsQyhfbYAcg6Ml0zMjfKXI4N/ggzt2ptifphwT1LRTDxto9SNXmMQmP2Tt/XAsXPinKCEFDOpUvPQG+8PxpFfymDBYuvogSApdv/3fNKLD9M8pgthbCiZTsAf4gezXbwykkA/2tra1T3YlGMQLBBObcR9SrNI93L6L5Jbz0oXqQXntHXTZs/kmVfLL3uS2/V8MKhf0QIcawNMcvvu4Euh66mJ6s870brKg3Ts1uFaQkez+ipw1HjL7G6B2RjHEJzJ9QnxQmzyeSxMTrEq5DNffPYdoRI1tp3VwqNCCy/BPn7QpUP9zbcUzFhFrjKjXhExe6uWeOI1HYQOVeUpIo0589wBN7zcBuRmgfYXOcTMsIrl7UzosYKIyoOfb06wrJ0Jprmyx6a3vctX45TUenra2fZWZhpjQIZwPV0+FqsmG2c8ugVdA547WB/d8P6sk+vsY48WmF54uruzml2juXcxNL8QYcecW2KIM+hBAN+zE/cVuuKtRPLtLw2OEX+ZuFlCrL90Pizwr9wcQsnb5yMgCm+v2T18j3XaVXislcax4HdBosKVt6v6FEsGtqMVJCOnqrBRoYCPgpROQUEED8XtiXWUclpyJkgZbk5si38dDEe2GSJdd+KnWcKB+nqqt4AFBWwzgXgL4+IRxBUrCmsurxYMy+VpC7sCxGgJl2kS4FKitwKsrdSlXn3JYJbzJBcUPLCYyJGzyw0amcpEjKah5IAk2TfC3ssVjbosc8YtUuIIbcewF8637pnchH8XQdJkSlTkNvzwUaH4DYfITytR+03gX+OOPVHOLUlPpbdXm+RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set parking yes; turn 2 set pricerange moderate; turn 3 set internet yes (asked about wifi); turn 3 'sounds good' accepted the Acorn Guest House, so name set. Latest turn only asks for phone.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 241,
+  "out": 351,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000225,
+ "latency_ms": 2192
+}

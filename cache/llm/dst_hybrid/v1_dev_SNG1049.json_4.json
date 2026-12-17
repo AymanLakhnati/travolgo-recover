@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes. Turn 2 pricerange dontcare is not stated (No to price range is a dontcare answer; it fits system question about price, so dontcare). Turn 2 stars 2 was requested but rejected; latest turn sets stars 4 and asks for a hotel, which is a specific type change, so type hotel is supported here. Rule engine type hotel is kept.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and parking yes. Turn 2 pricerange dontcare is not stated (No to price range is a dontcare answer; it fits system question about price, so dontcare). Turn 2 stars 2 was requested but rejected; latest turn sets stars 4 and asks for a hotel, which is a specific type change, so type hotel is supported here. Rule engine type hotel is kept.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes. Turn 2 pricerange dontcare is not stated (No to price range is a dontcare answer; it fits system question about price, so dontcare). Turn 2 stars 2 was requested but rejected; latest turn sets stars 4 and asks for a hotel, which is a specific type change, so type hotel is supported here. Rule engine type hotel is kept.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 264,
+  "out": 217,
+  "cache_read": 2532,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00016,
+ "latency_ms": 2230
+}

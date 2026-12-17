@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set internet yes and stars 3. Turn 2 explicitly rejected a guesthouse, so type hotel. Turn 3 gave bookday monday, bookpeople 3, bookstay 2; 'no preference' leaves area null. No hotel chosen, so name null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1 set internet yes and stars 3. Turn 2 explicitly rejected a guesthouse, so type hotel. Turn 3 gave bookday monday, bookpeople 3, bookstay 2; 'no preference' leaves area null. No hotel chosen, so name null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "monday",
+  "bookpeople": "3",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSjQcKEAgkGAI4AUIIdGhpbmtpbmcSDBTEEOnchp5EJMhK4BoMYs5q/pNYrTZ4OBx9IjAm2MxAoAA6TDdO9GacYyj/YZQcZXSaFE4kcuHWfyijglQ3K0IntM7I4WGiu/ZfyY4qqgaqov/bYt4ez+latF3YZhs5FYjWI7wK0sPgeW9WI//fA2QZv/qSffPXO6NZpXm91QYRlju2/mFk1m6Hu1Mg1JgFT374CMd7XgYvCJrOsKPY34aJ/DY/4kB3bIlx28u1OmH56p/QwVIllkNKYMKZ5Rlu/KXXB9xW8u8J/q9fUjwLslp3C+geO+h/kJImhgPE6q+88rOz9NAtCkXTDIudJ/mBuhlb9fS6GxxQ67JfHOKP4yxsyLX48X/373YeVjQhpuDl487rTNXkoxNIvyWcs2evcBiaDVT0a9UrVubWe7L4zMizSGkmiQ0RWG5rrGZM+/Mr32eTW4TEsACQr4io7Mdp68tF0Yj1TVSZMvy/wCA13Hj60+U4x+PGtjxuRcrXOB9BqSETdDtFk4bNoVyfxhjpLEAoiq6rhyuMHrmnAZphm77MOi0nziXGupgYvHj/SyyALVzfrjwXUN3zNM9FDK0+xSfX/lZ3TDRo4lcyxjL+h0Oy3+1u3+GTzcSMMoDqbcdwiJ7qBgJ1YKle+qhgmFYC8By87V3yKF/eRMztpftbt2oZYImFtNR7sqomr8p1lXL+ktOesFz0x4WPXYooQKOmGxXAjRoinsamC1kjP4X+p4gdGQ2u8jls7Oi5IJ60MZQrJeCaaRKJyOJRShfZ7wZlL2sqQDUcovzkqbC97sfJP8Ba/FkKUCbjKgX9x8E+UxRNxVC6y8M+dphOMHmOqkKGs8niA4FwOxYGDqg4oHUt4UDElBojvbGeMWCLKNRowVfw6FCDpy+Sh7yjN60+m1CCvi/4L6qpyh9gHCboho18s0R15vO9m4WZXStsAZFVbc/pG3JGgsikcHrUM64QM/iqkwHr6Q8fGks4gQ4ocg6j2OOMuOKM2PUxNtn4kmozGo45PwWUoJg5Jqr3JKPkoTpBrqYbnMkkAQ5pod06SQhOcTS7wYuCKyudcRjBda5Xa6PwURtkWYmWJxKK/Z6p/6FIIRXPCy3JAuWvhMVKGJ2AJljY9JLRaL2tt3aacTHeioqg/c5wN+RKPZcPk6OxVKxqQ+52qXpOMxQRhC+VBZQZQ19jzzlUpwEmetEYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set internet yes and stars 3. Turn 2 explicitly rejected a guesthouse, so type hotel. Turn 3 gave bookday monday, bookpeople 3, bookstay 2; 'no preference' leaves area null. No hotel chosen, so name null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 211,
+  "out": 291,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000192,
+ "latency_ms": 1827
+}

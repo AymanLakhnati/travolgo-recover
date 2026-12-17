@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user wants a hotel (type hotel explicitly) with free wifi (internet yes). Turn 2: area south, pricerange expensive. No name, stars, parking, or booking info.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user wants a hotel (type hotel explicitly) with free wifi (internet yes). Turn 2: area south, pricerange expensive. No name, stars, parking, or booking info.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user wants a hotel (type hotel explicitly) with free wifi (internet yes). Turn 2: area south, pricerange expensive. No name, stars, parking, or booking info.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 117,
+  "out": 145,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000108,
+ "latency_ms": 2216
+}

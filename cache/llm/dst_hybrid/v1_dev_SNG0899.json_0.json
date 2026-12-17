@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names the A and B Guest House, so name is set to canonical 'a and b guest house'. No other constraints expressed; the user only wants information, not a type or booking. Rule value confirmed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 names the A and B Guest House, so name is set to canonical 'a and b guest house'. No other constraints expressed; the user only wants information, not a type or booking. Rule value confirmed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names the A and B Guest House, so name is set to canonical 'a and b guest house'. No other constraints expressed; the user only wants information, not a type or booking. Rule value confirmed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 82,
+  "out": 146,
+  "cache_read": 0,
+  "cache_write": 2532
+ },
+ "cost_usd": 0.000398,
+ "latency_ms": 2324
+}

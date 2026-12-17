@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area west and internet yes (free wifi). Turn 2 sets pricerange dontcare and parking yes. Turn 4 'A hotel, please' explicitly chooses hotel over guesthouse, so type hotel is kept. No name mentioned.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area west and internet yes (free wifi). Turn 2 sets pricerange dontcare and parking yes. Turn 4 'A hotel, please' explicitly chooses hotel over guesthouse, so type hotel is kept. No name mentioned.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area west and internet yes (free wifi). Turn 2 sets pricerange dontcare and parking yes. Turn 4 'A hotel, please' explicitly chooses hotel over guesthouse, so type hotel is kept. No name mentioned.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 326,
+  "out": 172,
+  "cache_read": 2694,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000146,
+ "latency_ms": 1510
+}

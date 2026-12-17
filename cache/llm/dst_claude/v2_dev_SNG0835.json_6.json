@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names Alpha-Milton Guest House, setting name. Turn 2 gives booking: 8 people, 5 nights, Thursday, which sets bookpeople, bookstay, bookday. Final turns are closings with no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 names Alpha-Milton Guest House, setting name. Turn 2 gives booking: 8 people, 5 nights, Thursday, which sets bookpeople, bookstay, bookday. Final turns are closings with no new constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names Alpha-Milton Guest House, setting name. Turn 2 gives booking: 8 people, 5 nights, Thursday, which sets bookpeople, bookstay, bookday. Final turns are closings with no new constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 256,
+  "out": 170,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000135,
+ "latency_ms": 1451
+}

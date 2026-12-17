@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area north; 'hotel' used generically so type stays null. Turn 2 keeps cheap; 'I don't care' does not name the stars slot, so stars stays null.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and area north; 'hotel' used generically so type stays null. Turn 2 keeps cheap; 'I don't care' does not name the stars slot, so stars stays null.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQStAcKEAgkGAI4AUIIdGhpbmtpbmcSDFo8VYhF6TKzmNwhnBoMFHMHPIxXCAkvA/6sIjAnljA+PiGQRQaBNUFfvLXFB83nyLRMFunHCMmAMyx9T9jEcK5V1k8KbQ3DOyxXZrAq0QZka2t0iRjlQF4yz9jjCtLZxH5saL+JAAJZkMTooJLOvMolc839SqSuP31gJQsj0KC2jQsRJD3y/IHWBgZ6rZj8Tjmh64la+azl1KyMl2Brq4tBSGjf9kIvIfNpgJ2unmQnteH9Q4+uyHwlgEt8PcrxniQXg2hAA/YkvlvNryRpwqiYemhP/t5AHZsvl+AKXTMF/7GjFML6d6TofGLMYsGxKbJzt1bYCSjb8dyvD4RkkIAbUqkzwufNRw4phxUMrhOsI55XDCxaF7qQCHK++Qyv0ZfgazBlXyMkfy6A5Oyb+CwwUw4Lx6Nmhsgnd3HYEF/LdDApIg6dBNfIAgKfxSRfUZVnaZ0meegVLYDKmKmkjfQ9/c/xyespnt1Qj2jdGOw5/8wca8yrtla+N73mFNalYZo0iR5/OS5BEyLGOMQXzLY/kqZk8a4jzZ2m/TRdzPBYb/8eYJwpg/ZHJGwGKOr9rPVOYQ/4qx24xPYXc0SXNMbgNvr1K/wvURZqyMQPQuf2g0uGP7HriuknjlCKVln/eZsBfgDDPy+cUsV/jnutkRXcsB0Fm/GSnyFwIyOAPFeqYcRaRNBIoJfGOb0c/TCmfU0jALeDXUS3dwy39nk5xMjlXmx6UoBbs3OiPKOXLNfwQLCA0JSTvsfboBhYEg+NF1BnzbzMgq7T4BJx7Wv6Ex7U7+PaIQFNxjjsWMEBJo3ppbHV0wo3NzjwQJNo77Zd5ZN64MMfKaDgHHi52JkyV9mFcjRxll5tv9GmJo+a64EOtgp6g4dOX09jtB2Eyd54rNRru4Cs09vwuzwMrqxGV68MmGfvQUFmGv0DvEZU0EvCyaBoD0BZS3grp+93D3jZ4NZcoR9dem3BUrQu9T9dG7Q5Hypu0LI4+zYv5JmAuo/1TLh4GzaQB+HExIRxAOUv97OFZRj1svbfiW/yK0tAcLZmRyT9jHL72i5IJJO2fq+m1tQeDrrOKXIa7Prv6qjHi5eEjPaPrEDudQVKNiUNNhst6OuEnNTiPHU0IyL3BgT88bkUVPlEzj2MPiXxP/0eLTgQdPiVv4TWtR1GuxBUt17tInuOespkKl57wlZiBRaCL+FonW3ttVaqHPwJIUi69XBSfZaQcaTB7namfN3mI1IYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area north; 'hotel' used generically so type stays null. Turn 2 keeps cheap; 'I don't care' does not name the stars slot, so stars stays null.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 113,
+  "out": 266,
+  "cache_read": 2500,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000169,
+ "latency_ms": 1778
+}

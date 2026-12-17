@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1: pricerange expensive, type hotel implied? User said hotel, so type hotel; parking dontcare. Turn2: internet yes. Turn3: stars dontcare? No, user said don't care about stars; not dontcare by naming slot - it is explicit, so dontcare. Turn4 booking: 5 people, 3 nights, sunday; name huntingdon then replaced by gonville hotel accepted.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn1: pricerange expensive, type hotel implied? User said hotel, so type hotel; parking dontcare. Turn2: internet yes. Turn3: stars dontcare? No, user said don't care about stars; not dontcare by naming slot - it is explicit, so dontcare. Turn4 booking: 5 people, 3 nights, sunday; name huntingdon then replaced by gonville hotel accepted.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1: pricerange expensive, type hotel implied? User said hotel, so type hotel; parking dontcare. Turn2: internet yes. Turn3: stars dontcare? No, user said don't care about stars; not dontcare by naming slot - it is explicit, so dontcare. Turn4 booking: 5 people, 3 nights, sunday; name huntingdon then replaced by gonville hotel accepted.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 234,
+  "cache_read": 2427,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00018,
+ "latency_ms": 1779
+}

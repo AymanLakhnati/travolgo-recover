@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 named Home from Home (name set). Turn 2 asked to book it for 8 people, 4 nights, Monday (bookpeople 8, bookstay 4, bookday monday). Turn 3 changed the stay to 1 night, replacing the earlier value.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1 named Home from Home (name set). Turn 2 asked to book it for 8 people, 4 nights, Monday (bookpeople 8, bookstay 4, bookday monday). Turn 3 changed the stay to 1 night, replacing the earlier value.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSkAcKEAgkGAI4AUIIdGhpbmtpbmcSDJb6FQdLul011l5P1RoMUjIVhF2egaBPUehpIjCQ2r8cuqtPak3lnd8W6cI51xDaYEas3GPpLzKUAu+LcnqmpN3qCUx/MKPLGM9l0aYqrQbt7M0NUfxjOepc6ijnEjQhjxDKbRyailN99acrkDy3oJX/IudDXJc5dLk26ZaQlejaKrUKgaoAnRFAwiPUEdXpHDGoMrYj1+4LR+xh3uliLvU6QiirQ3UCv9Q5+mHy8jFdfBE5w68gBXbM71AKbvjTvpaaJGahdt8dbi1UPpiJDdZ8MPUIoq6Vrlku0AiapvKwGYUhkJF1R1z/4AmGgm+QoaQQM2b9o1y9Jno8xz0n/jCo3KsQ+4mbofqdZydHf01XgzqAIk0FrkRiHw1Uprul1lvpjA8XD/UAQ8eIsiaYvdwmeJsJMHYL4VekuuKCQ6frnLVsQ2BM4/kXF263X5C2Ls/823lb6O9bZHZs7Y5OQjw9kQxv+PbbCQAMQyxM007CInyetszcpC9R2L6nNCQ2QRCeXOlt5cac+n88hktmHRESG6FNSRLM3QRtyJargfiGGcYH8r6lYg6TDklp2BXAzHx3Zu1ewavbWgIHTgV9kHHoeKTL/h3UX6CqmIYqNXPgoWndWL5mW1NLLuAzARwGD0x5n4W0rGnfuLnI6NzZ1zLcA20Nadq4VCwg0UO2Hvim7WV7h9cgwJvGt+Hr/JdAI6brS7MX+zF/MZeMyVHcujT2bMSq3XmVRYOpr0TcUUCcSccdFfIGlVkupAIuQmg6feJ5XimIaTKQAfV4dyCE/YUqwmGJ1sQtfP0GP1chYsNva2a1DTEPXlVQbAJItAT9BujV0GfSNTaWXkfPSWrAiGtPrZL7o5G1/Pao3JUSkqh9Si/nso2t76Sb5RHuJHY/Lw7qaaRnoOqhMEJDKNq2AmoTwhApDP9JPVpNl/nj8LdjfERtuGDRCEQEtMzBk+vdTWvnYvSlDDNwCGkCwaB0j12GsqSHxlC3ZC+/f8oyMg3Q4Fuf/N3y+GppZol526cs1UoiiDWkAgGQ2JT2Nn3MvhwCQ6VmDFUwIFiMIx2uUm5JQ2gjtfYDJKLUb2gOhsgiVwvhBk28xDdVi9aB1qu50Z0c/Xm+ko3HQm6QK01FNF36GTtnN+/KAUfEoYiLCds0yIaZFFdPlVYDnxD0+/WfTAvdXFHaVE48gc/5GlgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 named Home from Home (name set). Turn 2 asked to book it for 8 people, 4 nights, Monday (bookpeople 8, bookstay 4, bookday monday). Turn 3 changed the stay to 1 night, replacing the earlier value.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 177,
+  "out": 279,
+  "cache_read": 0,
+  "cache_write": 2427
+ },
+ "cost_usd": 0.000461,
+ "latency_ms": 2828
+}

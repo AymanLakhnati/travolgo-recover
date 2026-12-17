@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and internet yes. Turn 2 set area dontcare and type guesthouse. Turn 3 changed pricerange to moderate. Turn 4 answered the area question with any place, so area stays dontcare.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange expensive and internet yes. Turn 2 set area dontcare and type guesthouse. Turn 3 changed pricerange to moderate. Turn 4 answered the area question with any place, so area stays dontcare.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS2QYKEAgkGAI4AUIIdGhpbmtpbmcSDDrBEQCTD5qSlH3bGhoMJBnDWlyqz4ElLfsaIjDGTDeBoekY809NAiIcMtbiiswy4oLBP1aOrHXFmgiYBcUCKc1MjvkJLYJ1k3LqY+wq9gUCav7amKe7Jkr7p5cC+VNsS6cfPAwlT6UWW/RVkMxm7qffb2c7YYvhbzmClQpqFK+YMqrhfByc3NJgdMhq5kzHPrcDiRh6QtI+0+07/XeKrHF+GgX3bXEMlR5FSEgt8/zpzAn/+yqO2VOJmoHhEdDDc43pVpqxyEwZ7pqmQzJJr24WHROqSpxNtPbsQ70vlyUzGsBlxt7UHIKDafdl+LZUDmwjG5hqMJL4nwv7en9OuCjBqDO5d7dkdt5jkNyrmLPPvdaIzG/p4Cu70uP0svK74hBX7evKGq6cJtYGkCViXoAU3bRO735HOuw0BUUn3wp5YYAaPHkGSjU8jlSKWI1uyjvEeNQjrPUNIJz9QGPRxA5Cn8w0Hg+hhC35ilgepFA4oVzy0qsNvUrtu8lRTsNTnFSKCDxXmmMJeRNGo62GPwp0Z2XThFo5W2qgylXJsZNrUM+Mtku0m0ZeNFxsCyAvktTTeRSqZVEWSD65EsQNySjEcAjjx8p/1BRv4mlQBclZVh3e0Mp5B31U0jtXzfwRdC4o7Pv0UwXK9ezwdLCX7tuIKnjmAM+0wifdSpV9iw979CF4fOZ73OVUB9O9L/5zCzZ+o20dblRJWyFATetemvXAc5gJ89lceuoQ8aaTTNo8h+Sc2Mifa6gGezemf8zK0IWZqFnoX5SNw4TuXTwf1G+/1Q+EBgMeiUOswDPzRkocI5FACDHKcsT6/1NtHUow858gXpG5tf4awFxm7RvF3MTS7pUU6osw3sljyvY9b7Adl3zVckZY0eGQ6eirQcIOoRTjKo8BwZnstwoBQ9mwkeQBQIzPbA/PKdw9oT1G3O3J6Ch0eG9tCDbDsgslQSY9ruOnabtmjBA0ZmCxqOOpRZ4d0WK9HjIr7lc6wvWn836P+hB5gWVN8SFtwzkt/pgpURIrw3cDbTEVFNdthM/YklFYRIwsnY2GSog/LAYjJRkRUKK8Tmg0jWcSq4aMtVMYvvLxyzYzi97jb2yy9vXrWoikOSGzHRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange expensive and internet yes. Turn 2 set area dontcare and type guesthouse. Turn 3 changed pricerange to moderate. Turn 4 answered the area question with any place, so area stays dontcare.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 199,
+  "out": 261,
+  "cache_read": 2338,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000174,
+ "latency_ms": 1626
+}

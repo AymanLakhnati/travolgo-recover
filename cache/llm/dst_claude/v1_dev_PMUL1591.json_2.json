@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east; 'hotel' alone is not a type constraint. Turn 2 declines booking and asks about free parking, so parking is yes.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set pricerange cheap and area east; 'hotel' alone is not a type constraint. Turn 2 declines booking and asks about free parking, so parking is yes.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS9gYKEAgkGAI4AUIIdGhpbmtpbmcSDBL7m5sAS9YcooQu3hoM5C0AOkIfLh2CRPbyIjCNGX+EExSKA6QUjEzDvy5rBCSCM0PjP9EO+Q2+dof/xjVGOyhWBXv4KQCzqfSInyAqkwaAKCiXgCwAk2BdadkwxcamNo2zLfC32L7RYR6CiqNVNW6E1Jd0JGJOKYUNob3iGBjAXJZ2RJIh52cLfPkjoVWz1/X47Rkd+Z/9tBhpDAdk6g6phn+e9dzvi9IwVUjTiEb7ZtqPCvHSd2Fu7WuPWdYkxPFcpjXvQ8sG6xvMg9L7HUgdOgeI5f3Ek0dLpeFD50Lm4bynkeDcwQzmZXzzVLkrWAlXCvnEtGNrqRJITovNlSrW647+r1jKh4HIX0FUxa2mnyOPzVIIL+yhptRHUGdPgVsrnfMLzBB5477IR8UIeLk7IsBMFo53yVVwh9Lw0iUOmu7MgXifQR1CspKwOKnFhLv+i73N1EqIh06yJDNxFIfuuFGHxgCuR0T0hf8qaBrPdwwkazg0E2x4+tnrYliA4Scs432K4Hng4n/LZ3NnylZC+R2jpWdgJvdOxWH1bpJhQsh9yFRZqPioy6X9Xr9kpxeqZYYIybMzjKfjL8UemH1R4JWGTi6LvosuMnpdsdUh2aiv9fDCghf16/pCf6fISQLMqEoa7wVgWey7rUZPHjUWvvY4ZIk9y4F4QFmE4fJ30mx+oHcjJ0GcUp103OmZmB5WgbzRPsNOpf6iQ0UZJ492xnp5iugwZRcyMcVI3lyMPMnFWIbrN8rOyvKsMnGvou+2bL2xaIVs6vW1CkDMlNp9KLmlIwik/vep0Z83Xp7KN8PnSYoXORbWRi/cecNyxmNjJTTD1ZcVH//HdEUm62xB+Otw+OSQM8G7HTFB2MTYHyYWVu+h3iNPNUIKpQctgnPTEyFCeOpi6uFytHWP5DvAlymps2vQ4yoHalDrYzqxwq8tm8aX0Fwm1XeJp1HhPHXmO75ZwoOvKz0Us7YD29u9C2dYXtSKAgOG3bdlcryWlEDoCvOYfM8CJzrsGxSMvnz2FBmVV+UA4X7Z109Hqfwe2XrKstStUh/Hhbp5Zh6JhNcOe7n6YkDnIdMtja3qYFCPpsEVlWEJk4oKjtDI/GzJ9c/Y5BjGtXZ0po6N9pTWwfEwp/LS8I+khjRKM+1Se670GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set pricerange cheap and area east; 'hotel' alone is not a type constraint. Turn 2 declines booking and asks about free parking, so parking is yes.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 104,
+  "out": 240,
+  "cache_read": 0,
+  "cache_write": 2338
+ },
+ "cost_usd": 0.000423,
+ "latency_ms": 3478
+}
