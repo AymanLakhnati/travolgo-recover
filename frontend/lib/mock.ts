@@ -2,7 +2,7 @@
 import type {
   AutopsyOut, CoachOut, ConvDetail, ConvList, ConvQuery, ConvSummary, CostSummary, Health, LiveEvent,
   MessageOut, Offer, Overview, PriceBeatResult, PriceSample, SendResult, WinbackDraftOut, WinbackPatch, Language, RootCause,
-  Signals, SignalFlag,
+  Signals, SignalFlag, DstSummary, DstDialogue, DstDialogueRow, DstExtractIn, DstExtractOut, SlotState,
 } from "./types";
 
 type M = [("customer" | "bot"), string, number]; // sender, text, minutes offset
@@ -212,6 +212,7 @@ const DB = build();
 export const mockHealth = (): Health => ({ ok: true, demo_mode: true, has_key: false, cache_source: "model" });
 
 export function mockConversations(q: ConvQuery = {}): ConvList {
+  if (q.dataset === "multiwoz") return mockMultiwozConversations();
   let items = [...DB.list];
   if (q.city) items = items.filter((c) => c.city === q.city);
   if (q.language) items = items.filter((c) => c.language === q.language);
@@ -248,12 +249,36 @@ export const mockConversation = (id: number): ConvDetail => {
       gt: { abandoned: true, drop_turn: 4, reason: "price_too_high", lost_mad: 2900 },
     };
   }
+  const mw = MW_CONVS.find((c) => c.id === id);
+  if (mw) {
+    const turns = D_TURNS[Object.keys(D_TURNS)[id - 5001]];
+    const messages: MessageOut[] = [];
+    turns.forEach(([sys, user]) => {
+      if (sys) messages.push({ idx: messages.length, sender: "bot", text: sys, ts: t0(mw.started_at, messages.length) });
+      messages.push({ idx: messages.length, sender: "customer", text: user, ts: t0(mw.started_at, messages.length) });
+    });
+    return { conv: { ...mw, n_messages: messages.length }, messages, triage: null, autopsy: null, autopsy_source: null, quote_verified: null, gt: { abandoned: !mw.booked, drop_turn: null, reason: null, lost_mad: mw.lost_mad }, signals: null };
+  }
   const d = DB.details.get(id);
   if (!d) throw new Error(`Conversation ${id} not found`);
   return d;
 };
 
-export function mockOverview(): Overview {
+export function mockOverview(dataset?: string): Overview {
+  if (dataset === "multiwoz") {
+    const o = mockOverviewBase();
+    const f = 0.36;
+    return {
+      ...o, dataset: "multiwoz", revenue_basis: "assumed", eval: null,
+      kpis: { total: 71, abandoned: 24, abandon_rate: 24 / 71, lost_mad: Math.round(o.kpis.lost_mad * f / 12), recoverable_mad: Math.round(o.kpis.recoverable_mad * f / 12) },
+      heatmap: [{ city: "Cambridge", language: "en", count: 24, lost_mad: Math.round(o.kpis.lost_mad * f / 12) }],
+      sankey_links: o.sankey_links.map((l) => ({ ...l, value: Math.round(l.value * f / 12) })),
+      by_cause: o.by_cause.map((r) => ({ ...r, lost_mad: Math.round(Number(r.lost_mad) * f / 12), count: Math.max(1, Math.round(Number(r.count) / 8)) })),
+    };
+  }
+  return { ...mockOverviewBase(), dataset: "synthetic", revenue_basis: "quoted" };
+}
+function mockOverviewBase(): Overview {
   const cities = ["Dubai", "Marrakech", "Casablanca", "Istanbul"];
   const causes: [RootCause, number][] = [
     ["price_too_high", 412000], ["slow_or_no_reply", 238000], ["missing_info", 96000],
@@ -491,3 +516,97 @@ export function mockLiveEvents(): { delay: number; ev: LiveEvent }[] {
   out.push({ delay: 200, ev: { type: "done", data: {} } });
   return out;
 }
+
+// ---------------- Booking-state lab (MultiWOZ 2.2 hotel) ----------------
+// Headline numbers mirror data/dst/results_test.json; dialogue predictions below are FIXTURES.
+export function mockDstSummary(): DstSummary {
+  return {
+    split: "test", n_turns: 399, n_dialogues: 71,
+    methods: [
+      { id: "none", label: "Predict nothing (reference)", jga: 0.0025, jga_ci: [0, 0.0079], slot_acc: 0.5206, overfill_rate: null, latency_ms_median: null, cost_usd: 0, source: "assessment" },
+      { id: "rules", label: "Rules baseline (assessment)", jga: 0.4912, jga_ci: [0.4086, 0.5771], slot_acc: 0.9241, overfill_rate: 0.0477, latency_ms_median: 1.329, cost_usd: 0, source: "assessment" },
+      { id: "qwen", label: "Qwen2.5-1.5B local LLM (assessment)", jga: 0.1654, jga_ci: [0.1259, 0.2102], slot_acc: 0.7341, overfill_rate: 0.1985, latency_ms_median: 774.4, cost_usd: 0, source: "assessment" },
+      { id: "claude", label: "Claude Haiku 5.5 (structured output)", jga: 0.4937, jga_ci: [0.4124, 0.5778], slot_acc: 0.9263, overfill_rate: 0.0448, latency_ms_median: 2207, cost_usd: 0.0745, source: "claude" },
+      { id: "hybrid", label: "Claude + rules", jga: 0.5113, jga_ci: [0.431, 0.596], slot_acc: 0.9316, overfill_rate: 0.0395, latency_ms_median: 2137, cost_usd: 0.0824, source: "claude" },
+    ],
+    per_slot: [
+      ["hotel-area", 0.8847, 0.5363, 0.8496, 0.8772], ["hotel-pricerange", 0.9574, 0.6817, 0.9323, 0.9298], ["hotel-type", 0.7594, 0.5915, 0.7669, 0.7694],
+      ["hotel-stars", 0.9023, 0.7393, 0.9123, 0.9273], ["hotel-parking", 0.9649, 0.7293, 0.9749, 0.9774], ["hotel-internet", 0.9524, 0.7644, 0.9674, 0.9674],
+      ["hotel-name", 0.8847, 0.7018, 0.9123, 0.9123], ["hotel-bookday", 0.9875, 0.8622, 0.985, 0.9875], ["hotel-bookpeople", 0.9599, 0.8747, 0.9799, 0.9799],
+      ["hotel-bookstay", 0.9875, 0.8596, 0.9825, 0.9875],
+    ].map(([slot, rules, qwen, claude, hybrid]) => ({ slot: slot as string, rules: rules as number, qwen: qwen as number, claude: claude as number, hybrid: hybrid as number })),
+    note: "MOCK FIXTURE. Joint goal accuracy = all 10 slots right after a user turn. The rules baseline was written against train+dev; Claude prompts were tuned on dev only. Overlapping 95% CIs: Claude + rules is a small, not significant, gain over rules.",
+    dataset: { name: "MultiWOZ 2.2 (hotel domain, test split)", license: "MIT", url: "https://github.com/budzianowski/multiwoz" },
+    paired_jga_diff: {
+      claude_minus_rules: { jga_diff: 0.0025, ci95: [-0.071, 0.0732] }, hybrid_minus_rules: { jga_diff: 0.0201, ci95: [-0.0449, 0.0884] },
+      hybrid_minus_claude: { jga_diff: 0.0175, ci95: [-0.0267, 0.063] }, claude_minus_qwen: { jga_diff: 0.3283, ci95: [0.2449, 0.4118] },
+    },
+  };
+}
+
+type T = [string | null, string, SlotState, Record<string, string> | null];
+const D_TURNS: Record<string, T[]> = {
+  "SNG0888.json": [
+    [null, "We need to find a guesthouse of moderate price.", { "hotel-pricerange": "moderate", "hotel-type": "guesthouse" }, { "hotel-pricerange": "moderate price", "hotel-type": "guesthouse" }],
+    ["I can help you with that. Do you have any special area you would like to stay? Or possibly a star request for the guesthouse?", "I would like it to have a 3 star rating.", { "hotel-pricerange": "moderate", "hotel-type": "guesthouse", "hotel-stars": "3" }, { "hotel-stars": "3 star" }],
+    ["The Bridge Guest House is a 3 star guesthouse. It is in the south area. Would you like to book a room?", "Yes, please, for four people.", { "hotel-pricerange": "moderate", "hotel-type": "guesthouse", "hotel-stars": "3", "hotel-name": ["bridge guest house"], "hotel-bookpeople": "4" }, { "hotel-bookpeople": "four people" }],
+    ["How many people is the reservation for?", "Four. Two nights. Beginning Saturday.", { "hotel-pricerange": "moderate", "hotel-type": "guesthouse", "hotel-stars": "3", "hotel-name": ["bridge guest house"], "hotel-bookpeople": "4", "hotel-bookstay": "2", "hotel-bookday": "saturday" }, { "hotel-bookstay": "Two nights", "hotel-bookday": "Saturday" }],
+    ["I am afraid that booking is unsuccessful. Would you like a different day or amount of days?", "How about 1 night? Would that work?", { "hotel-pricerange": "moderate", "hotel-type": "guesthouse", "hotel-stars": "3", "hotel-name": ["bridge guest house"], "hotel-bookpeople": "4", "hotel-bookstay": "1", "hotel-bookday": "saturday" }, { "hotel-bookstay": "1 night" }],
+  ],
+  "SNG01290.json": [
+    [null, "I'm interesting in info about 3-star hotels and such that offer free wifi.", { "hotel-internet": "yes", "hotel-stars": "3", "hotel-type": "hotel" }, { "hotel-stars": "3-star", "hotel-internet": "free wifi", "hotel-type": "hotels" }],
+    ["I have two hotels that match the description of 3 star ratings. Are you looking for a hotel in the centre or south area?", "the location doesn't matter so long as it has free wifi", { "hotel-area": "dontcare", "hotel-internet": "yes", "hotel-stars": "3", "hotel-type": "hotel" }, { "hotel-area": "location doesn't matter" }],
+    ["The Gonville Hotel is supposed to be great and it offers free wifi. Would you like me to book you a room?", "book it for 5 people and 2 nights starting from monday.", { "hotel-area": "dontcare", "hotel-internet": "yes", "hotel-stars": "3", "hotel-type": "hotel", "hotel-name": "gonville hotel", "hotel-bookpeople": "5", "hotel-bookstay": "2", "hotel-bookday": "monday" }, { "hotel-bookpeople": "5 people", "hotel-bookstay": "2 nights", "hotel-bookday": "monday" }],
+  ],
+};
+const without = (s: SlotState, k: string): SlotState => { const c = { ...s }; delete c[k]; return c; };
+export function mockDstDialogue(id: string): DstDialogue {
+  const turns = D_TURNS[id];
+  if (!turns) throw new Error(`Dialogue ${id} not found`);
+  return {
+    dialogue_id: id,
+    turns: turns.map(([sys, user, gold, evidence], i) => {
+      // fixture errors: rules miss the hotel name once it is offered by the system; Claude over-fills area once
+      const rules = gold["hotel-name"] ? without(gold, "hotel-name") : gold;
+      const claude = i === 1 && id === "SNG0888.json" ? { ...gold, "hotel-area": "south" } : gold;
+      const hybrid = gold;
+      const pred = { rules, claude, hybrid, qwen: i % 2 ? { ...gold, "hotel-parking": "yes" } : gold };
+      const eq = (a: SlotState) => JSON.stringify(Object.keys(a).sort().map((k) => [k, a[k]])) === JSON.stringify(Object.keys(gold).sort().map((k) => [k, gold[k]]));
+      return { turn_id: i * 2, user, system_before: sys, gold, pred, joint_ok: Object.fromEntries(Object.entries(pred).map(([k, v]) => [k, eq(v)])), evidence };
+    }),
+  };
+}
+export function mockDstDialogues(): DstDialogueRow[] {
+  return Object.keys(D_TURNS).map((id) => {
+    const d = mockDstDialogue(id);
+    const correct: Record<string, number> = {};
+    d.turns.forEach((t) => Object.entries(t.joint_ok).forEach(([k, v]) => { correct[k] = (correct[k] ?? 0) + (v ? 1 : 0); }));
+    return { dialogue_id: id, n_turns: d.turns.length, correct };
+  });
+}
+/** Tiny regex stand-in for the backend rules, only for NEXT_PUBLIC_MOCK=1. */
+export function mockDstExtract(body: DstExtractIn): DstExtractOut {
+  const text = body.history.filter((h) => h.speaker === "USER").map((h) => h.text.toLowerCase()).join(" \n ");
+  const s: SlotState = {};
+  const num: Record<string, string> = { one: "1", two: "2", three: "3", four: "4", five: "5", six: "6", seven: "7", eight: "8" };
+  const n = (x: string) => num[x] ?? x;
+  const m = (re: RegExp) => text.match(re);
+  let r;
+  if ((r = m(/\b(cheap|moderate|expensive)/))) s["hotel-pricerange"] = r[1];
+  if ((r = m(/\b(north|south|east|west|centre|center)\b/))) s["hotel-area"] = r[1] === "center" ? "centre" : r[1];
+  if ((r = m(/\b(\d|one|two|three|four|five)[ -]?stars?\b/))) s["hotel-stars"] = n(r[1]);
+  if (m(/\b(wifi|internet)\b/)) s["hotel-internet"] = "yes";
+  if (m(/\bparking\b/)) s["hotel-parking"] = "yes";
+  if ((r = m(/\b(guesthouse|guest house|hotel)\b/))) s["hotel-type"] = r[1].startsWith("guest") ? "guesthouse" : "hotel";
+  if ((r = m(/\b(\d|one|two|three|four|five|six|seven|eight) (?:people|persons|guests|of us)\b/))) s["hotel-bookpeople"] = n(r[1]);
+  if ((r = m(/\b(\d|one|two|three|four|five|six|seven|eight) nights?\b/))) s["hotel-bookstay"] = n(r[1]);
+  if ((r = m(/\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/))) s["hotel-bookday"] = r[1];
+  return { rules: s, claude: null, hybrid: null, source: "unavailable", reason: "live Claude calls are disabled in mock mode; a tiny regex stand-in ran", evidence: null };
+}
+
+const MW_CONVS: ConvSummary[] = Object.keys(D_TURNS).map((id, i) => ({
+  id: 5001 + i, city: "Cambridge", language: "en", started_at: "2026-11-20T10:00:00Z", n_messages: D_TURNS[id].length * 2 - 1, booked: i === 1,
+  root_cause: i === 1 ? null : "no_availability_or_poor_alternatives", recoverability: i === 1 ? null : 71, lost_mad: i === 1 ? 0 : 3600, is_live: false,
+  dataset: "multiwoz", revenue_basis: "assumed",
+}));
+export const mockMultiwozConversations = (): ConvList => ({ items: MW_CONVS, total: MW_CONVS.length });

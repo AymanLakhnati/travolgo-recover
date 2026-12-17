@@ -1,6 +1,6 @@
 import type {
   ConvDetail, ConvList, ConvQuery, CoachOut, CostSummary, Health, LiveStart, Overview, PriceBeatResult,
-  PriceSample, SendResult, WinbackDraftOut, WinbackPatch,
+  PriceSample, SendResult, WinbackDraftOut, WinbackPatch, DstSummary, DstDialogueRow, DstDialogue, DstExtractIn, DstExtractOut,
 } from "./types";
 import * as mock from "./mock";
 
@@ -43,7 +43,8 @@ export const assetUrl = (u: string) => (u.startsWith("/api") ? `${API_URL}${u}` 
 
 export const api = {
   health: (): Promise<Health> => (MOCK ? wait(80).then(mock.mockHealth) : http("/api/health")),
-  overview: (): Promise<Overview> => (MOCK ? wait().then(mock.mockOverview) : http("/api/overview")),
+  overview: (dataset?: string): Promise<Overview> =>
+    MOCK ? wait().then(() => mock.mockOverview(dataset)) : http(`/api/overview${dataset && dataset !== "synthetic" ? `?dataset=${dataset}` : ""}`),
   costs: (): Promise<CostSummary> => (MOCK ? wait().then(mock.mockCosts) : http("/api/costs")),
   conversations: (q: ConvQuery = {}): Promise<ConvList> =>
     MOCK ? wait(150).then(() => mock.mockConversations(q)) : http(`/api/conversations${qs(q)}`),
@@ -67,5 +68,11 @@ export const api = {
     return http("/api/price/beat", { method: "POST", body: fd });
   },
   coach: (): Promise<CoachOut> => (MOCK ? wait().then(mock.mockCoach) : http("/api/coach")),
+  dstSummary: (): Promise<DstSummary> => (MOCK ? wait().then(mock.mockDstSummary) : http("/api/dst/summary")),
+  dstDialogues: (): Promise<DstDialogueRow[]> => (MOCK ? wait(150).then(mock.mockDstDialogues) : http("/api/dst/dialogues")),
+  dstDialogue: (id: string): Promise<DstDialogue> =>
+    MOCK ? wait(150).then(() => mock.mockDstDialogue(id)) : http(`/api/dst/dialogues/${encodeURIComponent(id)}`),
+  dstExtract: (body: DstExtractIn): Promise<DstExtractOut> =>
+    MOCK ? wait(450).then(() => mock.mockDstExtract(body)) : http("/api/dst/extract", json("POST", body)),
   liveStart: (): Promise<LiveStart> => (MOCK ? wait(200).then(() => ({ conv_id: 1001 })) : http("/api/live/start", json("POST"))),
 };

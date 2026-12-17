@@ -18,12 +18,13 @@ const NUMBERS: [string, string, string][] = [
   ["0 / 195", "unverified quotes", "every evidence quote is checked in code"],
 ];
 
-const FEATURES = [
+const FEATURES: { icon: React.ElementType; title: string; body: string; href?: string }[] = [
   { icon: Microscope, title: "Autopsy", body: "Haiku triages every chat; Opus returns drop turn, root cause (8-class taxonomy), verbatim quote, lost MAD and recoverability." },
   { icon: ListChecks, title: "Claude + rules", body: "A deterministic rules engine flags each chat and scores the language register. Its verdict sits next to Claude's; disagreements go to a human." },
   { icon: Bot, title: "Win-back agent", body: "Opus with search_alternatives, check_price_drop and make_offer. The discount cap is enforced in code, not by the model." },
   { icon: Eye, title: "Beat this price", body: "Claude vision reads a competitor screenshot; the agent counters from our inventory, and says so when the cap can't match." },
   { icon: Wrench, title: "Bot coach", body: "Failure clusters become system-prompt patches, re-simulated before/after. Treated as hypotheses for an A/B test." },
+  { icon: FlaskConical, title: "Booking-state lab", body: "Real MultiWOZ 2.2 hotel dialogues: the TravolGo assessment's rules (49.1% joint accuracy) and local Qwen (16.5%) next to new Claude runs on the same 399 test turns.", href: "/lab" },
   { icon: PlayCircle, title: "Live mode", body: "A new chat streams over SSE, then the autopsy reasons step by step in real time." },
 ];
 
@@ -36,7 +37,9 @@ const ARCH: { icon: React.ElementType; title: string; lines: string[]; tone: str
 ];
 
 const CAVEATS = [
-  "All data is synthetic: 300 generated chats across 4 cities and 5 language registers. No real customer data.",
+  "The default view is synthetic: 300 generated chats across 4 cities and 5 language registers. No real customer data.",
+  "The real-data view and the Booking-state lab use MultiWOZ 2.2 (MIT licence): human-written Cambridge UK hotel dialogues in English, not Moroccan WhatsApp chats. Revenue there uses an assumed nightly rate.",
+  "In the lab, Claude + rules beats the rules baseline only slightly and the 95% CIs overlap; the rules were written against train+dev, Claude prompts were tuned on dev only.",
   "Autopsy accuracy is 100% on the synthetic set because the chats are generated from the labels. That validates the pipeline, not real-world accuracy.",
   "On 40 harder, code-switched chats written by a second model, root cause was still 34/34 and Claude-only language accuracy was 72.5% (90% with rules). Two models agreeing on LLM-written chats is weak evidence.",
   "Bot-coach lift is within noise (5/10 → 6/10 with a lenient simulated customer; 0/10 → 0/10 with a strict one).",
@@ -62,6 +65,7 @@ export default function AboutPage() {
             <div className="mt-6 flex flex-wrap gap-2.5">
               <Button variant="primary" onClick={start}><Compass className="h-4 w-4" />Take the 60-second tour</Button>
               <Link href="/"><Button>See the overview<ArrowRight className="h-4 w-4" /></Button></Link>
+              <Link href="/lab" data-testid="about-lab"><Button><FlaskConical className="h-4 w-4 text-sky-300" />Booking-state lab (real data)</Button></Link>
             </div>
           </div>
         </Card>
@@ -106,15 +110,19 @@ export default function AboutPage() {
       <motion.div variants={fadeUp}>
         <SectionLabel className="mb-2.5 mt-2 px-1">What it does</SectionLabel>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {FEATURES.map((f) => (
-            <Card key={f.title} interactive className="p-4">
-              <div className="flex items-center gap-2.5">
-                <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-emerald-400/25 bg-emerald-400/10 text-emerald-300"><f.icon className="h-3.5 w-3.5" /></span>
-                <span className="text-[14px] font-semibold">{f.title}</span>
-              </div>
-              <p className="mt-2 text-[12.5px] leading-relaxed text-muted">{f.body}</p>
-            </Card>
-          ))}
+          {FEATURES.map((f) => {
+            const card = (
+              <Card key={f.title} interactive className={cn("h-full p-4", f.href && "border-sky-400/25")}>
+                <div className="flex items-center gap-2.5">
+                  <span className={cn("flex h-7 w-7 items-center justify-center rounded-lg border", f.href ? "border-sky-400/25 bg-sky-400/10 text-sky-300" : "border-emerald-400/25 bg-emerald-400/10 text-emerald-300")}><f.icon className="h-3.5 w-3.5" /></span>
+                  <span className="text-[14px] font-semibold">{f.title}</span>
+                  {f.href && <span className="ms-auto rounded-full bg-sky-400/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-sky-300">real data</span>}
+                </div>
+                <p className="mt-2 text-[12.5px] leading-relaxed text-muted">{f.body}</p>
+              </Card>
+            );
+            return f.href ? <Link key={f.title} href={f.href} className="block">{card}</Link> : card;
+          })}
         </div>
       </motion.div>
 

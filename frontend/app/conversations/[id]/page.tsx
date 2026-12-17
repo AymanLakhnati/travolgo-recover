@@ -11,6 +11,7 @@ import { Badge, Button, Card, CardHeader, ErrorState, LangBadge, Skeleton, fadeU
 import { ChatReplay } from "@/components/chat/chat-replay";
 import { AutopsyCard } from "@/components/chat/autopsy-card";
 import { SignalsPanel } from "@/components/chat/signals-panel";
+import { AssumedMark } from "@/components/layout/dataset";
 import { fmtDay, langLabel } from "@/lib/utils";
 
 function DetailSkeleton() {
@@ -46,6 +47,7 @@ export default function ConversationDetail() {
               <h1 className="text-gradient text-[24px] font-semibold tracking-[-0.025em] sm:text-[28px]" data-testid="page-title">Chat <span className="num">#{conv.id}</span></h1>
               <Badge>{conv.city}</Badge><LangBadge lang={conv.language} />
               {conv.is_live && <Badge tone="info">live</Badge>}
+              {conv.dataset === "multiwoz" && <Badge tone="info" data-testid="real-badge">MultiWOZ 2.2 · real dialogue</Badge>}
               {conv.booked ? <Badge tone="accent">Booked</Badge> : <Badge tone="bad">Abandoned</Badge>}
             </div>
             <p className="mt-1.5 text-xs text-muted">{langLabel(conv.language)} · {fmtDay(conv.started_at)} · {conv.n_messages} messages</p>
@@ -66,7 +68,7 @@ export default function ConversationDetail() {
           <Card>
             <CardHeader icon={<Microscope />} title="Autopsy" sub={autopsy ? "Why this customer left, by Claude Opus" : undefined} />
             <div className="p-5 pt-4">
-              {autopsy ? <AutopsyCard a={autopsy} source={data.autopsy_source} quoteVerified={data.quote_verified} gt={data.gt} />
+              {autopsy ? <AutopsyCard a={autopsy} source={data.autopsy_source} quoteVerified={data.quote_verified} gt={data.gt} assumed={conv.revenue_basis === "assumed"} revenueNote={data.revenue_note} />
                 : <p className="text-sm text-muted">{conv.booked ? "This chat ended in a booking, so there is nothing to autopsy." : "No autopsy available for this chat yet."}</p>}
             </div>
           </Card>

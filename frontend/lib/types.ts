@@ -23,6 +23,7 @@ export interface ExtractedOffer {
 export interface ConvSummary {
   id: number; city: string; language: Language; started_at: string; n_messages: number; booked: boolean;
   root_cause: string | null; recoverability: number | null; lost_mad: number; is_live: boolean;
+  dataset?: string; revenue_basis?: "quoted" | "assumed" | null; revenue_note?: string | null; dataset_note?: string | null;
 }
 export interface MessageOut { idx: number; sender: "customer" | "bot"; text: string; ts: string }
 export interface GroundTruth { abandoned: boolean; drop_turn: number | null; reason: string | null; lost_mad: number }
@@ -41,6 +42,7 @@ export interface ConvDetail {
   conv: ConvSummary; messages: MessageOut[]; triage: TriageOut | null; autopsy: AutopsyOut | null;
   autopsy_source: string | null; quote_verified: boolean | null; gt: GroundTruth;
   signals?: Signals | null;
+  revenue_note?: string | null;
 }
 export interface ConvList { items: ConvSummary[]; total: number }
 export interface ToolStep { tool: string; input: Record<string, unknown>; output: Record<string, unknown> }
@@ -89,6 +91,7 @@ export interface CostSummary { calls: number; total_usd: number; p50_ms: number;
 export interface Overview {
   kpis: Kpis; sankey_nodes: SankeyNode[]; sankey_links: SankeyLink[]; heatmap: HeatCell[];
   by_cause: Record<string, unknown>[]; eval: EvalReport | null; cost: CostSummary; source: string;
+  dataset?: string; revenue_basis?: "quoted" | "assumed" | null; revenue_note?: string | null; dataset_note?: string | null;
 }
 export interface Health { ok: boolean; demo_mode: boolean; has_key: boolean; cache_source: string; live_enabled?: boolean }
 export interface LiveStart { conv_id: number }
@@ -102,5 +105,29 @@ export type LiveEvent =
   | { type: "error"; data: { message: string } };
 
 export interface ConvQuery {
-  city?: string; language?: string; reason?: string; status?: string; q?: string; sort?: string; limit?: number; offset?: number;
+  city?: string; language?: string; reason?: string; status?: string; q?: string; sort?: string; limit?: number; offset?: number; dataset?: string;
 }
+
+// ---- Booking-state lab (MultiWOZ 2.2 hotel DST) ----
+export type DatasetId = "synthetic" | "multiwoz";
+export type DstMethodId = "none" | "rules" | "qwen" | "claude" | "hybrid";
+export type SlotValue = string | string[] | null;
+export type SlotState = Record<string, SlotValue>;
+export interface DstMethod {
+  id: DstMethodId | string; label: string; jga: number; jga_ci: [number, number]; slot_acc: number;
+  overfill_rate: number | null; latency_ms_median: number | null; cost_usd: number | null; source: "assessment" | "claude" | string;
+}
+export interface DstPerSlot { slot: string; rules: number; claude: number; hybrid: number; qwen?: number }
+export interface DstSummary {
+  split: string; n_turns: number; n_dialogues: number; methods: DstMethod[]; per_slot: DstPerSlot[]; note: string;
+  dataset: { name: string; license: string; url: string };
+  paired_jga_diff?: Record<string, { jga_diff: number; ci95: [number, number] }> | null;
+}
+export interface DstDialogueRow { dialogue_id: string; n_turns: number; correct: Record<string, number> }
+export interface DstTurn {
+  turn_id: number; user: string; system_before: string | null; gold: SlotState;
+  pred: Record<string, SlotState>; joint_ok: Record<string, boolean>; evidence: Record<string, string> | null;
+}
+export interface DstDialogue { dialogue_id: string; turns: DstTurn[] }
+export interface DstExtractIn { history: { speaker: "USER" | "SYSTEM"; text: string }[] }
+export interface DstExtractOut { rules: SlotState; claude: SlotState | null; hybrid: SlotState | null; source: "live" | "unavailable" | string; evidence?: Record<string, string> | null; reason?: string | null }

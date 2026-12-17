@@ -140,3 +140,31 @@ test("command palette opens a conversation by id; tour walks six steps", async (
   await page.getByTestId("tour-exit").click();
   await expect(page.getByTestId("tour-card")).toHaveCount(0);
 });
+
+test("booking-state lab: JGA chart, replay and try-it", async ({ page }) => {
+  await page.goto("/lab");
+  await expect(page.getByTestId("lab-hero")).toBeVisible();
+  await expect(page.getByTestId("jga-row")).toHaveCount(5);
+  await expect(page.getByTestId("jga-rules")).toContainText("49.1%");
+  await expect(page.getByTestId("lab-credit")).toContainText("MIT");
+  await expect(page.getByTestId("slot-grid")).toBeVisible();
+  const first = await page.getByTestId("turn-text").innerText();
+  await page.getByTestId("turn-next").click();
+  await expect(page.getByTestId("turn-text")).not.toHaveText(first);
+  await page.getByTestId("try-run").click();
+  await expect(page.getByTestId("try-source")).toBeVisible();
+  await expect(page.getByTestId("try-grid")).toBeVisible();
+});
+
+test("dataset switch: real MultiWOZ view persists and marks assumed revenue", async ({ page }) => {
+  await page.goto("/?dataset=multiwoz");
+  await expect(page.getByTestId("overview")).toHaveAttribute("data-dataset", "multiwoz");
+  await expect(page.getByTestId("data-card")).toContainText("Real dialogues");
+  await expect(page.getByTestId("assumed-mark").first()).toBeVisible();
+  await page.goto("/conversations");
+  await expect(page).toHaveURL(/dataset=multiwoz/);
+  await expect(page.getByTestId("real-banner")).toBeVisible();
+  await page.getByTestId("dataset-synthetic").first().click();
+  await expect(page).not.toHaveURL(/dataset=/);
+  await expect(page.getByTestId("real-banner")).toHaveCount(0);
+});

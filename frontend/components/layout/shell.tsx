@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
-import { LayoutDashboard, MessagesSquare, Send, Tag, Wrench, Zap, ChevronRight, ShieldCheck, Info, Search, Compass } from "lucide-react";
+import { LayoutDashboard, MessagesSquare, Send, Tag, Wrench, Zap, ChevronRight, ShieldCheck, Info, Search, Compass, FlaskConical, Globe2 } from "lucide-react";
 import { MotionConfig, motion } from "framer-motion";
 import { api, MOCK } from "@/lib/api";
 import type { Health } from "@/lib/types";
@@ -12,6 +12,7 @@ import { LivePanel } from "./live-panel";
 import { CommandPalette } from "./command-palette";
 import { ToastProvider } from "@/components/ui/toast";
 import { TourProvider, useTour } from "@/components/tour/tour";
+import { DatasetProvider, DatasetSwitch, useDataset } from "./dataset";
 
 const NAV = [
   { href: "/", label: "Overview", short: "Overview", icon: LayoutDashboard },
@@ -19,6 +20,7 @@ const NAV = [
   { href: "/winback", label: "Win-back inbox", short: "Win-back", icon: Send },
   { href: "/price", label: "Beat this price", short: "Price", icon: Tag },
   { href: "/coach", label: "Bot coach", short: "Coach", icon: Wrench },
+  { href: "/lab", label: "Booking-state lab", short: "Lab", icon: FlaskConical },
 ];
 
 const LiveCtx = createContext<{ openLive: () => void }>({ openLive: () => {} });
@@ -87,6 +89,20 @@ function PaletteHost({ open, setOpen, openLive }: { open: boolean; setOpen: (v: 
   return <CommandPalette open={open} onClose={() => setOpen(false)} startTour={start} openLive={openLive} />;
 }
 
+function DataCard() {
+  const { dataset } = useDataset();
+  const real = dataset === "multiwoz";
+  return (
+    <div className={cn("rounded-xl border p-3 text-xs text-muted", real ? "border-sky-400/20 bg-sky-400/[.04]" : "border-white/[.07] bg-white/[.02]")} data-testid="data-card">
+      <p className="flex items-center gap-1.5 font-medium text-fg">
+        {real ? <Globe2 className="h-3.5 w-3.5 text-sky-300" /> : <ShieldCheck className="h-3.5 w-3.5 text-amber-300" />}
+        {real ? "Real dialogues" : "Synthetic data"}
+      </p>
+      <p className="mt-1 leading-relaxed">{real ? "MultiWOZ 2.2 hotel dialogues (Cambridge, English, MIT licence). Money uses an assumed nightly rate." : "300 generated WhatsApp chats across 4 cities and 5 language registers. No real customer data."}</p>
+    </div>
+  );
+}
+
 function SidebarTourButton() {
   const { start } = useTour();
   return (
@@ -97,7 +113,7 @@ function SidebarTourButton() {
 }
 
 export function Shell({ children }: { children: React.ReactNode }) {
-  return <ToastProvider><ShellInner>{children}</ShellInner></ToastProvider>;
+  return <ToastProvider><DatasetProvider><ShellInner>{children}</ShellInner></DatasetProvider></ToastProvider>;
 }
 
 function ShellInner({ children }: { children: React.ReactNode }) {
@@ -145,10 +161,7 @@ function ShellInner({ children }: { children: React.ReactNode }) {
             </button>
             <div className="mt-auto space-y-2">
               <SidebarTourButton />
-              <div className="rounded-xl border border-white/[.07] bg-white/[.02] p-3 text-xs text-muted">
-                <p className="flex items-center gap-1.5 font-medium text-fg"><ShieldCheck className="h-3.5 w-3.5 text-amber-300" />Synthetic data</p>
-                <p className="mt-1 leading-relaxed">300 generated WhatsApp chats across 4 cities and 5 language registers. No real customer data.</p>
-              </div>
+              <DataCard />
               <p className="px-2 text-[10.5px] text-faint">Built with Claude Opus + Haiku</p>
             </div>
           </aside>
@@ -165,6 +178,7 @@ function ShellInner({ children }: { children: React.ReactNode }) {
                 </div>
               </div>
               <div className="flex items-center gap-2 sm:gap-3">
+                {(path === "/" || path === "/conversations") && <DatasetSwitch className="hidden xl:inline-flex" />}
                 <button onClick={() => setPalette(true)} aria-label="Open command palette" data-testid="palette-btn"
                   className="hidden h-8 items-center gap-2 rounded-lg border border-white/[.09] bg-white/[.03] px-2.5 text-[12.5px] text-muted transition-colors hover:border-white/[.16] hover:text-fg lg:flex">
                   <Search className="h-3.5 w-3.5" />Jump to...<kbd className="rounded border border-white/10 px-1 text-[10px] text-faint">Ctrl K</kbd>
@@ -188,11 +202,11 @@ function ShellInner({ children }: { children: React.ReactNode }) {
 
         {/* Mobile bottom navigation */}
         <nav className="pb-safe fixed inset-x-0 bottom-0 z-40 border-t border-white/[.07] bg-[#0b0b0e]/90 backdrop-blur-xl md:hidden" data-testid="bottom-nav">
-          <div className="grid grid-cols-5">
+          <div className="grid grid-cols-6">
             {NAV.map((n) => {
               const active = isActive(path, n.href);
               return (
-                <Link key={n.href} href={n.href} data-testid={`mnav-${n.short.toLowerCase()}`} className={cn("relative flex flex-col items-center gap-1 py-2.5 text-[10.5px] font-medium", active ? "text-fg" : "text-muted")}>
+                <Link key={n.href} href={n.href} data-testid={`mnav-${n.short.toLowerCase()}`} className={cn("relative flex flex-col items-center gap-1 py-2.5 text-[10px] font-medium", active ? "text-fg" : "text-muted")}>
                   {active && <motion.span layoutId="mnav-active" className="absolute top-0 h-[2px] w-8 rounded-full bg-accent shadow-[0_0_10px_rgba(52,211,153,.9)]" />}
                   <n.icon className={cn("h-[18px] w-[18px]", active && "text-accent")} />
                   {n.short}

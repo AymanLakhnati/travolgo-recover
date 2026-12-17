@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Activity, AlertOctagon, ArrowRight, Compass, Cpu, FlaskConical, GitBranch, Languages, MessagesSquare, Play, Target, Workflow } from "lucide-react";
+import { Activity, AlertOctagon, ArrowRight, Compass, Globe2, FlaskRound, Cpu, FlaskConical, GitBranch, Languages, MessagesSquare, Play, Target, Workflow } from "lucide-react";
 import { api } from "@/lib/api";
 import { useAsync, useCountUp } from "@/lib/hooks";
 import type { EvalReport, Overview, CostSummary, HardSet } from "@/lib/types";
@@ -12,9 +12,10 @@ import { Heatmap } from "@/components/charts/heatmap";
 import { Pipeline } from "@/components/overview/pipeline";
 import { useLive } from "@/components/layout/shell";
 import { useTour } from "@/components/tour/tour";
+import { AssumedMark, DatasetSwitch, useDataset } from "@/components/layout/dataset";
 import { causeLabel, cn, fmtMAD, fmtNum, fmtPct, langLabel, seq } from "@/lib/utils";
 
-function Kpi({ icon: Icon, label, value, format, sub, tid, accent }: { icon: React.ElementType; label: string; value: number; format: (n: number) => string; sub?: string; tid: string; accent?: boolean }) {
+function Kpi({ icon: Icon, label, value, format, sub, tid, accent, assumed, note }: { icon: React.ElementType; label: string; value: number; format: (n: number) => string; sub?: string; tid: string; accent?: boolean; assumed?: boolean; note?: string | null }) {
   const v = useCountUp(value);
   return (
     <motion.div variants={fadeUp}>
@@ -25,14 +26,16 @@ function Kpi({ icon: Icon, label, value, format, sub, tid, accent }: { icon: Rea
           <span className={cn("flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-white/[.07] bg-white/[.03]", accent && "border-emerald-400/25 bg-emerald-400/10 text-accent")}><Icon className="h-3.5 w-3.5" /></span>
         </div>
         <div className={cn("num relative mt-3 text-[22px] font-semibold leading-none tracking-[-0.02em] sm:text-[28px]", accent && "text-accent")} data-testid={`${tid}-value`}>{format(v)}</div>
-        {sub && <div className="relative mt-2 text-xs text-muted">{sub}</div>}
+        {sub && <div className="relative mt-2 flex flex-wrap items-center text-xs text-muted">{sub}<AssumedMark show={!!assumed} note={note} /></div>}
       </Card>
     </motion.div>
   );
 }
 
-function Hero({ data }: { data: Overview }) {
+function Hero({ data, real }: { data: Overview; real: boolean }) {
   const k = data.kpis;
+  const nCities = new Set(data.heatmap.map((c) => c.city)).size;
+  const nLangs = new Set(data.heatmap.map((c) => c.language)).size;
   const recov = useCountUp(k.recoverable_mad, 1400);
   const { openLive } = useLive();
   const { start: startTour } = useTour();
@@ -45,15 +48,18 @@ function Hero({ data }: { data: Overview }) {
         <div className="relative grid grid-cols-1 gap-8 p-5 sm:p-8 lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-10">
           <div>
             <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-white/10 bg-white/[.04] py-1 pe-3 ps-1 text-[11.5px] text-muted">
-              <span className="whitespace-nowrap rounded-full bg-emerald-400/15 px-2 py-0.5 font-semibold text-emerald-300">Claude + rules</span>
-              <span className="truncate">Conversation intelligence for WhatsApp booking</span>
+              <span className={cn("whitespace-nowrap rounded-full px-2 py-0.5 font-semibold", real ? "bg-sky-400/15 text-sky-300" : "bg-emerald-400/15 text-emerald-300")}>{real ? "Real data" : "Claude + rules"}</span>
+              <span className="truncate">{real ? "MultiWOZ 2.2 hotel dialogues, Cambridge" : "Conversation intelligence for WhatsApp booking"}</span>
             </div>
             <h1 className="text-gradient text-[28px] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[40px]" data-testid="page-title">
-              Turn abandoned WhatsApp chats into <span className="text-gradient-accent">recovered bookings</span>
+              Turn abandoned {real ? "booking dialogues" : "WhatsApp chats"} into <span className="text-gradient-accent">recovered bookings</span>
             </h1>
             <p className="mt-4 max-w-xl text-[14px] leading-relaxed text-muted sm:text-[15px]">
               Every lost chat gets an autopsy: why the customer left, the exact turn, verbatim evidence and what it cost.
-              Then an agent drafts a win-back offer a human approves. Figures below are from <span className="text-fg">synthetic data</span>.
+              Then an agent drafts a win-back offer a human approves.{" "}
+              {real
+                ? <>Figures below come from <span className="text-sky-200">real MultiWOZ 2.2 hotel dialogues</span>; revenue uses an <span className="text-fg">assumed nightly rate</span>.</>
+                : <>Figures below are from <span className="text-fg">synthetic data</span>; switch to real MultiWOZ dialogues at the top.</>}
             </p>
             <div className="mt-6 flex flex-wrap gap-2.5">
               <Button variant="primary" size="lg" onClick={startTour} data-testid="hero-tour"><Compass className="h-4 w-4" />Take the 60-second tour</Button>
@@ -61,7 +67,8 @@ function Hero({ data }: { data: Overview }) {
             </div>
             <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-muted">
               <button onClick={openLive} data-testid="hero-live" className="inline-flex items-center gap-1.5 hover:text-fg"><Play className="h-3.5 w-3.5 text-accent" />Watch a live autopsy</button>
-              <span className="hidden items-center gap-1.5 sm:inline-flex">or press <kbd className="rounded border border-white/10 px-1 text-[10px]">Ctrl K</kbd> to jump anywhere</span>
+              <Link href="/lab" data-testid="hero-lab" className="inline-flex items-center gap-1.5 text-sky-300 hover:text-sky-200"><FlaskRound className="h-3.5 w-3.5" />New: Booking-state lab on real MultiWOZ dialogues<ArrowRight className="h-3 w-3" /></Link>
+              <span className="hidden items-center gap-1.5 xl:inline-flex">or press <kbd className="rounded border border-white/10 px-1 text-[10px]">Ctrl K</kbd> to jump anywhere</span>
             </div>
           </div>
           <div className="relative rounded-2xl border border-emerald-400/20 bg-black/30 p-5 shadow-[0_0_60px_-20px_rgba(52,211,153,.45)] sm:p-6">
@@ -69,13 +76,13 @@ function Hero({ data }: { data: Overview }) {
             <div className="num text-gradient-accent mt-2 text-[34px] font-semibold leading-none tracking-[-0.03em] sm:text-[46px]" data-testid="hero-recoverable">
               {fmtNum(recov)}<span className="ms-2 text-[18px] font-medium text-emerald-300/70 sm:text-[22px]">MAD</span>
             </div>
-            <p className="mt-2 text-[13px] text-muted">of <span className="num text-fg">{fmtMAD(k.lost_mad)}</span> lost across <span className="num text-fg">{fmtNum(k.abandoned)}</span> abandoned chats</p>
+            <p className="mt-2 text-[13px] text-muted">of <span className="num text-fg">{fmtMAD(k.lost_mad)}</span> lost across <span className="num text-fg">{fmtNum(k.abandoned)}</span> abandoned {real ? "dialogues" : "chats"}{real && <AssumedMark note={data.revenue_note} />}</p>
             <div className="mt-4 h-2 overflow-hidden rounded-full bg-white/[.06]">
               <motion.div className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-300" initial={{ width: 0 }} animate={{ width: `${ratio * 100}%` }} transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }} />
             </div>
             <div className="mt-1.5 flex justify-between text-[11px] text-faint"><span>weighted by recoverability score</span><span className="num">{fmtPct(ratio)}</span></div>
             <div className="mt-5 grid grid-cols-3 gap-2 border-t border-white/[.07] pt-4 text-center">
-              {[[fmtNum(k.total), "chats"], ["8", "root causes"], ["5", "languages"]].map(([v, l]) => (
+              {[[fmtNum(k.total), real ? "dialogues" : "chats"], [String(nCities || 1), nCities === 1 ? "city" : "cities"], [String(nLangs || 1), nLangs === 1 ? "language" : "languages"]].map(([v, l]) => (
                 <div key={l}><div className="num text-[17px] font-semibold">{v}</div><div className="text-[11px] text-muted">{l}</div></div>
               ))}
             </div>
@@ -107,6 +114,57 @@ function HeatInsights({ cells }: { cells: Overview["heatmap"] }) {
         </div>
       ))}
     </div>
+  );
+}
+
+/** Shown on the MultiWOZ view, where the city x language grid is a single cell. */
+function DatasetCard({ className, note }: { className?: string; note?: string | null }) {
+  return (
+    <Card className={cn("flex flex-col overflow-hidden border-sky-400/20", className)} data-testid="dataset-card">
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(500px_200px_at_0%_0%,rgba(56,189,248,.1),transparent_70%)]" />
+      <CardHeader icon={<Globe2 />} title="Real dialogues: MultiWOZ 2.2 hotel domain" sub="Human-written Wizard-of-Oz booking dialogues, Cambridge UK, English. MIT licence." />
+      <div className="relative grid flex-1 grid-cols-1 content-start gap-2.5 p-5 sm:grid-cols-3 sm:items-start">
+        {([
+          ["Why it matters", "The same autopsy and win-back pipeline runs on real human dialogues, not only on generated chats."],
+          ["What's assumed", "Dialogues rarely quote a price, so lost revenue uses an assumed nightly rate. Treat money as illustrative."],
+          ["What's measured", "Slot-level booking-state accuracy against MultiWOZ gold labels, in the Booking-state lab."],
+        ] as const).map(([t, d]) => (
+          <div key={t} className="rounded-xl border border-white/[.07] bg-black/20 p-3">
+            <div className="text-[12.5px] font-semibold">{t}</div>
+            <p className="mt-1 text-[12px] leading-relaxed text-muted">{d}</p>
+          </div>
+        ))}
+      </div>
+      {note && <p className="relative px-5 pb-4 text-[12px] leading-relaxed text-muted" data-testid="dataset-note">{note}</p>}
+      <div className="relative border-t border-white/[.06] px-5 py-3 text-[12px]">
+        <Link href="/lab" className="inline-flex items-center gap-1.5 font-medium text-sky-300 hover:text-sky-200">Open the Booking-state lab<ArrowRight className="h-3.5 w-3.5" /></Link>
+      </div>
+    </Card>
+  );
+}
+
+/** Replaces the eval card when the dataset has no autopsy ground truth (MultiWOZ). */
+function LabPromo() {
+  const { data } = useAsync(() => api.dstSummary(), []);
+  const show = (data?.methods ?? []).filter((m) => ["rules", "qwen", "claude", "hybrid"].includes(String(m.id)));
+  return (
+    <Card className="h-full overflow-hidden border-sky-400/20" data-testid="lab-promo">
+      <CardHeader icon={<FlaskConical />} title="Accuracy on real dialogues" sub="MultiWOZ has no autopsy labels, so accuracy is measured on booking state: 10 hotel slots after every user turn."
+        right={<Badge tone="info">real data</Badge>} />
+      <div className="space-y-2 p-5 pt-4">
+        {show.length === 0 ? <Skeleton className="h-28" /> : show.map((m) => (
+          <div key={String(m.id)} className="grid grid-cols-[110px_1fr_52px] items-center gap-3 text-xs">
+            <span className={cn("truncate", m.id === "hybrid" ? "font-medium text-fg" : "text-muted")}>{m.id === "hybrid" ? "Claude + rules" : m.id === "claude" ? "Claude" : m.id === "qwen" ? "Qwen 1.5B" : "Rules"}</span>
+            <div className="h-2 overflow-hidden rounded-full bg-white/[.05]">
+              <motion.div className={cn("h-full rounded-full", m.id === "hybrid" ? "bg-gradient-to-r from-emerald-500 to-teal-300" : m.id === "claude" ? "bg-emerald-400/70" : m.id === "qwen" ? "bg-zinc-500" : "bg-sky-400")} initial={{ width: 0 }} animate={{ width: `${m.jga * 100}%` }} transition={{ duration: 0.5 }} />
+            </div>
+            <span className="num text-right">{fmtPct(m.jga, 1)}</span>
+          </div>
+        ))}
+        <p className="pt-1 text-[11px] text-faint">Joint goal accuracy on {data?.n_turns ?? "the"} test turns. Claude beats the local LLM clearly; Claude + rules vs rules is within noise.</p>
+        <Link href="/lab" className="inline-flex items-center gap-1.5 text-[12.5px] font-medium text-sky-300 hover:text-sky-200">Open the Booking-state lab<ArrowRight className="h-3.5 w-3.5" /></Link>
+      </div>
+    </Card>
   );
 }
 
@@ -273,18 +331,23 @@ function Loading() {
 }
 
 export default function OverviewPage() {
-  const { data, error, loading, reload } = useAsync<Overview>(() => api.overview());
-  if (loading && !data) return <Loading />;
+  const { dataset, ready } = useDataset();
+  const { data, error, loading, reload } = useAsync<Overview>(() => (ready ? api.overview(dataset) : new Promise<Overview>(() => {})), [dataset, ready]);
+  if (loading && !data) return <><DatasetSwitch full className="mb-4 xl:hidden" /><Loading /></>;
   if (error || !data) return <ErrorState error={error} onRetry={reload} />;
   const k = data.kpis;
+  const real = (data.dataset ?? dataset) === "multiwoz";
+  const assumed = data.revenue_basis === "assumed" || real;
+  const singleCell = new Set(data.heatmap.map((c) => `${c.city}|${c.language}`)).size <= 1;
   return (
-    <motion.div variants={stagger} initial="hidden" animate="show" data-testid="overview" className="space-y-4">
-      <Hero data={data} />
+    <motion.div key={dataset} variants={stagger} initial="hidden" animate="show" data-testid="overview" data-dataset={dataset} className={cn("space-y-4 transition-opacity", loading && "opacity-60")}>
+      <DatasetSwitch full className="xl:hidden" />
+      <Hero data={data} real={real} />
       <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
         <Kpi tid="kpi-total" icon={MessagesSquare} label="Conversations" value={k.total} format={fmtNum} sub={`${fmtNum(k.abandoned)} abandoned`} />
         <Kpi tid="kpi-rate" icon={Activity} label="Abandon rate" value={k.abandon_rate * 100} format={(n) => `${n.toFixed(1)}%`} sub="of all booking chats" />
-        <Kpi tid="kpi-lost" icon={AlertOctagon} label="Lost revenue" value={k.lost_mad} format={(n) => fmtMAD(n)} sub="across abandoned chats" />
-        <Kpi tid="kpi-recov" icon={Target} label="Recoverable" value={k.recoverable_mad} format={(n) => fmtMAD(n)} sub="weighted by recoverability" accent />
+        <Kpi tid="kpi-lost" icon={AlertOctagon} label="Lost revenue" value={k.lost_mad} format={(n) => fmtMAD(n)} sub={real ? "across not-booked dialogues" : "across abandoned chats"} assumed={assumed} note={data.revenue_note} />
+        <Kpi tid="kpi-recov" icon={Target} label="Recoverable" value={k.recoverable_mad} format={(n) => fmtMAD(n)} sub="weighted by recoverability" accent assumed={assumed} note={data.revenue_note} />
       </div>
 
       <motion.div variants={fadeUp}>
@@ -304,11 +367,13 @@ export default function OverviewPage() {
       </motion.div>
 
       <motion.div variants={fadeUp} className="grid grid-cols-1 gap-4 lg:grid-cols-5">
-        <Card className="flex flex-col lg:col-span-3">
-          <CardHeader title="City x language heatmap" sub="Lost revenue (thousand MAD). Brighter means more." />
-          <div className="overflow-x-auto px-5 pt-4"><Heatmap cells={data.heatmap} /></div>
-          <HeatInsights cells={data.heatmap} />
-        </Card>
+        {singleCell ? <DatasetCard className="lg:col-span-3" note={data.dataset_note} /> : (
+          <Card className="flex flex-col lg:col-span-3">
+            <CardHeader title="City x language heatmap" sub="Lost revenue (thousand MAD). Brighter means more." />
+            <div className="overflow-x-auto px-5 pt-4"><Heatmap cells={data.heatmap} /></div>
+            <HeatInsights cells={data.heatmap} />
+          </Card>
+        )}
         <Card className="lg:col-span-2">
           <CardHeader title="Root causes" sub="Lost MAD · abandoned chats. Click to filter." />
           <CauseBars rows={data.by_cause} />
@@ -316,7 +381,7 @@ export default function OverviewPage() {
       </motion.div>
 
       <motion.div variants={fadeUp} className="grid grid-cols-1 gap-4 lg:grid-cols-5">
-        <div className="lg:col-span-3">{data.eval ? <EvalCard ev={data.eval} /> : <Card className="p-6 text-sm text-muted">Eval report not available yet.</Card>}</div>
+        <div className="lg:col-span-3">{data.eval ? <EvalCard ev={data.eval} /> : <LabPromo />}</div>
         <div className="lg:col-span-2"><CostCard cost={data.cost} /></div>
       </motion.div>
     </motion.div>

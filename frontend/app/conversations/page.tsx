@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import { AssumedMark, DatasetSwitch, DATASETS, useDataset } from "@/components/layout/dataset";
 import { motion } from "framer-motion";
 import { ArrowDownUp, ChevronRight, Search, SearchX, X } from "lucide-react";
 import { api } from "@/lib/api";
@@ -32,7 +33,9 @@ function Inner() {
   const [f, setF] = useState<ConvQuery>(() => ({ status: "abandoned", sort: "lost", limit: 50, reason: params.get("reason") || undefined, city: params.get("city") || undefined, language: params.get("language") || undefined }));
   const [qText, setQText] = useState("");
   useEffect(() => { const t = setTimeout(() => setF((p) => ({ ...p, q: qText || undefined })), 250); return () => clearTimeout(t); }, [qText]);
-  const { data, error, loading, reload } = useAsync(() => api.conversations(f), [JSON.stringify(f)]);
+  const { dataset, ready } = useDataset();
+  const { data, error, loading, reload } = useAsync(() => (ready ? api.conversations({ ...f, dataset }) : new Promise<never>(() => {})), [JSON.stringify(f), dataset, ready]);
+  const real = dataset === "multiwoz";
   const set = (k: keyof ConvQuery) => (e: React.ChangeEvent<HTMLSelectElement>) => setF((p) => ({ ...p, [k]: e.target.value || undefined }));
   const sortBtn = (s: string, label: string) => (
     <button onClick={() => setF((p) => ({ ...p, sort: s }))} className={cn("inline-flex items-center gap-1 hover:text-fg", f.sort === s && "text-accent")} data-testid={`sort-${s}`}>
@@ -41,7 +44,14 @@ function Inner() {
   );
   return (
     <div data-testid="conversations">
-      <PageHeader eyebrow="Explorer" title="Conversations" sub={data ? <><span className="num text-fg">{data.total}</span> chats match your filters. Open one to see the drop turn, the rules signals and Claude&apos;s autopsy.</> : "Explore every chat, with the drop turn and autopsy"} />
+      <DatasetSwitch full className="mb-4 xl:hidden" />
+      {real && (
+        <div className="mb-4 flex items-start gap-2.5 rounded-xl border border-sky-400/20 bg-sky-400/[.05] px-3.5 py-2.5 text-[12.5px] text-sky-100/85" data-testid="real-banner">
+          <span className="mt-0.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-300" />
+          <span><b className="font-semibold text-sky-200">{DATASETS.multiwoz.long}.</b> Human-written hotel dialogues in English. Lost revenue uses an assumed nightly rate.</span>
+        </div>
+      )}
+      <PageHeader eyebrow={real ? "Explorer · real dialogues" : "Explorer"} title="Conversations" sub={data ? <><span className="num text-fg">{data.total}</span> chats match your filters. Open one to see the drop turn, the rules signals and Claude&apos;s autopsy.</> : "Explore every chat, with the drop turn and autopsy"} />
       <Card className="relative z-10 mb-4 grid grid-cols-2 gap-2 p-2.5 sm:flex sm:flex-wrap sm:items-center sm:gap-2.5 sm:p-3" data-testid="filter-bar">
         <div className="relative col-span-2 min-w-[220px] flex-1">
           <Search className="pointer-events-none absolute start-3 top-2.5 h-4 w-4 text-faint" />
@@ -94,7 +104,7 @@ function Inner() {
                           <span className="mt-1.5 block">{c.booked ? <Badge tone="accent">Booked</Badge> : <CauseBadge cause={c.root_cause} />}</span>
                         </span>
                         <span className="flex shrink-0 flex-col items-end gap-1.5">
-                          <span className="num font-medium">{c.booked ? <span className="text-faint">-</span> : fmtMAD(c.lost_mad)}</span>
+                          <span className="num font-medium">{c.booked ? <span className="text-faint">-</span> : <>{fmtMAD(c.lost_mad)}<AssumedMark show={c.revenue_basis === "assumed"} /></>}</span>
                           <RecovMeter value={c.booked ? null : c.recoverability} compact />
                         </span>
                       </span>
@@ -103,7 +113,7 @@ function Inner() {
                       <span className="flex flex-col"><span className="font-medium">{c.city}</span><span className="text-[11px] text-faint">{fmtDay(c.started_at)} · {c.n_messages} msgs</span></span>
                       <LangBadge lang={c.language} />
                       <span>{c.booked ? <Badge tone="accent">Booked</Badge> : <CauseBadge cause={c.root_cause} />}{c.is_live && <Badge tone="info" className="ms-1.5">live</Badge>}</span>
-                      <span className="num text-right font-medium">{c.booked ? <span className="text-faint">-</span> : fmtMAD(c.lost_mad)}</span>
+                      <span className="num text-right font-medium">{c.booked ? <span className="text-faint">-</span> : <>{fmtMAD(c.lost_mad)}{c.revenue_basis === "assumed" && <span className="block text-[9.5px] font-semibold uppercase tracking-wide text-sky-300" data-testid="assumed-mark">assumed rate</span>}</>}</span>
                       <RecovMeter value={c.booked ? null : c.recoverability} compact />
                       <ChevronRight className="h-4 w-4 text-faint transition-transform group-hover:translate-x-0.5 group-hover:text-fg" />
                       </span>

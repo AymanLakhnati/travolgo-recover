@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Compass, X } from "lucide-react";
 import { useToast } from "@/components/ui/toast";
 import { cn } from "@/lib/utils";
+import { useDataset } from "@/components/layout/dataset";
 
 interface Step {
   path?: string;           // route for this step (undefined = stay)
@@ -49,7 +50,10 @@ export function TourProvider({ children, openLive, closeLive }: { children: Reac
   const ranFor = useRef<number | null>(null);
   const active = step !== null;
 
-  const start = useCallback(() => { ranFor.current = null; setStep(0); }, []);
+  const { setDataset } = useDataset();
+  // The tour narrates the synthetic numbers, so it always runs on that dataset.
+  // Lab targets (lab-hero, jga-chart, replay, try-card) are ready for a future step on /lab.
+  const start = useCallback(() => { setDataset("synthetic"); ranFor.current = null; setStep(0); }, [setDataset]);
   const exit = useCallback(() => setStep(null), []);
   const next = useCallback(() => setStep((s) => (s === null ? s : s + 1 >= TOUR_STEPS.length ? null : s + 1)), []);
   const back = useCallback(() => setStep((s) => (s === null ? s : Math.max(0, s - 1))), []);
