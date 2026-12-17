@@ -1,0 +1,439 @@
+// Fixture layer, enabled with NEXT_PUBLIC_MOCK=1. Shapes mirror schemas.py exactly.
+import type {
+  AutopsyOut, CoachOut, ConvDetail, ConvList, ConvQuery, ConvSummary, CostSummary, Health, LiveEvent,
+  MessageOut, Offer, Overview, PriceBeatResult, PriceSample, SendResult, WinbackDraftOut, WinbackPatch, Language, RootCause,
+} from "./types";
+
+type M = [("customer" | "bot"), string, number]; // sender, text, minutes offset
+
+interface Seed {
+  id: number; city: string; language: Language; start: string; booked: boolean; cause: RootCause | null;
+  drop: number | null; quote: string; lost: number; recov: number; summary: string; steps: string[]; msgs: M[];
+  gtReason?: string | null; gtDrop?: number | null;
+}
+
+const SEEDS: Seed[] = [
+  {
+    id: 12, city: "Marrakech", language: "arabizi", start: "2026-11-02T19:41:00Z", booked: false, cause: "price_too_high",
+    drop: 6, quote: "ghali bzaf, 3ndi ghir 900 dh l-lila", lost: 5550, recov: 78,
+    summary: "Customer wanted a riad near the medina for 900 MAD a night; the bot only offered a 1,850 MAD riad and never explored cheaper options.",
+    steps: ["Customer states a 900 MAD/night budget (turn 4)", "Bot quotes 1,850 MAD/night, twice the budget (turn 5)", "Customer objects on price and goes silent (turn 6)", "No cheaper alternative was ever offered", "Lost revenue = 3 nights x 1,850 MAD"],
+    msgs: [
+      ["customer", "salam, bghit riad f Marrakech 3 nuits, 2 personnes", 0],
+      ["bot", "Marhba bik! Wach bghiti riad qrib l-medina? Chhal d l-budget dyalek f l-lila?", 1],
+      ["customer", "iyeh qrib l jemaa lfna 3afak. 3ndi ghir 900 dh l-lila", 2],
+      ["bot", "Mzyan. Kayn Riad Yasmine, 2 chambres, m3a ftour, 1,850 MAD l-lila.", 3],
+      ["customer", "wa 3afak wach kayn chi haja arkhs?", 5],
+      ["bot", "Hadchi howa l-khayar l-mtawfer l-yom. Bghiti n7jz lik?", 6],
+      ["customer", "ghali bzaf, 3ndi ghir 900 dh l-lila", 9],
+    ],
+  },
+  {
+    id: 27, city: "Dubai", language: "en", start: "2026-11-03T08:12:00Z", booked: false, cause: "slow_or_no_reply",
+    drop: 4, quote: "Hello? Is anyone there? I need to confirm today", lost: 8400, recov: 91,
+    summary: "The bot stopped responding for 19 hours after the customer asked about late checkout; the customer returned and found silence.",
+    steps: ["Customer is ready to book a 4-night Marina stay", "Bot fails to answer the late checkout question (turn 3)", "Customer pings again after a long gap (turn 4)", "No reply ever arrives", "Lost revenue = 4 nights x 2,100 MAD"],
+    msgs: [
+      ["customer", "Hi, looking for a 4 star in Dubai Marina, Dec 12 to Dec 16, 2 adults", 0],
+      ["bot", "Welcome to TravolGo! I found Marina Bay Suites at 2,100 MAD per night with breakfast included.", 1],
+      ["customer", "Looks good. Can we get late checkout at 3pm on the last day?", 2],
+      ["bot", "One moment while I check that for you...", 3],
+      ["customer", "Hello? Is anyone there? I need to confirm today", 1150],
+    ],
+  },
+  {
+    id: 33, city: "Casablanca", language: "ar", start: "2026-11-05T13:05:00Z", booked: false, cause: "payment_friction",
+    drop: 5, quote: "لا أستطيع الدفع ببطاقتي، الرابط لا يعمل", lost: 3600, recov: 84,
+    summary: "The payment link failed on the customer's local card and the bot only offered the same link again.",
+    steps: ["Customer selects a hotel and agrees on 1,200 MAD", "Bot sends a payment link (turn 4)", "Customer reports the card was declined (turn 5)", "Bot repeats the same link with no alternative", "Lost revenue = 3 nights x 1,200 MAD"],
+    msgs: [
+      ["customer", "السلام عليكم، أريد فندقا في الدار البيضاء قرب الكورنيش لثلاث ليال", 0],
+      ["bot", "وعليكم السلام! وجدت فندق أنفا بلازا بسعر 1,200 درهم لليلة الواحدة مع الإفطار.", 1],
+      ["customer", "ممتاز، أريد الحجز من فضلك", 3],
+      ["bot", "تفضل رابط الدفع الآمن: pay.travolgo.example/3381", 3],
+      ["customer", "لا أستطيع الدفع ببطاقتي، الرابط لا يعمل", 6],
+      ["bot", "تفضل رابط الدفع الآمن: pay.travolgo.example/3381", 6],
+    ],
+  },
+  {
+    id: 41, city: "Istanbul", language: "fr", start: "2026-11-07T17:30:00Z", booked: false, cause: "no_availability_or_poor_alternatives",
+    drop: 5, quote: "Non merci, je veux vraiment rester à Sultanahmet", lost: 6900, recov: 52,
+    summary: "The requested Sultanahmet hotel was full and the bot proposed properties in Kadikoy, far from the customer's must-have area.",
+    steps: ["Customer insists on Sultanahmet for 3 nights", "Preferred hotel is sold out (turn 2)", "Bot proposes Kadikoy, 40 minutes away (turn 4)", "Customer rejects and leaves (turn 5)", "Two Sultanahmet options with free dates were not searched"],
+    msgs: [
+      ["customer", "Bonjour, je cherche un hôtel à Sultanahmet du 20 au 23 décembre", 0],
+      ["bot", "Bonjour ! Malheureusement l'Hôtel Ayasofya est complet à ces dates.", 1],
+      ["customer", "Vous avez autre chose dans le quartier ?", 2],
+      ["bot", "Je peux vous proposer le Moda Bosphorus à Kadikoy, 2,300 MAD la nuit.", 3],
+      ["customer", "C'est de l'autre côté du Bosphore, non ?", 4],
+      ["customer", "Non merci, je veux vraiment rester à Sultanahmet", 6],
+    ],
+  },
+  {
+    id: 58, city: "Marrakech", language: "darija", start: "2026-11-09T21:10:00Z", booked: false, cause: "trust_or_safety_concern",
+    drop: 4, quote: "واش هاد الموقع ماشي نصب؟ ما عمرني خلصت أونلاين", lost: 4200, recov: 66,
+    summary: "A first-time online payer doubted the legitimacy of the booking and received no reassurance such as reviews or a cancellation policy.",
+    steps: ["Customer finds a hotel at a fair price", "Asks to pay on arrival (turn 3)", "Voices fear of online scams (turn 4)", "Bot repeats price and ignores the concern", "Lost revenue = 2 nights x 2,100 MAD"],
+    msgs: [
+      ["customer", "السلام، بغيت أوطيل زوين فمراكش ليلتين", 0],
+      ["bot", "مرحبا بيك! عندي Riad Al Jawhara، 2,100 درهم الليلة، فيه مسبح وفطور.", 1],
+      ["customer", "مزيان. واش نقدر نخلص ملي نوصل؟", 2],
+      ["bot", "خاصك تخلص دابا باش نأكد الحجز.", 2],
+      ["customer", "واش هاد الموقع ماشي نصب؟ ما عمرني خلصت أونلاين", 5],
+      ["bot", "الثمن هو 2,100 درهم للليلة. واش نبعث ليك رابط الدفع؟", 5],
+    ],
+  },
+  {
+    id: 63, city: "Dubai", language: "en", start: "2026-11-10T10:00:00Z", booked: true, cause: null,
+    drop: null, quote: "", lost: 0, recov: 0, summary: "", steps: [],
+    msgs: [
+      ["customer", "Need a family room near the beach, Jan 3 to Jan 7", 0],
+      ["bot", "Sure! JBR Beach Resort has a family suite at 2,650 MAD per night, kids stay free.", 1],
+      ["customer", "Perfect, book it", 2],
+      ["bot", "Done. Your confirmation 7FQ2K9 is on its way by email. Anything else?", 3],
+    ],
+  },
+  {
+    id: 70, city: "Casablanca", language: "fr", start: "2026-11-12T09:20:00Z", booked: false, cause: "bot_misunderstanding",
+    drop: 4, quote: "Je vous ai dit deux chambres, pas une !", lost: 5200, recov: 73,
+    summary: "The bot kept proposing a single room after the customer clearly asked for two.",
+    steps: ["Customer asks for two rooms for 4 adults", "Bot quotes a single double room (turn 1)", "Customer corrects the bot (turn 2)", "Bot repeats the same quote (turn 3)", "Customer gives up (turn 4)"],
+    msgs: [
+      ["customer", "Bonjour, deux chambres pour 4 adultes à Casablanca, 2 nuits, ce week-end", 0],
+      ["bot", "Voici une chambre double à 1,300 MAD la nuit au Hôtel Atlas.", 1],
+      ["customer", "Il me faut deux chambres", 2],
+      ["bot", "La chambre double est à 1,300 MAD la nuit. Souhaitez-vous réserver ?", 2],
+      ["customer", "Je vous ai dit deux chambres, pas une !", 4],
+    ],
+  },
+  {
+    id: 88, city: "Istanbul", language: "en", start: "2026-11-14T15:45:00Z", booked: false, cause: "language_mismatch",
+    drop: 3, quote: "Sorry, I only understand English or Arabic", lost: 2900, recov: 38,
+    summary: "A Turkish-speaking customer was answered in Arabic, then told the bot could not help.",
+    steps: ["Customer writes in broken English with Turkish words", "Bot replies in Arabic (turn 1)", "Customer asks to switch language (turn 2)", "Bot fails to switch and ends the chat"],
+    msgs: [
+      ["customer", "Hello, otel Taksim icin 2 gece, price pls", 0],
+      ["bot", "مرحبا! كم عدد الليالي التي تريدها؟", 1],
+      ["customer", "English please", 2],
+      ["bot", "Sorry, I only understand English or Arabic", 2],
+    ],
+  },
+];
+
+const t0 = (iso: string, mins: number) => new Date(new Date(iso).getTime() + mins * 60000).toISOString();
+
+function toMessages(s: Seed): MessageOut[] {
+  return s.msgs.map(([sender, text, off], idx) => ({ idx, sender, text, ts: t0(s.start, off) }));
+}
+
+function build(): { details: Map<number, ConvDetail>; list: ConvSummary[] } {
+  const details = new Map<number, ConvDetail>();
+  const cities = ["Dubai", "Marrakech", "Casablanca", "Istanbul"];
+  const all: Seed[] = [...SEEDS];
+  // clone seeds for volume in the explorer
+  let nid = 100;
+  for (let k = 0; k < 16; k++) {
+    const b = SEEDS[k % SEEDS.length];
+    all.push({
+      ...b, id: nid++, city: cities[(k + 1) % 4], start: t0("2026-11-15T09:00:00Z", k * 410),
+      lost: Math.round((b.lost * (0.6 + ((k * 7) % 10) / 12)) / 50) * 50,
+      recov: Math.max(8, Math.min(97, b.recov + ((k * 13) % 31) - 15)),
+    });
+  }
+  for (const s of all) {
+    const messages = toMessages(s);
+    const abandoned = !s.booked;
+    const autopsy: AutopsyOut | null = abandoned && s.cause
+      ? { drop_turn: s.drop!, root_cause: s.cause, evidence_quote: s.quote, lost_revenue_mad: s.lost, recoverability: s.recov, summary: s.summary, reasoning_steps: s.steps }
+      : null;
+    const conv: ConvSummary = {
+      id: s.id, city: s.city, language: s.language, started_at: s.start, n_messages: messages.length, booked: s.booked,
+      root_cause: s.cause, recoverability: abandoned ? s.recov : null, lost_mad: s.lost, is_live: false,
+    };
+    const mismatch = s.id === 41 || s.id === 100 + 3;
+    details.set(s.id, {
+      conv, messages,
+      triage: { abandoned, language: s.language, intent: abandoned ? "hotel stay, budget-sensitive" : "family room near beach", budget_mad: s.id === 12 ? 900 : null },
+      autopsy, autopsy_source: abandoned ? "model" : null, quote_verified: abandoned ? true : null,
+      gt: {
+        abandoned, drop_turn: abandoned ? (mismatch ? (s.drop ?? 1) + 1 : s.drop) : null,
+        reason: abandoned ? (mismatch ? "price_too_high" : s.cause) : null, lost_mad: s.lost,
+      },
+    });
+  }
+  const list = [...details.values()].map((d) => d.conv);
+  return { details, list };
+}
+const DB = build();
+
+// ---------------- API ----------------
+export const mockHealth = (): Health => ({ ok: true, demo_mode: true, has_key: false, cache_source: "model" });
+
+export function mockConversations(q: ConvQuery = {}): ConvList {
+  let items = [...DB.list];
+  if (q.city) items = items.filter((c) => c.city === q.city);
+  if (q.language) items = items.filter((c) => c.language === q.language);
+  if (q.reason) items = items.filter((c) => c.root_cause === q.reason);
+  if (q.status === "abandoned") items = items.filter((c) => !c.booked);
+  if (q.status === "booked") items = items.filter((c) => c.booked);
+  if (q.q) {
+    const n = q.q.toLowerCase();
+    items = items.filter((c) => DB.details.get(c.id)!.messages.some((m) => m.text.toLowerCase().includes(n)) || String(c.id) === n);
+  }
+  const sort = q.sort ?? "lost";
+  items.sort((a, b) => sort === "recent" ? +new Date(b.started_at) - +new Date(a.started_at)
+    : sort === "recov" ? (b.recoverability ?? -1) - (a.recoverability ?? -1) : b.lost_mad - a.lost_mad);
+  const total = items.length;
+  const off = q.offset ?? 0;
+  return { items: items.slice(off, off + (q.limit ?? 50)), total };
+}
+
+export const mockConversation = (id: number): ConvDetail => {
+  if (id >= 1000) {
+    const now = new Date().toISOString();
+    const messages = LIVE_SCRIPT.map(([sender, text, off], idx) => ({ idx, sender, text, ts: t0(now, off) }));
+    return {
+      conv: { id, city: "Casablanca", language: "arabizi", started_at: now, n_messages: messages.length, booked: false, root_cause: LIVE_AUTOPSY.root_cause, recoverability: LIVE_AUTOPSY.recoverability, lost_mad: LIVE_AUTOPSY.lost_revenue_mad, is_live: true },
+      messages, triage: { abandoned: true, language: "arabizi", intent: "hotel, 2 nights", budget_mad: 1000 }, autopsy: LIVE_AUTOPSY, autopsy_source: "model", quote_verified: true,
+      gt: { abandoned: true, drop_turn: 4, reason: "price_too_high", lost_mad: 2900 },
+    };
+  }
+  const d = DB.details.get(id);
+  if (!d) throw new Error(`Conversation ${id} not found`);
+  return d;
+};
+
+export function mockOverview(): Overview {
+  const cities = ["Dubai", "Marrakech", "Casablanca", "Istanbul"];
+  const causes: [RootCause, number][] = [
+    ["price_too_high", 412000], ["slow_or_no_reply", 238000], ["missing_info", 96000],
+    ["no_availability_or_poor_alternatives", 154000], ["payment_friction", 118000],
+    ["trust_or_safety_concern", 87000], ["language_mismatch", 52000], ["bot_misunderstanding", 61000],
+  ];
+  const bands = ["High (70+)", "Medium (40-69)", "Low (<40)"];
+  const nodes = [{ name: "Abandoned chats" }, ...causes.map(([c]) => ({ name: c })), ...bands.map((b) => ({ name: b }))];
+  const bw = [[.55, .3, .15], [.7, .2, .1], [.35, .4, .25], [.3, .4, .3], [.6, .3, .1], [.4, .35, .25], [.1, .3, .6], [.5, .3, .2]];
+  const links = [
+    ...causes.map(([, v], ci) => ({ source: 0, target: 1 + ci, value: v })),
+    ...causes.flatMap(([, v], ci) => bands.map((_, bi) => ({ source: 1 + ci, target: 9 + bi, value: Math.round(v * bw[ci][bi]) }))),
+  ];
+  const langs = ["en", "fr", "ar", "darija", "arabizi"];
+  const heatmap = cities.flatMap((c, i) => langs.map((l, j) => {
+    const count = Math.max(2, Math.round(14 + 12 * Math.sin(i * 2 + j * 1.3) + (c === "Marrakech" && (l === "darija" || l === "arabizi") ? 14 : 0) + (c === "Dubai" && l === "en" ? 16 : 0)));
+    return { city: c, language: l, count, lost_mad: count * (3400 + ((i * 5 + j * 3) % 7) * 420) };
+  }));
+  const lost = causes.reduce((a, [, v]) => a + v, 0);
+  const labels = causes.map(([c, v], i) => ({ cause: c, count: [58, 41, 22, 29, 20, 13, 7, 6][i], lost_mad: v }));
+  const cm: Record<string, Record<string, number>> = {};
+  causes.forEach(([a], i) => {
+    cm[a] = {};
+    causes.forEach(([b], j) => { cm[a][b] = i === j ? [54, 38, 19, 26, 19, 11, 6, 5][i] : (i + j) % 5 === 0 ? 2 : (i * j) % 7 === 1 ? 1 : 0; });
+  });
+  return {
+    kpis: { total: 300, abandoned: 196, abandon_rate: 196 / 300, lost_mad: lost, recoverable_mad: Math.round(lost * 0.61) },
+    sankey_nodes: nodes, sankey_links: links, heatmap, by_cause: labels,
+    eval: {
+      n: 196, triage_abandoned_acc: 0.987, triage_language_acc: 0.973, root_cause_acc: 0.898, root_cause_macro_f1: 0.874,
+      drop_turn_exact: 0.742, drop_turn_within1: 0.934, revenue_mae_mad: 212, confusion: cm, source: "model",
+      note: "Measured on synthetic conversations with known ground truth (n=196). Production chats are noisier.",
+    },
+    cost: mockCosts(), source: "model",
+  };
+}
+
+export function mockCosts(): CostSummary {
+  return {
+    calls: 497, total_usd: 7.43, p50_ms: 2140,
+    by_task: {
+      triage: { calls: 300, usd: 0.41, p50_ms: 640 },
+      autopsy: { calls: 196, usd: 5.12, p50_ms: 4180 },
+      winback: { calls: 41, usd: 1.34, p50_ms: 5200 },
+      vision: { calls: 3, usd: 0.08, p50_ms: 3100 },
+      coach: { calls: 33, usd: 0.48, p50_ms: 6200 },
+    },
+  };
+}
+
+const offer12: Offer = {
+  hotel_id: 214, hotel_name: "Riad Yasmine", city: "Marrakech", nights: 3, nightly_mad: 1850,
+  discount_pct_requested: 30, discount_pct_applied: 12, capped: true, total_mad: 4884,
+  note: "Requested 30% exceeds the 12% cap. Applied the cap.",
+};
+const offerOk: Offer = {
+  hotel_id: 88, hotel_name: "Marina Bay Suites", city: "Dubai", nights: 4, nightly_mad: 2100,
+  discount_pct_requested: 8, discount_pct_applied: 8, capped: false, total_mad: 7728, note: "Free late checkout included.",
+};
+
+export const mockWinback: WinbackDraftOut[] = [
+  {
+    id: 1, conv_id: 12, city: "Marrakech", language: "arabizi", root_cause: "price_too_high", recoverability: 78, lost_mad: 5550,
+    body: "Salam! Hna TravolGo. Shefna bli l-budget dyalek 900 dh. Lqina lik Riad Yasmine b 12% takhfid: 1,628 dh l-lila 3 layali (4,884 dh f total), qrib l Jemaa lfna. L'offre salya f 48 sa3a, bghiti n7jz lik?",
+    edited_body: null, offer: offer12, status: "draft", source: "model",
+    tool_trace: [
+      { tool: "search_alternatives", input: { city: "Marrakech", max_price: 1200, tags: ["medina"] }, output: { results: 4, top: "Riad Yasmine 1850 MAD" } },
+      { tool: "check_price_drop", input: { hotel_id: 214, check_in: "2026-12-04" }, output: { drop_pct: 6.5, new_nightly: 1730 } },
+      { tool: "make_offer", input: { hotel_id: 214, discount_pct: 30 }, output: { applied: 12, capped: true, total_mad: 4884 } },
+    ],
+  },
+  {
+    id: 2, conv_id: 27, city: "Dubai", language: "en", root_cause: "slow_or_no_reply", recoverability: 91, lost_mad: 8400,
+    body: "Hi, this is TravolGo. Sorry we missed your question about late checkout. Good news: Marina Bay Suites can do 3pm checkout on Dec 16, and we took 8% off. Your 4 nights are 7,728 MAD. Shall I hold it for you for 24 hours?",
+    edited_body: null, offer: offerOk, status: "draft", source: "model",
+    tool_trace: [
+      { tool: "search_alternatives", input: { city: "Dubai", tags: ["marina", "late-checkout"] }, output: { results: 3, top: "Marina Bay Suites" } },
+      { tool: "check_price_drop", input: { hotel_id: 88 }, output: { drop_pct: 3.1 } },
+      { tool: "make_offer", input: { hotel_id: 88, discount_pct: 8 }, output: { applied: 8, capped: false, total_mad: 7728 } },
+    ],
+  },
+  {
+    id: 3, conv_id: 33, city: "Casablanca", language: "ar", root_cause: "payment_friction", recoverability: 84, lost_mad: 3600,
+    body: "مرحبا، معكم TravolGo. نعتذر عن مشكلة الدفع. يمكنكم الآن الدفع عند الوصول أو عبر تحويل بنكي محلي، وخصمنا لكم 5% على فندق أنفا بلازا: 3,420 درهم لثلاث ليال. هل أؤكد الحجز؟",
+    edited_body: null, offer: { ...offerOk, hotel_id: 61, hotel_name: "Anfa Plaza", city: "Casablanca", nights: 3, nightly_mad: 1200, discount_pct_requested: 5, discount_pct_applied: 5, total_mad: 3420, note: "Pay at property enabled." }, status: "draft", source: "model",
+    tool_trace: [
+      { tool: "search_alternatives", input: { city: "Casablanca" }, output: { results: 5 } },
+      { tool: "make_offer", input: { hotel_id: 61, discount_pct: 5 }, output: { applied: 5, capped: false, total_mad: 3420 } },
+    ],
+  },
+  {
+    id: 4, conv_id: 58, city: "Marrakech", language: "darija", root_cause: "trust_or_safety_concern", recoverability: 66, lost_mad: 4200,
+    body: "سلام، معاك TravolGo. فهمنا القلق ديالك. الحجز فيه إلغاء مجاني حتى 48 ساعة قبل الوصول، وكاين تقييمات 4.7/5 ديال Riad Al Jawhara. دبا عندك 6% تخفيض: 3,948 درهم لليلتين. واش نبعث ليك التفاصيل؟",
+    edited_body: null, offer: { ...offerOk, hotel_id: 12, hotel_name: "Riad Al Jawhara", city: "Marrakech", nights: 2, nightly_mad: 2100, discount_pct_requested: 6, discount_pct_applied: 6, total_mad: 3948, note: "Free cancellation 48h." }, status: "draft", source: "model",
+    tool_trace: [
+      { tool: "search_alternatives", input: { city: "Marrakech" }, output: { results: 4 } },
+      { tool: "make_offer", input: { hotel_id: 12, discount_pct: 6 }, output: { applied: 6, capped: false, total_mad: 3948 } },
+    ],
+  },
+  {
+    id: 5, conv_id: 70, city: "Casablanca", language: "fr", root_cause: "bot_misunderstanding", recoverability: 73, lost_mad: 5200,
+    body: "Bonjour, ici TravolGo. Toutes nos excuses pour le malentendu : voici deux chambres doubles à l'Hôtel Atlas pour ce week-end, 2,340 MAD au total après 10% de remise. Je vous les réserve ?",
+    edited_body: null, offer: { ...offerOk, hotel_id: 40, hotel_name: "Hôtel Atlas", city: "Casablanca", nights: 2, nightly_mad: 1300, discount_pct_requested: 10, discount_pct_applied: 10, total_mad: 4680, note: "2 rooms." }, status: "draft", source: "model", tool_trace: [],
+  },
+];
+
+const store = new Map<number, WinbackDraftOut>(mockWinback.map((d) => [d.id, { ...d }]));
+export const mockWinbackList = (status?: string) =>
+  [...store.values()].filter((d) => !status || d.status === status).sort((a, b) => ((b.recoverability ?? 0) * b.lost_mad) - ((a.recoverability ?? 0) * a.lost_mad));
+export function mockWinbackDraft(convId: number): WinbackDraftOut {
+  const ex = [...store.values()].find((d) => d.conv_id === convId);
+  if (ex) { store.set(ex.id, { ...ex, status: "draft", edited_body: null }); return store.get(ex.id)!; }
+  const c = DB.details.get(convId);
+  if (!c) throw new Error("Conversation not found");
+  const id = 100 + convId;
+  const d: WinbackDraftOut = { ...mockWinback[1], id, conv_id: convId, city: c.conv.city, language: c.conv.language, root_cause: c.conv.root_cause, recoverability: c.conv.recoverability, lost_mad: c.conv.lost_mad };
+  store.set(id, d);
+  return d;
+}
+export function mockPatch(id: number, p: WinbackPatch): WinbackDraftOut {
+  const d = store.get(id)!; const n = { ...d, ...(p.edited_body !== undefined ? { edited_body: p.edited_body } : {}), ...(p.status ? { status: p.status } : {}) };
+  store.set(id, n); return n;
+}
+export function mockSend(id: number): SendResult {
+  const d = store.get(id)!; store.set(id, { ...d, status: "sent" });
+  return { draft_id: id, status: "sent", to: "+212 6 61 ** ** 42", body: d.edited_body ?? d.body, sent_at: new Date().toISOString() };
+}
+
+export const mockSamples: PriceSample[] = [
+  { id: "booking_riad", label: "Booking.com: Riad, Marrakech", url: "/mock/sample-1.svg" },
+  { id: "agoda_dubai", label: "Agoda: Marina hotel, Dubai", url: "/mock/sample-2.svg" },
+  { id: "expedia_istanbul", label: "Expedia: Taksim, Istanbul", url: "/mock/sample-3.svg" },
+];
+
+export function mockPrice(sampleId?: string): PriceBeatResult {
+  const dubai = sampleId === "agoda_dubai";
+  return {
+    extracted: dubai
+      ? { hotel: "Marina Heights Hotel", city: "Dubai", check_in: "2026-12-12", check_out: "2026-12-15", nights: 3, price_total: 7200, price_per_night: 2400, currency: "MAD" }
+      : { hotel: "Riad Dar Zitoun", city: "Marrakech", check_in: "2026-12-04", check_out: "2026-12-07", nights: 3, price_total: 4950, price_per_night: 1650, currency: "MAD" },
+    alternatives: [{ hotel: "Riad Yasmine", nightly_mad: 1850, rating: 4.7 }, { hotel: "Riad Al Jawhara", nightly_mad: 1720, rating: 4.6 }],
+    offer: dubai ? { ...offerOk, hotel_name: "Marina Bay Suites", nights: 3, nightly_mad: 2100, discount_pct_requested: 10, discount_pct_applied: 10, total_mad: 5670, note: "Breakfast and late checkout included." }
+      : { ...offer12, hotel_name: "Riad Yasmine", discount_pct_requested: 12, discount_pct_applied: 12, capped: false, total_mad: 4884, note: "Beats competitor by 66 MAD with breakfast included." },
+    message: dubai
+      ? "We saw the 2,400 MAD/night quote. Marina Bay Suites is 1,890 MAD/night all in (5,670 MAD for 3 nights), with breakfast and 3pm checkout. Want me to hold it?"
+      : "Salam! We saw 4,950 MAD for Riad Dar Zitoun. Riad Yasmine is 4,884 MAD for the same 3 nights, with breakfast and 4.7/5 reviews. Shall I hold it?",
+    language: "en",
+    tool_trace: [
+      { tool: "extract_offer", input: { image: "screenshot.png" }, output: { hotel: "Riad Dar Zitoun", price_total: 4950 } },
+      { tool: "search_alternatives", input: { city: "Marrakech", max_price: 1650 }, output: { results: 4 } },
+      { tool: "make_offer", input: { hotel_id: 214, discount_pct: 12 }, output: { applied: 12, capped: false, total_mad: 4884 } },
+    ],
+    source: "model",
+  };
+}
+
+// ---- coach ----
+function sims(): CoachOut["clusters"] {
+  const tr = (s: [string, string][]) => s.map(([sender, text]) => ({ sender, text }));
+  const mk = (conv_id: number, win: boolean, before: [string, string][], after: [string, string][], note: string) => ({
+    conv_id, before_outcome: "abandoned", after_outcome: win ? "booked" : "abandoned",
+    before_transcript: tr(before), after_transcript: tr(after), judge_note: note,
+  });
+  const priceBefore: [string, string][] = [["customer", "bghit riad 3 nuits, budget 900 dh"], ["bot", "Riad Yasmine 1,850 MAD l-lila."], ["customer", "ghali bzaf"], ["bot", "Hadchi howa l-khayar l-mtawfer."], ["customer", "safi baraka"]];
+  const priceAfter: [string, string][] = [["customer", "bghit riad 3 nuits, budget 900 dh"], ["bot", "Fhemt: 900 dh l-lila. Lqit lik Riad Dar Atlas b 880 dh qrib l-medina, m3a ftour. Wach n7jz lik?"], ["customer", "wa chhal l-total?"], ["bot", "2,640 dh l-3 layali. Ila 7jzti lyoum kayn ilgha2 majjani."], ["customer", "iyeh 7jz 3afak"], ["bot", "Tm! Confirmation f 2 min."]];
+  const slowBefore: [string, string][] = [["customer", "Can we get late checkout?"], ["bot", "One moment while I check that..."], ["customer", "Hello? Anyone there?"]];
+  const slowAfter: [string, string][] = [["customer", "Can we get late checkout?"], ["bot", "Late checkout until 3pm is free for your dates. Want me to add it and confirm the booking?"], ["customer", "Yes please"], ["bot", "Done. Confirmation 7FQ2K9 sent."]];
+  const payBefore: [string, string][] = [["customer", "لا أستطيع الدفع ببطاقتي"], ["bot", "تفضل رابط الدفع الآمن"], ["customer", "نفس الرابط، لا يعمل"]];
+  const payAfter: [string, string][] = [["customer", "لا أستطيع الدفع ببطاقتي"], ["bot", "آسف لذلك. يمكنك الدفع عند الوصول أو بتحويل بنكي. أيهما تفضل؟"], ["customer", "الدفع عند الوصول"], ["bot", "تم تأكيد حجزك. أرسلنا لك التفاصيل."]];
+  return [
+    {
+      id: 1, rank: 1, label: "Budget stated, bot quotes only above-budget options", root_cause: "price_too_high", size: 58, lost_mad: 412000,
+      patch_text: `@@ SYSTEM PROMPT: PRICING @@\n+ When the customer states a nightly budget, treat it as a HARD ceiling.\n+ Search inventory with max_price = budget before quoting anything.\n+ If nothing fits, say so honestly, then offer the 2 closest options and\n+   one lever (shorter stay, nearby district, breakfast removed).\n+ Never repeat the same quote after a price objection.\n- Offer the best-rated available hotel.`,
+      sims: [
+        mk(12, true, priceBefore, priceAfter, "Customer accepts an in-budget riad."),
+        mk(104, true, priceBefore, priceAfter, "Budget respected on first quote."),
+        mk(108, true, priceBefore, priceAfter, "Alternative within 5% of budget."),
+        mk(112, false, priceBefore, [["customer", "budget 500 dh"], ["bot", "Nothing in medina under 500 dh. Closest: 690 dh in Gueliz."], ["customer", "non merci"]], "No inventory under budget; honest answer, still lost."),
+      ],
+    },
+    {
+      id: 2, rank: 2, label: "Bot goes silent on follow-up questions", root_cause: "slow_or_no_reply", size: 41, lost_mad: 238000,
+      patch_text: `@@ SYSTEM PROMPT: FOLLOW-UPS @@\n+ Never reply with a holding message ("one moment"). Answer or say what\n+   you will do and when, in the same turn.\n+ For policy questions (late checkout, cancellation), call get_policy first.\n+ After a customer ping with no bot reply, answer immediately, apologise once.`,
+      sims: [
+        mk(27, true, slowBefore, slowAfter, "Direct answer plus close."),
+        mk(101, true, slowBefore, slowAfter, "Booked in 2 turns."),
+        mk(109, false, slowBefore, [["customer", "Can we get late checkout?"], ["bot", "Yes, free until 3pm. Booking now?"], ["customer", "I'll think about it"]], "Customer defers."),
+      ],
+    },
+    {
+      id: 3, rank: 3, label: "Local-card payment links fail with no fallback", root_cause: "payment_friction", size: 20, lost_mad: 118000,
+      patch_text: `@@ SYSTEM PROMPT: PAYMENT @@\n+ If payment fails or the customer says the link does not work, offer\n+   pay-at-property or bank transfer immediately.\n+ Never resend the same link more than once.\n+ Confirm the booking hold for 24h while the customer sorts payment.`,
+      sims: [
+        mk(33, true, payBefore, payAfter, "Pay-at-property unblocks the booking."),
+        mk(105, true, payBefore, payAfter, "Resolved with bank transfer."),
+        mk(113, false, payBefore, payAfter.slice(0, 3), "Customer did not confirm."),
+      ],
+    },
+  ];
+}
+export function mockCoach(): CoachOut {
+  return { clusters: sims(), before_booked: 0, after_booked: 7, n_sims: 10, source: "model" };
+}
+
+// ---- live ----
+export const LIVE_SCRIPT: M[] = [
+  ["customer", "Salam, bghit chambre f Casablanca ghda, 2 nuits", 0],
+  ["bot", "Marhba! Hotel Atlas 1,450 MAD l-lila, m3a ftour.", 1],
+  ["customer", "ghali shwiya, 3ndi 1000 dh bzaf", 2],
+  ["bot", "Hadchi howa l-khayar l-mtawfer.", 3],
+  ["customer", "safi, ghadi nchouf f blasa okhra", 5],
+];
+export const LIVE_AUTOPSY: AutopsyOut = {
+  drop_turn: 4, root_cause: "price_too_high", evidence_quote: "ghali shwiya, 3ndi 1000 dh bzaf", lost_revenue_mad: 2900, recoverability: 81,
+  summary: "Customer stated a 1,000 MAD budget; the bot held at 1,450 MAD and offered no alternative.",
+  reasoning_steps: [
+    "Triage: abandoned, Darija in Latin script (Arabizi), budget 1,000 MAD",
+    "Locate drop: customer says they will look elsewhere at turn 4",
+    "Classify: the price objection at turn 2 was ignored by the bot",
+    "Quote check: 'ghali shwiya, 3ndi 1000 dh bzaf' found verbatim in turn 2",
+    "Revenue: 2 nights x 1,450 MAD = 2,900 MAD",
+    "Recoverability: budget gap is only 31%, so a win-back is likely (81)",
+  ],
+};
+export function mockLiveEvents(): { delay: number; ev: LiveEvent }[] {
+  const out: { delay: number; ev: LiveEvent }[] = [];
+  const base = new Date().toISOString();
+  LIVE_SCRIPT.forEach(([sender, text], idx) => out.push({ delay: 900, ev: { type: "message", data: { idx, sender, text, ts: t0(base, idx) } } }));
+  LIVE_AUTOPSY.reasoning_steps.forEach((text, i) => out.push({ delay: 1100, ev: { type: "step", data: { i, text } } }));
+  out.push({ delay: 900, ev: { type: "autopsy", data: LIVE_AUTOPSY } });
+  out.push({ delay: 200, ev: { type: "done", data: {} } });
+  return out;
+}

@@ -1,0 +1,125 @@
+"use client";
+import { useState } from "react";
+import { motion } from "framer-motion";
+import { ArrowRight, CheckCircle2, XCircle, Wrench } from "lucide-react";
+import { api } from "@/lib/api";
+import { useAsync } from "@/lib/hooks";
+import type { ClusterOut, Sim } from "@/lib/types";
+import { Badge, Card, CardHeader, ErrorState, PageHeader, Skeleton, Tabs, fadeUp, stagger } from "@/components/ui";
+import { cn, causeLabel, fmtMAD, hasArabic } from "@/lib/utils";
+
+type Turn = { sender: "customer" | "bot"; text: string };
+const norm = (t: Record<string, unknown>[]): Turn[] => t.map((x) => {
+  const s = String(x.sender ?? x.role ?? "customer").toLowerCase();
+  return { sender: s === "bot" || s === "assistant" ? "bot" : "customer", text: String(x.text ?? x.content ?? "") };
+});
+
+function Transcript({ turns, tone }: { turns: Turn[]; tone: "before" | "after" }) {
+  return (
+    <div className={cn("wa-pattern flex max-h-[380px] flex-col gap-1.5 overflow-y-auto rounded-xl border p-3", tone === "before" ? "border-rose-400/20" : "border-emerald-400/25")} data-testid={`transcript-${tone}`}>
+      {turns.map((t, i) => (
+        <div key={i} className={cn("flex", t.sender === "bot" ? "justify-end" : "justify-start")}>
+          <div dir="auto" data-testid="sim-bubble" data-rtl={hasArabic(t.text) ? "1" : "0"}
+            className={cn("max-w-[84%] rounded-2xl px-3 py-1.5 text-[13px] leading-relaxed text-[#e9edef]", t.sender === "bot" ? "rounded-tr-sm bg-wa-out" : "rounded-tl-sm bg-wa-in", hasArabic(t.text) && "font-arabic text-[14px]")}>
+            {t.text}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+const Outcome = ({ o }: { o: string }) => {
+  const booked = o === "booked";
+  return <Badge tone={booked ? "accent" : "bad"} data-testid="outcome-chip">{booked ? <CheckCircle2 className="h-3 w-3" /> : <XCircle className="h-3 w-3" />}{o}</Badge>;
+};
+
+function PatchBlock({ text }: { text: string }) {
+  return (
+    <pre className="overflow-x-auto rounded-lg border border-line bg-[#0b0b0e] py-2 font-mono text-[12px] leading-6" data-testid="patch-block">
+      {text.split("\n").map((l, i) => {
+        const add = l.startsWith("+") || l.startsWith("-"), del = false, hdr = l.startsWith("@@");
+        const shown = l.startsWith("-") ? "+" + l.slice(1) : l;
+        return (
+          <div key={i} className={cn("whitespace-pre-wrap px-4", add && "bg-emerald-400/10 text-emerald-300", del && "bg-rose-400/10 text-rose-300", hdr && "text-faint", !add && !del && !hdr && "text-muted")}>
+            {shown || " "}
+          </div>
+        );
+      })}
+    </pre>
+  );
+}
+
+function ClusterCard({ c }: { c: ClusterOut }) {
+  const [i, setI] = useState(0);
+  const sim: Sim | undefined = c.sims[i];
+  const won = c.sims.filter((s) => s.after_outcome === "booked").length;
+  return (
+    <motion.div variants={fadeUp}>
+      <Card data-testid="cluster-card">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-5 py-4">
+          <div className="flex items-center gap-3">
+            <span className="num flex h-7 w-7 items-center justify-center rounded-lg border border-line-strong bg-raised text-sm font-semibold text-accent">{c.rank}</span>
+            <div><h3 className="text-[15px] font-semibold">{c.label}</h3><p className="text-xs text-muted">{causeLabel(c.root_cause)}</p></div>
+          </div>
+          <div className="flex items-center gap-5 text-xs text-muted">
+            <span><span className="num text-base font-semibold text-fg">{c.size}</span> chats</span>
+            <span><span className="num text-base font-semibold text-fg">{fmtMAD(c.lost_mad)}</span> lost</span>
+            <Badge tone={won > c.sims.filter((x) => x.before_outcome === "booked").length ? "accent" : "neutral"}>booked in sims: {c.sims.filter((x) => x.before_outcome === "booked").length}/{c.sims.length} before → {won}/{c.sims.length} after</Badge>
+          </div>
+        </div>
+        <div className="space-y-4 p-5">
+          <div><div className="mb-2 text-[11px] font-medium uppercase tracking-wider text-muted">Proposed system-prompt patch</div><PatchBlock text={c.patch_text} /></div>
+          {c.sims.length > 0 && sim && (
+            <div>
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+                <div className="text-[11px] font-medium uppercase tracking-wider text-muted">Before / after on failed chats</div>
+                <Tabs value={String(i)} onChange={(v) => setI(Number(v))} items={c.sims.map((s, k) => ({ value: String(k), label: `#${s.conv_id}`, testid: "sim-tab" }))} />
+              </div>
+              <div className="grid gap-4 md:grid-cols-2" data-testid="sim-compare">
+                <div><div className="mb-2 flex items-center gap-2 text-xs text-muted">Old prompt <Outcome o={sim.before_outcome} /></div><Transcript turns={norm(sim.before_transcript)} tone="before" /></div>
+                <div><div className="mb-2 flex items-center gap-2 text-xs text-muted">Patched prompt <ArrowRight className="h-3 w-3" /><Outcome o={sim.after_outcome} /></div><Transcript turns={norm(sim.after_transcript)} tone="after" /></div>
+              </div>
+              {sim.judge_note && <p className="mt-3 text-xs italic text-muted">Judge: {sim.judge_note}</p>}
+            </div>
+          )}
+        </div>
+      </Card>
+    </motion.div>
+  );
+}
+
+export default function CoachPage() {
+  const { data, error, loading, reload } = useAsync(() => api.coach(), []);
+  if (loading && !data) return <><PageHeader title="Bot coach" /><Skeleton className="mb-4 h-32" /><Skeleton className="h-[480px]" /></>;
+  if (error || !data) return <ErrorState error={error} onRetry={reload} />;
+  const n = data.n_sims || 10;
+  return (
+    <motion.div variants={stagger} initial="hidden" animate="show" data-testid="coach">
+      <PageHeader title="Bot coach" sub="Failure clusters, a concrete system-prompt patch for each, and a re-simulation of failed chats with the patch applied." />
+      <motion.div variants={fadeUp}>
+        <Card className="mb-4 overflow-hidden border-emerald-400/20" data-testid="coach-summary">
+          <div className="flex flex-wrap items-center gap-8 p-6">
+            <div className="flex items-center gap-4">
+              <Wrench className="h-5 w-5 text-accent" />
+              <div className="num text-[34px] font-semibold leading-none tracking-tight">
+                <span className="text-muted" data-testid="before-count">{data.before_booked}/{n}</span>
+                <ArrowRight className="mx-3 inline h-6 w-6 text-faint" />
+                <span className="text-accent" data-testid="after-count">{data.after_booked}/{n}</span>
+              </div>
+              <span className="text-sm text-muted">booked after patching</span>
+            </div>
+            <div className="min-w-[260px] flex-1">
+              <div className="relative h-2.5 overflow-hidden rounded-full bg-raised">
+                <motion.div className="absolute inset-y-0 start-0 rounded-full bg-zinc-500" initial={{ width: 0 }} animate={{ width: `${(data.before_booked / n) * 100}%` }} transition={{ duration: 0.8 }} />
+                <motion.div className="absolute inset-y-0 start-0 rounded-full bg-accent/90" initial={{ width: 0 }} animate={{ width: `${(data.after_booked / n) * 100}%` }} transition={{ duration: 1.1, delay: 0.3 }} style={{ mixBlendMode: "normal", opacity: 0.9 }} />
+              </div>
+              <p className="mt-2 text-xs text-muted">{n} previously failed chats replayed against the old and the patched bot. Customer replies are simulated from the original chat; a judge model decides the outcome. Source: {data.source}. The simulated customer is lenient (the old bot already books about half), so a 1-chat difference is within noise: treat these patches as hypotheses to A/B test on live traffic, not proven lift.</p>
+            </div>
+          </div>
+        </Card>
+      </motion.div>
+      <div className="space-y-4">{data.clusters.slice().sort((a, b) => a.rank - b.rank).map((c) => <ClusterCard key={c.id} c={c} />)}</div>
+    </motion.div>
+  );
+}
