@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"I will give them a call myself.\",\"lost_revenue_mad\":0,\"recoverability\":20,\"summary\":\"The customer got the Huntingdon Marriott's contact details but chose to book directly by phone instead of through the bot, so the booking left the platform.\",\"reasoning_steps\":[\"Customer wanted a west-side hotel with free wifi and parking; price was not a concern.\",\"The bot found matches and gave the Huntingdon Marriott's address and phone number as requested.\",\"When offered a booking, the customer declined and said they would phone the hotel themselves.\",\"No price, information or language failure; the closest fit is preferring direct human contact over the bot.\",\"No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 MAD.\",\"Low recoverability: the customer is satisfied and is probably booking directly with the hotel now.\"]}",
+ "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"I will give them a call myself.\",\"lost_revenue_mad\":0,\"recoverability\":20,\"summary\":\"The customer got the Huntingdon Marriott's contact details but chose to book directly by phone instead of through the bot, so the booking left the platform.\",\"reasoning_steps\":[\"Customer wanted a west-side hotel with free wifi and parking; price was not a concern.\",\"The bot found matches and gave the Huntingdon Marriott's address and phone number as requested.\",\"When offered a booking, the customer declined and said they would phone the hotel themselves.\",\"No price, information or language failure; the closest fit is preferring direct human contact over the bot.\",\"No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 AED.\",\"Low recoverability: the customer is satisfied and is probably booking directly with the hotel now.\"]}",
  "data": {
   "drop_turn": 8,
   "root_cause": "trust_or_safety_concern",
@@ -12,7 +12,7 @@
    "The bot found matches and gave the Huntingdon Marriott's address and phone number as requested.",
    "When offered a booking, the customer declined and said they would phone the hotel themselves.",
    "No price, information or language failure; the closest fit is preferring direct human contact over the bot.",
-   "No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 MAD.",
+   "No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 AED.",
    "Low recoverability: the customer is satisfied and is probably booking directly with the hotel now."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"I will give them a call myself.\",\"lost_revenue_mad\":0,\"recoverability\":20,\"summary\":\"The customer got the Huntingdon Marriott's contact details but chose to book directly by phone instead of through the bot, so the booking left the platform.\",\"reasoning_steps\":[\"Customer wanted a west-side hotel with free wifi and parking; price was not a concern.\",\"The bot found matches and gave the Huntingdon Marriott's address and phone number as requested.\",\"When offered a booking, the customer declined and said they would phone the hotel themselves.\",\"No price, information or language failure; the closest fit is preferring direct human contact over the bot.\",\"No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 MAD.\",\"Low recoverability: the customer is satisfied and is probably booking directly with the hotel now.\"]}",
+   "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"I will give them a call myself.\",\"lost_revenue_mad\":0,\"recoverability\":20,\"summary\":\"The customer got the Huntingdon Marriott's contact details but chose to book directly by phone instead of through the bot, so the booking left the platform.\",\"reasoning_steps\":[\"Customer wanted a west-side hotel with free wifi and parking; price was not a concern.\",\"The bot found matches and gave the Huntingdon Marriott's address and phone number as requested.\",\"When offered a booking, the customer declined and said they would phone the hotel themselves.\",\"No price, information or language failure; the closest fit is preferring direct human contact over the bot.\",\"No price was quoted and no budget or stay length was given, so estimated lost revenue is 0 AED.\",\"Low recoverability: the customer is satisfied and is probably booking directly with the hotel now.\"]}",
    "type": "text"
   }
  ],

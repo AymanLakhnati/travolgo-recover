@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user asks for north area and guesthouse type; rule values supported.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user asks for north area and guesthouse type; rule values supported.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user asks for north area and guesthouse type; rule values supported.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 130,
+  "out": 105,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003167,
+ "latency_ms": 1887
+}

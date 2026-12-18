@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh ok, thanks for letting me know. I really just wanted the contact details so I could call them directly. I'll look them up myself. Bye.\",\"status\":\"left\"}",
+ "data": {
+  "message": "Oh ok, thanks for letting me know. I really just wanted the contact details so I could call them directly. I'll look them up myself. Bye.",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh ok, thanks for letting me know. I really just wanted the contact details so I could call them directly. I'll look them up myself. Bye.\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 343,
+  "out": 60,
+  "cache_read": 741,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00272,
+ "latency_ms": 1377
+}

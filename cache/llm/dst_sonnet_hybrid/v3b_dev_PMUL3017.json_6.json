@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and parking no. Turn 2 set guesthouse and made parking optional, so parking becomes dontcare. Turn 4 changed area to east. Turn 6 accepted a and b guest house and gave 7 people, 5 nights, Tuesday.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and parking no. Turn 2 set guesthouse and made parking optional, so parking becomes dontcare. Turn 4 changed area to east. Turn 6 accepted a and b guest house and gave 7 people, 5 nights, Tuesday.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSoAcKEAgkGAI4AUIIdGhpbmtpbmcSDG3sznmzCCRQsjhp7xoMGga3gXvctc8EtwWYIjCt/JIIqtEm8uD54nTz/GsUQNdi7+z3wD1IIlSNcTOzazIEmmOHyxcvksUOHS68qhEqvQabA3FyTymUmOXPDl8qaWHE/hGdCtBAAnB6JOqcid0uDeRi+pCdjKusFN9uDEhKSHEi32BrFwuTk9jsUhlGv/M07bcyJgSW7q/8ffztbV6IHJC+bcATLIna0r/m5laud5RihobH4i9AENgUtlt/ktifEcz17GIlHFKfugKrfxUOxrQo+KF9u8m5KHuCfZLkMsKLZ4CpRvGjUGmw+Ov/tGPk9EYvsDAem+7x9b+Nx6u26OHASgx2yx0/oOhHRv9TN5yNRAvB9M49Zj7Z7iqqwhiLZpDSO92LXbJgh8jyoBGWCmeGzOoZC0xyxkooGOVNVnEMtArzDnPMnzyPXjqZ4Y3S5/vtLxYx2t+3G1DuUYGRBVj7D07wKfqymyN+70AfrMVhY8ppRklV3K15HXOqfUvMNT1TIxGsapgpFC15E/gAuw+I2kOfaZaUrbKqZD+aAXlrbntm9iLj1iXsD41g7F/VMt41tnZvbIC5gtp0j2AWVqpf9HaoYNoW+i/nfs1fsCu5sJWad7IY8CvvmyARDtdUg3n2YS3MTbNwGeczRSoJnfm8yoZstM4tJmoCZIJutjLRhXYhsbSZS35L/QIEkzPLmmASv06/IRlpdEHspMTFpm1iSMUhF+ngE22ulHxxACGsuVfKw02+PmSiVPTfywsA7gFZxhvd3VqhKYLGuXAkwTCjj56ZHH7fgBkV+f7nTO3inwCJMVpjRfRFkz9wDl4UOf5oFw2pDko02Yz+uL5rJT+Sq0HWDl+C4zCgizwdw8Ry7N82feQDssg92/2IpAFLSveQX4FiobHe0KT4QwibeG4HcgkqkiGh0uNPs9qAF8RtHSRi0L62je/zYUsOAvQhY+8wI0jhJY35Qbo63Nv6YnlRWhdbSaIFM/TGX6VG9YAvw3jxrw+UeH9me7twAQ/gUrGvlBoS4fER2YksKsB8DPzwvosg15HTR2cNjTI64eH7LujSu+5J68okjbERPR3uOOj7bzKBP1UhcAZt0oNI868F+m4WggTuZngRz77r3UXaXfZnIS97HKzbSseBd17SwgED6UKnVItYHCMjc8GAzdimtZHC8STg7UrvTSpuLm8TLP0CH34VYp6PFxg6GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and parking no. Turn 2 set guesthouse and made parking optional, so parking becomes dontcare. Turn 4 changed area to east. Turn 6 accepted a and b guest house and gave 7 people, 5 nights, Tuesday.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 546,
+  "out": 310,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004466,
+ "latency_ms": 2409
+}

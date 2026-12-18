@@ -271,3 +271,9 @@ def test_eval_json_has_hybrid_block():
     assert {"hard_set", "synthetic", "threshold", "n_rules_decided", "n_claude_decided", "note"} <= set(h)
     assert h["hard_set"]["n"] == 40 and h["synthetic"]["n"] == 300
     assert h["n_rules_decided"] + h["n_claude_decided"] == 340
+
+
+def test_price_shock_in_aed():
+    msgs = chat(("customer", "budget around 300 AED per night"), ("bot", "Hotel Y at 520 AED per night"), ("customer", "too expensive"))
+    ids = {f["id"] for f in analyze(msgs)["flags"]}
+    assert "price_shock" in ids

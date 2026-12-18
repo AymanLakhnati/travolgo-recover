@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set cheap and 4 stars; turn 2 guesthouse; turn 4 bare 'No' to area leaves it null, adds booking 8 people, 3 nights, thursday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set cheap and 4 stars; turn 2 guesthouse; turn 4 bare 'No' to area leaves it null, adds booking 8 people, 3 nights, thursday.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set cheap and 4 stars; turn 2 guesthouse; turn 4 bare 'No' to area leaves it null, adds booking 8 people, 3 nights, thursday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 426,
+  "out": 151,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005271,
+ "latency_ms": 2150
+}

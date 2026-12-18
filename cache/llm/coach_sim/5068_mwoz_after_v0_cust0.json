@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Thanks, that's helpful. I'll think about it and get back to you if I need it. Bye!\",\"status\":\"left\"}",
+ "data": {
+  "message": "Thanks, that's helpful. I'll think about it and get back to you if I need it. Bye!",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Thanks, that's helpful. I'll think about it and get back to you if I need it. Bye!\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 493,
+  "out": 45,
+  "cache_read": 1001,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003072,
+ "latency_ms": 1689
+}

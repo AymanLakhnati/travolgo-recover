@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area west and internet yes (free wifi). Turn 2 set pricerange dontcare (price doesn't matter) and parking yes, and repeated internet yes.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area west and internet yes (free wifi). Turn 2 set pricerange dontcare (price doesn't matter) and parking yes, and repeated internet yes.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area west and internet yes (free wifi). Turn 2 set pricerange dontcare (price doesn't matter) and parking yes, and repeated internet yes.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 246,
+  "out": 139,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002156,
+ "latency_ms": 2448
+}

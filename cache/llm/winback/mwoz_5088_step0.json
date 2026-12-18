@@ -1,0 +1,40 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01SpvihqSUWPv9rSJSpwuorK",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "Alpha"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_011Kotf22KCXxHvrUmWCkVoF",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "type": "guesthouse",
+    "min_stars": 3
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 627,
+  "out": 181,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006492,
+ "latency_ms": 1961
+}

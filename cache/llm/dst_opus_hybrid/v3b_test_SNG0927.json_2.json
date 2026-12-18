@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named lensfield hotel; turn 2 gave booking details: 7 people, 3 nights, sunday. Area south was volunteered by system, not user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 named lensfield hotel; turn 2 gave booking details: 7 people, 3 nights, sunday. Area south was volunteered by system, not user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "sunday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named lensfield hotel; turn 2 gave booking details: 7 people, 3 nights, sunday. Area south was volunteered by system, not user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 291,
+  "out": 140,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004511,
+ "latency_ms": 1991
+}

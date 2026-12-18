@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"After the bot gave Allenbell's actual price of 279 AED per night, the customer accepted it and explicitly asked to book it for 2 people for 3 nights starting Friday.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "After the bot gave Allenbell's actual price of 279 AED per night, the customer accepted it and explicitly asked to book it for 2 people for 3 nights starting Friday."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"After the bot gave Allenbell's actual price of 279 AED per night, the customer accepted it and explicitly asked to book it for 2 people for 3 nights starting Friday.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 896,
+  "out": 74,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005064,
+ "latency_ms": 1470
+}

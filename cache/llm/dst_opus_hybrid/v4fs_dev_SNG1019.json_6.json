@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1 internet yes, moderate; turn2 guesthouse centre; turn3 changed price to cheap; turn4 accepted Alexander B&B, Thursday, 4 people. Stay not given.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1 internet yes, moderate; turn2 guesthouse centre; turn3 changed price to cheap; turn4 accepted Alexander B&B, Thursday, 4 people. Stay not given.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "4",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1 internet yes, moderate; turn2 guesthouse centre; turn3 changed price to cheap; turn4 accepted Alexander B&B, Thursday, 4 people. Stay not given.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 558,
+  "out": 163,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00837,
+ "latency_ms": 2200
+}

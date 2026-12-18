@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: west, parking yes. Turn 2: hotel type, wifi yes; bare 'No' on price leaves null. Turn 4: bare 'no preference' doesn't name stars, so stars stays null.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: west, parking yes. Turn 2: hotel type, wifi yes; bare 'No' on price leaves null. Turn 4: bare 'no preference' doesn't name stars, so stars stays null.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSyQcKEAgkGAI4AUIIdGhpbmtpbmcSDGcBJJT4fb5co3UkHRoMCyx/ILXmHENhyE9dIjCPVxhBss8SQ5E71VGXcq/MqvFAA+LHeJleQKR3qR99PJsfLELKs62hUtlzMn/pEG0q5gZA/MC8ifwFGCf7A5azupoiN532JOb74yp3ka3pNz4scjH6l19hjyOF7xa5qF7r3iqfuKW3JYP1E2Srf7gjyfYNm+GCXxG5qFhvLbDvLrByLBbhem7aDfvCzKMM266Fnxlu2chmVoSCe53tzO9svijgUvnrP+kT+FdLJxa9nLSrA3mKGx2SZdVzqVM1w3lo0E7Sk+eAjzOqAk1AXIrbBFLhRL6TO9yKg/Qn6D+vxcjqfQ5tq2wAlLm0Sxsn4h1IPt3xE7JeIJI3HnxESGmpwjmgQbJ8LkL1lGSf/G5GajUaHZhDBZzAR9YOBVm/RYRo/GgN5MiivzdsBMf7LpmPxBIBIezDvt3YFH9YYrJwsiGjqLWAnsfzDyKvkXgl+LBKVB14qEvWOvtGM9mM5X5YD+1/pvuHalh6qP836h1s+jXy1fZTC31dF8L5HvYNcd0F43eEiMLUC5+3JuXX6V/Y8NAWRH8k+0tVst7U5axGnRsMbThUe45QS0/MNS+LMWO46cEiAmRpy0TcPtFjwGQbC7kl8CuyTb9zJjq4NVUYcDqQrjWR7qugUsvyhTewmPw+Uq18lc0tG+58dGe8aNFfhlwEE2JyOxJ+UKcV6boQfd+PP6r1BMW1biCF1qcl/XtVcu9hPH27cYFGUU4TmD2mj/0RDVmU5pK3+nvRT/JORBHjOPkxM41NHC+cQmGjEvnx/iSCgQCZjTSaXpFyjuRPOsoF3Tb2e/V5Wwq/snsn0OC6VhDhzWJOhbNYks8CiuoAPEtGl0NSLeuBHmXaN3m2M4GI/Jpk9TaV2CxhXVtN6zTcsMWG2ZiohTEqUUl9ZbqMgtLIn+piVx2a/FvHITglZj8sceWydQ49w3oagdN0E5t1puMVStiIcUfjmaQK9Cajq1ilaX+J4yvMEW4GgKt6Kx8Y6zLRmxBC2ycj0HofvROXKL//PDz+/dPqkIHHd6+3RsIGc4Sr8nbdTKwqKvqCRYW1E40c+br4SAXH0t6rEj6emLQrYYMkkpzwO/A84GGESyTZBKOBm6dg+dRBvIvhQNICnZ7RAytyoBTldQAHtJsfwt1F2zr/6ar4JlimR6yobKfYHlNxRLiC97Oin9IoJYptE9/dGJjvwe/27GUryRHU4mh+RpEx4OpUmOB0ikp0o2gUQS/3TMAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: west, parking yes. Turn 2: hotel type, wifi yes; bare 'No' on price leaves null. Turn 4: bare 'no preference' doesn't name stars, so stars stays null.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 312,
+  "out": 263,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007055,
+ "latency_ms": 3168
+}

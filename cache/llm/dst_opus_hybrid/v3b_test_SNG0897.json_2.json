@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange moderate; turn 2 said area doesn't matter (dontcare, slot named 'areas') and asked for free WiFi.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange moderate; turn 2 said area doesn't matter (dontcare, slot named 'areas') and asked for free WiFi.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange moderate; turn 2 said area doesn't matter (dontcare, slot named 'areas') and asked for free WiFi.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 243,
+  "out": 133,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004179,
+ "latency_ms": 1837
+}

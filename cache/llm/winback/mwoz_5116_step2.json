@@ -1,0 +1,29 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_011VcAXe1fstN7pdR2NNK8Pg",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9009,
+    "nights": 1,
+    "discount_pct": 9,
+    "rooms": 1
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 2161,
+  "out": 123,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011468,
+ "latency_ms": 1566
+}

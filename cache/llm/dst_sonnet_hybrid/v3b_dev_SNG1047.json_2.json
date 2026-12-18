@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 3 star hotel in the south, so stars 3 and area south; generic 'hotel' leaves type null. Turn 2: asks if it is cheap, so pricerange cheap. User has not committed to Lensfield, so name stays null.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: 3 star hotel in the south, so stars 3 and area south; generic 'hotel' leaves type null. Turn 2: asks if it is cheap, so pricerange cheap. User has not committed to Lensfield, so name stays null.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: 3 star hotel in the south, so stars 3 and area south; generic 'hotel' leaves type null. Turn 2: asks if it is cheap, so pricerange cheap. User has not committed to Lensfield, so name stays null.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 199,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002272,
+ "latency_ms": 2733
+}

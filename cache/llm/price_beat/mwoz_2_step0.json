@@ -1,0 +1,27 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_012zgZVBZhqToYkWgHZo9m4W",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "Acorn"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 251,
+  "out": 81,
+  "cache_read": 1450,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002914,
+ "latency_ms": 1522
+}

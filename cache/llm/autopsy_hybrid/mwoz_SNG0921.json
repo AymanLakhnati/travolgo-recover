@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"offers free parking and wifi\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for free parking and wifi, but the bot never confirmed either amenity, so they backed out and took the hotel's phone number instead.\",\"reasoning_steps\":[\"Customer wanted a moderately priced one-night stay with free parking and wifi.\",\"The bot suggested Ashley Hotel and Lovell Lodge but never confirmed parking or wifi.\",\"After asking for dates, the customer withdrew and asked for the hotel's address and phone instead.\",\"There was no price objection or payment issue; the only unresolved point was the stated amenities, so missing_info fits.\",\"No price or dates were ever given, so estimated lost revenue is 0 MAD.\",\"Moderately recoverable: the customer was polite, but now has the hotel's direct number and may book directly.\"]}",
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"offers free parking and wifi\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for free parking and wifi, but the bot never confirmed either amenity, so they backed out and took the hotel's phone number instead.\",\"reasoning_steps\":[\"Customer wanted a moderately priced one-night stay with free parking and wifi.\",\"The bot suggested Ashley Hotel and Lovell Lodge but never confirmed parking or wifi.\",\"After asking for dates, the customer withdrew and asked for the hotel's address and phone instead.\",\"There was no price objection or payment issue; the only unresolved point was the stated amenities, so missing_info fits.\",\"No price or dates were ever given, so estimated lost revenue is 0 AED.\",\"Moderately recoverable: the customer was polite, but now has the hotel's direct number and may book directly.\"]}",
  "data": {
   "drop_turn": 8,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "The bot suggested Ashley Hotel and Lovell Lodge but never confirmed parking or wifi.",
    "After asking for dates, the customer withdrew and asked for the hotel's address and phone instead.",
    "There was no price objection or payment issue; the only unresolved point was the stated amenities, so missing_info fits.",
-   "No price or dates were ever given, so estimated lost revenue is 0 MAD.",
+   "No price or dates were ever given, so estimated lost revenue is 0 AED.",
    "Moderately recoverable: the customer was polite, but now has the hotel's direct number and may book directly."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"offers free parking and wifi\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for free parking and wifi, but the bot never confirmed either amenity, so they backed out and took the hotel's phone number instead.\",\"reasoning_steps\":[\"Customer wanted a moderately priced one-night stay with free parking and wifi.\",\"The bot suggested Ashley Hotel and Lovell Lodge but never confirmed parking or wifi.\",\"After asking for dates, the customer withdrew and asked for the hotel's address and phone instead.\",\"There was no price objection or payment issue; the only unresolved point was the stated amenities, so missing_info fits.\",\"No price or dates were ever given, so estimated lost revenue is 0 MAD.\",\"Moderately recoverable: the customer was polite, but now has the hotel's direct number and may book directly.\"]}",
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"offers free parking and wifi\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for free parking and wifi, but the bot never confirmed either amenity, so they backed out and took the hotel's phone number instead.\",\"reasoning_steps\":[\"Customer wanted a moderately priced one-night stay with free parking and wifi.\",\"The bot suggested Ashley Hotel and Lovell Lodge but never confirmed parking or wifi.\",\"After asking for dates, the customer withdrew and asked for the hotel's address and phone instead.\",\"There was no price objection or payment issue; the only unresolved point was the stated amenities, so missing_info fits.\",\"No price or dates were ever given, so estimated lost revenue is 0 AED.\",\"Moderately recoverable: the customer was polite, but now has the hotel's direct number and may book directly.\"]}",
    "type": "text"
   }
  ],

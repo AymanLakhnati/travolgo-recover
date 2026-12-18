@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 expensive (later changed to moderate in turn 3); turn 2 guesthouse; turn 4 east and wifi; turn 6 booking carolina bed and breakfast, 5 nights, 4 people, Friday. Turn 7 cancels booking but nothing is removed.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 expensive (later changed to moderate in turn 3); turn 2 guesthouse; turn 4 east and wifi; turn 6 booking carolina bed and breakfast, 5 nights, 4 people, Friday. Turn 7 cancels booking but nothing is removed.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "4",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS/QcKEAgkGAI4AUIIdGhpbmtpbmcSDFg0jXX6c3sOAwCz5xoMXN4ShjOi/yAtcBd2IjCV3iZd4wP9FcmSQxl1Rjb+84F2r3p0dejfhnr0U7AOJmIFc9AppLRIPD/7WJDRF5cqmgeyj3GuZXQ1mwT76x7iSkq8xiv3BOMyDWTXxkR0VyWwjg9b6ByPU/VMZ5lNpnJMbiTIX/3d9aHusEpq70AuC9Uo7aB6nmyD6i1CZtv4jQFy7A30x405536KsHwIozpkVvV3SAig0b+xIU2lLAIovo48KerWOQgaw9/i0I6EM4uRIt0Z2RFSBxufrHf5BdLzr7AUzKzbSv2j0As2AxAxgRyhKWVcFpNlw7kUsnL6BhPN7bdG/4/K/GU1ZMhXOkFZ1iJUXlBcahCsFuuE1JUQa4OT1ZYQUmKPSsKjmfIK98eSz7aDdOGoUCt6rXtrjXSfbs7UWHWN3Wo+JNDBJHBmldyp3DNQJeQ/wAz1yuFTZ5PkMmXGWagu0WJC5gDMvu/UA+5Zu4mrHAyAvF1zFBSkhPVwoxub2i5jfgn+07LGIAVpgsG72HycLS6SAW2IGBFDCmsVry9hy8SOqYPDQSCm83h9fBqyRnVfFDRk+h+plFofFrJVCn4i3cOYsycHVvWHQ1Sijwo0N1L5globQvZ932akGdKM/GfOYUYP+FxBnOC9NFxy/KIc1avuuWZGHFbyDirtI02wibZdM4HKzzOyCkfbMB7LnYlqSD03gZpGVJtLdf1OpiTtwMCCcd/UjIU9pBceYtvlASQhHNKtaf7NxcYSD1KrQs4NjxHPBn3EmD7C7fL1G7nY9ImG3fu8G139xb6GKEPGoUKv2cNxwHgb9gDKwi1GbFJAt3VqHYES2rxFtrm0KKOm27fQTgqCVQ0WyJ9lr5O/ypiDZEx76UFO46wkCPoCNEhHzITwPpEeIpiokf/WpkEUkbtcX5gvgt/snlYdqFffBgCIcKKhF8xJAeYgICqjxEydUXpHLFnU3fY0EhRr9GYGpk6Et5UMPPZPrzjH9mRI/GgiG5k4wkWVvot4UwdJG6z+gdeyzy7sQGtIUDpjrtMZq7p11GWuTafd2KcHzzmS6+5osFt4TJW77uo2gMNvTolAptjUBXTbTsoftUVWAPa9Hph5jcec84x6j9sNANRV/FcIFhWL5LwdQX8JfnCczPxEpF/spcbD/ooUrL1hrnuII0JSoY+3U9J8GC0LakSonMz0syh1pFg2KSCFSVy2yxN8PE78f00Wn/sjnF85ZBCAcVEgY4TQ96rZKgGw7qsqwJuKXGwlzcUVZlkQtD2U8yaCeY3udhd5wR2QyoGoU+vBidZCjHx+RsaZ8qE3pPpizEyfrI41GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 expensive (later changed to moderate in turn 3); turn 2 guesthouse; turn 4 east and wifi; turn 6 booking carolina bed and breakfast, 5 nights, 4 people, Friday. Turn 7 cancels booking but nothing is removed.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 746,
+  "out": 337,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005136,
+ "latency_ms": 3113
+}

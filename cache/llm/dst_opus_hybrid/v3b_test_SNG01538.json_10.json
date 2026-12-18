@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: stars 0, parking no. Turn2: centre. Turn4: book cityroomz, 1 person, 5 nights. Turn10 changed day to saturday. Type null (generic hotel).\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"saturday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn0: stars 0, parking no. Turn2: centre. Turn4: book cityroomz, 1 person, 5 nights. Turn10 changed day to saturday. Type null (generic hotel).",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "saturday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: stars 0, parking no. Turn2: centre. Turn4: book cityroomz, 1 person, 5 nights. Turn10 changed day to saturday. Type null (generic hotel).\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"saturday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 550,
+  "out": 152,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005787,
+ "latency_ms": 2047
+}

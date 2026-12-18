@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"oh ok, 279 per night is fine. please book it for 2 people, 3 nights starting friday\",\"status\":\"booked\"}",
+ "data": {
+  "message": "oh ok, 279 per night is fine. please book it for 2 people, 3 nights starting friday",
+  "status": "booked"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"oh ok, 279 per night is fine. please book it for 2 people, 3 nights starting friday\",\"status\":\"booked\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 457,
+  "out": 47,
+  "cache_read": 901,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002948,
+ "latency_ms": 1225
+}

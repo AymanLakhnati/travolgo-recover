@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names University Arms Hotel; turn 2 gives one person, Sunday, 3 nights; turn 4 changes stay to 2 nights. System-volunteered facts (centre, 4 stars, expensive) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 names University Arms Hotel; turn 2 gives one person, Sunday, 3 nights; turn 4 changes stay to 2 nights. System-volunteered facts (centre, 4 stars, expensive) are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names University Arms Hotel; turn 2 gives one person, Sunday, 3 nights; turn 4 changes stay to 2 nights. System-volunteered facts (centre, 4 stars, expensive) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 425,
+  "out": 166,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002784,
+ "latency_ms": 2090
+}

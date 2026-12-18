@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"T1 wifi, guesthouse; T2 area dontcare, expensive; T3 changed to moderate; T4 booked Archway House for 7 on Saturday; T5 2 nights.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "T1 wifi, guesthouse; T2 area dontcare, expensive; T3 changed to moderate; T4 booked Archway House for 7 on Saturday; T5 2 nights.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "7",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"T1 wifi, guesthouse; T2 area dontcare, expensive; T3 changed to moderate; T4 booked Archway House for 7 on Saturday; T5 2 nights.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 625,
+  "out": 154,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008458,
+ "latency_ms": 2166
+}

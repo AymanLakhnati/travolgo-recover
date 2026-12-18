@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes; turn 2 'not really on the area' gives area dontcare and type guesthouse; turn 4 changed pricerange from expensive to cheap.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes; turn 2 'not really on the area' gives area dontcare and type guesthouse; turn 4 changed pricerange from expensive to cheap.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSiwYKEAgkGAI4AUIIdGhpbmtpbmcSDDe1hqkSPXLeREXVWhoMZ5j89zvf3IwZGuaKIjD9QPJBGHSi8wmDvvNlSx84oKEA6BsoMtPpvrU24ywxc4eBXObT/3a7nkz1y3DafCcqqAVg8snMjT6I+narQOiAirBilycigY6z3gvAkJZKNehne0Q7vxdqDts/4+Pdqq2KxMwRrn2wqHhOq992V/MyIDYtW2UkLjrBT+X6nbIDwzA4cmxtQu9BUkxOs3S5c4rtCGH8s2jJnp909icFJK7l7W3cBR2EWhn70MqqK23fY2eKGlQtKO8ja6QrUau97nj4fB4uHpdFCaXDt4eH50p46dLE8BxC4aExb5TD3sXwQg7BEwE/DzS+emsRFYr4x8tVCL3kk9q0raLMXP9YWXX6o66Ow5wrnmMqIZothCo55Z2xQ2s6JpfwiWk0sFZGOKpJm6117iSup1ob/QCVA4jl/84x9+wSVgIRK6p0IBtM1dA/DiiUfQtEr3uh8WNVT0nPrbLmeeiw8E7f88e5eBCoPqzO1qAxJK6GKk5/gLN1AqZFLp/jQaog8kQ08HuZ5eRtjLVry1Y8YOVQaoLFfF6lv/gcDkAgFS6VPHAaZtzxHxOvQugXtUdsE808uW9jKqeWzvqtDn1a5E3rOG7eTHTED14ASpbTQH4UP7Zo8xw3gkgeka878zkUDmrocj6SsWJ6QzWhXzvnXBfDa2aAyaYBJ/HKQLp3BH+wCd8DY0l5JHhS3sgpQ7Z3IDDJgN4tNwgLIipy+ojBo0aSRzPXqS0GOFrTKMem8164luW+6axzFtyVGsi7TrFWE2h3x6aqj1/YdHpQwinaMyfmCDBkK/OoOiPvUiddr1Y23E0XWas0onaic8vtGDP4+RrGy2u+rwMWs+pOIi45j50xJ5cLN08MZxve9zR7lN/Pb0XzCMKoaT//VxDEMqf+mluudXcDwm3z9VLm3lHCC78w+tcEp7nX6mHrwHAgbQOOzsxS2NQWckh/7ebJuhTkw/VRkym02W0uvKL1sP48kOd+qRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes; turn 2 'not really on the area' gives area dontcare and type guesthouse; turn 4 changed pricerange from expensive to cheap.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 206,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006107,
+ "latency_ms": 2812
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 4 stars, wifi wanted. Turn 2: east, moderate. Turn 4: parking dontcare. Turn 6: accepted carolina bed and breakfast, 1 night. Turn 8: 5 people, 5 nights (overrides 1), wednesday.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0: 4 stars, wifi wanted. Turn 2: east, moderate. Turn 4: parking dontcare. Turn 6: accepted carolina bed and breakfast, 1 night. Turn 8: 5 people, 5 nights (overrides 1), wednesday.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: 4 stars, wifi wanted. Turn 2: east, moderate. Turn 4: parking dontcare. Turn 6: accepted carolina bed and breakfast, 1 night. Turn 8: 5 people, 5 nights (overrides 1), wednesday.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 627,
+  "out": 192,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003448,
+ "latency_ms": 1838
+}

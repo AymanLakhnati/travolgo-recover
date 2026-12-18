@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: guest house type, parking yes. Turn 4: moderate price, internet yes. Turn 6: user accepts acorn guest house. Dates 4/5-4/10 are ambiguous, so no bookday or bookstay.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: guest house type, parking yes. Turn 4: moderate price, internet yes. Turn 6: user accepts acorn guest house. Dates 4/5-4/10 are ambiguous, so no bookday or bookstay.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: guest house type, parking yes. Turn 4: moderate price, internet yes. Turn 6: user accepts acorn guest house. Dates 4/5-4/10 are ambiguous, so no bookday or bookstay.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 443,
+  "out": 167,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00283,
+ "latency_ms": 2191
+}

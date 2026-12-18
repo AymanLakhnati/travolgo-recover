@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set expensive and wifi. Turn 2 set area dontcare, answering the system's area question, and type guesthouse. Turn 4 changed pricerange to moderate. Latest turn keeps area dontcare.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set expensive and wifi. Turn 2 set area dontcare, answering the system's area question, and type guesthouse. Turn 4 changed pricerange to moderate. Latest turn keeps area dontcare.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set expensive and wifi. Turn 2 set area dontcare, answering the system's area question, and type guesthouse. Turn 4 changed pricerange to moderate. Latest turn keeps area dontcare.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 160,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007422,
+ "latency_ms": 2301
+}

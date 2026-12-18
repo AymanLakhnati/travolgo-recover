@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh, thanks for letting me know. Still not ready to book though, I'll check the postcode myself and come back if I decide. Bye!\",\"status\":\"left\"}",
+ "data": {
+  "message": "Oh, thanks for letting me know. Still not ready to book though, I'll check the postcode myself and come back if I decide. Bye!",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh, thanks for letting me know. Still not ready to book though, I'll check the postcode myself and come back if I decide. Bye!\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 699,
+  "out": 58,
+  "cache_read": 0,
+  "cache_write": 1080
+ },
+ "cost_usd": 0.009356,
+ "latency_ms": 1646
+}

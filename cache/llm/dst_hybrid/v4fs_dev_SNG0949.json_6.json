@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse (guesthouse, not hotel). Turn 2 said expensive, turn 4 cheap, final turn reverts to expensive; newest value wins, so pricerange expensive. No name, parking, internet, stars, or booking slots stated by user.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and type guesthouse (guesthouse, not hotel). Turn 2 said expensive, turn 4 cheap, final turn reverts to expensive; newest value wins, so pricerange expensive. No name, parking, internet, stars, or booking slots stated by user.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and type guesthouse (guesthouse, not hotel). Turn 2 said expensive, turn 4 cheap, final turn reverts to expensive; newest value wins, so pricerange expensive. No name, parking, internet, stars, or booking slots stated by user.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 178,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000272,
+ "latency_ms": 1552
+}

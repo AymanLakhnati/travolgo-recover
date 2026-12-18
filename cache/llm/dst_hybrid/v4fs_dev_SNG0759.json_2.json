@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Home from Home (name set). Turn 2 user asks to book, giving 8 people, 4 nights, Monday; the rule values are supported. The system's 4-star guesthouse info is not a user constraint, so type and stars stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names Home from Home (name set). Turn 2 user asks to book, giving 8 people, 4 nights, Monday; the rule values are supported. The system's 4-star guesthouse info is not a user constraint, so type and stars stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Home from Home (name set). Turn 2 user asks to book, giving 8 people, 4 nights, Monday; the rule values are supported. The system's 4-star guesthouse info is not a user constraint, so type and stars stay null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 279,
+  "out": 163,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000253,
+ "latency_ms": 1921
+}

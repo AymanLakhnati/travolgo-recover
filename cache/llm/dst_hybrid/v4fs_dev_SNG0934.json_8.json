@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set area north, stars 4, and generic 'hotel' (no type). Turn 4 set moderate. Turn 8 accepted Avalon and gave 4 people, 4 nights, Saturday. Rule state is supported, so it is kept.\", \"area\": \"north\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": \"avalon\", \"bookday\": \"saturday\", \"bookpeople\": \"4\", \"bookstay\": \"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north, stars 4, and generic 'hotel' (no type). Turn 4 set moderate. Turn 8 accepted Avalon and gave 4 people, 4 nights, Saturday. Rule state is supported, so it is kept.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSyggKEAgkGAI4AUIIdGhpbmtpbmcSDOrhON4A0ZQwmQH/HRoMo0neiNm1VJ1MoLWeIjDOdXxJ7r3Jb/VWZPrEwxvRoo+Gh07GGLDmzusCjjMWqRip7vtHrF2Alo0TGx+5bpQq5wcWbKNvHSt0XqGpUQlYAb/jQ0lnOl5tpBOIkMngLHp6Ci419+/pGTYbvSzLcKbmORYpQ6ax4yhe3cZFUUI6Jsu3f2MRxGXYvNoRsv1bUzmHlZHinIJL/67cPwqULoFgJJJJyzYydJqBYTXSo8XTfgPtMSiwA4LgchgIcfIt4k0bi5RBLlQSn5BP9dNbEwsmhhWV6Uwvn7LNyrutBO9Fc/snGcAifmXtIAYCCmq2NiKKtprNALc8okhjoV/i0KK/veplq6q3kmpfh1Y0nV4WSUhPsl14/4W/BlraI/ROt8Pr6gONY5Z0FA1DMq7gZgjfISFF4Gfv10h/kvierPLIJvhKV1M19jT/vfFRdRvKdd3xsES0ZtKxPCkf2ksi+VgYUX82nkWizfr1vvZoUJTA25Nv400puZkjwu1bwrNZJCexVmT64nX9+7GXm3mzJSMjc9L2WTA6nWmrQJpOCYPga8z55an2UcaYJgFdPUQ9w8ru8RZULYArEzdkEs/thY26bAlBoYVB0Ei9u0PrCRo0JfSZRINnnxNKnSyUQhJPuZ1WYsjrw5vt9snn7UHE8OuzUux/ol80sU5lglshSGW0RgPrxpEwn6ewGobcndvAT8LqVSZFCXSgKfilbEX6VNOLTFNUzwEFbH3Jn/aDbfQ21ovmWzp7QuUaqe7PqxAmO4koewEtsSW9ks5FUE2miP6uR4WEnOFZDgHbEJbDZS6nzV3K+GU9puAcuMX7oLJntMMESu/rafkbosiuYJOvmh1hcJq8wIchUqpfqI8fQIPDCXfAla9gSJH04bQln6FftdP+dYxqSx8xd5JBq3iPO9kr5kaQ868BsrfZIxHBQrhMt6ycsPILdxEMFMk0Sp5wDsPUWoW2LcBj/x1LZAiiNjig88Vq7iNHqF1e7xVTu6mm/W/bmYU88VgPUmMf66dtJv7yN4B7c/eh1jbVx6iSc38ru78U11jMWvc2/zUTjXwdmkWqgFWhoFZfF/YGB0B1gmYmBlh8VUZqvpFbBJGrARlGKmPFxrEOZRePSrGVyGgcV7gIRsqqO5cJ1N8+AhHI9VZYynBbw7Fs8Rdlx3A4gpExAJROegww+BXIX+z7JsB/scCWzxMGIh31ekRiz5frp55OdWIhz0aF/svfmnqjbKSLbE28oIxeDqH2ZSlI2g0Y1Qz3aUOYroonBWrIW6tcKjYWlbiGHD9ttATHRT4fRuK/J40lUURjU8csG4mCdkMNekgnWCnd7JdWmQyfdF9RrmNSEQulN3vSXz4A6lDAqBVFpOyGVDxUmeuuzaIzCo/PeLNuFYqprs8CR5xkLgbJ5f+scnicW+YfzRIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set area north, stars 4, and generic 'hotel' (no type). Turn 4 set moderate. Turn 8 accepted Avalon and gave 4 people, 4 nights, Saturday. Rule state is supported, so it is kept.\", \"area\": \"north\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": \"avalon\", \"bookday\": \"saturday\", \"bookpeople\": \"4\", \"bookstay\": \"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 512,
+  "out": 353,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000372,
+ "latency_ms": 2094
+}

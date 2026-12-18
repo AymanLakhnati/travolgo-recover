@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and pricerange cheap; turn 2 asked about free parking (parking yes); turn 4 gave bookday thursday, bookpeople 8, bookstay 2; turn 6 accepted Allenbell (name). Hotel word is generic, so type stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east and pricerange cheap; turn 2 asked about free parking (parking yes); turn 4 gave bookday thursday, bookpeople 8, bookstay 2; turn 6 accepted Allenbell (name). Hotel word is generic, so type stays null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSzgcKEAgkGAI4AUIIdGhpbmtpbmcSDLOZwiKv0UHECQLaUhoMf7FNd8Yi7c0M415fIjCktflrEsP/FVeBqrqey7WP2qJ3fum06vl/DRojT6vQx8C0mxKLfWZd8ZdTGfWbKsUq6wZdADzon6CzrwKvw70gLSwjyRwqXP/6nn9zj/9YfDx/cZH3zt9TGVPWRkYHn2RhmX6T/psciLT5CvddKopqySKHjZnn9//0uesGyIYUiKllDSxlkRuHXgRItUjB2rOXDoIB9KXhutSuqMIBiJO1jyZk1UBnGhvoIiTzGzGXjsHxEfDETmL8JslNcOj5eizE0ynB1vKmARQyMpyuvvVInAzVMg8Aw2r2PR3KGksKESUc9slkBq9fJe4ahqRwMr15KnKmrJDGntgnKfiSQhw/EsZuvZbMFD5NsWLGnfFYD8DgpJQ+whEO3e1oSY03XQ/qPxezjjGrDHLUebn1G0YB9TRdGoVZ65y0Mlf25muEvcUsOk32Dk0mD7h21z+r0geRG9jG1wQ9iHyanaRSS8j271ljLlp1cntQpYHztVC/xqd7IFBbVbMinb+zcQIdSIG6aXnudyqeqtp85aHgWPLi6fDkVbeuMc/HpiyNUkltU/r6MAaD0hB87LQAaj5O/0UvO45yiwF+A7ojphClQb8NlO2OcA/dnvxwrpCA9aCo7SOuKEFmD/ALLoGNrunBDm3DMsPdTqEi5ipHPducRp1Sj/hgM1bJvXYPNlHq0hEPVa9S496FOxLLz1XwtEhoN0DXaVXnh816cL8hIGjee21MMPuiiwIkcGe5YUIDuPaziD9x2KeAOEDIf2IbZFoApCaKAXWD3M3JWeuzwC5RB1+4gBvOmr+3sytBf09BM+Md4D9UtUXUq0W4Z/peQdVnJjK/ee8PfyhCAhC/4kN7uqH18nU7oqHt9D2EasdwlRkHKGIlwNZPfEIoUp0DB2/oO0FPQssDNkkwI0IMwlQ/VGlhaBWt7vybVYoL0x3sWwDTQb5gxHsptSqDCGeFxQvhNOgl8uioPXBv07Yj7uFksiAqBGQAoOt1lBWYBUb/igkss2JIDWMdcmbfMCoR4zeHU4gztTB7DpIOWKyzv3x87N2xm9CoB+k+BURl+K6S5Bp8PYgVGBBwArDM8jK/LEtOEqyG3zOGe4P8r4IcbRSnrrKwqz7/qa7oikn5vMJ+eWEynctamfIFz0JBMTNVOZWoLrC/8uxQjXfaiOrVKjLnP49WwgJO5twpRx7CsiMS/uGot7EcKRafumMCOxaJOpVROjBTnz8AIvktL2fcfrrKjhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and pricerange cheap; turn 2 asked about free parking (parking yes); turn 4 gave bookday thursday, bookpeople 8, bookstay 2; turn 6 accepted Allenbell (name). Hotel word is generic, so type stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 552,
+  "out": 317,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000358,
+ "latency_ms": 2543
+}

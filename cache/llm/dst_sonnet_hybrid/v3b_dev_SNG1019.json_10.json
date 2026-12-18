@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes; moderate price was later changed to cheap in turn 4. Turn 2 set guesthouse and centre. Turns 6 and 8 booked Alexander B&B for 4 people, Thursday, 5 nights.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes; moderate price was later changed to cheap in turn 4. Turn 2 set guesthouse and centre. Turns 6 and 8 booked Alexander B&B for 4 people, Thursday, 5 nights.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "4",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes; moderate price was later changed to cheap in turn 4. Turn 2 set guesthouse and centre. Turns 6 and 8 booked Alexander B&B for 4 people, Thursday, 5 nights.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 701,
+  "out": 178,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003456,
+ "latency_ms": 1914
+}

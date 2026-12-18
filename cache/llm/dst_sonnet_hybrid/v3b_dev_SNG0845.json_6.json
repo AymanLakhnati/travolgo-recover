@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking yes (expensive was later changed). Turn 2 set guesthouse and east. Turn 4 changed price to moderate. Turn 6 set Tuesday, 5 nights, 5 people; 'either of them' is ambiguous so name stays null.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set parking yes (expensive was later changed). Turn 2 set guesthouse and east. Turn 4 changed price to moderate. Turn 6 set Tuesday, 5 nights, 5 people; 'either of them' is ambiguous so name stays null.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking yes (expensive was later changed). Turn 2 set guesthouse and east. Turn 4 changed price to moderate. Turn 6 set Tuesday, 5 nights, 5 people; 'either of them' is ambiguous so name stays null.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 519,
+  "out": 178,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003092,
+ "latency_ms": 2531
+}

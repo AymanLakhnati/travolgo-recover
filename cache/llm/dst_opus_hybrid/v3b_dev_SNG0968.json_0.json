@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants to stay in a hotel that includes free wifi; per the 'hotel should include' convention, type=hotel and internet=yes.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants to stay in a hotel that includes free wifi; per the 'hotel should include' convention, type=hotel and internet=yes.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSiwcKEAgkGAI4AUIIdGhpbmtpbmcSDMR3AmhaCdIQVitUkRoM4u16TXR77nMaTRs7IjAyUFw+/cdjzqxPIOfHrCmH6ZQGpt5AIzxqZ/TiHxn4CDplmR+dbCRlLe8ijekLRpEqqAZhVcFa6QA34YsK+Ag0cBiVKxQrBTU+T0Sb65cbevvsnGfVYBR3+AAsWqPUS2fsq8YzvvyvvGVfwjpJrXcpX0VXjkMcyGfrVkNdAv6Odkt05lBK9LgeCAQg0iDdSHUxrJRX/2KI1MUCepcUsLYVkJALq6P3l7VMDjH/za+KfKRZ3iUXxooJ1Yq/LVDMKjD0/R3PBVthMPl9YBCMPcdHBbekUZe00LALENl1k8hneJs/amWjbmyjaPfztoe1JwjbU41ZRsM5WecRRvJins6Z6dugEZPiFXqNDth8IK/jcETXnVkZ+xRDJNbNlKVTVYvDrrfAzeh2oQZcUG2F4sWjut6ifnul0XzI3ZrIE2kDTnzdgp9uwWqU3WthYSQq8+Lg2kMprOtJakVF/xLohpYxhj7cjdJQSpw0qODZxiP4xXfoTzoBtCYcNd3QPpDz5K2+UbANhsA3Mi+2mpQ7RjvMPr+3BgGd4ipr6J9jjMLnn7JOZKpORqym61Ki0O1M/UJfFteRRUpNA2xceQEpWFFzYH0JkR2Tivnoy6/6IL0y6yV+fSV0O4rVCN8VFYfyUwGp0tXQm1rMqTui+hW87yLFEbaBtaUg2dlEHPMnGaG1A0W4UAQL+x1IPOVBfe3G43WXjO+3WgRxOLG+q8jDx2MOnDRsdmaLWdfbKj3obaUzN3rSU7Fk5K64F/YGZPC+yNYD54nPsNLy0xtOK7r5yrnwpfObpXUSR/8O7EBam88dsrt7xsJ/ujX6ijr3VGAlly96IshghZSYkyw+aIEanqyApWIXF0rqqpesq2T6e+TtauPwGoBv3gP0F9K743B1f18k2MveC8tshzeSY1pddzblMNrtqXd8pm/ovcA9+6Zo4nZ7qNXW8KND16m3dFaIT8MsakUhUSu25rOYJN8nU7MWgOFQ/Eqz0IWaNfZGLQUb4jB2AUBHxp3FX5bZ4ZOA/UmmpHS2kWC71mcRvLe2pfPNfcuo8m71rR7hNouo0jbdiIUweGEapEELGK2OpWdmyLhKH3bIGMxz4pJdJuaxRSTmmB3XAdG9B/ez7tyJryvG3DFe8NMiLPTu3YwtGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants to stay in a hotel that includes free wifi; per the 'hotel should include' convention, type=hotel and internet=yes.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 232,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005691,
+ "latency_ms": 2474
+}

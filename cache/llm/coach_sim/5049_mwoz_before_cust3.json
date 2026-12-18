@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"No that's everything, thanks for your help!\",\"status\":\"booked\"}",
+ "data": {
+  "message": "No that's everything, thanks for your help!",
+  "status": "booked"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"No that's everything, thanks for your help!\",\"status\":\"booked\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1461,
+  "out": 28,
+  "cache_read": 1093,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006623,
+ "latency_ms": 1075
+}

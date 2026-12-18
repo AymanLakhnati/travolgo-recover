@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user set cheap price, north area; 'The hotel should be...' phrasing counts as type hotel per conventions.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user set cheap price, north area; 'The hotel should be...' phrasing counts as type hotel per conventions.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQStQcKEAgkGAI4AUIIdGhpbmtpbmcSDNrnYrSbP3TpmnBxzRoMzQnb74ndCTxtTBQBIjCUeBoAnxxUc3LpoOGFtjKHrtwnQl/+zQyWNubdZgNZMvlSEM/exLLMpnvntChhvcUq0gZlckwjIJXD0ttDkg2534Muf2wbYSnq/waH5NGOjRWqezXAMzUvymYh3Qaa51eiv2RcWLWEvDLACTO8SkXu25wauYK8NkBtxa7xr9sMCLS9DyGcc4oMVaw5/NEzawVyHCvTkKd+rRsyqBUFDEBHXraq/Nb665RNY+qSqDnmu0BtV+UmWxAuCRRz5LQvIIXk4TVhmTSRiijSA3OJ6x4JBcblgnoag42FIeuV9uLRq7my8xYNP2ozE7T8gGANrSBTZiCC45p+R7UG5dnyy4JxyFCGoB2G0kVoWR/4Pvb4hvbfmAwpXa/Jgbo0bKh+DpWMthaIgLyFLvC5mU5Y38vOJsjzdPMmBDFTW9R0admELAwkZLowCRYZZJkalv2FSrhh+T0mlq1PQlwkick6v+6nq6O/9HsSUHRDeV13ateIHoKhVDPPIK5csRQJRLbtdBCIjT2cyYb35STncmz6dsibBzjo0AJt3GgSGud6tbAsltbrAlYa/vvynbRPgn3My8Ldtns35n9v9V0aYHdwc70Q9yEtmWFrii6hsIKUb2K7N7YS4HD+tY7dsvRIOv2KHhsdoxe5W7NrwVY3NAMJHI4wuFTIe7ZPLzchhqS1vKxCLW1QvWzDrtt+HLFjnzTV8Teftpo9txHfg5XbIefr5/XyXBkOAmByRXyMqnF0d2IGSrCm0ry/WXijZf5nGU15FYINwX09BNSfh1HayoQ6gXtj7VW65lCKhGX8QJox80Mu27B7W6g5oF2G5nZfkB7EceD/TK1Yl5iNHLdRTrnMPTeSKcu/1C9ONRn85cx25un6zL0OavWJRwhqc7wTiQFPsAK0B+AyO7e6WVCNk7V76gMASI9oVlWPjGvIyCmUSgvAAhTBw2WBOYtRJDBdgUnNkUeTlzotYYih4eOBHbh0y3ERmhXqJctN8wGqW3fm92kiWBTx6p7d7lAPQutWVny7itbwRlRa0EM1gaZq8pLeZQIyZsAZd+8mrqYIFBnEi4Z8o8fFm7ZBznAwoK5s1/yCbt00z45UZflZhWprkJf9gYiONhWHYZeBGd6/1AHfsgSjbMKHiotxNoRdItxGg9Z+F5SnaGmk782WNLbHBxz9P27hDWTEMHTz64R5o5fSZ26dw8UWqinPGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user set cheap price, north area; 'The hotel should be...' phrasing counts as type hotel per conventions.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 162,
+  "out": 233,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005855,
+ "latency_ms": 3158
+}

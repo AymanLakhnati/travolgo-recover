@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user names the Limehouse hotel, so name is limehouse. The word 'hotel' is used generically, so type stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user names the Limehouse hotel, so name is limehouse. The word 'hotel' is used generically, so type stays null. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user names the Limehouse hotel, so name is limehouse. The word 'hotel' is used generically, so type stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 90,
+  "out": 132,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001774,
+ "latency_ms": 1639
+}

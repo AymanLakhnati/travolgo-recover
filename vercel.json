@@ -3,7 +3,7 @@
   "functions": {
     "api/index.py": {
       "maxDuration": 60,
-      "includeFiles": "{backend/app/**,cache/**,data/travolgo.db,data/eval.json,data/hard_set.json,data/hotels.json,data/live_scenarios.json,data/conversations.json}"
+      "includeFiles": "{backend/app/**,cache/**,data/travolgo.db,data/eval.json,data/hard_set.json,data/hotels.json,data/live_scenarios.json,data/conversations.json,data/dst/**,data/multiwoz_import.json,data/cambridge_hotels.json,data/.aed_converted}"
     }
   },
   "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]

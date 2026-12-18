@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and area east. Turn 2 asked for expensive, but the final turn changed price to cheap. Area was never changed, so east stays.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and area east. Turn 2 asked for expensive, but the final turn changed price to cheap. Area was never changed, so east stays.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and area east. Turn 2 asked for expensive, but the final turn changed price to cheap. Area was never changed, so east stays.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 299,
+  "out": 136,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002232,
+ "latency_ms": 2161
+}

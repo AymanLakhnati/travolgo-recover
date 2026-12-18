@@ -86,3 +86,57 @@ def gold_absent_fill(turns: list, preds: dict) -> dict:
         "per_slot": per_slot,
         "examples": examples,
     }
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Complementary metrics (added for the lab; NOT part of the assessment). Strict JGA above stays the headline.
+
+def slot_prf(turns: list, preds: dict) -> dict:
+    """Turn-level micro precision / recall / F1 over non-empty values.
+
+    A predicted (slot, value) is a true positive when gold has that slot and the value matches a gold alternative.
+    Precision = TP / predicted non-empty slots; recall = TP / gold non-empty slots. Parse failures predict nothing
+    (they cost recall). Same normaliser as the scorer.
+    """
+    tp = n_pred = n_gold = 0
+    for turn in turns:
+        pred = preds[turn["key"]]
+        state = {} if pred is None else normalize_state(pred)
+        correct = score_turn(pred, turn["gold"])
+        for slot in SLOTS:
+            present = gold_present(turn["gold"], slot)
+            n_gold += present
+            n_pred += slot in state
+            tp += present and slot in state and correct[slot]
+    p, r = ratio(tp, n_pred), ratio(tp, n_gold)
+    f1 = 2 * p * r / (p + r) if p and r else 0.0
+    return {"precision": p, "recall": r, "f1": f1, "tp": tp, "predicted": n_pred, "gold": n_gold}
+
+
+def jga_flags_excluding(turns: list, preds: dict, exclude: tuple = ("hotel-type",)) -> dict:
+    """Diagnostic only: joint accuracy over the slots NOT in `exclude` (default: drops the inconsistently
+    annotated hotel-type slot)."""
+    return {t["key"]: float(all(ok for s, ok in score_turn(preds[t["key"]], t["gold"]).items() if s not in exclude))
+            for t in turns}
+
+
+def final_turn_flags(turns: list, preds: dict) -> tuple[list, dict]:
+    """Per dialogue: is the state right (all 10 slots) after the LAST user turn? Returns (last turns, flags) so the
+    dialogue bootstrap can be reused (one turn per dialogue)."""
+    last = {}
+    for t in turns:
+        if t["dialogue_id"] not in last or t["turn_id"] > last[t["dialogue_id"]]["turn_id"]:
+            last[t["dialogue_id"]] = t
+    lt = [last[d] for d in sorted(last)]
+    return lt, jga_flags(lt, preds)
+
+
+def complementary(turns: list, preds: dict) -> dict:
+    """All complementary metrics for one method, with by-dialogue bootstrap CIs."""
+    prf = slot_prf(turns, preds)
+    nt = dialogue_bootstrap(turns, jga_flags_excluding(turns, preds))
+    lt, ff = final_turn_flags(turns, preds)
+    fin = dialogue_bootstrap(lt, ff)
+    return {"slot_precision": prf["precision"], "slot_recall": prf["recall"], "slot_f1": prf["f1"],
+            "jga_no_type": nt["estimate"], "jga_no_type_ci": nt["ci95"],
+            "final_state_acc": fin["estimate"], "final_state_acc_ci": fin["ci95"], "final_state_n": len(lt)}

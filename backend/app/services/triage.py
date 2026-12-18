@@ -22,7 +22,7 @@ Return:
   - arabizi: Arabic or Moroccan Darija written in Latin letters with digits (3afak, bghit, chhal, wakha, salam, mzyan, 9...)
   If the customer mixes languages, choose the one used for most of their messages.
 - intent: a short phrase (max 12 words) describing what they want, e.g. 'beach hotel in Dubai, 3 nights, family of 4'.
-- budget_mad: the customer's stated nightly budget in Moroccan dirhams (MAD) as an integer, or null if none was stated. Convert only if the customer gives an explicit amount in another currency using rough rates (1 USD ~ 10 MAD, 1 EUR ~ 11 MAD, 1 AED ~ 2.7 MAD, 1 TRY ~ 0.3 MAD); otherwise null. A per-stay total must be divided by the number of nights.
+- budget_mad: the customer's stated nightly budget in UAE dirhams (AED; the field name is historical) as an integer, or null if none was stated. Convert only if the customer gives an explicit amount in another currency using rough rates (1 USD ~ 3.67 AED, 1 EUR ~ 4 AED, 1 GBP ~ 4.65 AED, 1 MAD ~ 0.37 AED, 1 TRY ~ 0.11 AED); otherwise null. A per-stay total must be divided by the number of nights.
 """
 
 

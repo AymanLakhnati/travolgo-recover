@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east, price expensive; turn 2 asked wifi and accepted express by holiday inn; turn 4 gave 1 person, monday, 2 days. Type null (generic 'hotel').\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"monday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east, price expensive; turn 2 asked wifi and accepted express by holiday inn; turn 4 gave 1 person, monday, 2 days. Type null (generic 'hotel').",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "monday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east, price expensive; turn 2 asked wifi and accepted express by holiday inn; turn 4 gave 1 person, monday, 2 days. Type null (generic 'hotel').\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"monday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 426,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005451,
+ "latency_ms": 2171
+}

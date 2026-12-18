@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names City Centre North B&B (canonical city centre north b and b). Turn 4 sets bookstay 2 and bookday monday; turn 6 sets bookpeople 4. Rule state is supported by spans; no contradictions.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 names City Centre North B&B (canonical city centre north b and b). Turn 4 sets bookstay 2 and bookday monday; turn 6 sets bookpeople 4. Rule state is supported by spans; no contradictions.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names City Centre North B&B (canonical city centre north b and b). Turn 4 sets bookstay 2 and bookday monday; turn 6 sets bookpeople 4. Rule state is supported by spans; no contradictions.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 419,
+  "out": 165,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000268,
+ "latency_ms": 1465
+}

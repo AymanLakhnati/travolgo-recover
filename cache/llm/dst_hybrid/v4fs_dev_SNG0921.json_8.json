@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking yes and internet yes. Turn 1 set pricerange moderate and area dontcare ('any part of town'). Turn 3 chose Ashley Hotel, which stays focused through the address request. Type stays null since 'hotel' is generic.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set parking yes and internet yes. Turn 1 set pricerange moderate and area dontcare ('any part of town'). Turn 3 chose Ashley Hotel, which stays focused through the address request. Type stays null since 'hotel' is generic.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSwggKEAgkGAI4AUIIdGhpbmtpbmcSDF0OK1DRRU1IwfwgTRoMKgV/RFTiXJWVz+MLIjDl8/zytAuyJOygVP/UCSRqwwf9alOuayUtjECbdQfLkr0piJ8Gc40OVuCWhl07ihIq3wcZ9l5j0lvEYvHu1H+LvPi450fA+T9iyBCNOkE2Pwe8JUYDJjhD2uYE94H+7uVT/Vy10peYC9O/1SwDk9dCBovOE11Imt+8g5/GvZBDgAFiFagwtUFoVCZb2AsXk/iVeP6/Rq486R6VgQFrjEZHn5XtfJ44q23xUMiVBlFtXJgDSyTqxrPTjaJH4Tf+oGaSadYgkpC32SFo+LvXtgsxuW8uWRa7fYqFbPXY5x3Ms49T+VhSfmpmB4LoBHDIJAclUGa3f9/kJBLgJdVqi3w/ptnGzUoyQ+aC1rFXnTit2lkbyA9tkM6BPyvDXTYW9NkVKlzW4RWK+7462CJjKUiWQIydcjHaWusqsCjX/+AjZaDDQw3gMrY0EEP7seIeYz4EqwvoTpYaoh/QuaqWBU/sk/riySYCSkm1lr9oCdMKItEXuqIhswaRiYKG6LLAU1x3hUaeDve2dxVF7BAjkEa7bxuHrU2oBsM6Dpxop9Vq34SKgUefoQchxbdgH0Y4B1CKg20Il1tic3F7LqG6k2lYMcQ2P3iBtsnZu0VgeECyI8iKIm2B5VOTxQN7w7JZIgRiAAPY/pWvSjkERgFzpET88AwiTp9zgnveYecSjz9Fy5lyz77hLxFFg6dzzm9BxiCojMtGlsc0X56tcZ0yC8HPuXI8qjFasqKI/HdnnB1pNl6pwslZSGGo7GmryItfoZMeqIXuztxpJLYCDEizzBuBVc+7RiUGRsW0TvS3Ac63CzU+Khr66tiNbzKI0iMFieUKpaz25XuHXmNLGRPaCHmrbfjDqjfD+YaJm2PPd2LYyVY4bIbp+TQh6I1vg8rpu7IU0cwuyIW+Pz0qivNilGeUQR7H+EtnTdJoBYa8og/LmgqQQtA0p+m4qfiiJwZNXNv4KlurLZyckf0Nfmxn0kkwWyGym4AmVAJN+v2avKE9IU1No8Gw+bHB2tONPGKuAdVKqDY8RI+6rCZEYdcOr67PGm9u5g3tzGm36w8TPk9M0cd6h74+cxIn17fDqKsnWut6r+lRgfBOooi+kgtY9qxFR/3jawFU7LWV4R9hD5i8xY9Y6DqPM7fIf20iz0ciUdlPGmafZuUy7F+bBa7VpTHBKAa8MerERBzbflD21Op2BJ1zuP6ek3IBSXajGq3kcAY08j5pEEwx0f/XwlO6FDka7RICxqm6i5v51+YZue6m1XiMKpU+apZ3qDXTthTxiAhvTrmraBRoogQQ1XnSouWQZ7BRtftx7a4gahBODWi2/t96cdxWhFLUBYymGkBmuA5vsUXldmpF87tVdz8MAItQxNzSl5hnKQWNaD8BjkQqzgpyGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking yes and internet yes. Turn 1 set pricerange moderate and area dontcare ('any part of town'). Turn 3 chose Ashley Hotel, which stays focused through the address request. Type stays null since 'hotel' is generic.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 499,
+  "out": 347,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000367,
+ "latency_ms": 2945
+}

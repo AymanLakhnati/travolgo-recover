@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you need more information?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered every question but never gave a price, dates, or booking offer, so the satisfied customer left with only an address and no booking.\",\"reasoning_steps\":[\"Customer wanted a moderate 2-star hotel with free parking, and later asked about wifi.\",\"The bot suggested the Ashley Hotel and confirmed free wifi and parking, so the rule-engine flag is wrong.\",\"After giving the address, the bot asked about more info instead of quoting a price or offering to book.\",\"There was no objection on price, trust, or payment, so the closest fit is missing information: price and booking were never given.\",\"No price, dates, or nights were quoted, so the measurable lost revenue is 0 MAD.\",\"The customer was satisfied but showed unclear booking intent; a follow-up with price and a booking link might convert.\"]}",
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you need more information?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered every question but never gave a price, dates, or booking offer, so the satisfied customer left with only an address and no booking.\",\"reasoning_steps\":[\"Customer wanted a moderate 2-star hotel with free parking, and later asked about wifi.\",\"The bot suggested the Ashley Hotel and confirmed free wifi and parking, so the rule-engine flag is wrong.\",\"After giving the address, the bot asked about more info instead of quoting a price or offering to book.\",\"There was no objection on price, trust, or payment, so the closest fit is missing information: price and booking were never given.\",\"No price, dates, or nights were quoted, so the measurable lost revenue is 0 AED.\",\"The customer was satisfied but showed unclear booking intent; a follow-up with price and a booking link might convert.\"]}",
  "data": {
   "drop_turn": 8,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "The bot suggested the Ashley Hotel and confirmed free wifi and parking, so the rule-engine flag is wrong.",
    "After giving the address, the bot asked about more info instead of quoting a price or offering to book.",
    "There was no objection on price, trust, or payment, so the closest fit is missing information: price and booking were never given.",
-   "No price, dates, or nights were quoted, so the measurable lost revenue is 0 MAD.",
+   "No price, dates, or nights were quoted, so the measurable lost revenue is 0 AED.",
    "The customer was satisfied but showed unclear booking intent; a follow-up with price and a booking link might convert."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you need more information?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered every question but never gave a price, dates, or booking offer, so the satisfied customer left with only an address and no booking.\",\"reasoning_steps\":[\"Customer wanted a moderate 2-star hotel with free parking, and later asked about wifi.\",\"The bot suggested the Ashley Hotel and confirmed free wifi and parking, so the rule-engine flag is wrong.\",\"After giving the address, the bot asked about more info instead of quoting a price or offering to book.\",\"There was no objection on price, trust, or payment, so the closest fit is missing information: price and booking were never given.\",\"No price, dates, or nights were quoted, so the measurable lost revenue is 0 MAD.\",\"The customer was satisfied but showed unclear booking intent; a follow-up with price and a booking link might convert.\"]}",
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you need more information?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered every question but never gave a price, dates, or booking offer, so the satisfied customer left with only an address and no booking.\",\"reasoning_steps\":[\"Customer wanted a moderate 2-star hotel with free parking, and later asked about wifi.\",\"The bot suggested the Ashley Hotel and confirmed free wifi and parking, so the rule-engine flag is wrong.\",\"After giving the address, the bot asked about more info instead of quoting a price or offering to book.\",\"There was no objection on price, trust, or payment, so the closest fit is missing information: price and booking were never given.\",\"No price, dates, or nights were quoted, so the measurable lost revenue is 0 AED.\",\"The customer was satisfied but showed unclear booking intent; a follow-up with price and a booking link might convert.\"]}",
    "type": "text"
   }
  ],

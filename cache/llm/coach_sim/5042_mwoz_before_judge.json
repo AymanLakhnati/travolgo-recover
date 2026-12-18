@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer never agreed to book El Shaddai or to pay, and left saying they would look elsewhere because it is a guesthouse rather than a hotel.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer never agreed to book El Shaddai or to pay, and left saying they would look elsewhere because it is a guesthouse rather than a hotel."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer never agreed to book El Shaddai or to pay, and left saying they would look elsewhere because it is a guesthouse rather than a hotel.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1098,
+  "out": 67,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005732,
+ "latency_ms": 2359
+}

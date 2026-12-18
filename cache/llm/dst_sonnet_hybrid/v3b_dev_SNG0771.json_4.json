@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south and internet yes (generic 'hotel' leaves type null). Turn 2 asked about the cheap one, so pricerange cheap. Turn 4 booked Rosa's B&B for 5 people. Stars asked about but no value given by user.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":null,\"bookpeople\":\"5\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south and internet yes (generic 'hotel' leaves type null). Turn 2 asked about the cheap one, so pricerange cheap. Turn 4 booked Rosa's B&B for 5 people. Stars asked about but no value given by user.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": null,
+  "bookpeople": "5",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south and internet yes (generic 'hotel' leaves type null). Turn 2 asked about the cheap one, so pricerange cheap. Turn 4 booked Rosa's B&B for 5 people. Stars asked about but no value given by user.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":null,\"bookpeople\":\"5\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 368,
+  "out": 176,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00277,
+ "latency_ms": 1961
+}

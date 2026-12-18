@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants a 3 star hotel in the south. Generic use of 'hotel' is not a type constraint, so type stays null. Rule values for area and stars are supported.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants a 3 star hotel in the south. Generic use of 'hotel' is not a type constraint, so type stays null. Rule values for area and stars are supported.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants a 3 star hotel in the south. Generic use of 'hotel' is not a type constraint, so type stays null. Rule values for area and stars are supported.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 120,
+  "out": 134,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001854,
+ "latency_ms": 1655
+}

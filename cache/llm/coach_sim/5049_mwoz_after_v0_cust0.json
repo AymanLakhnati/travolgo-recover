@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok thanks for letting me know. Since there's no actual hotel in the moderate range I'll just check Hamilton Lodge's details myself and think about it. Not booking today, bye.\",\"status\":\"left\"}",
+ "data": {
+  "message": "Ok thanks for letting me know. Since there's no actual hotel in the moderate range I'll just check Hamilton Lodge's details myself and think about it. Not booking today, bye.",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok thanks for letting me know. Since there's no actual hotel in the moderate range I'll just check Hamilton Lodge's details myself and think about it. Not booking today, bye.\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 650,
+  "out": 74,
+  "cache_read": 1093,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004299,
+ "latency_ms": 1957
+}

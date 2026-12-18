@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Alpha-Milton Guest House. Turn 2 sets booking for 8 people, 5 nights, starting Thursday. Type: guest house is in the name, but the user did not state a type constraint separately; keep rule state.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names Alpha-Milton Guest House. Turn 2 sets booking for 8 people, 5 nights, starting Thursday. Type: guest house is in the name, but the user did not state a type constraint separately; keep rule state.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Alpha-Milton Guest House. Turn 2 sets booking for 8 people, 5 nights, starting Thursday. Type: guest house is in the name, but the user did not state a type constraint separately; keep rule state.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 296,
+  "out": 167,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002536,
+ "latency_ms": 2016
+}

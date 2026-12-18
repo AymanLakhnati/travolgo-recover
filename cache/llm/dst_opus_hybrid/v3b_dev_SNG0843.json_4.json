@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse; turn 2 asked about wifi -> internet yes; turn 4 asks phone for acorn guest house (system proposed) -> name acorn guest house.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse; turn 2 asked about wifi -> internet yes; turn 4 asks phone for acorn guest house (system proposed) -> name acorn guest house.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse; turn 2 asked about wifi -> internet yes; turn 4 asks phone for acorn guest house (system proposed) -> name acorn guest house.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 212,
+  "out": 149,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004375,
+ "latency_ms": 1980
+}

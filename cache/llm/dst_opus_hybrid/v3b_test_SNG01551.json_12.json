@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 8 set stars 3, parking yes; turn 10 area centre; turn 12 booked Gonville Hotel for 8 people, Wednesday, 2 nights (overriding earlier 1 night). Hotel mentions generic, type null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 8 set stars 3, parking yes; turn 10 area centre; turn 12 booked Gonville Hotel for 8 people, Wednesday, 2 nights (overriding earlier 1 night). Hotel mentions generic, type null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": "gonville hotel",
+  "bookday": "wednesday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 8 set stars 3, parking yes; turn 10 area centre; turn 12 booked Gonville Hotel for 8 people, Wednesday, 2 nights (overriding earlier 1 night). Hotel mentions generic, type null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 697,
+  "out": 170,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006735,
+ "latency_ms": 2640
+}

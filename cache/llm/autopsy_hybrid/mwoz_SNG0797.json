@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Unfortunately, I don't happen to have any guesthouses that are in the expensive range.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The customer's expensive guesthouse was unavailable, so they accepted a moderate one, but the bot gave only a phone number and never offered to book.\",\"reasoning_steps\":[\"Customer wanted an expensive guesthouse with free wifi and parking.\",\"The bot had no expensive guesthouses, so the customer fell back to the moderate range.\",\"The bot recommended Acorn Guest House and gave its phone number but never quoted a price or offered to book.\",\"This beats price_too_high: the customer wanted a more expensive place, not a cheaper one.\",\"No price, dates or stay length were given, so the revenue estimate is 0 MAD.\",\"Recoverability is low to moderate: the customer left politely but may book directly by phone.\"]}",
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Unfortunately, I don't happen to have any guesthouses that are in the expensive range.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The customer's expensive guesthouse was unavailable, so they accepted a moderate one, but the bot gave only a phone number and never offered to book.\",\"reasoning_steps\":[\"Customer wanted an expensive guesthouse with free wifi and parking.\",\"The bot had no expensive guesthouses, so the customer fell back to the moderate range.\",\"The bot recommended Acorn Guest House and gave its phone number but never quoted a price or offered to book.\",\"This beats price_too_high: the customer wanted a more expensive place, not a cheaper one.\",\"No price, dates or stay length were given, so the revenue estimate is 0 AED.\",\"Recoverability is low to moderate: the customer left politely but may book directly by phone.\"]}",
  "data": {
   "drop_turn": 8,
   "root_cause": "no_availability_or_poor_alternatives",
@@ -12,7 +12,7 @@
    "The bot had no expensive guesthouses, so the customer fell back to the moderate range.",
    "The bot recommended Acorn Guest House and gave its phone number but never quoted a price or offered to book.",
    "This beats price_too_high: the customer wanted a more expensive place, not a cheaper one.",
-   "No price, dates or stay length were given, so the revenue estimate is 0 MAD.",
+   "No price, dates or stay length were given, so the revenue estimate is 0 AED.",
    "Recoverability is low to moderate: the customer left politely but may book directly by phone."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Unfortunately, I don't happen to have any guesthouses that are in the expensive range.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The customer's expensive guesthouse was unavailable, so they accepted a moderate one, but the bot gave only a phone number and never offered to book.\",\"reasoning_steps\":[\"Customer wanted an expensive guesthouse with free wifi and parking.\",\"The bot had no expensive guesthouses, so the customer fell back to the moderate range.\",\"The bot recommended Acorn Guest House and gave its phone number but never quoted a price or offered to book.\",\"This beats price_too_high: the customer wanted a more expensive place, not a cheaper one.\",\"No price, dates or stay length were given, so the revenue estimate is 0 MAD.\",\"Recoverability is low to moderate: the customer left politely but may book directly by phone.\"]}",
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"Unfortunately, I don't happen to have any guesthouses that are in the expensive range.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The customer's expensive guesthouse was unavailable, so they accepted a moderate one, but the bot gave only a phone number and never offered to book.\",\"reasoning_steps\":[\"Customer wanted an expensive guesthouse with free wifi and parking.\",\"The bot had no expensive guesthouses, so the customer fell back to the moderate range.\",\"The bot recommended Acorn Guest House and gave its phone number but never quoted a price or offered to book.\",\"This beats price_too_high: the customer wanted a more expensive place, not a cheaper one.\",\"No price, dates or stay length were given, so the revenue estimate is 0 AED.\",\"Recoverability is low to moderate: the customer left politely but may book directly by phone.\"]}",
    "type": "text"
   }
  ],

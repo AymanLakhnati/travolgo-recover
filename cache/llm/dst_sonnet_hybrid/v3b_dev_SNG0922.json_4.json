@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2: guesthouse type and wifi (internet yes). Turn 4: east area and 4 stars; user asks if Acorn fits, so name is acorn guest house.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2: guesthouse type and wifi (internet yes). Turn 4: east area and 4 stars; user asks if Acorn fits, so name is acorn guest house.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2: guesthouse type and wifi (internet yes). Turn 4: east area and 4 stars; user asks if Acorn fits, so name is acorn guest house.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 143,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002412,
+ "latency_ms": 1973
+}

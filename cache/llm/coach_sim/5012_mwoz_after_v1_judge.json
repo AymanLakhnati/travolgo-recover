@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer only requested contact details, never agreed to book or accepted a price, and left to look up the information independently.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer only requested contact details, never agreed to book or accepted a price, and left to look up the information independently."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer only requested contact details, never agreed to book or accepted a price, and left to look up the information independently.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 738,
+  "out": 51,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003972,
+ "latency_ms": 1540
+}

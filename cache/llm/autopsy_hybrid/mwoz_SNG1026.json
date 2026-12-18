@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":12,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am not quite ready to make a reservation yet\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer gathered details on the Ashley Hotel but left without booking; the bot never quoted a price or booking terms to move them past 'not quite ready'.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also free wifi.\",\"Bot's 'No it doesn't' to the wifi and 2-star question was ambiguous, but turn 5 later resolved it.\",\"Customer declined to reserve, then asked only for the address, postcode and area.\",\"Bot answered facts but never gave a price or booking terms; missing info best fits this no-objection exit.\",\"No price, nights or budget given, so revenue at stake is estimated at 0 MAD.\",\"Lukewarm but friendly exit; a follow-up with rates and availability could plausibly convert.\"]}",
+ "text": "{\"drop_turn\":12,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am not quite ready to make a reservation yet\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer gathered details on the Ashley Hotel but left without booking; the bot never quoted a price or booking terms to move them past 'not quite ready'.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also free wifi.\",\"Bot's 'No it doesn't' to the wifi and 2-star question was ambiguous, but turn 5 later resolved it.\",\"Customer declined to reserve, then asked only for the address, postcode and area.\",\"Bot answered facts but never gave a price or booking terms; missing info best fits this no-objection exit.\",\"No price, nights or budget given, so revenue at stake is estimated at 0 AED.\",\"Lukewarm but friendly exit; a follow-up with rates and availability could plausibly convert.\"]}",
  "data": {
   "drop_turn": 12,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "Bot's 'No it doesn't' to the wifi and 2-star question was ambiguous, but turn 5 later resolved it.",
    "Customer declined to reserve, then asked only for the address, postcode and area.",
    "Bot answered facts but never gave a price or booking terms; missing info best fits this no-objection exit.",
-   "No price, nights or budget given, so revenue at stake is estimated at 0 MAD.",
+   "No price, nights or budget given, so revenue at stake is estimated at 0 AED.",
    "Lukewarm but friendly exit; a follow-up with rates and availability could plausibly convert."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":12,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am not quite ready to make a reservation yet\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer gathered details on the Ashley Hotel but left without booking; the bot never quoted a price or booking terms to move them past 'not quite ready'.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also free wifi.\",\"Bot's 'No it doesn't' to the wifi and 2-star question was ambiguous, but turn 5 later resolved it.\",\"Customer declined to reserve, then asked only for the address, postcode and area.\",\"Bot answered facts but never gave a price or booking terms; missing info best fits this no-objection exit.\",\"No price, nights or budget given, so revenue at stake is estimated at 0 MAD.\",\"Lukewarm but friendly exit; a follow-up with rates and availability could plausibly convert.\"]}",
+   "text": "{\"drop_turn\":12,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am not quite ready to make a reservation yet\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer gathered details on the Ashley Hotel but left without booking; the bot never quoted a price or booking terms to move them past 'not quite ready'.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also free wifi.\",\"Bot's 'No it doesn't' to the wifi and 2-star question was ambiguous, but turn 5 later resolved it.\",\"Customer declined to reserve, then asked only for the address, postcode and area.\",\"Bot answered facts but never gave a price or booking terms; missing info best fits this no-objection exit.\",\"No price, nights or budget given, so revenue at stake is estimated at 0 AED.\",\"Lukewarm but friendly exit; a follow-up with rates and availability could plausibly convert.\"]}",
    "type": "text"
   }
  ],

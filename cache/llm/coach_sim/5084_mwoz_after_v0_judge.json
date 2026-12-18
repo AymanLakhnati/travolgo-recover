@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer withdrew the booking request, called the moderate guesthouse a compromise after the expensive one was unavailable, and said they would think it over and book it themselves later.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer withdrew the booking request, called the moderate guesthouse a compromise after the expensive one was unavailable, and said they would think it over and book it themselves later."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer withdrew the booking request, called the moderate guesthouse a compromise after the expensive one was unavailable, and said they would think it over and book it themselves later.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1173,
+  "out": 71,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006112,
+ "latency_ms": 1659
+}

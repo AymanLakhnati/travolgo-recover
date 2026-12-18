@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0/2 set parking yes; turn 2 guesthouse; final turn switches to a hotel (contrast with guesthouse after system's offer) with 4 stars.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0/2 set parking yes; turn 2 guesthouse; final turn switches to a hotel (contrast with guesthouse after system's offer) with 4 stars.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSuAcKEAgkGAI4AUIIdGhpbmtpbmcSDJFlBz02uBYaH1wGThoMGN08RJA1L8RWluMMIjADC5JU48eXawVzpyT/P1pd5+yQN9rgfNCn1V03pFABkCZQWxLwabOX0IqFbRrw0ecq1QbuHWtAYoji3BdfgDr7y+cAaoe2ByaSzNQUZSeWAJoxyXkjdBraEu41Y/Qybdfe8j6E61FFMKxpI+vKF9cnzj+xUm1vQkWhMLNehdcgVb8q23QL8+WVP3ZGQ3ewwZiicumaXwwl/t0ZicGaFmwQlLyR5hpcZZ5HFgA95O4yDgMN93V/fuyS1Myg74BkqqOl2TmTjxWJ9pY2VqUNktNgY8xlk4BD34Sm6bj4zvQ+eEcL9kfbVYWO9sqOHLXnL6DQRWXcY1CqYR0EfNw3EqJ4G1HXTE80LlJp+nxKVfyN6CaeLEgwbWBuzUe+Aj9vFwJ3ofyeaHWn/Arshm2/MzTRFjpeEWuOdV7MGY5CxPtpx8x0xb+G7v0GWc3WWVN1TVDTbDMZBkfFKk9fDMqy4I/rCkRKjP8/T1RNRnNTYE8GqWeCujkDUzpU9DTnzIt+hnEdsQAvxlJqbkLQcrhXYYO7wAaGN2xJ2xt0D5vo+xIZBB/d9/YZjNGH3XdOdI4jIX/U4K+dootf+OBptluLjI7U0xqnpiCWM/ATIYHyYeA5hod+oJ+Zp/6p0bCX/+47il13p6/Nyf2BN4FNHZAIjsicIZFN4TUbSMUl9x0m+Mfwu/wg/K+zh/c6p9C0P4uWiBWvGaB0Xs9hMrtao3I+q/auKHdftEvCtewwreqSDcSHA8e8hkblOpZ/pFPETq1KF8J6iD09AiTMJHamtlXzCjQ+uedm1wgbxPwrWpwp+oDMkkrj9aZOGU0waobCjqS9T7Q1Ej8GGgRUvZD/olYN4vkOJPmZHnQlgDrt51oiutHhCsclNEa+MO6VyiYwWPuackcCGbpXyjkItXgRFuweR1XM4CYISP3KQeF4cHirMPxtDYmAR+MdSSPAfFAPjFX6OpfqT5InEuC9ZkZV6n/0eXs+LhQ0brG6RdIUAmsThpqWzAPrbKNKXO0uQfMfw/1HC/CYk/rMYxBdGvtgZXXMRJV3BkbetZM8KmT0iRzxbp87HYeyyOIlzqk/yZywh7yA+da2lPUCjm1NP8fCjgGITBSI/CwZB7vcrGUMxA8EtLDnVACoVfh1wjlK0/KbOZSaN0BbK73ZJAKAzSaUX3qzp7woPbXtMGht8fllmmp8mGara8hoL9/sV80IGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0/2 set parking yes; turn 2 guesthouse; final turn switches to a hotel (contrast with guesthouse after system's offer) with 4 stars.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 317,
+  "out": 269,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007195,
+ "latency_ms": 3014
+}

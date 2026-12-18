@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes, pricerange cheap, type hotel ('the hotel should include'). Turn 2 declined booking and asked about free parking, so parking is yes. Name is left null because the user did not go ahead with the proposed hotel.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes, pricerange cheap, type hotel ('the hotel should include'). Turn 2 declined booking and asked about free parking, so parking is yes. Name is left null because the user did not go ahead with the proposed hotel.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQStgcKEAgkGAI4AUIIdGhpbmtpbmcSDAefGbmXxl+28gL3bhoMnxTp/C7oTG/N43K1IjCwni1OxvW7nVceoguuCX94wcEDAjV221M7FKpLiZ9zoRnrHIMhOVedZOPpACG9D2Iq0wYoj4a6Th98yGtNeoaS6X3/JgqyalchGI+B3YW7yfb4DKQap26xgNLOmiDr0qMUP7pCjWZm5LKi93MnwR7HCO22taE5B6Z8cP6tc3LGyb+MWzpNTw0jLWDFSz5wK0vAjkmroVB3pXB0nvhXmaWjGU3UoMBGB73/DVkR4Md5mHSvIUG3/MSPLepap3+Wl0uthyjFtErbvwgv3idHSzAbpJZ5lP33hJLm8JaK4rP7yfX5sMI6+51/33RoHDtBGCLSadnWAnHq3MGiCriKeHoF8KYUQDi/KMXHSE5Sr9jDeJV+llkfz2yawz8fl7LKZ/YojK33EUmCbPiBTH8jrsPNJO3mQcufa7fiTsoUVChtkzyTKItLnWNPLwhESNp0aBTBzFTNH6LrNEtqoHyh5z0Vxc3dFhWyGRFaNBQRlsol7ATbQUJ2BEabZmtLhE2F27yIQE3Nqt0AiNUFK+Moeov93AN8m9xrDs79NDXhPfa4wEo8jv6Q1zfujOTtnSkVuYtuLaS9qp+ZVw/ANLua+kpoAgf+PqXD4NBCrl+RDFshXJ0RrViS/2jEPzUO2VJGE0JgzooV4qqKYCvaKjjUjNIDoKm7E8b7r1E2Sa7Sh/HF+KL7k1eiBOvalkVwIxsDhr+YBUMaliXw3Asdnx8P4KbtmWs7x6CPZxmcBx2dcRPh+YtCo4XVOGcK77zR7uce9JCXHzbs70HV8413zrF152j1cPSqRE+MqL9bCXT2qAEDxZJoYr3nDc6d5RY9tOKUekpkg5bqLCwu9cdgAsZNo/uvo57RAQocPjlySW/ozTIBR93008MY0IbRv2/uy0juV3h597JiL1zfXNKgxHTVsQmGmS1XBPOQfmKdebKjfgMkObk3g55cfRTHNywdcdRKUESLRJap9nhlCBUD3xIf8/wvzbPNSvQb+J3P10fF8zejz1RFvQ8WgbTpgHAVjEx8PUQ60RFBJs9U9JXidNEE+U92efLTPmhJ0S3nrZoy+bZiqZX12oVK4c4SUjGj9dzp9UqJtpe3etX+iDHckqho4iIK6vhgh1HicycLS9rtiMvhTEX0v7R6pHRdV3yhyrNm6lgT+EQXXCTIqaMZr++ruf537DCYzsfHCsS3QYIj0ynaK6naoRDquhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes, pricerange cheap, type hotel ('the hotel should include'). Turn 2 declined booking and asked about free parking, so parking is yes. Name is left null because the user did not go ahead with the proposed hotel.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 284,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007255,
+ "latency_ms": 3535
+}

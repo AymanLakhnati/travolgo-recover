@@ -1,0 +1,48 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQS8gUKEAgkGAI4AUIIdGhpbmtpbmcSDFyQjO5S5KvxGZDPQBoMCzT0/W9GbpZDZlPBIjBLf/4qTPa1mq87w2gZnBihOnf5TqNeDuE0Rbhbhzg3L/8bUIyuN4nObIuOZNG3DIwqjwW7AM3FEfzgS6r4WId8Rn5a7Rz8dujK0pPTW+S/V0GPakwlY6Ez5HHk5MZzCwU1LLFgfvkuMLDyEp0DoD5fAjn+DwRe1fqZkjkJxTSn/jd8rNGSKlYzXSAq0y7gsYhG3s2QHwba7p+1XT9BxctenrhMPE8zLAR+XToiMHPwLfWCEx8Jz1O6XF25AKGYDt1yNr3lu0AatIonCi8xeby8GTNEgOPzyS/wEguFfyuScsOwCWA+7HYlC0qSHAHcrY7T1N7OTHXN/ts2E4d53TiFlVFiQh2Ci7do6Cv7ysMyrPJWx40VYA0CBt52zBWsr+JzPRXz6maFkdyR80UErjncqk9PUFEunpoUjUNbLmAbLMxdsyTth4s3E8rassx1pZGD45UhzIBxZqwiYdSdBTwXAtNsh0CmR3/y+uLM12eX+07cJMyqhYiJ9+G+JSsyjDhuJfUERldnTPsLbFgGyBg+QEtNjCRYmpI7cCAorrp/umyDQt8b22FvC2qiWTQwSiJ5yPRTYlNO8Iak1T353E4VqSw0J/k9FUZpdIgL+NmovB8NVcubW/oIN0fy1eC9QfViTA2yoAvypmbHIlTM9Qsv/rdcchuml8ByjZCdfxzWOv4dKF3+HxeptQF785ynzyOFI/DVrC+etGYESIJvj19nl9iQUJdaQufnugkGNf4VDLDOEyuD0j2Og/vGyCiVVYHcSiYvoPMSXcZX2D94QQrorJJmETXSWUfrbHWPBzCDipj+2a0LfA9yeKU2LIJVXokTuDACSmQtUwLjYAl5VClvV0FXHPw1aU+h5ITrJxri20nq3tzGUXRo9AqFDCTd6j97RhsU3V8OCYbZD2sMlGV2mhc1SELq+wRtQh+hpeMb0UXDGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_014A5Baar8PTBHmzgZZFq7rt",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9002,
+    "check_in": "2027-03-05",
+    "check_out": "2027-03-07"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01KbvQ87oP1j63CSjcfG9WMM",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "north",
+    "type": "guesthouse",
+    "min_stars": 4,
+    "limit": 5
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 531,
+  "out": 305,
+  "cache_read": 1450,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008514,
+ "latency_ms": 3271
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 'five starts hotel' is a typo for five stars, so stars=5; 'the hotel should include free wifi' gives type=hotel and internet=yes.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"5\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: 'five starts hotel' is a typo for five stars, so stars=5; 'the hotel should include free wifi' gives type=hotel and internet=yes.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "5",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpgYKEAgkGAI4AUIIdGhpbmtpbmcSDMhegddcs/g+pQv8QRoM/GYnvlSKJFoIkJocIjCBxwX6XU+Rw5mP3z5Y15Gbo6PKDTqWDPSbePlnaddnikOABFfUF59LQw6YyjKZOKYqwwXbsC0cEfWSfH8bx6whZVn4NSSO8FiId88VLl6oTSyKHs1HVghXdEE48aEem8mgIk3Y3+uoKlKj/eTkpqRwRT3W3/DMqrY1lbm1T+7LCG4AYSpWPR6zkZqoW2Y2H0XBHUcftWloLsHKsSgA6t1Id+fI8K+JhBIKfCbhVJOTQF9gQqq0bGumd8lU98wbLCUpUYywYEX8hPRfrlvmjKxxuxmtGWYCawpRAlacAlC3QI9dARZKqT295M8lWnljWhyi4BNXDpSgZBFXZFBk+0LKVD74rVq6t2ceP3wFT/JyKMCnihr3+RKUfckWdMcfhH3tIko668G0YlVmP6BH1tjjL4uCksy11taywJyDya7a2sSylz+OxyH2WhaJhdcphFu8HxjWJ7egpAFrZUMPcIZCrr6E0IxBCxB7aIRyQBvN2JO4Q+BQX2TjciG4ACPpcok+wyMe6IjzRYwcpL3lA3enb/zRFl9DEAp3868aCl4jEPgm4n6JYU4IWMmpnt7aDZqN75kj2SbNPftIEwBfB6f2jFAeT8gePJ5DCfV+1+dHYB4sV2fh0/dgzX4uD3QJa948HXqUkgO/2hhuhFalJ2QQIFdBpHSKc0gbCCywokKPqDmRqNAFRWTVkwjv0by8FsbPN1Bk6X/a9NXLR2L+lfW+aJ/RIgUcMtFAOH2K+84XkPRe62k3DkN0DTyFiyRJ1oSy4u3OewPUPG7nWraNNuR2cKzXjYSMBVXqb/4yM4tTT9abUNAmkExEDQJWDLN+ZOR08wOeIVfsBEt3LvZDXbGJdZG9RRNmn+tDqkhxd/6VScsUk9Xj6ZN9wA1PRVbAxvvWuVOwEkODCANtDX7rC0Njy3qI4EijoHJKpKVphhklqNlhMjl6m3cSk7ZD6PbDl9yLIJnFUCGhxDsxqT3CxorZcY39XkqxLF5wwZx3hMqmgg6Sypfe1RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: 'five starts hotel' is a typo for five stars, so stars=5; 'the hotel should include free wifi' gives type=hotel and internet=yes.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"5\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 133,
+  "out": 211,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005299,
+ "latency_ms": 3521
+}

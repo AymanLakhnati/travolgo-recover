@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: parking yes; 'hotel' generic so type null. Turn 2: area dontcare, pricerange moderate.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: parking yes; 'hotel' generic so type null. Turn 2: area dontcare, pricerange moderate.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: parking yes; 'hotel' generic so type null. Turn 2: area dontcare, pricerange moderate.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 213,
+  "out": 124,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003879,
+ "latency_ms": 1865
+}

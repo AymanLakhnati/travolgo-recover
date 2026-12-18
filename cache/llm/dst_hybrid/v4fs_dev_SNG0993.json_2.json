@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set pricerange cheap and internet yes (free wifi). Turn 2 set stars 2. 'Hotel' is generic here, not an insistence, so type stays null.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": null, \"stars\": \"2\", \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap and internet yes (free wifi). Turn 2 set stars 2. 'Hotel' is generic here, not an insistence, so type stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS2QYKEAgkGAI4AUIIdGhpbmtpbmcSDDWc/k3XRKFY04WrkxoM1YqQiKUEZS+a5Dd0IjC8IY/sEqDZ4+m5fvi4iFFO441U7rnPFwUY7ayTY7qmFEeSvFiUHfTl8iMmUzfTAF0q9gWDtbNF9T71cY0ERA/vqMKeYQDKJVYAdlTySzncwz0JHgUYHzT7p40eAHpFPczFJCtYx9RKIjcWCOqvF9Msdhu0IqZSw8iCIlHJQ82s763GbY9qdO7VUiCtGP36UnljXhiYNCiA3JzcPRIDyZfWutAv5Vxwfk9TyEqpDTcr4/nUf3JeHpRm4l91dYoaV8xIbI5Lj5HfeMExZd1+4yc9zIo1h8o08rX2zlgC6Aj/F/qRO4jK9FP0qDAzb1Z/a9ZARjWkLT0b/anhEfctH5ZoLYQd4b2pDF+80LwdmW4pUjdSB6PfSGQnZcXoHGSoGe6xlWGHmkm2mryPrQFVIgtqEXeXfhC3pKNnJzKO6ZmRqU4HaiSrFzhJMU+RuIwK+6JSWEpwwbGwmkmDwDW0KmX28Fi5MSpcS3AdnqOEEmHLLazItHlerbbuJx7diNmZxdPDL9+uz3BtHzueIVwJwctFF8Xv81MMLUXUQAnLanfZvP3yhGzI2f+Ct2htOyhbZzfNU1JIKFGc5bSi5MjoSUXCx7i/gt+UWASd4LJXp7GOcl+I/Y9aneco7R2mROt3Ww8mV3bccEKJGXCsYqTlh5Q5LFw1NF6wTQi2UmoApMYnkxFVrcotyztbs+PyM24VItxWbZPRpTUhs9LDAizC94laCm3SUvFH1WYmPaBjndUbqLLrktyqshKtg8hfR6Ld5xqexkzbRIBQ19uEPKEpD7ndC0iIh2Jy+61DqQBGGhQ8ERKTStF98wPWzFtH/kH7q5IIeGVx22Xp5AHVICdkJvrFQS8+8CQ9pMt/i3dP/J8CHWT3AKlykyztCuCikBUPzextaqU23LYNkE6W2K0rZuF7YZ9yjFwJZm1CM3aGYrmojzLSv+jmZ9PcXPJTs/rKwSIpy16qWoXNr65mfJnTHIcV21g6Ty/TDoKJgugUd9gQ1PzDAyl7tTvg/FuSOfw3YQSUoLRgYwgr8snI//+e5nglrBpYVKfa5wHL1sb7ub7MrLXDxmFnUU4/WBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set pricerange cheap and internet yes (free wifi). Turn 2 set stars 2. 'Hotel' is generic here, not an insistence, so type stays null.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": null, \"stars\": \"2\", \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 209,
+  "out": 229,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000279,
+ "latency_ms": 1652
+}

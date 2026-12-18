@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 4 stars, free parking. Turn 2: moderate, centre. Turn 4: area changed to north.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: 4 stars, free parking. Turn 2: moderate, centre. Turn 4: area changed to north.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: 4 stars, free parking. Turn 2: moderate, centre. Turn 4: area changed to north.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 337,
+  "out": 119,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004275,
+ "latency_ms": 2071
+}

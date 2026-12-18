@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants an expensive hotel (generic 'hotel', so type stays null) and says free parking is not required, so parking is dontcare.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants an expensive hotel (generic 'hotel', so type stays null) and says free parking is not required, so parking is dontcare.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants an expensive hotel (generic 'hotel', so type stays null) and says free parking is not required, so parking is dontcare.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 134,
+  "out": 129,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001832,
+ "latency_ms": 1919
+}

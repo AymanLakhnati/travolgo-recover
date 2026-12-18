@@ -3,13 +3,13 @@ from sqlmodel import Session
 from ..db import get_session
 from ..schemas import CostSummary, Overview
 from ..services import overview as svc
-from ..services.datasets import DATASET_PATTERN
+from ..services.datasets import DATASET_PATTERN, DEFAULT_DATASET
 
 router = APIRouter(tags=["overview"])
 
 
 @router.get("/overview", response_model=Overview)
-def overview(dataset: str = Query("synthetic", pattern=DATASET_PATTERN), session: Session = Depends(get_session)) -> Overview:
+def overview(dataset: str = Query(DEFAULT_DATASET, pattern=DATASET_PATTERN), session: Session = Depends(get_session)) -> Overview:
     return svc.build_overview(session, dataset)
 
 

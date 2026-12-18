@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd like to find out about the Limehouse hotel.\",\"lost_revenue_mad\":0,\"recoverability\":10,\"summary\":\"No real failure: the customer only wanted information about the Limehouse, was satisfied, and left without showing booking intent or giving dates or a price.\",\"reasoning_steps\":[\"The customer asked only for general information about the Limehouse hotel, with no dates, guests or budget.\",\"The bot gave a brief description (moderately priced guesthouse, north side) and offered more information.\",\"The customer said all their questions were answered and politely said goodbye.\",\"No objection on price, payment, trust or language; missing_info fits loosely because the chat stayed informational.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Recoverability is low: the customer had no visible intent to book and left satisfied.\"]}",
+ "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd like to find out about the Limehouse hotel.\",\"lost_revenue_mad\":0,\"recoverability\":10,\"summary\":\"No real failure: the customer only wanted information about the Limehouse, was satisfied, and left without showing booking intent or giving dates or a price.\",\"reasoning_steps\":[\"The customer asked only for general information about the Limehouse hotel, with no dates, guests or budget.\",\"The bot gave a brief description (moderately priced guesthouse, north side) and offered more information.\",\"The customer said all their questions were answered and politely said goodbye.\",\"No objection on price, payment, trust or language; missing_info fits loosely because the chat stayed informational.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.\",\"Recoverability is low: the customer had no visible intent to book and left satisfied.\"]}",
  "data": {
   "drop_turn": 2,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "The bot gave a brief description (moderately priced guesthouse, north side) and offered more information.",
    "The customer said all their questions were answered and politely said goodbye.",
    "No objection on price, payment, trust or language; missing_info fits loosely because the chat stayed informational.",
-   "No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.",
+   "No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.",
    "Recoverability is low: the customer had no visible intent to book and left satisfied."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd like to find out about the Limehouse hotel.\",\"lost_revenue_mad\":0,\"recoverability\":10,\"summary\":\"No real failure: the customer only wanted information about the Limehouse, was satisfied, and left without showing booking intent or giving dates or a price.\",\"reasoning_steps\":[\"The customer asked only for general information about the Limehouse hotel, with no dates, guests or budget.\",\"The bot gave a brief description (moderately priced guesthouse, north side) and offered more information.\",\"The customer said all their questions were answered and politely said goodbye.\",\"No objection on price, payment, trust or language; missing_info fits loosely because the chat stayed informational.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Recoverability is low: the customer had no visible intent to book and left satisfied.\"]}",
+   "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd like to find out about the Limehouse hotel.\",\"lost_revenue_mad\":0,\"recoverability\":10,\"summary\":\"No real failure: the customer only wanted information about the Limehouse, was satisfied, and left without showing booking intent or giving dates or a price.\",\"reasoning_steps\":[\"The customer asked only for general information about the Limehouse hotel, with no dates, guests or budget.\",\"The bot gave a brief description (moderately priced guesthouse, north side) and offered more information.\",\"The customer said all their questions were answered and politely said goodbye.\",\"No objection on price, payment, trust or language; missing_info fits loosely because the chat stayed informational.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.\",\"Recoverability is low: the customer had no visible intent to book and left satisfied.\"]}",
    "type": "text"
   }
  ],

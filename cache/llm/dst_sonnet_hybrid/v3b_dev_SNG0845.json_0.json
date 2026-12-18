@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants an expensive hotel with free parking, so pricerange expensive and parking yes. 'Hotel' is used generically, so the rule engine's type=hotel is removed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants an expensive hotel with free parking, so pricerange expensive and parking yes. 'Hotel' is used generically, so the rule engine's type=hotel is removed.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants an expensive hotel with free parking, so pricerange expensive and parking yes. 'Hotel' is used generically, so the rule engine's type=hotel is removed.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 153,
+  "out": 141,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00199,
+ "latency_ms": 2382
+}

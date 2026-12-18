@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 4 and area north (generic 'hotel', so no type). Price moved from expensive to moderate. The last turn accepted Avalon and gave 4 people, 4 nights, saturday.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and area north (generic 'hotel', so no type). Price moved from expensive to moderate. The last turn accepted Avalon and gave 4 people, 4 nights, saturday.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 4 and area north (generic 'hotel', so no type). Price moved from expensive to moderate. The last turn accepted Avalon and gave 4 people, 4 nights, saturday.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 512,
+  "out": 153,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002828,
+ "latency_ms": 2494
+}

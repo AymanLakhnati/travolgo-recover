@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user names Home from Home; generic 'hotel' not a type constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user names Home from Home; generic 'hotel' not a type constraint.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user names Home from Home; generic 'hotel' not a type constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 101,
+  "out": 106,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005402,
+ "latency_ms": 2662
+}

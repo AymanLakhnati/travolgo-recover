@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area west (generic 'hotel' left as null type). Turn 2 added stars 4 and pricerange moderate.\",\"area\":\"west\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area west (generic 'hotel' left as null type). Turn 2 added stars 4 and pricerange moderate.",
+  "area": "west",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area west (generic 'hotel' left as null type). Turn 2 added stars 4 and pricerange moderate.\",\"area\":\"west\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 214,
+  "out": 121,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006154,
+ "latency_ms": 1965
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: area east, parking yes. Turn2: cheap, guesthouse. Turn4: accepted autumn house, 1 person, 3 nights, thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0: area east, parking yes. Turn2: cheap, guesthouse. Turn4: accepted autumn house, 1 person, 3 nights, thursday.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: area east, parking yes. Turn2: cheap, guesthouse. Turn4: accepted autumn house, 1 person, 3 nights, thursday.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 511,
+  "out": 145,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005491,
+ "latency_ms": 2753
+}

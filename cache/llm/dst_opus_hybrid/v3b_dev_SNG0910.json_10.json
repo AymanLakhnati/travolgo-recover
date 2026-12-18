@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking yes; turn 2 area dontcare and moderate price; turn 6 four stars; turn 8 Wednesday, 4 nights, 4 people; the last turn re-confirms area dontcare. 'Hotel' was used generically, so type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set parking yes; turn 2 area dontcare and moderate price; turn 6 four stars; turn 8 Wednesday, 4 nights, 4 people; the last turn re-confirms area dontcare. 'Hotel' was used generically, so type stays null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS5AcKEAgkGAI4AUIIdGhpbmtpbmcSDCs9mhhZ/ckF+Ar9bBoMbjbqVDOpLgRuXzRjIjCR1uF3YihONTS7sb+aHGsR/PZoycnGIapdRCUIsNzrnHYmZ7JiA3242b92G02frdoqgQc2N8aIHD6dcuiNvNeSC9SvGyxAH3k3g/X/wI/1UqA150ghb2bNC8SgepnjBSpNgKEf84/AvsVIx3KMn92olocxqPKoMYS4aARrwp79GsdFnoKYB9PQSP5OS0rUKiHmgAKGhwsVDSs2OIP2LafYWCEizQB0dxzaIYnazeKGTV3YmIJC/NY8Ccqi3HU2jr1K2Bz0B42lBP0kF3h4tcVmNdhn+rlwMb3W6VvvEojFk3dPIYkjbw5ZT530Xud07fw8rXki50M8+rvEm0X3lsxpNM9tAxcUVz1+/rM6gzLeNf99APR97XzUZSugReuVfLsye6NpM1kk9H7FwjWVI6zf+5kg84TICL0WEBY0Xsdbt1Ic6Qya8Om9aibn8BhgF5vRGVz+E3P1DlU08riTxdZFmIvfvIQ5KdR/O6a2LpgGZRo4yWO4sboZXD3qe+prDnHtSK1cO54AnosXb3fYLFKA+wnX9LuWTMUwjw2N+GTFwm37tTc9u7drsxM7GSWqPpwgZkP/GaWgMhXQxsK8Ht1xSQNgX04YdxJMGZitBJv0IiAekfLXdwL1Vje/teA93VrNmpihdI3EywIF9Xb8VY30pJSqBzNtrJNLlIgBMNs3KTPo26TAE7CcUcD0B7KkPPgvgq//5UFBdjr3D3ygnMhe9hhJCESYGZl2LNWzrB7TwwCgRneZb8n5LLigSt9YQQh9BSoKpKuiDpmw0wsI4w/UxfWmdlEegBL4vDCaqvIPzLXyvqyV9V5Unb4KV59ftxrJVixpoIv3cvbe71YJBvJPy3PsRNTdAmyusmO4ubnaOwjNsyQmi6VZIh6/ozbwdxT9NFm+iuIy8AewaqwMjKzJpcW0Kw7SZyl6eQUPid+uldmLyJO4MKR3etJjpO0HKPI67vTzKzdNYpWgzqWzUFXYvyIkH+fiFrEzsslOsyPuf2mE+rNRWabWVXMWJkfWJGWEMXTO2y6+qWIAMCcccoJQj7rRWkhpZRJU/3E7K83y8LF1c4faJQiy6Ts3yZAuO8AYLYUdwJwFmdsV9rOFtjha1z/q723MN62S2xH5YxiaGmPWmFJdpsynhKLLfc3EogXmQj7FCDmDJxFoKiT6iS143TLep0YyPLYcQwujyK2FUcdmt2c+N3vhyyumzLLW7NZ8YiVioXyKu3rpQ10JKLoCSftLkHdFeHdF7YmEsTSpUPhUqxIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking yes; turn 2 area dontcare and moderate price; turn 6 four stars; turn 8 Wednesday, 4 nights, 4 people; the last turn re-confirms area dontcare. 'Hotel' was used generically, so type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 649,
+  "out": 309,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009323,
+ "latency_ms": 3630
+}

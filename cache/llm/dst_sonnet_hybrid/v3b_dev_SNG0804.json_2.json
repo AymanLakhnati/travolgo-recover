@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 named University Arms Hotel. Turn 2 gave booking details: one person, starting Sunday, 3 nights. System-volunteered facts (centre, 4 stars, expensive, parking, wifi) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 named University Arms Hotel. Turn 2 gave booking details: one person, starting Sunday, 3 nights. System-volunteered facts (centre, 4 stars, expensive, parking, wifi) are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 named University Arms Hotel. Turn 2 gave booking details: one person, starting Sunday, 3 nights. System-volunteered facts (centre, 4 stars, expensive, parking, wifi) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 285,
+  "out": 164,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002484,
+ "latency_ms": 1802
+}

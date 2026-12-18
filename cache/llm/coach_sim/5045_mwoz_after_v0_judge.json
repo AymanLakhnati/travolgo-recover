@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer turned down booking through the bot after it retracted the phone number it had given, and said they would contact the hotel directly instead.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer turned down booking through the bot after it retracted the phone number it had given, and said they would contact the hotel directly instead."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer turned down booking through the bot after it retracted the phone number it had given, and said they would contact the hotel directly instead.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 979,
+  "out": 58,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005076,
+ "latency_ms": 1598
+}

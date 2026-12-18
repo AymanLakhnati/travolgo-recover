@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Home from Home (name). Turn 2 sets bookday monday and bookpeople 8. Turn 4 changes bookstay to 1, replacing earlier 4. Rule state is supported; no contradictions for name or booking slots.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 names Home from Home (name). Turn 2 sets bookday monday and bookpeople 8. Turn 4 changes bookstay to 1, replacing earlier 4. Rule state is supported; no contradictions for name or booking slots.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Home from Home (name). Turn 2 sets bookday monday and bookpeople 8. Turn 4 changes bookstay to 1, replacing earlier 4. Rule state is supported; no contradictions for name or booking slots.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 390,
+  "out": 163,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000264,
+ "latency_ms": 1860
+}

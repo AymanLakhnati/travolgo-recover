@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north; turn 2 set moderate price and wifi; turn 4 chooses hotels over guesthouses, so type hotel.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area north; turn 2 set moderate price and wifi; turn 4 chooses hotels over guesthouses, so type hotel.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDOlSI6eGw69FAqTKgxoMRlqP0Q04A6VrO7V2IjA+w7LM/c5yhhwntN0IZ75RfaAeQpJQzTrdgdnUmLdO2zKroqbX55h5UFIvtUwgQ4YquQXeEX7KF29rp8kWP6rKsiJ3qQe8rBtjymNVaYFQDg/h+So1Fq0Q6+A8v6tHOSHNxxyKPPZzEHI093lgtz7T6v+mnuaknGW+QPA+6neYw5gOb4+CDdahLU7r/ToLmQe9EWUjsVfpQEYmkUcS5zcQAs/f+ynSed+x6L/byD19JloXqYUL90gmY28CRA+k8JoUWG1vBQGJIb7NtbHIzm4n7IzKjnh5iGjNx0SYgbUKsh1/MY5df5nhsA5qezWQF4rmBuYGcZ5odC/4QsuzwIOJpHs6h6HZpI8bxK+hsGwGcSHdNcWW0QbMglGC7L0t648pfdSJklAHJuSfNx/MdDZQWyV1U2wIQgoEzXccwB9o0FPzBfpFARXWHyCXVP3F96txZ3ZdubsxmqXyh1khqQ7uoA0ZMSQtv2zEVC3qAX3f5Nhzgm88zmcTjV9HtgpFaSFanC+SpzOo+jr7CzRcfWFYDxbCB+JfVLrQwzSS0Q1W/6yXzIvL1Xl9fTMfpCUjz1C6bZMnqKv6vr2zlLToOqwThXyWiMGUb6WzbTh6hguvdNiMtTlqz5vwZJFr4WS+p40u/m4f+fEFO9YTsR4ejfdEUYbPihBXLl7EfqrSHMn7CehgIf4NQhVhrcoKzoERqIa4vVLVgfVbdly0hFGx6l5cXPyMbDICzEO+BHOvQnK9fOQ3mKtf38a8C7Vk/cgAH/z4b4h8zrVz0/J7tlzBgo3pZfrVxdlpLgDN01gCZERu+KfBDyinYrkbBCBXfNUgXjOBrXA4bScheMWkyLH42GFA2e9KmoUgjyyOKfP5Ut8fORXiL41cf/zbfWLUq3/qRzvpSoB7CnJ+rO12rwb8X52wBheThEszYhJNMpqM+QgHML8xnIBTtYuZIvTYJQ/RugjCjsOxW+XY1zZSxTP+8dAtok65v+uxS3HQAlduGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north; turn 2 set moderate price and wifi; turn 4 chooses hotels over guesthouses, so type hotel.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 197,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005527,
+ "latency_ms": 2590
+}

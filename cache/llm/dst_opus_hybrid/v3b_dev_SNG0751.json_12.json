@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1-2 expensive guesthouse; turn4 moderate; turn6 east, wifi; turn8-10 accepted carolina, booking details friday/5/4. Last turn declines booking but MultiWOZ keeps values.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn1-2 expensive guesthouse; turn4 moderate; turn6 east, wifi; turn8-10 accepted carolina, booking details friday/5/4. Last turn declines booking but MultiWOZ keeps values.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "4",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1-2 expensive guesthouse; turn4 moderate; turn6 east, wifi; turn8-10 accepted carolina, booking details friday/5/4. Last turn declines booking but MultiWOZ keeps values.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 746,
+  "out": 172,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006971,
+ "latency_ms": 2880
+}

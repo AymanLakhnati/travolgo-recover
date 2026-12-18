@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0: user says cheap price range and east area. Both rule values are supported by spans. No type, stars, parking, internet, name or booking slots mentioned.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0: user says cheap price range and east area. Both rule values are supported by spans. No type, stars, parking, internet, name or booking slots mentioned.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0: user says cheap price range and east area. Both rule values are supported by spans. No type, stars, parking, internet, name or booking slots mentioned.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 132,
+  "out": 132,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000223,
+ "latency_ms": 1541
+}

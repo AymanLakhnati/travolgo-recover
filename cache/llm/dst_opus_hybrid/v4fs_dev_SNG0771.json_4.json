@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: south, wifi (generic hotel, type null). Turn 2: asked about cheap one -> pricerange cheap. Turn 4: accepted Rosa's, 5 people.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":null,\"bookpeople\":\"5\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: south, wifi (generic hotel, type null). Turn 2: asked about cheap one -> pricerange cheap. Turn 4: accepted Rosa's, 5 people.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": null,
+  "bookpeople": "5",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: south, wifi (generic hotel, type null). Turn 2: asked about cheap one -> pricerange cheap. Turn 4: accepted Rosa's, 5 people.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":null,\"bookpeople\":\"5\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 368,
+  "out": 152,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00739,
+ "latency_ms": 2651
+}

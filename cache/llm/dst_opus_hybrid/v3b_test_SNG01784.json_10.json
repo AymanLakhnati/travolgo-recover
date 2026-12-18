@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: moderate, wifi, 'the hotel should include' -> type hotel per guideline. Turn2: parking. Turn4: accepted Lovell Lodge, 1 person, 4 nights. Turn6: day changed to wednesday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lovell lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0: moderate, wifi, 'the hotel should include' -> type hotel per guideline. Turn2: parking. Turn4: accepted Lovell Lodge, 1 person, 4 nights. Turn6: day changed to wednesday.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "lovell lodge",
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: moderate, wifi, 'the hotel should include' -> type hotel per guideline. Turn2: parking. Turn4: accepted Lovell Lodge, 1 person, 4 nights. Turn6: day changed to wednesday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lovell lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 648,
+  "out": 174,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006619,
+ "latency_ms": 2512
+}

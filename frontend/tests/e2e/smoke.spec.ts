@@ -2,149 +2,151 @@ import { test, expect } from "@playwright/test";
 
 test.skip(!!process.env.E2E_REAL, "mock-fixture assertions; real-data spec is real.spec.ts");
 
-test("overview shows KPIs, sankey, heatmap, eval and cost", async ({ page }) => {
+test("overview: real MultiWOZ KPIs in AED, sankey, outcomes, lab spotlight and cost", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByTestId("health-badge")).toContainText(/Demo replay|Live Claude/);
-  await expect(page.getByTestId("kpi-total-value")).toHaveText("300", { timeout: 5000 });
-  await expect(page.getByTestId("kpi-rate-value")).toContainText("65.3%");
-  await expect(page.getByTestId("kpi-lost-value")).toContainText("MAD");
+  await expect(page.getByTestId("overview")).toHaveAttribute("data-dataset", "multiwoz");
+  await expect(page.getByTestId("kpi-total-value")).toHaveText("132", { timeout: 5000 });
+  await expect(page.getByTestId("kpi-rate-value")).toContainText("31.8%");
+  await expect(page.getByTestId("kpi-lost-value")).toContainText("AED");
+  await expect(page.getByTestId("kpi-recov-value")).toContainText("AED");
+  await expect(page.getByTestId("assumed-mark").first()).toBeVisible();
   await expect(page.getByTestId("sankey")).toBeVisible();
-  await expect(page.getByTestId("sankey").locator("text").filter({ hasText: "Price too high" }).first()).toBeVisible();
-  expect(await page.getByTestId("heat-cell").count()).toBeGreaterThanOrEqual(20);
-  await expect(page.getByTestId("eval-card")).toContainText("n=196 on synthetic data");
-  await expect(page.getByTestId("eval-caveat")).toBeVisible();
+  await expect(page.getByTestId("sankey").locator("text").filter({ hasText: "Missing info" }).first()).toBeVisible();
+  await expect(page.getByTestId("outcome-info_only")).toContainText("39");
+  await expect(page.getByTestId("lab-promo")).toBeVisible();
+  await expect(page.getByTestId("lab-method").first()).toBeVisible();
+  await expect(page.getByTestId("eval-card")).toHaveCount(0);
+  await expect(page.getByTestId("dataset-switch")).toHaveCount(0);
   await expect(page.getByTestId("cost-card")).toContainText("US$");
+  await expect(page.locator("body")).not.toContainText(/\bMAD\b|synthetic/i);
 });
-
-test("conversations list filters and detail shows RTL bubble, drop marker, autopsy", async ({ page }) => {
+test("conversations: real dialogues, filter by cause, detail shows drop marker and autopsy in AED", async ({ page }) => {
   await page.goto("/conversations");
+  await expect(page.getByTestId("real-banner")).toBeVisible();
   await expect(page.getByTestId("conv-row").first()).toBeVisible();
+  await expect(page.getByTestId("conv-row").first()).toContainText("Cambridge");
+  await expect(page.getByTestId("conv-row").first()).toContainText("AED");
   const all = await page.getByTestId("conv-row").count();
-  await page.getByTestId("f-language").selectOption("ar");
+  await page.getByTestId("f-reason").selectOption("missing_info");
   await expect.poll(async () => page.getByTestId("conv-row").count()).toBeLessThan(all);
-  await expect(page.getByTestId("conv-row").first()).toContainText("Casablanca");
-  await page.getByTestId("conv-row").first().click();
+  await page.getByTestId("conv-row").filter({ hasText: "#5063" }).first().click();
 
-  await expect(page).toHaveURL(/\/conversations\/\d+/);
-  const rtl = page.locator('[data-testid="bubble"][data-rtl="1"], [data-testid="drop-bubble"][data-rtl="1"]').first();
-  await expect(rtl).toBeVisible();
-  expect(await rtl.getAttribute("dir")).toBe("auto");
-  expect(await rtl.evaluate((el) => getComputedStyle(el).direction)).toBe("rtl");
+  await expect(page).toHaveURL(/\/conversations\/5063/);
+  await expect(page.getByTestId("real-badge")).toBeVisible();
   await expect(page.getByTestId("drop-marker")).toContainText("Customer lost here");
-  await expect(page.getByTestId("drop-bubble")).toBeVisible();
   await expect(page.getByTestId("evidence-quote").first()).toBeVisible();
   const card = page.getByTestId("autopsy-card");
-  await expect(card).toContainText("Payment friction");
-  await expect(page.getByTestId("source-chip")).toContainText("model");
+  await expect(card).toContainText("Missing info");
+  await expect(page.getByTestId("autopsy-lost")).toContainText("465 AED");
   await expect(page.getByTestId("quote-verified")).toContainText("verified");
-  await expect(page.getByTestId("gt-chip")).toBeVisible();
   await expect(page.getByTestId("recov-gauge")).toBeVisible();
   await page.getByTestId("draft-winback").click();
-  await expect(page).toHaveURL(/\/winback\?conv=33/);
-  await expect(page.getByTestId("winback-detail")).toContainText("#33");
+  await expect(page).toHaveURL(/\/winback\?conv=5063/);
 });
-
-test("win-back inbox: capped offer, edit, approve and send", async ({ page }) => {
+test("win-back inbox: capped AED offer, edit, approve and send", async ({ page }) => {
   await page.goto("/winback");
   await expect(page.getByTestId("lead-item").first()).toBeVisible();
-  await page.getByTestId("lead-item").filter({ hasText: "#12" }).click();
-  await expect(page.getByTestId("tool-step")).toHaveCount(3);
+  await page.getByTestId("lead-item").filter({ hasText: "#5117" }).click();
+  await expect(page.getByTestId("tool-step")).toHaveCount(4);
   await expect(page.getByTestId("capped-badge")).toContainText("capped at 12%");
-  await expect(page.getByTestId("phone-frame")).toBeVisible();
+  await expect(page.getByTestId("offer-total")).toContainText("655");
+  await expect(page.getByTestId("rate-basis")).toContainText("AED");
+  await expect(page.getByTestId("winback-phone")).toBeVisible();
   const ta = page.getByTestId("draft-textarea");
-  await ta.fill("Salam! Offre speciale pour vous, 12% de remise sur Riad Yasmine.");
-  await expect(page.getByTestId("phone-bubble")).toContainText("Offre speciale");
+  await ta.fill("Hi! Special rate for you at The Lensfield Hotel: 655 AED for 1 night.");
+  await expect(page.getByTestId("phone-bubble")).toContainText("Special rate");
   await page.getByTestId("approve-btn").click();
   await expect(page.getByTestId("draft-status")).toHaveText("approved");
   await page.getByTestId("send-btn").click();
   await expect(page.getByTestId("sent-tick")).toBeVisible();
   await expect(page.getByTestId("draft-status")).toHaveText("sent");
   await expect(page.getByTestId("sent-banner")).toBeVisible();
-  // Arabic lead renders RTL
-  await page.getByTestId("lead-item").filter({ hasText: "#33" }).click();
-  await expect(page.getByTestId("phone-bubble")).toHaveAttribute("data-rtl", "1");
 });
-
-test("beat this price: sample -> extraction -> counter-offer", async ({ page }) => {
+test("beat this price: real Cambridge sample -> extraction -> AED counter-offer", async ({ page }) => {
   await page.goto("/price");
   await expect(page.getByTestId("sample")).toHaveCount(3);
   await page.getByTestId("sample").first().click();
-  await expect(page.getByTestId("vision-steps")).toContainText("Claude vision is reading the screenshot");
+  await expect(page.getByTestId("vision-steps")).toBeVisible();
   await expect(page.getByTestId("extracted")).toBeVisible({ timeout: 15000 });
-  await expect(page.getByTestId("ex-hotel")).toContainText("Riad Dar Zitoun");
-  await expect(page.getByTestId("ex-price")).toContainText("4,950");
-  await expect(page.getByTestId("offer-card")).toContainText("Riad Yasmine");
-  await expect(page.getByTestId("phone-bubble")).toContainText("4,884");
+  await expect(page.getByTestId("extracted")).toContainText("University Arms Hotel");
+  await expect(page.getByTestId("extracted")).toContainText("149");
+  await expect(page.getByTestId("offer-card")).toContainText("University Arms Hotel");
+  await expect(page.getByTestId("offer-total")).toContainText("2,067");
+  await expect(page.getByTestId("phone-bubble")).toContainText("AED");
 });
-
-test("bot coach: 3 clusters, patch diff, before/after sims", async ({ page }) => {
+test("bot coach: 3 clusters from real dialogues, patch, before/after sims", async ({ page }) => {
   await page.goto("/coach");
   await expect(page.getByTestId("cluster-card")).toHaveCount(3);
-  await expect(page.getByTestId("coach-summary")).toContainText("0/10");
-  await expect(page.getByTestId("after-count")).toHaveText("7/10");
-  await expect(page.getByTestId("patch-block").first()).toContainText("HARD ceiling");
+  await expect(page.getByTestId("before-count")).toContainText("3/10");
+  await expect(page.getByTestId("after-count")).toContainText("4/10");
+  await expect(page.getByTestId("patch-block").first()).toContainText("When nothing matches every criterion");
   await expect(page.getByTestId("sim-compare").first()).toBeVisible();
   await expect(page.getByTestId("outcome-chip").first()).toBeVisible();
   await page.getByTestId("sim-tab").nth(1).click();
   await expect(page.getByTestId("transcript-after").first()).toBeVisible();
 });
-
-test("live mode: simulate new chat streams chat, autopsy steps and card", async ({ page }) => {
+test("live mode: a real not-booked dialogue streams, then autopsy steps and card", async ({ page }) => {
   await page.goto("/");
   await page.getByTestId("simulate-btn").click();
   await expect(page.getByTestId("live-panel")).toBeVisible();
-  await expect(page.getByTestId("live-chat").getByText("bghit chambre").first()).toBeVisible({ timeout: 10000 });
+  await expect(page.getByTestId("live-chat").getByText("four stars").first()).toBeVisible({ timeout: 10000 });
   await expect(page.getByTestId("live-step").first()).toBeVisible({ timeout: 15000 });
-  await expect(page.getByTestId("live-autopsy")).toBeVisible({ timeout: 20000 });
-  await expect(page.getByTestId("live-autopsy")).toContainText("Price too high");
-  await expect(page.getByTestId("live-chat").getByTestId("drop-marker")).toContainText("Customer lost here");
+  await expect(page.getByTestId("live-autopsy")).toBeVisible({ timeout: 30000 });
+  await expect(page.getByTestId("live-autopsy")).toContainText("Missing info");
+  await expect(page.getByTestId("live-autopsy")).toContainText("AED");
+  await expect(page.getByTestId("live-step").last()).toContainText("assumed rate");
   await page.getByTestId("view-in-explorer").click();
-  await expect(page).toHaveURL(/\/conversations\/1001/);
+  await expect(page).toHaveURL(/\/conversations\/5133/);
   await expect(page.getByTestId("autopsy-card")).toBeVisible();
 });
-
 test("signals panel: rule flags highlight their turn, verdict and language decision", async ({ page }) => {
-  await page.goto("/conversations/41");
+  await page.goto("/conversations/5130");
   await expect(page.getByTestId("signals-panel")).toBeVisible();
   await expect(page.getByTestId("verdict-agree")).toContainText("disagree");
   await expect(page.getByTestId("lang-source")).toContainText("rules");
   await page.getByTestId("signal-flag").first().click();
   await expect(page.getByTestId("flag-detail")).toBeVisible();
   await expect(page.getByTestId("flag-highlight")).toBeVisible();
-  // chats without signals render no panel and do not crash
-  await page.goto("/conversations/100");
-  await expect(page.getByTestId("autopsy-card")).toBeVisible();
-  await expect(page.getByTestId("signals-panel")).toHaveCount(0);
+  // booked dialogues have no autopsy and do not crash
+  await page.goto("/conversations/5132");
+  await expect(page.getByTestId("conversation-detail")).toBeVisible();
+  await expect(page.getByTestId("autopsy-card")).toHaveCount(0);
 });
-
-test("overview: hero, pipeline and language-by-method bars", async ({ page }) => {
+test("overview: hero in AED, pipeline and a prominent lab link", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByTestId("hero-recoverable")).toContainText("MAD");
+  await expect(page.getByTestId("hero-recoverable")).toContainText("AED");
+  await expect(page.getByTestId("page-title")).toContainText("never booked");
   await expect(page.getByTestId("pipeline-step")).toHaveCount(5);
-  await expect(page.getByTestId("lang-method-hybrid")).toContainText("85.0%");
+  await page.getByTestId("lab-cta").click();
+  await expect(page).toHaveURL(/\/lab/);
 });
-
-test("command palette opens a conversation by id; tour walks six steps", async ({ page }) => {
+test("command palette opens a conversation by id; tour walks the real-data steps", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByTestId("hero")).toBeVisible();
   await page.keyboard.press("Control+k");
-  await page.getByTestId("palette-input").fill("33");
+  await page.getByTestId("palette-input").fill("5084");
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(/\/conversations\/33/);
+  await expect(page).toHaveURL(/\/conversations\/5084/);
   await page.goto("/");
   await page.getByTestId("hero-tour").click();
-  await expect(page.getByTestId("tour-card")).toContainText("step 1 of 6");
+  await expect(page.getByTestId("tour-card")).toContainText("step 1 of 7");
+  await expect(page.getByTestId("tour-title")).toContainText("132 real dialogues");
   await page.keyboard.press("ArrowRight");
-  await expect(page).toHaveURL(/\/conversations\/143/);
-  await expect(page.getByTestId("tour-card")).toContainText("step 2 of 6");
+  await expect(page).toHaveURL(/\/conversations\/5063/);
+  await expect(page.getByTestId("tour-card")).toContainText("step 2 of 7");
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByTestId("tour-card")).toContainText("step 3 of 7");
+  await page.keyboard.press("ArrowRight");
+  await expect(page).toHaveURL(/\/lab/);
+  await expect(page.getByTestId("tour-title")).toContainText("gold labels");
   await page.getByTestId("tour-exit").click();
   await expect(page.getByTestId("tour-card")).toHaveCount(0);
 });
-
 test("booking-state lab: JGA chart, replay and try-it", async ({ page }) => {
   await page.goto("/lab");
   await expect(page.getByTestId("lab-hero")).toBeVisible();
-  await expect(page.getByTestId("jga-row")).toHaveCount(5);
+  await expect(page.getByTestId("jga-row")).toHaveCount(6);
   await expect(page.getByTestId("jga-rules")).toContainText("49.1%");
   await expect(page.getByTestId("lab-credit")).toContainText("MIT");
   await expect(page.getByTestId("slot-grid")).toBeVisible();
@@ -156,15 +158,14 @@ test("booking-state lab: JGA chart, replay and try-it", async ({ page }) => {
   await expect(page.getByTestId("try-grid")).toBeVisible();
 });
 
-test("dataset switch: real MultiWOZ view persists and marks assumed revenue", async ({ page }) => {
-  await page.goto("/?dataset=multiwoz");
+test("real data only: no dataset switch, sidebar names the source", async ({ page }) => {
+  await page.goto("/?dataset=synthetic");
   await expect(page.getByTestId("overview")).toHaveAttribute("data-dataset", "multiwoz");
-  await expect(page.getByTestId("data-card")).toContainText("Real dialogues");
-  await expect(page.getByTestId("assumed-mark").first()).toBeVisible();
-  await page.goto("/conversations");
-  await expect(page).toHaveURL(/dataset=multiwoz/);
-  await expect(page.getByTestId("real-banner")).toBeVisible();
-  await page.getByTestId("dataset-synthetic").first().click();
-  await expect(page).not.toHaveURL(/dataset=/);
-  await expect(page.getByTestId("real-banner")).toHaveCount(0);
+  await expect(page.getByTestId("kpi-total-value")).toHaveText("132", { timeout: 5000 });
+  await expect(page.getByTestId("data-card")).toContainText("MultiWOZ 2.2");
+  await expect(page.getByTestId("data-card")).toContainText("AED");
+  await expect(page.getByTestId("dataset-switch")).toHaveCount(0);
+  await page.goto("/about");
+  await expect(page.getByTestId("about")).toContainText("AED");
+  await expect(page.getByTestId("about")).not.toContainText(/\bMAD\b/);
 });

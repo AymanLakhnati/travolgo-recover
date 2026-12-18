@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: free wifi -> internet yes; 'a hotel' is generic, so type stays null (rule value removed). Turn 2: south, expensive. Last turn only requests info, so no name or stars set.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: free wifi -> internet yes; 'a hotel' is generic, so type stays null (rule value removed). Turn 2: south, expensive. Last turn only requests info, so no name or stars set.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS9QkKEAgkGAI4AUIIdGhpbmtpbmcSDMt8TaHv6x4KrROdwRoMBU6vMhOID69m8U4LIjBSaIrSEexbAAA/pfydja0mHWv1A3HqqW3kWdaWD6nxfTn5bogJr2IJooNZX2B/FgUqkgnMn0ngUDhsdDyNpFEKhnif/lf67o4TONNE0SOfZxveXm6IyQZIB9o/SJ47z/IYj8LWQck43Qyb0Y9+wHGceW3LsKNDmilSrZhSWe3jNMhizf7qIy/gldFHyUdWkIoP9KAqsQOOTo/NQkK/F/VpjQJa9VdFF7FtZb8HmVQ+RXfnn6NrMwK9KvuDqjt28nuDzZxvvfgpP6H4ePTNTu9aStGwzuSbUOHg/n19QLj8FXdeFp2b3+1hTkrlrcKvq7tKOej+GpYdzyKZDdVHf6XWOTIRqLL96cDrUWz2sv9tv2LdWVXIkzqPbUT03S7fGs+Dybwf0j08jmgaIwsVIDLzgmMuwxvrW+HStXATkIz+3EHvagNc1+Ssy9t/gGQlU23uFUc0f20L11lTCM2LM38FxMLeCT+bKae0QAdcMt+fjRw+7PaGOAPstVYizFZtU/3z4IEQGTU+KIYBGPAb/C6gopTOzzapHq3ymlGqrID2pdyX+Q/NktmgrKzLFuaEymfxJqaoq3pyUxXwTFxIFdtAAoivW7W1s7gIWLt0ef5+YArcVt1F1ld8l/g4gkCEnYnHZEkhDMbp/t8YAgbTjjmM+BS2jJYE+YmrRFiBpD9flCgKGZzCaOYvJihCEQ7WMH/oAA5bt+2bO2MsOOuKSNtVtKNCSPQkTVRb7QXM7Ru/+Tg8MkBt96ZPC4nW1CT6aGd3n+l6NW6xKNhWPUIT/eF+lhjzkIaRlcrRdlmnNotO40pDps2AHLU4KZTsKmWd7whMWLkA+v+OeVh/ckTnLEPHv4J3D8nOr4gqQwo/4xIWXeOVyuXoReBd721XdyFFZ19kdSOXEo4bQEczAMJxucX9oMOpjE14ou+XbRcIma/nSAsAhiipYZYC5NlLWMcm0LiG31AnMl2zROZk/iTptdQZLMRUjGe7tn5HNqABAWEVbDcSNh46NQE0391tmu24NtzdNDyCSbZFXVTIP0eqMrjwltN5/r/ZFm+ibsQVcjs2eKd3J0EDPGAsg7AwyJlK7zCD5Bjh7kNCPlQE6goXiay2B1HzDCCfWl248aTqRdQ5Uju2ay9oi3O6ZY+3TZw5NgFuBeJHrECq6Nun6UT6eGguvjEdFJO+zgTLcwtI9bGw5VD7sYsXNVIc1ohjkZ+NqAvgJOk8S/bgSyQ/buCQo50HZesOTUhU8fx9SXEZx6psMFZFAQ7w6D6EFFMpgCJOaNZb+cgOfQrlND9wNkTqvtllfBkUjg+HqPd8KeeyLl/aMu6O6tcoHledIeRvvt3l3nVm86XAM/hyFkKMkpOS4egsu2nRSdsU5oEQkwVm5/saQ2WO+S8uAPFwmGfWgoQq22yGY494mhZSFMbwY4cuLM35k5aMTvlWGSh+9RmZrdYOSXz2CfwVB3RGAaOEc0oBv5wu1Dv2reTSAD6ird392jhTR2JUThg0P3zx3RajlEkXgbbgK8U0MzL9lsIVCkM/ipnOEWf9su9GC7luUk1z4IZabOlgOWjAuyGLO0YQNUaNlf0aEhuCXMa9bngO4VvyqCtkAf2SEq2+UbYl399Z+WrrYeP5XMIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: free wifi -> internet yes; 'a hotel' is generic, so type stays null (rule value removed). Turn 2: south, expensive. Last turn only requests info, so no name or stars set.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 299,
+  "out": 370,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004572,
+ "latency_ms": 3483
+}

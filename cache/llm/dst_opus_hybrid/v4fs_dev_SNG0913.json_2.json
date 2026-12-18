@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 2 (hotel or guesthouse, so no type). Turn 2 asks about wifi and parking -> yes. Asking about Ashley isn't committing; name stays null per examples.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 2 (hotel or guesthouse, so no type). Turn 2 asks about wifi and parking -> yes. Asking about Ashley isn't committing; name stays null per examples.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 2 (hotel or guesthouse, so no type). Turn 2 asks about wifi and parking -> yes. Asking about Ashley isn't committing; name stays null per examples.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 210,
+  "out": 146,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006638,
+ "latency_ms": 2120
+}

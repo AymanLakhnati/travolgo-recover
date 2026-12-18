@@ -12,6 +12,7 @@ from .datasets import MULTIWOZ_NOTE, MULTIWOZ_REVENUE_NOTE
 from .revenue import BANDS, band, lost_revenue, recoverable_mad
 
 EVAL_PATH = ROOT / "data" / "eval.json"
+MULTIWOZ_REPORT = ROOT / "data" / "multiwoz_import.json"
 ABANDONED_NODE = "Abandoned chats"
 
 
@@ -44,7 +45,15 @@ def cost_summary(session: Session) -> CostSummary:
                        p50_ms=int(median(lat)) if lat else 0, by_task=by_task)
 
 
-def build_overview(session: Session, dataset: str = "synthetic") -> Overview:
+def multiwoz_outcomes() -> dict | None:
+    """How the real dialogues ended (text-derived label, scripts/import_multiwoz.py)."""
+    try:
+        return json.loads(MULTIWOZ_REPORT.read_text(encoding="utf-8")).get("outcome_counts")
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def build_overview(session: Session, dataset: str = "multiwoz") -> Overview:
     mw = dataset == "multiwoz"
     convs = session.exec(select(Conversation).where(Conversation.is_live == False, Conversation.dataset == dataset)).all()  # noqa: E712
     tri = {t.conv_id: t for t in session.exec(select(Triage)).all()}
@@ -85,7 +94,7 @@ def build_overview(session: Session, dataset: str = "synthetic") -> Overview:
 
     # sankey
     causes = [d["cause"] for d in by_cause]
-    names = [ABANDONED_NODE] + causes + BANDS
+    names = ["Not-booked dialogues" if mw else ABANDONED_NODE] + causes + BANDS
     idx = {n: i for i, n in enumerate(names)}
     links = [SankeyLink(source=0, target=idx[d["cause"]], value=d["lost_mad"]) for d in by_cause if d["lost_mad"] > 0]
     for (cause, b), v in sorted(link_cb.items(), key=lambda kv: (causes.index(kv[0][0]), BANDS.index(kv[0][1]))):
@@ -104,4 +113,5 @@ def build_overview(session: Session, dataset: str = "synthetic") -> Overview:
     return Overview(kpis=kpis, sankey_nodes=[SankeyNode(name=n) for n in names], sankey_links=links, heatmap=heat,
                     by_cause=by_cause, eval=None if mw else load_eval(), cost=cost_summary(session), source=cache_source(),
                     dataset=dataset, revenue_basis="assumed" if mw else "quoted",
-                    revenue_note=MULTIWOZ_REVENUE_NOTE if mw else None, dataset_note=MULTIWOZ_NOTE if mw else None)
+                    revenue_note=MULTIWOZ_REVENUE_NOTE if mw else None, currency="AED",
+                    outcomes=multiwoz_outcomes() if mw else None, dataset_note=MULTIWOZ_NOTE if mw else None)

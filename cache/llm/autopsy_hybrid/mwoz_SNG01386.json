@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the address and phone number, please?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer only wanted contact details; the bot gave the hotel's phone number and a vague price, never asked about dates, and the customer likely booked directly.\",\"reasoning_steps\":[\"Customer looked up A and B Guest House by name; dates, guests and nights were never given.\",\"Bot offered booking but gave only a vague 'moderately priced', with no real rate or availability.\",\"Customer asked for the address and phone, and the bot handed over the direct number.\",\"No price, payment or trust objection appears; missing_info is the closest fit, though weak.\",\"No nightly price or stay length was quoted, so the estimated lost revenue is 0 MAD.\",\"Low recoverability: the customer ended politely and likely contacted the hotel directly.\"]}",
+ "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the address and phone number, please?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer only wanted contact details; the bot gave the hotel's phone number and a vague price, never asked about dates, and the customer likely booked directly.\",\"reasoning_steps\":[\"Customer looked up A and B Guest House by name; dates, guests and nights were never given.\",\"Bot offered booking but gave only a vague 'moderately priced', with no real rate or availability.\",\"Customer asked for the address and phone, and the bot handed over the direct number.\",\"No price, payment or trust objection appears; missing_info is the closest fit, though weak.\",\"No nightly price or stay length was quoted, so the estimated lost revenue is 0 AED.\",\"Low recoverability: the customer ended politely and likely contacted the hotel directly.\"]}",
  "data": {
   "drop_turn": 4,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "Bot offered booking but gave only a vague 'moderately priced', with no real rate or availability.",
    "Customer asked for the address and phone, and the bot handed over the direct number.",
    "No price, payment or trust objection appears; missing_info is the closest fit, though weak.",
-   "No nightly price or stay length was quoted, so the estimated lost revenue is 0 MAD.",
+   "No nightly price or stay length was quoted, so the estimated lost revenue is 0 AED.",
    "Low recoverability: the customer ended politely and likely contacted the hotel directly."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the address and phone number, please?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer only wanted contact details; the bot gave the hotel's phone number and a vague price, never asked about dates, and the customer likely booked directly.\",\"reasoning_steps\":[\"Customer looked up A and B Guest House by name; dates, guests and nights were never given.\",\"Bot offered booking but gave only a vague 'moderately priced', with no real rate or availability.\",\"Customer asked for the address and phone, and the bot handed over the direct number.\",\"No price, payment or trust objection appears; missing_info is the closest fit, though weak.\",\"No nightly price or stay length was quoted, so the estimated lost revenue is 0 MAD.\",\"Low recoverability: the customer ended politely and likely contacted the hotel directly.\"]}",
+   "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the address and phone number, please?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer only wanted contact details; the bot gave the hotel's phone number and a vague price, never asked about dates, and the customer likely booked directly.\",\"reasoning_steps\":[\"Customer looked up A and B Guest House by name; dates, guests and nights were never given.\",\"Bot offered booking but gave only a vague 'moderately priced', with no real rate or availability.\",\"Customer asked for the address and phone, and the bot handed over the direct number.\",\"No price, payment or trust objection appears; missing_info is the closest fit, though weak.\",\"No nightly price or stay length was quoted, so the estimated lost revenue is 0 AED.\",\"Low recoverability: the customer ended politely and likely contacted the hotel directly.\"]}",
    "type": "text"
   }
  ],

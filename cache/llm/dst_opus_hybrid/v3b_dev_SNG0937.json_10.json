@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 expensive; turn2 wifi yes; turn4 stars dontcare, accepts parking; turn6 5 people, 3 nights, sunday; turn10 accepts gonville hotel. Area 'No' is bare, so null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 expensive; turn2 wifi yes; turn4 stars dontcare, accepts parking; turn6 5 people, 3 nights, sunday; turn10 accepts gonville hotel. Area 'No' is bare, so null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSkAkKEAgkGAI4AUIIdGhpbmtpbmcSDJEhks/VxQZCklBdqBoMwu0OJP6kGmBvIFMgIjCW+7tlRXpuANW1j6yVMQXjq8RzM6kmNfTkfs9GJEaVHi48Op1+YPyPRpwZ8iseFA4qrQj7GB2Gg8h/lXUsDz2xRCJbkfop/eESiNLKi1mAVsaNjtT8la+tluanqbwzKhibNwsMEE+nqq6FWSJjxB16MxGgZOPR1f42JY2AvxLOJGEHsCS4hrJ43oo+oB5Wu1YZ8eWgIivUCRqHBZl1dZF6ApeWJVQcijxo3moSXeO+S32Lx8SAfdyNNYLv+ziCiv820ClwjAWfxto9fePipR4MSMqtXJaG9qSxv9ZCIhU58DswxpidvVKbdGH5D6Hncwt6hTcOn3rPhav+0eJFdHS6svswUj6NFjBuyvvJSaGlkTFO4QPZc3f7NgtdYB2YsdZfjkFwKpyphTgh0dmM3aXc09MlZQPnVyueOW8fPn2gsNry4TKlSg/zfBpfAaH50Cds57U4wSpctfAsRjZVIufxL+WZiV1Dg272s8GnxSqPZHNWDyen+xeyc0U8J2idR87hHLX0YfTrT4cgsh5MAtFM420+DybjMafyX2+Dx84sIL/pDPYmGN+UjIcDjQRZBT7T20tSI1RRuqDr7hIHavvA86JPzRfTMs81sXTOrK8ImQMImW52HjBZWCTZRP8BqshG7azdYudq7Nq7G+oFsCm9BHk77sV0WOPFl36500TLMOuIx9ZP5BG07vL4hxi7NBBkOA8KQe1ANAviHO7jcbRI6yWikSBhi4Q8F88p3QwoFDEPgsBn7LAJYA7B6vXFmpshtlq/vJsqG4eelO95g/xlz0RQgkF+7l0tOOJBIL8GgmGchS76zvzQ6alt3E8uynpMGfxURbloNKx1i8Jbxz/ff8omvqHPZ9OeaoYa0MaRvZ79kCUmMl3JfqPJwp50n0JMUhoXLIfgiN6iu2FJBjjDtRZR6a5cDVAI8cmGX2XfQooO0y+KL5g7cSUWj4KOKea8wHRIHQNTgLUBYIO5cLSKxkM2g6EAIwNnDdaXAOKf5Rs6WhZwtO0VmIobrD2kUCs0HboIEkQ9LxnxHYPixLBTcxn/Qa0Dexh1AeZd8PBXf0h8T4bQXFDTmTjtHCwCvnwgTOZGWTB0HBjOK9XiAKd/oALbZ46Hq4UWem88ShM/XWSTai13RJvN5jihyoReFVQHFCO+iEx01l1lqXNQ5XQ1CRWZioDVgR/mVhcIOKTk64MNAUoMFEObyh03IEccyLNN/YuScQOXTcn29UP3ZuD5NPFrbZ6yb28GPU6MTpedg/04hRvGBXn4Kx16lFOatO4Cukg3PRqmLFur7tc9Zlx+jryu1LHZqkmJEzJaoSryKAi5uqEQXC+cEoy7uTcIYpbZYNZZGHnUPbD7VsV9ap4fQtiM/NUHT+v11t559z6b9kSTxtptjwK9XMIOznHVAx0OHluybTWborVoGvgxcukkUbE/6ni31b6yKtOhPcSCk7KIhRetacVe8laxa3kX2Ylp+0t0+qpBaaWhtcYgfCBuGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 expensive; turn2 wifi yes; turn4 stars dontcare, accepts parking; turn6 5 people, 3 nights, sunday; turn10 accepts gonville hotel. Area 'No' is bare, so null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 707,
+  "out": 384,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011055,
+ "latency_ms": 4069
+}

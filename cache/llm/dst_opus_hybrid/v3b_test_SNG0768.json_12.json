@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 saturday; turn8 3 people; turn10 stay 2. Last turn asks for another hotel, so name null (rule omitted it anyway).\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 saturday; turn8 3 people; turn10 stay 2. Last turn asks for another hotel, so name null (rule omitted it anyway).",
+  "area": "centre",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 saturday; turn8 3 people; turn10 stay 2. Last turn asks for another hotel, so name null (rule omitted it anyway).\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 613,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006199,
+ "latency_ms": 2122
+}

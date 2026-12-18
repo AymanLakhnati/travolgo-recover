@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2: guesthouse, wifi. Turn 4: east, 4 stars, asked about Acorn. Turn 6: price dontcare, Monday. Turn 8: 2 people, 4 nights. Name kept per rule since the user never rejected Acorn.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 2: guesthouse, wifi. Turn 4: east, 4 stars, asked about Acorn. Turn 6: price dontcare, Monday. Turn 8: 2 people, 4 nights. Name kept per rule since the user never rejected Acorn.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSvwgKEAgkGAI4AUIIdGhpbmtpbmcSDO98nv8VJtl3hlVY/RoMk8QWoF/7363fFVqxIjD0oInhJWrtxTk1oYJ2+P9rxfpMmMdPdIPJ36cKJY9Kkjk0ekuhDq0BhlFHVkLoV30q3AfF/AWFgfEylUoKqVf79WHvN2cUf9FaKuaMcAaZWZ8OqVB29E42KLcEf8KvK9RAp1IX9PKR4trECkJnHrxxbmqZ9ukQZub6CUdq12QLQUXXJp+DkIpjIFFuqaWC1xSL0NMTz1B1q+f5XbAMqsZJo2l0o/jRD9hneLE7sVcsuAPXdEebbYLJH8SBHNy+/kPIVH5tfWW+dIar2TwLPgFd0YvBTCCHVi5KdM9JlFL5sPuvd9WJthMVAshCqnRVKC5bswowZHZsY+7GDXvf3GnEn0a+SEXUVqK9rOLhOJS1C3u0m9QVkyn5KHZFv0Uf3k48W3P8AhJKAAbQ/FVytTKn78TW72gpZLHKxhqLHcr3kGMLmpDjkRkPTFcTv+m/ALG2leISX+xO6d0RTpfp4YCkPvTnJoKfPzDVYWAVB/raDSnr4WxUtRh6tp2dwrFm0RiTTkjOTYcA7HvFn9LkTSmrS8/SWQKmiFT+Byu/UIC2H944cjsTnlJ40y8QzsWo2I75Hns2zghuLRBQy+zbY9B3cFkQEZsxT8QRjUemzfcY4l3YalxeQepXkDnA8QEFWwSooJZQ5LC0ioqWFJCBwSu3KUBk4OZ+RpmtxETOIxId3CJBQquYKUkseNfQ3I2XTVxkgRUObD8OBsYbLVWBAQR0tLXdudvJLAgznA8yLbUyrDHcxG8WPMqvhV2RoOC2Azt+FJ93WiE+zwHXlt0VvVE92YXnnztPcPBuXqEiynd2vTp6pFz+WPstkzt6iV/rRYX+t7Q+9N68v+XSWGGdB2kVLrPF4R2AGamQDM+XM9t2nIDrrilNcFy9W/H7A6AIxBoYazKlqIFAJC8nH5rrxCtVzqVZhxLjLwGe5cCgaZ92vl0jTOVB+70BXxFqrDLwmBTrz562AVbHkG0PKBpyFKaq1Y+fEHtTbo1Yf5hSg//CiR0lHhT2qaOwf5AbD6Ej6M24C9Ti9gqiT5vA9vg8rUqmL7Jwp6TI3rGi4U57DBML35uoRkDVPCx+5E1yFTa/YG6CWXv0aas391X7DAnhsXrhj1b9SeKSImiU5El/+irK3+K2YgPO80RkC2J20sS+GlUyhTLGo7z4SD0Si6sqgwRxGE9dPPsiPq+meOg9cCmRVA0zta9eJh7oSNYbftwDDYFWTX7tiFFkFaGYXMA8uducPy9UH7lgHZrsKXNnBGXSLNOhllDj2Oim/2yB8HpP0ydPPTa8BWk8rlMlkC0Wry0R4FwPfcXDwlfqGKS6RzjrliCkv8sYDS2++IwOVjSUll20fJfX5SzSFSigM5PQo2e+YtNSjdya4n3mU0xn0OR2GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2: guesthouse, wifi. Turn 4: east, 4 stars, asked about Acorn. Turn 6: price dontcare, Monday. Turn 8: 2 people, 4 nights. Name kept per rule since the user never rejected Acorn.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 607,
+  "out": 351,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009995,
+ "latency_ms": 3653
+}

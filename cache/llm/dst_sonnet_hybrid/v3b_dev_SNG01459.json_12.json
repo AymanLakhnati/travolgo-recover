@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: wifi (internet yes), expensive later changed to moderate in turn 4. Turn 2: area doesn't matter, guesthouse. Turn 8: booked Avalon for 3 people, 4 nights, Wednesday.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0: wifi (internet yes), expensive later changed to moderate in turn 4. Turn 2: area doesn't matter, guesthouse. Turn 8: booked Avalon for 3 people, 4 nights, Wednesday.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "avalon",
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: wifi (internet yes), expensive later changed to moderate in turn 4. Turn 2: area doesn't matter, guesthouse. Turn 8: booked Avalon for 3 people, 4 nights, Wednesday.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 666,
+  "out": 173,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003336,
+ "latency_ms": 1980
+}

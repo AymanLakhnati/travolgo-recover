@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 wifi; turn2 guesthouse; turn4 cheap; turn10 booked El Shaddai, Tuesday, 3 people, 4 nights; latest turn asks for another place, area dontcare, so name cleared.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0 wifi; turn2 guesthouse; turn4 cheap; turn10 booked El Shaddai, Tuesday, 3 people, 4 nights; latest turn asks for another place, area dontcare, so name cleared.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQStgkKEAgkGAI4AUIIdGhpbmtpbmcSDOoBLPBPlMVq6hGjkxoMTEhEn0JtealtLQdiIjDo0h/8VVDGgfgD/0OTb0VSy1ELqn1Gywyjo6ZtsBQneIZZ/kEV0/6BuMrIUoU2kR0q0wgsoHLy7ZsWNoGUmr2bb6YLFThyvDuxPIi9LVUvYy3oM/jCmWbVSsfRl9z6D1xwg7QROqogDiItS9Ewz7G9E7vM+PMlCjIapePpXfSI0ZJWZDxFoEUXEaUYVAV1fLMYDkdfBOaavT89Qp0iNQqnh7N9zyUrAr0vNUYb1uC0G5pauSE/hL0ALS0MqX520PbV2e/wiyLSj8nPm63P6puJJK/8wFlNeSVAAhZljt+cHG/1ClHWcBGPqzjFLcFhoTIABoI8R9dMWtgnWN8qqa+I2wIMJLDNNgKje6J6Vyt/lwyZDeHqXTH+cjkU/SixuzhtrL9cHxomSFcn1jng1hxydTBVd84xwp41ECf1c2Q4IsWX6jw/9GGOcUJ3N5STc1i+mmJ3w/uFUVI5D2Yn2WEZF3OEZxbE62385Q3J8Rw811M1oZhJKhT9HGYUTxyNITnvmYdZ1ynPivKe9h5SKLp8iAl/R/ZgReEZMv+ls3EeOILr6Q1xg0iU6y0oJu29bu72+fkh8SNCtcjmN87oV0c6CfEzzR51BvItHxhJzl+fWqPAL3K8FJXej32aAuIMC1hD4pXiN6gzObXm4wzYnGOF5/00DEf2C1W8omXeRg7ukCBvFin+832NznKNjGx4kQ1WZ6zTyxVqoVP3wTIyMGIe9Stfjm/a5VLFAHEjZBWjMbS8m6OvMly4vkWjFSndIre51XMSFxRiEJ/5TM00JILRErBe7Fe9HwHIhTDiXhaxBEOfpvVHf2dfsPN4oLujQ9FVCiK3nhazZLNZem5Xr4s+nVCFZhp/1C6K0xs5ZzPmzHIzTWxF+gXThZSZeaHRAt5v/tYLuiebBwFtIqnZy5hIRMeWB1SbmsL4sGk13tHFlwu3teYPLzY4lQ0l99U+vJpu1gVx36oZ/k+5SuWALt8wZEFTTXeKJUYLNQxGBsOzoEV+Ca87zeTiSg2dD6GeOqMgO5EYCqnX325gkJoe/9qKea2oQHFldtH+sRAOR/h0V6kKfpR/rATWdCvW+bGsPVjkNlEBvJtlzytwRu/HVb1n4QXp0GesAo5Bbnwu0VCBQJw1WL0JiqMS80gJBvRJMIR2joGyXyFc1rvmnw6NGHHL7TR840jwqMV58d+rKsU2651Z2IRyyQ6d2s5mpTdiHL8dvF4oRK/boHgF5MROhPh5To2XUA32aDMDCldJ05g7lWfTn6/FYUxJVRy7vBl/qFvykAYtLpCUGmC/UvSdYbsHffXhZI2qS6cbFOSLxR3Sof0x8W++i8gMBy+Ql2aX9sP9PbIP+QLN0elq6w6IqIkwLla0Lth3TrAms6fOJcFJ40YQvt52A+kjge2J7mnpwyZjCPYUQsXLdOqYLZbaxa0gffIwnfNAG6MfcgMQxFKQjjxSQyHaGHkJlqDMGY/J+QPJS/pCP/SH+Hb1mJUSibMfr28Aw9xp9RsgPWtRzYIn/GXm25OekhaSG5u9V+eAW5oTeVbOB9kYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 wifi; turn2 guesthouse; turn4 cheap; turn10 booked El Shaddai, Tuesday, 3 people, 4 nights; latest turn asks for another place, area dontcare, so name cleared.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 853,
+  "out": 361,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011179,
+ "latency_ms": 3849
+}

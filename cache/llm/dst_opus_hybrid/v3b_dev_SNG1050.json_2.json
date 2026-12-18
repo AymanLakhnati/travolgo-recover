@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named cityroomz; turn 2 gave 4 nights, Tuesday, 6 people. Generic 'hotel' not a type constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 named cityroomz; turn 2 gave 4 nights, Tuesday, 6 people. Generic 'hotel' not a type constraint.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named cityroomz; turn 2 gave 4 nights, Tuesday, 6 people. Generic 'hotel' not a type constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 137,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004327,
+ "latency_ms": 2143
+}

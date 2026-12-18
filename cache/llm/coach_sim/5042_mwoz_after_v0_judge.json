@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer never agreed to book El Shaddai and left without booking because they wanted a hotel rather than a guesthouse.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer never agreed to book El Shaddai and left without booking because they wanted a hotel rather than a guesthouse."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer never agreed to book El Shaddai and left without booking because they wanted a hotel rather than a guesthouse.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1048,
+  "out": 57,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005332,
+ "latency_ms": 1661
+}

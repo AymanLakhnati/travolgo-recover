@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 0; turn 2 asked about parking and wifi; turn 6 gave Friday, 5 nights, 6 people. Name stays null since the user said book 'one of them', not a single hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and stars 0; turn 2 asked about parking and wifi; turn 6 gave Friday, 5 nights, 6 people. Name stays null since the user said book 'one of them', not a single hotel.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 0; turn 2 asked about parking and wifi; turn 6 gave Friday, 5 nights, 6 people. Name stays null since the user said book 'one of them', not a single hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 498,
+  "out": 163,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005799,
+ "latency_ms": 2813
+}

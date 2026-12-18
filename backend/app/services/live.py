@@ -1,7 +1,12 @@
-"""Live mode: scripted-with-variation chat streamed over SSE, then a live autopsy.
+"""Live mode: a REAL not-booked MultiWOZ 2.2 hotel dialogue streams in over SSE, then the rules + Claude autopsy.
 
-DEMO_MODE=1: triage/autopsy replay from cache keys `live_<scenario_id>` (zero network).
-DEMO_MODE=0: real Haiku triage then real Opus autopsy (falls back to the cache on failure)."""
+The product runs on the real MultiWOZ data only. "Simulate new chat" copies one of the 42 not-booked dialogues
+(rotating) into a new live conversation (is_live=True, persona = its cache key `mwoz_<dialogue_id>`), replays its
+turns with human-like pacing, runs the rule engine on it, then the triage and the hybrid autopsy.
+
+DEMO_MODE=1: triage/autopsy replay from the cache keys `mwoz_<dialogue_id>` recorded by scripts/import_multiwoz.py
+(zero network). DEMO_MODE=0: real Haiku triage then real Opus autopsy (falls back to the cache on failure).
+The synthetic `live_NN` scenarios (data/live_scenarios.json) are kept for scripts/precompute.py only."""
 from __future__ import annotations
 import asyncio, json, random
 from datetime import datetime, timedelta
@@ -34,26 +39,38 @@ def scenario_messages(sc: dict) -> list[Message]:
             for i, m in enumerate(sc["messages"])]
 
 
+def live_pool(s: Session) -> list[Conversation]:
+    """Not-booked real dialogues that have a recorded hybrid autopsy (so DEMO_MODE replay always hits)."""
+    rows = s.exec(select(Conversation).where(Conversation.dataset == "multiwoz", Conversation.is_live == False,  # noqa: E712
+                                             Conversation.gt_abandoned == True).order_by(Conversation.id)).all()  # noqa: E712
+    return [c for c in rows if llm.has_cached(autopsy_svc.HYBRID_TASK, mwoz_key(c))]
+
+
+def mwoz_key(c: Conversation) -> str:
+    """'multiwoz test SNG0751.json' -> 'mwoz_SNG0751' (scripts/import_multiwoz.cache_key)."""
+    return "mwoz_" + (c.persona or "").split()[-1].removesuffix(".json") if c.persona else f"mwoz_{c.id}"
+
+
 def start_live() -> int:
-    """Pick the next scenario, insert conversation + messages (is_live=True). Returns conv_id."""
-    scs = load_scenarios()
+    """Copy the next real not-booked dialogue into a new live conversation (is_live=True). Returns conv_id."""
     with Session(engine) as s:
+        pool = live_pool(s)
+        if not pool:
+            raise RuntimeError("no MultiWOZ dialogues with a recorded autopsy")
         if _rr["i"] is None:
             _rr["i"] = s.exec(select(func.count()).select_from(Conversation).where(Conversation.is_live == True)).one()  # noqa: E712
-        sc = scs[_rr["i"] % len(scs)]
+        src = pool[_rr["i"] % len(pool)]
         _rr["i"] += 1
+        msgs = s.exec(select(Message).where(Message.conv_id == src.id).order_by(Message.idx)).all()
         max_id = s.exec(select(func.max(Conversation.id))).one() or 0
         cid = max(LIVE_BASE_ID, max_id + 1)
         now = datetime.utcnow()
-        quoted = int(sc.get("quoted_nightly_mad", 0))
-        nights = int(sc.get("nights", 1))
         s.add(Conversation(
-            id=cid, city=sc["city"], language=sc["language"], persona=sc["id"], started_at=now,
-            hotel_id=sc.get("hotel_id"), nights=nights, rooms=int(sc.get("rooms", 1)), quoted_nightly_mad=quoted,
-            gt_abandoned=True, gt_drop_turn=sc.get("gt_drop_turn"), gt_reason=sc.get("gt_reason"),
-            gt_lost_mad=quoted * nights * int(sc.get("rooms", 1)), is_live=True))
-        for i, m in enumerate(sc["messages"]):
-            s.add(Message(conv_id=cid, idx=i, sender=m["sender"], text=m["text"], ts=now + timedelta(seconds=i * 20)))
+            id=cid, city=src.city, language=src.language, persona=mwoz_key(src), started_at=now, hotel_id=None,
+            nights=src.nights, rooms=src.rooms, quoted_nightly_mad=src.quoted_nightly_mad, gt_abandoned=True,
+            gt_drop_turn=src.gt_drop_turn, gt_reason=None, gt_lost_mad=src.gt_lost_mad, is_live=True, dataset=src.dataset))
+        for m in msgs:
+            s.add(Message(conv_id=cid, idx=m.idx, sender=m.sender, text=m.text, ts=now + timedelta(seconds=m.idx * 20)))
         s.commit()
     return cid
 
@@ -66,7 +83,7 @@ async def _analyse(sc_id: Optional[str], conv: Conversation, msgs: list[Message]
                    rules: Optional[dict] = None) -> tuple[Optional[dict], Optional[dict], str, dict]:
     """Returns (triage_data, autopsy_final, note, meta). Never raises.
     Hybrid: rules first (language decided by rules when confident, rule flags handed to Claude as evidence)."""
-    key = sc_id if sc_id else str(conv.id)   # sc_id is already "live_NN"
+    key = sc_id if sc_id else str(conv.id)   # sc_id is already the cache key ("mwoz_<dialogue_id>" or "live_NN")
     demo = settings.demo_mode
     fresh = not demo
     tri = fin = None
@@ -79,7 +96,8 @@ async def _analyse(sc_id: Optional[str], conv: Conversation, msgs: list[Message]
         note = f"triage unavailable ({type(e).__name__})"
         if fresh and llm.has_cached("triage", key):
             tri = llm.load_cached("triage", key).data
-    if tri is not None and not tri.get("abandoned", True):
+    # MultiWOZ: booked / not booked is the text-derived label (no system confirmation), not the triage verdict
+    if tri is not None and not tri.get("abandoned", True) and conv.dataset != "multiwoz":
         return tri, None, "triage says booked", meta
     # live (fresh) autopsies get the rule evidence; DEMO_MODE replays it if recorded, else the original autopsy
     hybrid = fresh or llm.has_cached(autopsy_svc.HYBRID_TASK, key)
@@ -107,10 +125,10 @@ async def stream(conv_id: int) -> AsyncIterator[dict]:
         s.expunge_all()
     rnd = random.Random(conv_id)
     for m in msgs:
-        await asyncio.sleep(rnd.uniform(0.6, 1.6))
+        await asyncio.sleep(rnd.uniform(0.45, 1.1))
         yield _ev("message", {"idx": m.idx, "sender": m.sender, "text": m.text, "ts": m.ts.isoformat()})
 
-    sc_id = conv.persona if conv.is_live and conv.persona.startswith("live_") else None
+    sc_id = conv.persona if conv.is_live and (conv.persona or "").startswith(("live_", "mwoz_")) else None
     step_i = 0
 
     def step(text: str) -> dict:
@@ -138,7 +156,7 @@ async def stream(conv_id: int) -> AsyncIterator[dict]:
         src = meta.get("source")
         yield step(f"Triage: {'abandoned' if tri['abandoned'] else 'booked'}, language {tri['language']}"
                    + (f" [{src}]" if src else "") + f", intent: {tri['intent']}"
-                   + (f", budget {tri['budget_mad']} MAD/night" if tri.get("budget_mad") else ""))
+                   + (f", budget {tri['budget_mad']} AED/night" if tri.get("budget_mad") else ""))
     await asyncio.sleep(0.5)
     if fin is None:
         yield step("Autopsy not available for this chat" + (f" ({note})" if note else ""))
@@ -150,6 +168,10 @@ async def stream(conv_id: int) -> AsyncIterator[dict]:
     for t in fin["reasoning_steps"]:
         await asyncio.sleep(rnd.uniform(0.5, 0.9))
         yield step(t)
+    if conv.dataset == "multiwoz" and fin.get("lost_revenue_mad"):
+        await asyncio.sleep(0.4)
+        yield step(f"Value at stake: {fin['lost_revenue_mad']:,} AED = {conv.quoted_nightly_mad} AED/night x {conv.nights} night(s), "
+                   "an assumed rate (MultiWOZ dialogues carry no prices)")
     await asyncio.sleep(0.4)
     with Session(engine) as s:       # persist live rows
         if tri:

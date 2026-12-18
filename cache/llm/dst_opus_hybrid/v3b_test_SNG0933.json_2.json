@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet and parking yes. Turn 2 set type hotel. Its bare 'no preference' names no slot, so area and pricerange stay null despite the rule engine's dontcare.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet and parking yes. Turn 2 set type hotel. Its bare 'no preference' names no slot, so area and pricerange stay null despite the rule engine's dontcare.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnQkKEAgkGAI4AUIIdGhpbmtpbmcSDF5OW2m60qUKVbNIDxoMdteMM21XhFVb+b1OIjCj1/12rc9u/nG3gjcc8kbfN0fZYgjxwbKfjIco/Jf8wFSj0gKEFOJEyMku/eyiyXcqugjHqZ5oIfnFO0j+2S41YxrNdH7yg7WqGaeWM4Yzzt6bF591Uhdw5rgi0RvqbtYq7ZHJZn6SIT+DeWtcWvEPpRa3373kNueiJfzRdtGYUfQgso71kTJNPzeMnUKKF4tcT+VuKhjJU/RFDgNEcCCLeLqH8I4VgKGPY1rQHYKT6Y2ssmDk1XPAIU2RqXwtakuMk2roB0+cFvLTSYDBozwlvenktJxB+icHrJB78b4XxlGfkLi3pyeuo87bkbVefJaJx4b96y96/S586Fyl+6N7ohc8ym4gzXQhXkp+pW6kB+J+DYRii3OfJc79OoV0tVyj5BLi6yNt+tHr4S6Ej37TaUqCuxEuo/Jtukq1OBj5SnNZ51TSMRTYcYBqgaNUR5UBkjn0YnyH6PUwIXXSfuVP1DP+rveYvkeD6NJiHlsaEX/1/HH90A2tQ/RWCrDabldT16OcWK2Op6EOB3QfUqnW7Dxa2PhaIrA61thUK/biryjNLbJmUaD4Hy8UR+7gi3My6tJjzVufN6+7tCkaGIDz5e4JRhGLkxOhbVSBzomC79iwxTudswHb43eRt3tJzTdJJH/11+ri+Kz99cm03N1lh9W17MHF/jZmjJP9KQBtEVTotokGuYNHW5VjZPh56x22SJLfN++LaVIBNweIGbbsB4gd9NWKdSZPSJe38X5bpefCgJ5YTDfe2qogOMZzVCwvkPfA7su9LmHT0FA8I8rR4E0KxTtRqYvZJT8Y2mX/4Pej0s+XAjQYGhEsjsmBOlMKx7oIJ8p6v4PlJFlRHM1RDV7jiSQ3mpuHsbeeobQFHpU4NPisBbdaNui0KdZVf49Bss+B0FeOeWj2NbL8oAp//HVvfLH0Viqy/6ypR0l22B1Ky+QLRhxDLC00x7i76giltGf6xVwpo2EjhuxL/kyu2CWX6/9QGFxRjoPxGJlyQJfmDe4pWn3jy+XnvBr1siiQoVxlRhTFXIT6UqkcOHBOszeO5/H7p5GPSmfZagMo+IIFKIAP+d1CYAPxlfBtPnagrWXe0NmKTubu79II1VTIuwXC+eVvHW+F3gfsWfEJSLDOQy0zdwZa2+kGVmy9SUzPY+U36VR4n96wkkzDOy6cmnELhjwUICKBGGLAvGqRqekvKzrGIMliiImkQsBRW0IU0/Ebtq2Sic91LP/Wh1/HFcUyAjqwYL5UAfAKxTY830JqqC0cR8tlMz76oxEtolOssuYUPAzHDLfih+jhqcLWYUAHOy5PInng4SzL/fJCaRjlV999U8bGwH0CAySLO1/0dZdbfkDLVsGi9BHyvcLOdf+ShBrQlxsf/lh7XJuw6R9N2moCGWFW4uO8TLFbWX8UKGi++OkMc1JH+7NEyIafzFeTe9vPLRfeD4aAJW5IPm+wyhD3mZdatmhn4miAbrOy925QMV/IM1uqKASpFlx5dQWUZiW2KXW62u0w0xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet and parking yes. Turn 2 set type hotel. Its bare 'no preference' names no slot, so area and pricerange stay null despite the rule engine's dontcare.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 273,
+  "out": 324,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008119,
+ "latency_ms": 4060
+}

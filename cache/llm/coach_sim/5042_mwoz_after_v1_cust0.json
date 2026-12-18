@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok, thanks for letting me know. I'll check the address myself. Still not a hotel though, so I'll leave it for now. Bye.\",\"status\":\"left\"}",
+ "data": {
+  "message": "Ok, thanks for letting me know. I'll check the address myself. Still not a hotel though, so I'll leave it for now. Bye.",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok, thanks for letting me know. I'll check the address myself. Still not a hotel though, so I'll leave it for now. Bye.\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 536,
+  "out": 59,
+  "cache_read": 1029,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00353,
+ "latency_ms": 1278
+}

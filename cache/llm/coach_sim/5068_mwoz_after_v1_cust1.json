@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Perfect, thanks so much! Got the reference number. See you tonight 👍\",\"status\":\"booked\"}",
+ "data": {
+  "message": "Perfect, thanks so much! Got the reference number. See you tonight 👍",
+  "status": "booked"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Perfect, thanks so much! Got the reference number. See you tonight 👍\",\"status\":\"booked\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 742,
+  "out": 41,
+  "cache_read": 1001,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003988,
+ "latency_ms": 1414
+}

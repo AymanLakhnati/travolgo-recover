@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 set internet yes, moderate; turn2 set guesthouse, centre; latest turn changed price to cheap. Rules match.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 set internet yes, moderate; turn2 set guesthouse, centre; latest turn changed price to cheap. Rules match.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 set internet yes, moderate; turn2 set guesthouse, centre; latest turn changed price to cheap. Rules match.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 129,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004511,
+ "latency_ms": 1855
+}

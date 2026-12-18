@@ -1,0 +1,41 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01C1XkNCzzG7wr9J9rKTgFqX",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "Finches"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01JfT6AGTBLcQ26uEBomr6MD",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "west",
+    "parking": true,
+    "internet": true
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 689,
+  "out": 196,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00704,
+ "latency_ms": 3579
+}

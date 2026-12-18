@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: cheap+wifi; turn 2: 2 stars (generic hotel); turn 3: moderate replaces cheap; turn 4: Ashley chosen; turn 5: Wednesday, 3 nights, 2 people.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1: cheap+wifi; turn 2: 2 stars (generic hotel); turn 3: moderate replaces cheap; turn 4: Ashley chosen; turn 5: Wednesday, 3 nights, 2 people.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: cheap+wifi; turn 2: 2 stars (generic hotel); turn 3: moderate replaces cheap; turn 4: Ashley chosen; turn 5: Wednesday, 3 nights, 2 people.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 169,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008414,
+ "latency_ms": 2394
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set expensive price and guesthouse type; turn 2 asked for free parking. Accepting the Huntingdon Marriott is only conditional, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set expensive price and guesthouse type; turn 2 asked for free parking. Accepting the Huntingdon Marriott is only conditional, so name stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS9wcKEAgkGAI4AUIIdGhpbmtpbmcSDDzKpz2laOLbaFQkGRoMKxWhF82ZMJ3eiej8IjAcqSYlmLNKxpByPRL/ccOoIkyf+24Ff/a/BowJoTALGknhOVUbaYx/sA2/mIWqpCQqlAdQSxGMVV7O6fZUsTZhYi5+71Gp+0FP7T+b/r69OaQJv2HdzWPpEP8FlMkxJD8es0hJ0S4OaqR3yvffMFwf+bkL7t99dDFLQxXIXSIX3g9obutpwg8Ip2etFVMyFwfXqTWbQYD7fQ8CdnG5r9/Od1HTKiOyZvgQkc8N1mCP6dgP5/DZmFW5iKLGfGVilaHvsXB8/+RhELlEblHeZz+Cs0FbZds27xPXSART8mvzKXyfaZLC97E4giBcraazxKbAbkzQOp978+7lPmPvLW4AlZnN5j0rcpEYnmWJfuYC5Kr1wkMOBwxXo1f68kquM5duJ7+5Df+OpjgdDwFMIbZW+3yNSOuMqCCel3d/NgKPWxgGE/YoqjbDYanZToJL3AzPvJprac0M/v9Z/N64o0DIu+47p624xeTZk8LGJa6tLiHamzQbNpmvsdQ9rvQ8iQbfWAvmk3HifWn4Afmk5yeuS5Ne1uXz0kXxWZXyTEM7i7MA7SF1BL4/lqq+ifkepXxkZIOQzB405sxLYZpl5sJydMuNQIt8Qi1ojzKYz2YBVpZTYA6OFfCJhHrHGfP/oZIjsZjDjnQe4rh8C6KermRVHpjsTfcWPvQLANuX9ZuRPwmf09sG9L0IzvYhhdUTnPf0NSjpxOPXKz6iE6yStkREY9JUKkGMjkB7yVOc9z8N5vO1Fx0ZAwB39MiPvA/yJ+kJo8/b4oE005oGXMFgRI8HPBFp4TwVQlVfBlcKByKbgZm9MyMH0kzHYr+09nHgUMdfHMI1P9EQqAG62178sYGH0YX9vbSJiDl+P505zQidnkBtnVibsJTAE+cW92XalfoxJ8/ZADyjYeyiDPcruwKQGsAAzPWQAkGPgadOE185nz1RynCgKH3i0aOnnzCSrXvX1GpgSIdtMHlrfmbVv2HzXl0qd8bHZl+WPi1FYB5iY/5L44xaM9a1OnhxIM7zebSsF4+lfKCC3ZLqjljnJqXzyMqirS0zhr7qLp2WSqM9XgkVRcI3Dw6/x9PwabU8tfmrPYb3gIt4VpfmXOLlKRLFuqsPVPfz/CFLf+jmnHSVNpNLrbojdf0U3xEduuaHOf8Q55mO5gmMMkNnjRHqjGVF+50X35er4J0lYZOB+f8Q+bgYiW75z2hSt4wtq5iVeYHLWv7oYtghIj/PG+VRIG5wBlYMOKl2DuId6Hz9Gr2G10n0wfE57s7HYbXfzh8f33S1peTA25V6GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set expensive price and guesthouse type; turn 2 asked for free parking. Accepting the Huntingdon Marriott is only conditional, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 225,
+  "out": 290,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007247,
+ "latency_ms": 3562
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set type guesthouse and parking yes. Turn 4 set pricerange moderate and internet yes. The date turn gives no weekday or night count, so booking slots stay null.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and parking yes. Turn 4 set pricerange moderate and internet yes. The date turn gives no weekday or night count, so booking slots stay null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS/QYKEAgkGAI4AUIIdGhpbmtpbmcSDJjyw4F/KY6ZddfuBRoMljRkA9NlPAXkbaFSIjAN4z7rGPo4nYB8yro/x5h/JhoyQ0RK3KDbSNmQsfJKzCtSsDGZbt1bQPn/Hgm2f1EqmgYN3GGwxN9n5mzJ1fvmzHxpSiQ2+0BrXVB5bfxNrmgqDSRwLoniOWlhc5oPWQMN7s663q52/3HoVJVW5tqOu/sSvnKbVYaGK6pFbIzddhJ/FRtdao0ljWGnpb3G3JfmxjwhpjwQhekfwgTXz8s6YeWxsAWkweeLIZveAJUvkA/1f803lRYKUQ7DkqahzpzIycG9fnLNJmHn/9eMF+hOK568Y/x0/vvgrw17ymsBp0aTdPPyk8WuMcehMWShgEp7jGE+1v4DgktpS2s8B2POHlJ5Ig6kZmHNow8PFHyPWbdAx+ldwPpz6YCCIPWrINGHF/WewwgsWgkje43Qo3ZCmWGCYMN6ie5M6yfKWW1XG/vKB/Wnjc8QFYCkWGsoMaZ+siCtXBl+4ZT44liXD/VMdH4IMv5mVscLWZ+jti9VkDNGY4zzqJTRLj5/XYwfGwxBsvmOhY2ZPe/d50o3yHU8vCS661IAJMBLCLA0HPAe/2Ux07aakhPtHfF3nXzRKev49AS8m5Dc2C4NdDTujxaM4HJcvQ7YlC9JyOjbIC8KLHhzwO0kspnNaiqJHfZCQn6LBAgNPtRTgiTgnjYsZ8Si6QVpWZTfBsIGvruhXbEfLzMa8IBINH07jk95WpVadF3ZagQbVa7Kw9sW5/zL9YuXwPmzH/IlaxyM94ah7Z16AgR5cBnaEBrHeT3KSqaPnumovgoYZs1WRUg9b1luDUH/fm6tAib18fY8QWfN5nKed1zsHrpyfVCEokiPXf+svlLQur9yRqsxINDIbyHEEbxEAl7iQ05Uo0guFXaqgLZWIN1udSlNbs8JyCCgyoJCOCA8TWYmAS0JcytdCOh5MGXEuK5xYdvQu0lybK2xaiOWiFspCeY0wl/+mCf9qawbtkpZaed4Q3jcq91bKh2B4eTMmJlAO8o6e47LDzNdlCu1wjM0hyRP9GgdbBL81RtnJ4qKrrTDJDVxm5C5YYyu0d2+ZXnSR/X01egajl0Fjnc5E49kBSp37qQ8unP4hr8Ic6R0M4jZOP9jIjeQcKSp1i5JXHuyf+JnbNWWJvz10RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set type guesthouse and parking yes. Turn 4 set pricerange moderate and internet yes. The date turn gives no weekday or night count, so booking slots stay null.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 264,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00031,
+ "latency_ms": 1959
+}

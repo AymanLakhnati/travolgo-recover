@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set parking yes. Turn 2 set area dontcare and price moderate. Turn 6 set stars 4. Turn 8 set Wednesday, 4 nights, 4 guests. Turn 10 is a bare 'doesn't matter' that confirms area dontcare. Type stays null because the user never named guesthouse.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1 set parking yes. Turn 2 set area dontcare and price moderate. Turn 6 set stars 4. Turn 8 set Wednesday, 4 nights, 4 guests. Turn 10 is a bare 'doesn't matter' that confirms area dontcare. Type stays null because the user never named guesthouse.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS7ggKEAgkGAI4AUIIdGhpbmtpbmcSDEI8gwHNsXYnQGM06BoM+9o8CcvfMbZbTwRbIjCNcRiyH8GqHxYz69QJKMyCLVpbMBbaWjMU93b+2moTG693ydIA4C85Rc6tdyg1QMsqiwjO1lU+96/NrtCr17M1XmrV3otflCV481SFB8en+DGFaom+ZlRWgFr5JvOSozbyy82fP8FXBD2mrE+o+Vxy2uZ3D0kqQr2nUIfNl8wKB7FY8kVgqnIBnCBPs239hPTN6Dr8vu0mjfz79IYLbly/VFeElbYcF1LYK4YVqajOlmLzcJPnLGSr800zYgT39wtmW5dZgj9dS4WOjBjy12KCQFNWSrnZ1hjpAfUYqKZLGHxk5ckoCv9+aAbm3s9e31fPL3zXQgCyiWOGTsA1C6l8jWAZDU+/zvotuDtj8Q41Ijx5RsOq9VDwAv73RWRwwUheqGx8CqI1XNSr5PfNFpGJM21zo/lGEOdTJj8oZ1CSRbxunbhXUAKNQ8eivpXsVCwKtbbgljr9lIISD0JicDFotWSfPlsEC/KO9XBJAvyeG6/7uH9azWz4I+xR/6k01U6dTNZmkw2cD36MimHSmEjibo0hMMDTeOrPGZQREb4cWKWcDbKeGmQA2sVKEnl2bgSJq6WOvsZc4Pu6tMiThb8Fpo628o+SP7F7kk1LENGC4f9S2gzUbLadcyx+GRmSa5kDzRaaFDX/4qs2b7q7CcyKgxhBDwOLrZw+65ssL44Abqk0StBYcDcA5onK3lwWjkVweYA0iTHhnhQvjtrWoCvTvBIN4a38nAS6IdlyzMwBQqsVvV9ZMsz09T5yQvnQSInDj3u5tGzalE0ZD+jj84ImrzGR9HjhBPKctCU6a0135PgU6nJXqc69RbSfru4ix4yEb8ptVbKyeQXvfCHkHOt04lo0zs3IhKHKGW2Hs7zp7xjSkNXSh0rPDiT7+THn9BhUCqt+0bjkkOchmbs/W11BjFmkDvQAIoxMOxGv0ItcH4yJpgTqH3Tc3xn98cAyiEg09kEwgsDuUj6yqAqifvAPVodob+ycDEGgDinbs+OKt4HneFRmHZHNzVZxXqL7poRU9tR5mYY+hJtXLHhYQqcaqObM6tabAVaRGLarmWoA4Q41IBc/me8AxEBjoZZ029qbXTD3+ly9SADrZKDT4FAXiHAJsk2gHJewma66hqELgwvGfGsJIOY0hGAOPeQXsFbgqqP3QVzDvpXPq49lJEaQewL5yFSI6bHfBi6vO978ImTp9uGoDJ/85/uWGQWi/cl8jUVEkO6WQnoSJnsWAkfh7ZE+zeAEb9+MUK80UDjwM2TwowRcJ7BvglbdtylBqoELBaYFMf61M3EjvkHrMPDUf5RhYtW9yBrw6glMksPLuLiWqkJ//srHqncIur9M3P0u6w0ZqXRVpdcGtOEhgv+w76JTqDu0fC9MB3BqmXLHgZSbpKPr/1FEcy2JE3afTQNwkUNjGDk0Ajqf6zJkMBtFaqFP1D6FKyc/ZZLak40YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set parking yes. Turn 2 set area dontcare and price moderate. Turn 6 set stars 4. Turn 8 set Wednesday, 4 nights, 4 guests. Turn 10 is a bare 'doesn't matter' that confirms area dontcare. Type stays null because the user never named guesthouse.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 649,
+  "out": 388,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005452,
+ "latency_ms": 3636
+}

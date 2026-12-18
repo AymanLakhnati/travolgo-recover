@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: parking yes. Turn 2: 'not important' answering stars/area question → dontcare both; guesthouse. Turn 4: cheap. Turn 6: accepts Allenbell, 4 nights, wednesday, 5 people.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0: parking yes. Turn 2: 'not important' answering stars/area question → dontcare both; guesthouse. Turn 4: cheap. Turn 6: accepts Allenbell, 4 nights, wednesday, 5 people.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "dontcare",
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: parking yes. Turn 2: 'not important' answering stars/area question → dontcare both; guesthouse. Turn 4: cheap. Turn 6: accepts Allenbell, 4 nights, wednesday, 5 people.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 611,
+  "out": 179,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006571,
+ "latency_ms": 2800
+}

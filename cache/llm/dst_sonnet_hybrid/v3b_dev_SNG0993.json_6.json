@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: cheap, wifi. Turn 2: 2 stars (generic 'hotel', so type null). Turn 3: price changed to moderate, stars 2, wifi. Turn 4: chose Ashley House, canonical 'ashley hotel'.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: cheap, wifi. Turn 2: 2 stars (generic 'hotel', so type null). Turn 3: price changed to moderate, stars 2, wifi. Turn 4: chose Ashley House, canonical 'ashley hotel'.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: cheap, wifi. Turn 2: 2 stars (generic 'hotel', so type null). Turn 3: price changed to moderate, stars 2, wifi. Turn 4: chose Ashley House, canonical 'ashley hotel'.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 372,
+  "out": 171,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002728,
+ "latency_ms": 2510
+}

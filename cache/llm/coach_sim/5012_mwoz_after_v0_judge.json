@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer only wanted contact details, never agreed to book or pay through the bot, and left to look up the hotel's information and call them directly.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer only wanted contact details, never agreed to book or pay through the bot, and left to look up the hotel's information and call them directly."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer only wanted contact details, never agreed to book or pay through the bot, and left to look up the hotel's information and call them directly.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 785,
+  "out": 60,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00434,
+ "latency_ms": 1589
+}

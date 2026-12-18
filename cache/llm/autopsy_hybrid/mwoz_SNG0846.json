@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the phone number and address please?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"There was no real bot failure: the customer only wanted Lovell Lodge's contact details, got them, and likely went to the hotel directly; missing_info is the closest fit.\",\"reasoning_steps\":[\"Customer asked only for information about Lovell Lodge, with no dates, guests or booking request.\",\"The bot answered correctly with location, star rating, price range, address and phone number.\",\"The customer politely ended the chat: 'That's all I need.' No objection was raised.\",\"No price, payment, trust or language issue appears, so missing_info is the closest fit: the chat was info-only.\",\"No price, dates or budget were given, so the lost revenue is estimated at 0 MAD.\",\"Recoverability is low because there was no booking intent and the customer may contact the hotel directly.\"]}",
+ "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the phone number and address please?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"There was no real bot failure: the customer only wanted Lovell Lodge's contact details, got them, and likely went to the hotel directly; missing_info is the closest fit.\",\"reasoning_steps\":[\"Customer asked only for information about Lovell Lodge, with no dates, guests or booking request.\",\"The bot answered correctly with location, star rating, price range, address and phone number.\",\"The customer politely ended the chat: 'That's all I need.' No objection was raised.\",\"No price, payment, trust or language issue appears, so missing_info is the closest fit: the chat was info-only.\",\"No price, dates or budget were given, so the lost revenue is estimated at 0 AED.\",\"Recoverability is low because there was no booking intent and the customer may contact the hotel directly.\"]}",
  "data": {
   "drop_turn": 4,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "The bot answered correctly with location, star rating, price range, address and phone number.",
    "The customer politely ended the chat: 'That's all I need.' No objection was raised.",
    "No price, payment, trust or language issue appears, so missing_info is the closest fit: the chat was info-only.",
-   "No price, dates or budget were given, so the lost revenue is estimated at 0 MAD.",
+   "No price, dates or budget were given, so the lost revenue is estimated at 0 AED.",
    "Recoverability is low because there was no booking intent and the customer may contact the hotel directly."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the phone number and address please?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"There was no real bot failure: the customer only wanted Lovell Lodge's contact details, got them, and likely went to the hotel directly; missing_info is the closest fit.\",\"reasoning_steps\":[\"Customer asked only for information about Lovell Lodge, with no dates, guests or booking request.\",\"The bot answered correctly with location, star rating, price range, address and phone number.\",\"The customer politely ended the chat: 'That's all I need.' No objection was raised.\",\"No price, payment, trust or language issue appears, so missing_info is the closest fit: the chat was info-only.\",\"No price, dates or budget were given, so the lost revenue is estimated at 0 MAD.\",\"Recoverability is low because there was no booking intent and the customer may contact the hotel directly.\"]}",
+   "text": "{\"drop_turn\":4,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the phone number and address please?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"There was no real bot failure: the customer only wanted Lovell Lodge's contact details, got them, and likely went to the hotel directly; missing_info is the closest fit.\",\"reasoning_steps\":[\"Customer asked only for information about Lovell Lodge, with no dates, guests or booking request.\",\"The bot answered correctly with location, star rating, price range, address and phone number.\",\"The customer politely ended the chat: 'That's all I need.' No objection was raised.\",\"No price, payment, trust or language issue appears, so missing_info is the closest fit: the chat was info-only.\",\"No price, dates or budget were given, so the lost revenue is estimated at 0 AED.\",\"Recoverability is low because there was no booking intent and the customer may contact the hotel directly.\"]}",
    "type": "text"
   }
  ],

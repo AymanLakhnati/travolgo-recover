@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh ok thanks, 279 per night is fine. Please book Allenbell for me then\",\"status\":\"booked\"}",
+ "data": {
+  "message": "Oh ok thanks, 279 per night is fine. Please book Allenbell for me then",
+  "status": "booked"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh ok thanks, 279 per night is fine. Please book Allenbell for me then\",\"status\":\"booked\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 545,
+  "out": 44,
+  "cache_read": 0,
+  "cache_write": 901
+ },
+ "cost_usd": 0.007565,
+ "latency_ms": 1649
+}

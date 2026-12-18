@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":6,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"It's a 3 star hotel.\",\"lost_revenue_mad\":0,\"recoverability\":42,\"summary\":\"The customer asked for an expensive hotel in the south but got a single 3-star option and no alternatives, so they took the contact details and left without booking.\",\"reasoning_steps\":[\"Customer wanted an expensive hotel in the south with free wifi.\",\"The bot offered only The Lensfield Hotel; the customer checked its star rating.\",\"The bot confirmed it is just 3 stars and offered no higher-end alternatives or dates.\",\"The price flag is wrong: 'expensive' was a preference, not a complaint; the bot answered every question.\",\"No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 MAD.\",\"Recovery is moderate: interest is real, but the customer likely plans to book directly.\"]}",
+ "text": "{\"drop_turn\":6,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"It's a 3 star hotel.\",\"lost_revenue_mad\":0,\"recoverability\":42,\"summary\":\"The customer asked for an expensive hotel in the south but got a single 3-star option and no alternatives, so they took the contact details and left without booking.\",\"reasoning_steps\":[\"Customer wanted an expensive hotel in the south with free wifi.\",\"The bot offered only The Lensfield Hotel; the customer checked its star rating.\",\"The bot confirmed it is just 3 stars and offered no higher-end alternatives or dates.\",\"The price flag is wrong: 'expensive' was a preference, not a complaint; the bot answered every question.\",\"No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 AED.\",\"Recovery is moderate: interest is real, but the customer likely plans to book directly.\"]}",
  "data": {
   "drop_turn": 6,
   "root_cause": "no_availability_or_poor_alternatives",
@@ -12,7 +12,7 @@
    "The bot offered only The Lensfield Hotel; the customer checked its star rating.",
    "The bot confirmed it is just 3 stars and offered no higher-end alternatives or dates.",
    "The price flag is wrong: 'expensive' was a preference, not a complaint; the bot answered every question.",
-   "No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 MAD.",
+   "No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 AED.",
    "Recovery is moderate: interest is real, but the customer likely plans to book directly."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":6,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"It's a 3 star hotel.\",\"lost_revenue_mad\":0,\"recoverability\":42,\"summary\":\"The customer asked for an expensive hotel in the south but got a single 3-star option and no alternatives, so they took the contact details and left without booking.\",\"reasoning_steps\":[\"Customer wanted an expensive hotel in the south with free wifi.\",\"The bot offered only The Lensfield Hotel; the customer checked its star rating.\",\"The bot confirmed it is just 3 stars and offered no higher-end alternatives or dates.\",\"The price flag is wrong: 'expensive' was a preference, not a complaint; the bot answered every question.\",\"No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 MAD.\",\"Recovery is moderate: interest is real, but the customer likely plans to book directly.\"]}",
+   "text": "{\"drop_turn\":6,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"It's a 3 star hotel.\",\"lost_revenue_mad\":0,\"recoverability\":42,\"summary\":\"The customer asked for an expensive hotel in the south but got a single 3-star option and no alternatives, so they took the contact details and left without booking.\",\"reasoning_steps\":[\"Customer wanted an expensive hotel in the south with free wifi.\",\"The bot offered only The Lensfield Hotel; the customer checked its star rating.\",\"The bot confirmed it is just 3 stars and offered no higher-end alternatives or dates.\",\"The price flag is wrong: 'expensive' was a preference, not a complaint; the bot answered every question.\",\"No price, dates or nights were ever quoted, so the measurable revenue at stake is 0 AED.\",\"Recovery is moderate: interest is real, but the customer likely plans to book directly.\"]}",
    "type": "text"
   }
  ],

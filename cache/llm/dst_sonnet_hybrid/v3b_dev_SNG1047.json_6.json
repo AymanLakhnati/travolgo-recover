@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3 and area south. Earlier price questions asked about cheap, but the final turn changed the price range to expensive. No type, name or booking details were given.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3 and area south. Earlier price questions asked about cheap, but the final turn changed the price range to expensive. No type, name or booking details were given.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3 and area south. Earlier price questions asked about cheap, but the final turn changed the price range to expensive. No type, name or booking details were given.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 304,
+  "out": 133,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002212,
+ "latency_ms": 2374
+}

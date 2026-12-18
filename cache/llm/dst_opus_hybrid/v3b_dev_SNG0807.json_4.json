@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and price cheap; turn 2 asked about parking (yes); turn 4 gave 6 people, Thursday, 4 nights. 'a hotel' is generic, so type stays null; no specific hotel chosen.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east and price cheap; turn 2 asked about parking (yes); turn 4 gave 6 people, Thursday, 4 nights. 'a hotel' is generic, so type stays null; no specific hotel chosen.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and price cheap; turn 2 asked about parking (yes); turn 4 gave 6 people, Thursday, 4 nights. 'a hotel' is generic, so type stays null; no specific hotel chosen.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 392,
+  "out": 161,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005335,
+ "latency_ms": 2355
+}

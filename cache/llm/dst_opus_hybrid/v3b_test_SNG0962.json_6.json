@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: centre, parking yes. Turn2: cheap guesthouse. Turn4: accepted alexander b&b, 2 people, tuesday, 5 nights. Last turn adds nothing.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn0: centre, parking yes. Turn2: cheap guesthouse. Turn4: accepted alexander b&b, 2 people, tuesday, 5 nights. Last turn adds nothing.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "alexander bed and breakfast",
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: centre, parking yes. Turn2: cheap guesthouse. Turn4: accepted alexander b&b, 2 people, tuesday, 5 nights. Last turn adds nothing.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 622,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006335,
+ "latency_ms": 2229
+}

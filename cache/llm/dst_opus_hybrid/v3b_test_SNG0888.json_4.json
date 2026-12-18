@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and moderate price; turn 2 set 3 stars; turn 4 accepted Bridge Guest House for 4 people.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":null,\"bookpeople\":\"4\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and moderate price; turn 2 set 3 stars; turn 4 accepted Bridge Guest House for 4 people.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": null,
+  "bookpeople": "4",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and moderate price; turn 2 set 3 stars; turn 4 accepted Bridge Guest House for 4 people.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":null,\"bookpeople\":\"4\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 139,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004767,
+ "latency_ms": 2858
+}

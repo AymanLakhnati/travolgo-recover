@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 internet yes; turn 2 moderate price, 4 stars; turn 4 area explicitly dontcare. Rule state confirmed.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 internet yes; turn 2 moderate price, 4 stars; turn 4 area explicitly dontcare. Rule state confirmed.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 internet yes; turn 2 moderate price, 4 stars; turn 4 area explicitly dontcare. Rule state confirmed.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 287,
+  "out": 132,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004335,
+ "latency_ms": 2186
+}

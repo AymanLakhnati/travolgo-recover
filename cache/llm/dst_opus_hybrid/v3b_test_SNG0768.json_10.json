@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 accepted University Arms, saturday; turn8 3 people; turn10 stay changed to 2.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 accepted University Arms, saturday; turn8 3 people; turn10 stay changed to 2.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 accepted University Arms, saturday; turn8 3 people; turn10 stay changed to 2.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 632,
+  "out": 150,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006075,
+ "latency_ms": 1985
+}

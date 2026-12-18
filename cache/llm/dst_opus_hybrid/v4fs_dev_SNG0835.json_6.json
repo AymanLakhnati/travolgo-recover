@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named alpha-milton guest house; turn 2 gave 8 people, 5 nights, Thursday. No other constraints from user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 named alpha-milton guest house; turn 2 gave 8 people, 5 nights, Thursday. No other constraints from user.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "alpha-milton guest house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named alpha-milton guest house; turn 2 gave 8 people, 5 nights, Thursday. No other constraints from user.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"alpha-milton guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 414,
+  "out": 135,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007234,
+ "latency_ms": 2147
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named university arms hotel; turn 2 gave booking details: 1 person, sunday, 3 nights. System-volunteered facts not constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 named university arms hotel; turn 2 gave booking details: 1 person, sunday, 3 nights. System-volunteered facts not constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named university arms hotel; turn 2 gave booking details: 1 person, sunday, 3 nights. System-volunteered facts not constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 285,
+  "out": 137,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004427,
+ "latency_ms": 2863
+}

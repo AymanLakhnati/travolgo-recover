@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 4 and type guesthouse; turn 2 set area dontcare (named slot) and parking yes.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and type guesthouse; turn 2 set area dontcare (named slot) and parking yes.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 4 and type guesthouse; turn 2 set area dontcare (named slot) and parking yes.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 252,
+  "out": 125,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006386,
+ "latency_ms": 1779
+}

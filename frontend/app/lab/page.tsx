@@ -22,7 +22,9 @@ function Stat({ label, value, sub, tone }: { label: string; value: string; sub: 
 
 function Hero({ s }: { s: DstSummary }) {
   const m = Object.fromEntries(s.methods.map((x) => [String(x.id), x]));
-  const rules = m.rules, qwen = m.qwen, claude = m.claude, hybrid = m.hybrid;
+  const rules = m.rules, best = m[s.best_method ?? "hybrid"] ?? m.hybrid, opus = m.opus;
+  const vsQwen = s.paired_jga_diff?.claude_minus_qwen;
+  const pts = (v: number) => `${v >= 0 ? "+" : "−"}${Math.abs(v * 100).toFixed(0)}`;
   return (
     <motion.div variants={fadeUp}>
       <Card className="overflow-hidden border-white/[.09]" data-testid="lab-hero">
@@ -31,29 +33,36 @@ function Hero({ s }: { s: DstSummary }) {
         <div className="relative p-5 sm:p-8">
           <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-white/10 bg-white/[.04] py-1 pe-3 ps-1 text-[11.5px] text-muted">
             <span className="whitespace-nowrap rounded-full bg-sky-400/15 px-2 py-0.5 font-semibold text-sky-300">Real data</span>
-            <span className="truncate">{s.dataset.name} · {s.dataset.license} licence</span>
+            <span className="truncate">{s.dataset.name} · {s.dataset.license} licence · {s.n_turns} held-out test turns</span>
           </div>
           <h1 className="text-gradient text-[28px] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[40px]" data-testid="page-title">
             Booking-state lab: can the bot <span className="text-gradient-accent">keep track of what the guest wants?</span>
           </h1>
           <p className="mt-4 max-w-3xl text-[14px] leading-relaxed text-muted sm:text-[15px]">
             After every guest message, a booking assistant has to know 10 things: area, price, stars, type, name, parking, wifi, day, people, nights.
-            Get one wrong and the bot quotes the wrong hotel. Here are the TravolGo assessment results on {s.n_turns} real test turns ({s.n_dialogues} dialogues),
-            next to new Claude runs on exactly the same turns. <span className="text-fg">Short version: Claude matches the hand-written rules and beats the small local LLM by about 33 points; Claude + rules is best on every metric, but within noise.</span>
+            We scored the TravolGo assessment methods and new Claude runs on the same {s.n_turns} real test turns ({s.n_dialogues} dialogues), choosing every prompt on a separate DEV split.{" "}
+            {best && <span className="text-fg">Claude + rules gets {fmtPct(best.slot_acc, 1)} of individual slot decisions right, and {best.slot_precision != null ? fmtPct(best.slot_precision, 1) : "most"} of the values it fills are correct. </span>}
+            The strict headline metric, joint goal accuracy, only counts a turn when <em>all 10 slots</em> exactly match the human annotation, so one slip anywhere zeroes the turn.
           </p>
           <div className="mt-6 grid grid-cols-2 gap-2.5 lg:grid-cols-4">
-            {rules && <Stat label="Rules baseline" value={fmtPct(rules.jga, 1)} sub={`joint goal accuracy · CI ${fmtPct(rules.jga_ci[0], 1)} to ${fmtPct(rules.jga_ci[1], 1)}`} tone="sky" />}
-            {qwen && <Stat label="Local Qwen 1.5B" value={fmtPct(qwen.jga, 1)} sub={`over-fills ${fmtPct(qwen.overfill_rate ?? 0, 1)} of empty slots`} tone="rose" />}
-            {claude && <Stat label="Claude Haiku" value={fmtPct(claude.jga, 1)} sub={`joint goal accuracy · CI ${fmtPct(claude.jga_ci[0], 1)} to ${fmtPct(claude.jga_ci[1], 1)}`} tone="accent" />}
-            {hybrid && <Stat label="Claude + rules" value={fmtPct(hybrid.jga, 1)} sub={`best on every metric · over-fill ${hybrid.overfill_rate == null ? "-" : fmtPct(hybrid.overfill_rate, 1)}`} tone="accent" />}
+            {best && <Stat label="Slot accuracy" value={fmtPct(best.slot_acc, 1)} sub={`Claude + rules · each of 10 slots per turn · rules ${fmtPct(rules?.slot_acc ?? 0, 1)}`} tone="accent" />}
+            {best?.slot_f1 != null && <Stat label="Slot F1 · precision" value={`${fmtPct(best.slot_f1, 1)}`} sub={`filled values only · ${fmtPct(best.slot_precision ?? 0, 1)} of filled values are right`} tone="accent" />}
+            {best && <Stat label="Strict joint accuracy" value={fmtPct(best.jga, 1)} sub={`all 10 slots exact, every turn · CI ${fmtPct(best.jga_ci[0], 1)} to ${fmtPct(best.jga_ci[1], 1)} · rules ${fmtPct(rules?.jga ?? 0, 1)}`} tone="sky" />}
+            {vsQwen && <Stat label="vs local Qwen 1.5B" value={`${pts(vsQwen.jga_diff)} pts`} sub={`joint accuracy, Claude alone · paired CI ${pts(vsQwen.ci95[0])} to ${pts(vsQwen.ci95[1])}: a clear win`} tone="accent" />}
           </div>
+          {opus && best && (
+            <div className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl border border-amber-300/15 bg-amber-300/[.04] px-3.5 py-2.5 text-[12.5px] text-muted" data-testid="opus-insight">
+              <span className="font-semibold text-amber-200">Bigger model, same score.</span>
+              <span>Opus 5.5 + rules: {fmtPct(opus.jga, 1)} strict JGA at {Math.round((opus.cost_usd ?? 0) / Math.max(best.cost_usd ?? 0.0001, 0.0001))}× the cost of Haiku + rules. The remaining errors are mostly annotation conventions (e.g. whether "a hotel" sets type=hotel), not understanding; ignoring the inconsistently labelled type slot, Claude + rules reaches {fmtPct(best.jga_no_type ?? 0, 1)} (diagnostic).</span>
+            </div>
+          )}
         </div>
       </Card>
     </motion.div>
   );
 }
 
-const PAIRS: [string, string][] = [["claude_minus_qwen", "Claude vs Qwen 1.5B"], ["claude_minus_rules", "Claude vs rules"], ["hybrid_minus_rules", "Claude + rules vs rules"], ["hybrid_minus_claude", "Claude + rules vs Claude"]];
+const PAIRS: [string, string][] = [["claude_minus_qwen", "Claude vs Qwen 1.5B"], ["claude_minus_rules", "Claude vs rules"], ["hybrid_minus_rules", "Claude + rules vs rules"], ["hybrid_minus_claude", "Claude + rules vs Claude"], ["opus_minus_rules", "Opus + rules vs rules"], ["opus_minus_hybrid", "Opus + rules vs Haiku + rules"]];
 function PairedDiffs({ d }: { d: NonNullable<DstSummary["paired_jga_diff"]> }) {
   const rows = PAIRS.filter(([k]) => d[k]);
   if (!rows.length) return null;
@@ -61,7 +70,7 @@ function PairedDiffs({ d }: { d: NonNullable<DstSummary["paired_jga_diff"]> }) {
   return (
     <div className="border-t border-white/[.06] px-4 py-4 sm:px-5" data-testid="paired-diffs">
       <div className="mb-2.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-muted">Is the gap real? Paired bootstrap by dialogue, joint goal accuracy difference</div>
-      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-3">
         {rows.map(([k, label]) => {
           const x = d[k];
           const clear = x.ci95[0] > 0 || x.ci95[1] < 0;
@@ -101,8 +110,8 @@ export default function LabPage() {
 
       <motion.div variants={fadeUp}>
         <Card>
-          <CardHeader icon={<Scale />} title="Joint goal accuracy: all 10 slots right after a user turn"
-            sub={<>Bars show the share of the {data.n_turns} test turns where every slot matched gold, whiskers the 95% bootstrap CI. <span className="text-fg">Assessment</span> rows are the original results; <span className="text-emerald-300">new · Claude</span> rows were run for this demo.</>}
+          <CardHeader icon={<Scale />} title="Strict joint goal accuracy, plus complementary metrics"
+            sub={<>Bars show the share of the {data.n_turns} test turns where every one of the 10 slots matched gold, whiskers the 95% bootstrap CI (resampling whole dialogues). Slot F1 and final-state accuracy are complementary views; hover a column title for its definition. <span className="text-fg">Assessment</span> rows are the original results; <span className="text-emerald-300">new · Claude</span> rows were run for this demo.</>}
             right={<Badge tone="info" className="hidden sm:inline-flex">{data.split} split</Badge>} />
           <div className="p-3 pt-4 sm:p-5 sm:pt-4"><JgaChart methods={data.methods} /></div>
           {data.paired_jga_diff && <PairedDiffs d={data.paired_jga_diff} />}
@@ -121,7 +130,7 @@ export default function LabPage() {
             <p className={cn("text-fg/90", data.note.length > 400 && "text-[12.5px]")}>{data.note}</p>
             <ul className={cn("space-y-1.5 text-[12.5px]", data.note.length > 400 && "hidden")}>
               <li className="flex gap-2"><span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-muted" />The Qwen model ran locally with sampled decoding; its over-fill (inventing slots the guest never mentioned) is what sank it.</li>
-              <li className="flex gap-2"><span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-muted" />Slot accuracy looks high for everyone because most slots are empty most of the time. Joint accuracy is the honest metric.</li>
+              <li className="flex gap-2"><span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-muted" />Slot accuracy looks high for everyone because most slots are empty most of the time; slot F1 ignores empty slots. Joint accuracy is the strict metric.</li>
             </ul>
             <div className="flex flex-wrap items-center gap-2 border-t border-white/[.06] pt-3 text-[12px]" data-testid="lab-credit">
               <BookOpenCheck className="h-3.5 w-3.5 text-sky-300" />

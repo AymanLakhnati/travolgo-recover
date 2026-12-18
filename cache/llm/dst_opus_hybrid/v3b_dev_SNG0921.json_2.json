@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: free parking and wifi -> parking yes, internet yes. Turn 2: moderate price, any part of town -> area dontcare; 'hotel' is generic, so type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: free parking and wifi -> parking yes, internet yes. Turn 2: moderate price, any part of town -> area dontcare; 'hotel' is generic, so type stays null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: free parking and wifi -> parking yes, internet yes. Turn 2: moderate price, any part of town -> area dontcare; 'hotel' is generic, so type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 262,
+  "out": 146,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004515,
+ "latency_ms": 2081
+}

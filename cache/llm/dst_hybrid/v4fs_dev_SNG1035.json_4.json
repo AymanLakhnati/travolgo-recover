@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area west and type guesthouse; turn 2 asked about free parking so parking yes. Turn 4 chose Finches (finches bed and breakfast), booking saturday, 2 people, 4 nights. Rule state is supported; internet and pricerange not expressed.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area west and type guesthouse; turn 2 asked about free parking so parking yes. Turn 4 chose Finches (finches bed and breakfast), booking saturday, 2 people, 4 nights. Rule state is supported; internet and pricerange not expressed.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area west and type guesthouse; turn 2 asked about free parking so parking yes. Turn 4 chose Finches (finches bed and breakfast), booking saturday, 2 people, 4 nights. Rule state is supported; internet and pricerange not expressed.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 453,
+  "out": 185,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000282,
+ "latency_ms": 2299
+}

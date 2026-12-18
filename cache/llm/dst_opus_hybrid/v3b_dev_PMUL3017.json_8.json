@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 internet yes, parking no; turn2 guesthouse, parking no again; turn4 area east; turn6 booked a and b guest house, 7 people, 5 nights, tuesday.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn0 internet yes, parking no; turn2 guesthouse, parking no again; turn4 area east; turn6 booked a and b guest house, 7 people, 5 nights, tuesday.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "no",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 internet yes, parking no; turn2 guesthouse, parking no again; turn4 area east; turn6 booked a and b guest house, 7 people, 5 nights, tuesday.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 613,
+  "out": 155,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006099,
+ "latency_ms": 2358
+}

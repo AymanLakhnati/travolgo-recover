@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I found allenbell to meet your needs. Would you like me to book that for you?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer wanted a cheap guesthouse with free parking but declined the booking after the bot pushed one property without a price, dates or details; weak classification, no objection was voiced.\",\"reasoning_steps\":[\"Customer wanted a cheap guesthouse with free parking in east Cambridge, outside TravolGo's four cities.\",\"The bot narrowed to Allenbell and asked to book without quoting price, dates or guest count.\",\"The customer declined with 'No that would be all' and gave no objection.\",\"No price, payment, trust or language signal exists; the only gap is the info-free offer, so missing_info fits loosely.\",\"No price, stay length or budget was given, so revenue at stake is estimated at 0 MAD.\",\"Recoverability is low because the customer took the phone number and seemed to want info only.\"]}",
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I found allenbell to meet your needs. Would you like me to book that for you?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer wanted a cheap guesthouse with free parking but declined the booking after the bot pushed one property without a price, dates or details; weak classification, no objection was voiced.\",\"reasoning_steps\":[\"Customer wanted a cheap guesthouse with free parking in east Cambridge, outside TravolGo's four cities.\",\"The bot narrowed to Allenbell and asked to book without quoting price, dates or guest count.\",\"The customer declined with 'No that would be all' and gave no objection.\",\"No price, payment, trust or language signal exists; the only gap is the info-free offer, so missing_info fits loosely.\",\"No price, stay length or budget was given, so revenue at stake is estimated at 0 AED.\",\"Recoverability is low because the customer took the phone number and seemed to want info only.\"]}",
  "data": {
   "drop_turn": 10,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "The bot narrowed to Allenbell and asked to book without quoting price, dates or guest count.",
    "The customer declined with 'No that would be all' and gave no objection.",
    "No price, payment, trust or language signal exists; the only gap is the info-free offer, so missing_info fits loosely.",
-   "No price, stay length or budget was given, so revenue at stake is estimated at 0 MAD.",
+   "No price, stay length or budget was given, so revenue at stake is estimated at 0 AED.",
    "Recoverability is low because the customer took the phone number and seemed to want info only."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I found allenbell to meet your needs. Would you like me to book that for you?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer wanted a cheap guesthouse with free parking but declined the booking after the bot pushed one property without a price, dates or details; weak classification, no objection was voiced.\",\"reasoning_steps\":[\"Customer wanted a cheap guesthouse with free parking in east Cambridge, outside TravolGo's four cities.\",\"The bot narrowed to Allenbell and asked to book without quoting price, dates or guest count.\",\"The customer declined with 'No that would be all' and gave no objection.\",\"No price, payment, trust or language signal exists; the only gap is the info-free offer, so missing_info fits loosely.\",\"No price, stay length or budget was given, so revenue at stake is estimated at 0 MAD.\",\"Recoverability is low because the customer took the phone number and seemed to want info only.\"]}",
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I found allenbell to meet your needs. Would you like me to book that for you?\",\"lost_revenue_mad\":0,\"recoverability\":25,\"summary\":\"The customer wanted a cheap guesthouse with free parking but declined the booking after the bot pushed one property without a price, dates or details; weak classification, no objection was voiced.\",\"reasoning_steps\":[\"Customer wanted a cheap guesthouse with free parking in east Cambridge, outside TravolGo's four cities.\",\"The bot narrowed to Allenbell and asked to book without quoting price, dates or guest count.\",\"The customer declined with 'No that would be all' and gave no objection.\",\"No price, payment, trust or language signal exists; the only gap is the info-free offer, so missing_info fits loosely.\",\"No price, stay length or budget was given, so revenue at stake is estimated at 0 AED.\",\"Recoverability is low because the customer took the phone number and seemed to want info only.\"]}",
    "type": "text"
   }
  ],

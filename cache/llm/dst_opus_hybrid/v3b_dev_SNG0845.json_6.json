@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 parking yes; turn2 guesthouse east; turn4 moderate replaces expensive; turn6 tuesday, 5 nights, 5 people; two hotels so name null.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn0 parking yes; turn2 guesthouse east; turn4 moderate replaces expensive; turn6 tuesday, 5 nights, 5 people; two hotels so name null.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 parking yes; turn2 guesthouse east; turn4 moderate replaces expensive; turn6 tuesday, 5 nights, 5 people; two hotels so name null.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 519,
+  "out": 150,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005623,
+ "latency_ms": 2058
+}

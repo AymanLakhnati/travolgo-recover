@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set guesthouse, wifi, parking; turn 3 area dontcare; turn 4 accepted Acorn, 5 nights Thursday, 'just for me' -> bookpeople 1 (missed by rules).\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 2 set guesthouse, wifi, parking; turn 3 area dontcare; turn 4 accepted Acorn, 5 nights Thursday, 'just for me' -> bookpeople 1 (missed by rules).",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": "thursday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 set guesthouse, wifi, parking; turn 3 area dontcare; turn 4 accepted Acorn, 5 nights Thursday, 'just for me' -> bookpeople 1 (missed by rules).\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 477,
+  "out": 170,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005855,
+ "latency_ms": 3045
+}

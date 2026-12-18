@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer declined the booking offer, only asked for the phone number, and after the bot's corrections decided to contact the guesthouse directly, so no booking was agreed.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer declined the booking offer, only asked for the phone number, and after the bot's corrections decided to contact the guesthouse directly, so no booking was agreed."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer declined the booking offer, only asked for the phone number, and after the bot's corrections decided to contact the guesthouse directly, so no booking was agreed.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1019,
+  "out": 70,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005476,
+ "latency_ms": 1796
+}

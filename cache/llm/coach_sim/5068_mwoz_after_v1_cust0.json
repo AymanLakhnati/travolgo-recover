@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ha, no worries, thanks for owning that. Ok if it's just tonight then, 1 night, just me. Can you book it now?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "Ha, no worries, thanks for owning that. Ok if it's just tonight then, 1 night, just me. Can you book it now?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ha, no worries, thanks for owning that. Ok if it's just tonight then, 1 night, just me. Can you book it now?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 514,
+  "out": 59,
+  "cache_read": 1001,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003436,
+ "latency_ms": 2343
+}

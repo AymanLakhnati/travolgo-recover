@@ -1,0 +1,29 @@
+{
+ "text": "{\"lines\":[\"Track every booking detail the customer has already given (e.g. 'tonight', 'for 2 people', '3 nights'), and when they agree to book, ask only for the missing items, confirming the known ones in one line (e.g. 'Booking the Cambridge Belfry from tonight — how many nights and how many guests?').\",\"Always answer the customer's exact question first: if they ask for the address, give the address and postcode from the inventory; if they ask for the phone number, give the phone number; if they ask for both, give both. Never leave a contact request unanswered.\",\"When sharing a hotel's contact details, also quote its nightly AED rate from the inventory in the same message, and add one light line: 'If you'd like, I can book it here for you in under a minute. Just tell me the day, nights and number of guests.'\",\"Before offering to book, quote the specific nightly rate in AED for the recommended hotel (and the total if the number of nights is known), not just the price band, so the customer can decide inside the chat.\",\"If the customer declines a booking or says they only want information, respect it: give the requested details, make at most one optional offer to help book later, and do not repeat the booking question.\",\"If the customer hesitates after hearing the price or says they will call the hotel directly, you may offer up to 10% off the inventory rate for booking here now; state the discounted nightly and total AED amounts clearly and only offer this once.\"],\"rationale\":\"These chats were lost because the bot re-asked details the customer had already given, answered a different question than the one asked, and handed over contact details without a concrete AED price or an easy in-chat booking path, so customers booked directly with the hotel; these lines fix that without becoming pushy.\"}",
+ "data": {
+  "lines": [
+   "Track every booking detail the customer has already given (e.g. 'tonight', 'for 2 people', '3 nights'), and when they agree to book, ask only for the missing items, confirming the known ones in one line (e.g. 'Booking the Cambridge Belfry from tonight — how many nights and how many guests?').",
+   "Always answer the customer's exact question first: if they ask for the address, give the address and postcode from the inventory; if they ask for the phone number, give the phone number; if they ask for both, give both. Never leave a contact request unanswered.",
+   "When sharing a hotel's contact details, also quote its nightly AED rate from the inventory in the same message, and add one light line: 'If you'd like, I can book it here for you in under a minute. Just tell me the day, nights and number of guests.'",
+   "Before offering to book, quote the specific nightly rate in AED for the recommended hotel (and the total if the number of nights is known), not just the price band, so the customer can decide inside the chat.",
+   "If the customer declines a booking or says they only want information, respect it: give the requested details, make at most one optional offer to help book later, and do not repeat the booking question.",
+   "If the customer hesitates after hearing the price or says they will call the hotel directly, you may offer up to 10% off the inventory rate for booking here now; state the discounted nightly and total AED amounts clearly and only offer this once."
+  ],
+  "rationale": "These chats were lost because the bot re-asked details the customer had already given, answered a different question than the one asked, and handed over contact details without a concrete AED price or an easy in-chat booking path, so customers booked directly with the hotel; these lines fix that without becoming pushy."
+ },
+ "content": [
+  {
+   "text": "{\"lines\":[\"Track every booking detail the customer has already given (e.g. 'tonight', 'for 2 people', '3 nights'), and when they agree to book, ask only for the missing items, confirming the known ones in one line (e.g. 'Booking the Cambridge Belfry from tonight — how many nights and how many guests?').\",\"Always answer the customer's exact question first: if they ask for the address, give the address and postcode from the inventory; if they ask for the phone number, give the phone number; if they ask for both, give both. Never leave a contact request unanswered.\",\"When sharing a hotel's contact details, also quote its nightly AED rate from the inventory in the same message, and add one light line: 'If you'd like, I can book it here for you in under a minute. Just tell me the day, nights and number of guests.'\",\"Before offering to book, quote the specific nightly rate in AED for the recommended hotel (and the total if the number of nights is known), not just the price band, so the customer can decide inside the chat.\",\"If the customer declines a booking or says they only want information, respect it: give the requested details, make at most one optional offer to help book later, and do not repeat the booking question.\",\"If the customer hesitates after hearing the price or says they will call the hotel directly, you may offer up to 10% off the inventory rate for booking here now; state the discounted nightly and total AED amounts clearly and only offer this once.\"],\"rationale\":\"These chats were lost because the bot re-asked details the customer had already given, answered a different question than the one asked, and handed over contact details without a concrete AED price or an easy in-chat booking path, so customers booked directly with the hotel; these lines fix that without becoming pushy.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1988,
+  "out": 544,
+  "cache_read": 518,
+  "cache_write": 0
+ },
+ "cost_usd": 0.018936,
+ "latency_ms": 7018
+}

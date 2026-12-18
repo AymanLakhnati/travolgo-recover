@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes; turn 2 expensive, changed to cheap in turn 3 (generic 'hotel' not a type change).\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and parking yes; turn 2 expensive, changed to cheap in turn 3 (generic 'hotel' not a type change).",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes; turn 2 expensive, changed to cheap in turn 3 (generic 'hotel' not a type change).\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 273,
+  "out": 136,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004359,
+ "latency_ms": 2012
+}

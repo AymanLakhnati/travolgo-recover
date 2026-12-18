@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 Saturday; turn8 3 people; stay changed to 2 then back to 3. User asked for another hotel, so name stays null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 Saturday; turn8 3 people; stay changed to 2 then back to 3. User asked for another hotel, so name stays null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQStggKEAgkGAI4AUIIdGhpbmtpbmcSDKSjxUs3DnL8SkgJIhoMh2tp8Yj1DjiXhJlfIjBVbFx5wIQFgzwwNN7P5DK/aajHsNeOeXcRApUT6jg9qaG0ounx4N+WkDm0bGMKty8q0we9j+1+aCX9XOTYno1WpDdP5ptemBqxYWTYyQeUt+RSVbx8Sam2mfftfKfj/gwp1VEKyPae1ASc7P//UqZgOaYearPp10V7gh9fazqIar7GgmuH2XNvIBKVjsUagHf2yudOB3NDlBIOvXC9CQMmt+c3k/wuUofQV8Tg/zaP5XpJdPNRXp0X7JGc9xa9vShWrArSOr3X8iO0wa1ALTt5pLvQAhPmRBWr5mYxBZJnfqt0Vzw8iPwyVNWJo9OUeFIdl4ywYJ94LZ9JIhv2waPJ9ptxfsMRL2ZYJNSUV2GyutlUxFP2nby9dTci2Mcgc/LdVDtZrYlmwHbXWfpwk01/MZ4rF+dFdi6/cyMfaA7IUJXli7BV75LOUwMnxNCBy4bT55xZyeHQ9CJTV/KfBIKTrdpCGJe+Av9CsXTPuCfNchjIWpKlN/XXCRxKoSAJMK8oq2kRPPxGD89ir9vJbeIKjG/95IWMw1WmGv9OKXC9rZdWmCXtT0A9BuzhDWNYeTCPrmKTSD25el7L/ZoFk3RyjhEFC9T264g0HOPOgR4eXCMqa5nzEjFG4rtGtfmH3brhs/wHkxTopl1/coTdIGRxqwczrrJTLtgkNeA3t5zwNjQUur0y7xZsiduLkJfUlmgMYMiEttc0a0DClat6OjrRK0XlHmHylPKeolkOCVMzHy1kFvJy0OR9msEjXQnJDsDZp7L0Sauw/WIJcQEN2K8xXTIbK/7rBFYUeIb6XGW3plH2p80evj57nHoSexXvosWml8XTsMMXI4KZXYv1Dgf90iltcVQJUR0gJU2pCb/cVb2pRulffYYAmRMnxnJzxyec2+UH6NziiynGAs89fA9qyDF/S+nh2YsTERUZE3e+NjzbbFjlzeiGVQIBTPyb5V1eYi0KmMmL5mn4tD7b0PzS+ereHJy+VloaUX0sYiW08FjqU4fgz0bcncMTnCexr/d9xf8aL0lj6llzF0umPDrPh5PXM5+1juGkAdsZlZ9vJYSNYHhLcJZiYooOJEfS6h6dZC+/RGrSTsqwSsM9ilVZCvPs1eDQiYwFfZ/Nj9DCXt4ffG1TKNzg5mWnIi3aWMaI8MCoROVl0Kg5V/Ndvz/KRsweXX9owhyvre2HTmiMzeGaKnBVxo1fOIDJWXG/gJCwbbYzkc5YBxeL+WRprYWOA4NTHZfumTaBGdCBTtK4blczS6dXuQUeH/CGQyAU6PfHx3sSyz6PNNBUQSEWKJx3Z0nyrdT3THFgxlwS+0Q4EqWsKhMdmHCQ/C44RGcaMM/bGUOd4/XJ+OV8ukXrXFyXc6u22UmyGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 stars 4; turn2 type hotel; turn4 area centre; turn6 Saturday; turn8 3 people; stay changed to 2 then back to 3. User asked for another hotel, so name stays null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 745,
+  "out": 304,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009607,
+ "latency_ms": 3954
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 'the hotel should include' wifi sets type hotel, internet yes; turn2 4 stars, expensive; turn14 3 nights Saturday 3 people; system booked Huntingdon Marriott, user accepted.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 'the hotel should include' wifi sets type hotel, internet yes; turn2 4 stars, expensive; turn14 3 nights Saturday 3 people; system booked Huntingdon Marriott, user accepted.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQShgcKEAgkGAI4AUIIdGhpbmtpbmcSDMzqFvDEAhmYRxlI6hoMVS7GanFAAVgx2Le/IjA8ec3QHT2I1b747u4PxtjIY2k+SqOeR+9wy8pT2LXzk+ODRDzEOnOaH8S2N6sAKAEqowZIaXJrdBV0hArvP/VBy8vYd+qz9PJsF50jj8oplbRSljVG25bItv1OZOEEqDYUUb1jEX/f2FLozkktuasD3GxtBi9RqqIbsKv8Jo++iNbrMwXVB2xlfiPrT5DLtk51tsidquuFhpOyOdk45nfIY7Gcb4s/m5PkYBjJUbw5ZUD8dsFLS5rc4mAsecIQQsIlUY6FukQCoKbJPpmRs8S6fHQ3x8CtMvQcyMRmzS6ItV5xLEK3Sr0Bry5vj1FmLYTxlSQPHhLJV7Rg933sWuQBtnhv7nQJ9N2sWsaJT1PUCe+evQ/sleLuQweOV+s++xAQdUq3f7/fNFTaQScPqtm4jflMtq6M+Q2nTDjW40AaBtctr2hDBZPd4b/eXcecPi2zBWP80rBqljqBR2hwmaw3i8qqo3w550u4h9eodMWUfeHzjTLR5oc7IC0S4pkcjupPJKiBLu4yQ9vpDAY8LpW5LUNucVz0G9V9JhbDaisdkrhYCugkhiE8SFMnrm5VZ3tkhlhs3C9FzDJvFDYC9OKTkj4S1nvM8ZOzcm/oEisUSBU9/RtHZyW7v5soeNv/Ccj5yIe7JuXLAnv2iGhT8JPKtv+vityv+Nv9J7P9GGlFVNmBsOidNWNpiq2eL2RNRf8epXErzTTiBpmvOtsL5LWtzggNkGKv52FYNGSHGciJWP68LXc/Hpxi6d4vylR1uawrQP3A/SaqvpWNXKQ0IPeakjOsUH+uORoHjKcXqbylVzut2uf51NE95d3gt03ZXRy8P00XEQA63CB8ZbJRVGKYozC4f7s2ARFZW8qQfJ1lEzijHJEeOUXWeoKtgJwQcql5D6E6R4moQ5qPl0QxocEDqN7/oqjy6U3LpGm/DcR7ikFett5gseVzoTbZ+KPRgoWr0y2c9x9wjaMcvgB50VZKmn5iGamKw8a6O5Pu/y9Ny0QKPjCRQn+sAwzz2YGG2SI8Nu8XcxTIo0ghcMo94U+NTIU8LVYytjFGtVPLqtquYNzC3eDJ8i/4viHXH6dJyAEsQBUvdS3mxbMqRwlL+Ag0/L0ylY1hMZJ7jyngMoZCSvOTsLuDBBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 'the hotel should include' wifi sets type hotel, internet yes; turn2 4 stars, expensive; turn14 3 nights Saturday 3 people; system booked Huntingdon Marriott, user accepted.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 970,
+  "out": 274,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009907,
+ "latency_ms": 3789
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user says 'the hotel should include free wifi' (internet yes, type hotel per the 'hotel should include' rule) and wants the cheap price range (pricerange cheap). No area, name or booking slots mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user says 'the hotel should include free wifi' (internet yes, type hotel per the 'hotel should include' rule) and wants the cheap price range (pricerange cheap). No area, name or booking slots mentioned.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxgcKEAgkGAI4AUIIdGhpbmtpbmcSDLd7rm8Z1VlG/hFVERoM3njqBmSZOoO5G2OVIjBfPGxT4vYZK9lA3n3Nit6cPN0iJL7ypcbWtyqnh6syIIePdaduR1NVNqQ/CpUGhK0q4wblvBFX03ieD5DXVolaonzZVSTioLnJfKxvWtRE/65HpiDbzsZEUNMW/7xplknNLMoLOO1KWfMHQ8HkD/znBfiDU6drBAwRrvH+2w0TP6CVNoEC39SRhuNsb7ka5UJg3PcLtMTzof7DzyFzVhiuEv/Loj/w6U8AZBU7lsahvrevquAZj9eX+hQNxL83idDVLdiEF3WgsW4ajDpTTn5ABPBlO2zajHm2ZhXrkKdXjbGKZINHfmqj7UaBu3O9RqQmDV34zR/4Eory/IYJQGScDytBCyM0CC62AHLuSE6T3fBIkl0AXA3Vrz7b7xrCX8q35cVjwIJNeTEESmpr135hUmrVxLNMxgN/7aq2Sqo/4i6Zufgu1gkcbe8nW/2AoBAHl/17VaSwshe7YeYL6+Tpc+wu5ZnZQphgBm67cVPTBFTDyJ8E1TlVIR1VEn70io+qVen8OUN8hq0yy9FCaZe5Ay6aLW/tIYd6qjOgLgu1vx9YjbBq1gO9w73CygpcAnmS/iZNic1741dN6MQNsmQ0AAoF8DIWUPCe0iwH9FFrWhQpekvHfsFLWTPXfNBk2iBeHtGX2sFgmDhOdLZBZxMK11o0zSexacUvlhJW7S3FoYFiIWsSxp/vF3dXF/QK/Kiz4zOKuwR3qBpw8luDLO6sqTIiS07ZDNAOISn7KmyFENQPo4cggO53LcnJodZhljBLNYmJKNNwDVGWHtdDJmdZByTt3axlOrsJFaCYtkFTQBVD+yl9NqBzGhqlJo1rMdcFwP8sUuZKF7Jnq7w3pxTXdmg6afQGKhBSZ7lYRDum9H5J+uQPs99AbnNpdXNNab7aw1SkQ1hfsYt4gaa7nuD1jWMRqF+LBtc0IdIZsKopTRHVcuqI2Ay5pqJcKt5s4pCtHvs76COwPkIA1CJnTDJDhg28P5IMqAjhYSH8ngS6xO5Tmp8lvDcIT8eM0lxWFoES/DtPn5/L3y7ziHp/7E2bnRxUqE5r/H1caNf/phCver95BzXf0kvor4A3NGKuu4bgKee2W/fyn1P7zhzTaD8b7o7YfnqBZVz/2KKatio8VJ22Qf96+dHbo52CqrH2qeZWlbtqiiU75ayHJQLNMLMpBsm6ooe/E/6iDYq1Jc8wmgmqQBnnC2ERCtAHCPc5375gTDzSPMcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1: user says 'the hotel should include free wifi' (internet yes, type hotel per the 'hotel should include' rule) and wants the cheap price range (pricerange cheap). No area, name or booking slots mentioned.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 162,
+  "out": 273,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000297,
+ "latency_ms": 2078
+}

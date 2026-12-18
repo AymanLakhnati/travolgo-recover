@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: cheap, 4 stars; turn2: guesthouse; turn4: 8 people, 3 nights, thursday; area 'No' bare answer stays null; Autumn House accepted.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0: cheap, 4 stars; turn2: guesthouse; turn4: 8 people, 3 nights, thursday; area 'No' bare answer stays null; Autumn House accepted.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: cheap, 4 stars; turn2: guesthouse; turn4: 8 people, 3 nights, thursday; area 'No' bare answer stays null; Autumn House accepted.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 629,
+  "out": 154,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006143,
+ "latency_ms": 2168
+}

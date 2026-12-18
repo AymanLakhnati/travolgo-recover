@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set guesthouse and parking; turn 6 set 4 stars; turn 8 set sunday, 1 person, 2 nights; turn 12 area dontcare; turn 14 accepted alexander bed and breakfast with sunday and one person.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"alexander bed and breakfast\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 2 set guesthouse and parking; turn 6 set 4 stars; turn 8 set sunday, 1 person, 2 nights; turn 12 area dontcare; turn 14 accepted alexander bed and breakfast with sunday and one person.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "alexander bed and breakfast",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 set guesthouse and parking; turn 6 set 4 stars; turn 8 set sunday, 1 person, 2 nights; turn 12 area dontcare; turn 14 accepted alexander bed and breakfast with sunday and one person.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"alexander bed and breakfast\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 781,
+  "out": 182,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007311,
+ "latency_ms": 2423
+}

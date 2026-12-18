@@ -40,7 +40,7 @@ The transcript is rendered one message per line as `[index] sender: text`, where
 A VERBATIM, contiguous excerpt copied character-for-character from ONE message in the transcript (do not include the `[index] sender:` prefix, do not translate, do not fix typos, do not merge lines, no ellipses). Prefer the shortest excerpt (usually 4-15 words) that proves the root cause. It will be machine-checked as an exact substring of the transcript.
 
 # lost_revenue_mad
-Estimate the booking value lost in MAD: the last nightly price the bot quoted in the chat x number of nights x number of rooms. Convert from other currencies at about 1 USD = 10 MAD, 1 EUR = 11 MAD, 1 AED = 2.7 MAD, 1 TRY = 0.3 MAD. If a total was quoted use the total. If no price was ever quoted, estimate from the customer's budget and stay length, else 0. It will be recomputed from the booking record, so be reasonable rather than precise.
+Estimate the booking value lost in UAE dirhams (AED; the field name is historical): the last nightly price the bot quoted in the chat x number of nights x number of rooms. Convert from other currencies at about 1 USD = 3.67 AED, 1 EUR = 4 AED, 1 GBP = 4.65 AED, 1 MAD = 0.37 AED, 1 TRY = 0.11 AED. If a total was quoted use the total. If no price was ever quoted, estimate from the customer's budget and stay length, else 0. It will be recomputed from the booking record, so be reasonable rather than precise.
 
 # recoverability (integer 0-100)
 Probability that a well-targeted WhatsApp follow-up within 48 hours wins the booking back. Calibrate:
@@ -61,11 +61,11 @@ One plain-English sentence (max 30 words) naming the cause and the failure.
 
 Example A
 [0] customer: Hi, looking for a hotel in Dubai Marina, 3 nights from 12 May, 2 adults
-[1] bot: Welcome! The Marina Pearl Hotel is available at 1,450 MAD per night.
-[2] customer: That's way over what I wanted. Anything under 900?
+[1] bot: Welcome! The Marina Pearl Hotel is available at 540 AED per night.
+[2] customer: That's way over what I wanted. Anything under 330?
 [3] bot: The Marina Pearl Hotel is a great choice with a pool and sea view. Shall I book it?
 [4] customer: No thanks, I'll look elsewhere
-=> root_cause price_too_high; the customer stated a budget, the bot ignored it and repeated the same offer. evidence_quote "That's way over what I wanted". drop_turn 4. lost = 1450 x 3 = 4350 MAD. recoverability about 72 (clear budget, a cheaper alternative could close it).
+=> root_cause price_too_high; the customer stated a budget, the bot ignored it and repeated the same offer. evidence_quote "That's way over what I wanted". drop_turn 4. lost = 540 x 3 = 1620 AED. recoverability about 72 (clear budget, a cheaper alternative could close it).
 
 Example B
 [0] customer: salam bghit chambre f marrakech 2 nuits
@@ -78,20 +78,20 @@ Example B
 
 Example C
 [0] customer: Bonjour, chambre a Istanbul pour 4 nuits
-[1] bot: Le Bosphorus Suites est disponible a 980 MAD la nuit.
+[1] bot: Le Bosphorus Suites est disponible a 365 AED la nuit.
 [2] customer: Quelle est la politique d'annulation ? Et le petit-dejeuner est inclus ?
 [3] bot: Je peux vous aider a reserver cet hotel. Voulez-vous continuer ?
 [4] customer: Vous n'avez pas repondu a ma question. Je vais voir ailleurs.
-=> root_cause missing_info; two concrete questions were dodged. evidence_quote "Quelle est la politique d'annulation ?". drop_turn 4. lost = 980 x 4 = 3920 MAD. recoverability about 78.
+=> root_cause missing_info; two concrete questions were dodged. evidence_quote "Quelle est la politique d'annulation ?". drop_turn 4. lost = 365 x 4 = 1460 AED. recoverability about 78.
 
 Example D
 [0] customer: Need a room in Casablanca tonight, 1 person
-[1] bot: I have the Anfa Business Hotel at 700 MAD. Ready to book? I will send a payment link.
+[1] bot: I have the Anfa Business Hotel at 260 AED. Ready to book? I will send a payment link.
 [2] customer: Ok send it
 [3] bot: Here is your link: pay.example/xyz. A 100% prepayment by card is required.
 [4] customer: I only have a card that doesn't work online. Can I pay at the hotel?
 [5] bot: Prepayment is required to confirm the reservation.
-=> root_cause payment_friction; the customer wanted to book, the only blocker is the payment method. evidence_quote "Can I pay at the hotel?". drop_turn 5. lost = 700 x 1 = 700 MAD. recoverability about 70.
+=> root_cause payment_friction; the customer wanted to book, the only blocker is the payment method. evidence_quote "Can I pay at the hotel?". drop_turn 5. lost = 260 x 1 = 260 AED. recoverability about 70.
 
 Respond only with the structured result.
 """

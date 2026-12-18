@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse and parking yes. Turn 1 gives dates for the proposed Acorn guest house, which sets the name. Dates are ambiguous, so weekday and nights stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse and parking yes. Turn 1 gives dates for the proposed Acorn guest house, which sets the name. Dates are ambiguous, so weekday and nights stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkwkKEAgkGAI4AUIIdGhpbmtpbmcSDJRR4fV5msZgPKIl0xoMLdgfG8YLou0DeUa/IjB5+8SOHMhduMXArx9LeVpwmN0+Vyk7aepff96brn36UWiRYubvFGo+XvXKr9AiotQqsAhR8SXXOHsCm6HOc87ExqHzHKhcFXCLNeoNeuccqXs8UVsvNwhEKakvtpi59Fy0dSmSvbPvhDlLIVP/cIZ/qmH8zAuBvghQq11UymzvULKOq9AQ/kETzo4jQjBZSVTWEAdRzZxP2xUIKMqYdeGVm7wiW/l8AAlKpqdQjgynLNp4Bi1IamlEmNK3YExt+2/sP4UExrjGJI1ahILYBOlEs004z+Qd2iVzL9bghBge0k7IubSZ4sExLqlsNs9u/2ggDh2u+3IP+Fy2oiWpnBzrYhN1XtvddnlJWdXJrM4Z5ZXKCDj68Xq+3VAX/DU/2QPserg+IeF+ioQtroXO3mPTCLEryqh5NOKoI6ED+zs0IDJbAaiWe8mzmyXrvthTjIM7nW0xl91kMspGp/1TXVfmAz9pAbvan16/vAFRAMQgZuzQjMUF0duHq3DSKdJ/2+9NT8mZhaR+hy2FFiJjXPx7kZ3vDUr5L6o0o8uwFd6+fNC62egW5GQTNnezGFixYQgRxyM9hWwtu+mM1VKI/6vDfWJ2P7wRcMTbkRj88hoD4Eq7jYeRKKiib1E/6tk8mhVndHMAQZIJVoX92EBsrCh3U9OF6mA5RrdrswA08fz0cqSdduVeQpcXIs+56BDJ4sJ3q6bxQgAECdw1MPgYzmtEcEEBH90bD+5y4rAtwp/P6ucnR2Yopzb7ha6TlhpGeDCjyA6c4BqkLNbAlX6Jp7jvNG/Njb+lUNTAGm082vw4OEM3grDESlBd9GLThk6EFKta8DfKfdaJbRxDGsE2LklSKGYvWHH03lXRnOH+7lTbxF8pg1FulUz8z7BK2kcExhUowLn//JGfre5K74Zj7Jhj1IfvhP5HVoPJSpt0dCMoH2JdY0YsM/BmXBo7+WDKo+QhVfiVjYw0TPrnKivOpbYWLDaYMU8HMqYgK6iOc8RVFKubmwO1qSIQAyjjy5XZwFQ98e/YmI/lR2hEoKroEhw30/iLA31guHA1MQYumJ0XNAqtFNlYM+D6TLzN0YsjelGaL7rwHrOzxiQnxtskKTjH1Es5bkHT/pdU96bOnTpL44YeI+CjjG4AX7Gyyzl6ZXyv56f/9WDP8nn0BfZSwAWkEvrR+FlHuanz2CT0oEiNiwztG0S2QUnFj8qKvVzePzNv9QMc16z/v9Ly2I1Fe6NjgQXqeeTeDa2kiKdEAyfVg05Laav0TQLl5cpI69GMv7w6hDu8ma2dyHopUA5jK8Q2pVYE8FcgFQhVJZKgwl8bPOii55TXp/kUMgwwz/IrhrVSaPNl78mrBgk/NcjZdNQTwdBY093gQOhD5Bt+ZDXFzI31coo5/zFlcKFREYiZsHWFMlNvjZjmQLGRf0MgAjzBfkn1d8tCUQdLr0cQQA5v5b0p0bYD3bcGAd498WymxYHA+GEEYXtV45zpdI5LusVBixUfGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse and parking yes. Turn 1 gives dates for the proposed Acorn guest house, which sets the name. Dates are ambiguous, so weekday and nights stay null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 194,
+  "out": 359,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008503,
+ "latency_ms": 4569
+}

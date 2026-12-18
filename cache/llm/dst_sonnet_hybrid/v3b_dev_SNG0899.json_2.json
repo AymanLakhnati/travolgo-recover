@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names a and b guest house. Turn 2 gives booking for 7 people, 3 nights, starting Thursday. System-volunteered facts (4 stars, wifi, east) are not user constraints. Type stays null since the user did not request a guesthouse explicitly as a constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names a and b guest house. Turn 2 gives booking for 7 people, 3 nights, starting Thursday. System-volunteered facts (4 stars, wifi, east) are not user constraints. Type stays null since the user did not request a guesthouse explicitly as a constraint.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names a and b guest house. Turn 2 gives booking for 7 people, 3 nights, starting Thursday. System-volunteered facts (4 stars, wifi, east) are not user constraints. Type stays null since the user did not request a guesthouse explicitly as a constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 277,
+  "out": 181,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002638,
+ "latency_ms": 2883
+}

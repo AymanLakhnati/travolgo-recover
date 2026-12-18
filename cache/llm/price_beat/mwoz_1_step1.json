@@ -1,0 +1,32 @@
+{
+ "text": "Need 744→≤693: ~6.9%; request 7.5% → 688.2.",
+ "data": null,
+ "content": [
+  {
+   "text": "Need 744→≤693: ~6.9%; request 7.5% → 688.2.",
+   "type": "text"
+  },
+  {
+   "id": "toolu_01QLHrExh8ceNaRK76YSTfsf",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9031,
+    "check_in": "2027-02-12",
+    "check_out": "2027-02-15"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1440,
+  "out": 140,
+  "cache_read": 1450,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00885,
+ "latency_ms": 2247
+}

@@ -20,7 +20,7 @@ def expected_recoverable(lost_mad: int, recoverability: int) -> float:
 
 
 def recoverable_mad(items: Iterable[Tuple[int, int]]) -> int:
-    """sum(lost * recoverability/100) over (lost_mad, recoverability) pairs, rounded to whole MAD."""
+    """sum(lost * recoverability/100) over (lost_mad, recoverability) pairs, rounded to whole AED (field names say _mad for historical reasons)."""
     return int(round(sum(expected_recoverable(l, r) for l, r in items)))
 
 

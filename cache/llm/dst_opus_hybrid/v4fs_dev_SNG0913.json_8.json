@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 stars 2; turn2 wifi/parking yes; turn4 booking 2 people 3 nights wednesday; last turn picks Express by Holiday Inn -> name. Type null (generic hotel).\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 stars 2; turn2 wifi/parking yes; turn4 booking 2 people 3 nights wednesday; last turn picks Express by Holiday Inn -> name. Type null (generic hotel).",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 stars 2; turn2 wifi/parking yes; turn4 booking 2 people 3 nights wednesday; last turn picks Express by Holiday Inn -> name. Type null (generic hotel).\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 164,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008314,
+ "latency_ms": 2809
+}

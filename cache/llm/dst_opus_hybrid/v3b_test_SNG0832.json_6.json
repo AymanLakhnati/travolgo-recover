@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 cheap, centre; turn2 parking yes, 0 stars; turn4/6 asks El Shaddai postcode and whether it's a hotel -> type hotel (rule's guesthouse is wrong), name el shaddai.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 cheap, centre; turn2 parking yes, 0 stars; turn4/6 asks El Shaddai postcode and whether it's a hotel -> type hotel (rule's guesthouse is wrong), name el shaddai.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "0",
+  "parking": "yes",
+  "internet": null,
+  "name": "el shaddai",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvAcKEAgkGAI4AUIIdGhpbmtpbmcSDI1PnvupO+8ASHqvURoMtvfbIE9e/5yTkF1rIjBGUDs/K/rHCmVd0W1jpDXvD09RmconQ6wltNsJ50dOv2kYU4PtuU5ninquonLCuTgq2Qb5vcqv1kC5yJwCaL7HvoPnQ//zq5qPYhvJ1GgsEmXDQFu0FERrHE0O//Z+2L2f4UlNbJgshNjIab3mRZWIud4mrc+Y6S7h5mDUr19bliQ63VvU9Ck/2rRwYQ3jadanSCQzjxd5kCOxBNWRNkcv/o1wfu5oEm5kIrv5p9t2V9A2ZRuUdHStzAPEtzT1Vs35df7yQV9XmD4EX4EujeLWSygg25UtAUrIOEcGOoA9oG2L6Bwp36biMr5ctfEFio4NvX3gBxhcDc3s6eECkMVWY8uNgaZEdUO5mn6Z8PakYrTefY4FmFRXzQrPIvXaG68043dhN0rEMDuerub2rEP0TlP89iUYhgSLJlh83tC2EXB2Vo5oRpbhef4V+NFpWJQr8W6Rn3z+le9iB8PcLNheGgRZdnxm/zQv3z/RiEoBwAUpWP42OvqMrCtSN2lfZjNXOO5pq+IufpUiI+x7PCVJs1QVPN/OoIoDDz/52xZvYvFYARMFa3uW0Gh63iS3k5VYYJKrcucQlFS8qV3zHHZYYNjWzOSlnpRBV85N8Yp1dRY8AqJjd5PMR0LsTQ+ICmYQ6LOT7PuD7Jw2EfwVZh+b7z6f0tG4jAJgN91p/TelD2npPrh5hwIF2ZBfoJA8/LTgGAhDVf4pzv/a8im3rkEQVtTlxM5CY6KPqkKY8i7cX5oyCbr5O8QfsIULgKjywyWuxnKm7udw6P16y0jAnyVueccBjsb3HOkpHAWs51bpmjwSzb+7PWe0Jjl5NcIIz+1dRiatfr55Cr/UG2BR9f7apAq9UR1QMPvR0KrX22XHqH8AhmmS/6Sx7DNoIkOT6l80eVBac0LXC1fKpAJ+SS8QwvUYfb2dqzEHFM+IgHUBQEVqGjCEl8GMrT3F3Z3TIMz0GrRaPCyf1HWXmzrO0kKdqDIVy8Q4WGkN79vhsIjaV/yK1IDrwAXIPGw/vNTCb2fXFIFqoXnkrtK5Pxp7oN/V6JiQKgsHJja5PzVckU/Lj6EaAagmexYwWSo93PtjXwKB8gaqJky1CZsgAPDVXrGzgjrCRt8haTJqyKiGXfE/PgPgD35HT95T/lzAdBywyp0jZ+MsVVaX/1hDoXOtAIF9Owr6BFtOnns3CS/sUg2JrlKD6IEzoysrD9w9ZhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 cheap, centre; turn2 parking yes, 0 stars; turn4/6 asks El Shaddai postcode and whether it's a hotel -> type hotel (rule's guesthouse is wrong), name el shaddai.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 427,
+  "out": 299,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008235,
+ "latency_ms": 3784
+}

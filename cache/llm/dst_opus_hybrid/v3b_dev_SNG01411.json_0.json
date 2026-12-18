@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants 2 star with free parking; 'hotel' generic so type null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants 2 star with free parking; 'hotel' generic so type null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants 2 star with free parking; 'hotel' generic so type null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 126,
+  "out": 106,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003171,
+ "latency_ms": 1959
+}

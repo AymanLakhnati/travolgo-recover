@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: 3 stars, south. Price asked cheap, later changed to expensive. User says yes to Lensfield Hotel and books 3 days from Tuesday. Asking 'what type' is not a type constraint. No people count given.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1: 3 stars, south. Price asked cheap, later changed to expensive. User says yes to Lensfield Hotel and books 3 days from Tuesday. Asking 'what type' is not a type constraint. No people count given.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: 3 stars, south. Price asked cheap, later changed to expensive. User says yes to Lensfield Hotel and books 3 days from Tuesday. Asking 'what type' is not a type constraint. No people count given.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 557,
+  "out": 166,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003048,
+ "latency_ms": 2620
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names arbury lodge guesthouse; turn 2 says yes to booking it, gives 3 people, 3 nights, starting tuesday. Rule state is supported by spans; keep all values.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names arbury lodge guesthouse; turn 2 says yes to booking it, gives 3 people, 3 nights, starting tuesday. Rule state is supported by spans; keep all values.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names arbury lodge guesthouse; turn 2 says yes to booking it, gives 3 people, 3 nights, starting tuesday. Rule state is supported by spans; keep all values.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 298,
+  "out": 158,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000253,
+ "latency_ms": 1682
+}

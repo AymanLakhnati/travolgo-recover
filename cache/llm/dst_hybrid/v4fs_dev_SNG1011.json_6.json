@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and stars 0; turn 2 asks about free parking and wifi so parking and internet yes; turn 4 'book one of them' has no single named hotel, so name stays null; turn 6 sets bookday friday, bookstay 5, bookpeople 6. Rule state is supported.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and stars 0; turn 2 asks about free parking and wifi so parking and internet yes; turn 4 'book one of them' has no single named hotel, so name stays null; turn 6 sets bookday friday, bookstay 5, bookpeople 6. Rule state is supported.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and stars 0; turn 2 asks about free parking and wifi so parking and internet yes; turn 4 'book one of them' has no single named hotel, so name stays null; turn 6 sets bookday friday, bookstay 5, bookpeople 6. Rule state is supported.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 450,
+  "out": 189,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000283,
+ "latency_ms": 1519
+}

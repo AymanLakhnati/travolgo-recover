@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 'find a hotel' set type hotel by rules (and examples like SNG0783); turn 6 picks 'the hotel' over guesthouses, confirming type hotel. Turn 2 set cheap and 4 stars; turn 4 parking; turn 6 set the booking details.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 'find a hotel' set type hotel by rules (and examples like SNG0783); turn 6 picks 'the hotel' over guesthouses, confirming type hotel. Turn 2 set cheap and 4 stars; turn 4 parking; turn 6 set the booking details.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 'find a hotel' set type hotel by rules (and examples like SNG0783); turn 6 picks 'the hotel' over guesthouses, confirming type hotel. Turn 2 set cheap and 4 stars; turn 4 parking; turn 6 set the booking details.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 479,
+  "out": 182,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008434,
+ "latency_ms": 2661
+}

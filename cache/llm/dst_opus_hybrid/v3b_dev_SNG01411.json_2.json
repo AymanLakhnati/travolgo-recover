@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 2, parking yes; 'hotel' generic so type null. Turn 2 'no preference there' refers to the area question, so area dontcare; pricerange moderate.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 2, parking yes; 'hotel' generic so type null. Turn 2 'no preference there' refers to the area question, so area dontcare; pricerange moderate.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnwcKEAgkGAI4AUIIdGhpbmtpbmcSDEEelTM67BYPaKkB+xoMq0ZryqnN4GtLMZHBIjDgBCaXNPOvwqa54cpke5cRjFQRl+VtQSoyrip3VK3JsJkE58+nvrm9bewurOPwOzUqvAYCFDs52JXTaiFeYdTzhvku1HHD2/vNC+IwdwCWCvDq9SrKYCHtSIyhkT808OOjsNgp1tA2kQH+AsNOValamZ056TTv1sqwJfDQ+hezbG4uzfyYcszGr0XfvHCle0891xZzqOKNl4pAqtteLCsf75P7CJwjl2QURAJDDcVVDOv+OHIZHy52sZJc+mUH3tYW6veQ7xJrGZ8u0uOyHG108f2bSLQkFct2Bziw8jhxJKBV0f+gMcTD3CFUIeZdE+0Ss3tuDlmgW/H7O1+5fc5hDj/TlZaGJTuNLC5wbVD6jRwYjLfNYdQZPBs7vXeeWzqQq4Dvb8jPc+/vM4gOFMuAMMnZSVQvxi9Mblw3gMjXo7v+FuL98JSW0OLIkkS3EkXnmXfH9991lQrEVO40/pgC7PpJY175gkGeFGcxGN6kWpB6iezb449f6s/Ng3qBqYAyQz6pFGGY90QzY8iWs1OWPTRT4KhUYEcSVkRWRtWcRRg0TiD5aYuL50V+Srajp5XQPWwKz97SAORPH3EB9H26RyMZxdArMFnKtLbF/eVPascjMJ5nuHh8KONuuU/DP61n4Wa5unczwtyXAdnrBFAt5TrNujf2a0yZWRdLoQYt7qiVrjOpSeyCCfFj5ScKv7dT8pqrvbnVvCKNNLtIEX0mYQ5lbMJ9UKNl7Vnv6CsC0i7k6KieRfRy9kIsRS51mKL7cfIw5XuFjDRixTgfy71Pw4/Ffb16MPlYxgEaFd+d6fUpDzsb5QVuAgw8YHA9NhBzt+IAa9FAWqYlLfZqkT3PRQrPmWKUASyOcrW7svhsUiEAldgQ2TQbwQHOa7aHTaB5Iyu6sYOKQ/FRggJDByQB1va14Yj35CVYCan7IgAfujnaqe2vFc6oDzyXouP0uwzWo+GqTuu7HGum90po1IjJpNKA2W8CXl3DtRaDANEdHKpDztfZ957BHYYxTxADky7xyTNAu4hoxFjrGPBDLgBxd+IjH6S/IrSl4wLBsXK5G0EHvZUADRHt9X56xZ+rkjobfcjycqACZnATQD/F+BPydkxb3lbPPgXJ6QUYegzhv6CYMZz9u6HeiUFXfvJm/PrZWggqUgwlwjeg8UTf40YYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 2, parking yes; 'hotel' generic so type null. Turn 2 'no preference there' refers to the area question, so area dontcare; pricerange moderate.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 235,
+  "out": 249,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006467,
+ "latency_ms": 3063
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: guesthouse with parking. Turn 2: 'No' to price doesn't name the slot, so pricerange stays null; stars 2 then changed to 4 in turn 4. Turn 6: area dontcare, guesthouse preferred.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: guesthouse with parking. Turn 2: 'No' to price doesn't name the slot, so pricerange stays null; stars 2 then changed to 4 in turn 4. Turn 6: area dontcare, guesthouse preferred.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: guesthouse with parking. Turn 2: 'No' to price doesn't name the slot, so pricerange stays null; stars 2 then changed to 4 in turn 4. Turn 6: area dontcare, guesthouse preferred.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 167,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002664,
+ "latency_ms": 2009
+}

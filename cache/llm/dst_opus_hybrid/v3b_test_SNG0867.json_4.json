@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange cheap; turn 2 set area centre; turn 4 asked about wi-fi (internet yes). Bare 'no preference' on stars leaves stars null; guesthouse was system-volunteered.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap; turn 2 set area centre; turn 4 asked about wi-fi (internet yes). Bare 'no preference' on stars leaves stars null; guesthouse was system-volunteered.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange cheap; turn 2 set area centre; turn 4 asked about wi-fi (internet yes). Bare 'no preference' on stars leaves stars null; guesthouse was system-volunteered.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 273,
+  "out": 155,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004739,
+ "latency_ms": 2567
+}

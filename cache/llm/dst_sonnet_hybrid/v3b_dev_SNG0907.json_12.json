@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east. Turn 2 set type guesthouse. Turn 4 changed price to cheap; its generic 'hotel' does not override the type. Turns 8 and 10 asked about parking and wifi. Turn 8 also accepted Allenbell.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area east. Turn 2 set type guesthouse. Turn 4 changed price to cheap; its generic 'hotel' does not override the type. Turns 8 and 10 asked about parking and wifi. Turn 8 also accepted Allenbell.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS0ggKEAgkGAI4AUIIdGhpbmtpbmcSDC52VJMueHLu4sMkrBoMW/bfuF9qcnRN5gkNIjCBGNWoed7s8auC4KzNiZ19PR3ihGQZ/lZOmqlZPcNDp4aFMFzEjCRkU94+IaQeq1oq7wdQ95aisBvGZApQTyEGOenIyq3dhQbaq3Fyz54jCur9r4trDvDLGKYuoHXrRYTtqAdXsqB3vbaxMiHznqe/W18zvmJSKd4lsc6MOnK8/iYu69b2z5xCm2Pksp9P1Z2OzPUn5+g4wdiBQ9Pp0LaEJwUwMVWPtgjbbXkNVJajrixtd9e8JvmDGP1D7VNAfH9c1uJ+W7l0hecoIQoKHPdofQHaR67ZphsSEv/dgmahPmbfC8khgzfTwXOAgV2v3NuGFKlzViws2buS2tX15itTO6aiX7bM/cSfyFKQDMtwjADXZ9p4WrXWcnegbUA6nBmcJXaXA7uwp88tUgTdH9sG1XjoZZ9Uuc8+Xp+RyimkQ9eCoVIAUg2Jju2WEUDbLOePIvwWpeByjqDxlCfqanXyyT5lrbkj8GlYoEo8WKErbGd253qI3xUv6PT00wle4q4TelTh71EhUHEzMhQ9INArBwvi9gfyI/9uMSyTfoZG/3/nOuBw9N0LNzyW7LDlqYeZ3F72zFSvLsWcMG1vG3kRkcg2p6M/c470ybEf5MNM44x0fb26NedgPNcMQWkHI8PWVT/QP7V5fn0gnCA/hbxN8i85vJVrfJSjYix1kITSchXmhELBUf8f/6NxW4bwog6a09HeTtK79o4SA+s1CWWyYVyMsmBfO+aO64NWgV2TS29AAJYObnqg/1WenBvDFZreFdmuUkki5KCvOO9oU/7L5/kNnWq6PZ7HFMnUHfo9QZGtgAsvYGKrQBTmCnxpdYsP+AdFtFWnbCzPmkqtYfYbPND1u+Yh+JuoZAfyGJpVUENG4KR4E40tBXsIz6LqG0iClavt4LHKnqyLU/sNyGq5jt1BbcV9AtChGMfzIFc7cgKm/NAfYbaTiV1ZTOpLcr7gAptrMm0Phxv4GWhd5ngP/THcKhWEiwB7JjJJoMiRTTIemPl/g4R5vNZU5SG7geo9MjnwQrMEFOGG5DTOSw2nS+OK1oqYMtkCvMaMpQXZTRDwOPQU5WSXgb89T0ZviK9gFGo4Au+dubFnHYyhUUQwgek8JgjBurD29l1rRz4i61AetOxRa1r7OR5oicCMeIfvNggmhkMhQdTOz54cP3+xYhU3fwQ9RMQW5fwCCzwfhwwkRTd+/6WhwkPJL53QZiOvCYdSJAxy5HZTiEuey0qiM8a7zdFaKj+di8S7WwP+yxtaWz40WLGV7fcJI2Bpcw0x3mfNe/Hn7HPOd2x1fIeGJvIB7ocgsQsClTBdvWL4X++BOT7pmxWxNcUO3TI1pzNWnxo4p+LlZRwS34m4rDAyHHyu8075STiKWpDkBTO0EHZJIHuYGB48p/aVRMb2atDcoBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east. Turn 2 set type guesthouse. Turn 4 changed price to cheap; its generic 'hotel' does not override the type. Turns 8 and 10 asked about parking and wifi. Turn 8 also accepted Allenbell.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 629,
+  "out": 351,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005042,
+ "latency_ms": 3439
+}

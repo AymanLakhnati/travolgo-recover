@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse and moderate price, and turn 2 set 3 stars. Turn 4 accepted Bridge Guest House for 4 people. Turn 6 added 2 nights from Saturday. The rule state is correct as given.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse and moderate price, and turn 2 set 3 stars. Turn 4 accepted Bridge Guest House for 4 people. Turn 6 added 2 nights from Saturday. The rule state is correct as given.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse and moderate price, and turn 2 set 3 stars. Turn 4 accepted Bridge Guest House for 4 people. Turn 6 added 2 nights from Saturday. The rule state is correct as given.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 467,
+  "out": 172,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005855,
+ "latency_ms": 2910
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names the hotel Cityroomz, so name is set. 'Hotel' is used generically, so type stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names the hotel Cityroomz, so name is set. 'Hotel' is used generically, so type stays null. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names the hotel Cityroomz, so name is set. 'Hotel' is used generically, so type stays null. No other constraints expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 87,
+  "out": 129,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001738,
+ "latency_ms": 2158
+}

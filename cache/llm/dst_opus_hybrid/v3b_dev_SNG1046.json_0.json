@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants free wifi (internet yes) and 3 stars. 'place to stay' generic, no type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free wifi (internet yes) and 3 stars. 'place to stay' generic, no type.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants free wifi (internet yes) and 3 stars. 'place to stay' generic, no type.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 149,
+  "out": 115,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003443,
+ "latency_ms": 1759
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes, pricerange cheap, and type hotel (the user said the hotel should include wifi, which the guidelines count as insistence). Turn 2 set parking yes. Nothing changes these, and no name was chosen.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes, pricerange cheap, and type hotel (the user said the hotel should include wifi, which the guidelines count as insistence). Turn 2 set parking yes. Nothing changes these, and no name was chosen.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSogcKEAgkGAI4AUIIdGhpbmtpbmcSDMd3uI0QYL+ahVJTHBoMkkoKj0OnwQloDNVoIjChkD1BG6CC6LG5K15rgTgfJZxLhNx7LD/mbWsUXd6DqQnOnNPU6vU3vh8grUXDNGYqvwbdCZEop1OsfuX8YC/ZI/boiFKaBqJUzzxbUyAIASC/1o7XsKl54TjQ7YMIJSga+vf+F9a15/AjdCCzzTg/jYcV7h8ce7kto8jHvig1PpVywMmI3Cgskfsxv1HnRulxSm1mgbk/rr834D0KxF10KZEZPtgqhyqjrFpxUkpK8YWkJq08WgxVfsZRvwJBVJwppNAAPXWWoXnYnJhYeobpIO9afL+O96MEnrVdmGDYy4eHLtA9DCDNn39ZSHMbwJ/6JReCVsVrwhDrJ7qh+NcQ1HCi3G7xHG91YNqnwP+MLmOPGsvTUI714LlK3jiFrMy+7vyhVK2QXjXrWAv0zLIkZljQB9NgPNs+uUHFZ7MxT4bwolz6PWHobDMQgk/qq6ngRXwj4sQdEuVHrOGTdOmL7j+a9fpe1+DkItE8uaUE3XucN1XZkyFJt4C3EdwboRqCf5Gm29/E1/it1vNhQ0Oh1KExBtuIl1adyUUfkkOjGE0zk0M/GrLeqKTu6r+5Z2icZ3hnOncQvu71WQAcIrbhP/1N4pAS8rOv4TxN89eV9k2P4lCkjTDFOXyBZNIyEvJ6OBwQQMSZ2AGdi7ESKw/BeW/EPnvv3l3HCrnT9hnPelnIWG+158Sj2tZzgg86Y2eiJMrd5WcTjC3DuXmUkWu4X80aleU5yvedzADz+NB73O+zHo6uClgQ8/PibVwuvBMUx8zcycPxzsgj1yH/zcplzbTQfeuzCuBcJvNXVZtZEySD/LwzrU/6qehSDB6dPGd3AZQiIXz/1V9TpgB32wsSZW9t48wWCB3XdgAXal5gRkPy7eaezqrpicqNluJkSVYWipBo5D623DIQ+lX4h8m2YqisZZdENcSXXpZy2u/GhAzbn1Ui+ajIOSfNVttkjgtf/tjPYVlC0S2yEvx/1JURA5qr53n8PH5W+PpJ48aq8ecfwpIRGFCPsoMtsfIPUwqwOOJYfkYX0xcwRPAEIA3LRxLeiKIOhCLiNcHpHF9Lj01hMDoEke/gB07suLIRfjDYR6hzDqWgJeVaT34NuFnoYYkANZTXRodqm9g8DZD88HY5FjClxKFATxY5zWECOHedB1tk0gLfw+g+T/wRCtciFPMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes, pricerange cheap, and type hotel (the user said the hotel should include wifi, which the guidelines count as insistence). Turn 2 set parking yes. Nothing changes these, and no name was chosen.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 264,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000302,
+ "latency_ms": 1787
+}

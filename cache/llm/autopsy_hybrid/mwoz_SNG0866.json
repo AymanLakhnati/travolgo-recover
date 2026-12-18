@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"May I just get the phone number please?\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The customer turned down the bot's booking offer and asked for the hotel's phone number, likely preferring to deal with the hotel directly, so the booking left the channel.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also asked about free wifi.\",\"Bot suggested Acorn Guest House and confirmed free internet, so the rule engine's wifi flag is wrong.\",\"When the bot offered to book, the customer skipped it and asked only for the phone number.\",\"There was no price, payment or info objection; asking for direct contact fits trust_or_safety_concern best.\",\"No price or budget was ever quoted, so the estimated lost revenue is 0 MAD.\",\"Recovery is modest: the customer left happy but will probably book directly with the hotel.\"]}",
+ "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"May I just get the phone number please?\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The customer turned down the bot's booking offer and asked for the hotel's phone number, likely preferring to deal with the hotel directly, so the booking left the channel.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also asked about free wifi.\",\"Bot suggested Acorn Guest House and confirmed free internet, so the rule engine's wifi flag is wrong.\",\"When the bot offered to book, the customer skipped it and asked only for the phone number.\",\"There was no price, payment or info objection; asking for direct contact fits trust_or_safety_concern best.\",\"No price or budget was ever quoted, so the estimated lost revenue is 0 AED.\",\"Recovery is modest: the customer left happy but will probably book directly with the hotel.\"]}",
  "data": {
   "drop_turn": 8,
   "root_cause": "trust_or_safety_concern",
@@ -12,7 +12,7 @@
    "Bot suggested Acorn Guest House and confirmed free internet, so the rule engine's wifi flag is wrong.",
    "When the bot offered to book, the customer skipped it and asked only for the phone number.",
    "There was no price, payment or info objection; asking for direct contact fits trust_or_safety_concern best.",
-   "No price or budget was ever quoted, so the estimated lost revenue is 0 MAD.",
+   "No price or budget was ever quoted, so the estimated lost revenue is 0 AED.",
    "Recovery is modest: the customer left happy but will probably book directly with the hotel."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"May I just get the phone number please?\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The customer turned down the bot's booking offer and asked for the hotel's phone number, likely preferring to deal with the hotel directly, so the booking left the channel.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also asked about free wifi.\",\"Bot suggested Acorn Guest House and confirmed free internet, so the rule engine's wifi flag is wrong.\",\"When the bot offered to book, the customer skipped it and asked only for the phone number.\",\"There was no price, payment or info objection; asking for direct contact fits trust_or_safety_concern best.\",\"No price or budget was ever quoted, so the estimated lost revenue is 0 MAD.\",\"Recovery is modest: the customer left happy but will probably book directly with the hotel.\"]}",
+   "text": "{\"drop_turn\":8,\"root_cause\":\"trust_or_safety_concern\",\"evidence_quote\":\"May I just get the phone number please?\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The customer turned down the bot's booking offer and asked for the hotel's phone number, likely preferring to deal with the hotel directly, so the booking left the channel.\",\"reasoning_steps\":[\"Customer wanted a moderately priced stay with free parking, then also asked about free wifi.\",\"Bot suggested Acorn Guest House and confirmed free internet, so the rule engine's wifi flag is wrong.\",\"When the bot offered to book, the customer skipped it and asked only for the phone number.\",\"There was no price, payment or info objection; asking for direct contact fits trust_or_safety_concern best.\",\"No price or budget was ever quoted, so the estimated lost revenue is 0 AED.\",\"Recovery is modest: the customer left happy but will probably book directly with the hotel.\"]}",
    "type": "text"
   }
  ],

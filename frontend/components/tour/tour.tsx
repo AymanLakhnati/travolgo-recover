@@ -5,23 +5,26 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Compass, X } from "lucide-react";
 import { useToast } from "@/components/ui/toast";
 import { cn } from "@/lib/utils";
-import { useDataset } from "@/components/layout/dataset";
 
 interface Step {
   path?: string;           // route for this step (undefined = stay)
-  target?: string;         // data-testid to spotlight
+  target?: string | string[];   // data-testid(s) to spotlight: the first one present wins (pages owned by others may change)
   title: string;
   body: string;
-  run?: "click-flag" | "run-sample" | "open-live";
+  run?: "click-flag" | "open-live";
 }
 
+/** A real not-booked MultiWOZ dialogue with a clear story: 4 stars, wifi and parking asked for, never confirmed. */
+export const TOUR_CHAT = 5063;
+
 export const TOUR_STEPS: Step[] = [
-  { path: "/", target: "hero", title: "625k MAD is recoverable", body: "300 synthetic WhatsApp booking chats. 195 were abandoned, worth 1.06M MAD. Claude scores how likely each one is to come back." },
-  { path: "/conversations/143", target: "autopsy-card", title: "Every lost chat gets an autopsy", body: "Claude Opus finds the turn where the customer left, the root cause and a verbatim quote, which code then checks against the chat." },
-  { path: "/conversations/143", target: "signals-panel", title: "Claude + rules, side by side", body: "A deterministic rules engine flags the same chat for free. Flags jump to their turn in the chat; disagreements with Claude go to a human.", run: "click-flag" },
-  { path: "/winback", target: "phone-frame", title: "An agent drafts the win-back", body: "Tools search alternatives and build an offer, with the discount cap enforced in code. A human edits, approves and sends it on WhatsApp." },
-  { path: "/price", target: "price-stage", title: "Beat this price", body: "A customer sends a competitor screenshot. Claude vision reads it and the agent counters from our own inventory.", run: "run-sample" },
-  { title: "Watch a live autopsy", body: "A brand-new chat streams in over SSE, then Claude reasons through the autopsy step by step.", run: "open-live" },
+  { path: "/", target: "hero", title: "132 real dialogues, 42 never booked", body: "Real MultiWOZ 2.2 hotel-booking dialogues from Cambridge. Claude + rules explain every one that ended without a booking and put a value on it in AED (assumed nightly rate, since the data has no prices)." },
+  { path: `/conversations/${TOUR_CHAT}`, target: "autopsy-card", title: "Every lost dialogue gets an autopsy", body: "Claude Opus finds the turn where the customer was lost, the root cause and a verbatim quote, which code then checks against the dialogue. Here: the customer asked for 4 stars, wifi and parking, and the bot never confirmed them." },
+  { path: `/conversations/${TOUR_CHAT}`, target: "signals-panel", title: "Claude + rules, side by side", body: "A deterministic rules engine flags the same dialogue for free, in milliseconds. Flags jump to their turn; when rules and Claude disagree, a human decides.", run: "click-flag" },
+  { path: "/lab", target: ["jga-chart", "lab-hero"], title: "Measured against gold labels", body: "The Booking-state lab tracks 10 hotel slots after every user turn on 399 real test turns: the assessment's rules and local Qwen next to Claude and Claude + rules, with 95% confidence intervals." },
+  { path: "/lab", target: ["replay", "try-card"], title: "Replay a real dialogue turn by turn", body: "Step through a dialogue and watch each method's booking state against the gold state. Green is right, red is wrong." },
+  { path: "/winback", target: ["winback-phone", "winback-draft", "phone-frame", "lead-list"], title: "An agent drafts the win-back", body: "For each not-booked dialogue an agent builds an offer with tools, priced in AED, with the discount cap enforced in code. A human edits, approves and sends it." },
+  { title: "Watch a live autopsy", body: "A real not-booked dialogue streams in, then the rules flag it and Claude reasons through the autopsy step by step.", run: "open-live" },
 ];
 
 const Ctx = createContext<{ start: () => void; active: boolean }>({ start: () => {}, active: false });
@@ -50,10 +53,7 @@ export function TourProvider({ children, openLive, closeLive }: { children: Reac
   const ranFor = useRef<number | null>(null);
   const active = step !== null;
 
-  const { setDataset } = useDataset();
-  // The tour narrates the synthetic numbers, so it always runs on that dataset.
-  // Lab targets (lab-hero, jga-chart, replay, try-card) are ready for a future step on /lab.
-  const start = useCallback(() => { setDataset("synthetic"); ranFor.current = null; setStep(0); }, [setDataset]);
+  const start = useCallback(() => { ranFor.current = null; setStep(0); }, []);
   const exit = useCallback(() => setStep(null), []);
   const next = useCallback(() => setStep((s) => (s === null ? s : s + 1 >= TOUR_STEPS.length ? null : s + 1)), []);
   const back = useCallback(() => setStep((s) => (s === null ? s : Math.max(0, s - 1))), []);
@@ -67,7 +67,7 @@ export function TourProvider({ children, openLive, closeLive }: { children: Reac
       toast({
         id: "tour-offer", duration: 12000, tone: "accent", testid: "tour-offer", icon: <Compass className="h-4 w-4" />,
         title: "New here? Take the 60-second tour",
-        description: "Six stops: revenue, an autopsy, Claude + rules, the win-back agent, beat-this-price and a live chat.",
+        description: "Seven stops on real MultiWOZ data: the money, an autopsy, Claude + rules, the Booking-state lab, a replay, the win-back agent and a live chat.",
         action: { label: "Start the tour", onClick: start },
       });
     }, 1600);
@@ -84,7 +84,9 @@ export function TourProvider({ children, openLive, closeLive }: { children: Reac
     (async () => {
       if (s.run === "open-live" && ranFor.current !== step) { ranFor.current = step; openLive(); }
       if (s.target) {
-        el = await waitFor(`[data-testid="${s.target}"]`);
+        const ts = Array.isArray(s.target) ? s.target : [s.target];
+        el = await waitFor(ts.map((t) => `[data-testid="${t}"]`).join(", "));
+        if (el && ts.length > 1) el = ts.map((t) => document.querySelector<HTMLElement>(`[data-testid="${t}"]`)).find(Boolean) ?? el;
         if (cancelled || !el) return;
         el.classList.add("tour-target");
         el.scrollIntoView({ block: "center", behavior: "smooth" });
@@ -93,11 +95,6 @@ export function TourProvider({ children, openLive, closeLive }: { children: Reac
       if (s.run === "click-flag") {
         const f = await waitFor('[data-testid="signal-flag"]', 4000);
         if (!cancelled && f && f.getAttribute("data-active") !== "1") { ranFor.current = step; setTimeout(() => f.click(), 500); }
-      }
-      if (s.run === "run-sample") {
-        const z = await waitFor('[data-testid="dropzone"]', 3000);
-        const sm = z ? await waitFor('[data-testid="sample"]', 5000) : null;
-        if (!cancelled && sm) { ranFor.current = step; setTimeout(() => sm.click(), 450); }
       }
     })();
     return () => {

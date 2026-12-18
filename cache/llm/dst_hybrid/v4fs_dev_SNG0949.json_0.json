@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets area east and type guesthouse, both supported by cited spans. No other constraints expressed, so the rule state stands.\", \"area\": \"east\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and type guesthouse, both supported by cited spans. No other constraints expressed, so the rule state stands.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets area east and type guesthouse, both supported by cited spans. No other constraints expressed, so the rule state stands.\", \"area\": \"east\", \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 131,
+  "out": 126,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00022,
+ "latency_ms": 1751
+}

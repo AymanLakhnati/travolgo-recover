@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Home from Home; turn 2 gives 8 people, 4 nights, Monday. System-stated stars/area/type not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names Home from Home; turn 2 gives 8 people, 4 nights, Monday. System-stated stars/area/type not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Home from Home; turn 2 gives 8 people, 4 nights, Monday. System-stated stars/area/type not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 279,
+  "out": 131,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004283,
+ "latency_ms": 2731
+}

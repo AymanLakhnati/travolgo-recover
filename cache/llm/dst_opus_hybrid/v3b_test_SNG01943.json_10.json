@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 set expensive guesthouse; turn2 parking yes; turn4 changed price to cheap; turn8 named Allenbell. Final turn declines booking but adds nothing.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 set expensive guesthouse; turn2 parking yes; turn4 changed price to cheap; turn8 named Allenbell. Final turn declines booking but adds nothing.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 set expensive guesthouse; turn2 parking yes; turn4 changed price to cheap; turn8 named Allenbell. Final turn declines booking but adds nothing.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 438,
+  "out": 147,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005239,
+ "latency_ms": 2156
+}

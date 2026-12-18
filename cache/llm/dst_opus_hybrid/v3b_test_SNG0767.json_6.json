@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north; turn 2 asked about 4 stars; turn 4 specified guesthouse. The final 'No, it doesn't' does not name price, so pricerange stays null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area north; turn 2 asked about 4 stars; turn 4 specified guesthouse. The final 'No, it doesn't' does not name price, so pricerange stays null.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS3AcKEAgkGAI4AUIIdGhpbmtpbmcSDAS8SQL3lDDdPpzXeBoMRAEu3dvy9Tk1a8GXIjDAz5NCNIQwz8uoiFiprcGn/kidSgcWbyC49RaAhMblCd91rs+6R3diq9eRQCMkiKoq+QaX6IIadzzzUQFfSpJ806kmlZ+NuPF3ty0s8cSDwXJ1aKN0pzf7VNEDgbjqN3yrX8BgKesm/cs9R+7S1kQJCjgEX/ft7W+JoQUkx5t/vyuxjy5jJN7WsBFFSsD9rVmuZtYAKYbkcLCKYPa6BWb8QChJRANFfZugpW2hZ+1ePfS2hZZQ0mtrVT5lfDfYIV78whFqKwAfl57olI7iU75gUgQVQEmBwTGOQnOG7hyVwf8/yNz0Xtft7ZBQzjj2BQndAENbzQwaRu41t8964sHai6LoU8o88P4i3ashbyFegM8QQJT1i/TlsbCh7rBZs4QZgSgm51nt+D5Ld0qOHAhAopkG4mD6f5wxSOsgWEiwcHmJBBfqfHMu/eHhik6LAsuDj9aRsZHQCd8aRRakw7txhWlcNUX0InqpQmFXCbPBK42zi3qkhS1aqdE8IRL9Zpm+jBV26gY1MeToDhBMGBShFOykEL6gXiYqRFV6t+LHWsI2dDefNtSt1yBzdzuovYXwkhW7uC9skjFk2/iOWW9KiDaDpiD93pvb0Biiu1ps7drKBfL6X20g+0qEw+BF9vY8lUdigPaGDcnHyXSfeUxvNRBGBsHNzbS9Cp5y8vzEg7CQNf8mn2Oe6enhbT0CgEsx8HfuhRAHo3a4vCa96ao+Hu4sP2VwVcWbZ6ZaHpNSLwqzYg0NWuOu+pxp4SrS2Vv+CR4FH14G0Vb4HFzCtH0qpJXmmOM+mJdQopQPFu/GhsrTdRs/mXto+5r1cYg9207pUdhVb3FMleyU0DjbjFtHLxM08HoToy3IHGBER2TIEWfEMz6Sywzn+LaW1jy09nzIrviZByLFoMi577QAThccvv7W41w9+dsoBBrKg/R3sImyTjO6+uyAyy3lSp3PSrO0+rEoRcif6zJhTKYYiGjtmXIxzg9OJl9btLmSOzgiyIyGyWukgm/xOHUZ9EJlLcKmOX7oiVWNmbNPJqs8zLtawHLBuPML4H93pysm1NCx+7Cv/hdis2i70CHjLw7xRXSJXLrJOoTup2BHQSm1J/++oGwbFxoCPZeaGG6XGP4NTQsMacDfkaYcYCSwFb+kdRq9DO3Qf251VWUS0vLuXMvHlEfGLZQXgcmW+fCGbPJCgpB2IRzlfM+mSQcHilWJlYWrmXpmUF0RH5Op6NliZ6cCmsMmOXW/Utph1/Q/GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north; turn 2 asked about 4 stars; turn 4 specified guesthouse. The final 'No, it doesn't' does not name price, so pricerange stays null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 316,
+  "out": 279,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007391,
+ "latency_ms": 3349
+}

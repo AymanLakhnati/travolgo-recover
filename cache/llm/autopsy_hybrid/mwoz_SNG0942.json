@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"As long as the Huntingdon Marriott has 4 stars, I'm good to go\",\"lost_revenue_mad\":0,\"recoverability\":85,\"summary\":\"The customer was ready to book on one condition, a confirmed 4-star rating, but the bot never confirmed it and no booking followed.\",\"reasoning_steps\":[\"Customer wanted a genuine 4-star hotel with free parking; area and price did not matter.\",\"Bot suggested Huntingdon Marriott but never confirmed its star rating or free parking.\",\"Customer made booking conditional on 4 stars; the bot sent no reply and the chat ended.\",\"Missing info beats slow reply: the stated requirement went unconfirmed from turn 3 onward.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.\",\"Highly recoverable: one confirmation of 4 stars and parking should close the booking.\"]}",
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"As long as the Huntingdon Marriott has 4 stars, I'm good to go\",\"lost_revenue_mad\":0,\"recoverability\":85,\"summary\":\"The customer was ready to book on one condition, a confirmed 4-star rating, but the bot never confirmed it and no booking followed.\",\"reasoning_steps\":[\"Customer wanted a genuine 4-star hotel with free parking; area and price did not matter.\",\"Bot suggested Huntingdon Marriott but never confirmed its star rating or free parking.\",\"Customer made booking conditional on 4 stars; the bot sent no reply and the chat ended.\",\"Missing info beats slow reply: the stated requirement went unconfirmed from turn 3 onward.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 AED.\",\"Highly recoverable: one confirmation of 4 stars and parking should close the booking.\"]}",
  "data": {
   "drop_turn": 6,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "Bot suggested Huntingdon Marriott but never confirmed its star rating or free parking.",
    "Customer made booking conditional on 4 stars; the bot sent no reply and the chat ended.",
    "Missing info beats slow reply: the stated requirement went unconfirmed from turn 3 onward.",
-   "No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.",
+   "No price, dates or nights were quoted, so estimated lost revenue is 0 AED.",
    "Highly recoverable: one confirmation of 4 stars and parking should close the booking."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"As long as the Huntingdon Marriott has 4 stars, I'm good to go\",\"lost_revenue_mad\":0,\"recoverability\":85,\"summary\":\"The customer was ready to book on one condition, a confirmed 4-star rating, but the bot never confirmed it and no booking followed.\",\"reasoning_steps\":[\"Customer wanted a genuine 4-star hotel with free parking; area and price did not matter.\",\"Bot suggested Huntingdon Marriott but never confirmed its star rating or free parking.\",\"Customer made booking conditional on 4 stars; the bot sent no reply and the chat ended.\",\"Missing info beats slow reply: the stated requirement went unconfirmed from turn 3 onward.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.\",\"Highly recoverable: one confirmation of 4 stars and parking should close the booking.\"]}",
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"As long as the Huntingdon Marriott has 4 stars, I'm good to go\",\"lost_revenue_mad\":0,\"recoverability\":85,\"summary\":\"The customer was ready to book on one condition, a confirmed 4-star rating, but the bot never confirmed it and no booking followed.\",\"reasoning_steps\":[\"Customer wanted a genuine 4-star hotel with free parking; area and price did not matter.\",\"Bot suggested Huntingdon Marriott but never confirmed its star rating or free parking.\",\"Customer made booking conditional on 4 stars; the bot sent no reply and the chat ended.\",\"Missing info beats slow reply: the stated requirement went unconfirmed from turn 3 onward.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 AED.\",\"Highly recoverable: one confirmation of 4 stars and parking should close the booking.\"]}",
    "type": "text"
   }
  ],

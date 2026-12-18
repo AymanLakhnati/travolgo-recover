@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state supported: turn0 internet; turn2 area dontcare, stars 3; turn4 moderate; turn8 Thursday; turn10 accepts bridge guest house, 2 people, 3 nights. Type not explicitly requested by user.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"bridge guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Rule state supported: turn0 internet; turn2 area dontcare, stars 3; turn4 moderate; turn8 Thursday; turn10 accepts bridge guest house, 2 people, 3 nights. Type not explicitly requested by user.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "bridge guest house",
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state supported: turn0 internet; turn2 area dontcare, stars 3; turn4 moderate; turn8 Thursday; turn10 accepts bridge guest house, 2 people, 3 nights. Type not explicitly requested by user.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"bridge guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 654,
+  "out": 173,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006623,
+ "latency_ms": 2455
+}

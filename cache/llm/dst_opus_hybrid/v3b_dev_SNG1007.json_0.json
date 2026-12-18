@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: generic request for 'a hotel' with no insistence on hotel vs guesthouse, so type is left null despite the rule engine. No other constraints were given.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: generic request for 'a hotel' with no insistence on hotel vs guesthouse, so type is left null despite the rule engine. No other constraints were given.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjAoKEAgkGAI4AUIIdGhpbmtpbmcSDCnQlWTLZW4HBEcYvhoM87DDzYrdSrznc37GIjDWgSNjDdsCLP4EuYS70QKaM4n+QFdnbSvpJtaTZy/bKwcqu5IjmhPpWkOMqalT3MsqqQmTHSUBqdjL4oCaBmnHTIAZbN0pr/kua5mVN9ffF03ZhK1HNh8avkDIH49MCncGHYQS9onAQcUFMyarExX2cNX1WQLzuo9gtoal424Fvf1ynOZDxGECogTF37vl2oe/9Kig+ussSdVxe8xBydKantUcOHzf/C6xNw1yFFxUU030PcfAQgTnPlGoxWSqSkUW+NSFNQyzYmx0VWAdWN4y9q3Bm5TY7vt5TsOv4GOYfta+aJuRwkuF9a0nEUXxCIijGJWP/0soDA7ewOrL+6CJgkzql0OTO7AZjrlVD/5iHZtPjDbEO3uQVdKjpPQYU9i8FUsWje5rfNYxH2A0s0OlLgjuvpPTGfMH5MEfR9W/eXWssa6EAWLh+U9i8oppbsXRF+BN7NZeOPM0cKFeF6fnHy/8Fx9SNyBCt1CncGfrIdyCqQJWZWkhZlmSHL7dMp3DjtwZLzu96vPWVu9WBSqt5V2DYlsUWigWjAQHqXlkKzySHBUp5sOGuKExWbrAq88A1pmQtm08vZgocYrASnw/vcYv3L4skYtoXyEVVOsWHNaXwMM2tnIsEcGtAq1j6tY7uxNSIwgXC6sPZ5wjR3dzvErPiLm2hsLU3TPwDnfJyAatem+6MenKGJ9DhstSQwBa5SSOwS9LBFgYwjt+6D+sWVJT3qKoVchmSFQZ6PNoIYAxIbG3daKCO7rw85VqPumq8mezEJwYLbQzUEEVydNeSDfwhT6+MdbAZ8P5Zpd5cyMhXgVNyZDurQbqqCHA8hEg232i5VnM2P+5VhnCB1eU6ir96jkkE4IL6cy2Ynh8o28M1q9MhozM5qpt3vb/Kog6fcPMGjcJAXSmHxVVaAm3CG1vI1Z64WwTXneir2xD/a8gpaFXWcDeibR4YieB62ZyTul4A1f5dnI1qwie9JYxxwX5EJIYU9xiG0EJiQxxJrpnYI7y8bxIcSg4b8aLFa46EASUAs7PJMguEv71nyYHx47a9eHFUXb7wXH7c+1XjrfrSKW/uR0qAzc8brMErd2PL9+aBlZ87Wm4u6I0efz55svjZe4im9H9PM68OYBYMtb9hsX4W/PzOehIyFWBuUY1yglVzyxnS3rVD6pRykbesrFAEjpsFSSpkN8LSl7Pe85eCAd2RVkkOtN1aaOtnq1qIcJrQ99VpMl8iPUip4rdUcm7YrKDhKyw2O37snwSIbF5ef3TB48jwxoiwPEE6od1BryzQ4hQIyJwOYsO6us8NZp8/uov7o5EIXfcclmk1Xy9J8LYt7VClBH6Cs/n6WNVOkg4g59D2Zmtq3s7ZUjk2upr/sqGrm0FVBcvqgH3vjpz2iv5p0Y71gCF94ekEU7v5bP5fSNs3+yiXDNGmzPusjtP0lQeOzvAXwN0PVR5N4sMeSiE0PoKNvpwxfY2KrHNuoejh36SLX//BQMvKu+/LPILnlOxwReGsW5sjW0inzyii32/MOhXXPnn2yit0RrNYAp7wv9LAWsIbM7G1276nrlIOJ1jSHzA4RVVW+xBWp8jbbrx9WTHMACk7djgQGebHLwjPzIj5SpVkehOlqfbpViFCMza/KrgKOliX1oW6VuD4QGcyjxba/zmVRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: generic request for 'a hotel' with no insistence on hotel vs guesthouse, so type is left null despite the rule engine. No other constraints were given.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 84,
+  "out": 368,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008243,
+ "latency_ms": 4373
+}

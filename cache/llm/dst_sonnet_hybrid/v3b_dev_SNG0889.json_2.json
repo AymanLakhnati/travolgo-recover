@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area west; 'hotel' is generic so type stays null. Turn 2 asks for 4 stars and moderately priced, setting stars 4 and pricerange moderate. Rule values are supported.\",\"area\":\"west\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area west; 'hotel' is generic so type stays null. Turn 2 asks for 4 stars and moderately priced, setting stars 4 and pricerange moderate. Rule values are supported.",
+  "area": "west",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area west; 'hotel' is generic so type stays null. Turn 2 asks for 4 stars and moderately priced, setting stars 4 and pricerange moderate. Rule values are supported.\",\"area\":\"west\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 214,
+  "out": 148,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002182,
+ "latency_ms": 2165
+}

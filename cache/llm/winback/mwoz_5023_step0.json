@@ -1,0 +1,27 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01WdWj6buGivHL9bhtk2uL4N",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "Allenbell"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 628,
+  "out": 82,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004516,
+ "latency_ms": 1405
+}

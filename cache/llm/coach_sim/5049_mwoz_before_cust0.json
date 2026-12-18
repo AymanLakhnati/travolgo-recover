@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Thanks for letting me know about the number and address. But they're still all guesthouses at the moderate price then? I was really hoping for an actual hotel. If there isn't one in that range I'll just look elsewhere.\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "Thanks for letting me know about the number and address. But they're still all guesthouses at the moderate price then? I was really hoping for an actual hotel. If there isn't one in that range I'll just look elsewhere.",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Thanks for letting me know about the number and address. But they're still all guesthouses at the moderate price then? I was really hoping for an actual hotel. If there isn't one in that range I'll just look elsewhere.\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 726,
+  "out": 83,
+  "cache_read": 0,
+  "cache_write": 1093
+ },
+ "cost_usd": 0.010029,
+ "latency_ms": 1786
+}

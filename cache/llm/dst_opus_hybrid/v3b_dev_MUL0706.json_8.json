@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0: west, parking. Turn2: hotel type, wifi; bare 'No' leaves price null. Turn4 bare 'no preference' doesn't name stars -> null. Turn6: Finches, saturday, 3 nights; kept despite 'never mind'.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0: west, parking. Turn2: hotel type, wifi; bare 'No' leaves price null. Turn4 bare 'no preference' doesn't name stars -> null. Turn6: Finches, saturday, 3 nights; kept despite 'never mind'.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS0AgKEAgkGAI4AUIIdGhpbmtpbmcSDISrlppR4zfqYCStIhoMY5kO8KlKGCs4t1zWIjAJHz3jV3rP3DY98QtQ9umjUEI6hhDW7iLVSX32vL/w3bOho6xLcvg+PwBJgrdOmqgq7QfKkDEO1DYK7F2RLgc/czDkm43pk36ynYJFpUMsMb+hVasmBJjZZoaRIeOVbADsvoxLdywcHuUyVHhP5aX94HUqMl/wVMEOGIvdhqunqusSSZ+UYS6IrV+wUZd+nHxL0Efotv38Sg+NB8yRiLuRXRG87L5YtAbvTStlVsB3kwsLOM9dOUe/H3RGo82EEeiVDZkzgx3scq/k1NsfCkbw7zdeD8t4s7HlAkfCJjgL2SRWUZJalBuEmOPOPrTLV02zz3c5cFynmjkjCvsa+mho4ljp61ay6RNJjGBKMspnw6TL8eNUQsDPz/kNHKjVw25sWk+bGDSnQnKXIlQheo9slzWfo58hCUyjFjeqHmRuPDSVKHXVhirUtOfxkGu0IeuEAva/MxvMWDtFSG/oVpzFJJu+rw7eEWpgOjQPo69k4APg0rmYJrvYI/ICpWPpqkjnCG+lDX30z8leqwFTYRqEA55nRXTqSzFUV9hFQXuSNBY1wwHABRh/r/qUNxvf16UXRLOl/FwmSfJK7pkYAol2ljLkTPaHraVG7lTuCIhTGTssquvl/1ldTrizwVyZNT+ma5T3g6wL1UEpWO04mGpe++elSyVo6A48V3ev6Y2+/08ycFsNwneYKG8KevVu6SwU/r2BEbkUy51qWmeOVaID7gCpjxIZQ1IQ6TcoAmXMNDbeAIX7xKmqChxvXO7ed+HTvVNOOw9xd+Da7hvk2JlBWLz1jVqjEJv1U5/a5tuRBB4VaKFr4QHu+jSGowU61lD+WcrIToCi9uRRNkAsPYencacFN3oLhq2WvB98g31WKZtZjrjxXeQ2OjTL8XuBUHzomo1ggsCmfz7dBb2hy4zqY9ppq9CnV+TpFsw5GdZW0JPEZkyOCBb8ZUyBSJP6CTyLyTG0O+8LPyVEG2Duq8n7R0eJ47mR4/lNPRgJmruL3aDFV+o/QVPwfXvMtWGBe1R2KVFhC+H2JCQE6AlrSz2Q13yBqyEoxLO8U/0RLKxcC7vpwTtM1YK25ITJc1PLcXh99LxspYRQ2qIS5ryp7e96v6NP9YGSKSSp10xxmJktfyCHvDcD0D/JzImlnrVWkL/e5EaZft/NoaWJEnAYsaqwbKr79pNmQkF3jNunUSof1z9QrOp09jzFLhDJLIWCCWN4yYBt8TF13oUKiJi5WqmtkU6cwSiBaWBd8gntrdHI6FTye2R+QRifQ5cT4hNFl1zAHeIb54OcSX9bEuu/NfCAzSDkEdeWXVgqjRVamSpGdDHENehmwgS+/L+gYjgWeanIZUY66cFs+7H299Iv4U1Yp7tbUkBCns71luDN1E/ZvgR45tqd9wpepZn6Ve/G2qcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0: west, parking. Turn2: hotel type, wifi; bare 'No' leaves price null. Turn4 bare 'no preference' doesn't name stars -> null. Turn6: Finches, saturday, 3 nights; kept despite 'never mind'.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 538,
+  "out": 366,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010019,
+ "latency_ms": 4732
+}

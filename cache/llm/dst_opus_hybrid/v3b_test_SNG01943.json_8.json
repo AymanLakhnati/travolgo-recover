@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set expensive guesthouse; turn 2 parking yes; turn 4 changed price to cheap; turn 8 named allenbell. Asking about stars isn't a specific star constraint.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set expensive guesthouse; turn 2 parking yes; turn 4 changed price to cheap; turn 8 named allenbell. Asking about stars isn't a specific star constraint.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set expensive guesthouse; turn 2 parking yes; turn 4 changed price to cheap; turn 8 named allenbell. Asking about stars isn't a specific star constraint.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 152,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005135,
+ "latency_ms": 2172
+}

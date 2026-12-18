@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 2 ('somewhere in town' means anywhere, so no area); turn 2 asked about wifi/parking; turn 4 accepted Ashley Hotel and gave booking details: 2 people, 3 nights, Wednesday.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 2 ('somewhere in town' means anywhere, so no area); turn 2 asked about wifi/parking; turn 4 accepted Ashley Hotel and gave booking details: 2 people, 3 nights, Wednesday.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQStgkKEAgkGAI4AUIIdGhpbmtpbmcSDN/2jVVXdSaKXIEyohoMkDw+z9BLlrOmcsmtIjBhT7v6+7VueP6F8BdVWnkIHYEMg+rM+1IrDbUY9JkWC64b89LbfPgFPvs1w4Isalcq0wj59AuFZulvGmbzbMZiD58oUI77PvUFcWHGSPytr66TwVQqUcUh3DIJ5kAeX3wAPc6btxOU7xQ0IiQv8Aui8/frBLFT+oZ7/Ttq5cBgfYO7c+wLfHUpWci+o0AB1hbSMEnvf8dsZyznp50W5mtUnCkQy5WJevvHLHeZMunmZMmaZTEMNc48Z1Uy99nIeU54jLVXz9V0eDn8/zcH2kpRitqvgj9W63gXcn2N3mMhxse/DjHSJOZBoh3Cq7wqF0YyTxwhWRUnlE/6dUvXmC0HvvBAk5Vkb8Pl/H96hPAAhdjeuXTZjLA+fmhYwdQ22XIO4Cb2bMLS/GcMmhnpovxqyl+QjXvZVNmp8aAlz6989kWyQwB5h0LEE0j80lCNalprN/hgO1aPlp5uSXKaLb8xGoyrqqehzwUWuXCN7HOHYEtSNa6tqmpObMibH34eKPVY8JCCiLcJocjdAdaWaTaif8nZjuHnWj807cjhQNWbS+4+aw02AvMj9WaPHedsbI3jFSP+S58W0Y2+ZVDOL5004XuDHCgdltuEjFigtH/nHYIfxxEA2AeWmUUYJ8upbQAoQjbb6cTGCd6aT5sEmFaYSVaWQHj5RYqgNyuVleScUVXUF0OeUUPiUivIgDkZVDOlEWuVwzWfyF0KLHHrK3zuMg6NhkKxTcwROM+fg3NQ5At3Oz6umAnAYpRUZbM9etIz4CQCiVp0y4wTDID/1+hPOXsCCNPnWv3F13cdwxQJPMDkLNOlWT5Bx/nTS1P8G6NHGnLzSjYaHqG3CdFs65WtysD7J/59PCDuLEUxg+G8BMQS9tHQJ2sRI81WP8NOTS1N1DMTeCZQPvkt1uRxWc40qscOSmsC0cQzpr7A9rMc+UHAmJ1p1sU3c8DE1OWwlPOQye7XADfgdfnPKFePLQbTzaaCssI8MEY/BAZwzVXi8qeaH0bkk/TIrf2g+qY10b+tIz+P8Mh0lRP5XWqnWzv7kMwGHYq4enRiOX7GEyq5pO0NYHPVRWyGRFHOulHoZVn3MDuuR94Dxk+4HX1OgxAdG77d9YsEXaRx+UitoH4BMgMOx7OjAhertN5zX6WPRoGEltoNO+UliQRs2rLmAJQ/Jg1fpsJhjSRvDA+b5ak4KUO3/i1V1mf+4kGbezPIPd7lP0tcI+G/8yR8hRY7p5lrKZlxd+I3RW4yOCtdGyBsOFYTl19WgZT5NBoZYOx+3SuPL4PDcNtRkKSUWSaHfrppAKHiEl67zpWpW4u3tBz6jBKnR3aJAg0eKoVQLaU3OF7R/gJY7NEDukhuXSR5siodSuk10Sv01Yi3LCWGCZPL0jlICJKt0WawL1hFgkeQ2A560MOidtxTWrSeRRljodWZrcz04L4Uw+jYaWSmzL9T5Mfkp34lvN6FThG4Stij4+YDAv6oywyg4OXGEL9/FaL1srCf2JFM1qXRCFNz4NkqfKX1BSPcWPo7mt5cO8wldoB/VRbr/5YYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 2 ('somewhere in town' means anywhere, so no area); turn 2 asked about wifi/parking; turn 4 accepted Ashley Hotel and gave booking details: 2 people, 3 nights, Wednesday.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 461,
+  "out": 399,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010371,
+ "latency_ms": 4474
+}

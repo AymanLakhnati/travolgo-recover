@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: parking yes (expensive later replaced). Turn 2: guesthouse type, east area. Turn 3: moderately priced replaces expensive. Rule state matches.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: parking yes (expensive later replaced). Turn 2: guesthouse type, east area. Turn 3: moderately priced replaces expensive. Rule state matches.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: parking yes (expensive later replaced). Turn 2: guesthouse type, east area. Turn 3: moderately priced replaces expensive. Rule state matches.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 303,
+  "out": 142,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0023,
+ "latency_ms": 2746
+}

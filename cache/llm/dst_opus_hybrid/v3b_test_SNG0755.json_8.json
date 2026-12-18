@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 internet; turn2 cheap; turn4 hotel, parking; turn6 sunday, 3 nights; latest asks for another hotel so name cleared. Area answer was bare 'no' so null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 internet; turn2 cheap; turn4 hotel, parking; turn6 sunday, 3 nights; latest asks for another hotel so name cleared. Area answer was bare 'no' so null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "sunday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSjQcKEAgkGAI4AUIIdGhpbmtpbmcSDM4xB3wk6qHH8T8qGBoM80gHM8btfX9pO6Z7IjAJhr/EmN2Hp9bPAO3JVJXT4VghcYgceos8C87FDEN5IvDVG7wyZ1VjKYqf+sCaF98qqgZLkW1LEW5AN2+tsEyCemt7hNciJHLqR0gq8mouUkrQMKnligCvxMQAK6QtIQPfPXFAiG5hP/DXYRgRBHrgLOwSauvR5pjBZNDfETaS0d6b8YNaeurxH9AApPTko46tgOgjJkIg/MnHJfVPeXAFeYELsjHTvbuODbCLaUeIUkq598/bfK6El6ttvCm0bs+v07XeDX1cZTRNLiwYuRFVNpMiPJsMHOD+hax62+EHSiXDIJ+igLU+Hm+DiuOyxPGJ2lKViI3+7aN3c3Y5sjnyM+gMAwV1wZN7ygOGhaCSapFHiK0mLCuT/9AmRXizVnt8/GwD1LgShzvU/UxXr4QqBfce0YGLlHQdgnsZHE13pSc5SsJbHBv7khF+8gh4P5fLs/JD4zR5PvmSZA7i6tp4UZbeu2HqCH10sCL7MQ7phtcgXbGvXlv6Hk0HMWxQ9NW1j2hFxGl+g5G+mRGBpFFMFy+X4qEN/kYLI6zd4f18EcnIgOufsHE96cCgVI7uepL2GiDpgOmFZBE/pLMfKy7efizZ+bjeRRD68hf+N2V1usJLvLzJxBnkV1ar2/hwmi3C7q5Fp/JpPX8Qc1zDnCoQzso4dX+SbtzPwb/jSgPI2TbKBhmgdoAJ8jl5nqmHXD4VfK2R9Z7S8es6RyH3ZBrHcUEuXNK1yF0ANw6l/pKGhgahG0lrd4Vu7Xfdoe8c01M/Bu+2f9QEDQlKLEvDx8NpSXD8x6+A2jqzoReVwVoDn9cyhtpnND1NzuIi6bueSkKLejh/2vjQBgVq+0ZDzOFKC2cggnTTbcNOaqCr9Pc0sjGljoDQVU0wcMkLt9tOkbZqdp0+X8khbKX5dRtf+1sXt3usl40tMelYknQkVr3rwvyX2lpW2johrMmHH+bpTGudInu3dQwLIhvZPYHDtUj/lifkF025FWaQwDGaWFMhzft64zeSp0scoFriCKjJeTFk86v8ciGWDNG/VcEkoS0qbMjq2vPRUhvbe6+4PKZawhroTNUlEpt5qd844DyrqAxnnrcR5Z+38zkGTJAtoB6PpUtyVy+BJgUgahvZeB3SkdGmUYeQN/cA3zrFyT4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 internet; turn2 cheap; turn4 hotel, parking; turn6 sunday, 3 nights; latest asks for another hotel so name cleared. Area answer was bare 'no' so null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 501,
+  "out": 254,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007631,
+ "latency_ms": 3262
+}

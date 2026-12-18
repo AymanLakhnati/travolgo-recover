@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0: expensive, parking optional (dontcare). Turn2: wifi yes; bare 'No' leaves area null. Turn4: stars dontcare; accepting parking if needed still means parking is optional, so dontcare rather than the rule's yes.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0: expensive, parking optional (dontcare). Turn2: wifi yes; bare 'No' leaves area null. Turn4: stars dontcare; accepting parking if needed still means parking is optional, so dontcare rather than the rule's yes.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpgkKEAgkGAI4AUIIdGhpbmtpbmcSDA54QXZ2/3iYIPn2vhoMhPUbNsVfmkD1no4YIjDhHYXvgwAQ1PAFKTCBQ13cXyVJMfy7A/0dWrKnahvpy778RC700CEO3U6MytHGXkoqwwhyNRToVj4nCK1xcWtU6keJT+JF8H74LWjscLQu16HaBjB4OUKmpRtmgdNUD5KMcMABMowXcF4DnKYx2k3AbR3Mm0GMGls39+5lox4PtiQUYmvMOjLYDH5rhRGcNQWeEapDJFm6QPGH2ew2Ns+pshUDZhMC+XYYjQVeTxchw+UXPzqZL6e+RJ0gNOOrZ7qRl7uVlKfFzlcXrBKsjZt0MuxXMEk9FGt+s5BOpFuc4193yY/ibs582Jt8cOFYm+oICNcbQWhUDFdQeUjGeUkuGR83pu1WVpLxxTBZ+WNXN4SDvybB3ty6BA5mr624TBjCn7vRthkgI/7tntnnuIjPsiOSqdIzRvYOxQvimT2Nxk7PIQnkvd15cDQquoQg+973dlkEPsz2GNJWYGr5ve/GgxGzaCdcLFb/Im4wQ4GZMNvtFAwerDg+P/kvtJrRNW0I06eUwkFlUtlO7TvWxDPWNjR3bAhzzoJfG8LAdWx46v920K2KycJU4XDjAGZzQVud9N5oWchuYCa3edKFEfWs6GeW/QOmrnPHF8fkeFu8y+NWq0kYYkAwMqA9K8Vmwni5dYO+xJLizWFiHIO0eVN/xPImQPn2LUCD9MYPAJ1FAMtQITI9gjcQzpL679KKnWMo1NP/j4VvyB0O3+ZjCg0Heb47x8wJLTgZifVmAYnXicnaDRHQGNrYPiY65UO9hyC2lXULu3zeW1/ATU5jHoIRjlYORUjHOgOhMsAjz7YGNMq+uamMgpGfloND5xmYvLqKr0H1SyxD+DZkCp9w+dKuuC7LO6eNU74Scl990J8oHiSUGz5U7wQ69nxc5j9PtKmeInb5pPh7/bYYIFyiNkYwfR2iSeLzVitmNZvfaAXYSA+W2njD+Ig21UyTgyVveZqkX43msIFXgEuuTUuSFuW9C39YCi9GVCz8Au3L8U9XPmS6QEdrzc09z2nl1r0Aft6jehWbhjhradnQeF4FWfXP54FeUThZxzaZernTVxw16C8LaId0RsZIHO8Yd34Ff2ujq9Kw8fEOGQTeT8VI018zi+ENqZqvuQBTIPFSnJnqncb5F93s1IQ3YLb7ysy55wEbhGs1AtgwEkVNDCMvQrjfgHlfYTZ8F6uXtIYME2Dyx1c1Ca8gvVE287Yk7KRgTOfyXr6X+xmuinnpliNTME8MutsUDg3+4NjeAkhM/sCifPsUTPnmAINeloCCPKUHllzFR/QKMR3/l1qjrHzfJlyuxYzfSZmYkDIt5l1ixYSQzO6qAUX3UT/lFVWs2KNBv+/g2CRdnD72h8zmsYtrgaIJnBTXtNsFrOoWGxgP/7o6nZuEIJkHzI/4mW+FB2jRdxVHk/KkX1Z1rOrfzgR2nKd2JrKE6wiPigRBj4EeeNM8pn3T6v/1D01UUy9jQuSoNRdvFc66aosYRbIdZqBdbcaFpCnM6nLO2WX5YxUsKP0vndnLB/jV/hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0: expensive, parking optional (dontcare). Turn2: wifi yes; bare 'No' leaves area null. Turn4: stars dontcare; accepting parking if needed still means parking is optional, so dontcare rather than the rule's yes.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 334,
+  "out": 389,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009663,
+ "latency_ms": 4694
+}

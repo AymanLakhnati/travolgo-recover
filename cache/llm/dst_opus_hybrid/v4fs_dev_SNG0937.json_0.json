@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: expensive price range; free parking explicitly optional -> dontcare. 'Hotel' is used generically, so type stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: expensive price range; free parking explicitly optional -> dontcare. 'Hotel' is used generically, so type stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsQgKEAgkGAI4AUIIdGhpbmtpbmcSDG5TnLmY6A/0NGroNxoMrQax4WhZIaycOnXVIjACndzAN+p/Y9KwDPQ1wqEtnGLPtU9Hq2Dy+a+VQ9VbzW+Aajq3AlRmCzXIyrHMcHUqzgetI4V57hxn48PXnrmhSF+xzcBnoqai8W9BDuzCOBwgDiZdVn8JkvhuoiRcGDHdGUGvhEp2gj/bDySEE0iLpXGUQPHi2pZrhK+bIZZruyOyW2bIWh2CAFhfwDwrdAQqWMjUwKGaB7T+EyRb0kBFjN5e+yZz4zO9oaSvDDnwSelky0LLbSKO8x0s/qf7MYuDuF0HQM6Jd+cygUhFAjz07e8m9Th5jjxTp4gZgQpfAFjBolCi+JPzRKczWYlcDZFAAzN0WXQpQk+Fy/OSzewKMZsdeQR30xy67hC0vsYYeeiylKhEMnBQgICmTThKNw9+6uwevUcWHJmXDM7RgNx80/gIpWWqSxzXYvcc32XWYw+TfZfrjUR8i3fXQB2AtOrSPnBHmftxnWaO+BqT+X4Nb8wMqH0+sybd1mLhT70Z/XhXnFPU1erwg4FGEuv9CMSxf6/G0UtE55wU2TzVMZneoYy8XDFljBNCl1V6MxsjdayO5RHznOfvCLkJcdlRhljyQlDUlTJ/eUpB/hYAXJ8S7CPYdggsAZ48Ggoy8soqOxIqCN1B9rQMgKcyCeJV8XhW4vDoEDtigJIQi/exlGEwq+qevYWzoRheAyLL/i8S6i8RHGaO8ZtmpJvuUWnhEyBUnOy6vgy4bmsNq0Raj/0ULG5w00lo3AuvOY1W32HHikitoIe1isXq8F8MHwk8mQ2KvnAwZ+Vmiwi3+OijvTn2gkydPmTnUp3Oe/74B/ivi+G7qzZvyimr0p4fvInROXJ2s/giSJMLnuIDVTuIWQt3d1uwZMNH2rJh+bZIdFvL3o2wqsQRDrlHeX/0qbSUE+SPZ7eGS+ei9yWzWW5tYwx6QIkRbkuXscMJmkvxCvSGRC2fR+kqfCJIXWpRWKp3tG2jnhN+9bW71n1hzZAV3VYv3iB3HBKhHuhBktOtH+SU/TZDqanBHJ4ry+mRUwbxHMTx+r3F9s+qhQvpplbBbnKwMds4YYOsfIJyojii7e46yUihwJC+IwbVhMHkE2lnIJ5vYHz9vRomXVha4xC1GV3wL+S9wna9mL8SHVZFpH+6Z+Kjxa04pvpo9o4pD6WVM5dNT7bLk9SPcKTINYtcwI14LZxqQVh14W7tO9eRIB+nRL9iJugaZoW0NBhGR6YkQ4k7sQpG0jBEHot7l/kf7yDcZ+CwOMHQkdUXnuP+nKXxc2A8mIc1t/TbOjntPPPZvf4DAUGL6iGzgEbcl5D5AJtRPHRYzaGZ8XZNL9uj6lZ0MczIaLGnmhxjbuQRyb3v2bd77DoghjH0roMUsoPkppAtFhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: expensive price range; free parking explicitly optional -> dontcare. 'Hotel' is used generically, so type stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 134,
+  "out": 306,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009534,
+ "latency_ms": 3581
+}

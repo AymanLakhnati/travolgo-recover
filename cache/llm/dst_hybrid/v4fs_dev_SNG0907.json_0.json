@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 states the user wants the eastern part of town, so area is east as the rule engine found. No other constraints are expressed.\", \"area\": \"east\", \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 states the user wants the eastern part of town, so area is east as the rule engine found. No other constraints are expressed.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 states the user wants the eastern part of town, so area is east as the rule engine found. No other constraints are expressed.\", \"area\": \"east\", \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 102,
+  "out": 118,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000213,
+ "latency_ms": 1144
+}

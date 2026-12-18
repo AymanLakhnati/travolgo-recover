@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets stars 4 and wants free wifi (internet yes). Turn 2 sets area east, moderate price. Turn 4 says parking doesn't matter. Turn 6 accepts carolina bed and breakfast and books 1 night.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 sets stars 4 and wants free wifi (internet yes). Turn 2 sets area east, moderate price. Turn 4 says parking doesn't matter. Turn 6 accepts carolina bed and breakfast and books 1 night.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets stars 4 and wants free wifi (internet yes). Turn 2 sets area east, moderate price. Turn 4 says parking doesn't matter. Turn 6 accepts carolina bed and breakfast and books 1 night.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 482,
+  "out": 176,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002998,
+ "latency_ms": 2894
+}

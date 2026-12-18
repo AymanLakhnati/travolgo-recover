@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 2 stars, 'somewhere in town' means centre. Turn 2: asked about wifi and parking. Turn 4: accepted Ashley Hotel and gave 2 guests, 3 nights, starting Wednesday.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0: 2 stars, 'somewhere in town' means centre. Turn 2: asked about wifi and parking. Turn 4: accepted Ashley Hotel and gave 2 guests, 3 nights, starting Wednesday.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSxgYKEAgkGAI4AUIIdGhpbmtpbmcSDPaTGLNOhOTRP5p/whoMMrgwYzH6s1H/FhmNIjDjq+FMPWI6YZbE5FUxNpCcx2SsrH40Cbz4mc9VJ0Kf0Uh3Kqfm0R6innla0e3n7gYq4wW8CbnrBmzJREK7ALt2rp8A6Dil/p0yKdYaK/3MHE+VRXcmKYgqMvFz3QAJMeVAlPdRchX2xeDC0wN1Uq0/SUkn2KPJzlYsbnuNDMnjGXFKWK+nzsv2rSaNE8C6MibDb/el6zEPnz6Sdwg4TcJJtlQ43t8xqJ0/3ivcWmC5hIwMKJvj9LbXI1Ku/mtFZ7CmozY1ftFxlCJt9a0PVSneVSK8/mMYh4KZ6WJ5KT20BBIxwmc0inZHDvMy+nCRWHjRpjfnhzjI+ydgeQ2+0IGX2ZYg3PBbfrvbernjQ5ACSBqACJAdeBzeFS0M/7LgE5z3rL5NpnLdXfChxdquesuZnPNThmStOCKqWsd8CfoaNMq0ZChJOudUl/o1bDRIujq74sAmThce+GFi4PgViEoOOYJElBc14OppyBQYV8CSNPTmY3RldjrmtBjKSmo4BeqMm1T/wH+QgNeSi7lGrHGgImuB21oLLufa3NMytuH5CBM3OS/bpakA+pAYk/8JMLwo60CkeHGySdNhuxqRs4Xpu7lyNKvMcQV2zGJLkFLNy6LrMuIaX8oFB11dkRFc3b9pCKdoXzvO0AmU4YlO2hXKcpPDWBuqPj7zNRU0ipk/gv5GHdDWh31xQbr6XmyZX9tj8kZMdTdY4zTJzXEFIlyLtvwIjsucmXJwEjSrDt/7hvNm0+Bopyv0l/f/LOHsBfcPEVpCZDK2GWt5gIqCiRh+sACp7l7TWJiIuN/3jZI3eYlf6kHLisH0SrdZ9bbTrWQLUu/AQbHV5BGquRTFDORajsNNIwZz3pAfVuwndxtX26qJxq/9gGDi9QKayABpeoC0PjuQmOQigYtQLMhgurjPZCY4md3urNsMb2olmpGW6HTPy0Jv4egnD4IfFPHjgntAo4XCLtRoc22P5hiHvPgAk0PJa5yMwEQcEriH2Bokr1xScVsLTsWyUDU2SkBBddUoDgOtWlcZoYbnyv2zS4BbKbzUK0iHGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: 2 stars, 'somewhere in town' means centre. Turn 2: asked about wifi and parking. Turn 4: accepted Ashley Hotel and gave 2 guests, 3 nights, starting Wednesday.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 461,
+  "out": 250,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003696,
+ "latency_ms": 3226
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes, cheap, type hotel ('the hotel should include'). Turn 2 asks about free parking -> yes. User declined reservation, so name not set.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes, cheap, type hotel ('the hotel should include'). Turn 2 asks about free parking -> yes. User declined reservation, so name not set.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes, cheap, type hotel ('the hotel should include'). Turn 2 asks about free parking -> yes. User declined reservation, so name not set.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 140,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006706,
+ "latency_ms": 2097
+}

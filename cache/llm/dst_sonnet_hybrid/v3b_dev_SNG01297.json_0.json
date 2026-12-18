@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants free wifi (internet yes) and cheap price range. 'The hotel should include...' matches the explicit hotel convention, so type hotel is kept per the rule engine.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free wifi (internet yes) and cheap price range. 'The hotel should include...' matches the explicit hotel convention, so type hotel is kept per the rule engine.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants free wifi (internet yes) and cheap price range. 'The hotel should include...' matches the explicit hotel convention, so type hotel is kept per the rule engine.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 162,
+  "out": 143,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002028,
+ "latency_ms": 2552
+}

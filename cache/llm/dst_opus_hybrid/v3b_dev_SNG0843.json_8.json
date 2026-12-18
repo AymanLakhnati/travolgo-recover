@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 guesthouse; turn2 wifi asked -> internet yes; turn4 asks phone for proposed Acorn -> name; turn6 asks moderate -> pricerange moderate. No booking details given.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 guesthouse; turn2 wifi asked -> internet yes; turn4 asks phone for proposed Acorn -> name; turn6 asks moderate -> pricerange moderate. No booking details given.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS1AkKEAgkGAI4AUIIdGhpbmtpbmcSDBJzv6nHlmAKSOhhPRoMg6QtiPbXZk7ug7maIjDk7zorBC96cpIoQk7NJU6xdjWBDTFNYucqjVGwcUPICd6vgYUt6NN975/1ZPjIB4oq8QjyKYzF/+C88PZUXh69/Y75NCHSVqndZwxQtfNPwHNJZ7PZwGVg8+IRTWzUY2o20m/vDT/JtogyopcHmTCMEilYJ7xrvuzLG0LM7MXvRPPoR+7tvmT6qAIaqZRdqoJPFLB8Um/lRMhJ62JBX3FOYOG89zjSRZx9/MluPUs/XhzG/nWNVAuN85cTRRW/H/l6WnxWFHB2hzJS9gd937v+h7sj4kSbg39bGX8EwRDcI6JSf6/WKDwTN8fM5KomtmPFZvfqz0/qVKaOoN2NEg24eHEO2Fy7c9WElBvrIQPNMPtm+FCTwId0hpeXCQ4sFjpjyHluZ4LDiaIeWX+NhNiVv0R1jGJForHwj7rhpojgOprhN7BwEpUQsQ4b8f0nkhnIdVEM34LwpcaUBkUXLw2bomtY6QP3q4Y1RBHvhluiypAp7m19pcHdGhPVSJATD9/K8qyeSnP+sSi72eQxN1MAPKtVNsUFLlCWfLU9iGR4XUsWUqaWwvFJdZpm+UdHY7Xu8rCmaJDe45KxIUVXv3LuuIrlkHD0L18LJYK8h2uJ5gLRWTDnJvr44YZrh8sNolQUrCreF3cNcWKeq7EKffCyLQpaf+bHZgD9ArkCkbGaifh+cyBUXYNLgybm8PGZ0l47gU0joIIJ1J75B/zPR6SoHm1UYi4RNype1S2kyaHpx4sDAloss31/6eK46v50dVRJrIpYMnTuzzOpA24t3Hw5DnqcjICnIRhVgrAtBY2HHJJXAFTu2wOEeHdI11HPSmM29RnddHn+VBk2gJ+4nAcjlHeS/7KjwGd4i8G3SenKFeHUtHcS5CIKLh05mMLRgi6WltD1CY+DoWE9DAblJ8YT7jZ6y66P+fwnlu9aK6hTiEd/h5NNomi/GYoRuckH03Y0uS7onXOftcIDzGxXW3etPIZKgUuG/faJUN/yCp61Tcn/v/E9lTLjVkcN0S3Tb1aW8aU+QnANY5VcnrTkimkG6YkZ6ELRDTFUijFW6rf/zCEHW1w7BMyjgLgqF1cwS+1fauZAc0SU00cODq0AMTsyZyhyoGVCPXOzllAeFFfvfSrB6cL1nDZOlMqoEo+71pQEx2KblwS9EMPzukvSP05i7gphQtBg+7C6t/b95DPbqNSBrar9KiCnMu2WnHJKxJsXRQL+ulqsCSOiCrb3y8nbO0cIzrHVufPoa4WW9tOMDA2hnXKGPdUaa947kyb0r/yZJjDfFCxsZoogUwIpwHArLwPaHilyjRZaR39f09qMNzbh1wDn7fIqJ7b0+ovVs/mpDHxeGkoULsZa/eFJV+eITpBlLORU7WTP2T/3/dMG/hA0Se0COq2jNeKfX94j88tWhRyt16KeRA0LT4UcC6a3PbvYZttSfgQ0UAWAoK2DMt8fndNZPHnHZ5wYyQkwLlm+CzzD+Hj/lPZji7QlcLCG1MGk54ZNHgJpR1uqV7OLogi6vtK/dJIM7TIXLxTdrrWYxHkpIoXuCgQCRWf05sQ7n3pqr2YC/Kw6/2+GY1PbPWUOTMgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 guesthouse; turn2 wifi asked -> internet yes; turn4 asks phone for proposed Acorn -> name; turn6 asks moderate -> pricerange moderate. No booking details given.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 357,
+  "out": 370,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009375,
+ "latency_ms": 3724
+}

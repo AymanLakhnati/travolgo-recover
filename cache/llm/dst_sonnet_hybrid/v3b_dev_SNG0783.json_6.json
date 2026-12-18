@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north. Turn 2 asked about moderate price and free wifi. Turn 6 focuses on Ashley hotel, gives 3 people and 4 nights. Type stays null since 'hotel' is used generically.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north. Turn 2 asked about moderate price and free wifi. Turn 6 focuses on Ashley hotel, gives 3 people and 4 nights. Type stays null since 'hotel' is used generically.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north. Turn 2 asked about moderate price and free wifi. Turn 6 focuses on Ashley hotel, gives 3 people and 4 nights. Type stays null since 'hotel' is used generically.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 455,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002804,
+ "latency_ms": 1765
+}

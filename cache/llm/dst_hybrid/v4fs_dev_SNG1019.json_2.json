@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0: hotel with free wifi, moderately priced sets internet yes, pricerange moderate; 'hotel' generic, type null. Turn 2: guesthouse sets type guesthouse, centre sets area centre. Rule state confirmed.\", \"area\": \"centre\", \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0: hotel with free wifi, moderately priced sets internet yes, pricerange moderate; 'hotel' generic, type null. Turn 2: guesthouse sets type guesthouse, centre sets area centre. Rule state confirmed.",
+  "area": "centre",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0: hotel with free wifi, moderately priced sets internet yes, pricerange moderate; 'hotel' generic, type null. Turn 2: guesthouse sets type guesthouse, centre sets area centre. Rule state confirmed.\", \"area\": \"centre\", \"pricerange\": \"moderate\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 244,
+  "out": 172,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000254,
+ "latency_ms": 1310
+}

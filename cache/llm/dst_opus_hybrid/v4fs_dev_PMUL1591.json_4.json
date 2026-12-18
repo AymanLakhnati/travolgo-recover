@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: cheap, east (generic hotel, no type). Turn 2: parking yes. Turn 4: booking 8 people, 2 nights, thursday; no single hotel named.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0: cheap, east (generic hotel, no type). Turn 2: parking yes. Turn 4: booking 8 people, 2 nights, thursday; no single hotel named.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: cheap, east (generic hotel, no type). Turn 2: parking yes. Turn 4: booking 8 people, 2 nights, thursday; no single hotel named.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 371,
+  "out": 144,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007242,
+ "latency_ms": 2495
+}

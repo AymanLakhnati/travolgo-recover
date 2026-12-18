@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and pricerange cheap (generic 'hotel', so type null). Turn 2 asked about free parking. Turn 4 gave 8 people, 2 nights, Thursday. Turn 6 accepted Allenbell and repeated the booking details.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east and pricerange cheap (generic 'hotel', so type null). Turn 2 asked about free parking. Turn 4 gave 8 people, 2 nights, Thursday. Turn 6 accepted Allenbell and repeated the booking details.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and pricerange cheap (generic 'hotel', so type null). Turn 2 asked about free parking. Turn 4 gave 8 people, 2 nights, Thursday. Turn 6 accepted Allenbell and repeated the booking details.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 500,
+  "out": 175,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003024,
+ "latency_ms": 2837
+}

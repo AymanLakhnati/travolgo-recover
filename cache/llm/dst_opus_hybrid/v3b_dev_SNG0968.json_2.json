@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type hotel and internet yes, since the user wants a hotel that includes free wifi. Turn 2 set area south and pricerange expensive.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type hotel and internet yes, since the user wants a hotel that includes free wifi. Turn 2 set area south and pricerange expensive.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5QYKEAgkGAI4AUIIdGhpbmtpbmcSDNK+9aSjUPoPy78OERoMJnE9IFWA389kMhNXIjBytNZic3f2UJFuePxbaTXJr4HVXNXkzpQA5KFCpE/vtkb2KJaZQW+P92RkP15nyaEqggZh1yx/ww8L4wJz1RIWNuujNuuLoIxf4GomA4BIdVCV7f2/+llmEC2XdPutrkFzgDlOIFTtJBKs0Ns8tYmpIz/3H0ytvoCWwcqQHhOFREh5heA02JIFVCUkYQqcv4csd7dyZ2R24c+grFsva7wUs0tKYLrfcFv83Q6P3ET9HmdlBKlh3SySEWrojAHetooEscrh7wtyL4eKYaHSsLs9y9UNwljm13OUudMrteOCYJTDJ9fb/7C8vxiuDgqBsQlpYqF41MyqUA/sdIPG+jkX6NTsxwsoblNFCBT3eDoqZrhZ/tI/7uQc2VSgS6egLJFWkeiTyJQ+zhkNp93dq845CcaFHiHdI1Ex5wQy5UL4Adw8G5zrAnus1p+zmiZe6g6B1WfrqIbBUGmGXY3OFlydgFZ/lFWMYKXkcScsfokV0MZoG6uO79viB79NTjkFalz1mduLs0h5LSrf2ndVQ1EkHOfBp5g4vS9byASL9jEs6iXaN4sI++9UtbFIauLfYP/CxNuct/OKLzuZtaBeraZ91vcDvlg1MygzfyLGFkoUVq1Cj+6By4BKP0UfC7G2Y5CXXD1H0z+26fzHBbDgLcbz+rvWB5OWq3m25YMRfNH2b7p1nM5IPNv7dnrlVtOqcJoQxW+qmlUsje2ZcwWMyHimRqC/CIMQgOK2t6iXbxkW+Lz/uTSQWw0852Y00nVlLxBspF07EPGZF/jqnf1Da+ntmIYeaOyXeocicH8Y9PVzNHe+fM+ZlT7Y5Ph1il5514H+FCI0Y2dzM4fuFu/l4DnhU+aStsMik22GjFs1+1vRgGtM6XcMmK+Rxph/Ja6XODS/n/kK1Qx2dOFR3fDjNl1R0B1NYrgl2LGWrCf8yFEXJK6m7LjuhDdS8XNtYkKtIZ4+Dq1NmRmPCzrBk+ib6ceg11Q2lGUgIVsh5ikHZCE+VzqMbBi5bpqhXc6ifk8aLduG/0kphac0+vm+4kWK4O+FYn/m6eig43VIXskC8R+jh3ZCBJNsaTs8KpWf9Q4ZaJYcJgkrsBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type hotel and internet yes, since the user wants a hotel that includes free wifi. Turn 2 set area south and pricerange expensive.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 240,
+  "out": 219,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005887,
+ "latency_ms": 2561
+}

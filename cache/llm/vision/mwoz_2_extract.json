@@ -1,0 +1,28 @@
+{
+ "text": "{\"hotel\":\"Acorn Guest House\",\"city\":\"Cambridge\",\"check_in\":\"2027-03-05\",\"check_out\":\"2027-03-07\",\"nights\":2,\"price_total\":210,\"price_per_night\":105,\"currency\":\"EUR\"}",
+ "data": {
+  "hotel": "Acorn Guest House",
+  "city": "Cambridge",
+  "check_in": "2027-03-05",
+  "check_out": "2027-03-07",
+  "nights": 2,
+  "price_total": 210.0,
+  "price_per_night": 105.0,
+  "currency": "EUR"
+ },
+ "content": [
+  {
+   "text": "{\"hotel\":\"Acorn Guest House\",\"city\":\"Cambridge\",\"check_in\":\"2027-03-05\",\"check_out\":\"2027-03-07\",\"nights\":2,\"price_total\":210,\"price_per_night\":105,\"currency\":\"EUR\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 724,
+  "out": 82,
+  "cache_read": 614,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004659,
+ "latency_ms": 1408
+}

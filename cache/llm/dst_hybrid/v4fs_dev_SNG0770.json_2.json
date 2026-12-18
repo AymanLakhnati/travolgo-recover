@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange cheap and stars 3 (rule engine correct, spelled three as 3). Latest turn asks for a guesthouse, setting type guesthouse. No name, area, or booking slots expressed. Keep rule state.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange cheap and stars 3 (rule engine correct, spelled three as 3). Latest turn asks for a guesthouse, setting type guesthouse. No name, area, or booking slots expressed. Keep rule state.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange cheap and stars 3 (rule engine correct, spelled three as 3). Latest turn asks for a guesthouse, setting type guesthouse. No name, area, or booking slots expressed. Keep rule state.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 229,
+  "out": 162,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000248,
+ "latency_ms": 1199
+}

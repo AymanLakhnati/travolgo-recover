@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: moderate price, wifi. Turn 2: 2 stars; 'Not really' on area doesn't name the slot, so null. Turn 4: books for 7 people, 5 nights, Friday. System proposed two hotels, so no single name.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0: moderate price, wifi. Turn 2: 2 stars; 'Not really' on area doesn't name the slot, so null. Turn 4: books for 7 people, 5 nights, Friday. System proposed two hotels, so no single name.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: moderate price, wifi. Turn 2: 2 stars; 'Not really' on area doesn't name the slot, so null. Turn 4: books for 7 people, 5 nights, Friday. System proposed two hotels, so no single name.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 399,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002722,
+ "latency_ms": 2039
+}

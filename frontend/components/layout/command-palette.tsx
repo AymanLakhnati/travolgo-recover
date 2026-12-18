@@ -2,15 +2,13 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { Compass, CornerDownLeft, Database, FlaskConical, Globe2, Info, LayoutDashboard, MessageCircle, MessagesSquare, Radio, Search, Send, Tag, Wrench } from "lucide-react";
+import { Compass, CornerDownLeft, FlaskConical, Info, LayoutDashboard, MessageCircle, MessagesSquare, Radio, Search, Send, Tag, Wrench } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { useDataset } from "./dataset";
 
 interface Item { id: string; label: string; hint?: string; group: string; icon: React.ElementType; run: () => void; keywords?: string }
 
 export function CommandPalette({ open, onClose, startTour, openLive }: { open: boolean; onClose: () => void; startTour: () => void; openLive: () => void }) {
   const router = useRouter();
-  const { dataset, setDataset } = useDataset();
   const [q, setQ] = useState("");
   const [i, setI] = useState(0);
   const input = useRef<HTMLInputElement>(null);
@@ -30,11 +28,9 @@ export function CommandPalette({ open, onClose, startTour, openLive }: { open: b
       { id: "p-coach", group: "Pages", label: "Bot coach", hint: "Prompt patches", icon: Wrench, run: go("/coach"), keywords: "clusters patch" },
       { id: "p-lab", group: "Pages", label: "Booking-state lab", hint: "Real MultiWOZ dialogues", icon: FlaskConical, run: go("/lab"), keywords: "dst multiwoz slots accuracy jga real data eval" },
       { id: "p-about", group: "Pages", label: "About this prototype", hint: "Architecture, caveats", icon: Info, run: go("/about"), keywords: "readme info architecture" },
-      dataset === "multiwoz"
-        ? { id: "ds-syn", group: "Actions", label: "Switch to synthetic WhatsApp chats", icon: Database, run: () => setDataset("synthetic"), keywords: "dataset data synthetic" }
-        : { id: "ds-mw", group: "Actions", label: "Switch to real MultiWOZ hotel dialogues", icon: Globe2, run: () => setDataset("multiwoz"), keywords: "dataset data real multiwoz cambridge" },
-      { id: "c-143", group: "Conversations", label: "Chat #143", hint: "Darija · price too high", icon: MessageCircle, run: go("/conversations/143") },
-      { id: "c-5", group: "Conversations", label: "Chat #5", hint: "English · payment friction", icon: MessageCircle, run: go("/conversations/5") },
+      { id: "c-5063", group: "Conversations", label: "Chat #5063", hint: "Missing info · 4 stars, wifi, parking never confirmed", icon: MessageCircle, run: go("/conversations/5063") },
+      { id: "c-5084", group: "Conversations", label: "Chat #5084", hint: "No availability · 2,325 AED at stake", icon: MessageCircle, run: go("/conversations/5084") },
+      { id: "c-5115", group: "Conversations", label: "Chat #5115", hint: "Ready to book, one question unanswered", icon: MessageCircle, run: go("/conversations/5115") },
     ];
     const n = q.trim().replace(/^#/, "");
     const id = /^\d{1,5}$/.test(n) ? Number(n) : null;
@@ -43,7 +39,7 @@ export function CommandPalette({ open, onClose, startTour, openLive }: { open: b
     return id != null
       ? [{ id: `open-${id}`, group: "Conversations", label: `Open conversation #${id}`, icon: MessageCircle, run: go(`/conversations/${id}`) }, ...filtered.filter((x) => !x.id.startsWith("c-"))]
       : filtered;
-  }, [q, router, startTour, openLive, dataset, setDataset]);
+  }, [q, router, startTour, openLive]);
 
   useEffect(() => { setI(0); }, [q]);
   useEffect(() => { list.current?.querySelector(`[data-idx="${i}"]`)?.scrollIntoView({ block: "nearest" }); }, [i]);

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User only asks generally for a hotel or guesthouse; no constraints expressed, type ambiguous so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User only asks generally for a hotel or guesthouse; no constraints expressed, type ambiguous so null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User only asks generally for a hotel or guesthouse; no constraints expressed, type ambiguous so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 67,
+  "out": 110,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003015,
+ "latency_ms": 1813
+}

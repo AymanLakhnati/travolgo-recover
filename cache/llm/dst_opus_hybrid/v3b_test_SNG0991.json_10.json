@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"T0 guesthouse+parking; T2 expensive replaced by cheap in T4; T6 wifi; T8 accepted Alexander B&B, booked 8 people 4 nights Friday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "T0 guesthouse+parking; T2 expensive replaced by cheap in T4; T6 wifi; T8 accepted Alexander B&B, booked 8 people 4 nights Friday.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"T0 guesthouse+parking; T2 expensive replaced by cheap in T4; T6 wifi; T8 accepted Alexander B&B, booked 8 people 4 nights Friday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 660,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006387,
+ "latency_ms": 2079
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set area north and stars 4 (generic 'hotel' so type null). Turn 4 set pricerange moderate. Turn 8 booked avalon for saturday, 4 people, 4 nights. Rule state kept.\", \"area\": \"north\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": \"avalon\", \"bookday\": \"saturday\", \"bookpeople\": \"4\", \"bookstay\": \"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north and stars 4 (generic 'hotel' so type null). Turn 4 set pricerange moderate. Turn 8 booked avalon for saturday, 4 people, 4 nights. Rule state kept.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSnAcKEAgkGAI4AUIIdGhpbmtpbmcSDBvuLRdhYFMww4XZTBoM7tD6SXNOvU7JuX6lIjD0lN5LkDgx4kWeHne0OVm7ZS1HxtkVK0rPiSMrszWGBeWxnbIDDP0YCGeVfbTguaMquQaRLCgCf9rmZ/NEHyKRXvClj4YRWbZ92x/9J199kdPDyHOxzZrIJpuQtzI8omgHBknMY6zIgnFz2biTp/IvtAra56vFKiKUtWqo9Gj/DROUD0GxsW9bvS7DDMca3510zMJc6JzYPhoNqa2Y8+jpWM1pcXXkw95YrAUfP+cFV8bZ26XlEfxO37D/xjIMqg4SV4zqX0GiAWpGndUulct9bz6I44Bq5EvZixd6NETBOq+ezrp1Qdtcc5hgcxNft5ZVDwVVY7vsdkakH+qTj9yTQNOGmC2M1jLITucx3XKEOwNJBcDvsaiWts1G5sOsUW0KtFY8QvM6Pu9gb6OaNns3SNwz2WpkZyF1gnXPXbSRgqp+qMwhmxwQbnFw8hYQTo/Xw77ynMKCIPNcU/MEdqBolkRwp3tBK67yHdy+zU2E1SO1s6eo5GebJiuZFb9R8FbR20s5l1d+6Qbu/2t+r+aOgsZMuXfD955tdulnnjAvck7SrNDu0A7WcTUXCv8+alb/j5JMN5PbtiJPeY5UY18BRJj0/ZMEWznAPnC0voM24OVN+ZsrIGsEfYWYqbUu2sCxnuuUr8EEt6pAGY8pJoDyxOsFmdG0KDjJuPG2scAZosr2v7052SCX/zuN3jnFV84Db4UVE9K2LDqFaTKinQTo8MWUJsQVVBGyCLeSjdrWUZh3mrvhEkbF3k3xDk2jXnFpI34/x70Ok/l2U3swgi4lbt6JXg13JkvgcqIUmuq8EQEFvgnxsE90B5e4fEVUc4UlsVq9uQhkEC8OgFr99NUMcgafHTFpNW7dFa8Lwyb5yiAgZmOzfq9ldRbsRhwAY9dsXknnnvSu7CLhlxIxTaxp65DZCRGq0zPYVci5ieVQwphrqslXwXwkqaYoxDqfz+7sAdqGHbiCd9oe+E2p+J9wk5LtALJee7rX9x9NuDV202MseACEhRZGjnhUlrzDN7esgO71CxHnrt+SaHCNTCAKXC/I67jA00Be1EGFHBiI6FC5YOzFNukZIoSRAuZWCAtALS4auN8fiqo3uYAKSoye8I1Bbm0ntPudtGsIQtRd6Tn1QRJVcdyloxLySMjfzYOVt9dvlbD6+wPAa3UYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set area north and stars 4 (generic 'hotel' so type null). Turn 4 set pricerange moderate. Turn 8 booked avalon for saturday, 4 people, 4 nights. Rule state kept.\", \"area\": \"north\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": \"avalon\", \"bookday\": \"saturday\", \"bookpeople\": \"4\", \"bookstay\": \"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 566,
+  "out": 277,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000339,
+ "latency_ms": 2307
+}

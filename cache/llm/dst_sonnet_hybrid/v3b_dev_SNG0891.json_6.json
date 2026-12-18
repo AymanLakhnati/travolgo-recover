@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set moderate price and wifi; turn 2 set 2 stars (area 'Not really' names no slot, so null); turn 4 gave 7 guests, 5 nights, Friday. The booking at the Ashley Hotel went ahead, so name is ashley hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set moderate price and wifi; turn 2 set 2 stars (area 'Not really' names no slot, so null); turn 4 gave 7 guests, 5 nights, Friday. The booking at the Ashley Hotel went ahead, so name is ashley hotel.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set moderate price and wifi; turn 2 set 2 stars (area 'Not really' names no slot, so null); turn 4 gave 7 guests, 5 nights, Friday. The booking at the Ashley Hotel went ahead, so name is ashley hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 536,
+  "out": 180,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003146,
+ "latency_ms": 2133
+}

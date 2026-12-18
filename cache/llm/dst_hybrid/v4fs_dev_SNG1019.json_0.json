@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets internet yes (free wifi) and pricerange moderate, both supported by rule evidence. The word hotel is generic, so type stays null. No other slots mentioned.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes (free wifi) and pricerange moderate, both supported by rule evidence. The word hotel is generic, so type stays null. No other slots mentioned.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets internet yes (free wifi) and pricerange moderate, both supported by rule evidence. The word hotel is generic, so type stays null. No other slots mentioned.\", \"area\": null, \"pricerange\": \"moderate\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 130,
+  "out": 142,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000228,
+ "latency_ms": 1260
+}

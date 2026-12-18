@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 internet yes; turn 2 moderate, 4 stars; turn 4 area dontcare; turn 8 sunday, 6 people; turn 12 accepted acorn guest house; turn 14 stay changed to 2.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 internet yes; turn 2 moderate, 4 stars; turn 4 area dontcare; turn 8 sunday, 6 people; turn 12 accepted acorn guest house; turn 14 stay changed to 2.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": "sunday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 internet yes; turn 2 moderate, 4 stars; turn 4 area dontcare; turn 8 sunday, 6 people; turn 12 accepted acorn guest house; turn 14 stay changed to 2.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 748,
+  "out": 169,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006919,
+ "latency_ms": 2288
+}

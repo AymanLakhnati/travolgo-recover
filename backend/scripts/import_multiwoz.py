@@ -11,8 +11,8 @@
   else info only). gt_abandoned = not booked. gt_reason stays null: MultiWOZ has no root-cause label.
 * Revenue: MultiWOZ has no prices. We use a clearly labelled ASSUMPTION (revenue_basis "assumed" in the API):
   nightly rate by the user's price range cheap/moderate/expensive = 60/100/160 GBP (rough public Cambridge
-  averages; moderate when no range was given), converted at 12.5 MAD per GBP, x nights (gold bookstay, else 1),
-  one room.
+  averages; moderate when no range was given), converted at 4.65 AED per GBP (app/currency.py), x nights (gold
+  bookstay, else 1), one room. All money is in UAE dirhams (AED); DB field names ending in _mad are historical.
 * Triage (Haiku) runs on all 132 so its abandoned verdict can be compared with the text-derived label; the hybrid
   autopsy (Opus + rule evidence, task `autopsy_hybrid`) runs on the not-booked ones. Cache keys: mwoz_<dialogue_id>.
 """
@@ -32,11 +32,10 @@ from app.services import autopsy as A, triage as T
 OUT = ROOT / "data" / "multiwoz_import.json"
 DATASET = "multiwoz"
 FIRST_ID = 5001          # live demo chats start at 1000 (services/live.py LIVE_BASE_ID); keep clear of them
-GBP_NIGHTLY = {"cheap": 60, "moderate": 100, "expensive": 160}
-MAD_PER_GBP = 12.5
+from app.currency import AED_PER_GBP, GBP_NIGHTLY
 ASSUMPTION = ("MultiWOZ has no prices. Assumed nightly rate by the user's price range: cheap 60, moderate 100, "
               "expensive 160 GBP (rough public Cambridge averages; moderate when no range was given), converted at "
-              f"{MAD_PER_GBP} MAD per GBP, x nights (the user's stated stay, else 1), one room.")
+              f"{AED_PER_GBP} AED per GBP, x nights (the user's stated stay, else 1), one room.")
 T0 = datetime(2026, 11, 2, 9, 0)
 
 
@@ -47,7 +46,7 @@ def cache_key(dialogue_id: str) -> str:
 def assumed_rate(gold: dict) -> tuple[str, int]:
     pr = (gold.get("hotel-pricerange") or ["moderate"])[0]
     pr = pr if pr in GBP_NIGHTLY else "moderate"
-    return pr, int(round(GBP_NIGHTLY[pr] * MAD_PER_GBP))
+    return pr, int(round(GBP_NIGHTLY[pr] * AED_PER_GBP))
 
 
 def nights_of(gold: dict) -> int:
@@ -184,7 +183,7 @@ def report(rows: list[dict], spend: dict | None) -> dict:
         "dialogues": [{"conv_id": r["conv_id"], "dialogue_id": r["dialogue_id"], "split": r["split"],
                        "category": r["outcome"]["category"], "evidence": r["outcome"]["evidence"],
                        "confirm_text": r["outcome"]["confirm_text"], "pricerange_assumed": r["pricerange_assumed"],
-                       "nights": r["nights"], "nightly_mad_assumed": r["nightly_mad"],
+                       "nights": r["nights"], "nightly_aed_assumed": r["nightly_mad"],
                        "triage_abandoned": r.get("triage", {}).get("abandoned"),
                        "root_cause": r.get("autopsy", {}).get("root_cause"),
                        "recoverability": r.get("autopsy", {}).get("recoverability")} for r in rows],

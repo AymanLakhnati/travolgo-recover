@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south, stars 3, type hotel stated generically so type null. Turn 2 and 4 asked about cheap price, no name accepted. Turn 6 set pricerange expensive, which replaces the earlier cheap question. Rule state kept.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south, stars 3, type hotel stated generically so type null. Turn 2 and 4 asked about cheap price, no name accepted. Turn 6 set pricerange expensive, which replaces the earlier cheap question. Rule state kept.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south, stars 3, type hotel stated generically so type null. Turn 2 and 4 asked about cheap price, no name accepted. Turn 6 set pricerange expensive, which replaces the earlier cheap question. Rule state kept.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 304,
+  "out": 163,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000256,
+ "latency_ms": 1715
+}

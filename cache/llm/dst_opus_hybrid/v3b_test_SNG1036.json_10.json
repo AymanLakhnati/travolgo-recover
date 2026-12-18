@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0/2 cheap, parking; turn 4 west, 4 stars; turn 6 internet asked; turn 8 accepted booking cambridge belfry. Last turn declines booking but name remains.\",\"area\":\"west\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0/2 cheap, parking; turn 4 west, 4 stars; turn 6 internet asked; turn 8 accepted booking cambridge belfry. Last turn declines booking but name remains.",
+  "area": "west",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0/2 cheap, parking; turn 4 west, 4 stars; turn 6 internet asked; turn 8 accepted booking cambridge belfry. Last turn declines booking but name remains.\",\"area\":\"west\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 595,
+  "out": 154,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006007,
+ "latency_ms": 2086
+}

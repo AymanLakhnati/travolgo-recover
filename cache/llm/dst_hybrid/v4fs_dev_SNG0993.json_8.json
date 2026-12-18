@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and cheap, later changed to moderate. Turn 2 set type hotel? No, 'a hotel' explicit insistence on hotel type is arguable; rule engine omitted type, keep null. Stars 2 from turn 2. Name ashley hotel from turn 6 user choice. Booking day, people, stay from turn 8.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and cheap, later changed to moderate. Turn 2 set type hotel? No, 'a hotel' explicit insistence on hotel type is arguable; rule engine omitted type, keep null. Stars 2 from turn 2. Name ashley hotel from turn 6 user choice. Booking day, people, stay from turn 8.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and cheap, later changed to moderate. Turn 2 set type hotel? No, 'a hotel' explicit insistence on hotel type is arguable; rule engine omitted type, keep null. Stars 2 from turn 2. Name ashley hotel from turn 6 user choice. Booking day, people, stay from turn 8.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 209,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000302,
+ "latency_ms": 1590
+}

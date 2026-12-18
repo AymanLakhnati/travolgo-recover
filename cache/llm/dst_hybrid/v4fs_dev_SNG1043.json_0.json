@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0: user wants south area (area south) and says parking is optional, so parking dontcare. Rule engine values are supported. Type hotel is generic, so null.\", \"area\": \"south\", \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": \"dontcare\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0: user wants south area (area south) and says parking is optional, so parking dontcare. Rule engine values are supported. Type hotel is generic, so null.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0: user wants south area (area south) and says parking is optional, so parking dontcare. Rule engine values are supported. Type hotel is generic, so null.\", \"area\": \"south\", \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": \"dontcare\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 131,
+  "out": 134,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000224,
+ "latency_ms": 1094
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south and parking yes; turn 2 set internet yes. Bare 'No' to price question leaves pricerange null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south and parking yes; turn 2 set internet yes. Bare 'No' to price question leaves pricerange null.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south and parking yes; turn 2 set internet yes. Bare 'No' to price question leaves pricerange null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 174,
+  "out": 122,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003683,
+ "latency_ms": 2291
+}

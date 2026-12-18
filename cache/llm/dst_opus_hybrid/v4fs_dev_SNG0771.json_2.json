@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south and internet yes; generic 'hotel' isn't a type. Turn 2 asks about the cheap one, so pricerange cheap. Asking whether it has a star rating names no specific value, so stars stays null.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south and internet yes; generic 'hotel' isn't a type. Turn 2 asks about the cheap one, so pricerange cheap. Asking whether it has a star rating names no specific value, so stars stays null.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south and internet yes; generic 'hotel' isn't a type. Turn 2 asks about the cheap one, so pricerange cheap. Asking whether it has a star rating names no specific value, so stars stays null.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 219,
+  "out": 155,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006854,
+ "latency_ms": 2020
+}

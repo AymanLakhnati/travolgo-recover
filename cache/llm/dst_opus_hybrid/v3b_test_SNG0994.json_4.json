@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: stars 4, wifi. Turn 2: price dontcare, parking yes; 'anything is fine' refers to price, not area, so area null. Turn 4 'either' doesn't name type, leave null.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: stars 4, wifi. Turn 2: price dontcare, parking yes; 'anything is fine' refers to price, not area, so area null. Turn 4 'either' doesn't name type, leave null.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS0ggKEAgkGAI4AUIIdGhpbmtpbmcSDFqOIPAd837ciAVW1xoMe1irWJG12mBR+xrkIjDgV9LEQ19jd9GzqfDWgWPaEK82o6dv/c2EvPj8I/PNKpyWWnX87th3DZwVDMwHuWAq7wdgx+Mvkby2tTktsxkbhXjmnEotOnxLCKZfm1yzI5YDJEKHq/Wv/j3g757vdiwxo3R6ZwdEVOElrYJcmWkxcCDXiDiOpb5zaT5p9+BftUtPta/cXeundpcqKtMEDbbGzTr0nUlY5GkE32lp+iOBITeU716AYziSzS5uRIofVWlmrpNksqbty24Tvwtg0gvi1MFuuzfkKECpijiEeq6C+qQ+pJttbF+1CpoNvxXJk4pUoPUwGTSVEhB92xebv7E8lSOtVicTd/n3GoQqFhcQRNyG1LIscX8Obx9OuZ58k4uVVk16bODX9x1Lgai3iAxZolIvNHf8tRf0Ft9nVH5UU7npMst8HMPcQo2D9EaO9HG/jJH39u5vq25RH1P9RVkeSVJ3nV6eT6yIyC88cuKNpLgdhyc9qNsUYBRJAG/1fRSbOxQc5jxhKUtxrGdPW22zxhaNbuAw0T9eI02bVepWsHcu2HD1j+OvzKhwRTyO1H9LEa6ct9w1ZGHM25Xbw6OTF+vG9AH9GPBYt/kPsXzd8W5dgo5bznxaP4LJVZXCQdqbuIIqNBrtRQclmgn8q1qUMeA7iuqX66TRWeql9FSSom1chiaQCUmcN3riNZnZ8huNYwQ/TU+fO+wYcjcd7wwVMFRaIZBpinOITRBT/bL3T7BGQyhMEs00y+wQ5VbUEtQqr/v8uQPJPjYyC4H8GLL4/8iIFw4aVejhYAuC6ypkMJaTHYIDQEcz/Z7XBVIFFXNFJFAVAbP0avL4iuHvHNVjrxRpcuGlBklDsYL7aASDA2VkFRzpRMM3mUA23grVCuatcZ0+XyOVJzKw7uxBZcLe2hl8bp/QXq7rm+ZXriLXMPm0hkQ5SPyIR4e2bqizYYn+KcwNGWVVdyWlMqNQyD1s8z08z4s3I6kmZBiK0CwX4gtUOCOlkmFmtRoRtwXOsE1YmrUbKZjJ/0x1ckvMNPudKMaYM3wo+RF5LV2G/biMYBM7vR8rkZkGqEPqOl+zHl/2+8fvHM7iFVJLOi/BC83md7hOwS+xzWUKe78F6+5Y9zVgDwJQs8SISmuU+Gu+3ppQb2abpZK6I9R6tlh7kFPjdYi4Ngw0N1zlqbrEWqTLMe60HvErGHU6++tTORyGp875k2/GjZC0x/HUQ/5g4xdJEB1Zhyf14JS4LzB4A+qJT9R96UsLzVdFdQBAKZGffvipLiMpSnC251abMOGfED8skjxv4NzeFGDNdtU+2CCIc3EWiRO4L2qe8cYvN3UF+NhZv8LCOQgJrWGMKZhBQ+TeqHlAzJMQ5kbvbNWPWPKxg2Iqp0f3+LbdtV2tBceiWJgUs5SkdPvvzt2IUpCcmSj1HRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: stars 4, wifi. Turn 2: price dontcare, parking yes; 'anything is fine' refers to price, not area, so area null. Turn 4 'either' doesn't name type, leave null.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 399,
+  "out": 324,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008623,
+ "latency_ms": 3892
+}

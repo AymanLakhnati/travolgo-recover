@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 cheap; turn2 guesthouse, wifi; turn4 4 stars; turn6 anywhere -> area dontcare; final turn accepts autumn house recommendation.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 cheap; turn2 guesthouse, wifi; turn4 4 stars; turn6 anywhere -> area dontcare; final turn accepts autumn house recommendation.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSqwYKEAgkGAI4AUIIdGhpbmtpbmcSDOq/Ny3AjIXK/DsgehoMYYLeVwTFkhh2LMqhIjClGmitF34DVT4qw4ufmMlCcgt5/NYJn73pwiGGbzLDr4IOOAX3VdLh1GCNT4dcS1YqyAUninMCsSfImuWn0Vv8HexmaB3HDz1ltfT0rmLC6osjsh0VNE+Edz9nXVlJoVHOxHFhUU4NH4dnauSNM+4pM/mbKTF0b2PgBWPTW8qC7vxRTEUKf4zKP1IG5WPkm2mvokG6dhnRjArCSNID44zVewYyd2R/5FV8VstMEAyAGPfC00iPEjGAbUM1X3wTjBSR7vP+GWIVx8cR58REJj09XGGL22wep2diRI0RWwTo9TWLOdzaR7hiRHbZ1SRbDhxHdQqxJa1mvDIAVsvOnx9oqJMxTHgzvjwD5c++ijBHReXHHYSnjqTBjQT361D4MHOBRJzFiEvQp11QmkVKzwO6fI4k7AcgFjHSXfAM9GCNRcSZM3gFQcaKFgEw8GsKXN6clJ2625L0Jchex2PY/eqfbQPQgrIyiut9gN7jVWO6z7TLK+eSIQHm/EV5sHRkj5vvTcJBu9WRtGjSgSbx+MPenxeFKennztN/Ms+8FFj+2c1IxXtso8zavpcYlPbDambTnI8Esp/pcZdmGmxtwN3nfqsUFibnAgCL0HtuE8CKNbHJfPSJUKSGhpXDR7+EiotBaLpjFX8o4SKsKewsOadt3ICbHUfLqPX4f9xb4EpnTdxFvZIKgnniaV8xRxjdhvmt8J9KTLO+wLnDNQP+tH61YCWAma0/P5756t0hjJ/EZbuk5erhZt0F6OnTtw5a6CYxJqQnYj1Sk9O7AOg0ZgCty0xAit/5FleE+KQzGHidPkgNI/utPg9skNswJ78Q2/S+YOwbyyf2bkl9Chd9p9bv8a32SSlNAfizT4WlY59NgPxbKu5s/mrc3GjpDNLDwmVdqbCXmapOTba0Bj67shZaE4HuPWU8ppDKGio54khINI/LrUc5JlAqullJR7qx5n/0pZJDAr1icJA45pB6qBA0zdE7zudxIGOZDCr37pgtcn3TEoEB96iI5cvfGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 cheap; turn2 guesthouse, wifi; turn4 4 stars; turn6 anywhere -> area dontcare; final turn accepts autumn house recommendation.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 531,
+  "out": 224,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007151,
+ "latency_ms": 2941
+}

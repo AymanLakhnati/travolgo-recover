@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names a and b guest house. Turn 3 gives 7 people, 3 nights, starting Thursday. Last turn only repeats Thursday. System-volunteered stars, wifi and area are not user constraints. Type stays null since the name is used.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 names a and b guest house. Turn 3 gives 7 people, 3 nights, starting Thursday. Last turn only repeats Thursday. System-volunteered stars, wifi and area are not user constraints. Type stays null since the name is used.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names a and b guest house. Turn 3 gives 7 people, 3 nights, starting Thursday. Last turn only repeats Thursday. System-volunteered stars, wifi and area are not user constraints. Type stays null since the name is used.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 335,
+  "out": 169,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002634,
+ "latency_ms": 2906
+}

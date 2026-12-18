@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north. Turn 2 set moderate price and wifi. Turn 6 named the Ashley, with 3 guests and 4 nights. Turn 8 set Sunday. Hotel was only generic, so type stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north. Turn 2 set moderate price and wifi. Turn 6 named the Ashley, with 3 guests and 4 nights. Turn 8 set Sunday. Hotel was only generic, so type stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQS/wUKEAgkGAI4AUIIdGhpbmtpbmcSDMT9r1b07/so21CWIBoMHO3E1/OXPNvRXQkoIjDy7GwhXIJLpez3kL29cvGN3BFy0CkUNlDovULtkp6ZtVKBtXBcFf+6/cWYtpHEjI8qnAUE1noqxkoEK24OkbDQ8trWyaMpaixNj5cxEL2LzfcgGBgrKaagRf+Lol/Lk+ulRyOrId4XXu1WxCY+FQSjti8DFZilhvaM/WOYpW7rBIfKUpGxPpes07mIH4fcDzSj9uw+MVb/yodoMBkwddz8p00jURLVIZtMwWu+Li9lkyGOKf8H5xCp3QcfDOTYzkHHPQX0FXQYq/dxcX0qyLzIibyTk++GNCUYCeI7M7yZb7Qi9K/hh+XNxx3R7vgEn4yMNCFUaF8Rwgh5vQP/D9gC/H1MoklghcI9UM7BYHkEt10Mh/fWjAAne16UtARZZP+ezNa83BN/0U+eYkYh8Ql5wnXdnNPrV0fScWjcoAhJ7yvedMUN0jOCvvqVsNFdGlPAXKLRZVG6TuM/4pqAx1UTAhGRhBY2WvcNP6a2xs778AhK3c8ZKLVFr3zZZFalyRnw/rGlJ7ti7iSpvcF5TbJmNT6+jwbNclMd3VQ/xxF9pfi6FFIUYYiseGv+cSjCpDVHfxakCycg9Ckxn7iBhD8kf4C9VRLk6grnBcOnHnYt2jXOjZTciNYKu9t+yDg9KnGXz2RrOQUeyFU2fuIHe5pY40t+kYFa9nRkPjp5/W+kmc+GwITg/vbanbYH/NVG1UAZAg0uaqeC61brhEjTp8AfWh0qINntNex123ZYEju06+iMrE+apDXl2Kdfkgw/VAsletHGYzzUyvwYh61LJ+uKnJ77enxTDXNb0sZsMUxqSjRfumUXZRpVdzcQmgo2DLpilT2Ti343WL3WdDUqDqwv47g5TAobjbNiSJwjLJ+8jI0BZd+pPXJQmcXfBNQs5p2kwksTNvPocgTTHN9ruB9KU6IAwZNncEH3jktGUIuTsS7UxsKy9SyMEgo1znd33hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north. Turn 2 set moderate price and wifi. Turn 6 named the Ashley, with 3 guests and 4 nights. Turn 8 set Sunday. Hotel was only generic, so type stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 590,
+  "out": 215,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003604,
+ "latency_ms": 2357
+}

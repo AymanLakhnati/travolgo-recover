@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 asked about free wifi and parking (internet yes, parking yes). Turn 2 set area centre and type guesthouse.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 asked about free wifi and parking (internet yes, parking yes). Turn 2 set area centre and type guesthouse.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 asked about free wifi and parking (internet yes, parking yes). Turn 2 set area centre and type guesthouse.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 234,
+  "out": 127,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004023,
+ "latency_ms": 2044
+}

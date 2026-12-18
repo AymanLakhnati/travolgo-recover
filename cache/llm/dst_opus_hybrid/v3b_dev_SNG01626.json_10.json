@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse and parking; turn 4 set moderate price and internet; turn 6 accepted acorn guest house. Declining the booking does not reject the hotel. Dates given are not weekdays, so no bookday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse and parking; turn 4 set moderate price and internet; turn 6 accepted acorn guest house. Declining the booking does not reject the hotel. Dates given are not weekdays, so no bookday.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse and parking; turn 4 set moderate price and internet; turn 6 accepted acorn guest house. Declining the booking does not reject the hotel. Dates given are not weekdays, so no bookday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 558,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006079,
+ "latency_ms": 2364
+}

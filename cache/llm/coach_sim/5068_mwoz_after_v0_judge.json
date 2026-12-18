@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer initially agreed to book, but then backed out after the bot asked again for an arrival day they had already given as tonight, and left saying they would think about it.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer initially agreed to book, but then backed out after the bot asked again for an arrival day they had already given as tonight, and left saying they would think about it."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer initially agreed to book, but then backed out after the bot asked again for an arrival day they had already given as tonight, and left saying they would think about it.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 930,
+  "out": 66,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00504,
+ "latency_ms": 1802
+}

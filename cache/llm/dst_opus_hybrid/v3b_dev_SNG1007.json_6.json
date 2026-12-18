@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set cheap and 4 stars; turn 4 parking yes; turn 6 picks 'the hotel' over guesthouses (type hotel) and gives tuesday, 5 nights, 2 people. No hotel was named.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 2 set cheap and 4 stars; turn 4 parking yes; turn 6 picks 'the hotel' over guesthouses (type hotel) and gives tuesday, 5 nights, 2 people. No hotel was named.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSnwcKEAgkGAI4AUIIdGhpbmtpbmcSDJ/oNpK4S8rn9SKEFxoM+eIwwToZihk9bnrvIjATO6K5MLFD75tM/ZRX4ZFJlxMlqAeR/cgjs534kNJi5wYUnjLvn6ZFQ5dQpY/DOtsqvAay9DN0oIA+PGLTx/iDz76AaAh5unL7CCHb9ppk9InJREn6lsk7oYjXb0xr2QCPUjFIXmGedPhq7Q/akAv4SAbTwyLVq6SwjJXW7RFR5e9ACD/+LJflIbvLfVdt4FhZZBS91kxDAFWg+yhFy42ICqkDJhbwMSUYB8SCcnvgEAH3vc+R92WcqsD8+fm5GL2SnkdCw7R6LmiF51T3mf5uFE5ONVtvO9yuBmSGVPA2EkwrN1w9RCQ6/EAuhAELLWBuSQ89cjfml1JJ1p6zflV6dM/v0BA70p7WgiQx3IP7EzalZsfAngcwgTbNfyTWWOKSOFls1OHJ7z0turClnIfQJtnymuhoKNfPgoMOjgodUPBdO6N9H87fykfwy/cTgKxZH6BagQIEQhldvLPjv6kqVN8xRdKdeGKH7to2r/ZADgQg+2yNUXAyxNMzk+981+DMyywLQdARaIx7jsfI4zp2UkEIow9yC6Q6C/24w/NUhTiJoMP+pZiyBlsZFnjb42dQxMdf67qdDJVMzybcHfjchxnl4Lll5ogPdX+QtInlxmMUwwaPjcw9XbLsCAWn9Pu3ygq1ZRoSBBtN8dwTXqrW04+gbcSzvwxyhye6wKoEiG4KDhOqiRPJxdqGD4nPsrjpd5FiJpsbZ7FfOGRKY/uiarWKyoxCWvdvePt8fgAPqGmTbRE6zDzIYE6qQuIdfaoNxTHRPOJsKLowWagPpzb7Lcv1q+SUrMFfRkyLNhdgJ+U9IZ7zBgyorRqwCK5moJlfZ9h0j6w9NDZS/NYsF0C5zy7cRukM8Dm3NgZCw2fZy1rrR1G0Pey4/pyrZXwWRR5oDztXMh77HN3CfctFJbNOReUQPNaSg5tbMduFcKCqNbdj2Cs1gjLaEOpQ+t7KOW1orEA+g4X6wdLfIi7Mc1xki7WbZDGNBPqKa64Jiwfdjwy5TpIwmfTnKcOFzUh0YXmS9a/OrtI3B3+BXGHjbKqblIPNNsx+qzNU1ri8NRaQ1YgOgxXfdDDKmtJn4SCb2agoxqZ9GbXH+Duu21i0ctZCFg8uQcZbDebXCiACMe2wmpVRMx+ZNfYqaSIs7Ku1reIat08c28IFxtO8ZSVHb30YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set cheap and 4 stars; turn 4 parking yes; turn 6 picks 'the hotel' over guesthouses (type hotel) and gives tuesday, 5 nights, 2 people. No hotel was named.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 479,
+  "out": 290,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008263,
+ "latency_ms": 4858
+}

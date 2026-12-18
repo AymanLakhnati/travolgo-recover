@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"there are no hotels in the west part of town that have 4 stars and are moderately priced\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The bot found no moderately priced 4-star options on the west side, so the customer settled for a north-side suggestion and left without booking.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 4-star hotel on the west side of town.\",\"The bot reported no west-side match, so the customer switched to the north with free parking.\",\"The bot named one guesthouse and confirmed internet, but gave no price, dates or details.\",\"No price, payment or trust objection appears; the original location need was the only unmet constraint.\",\"No price, nights or budget were ever stated, so the revenue estimate is 0 MAD.\",\"Customer was only gathering information; a west-side or nearby follow-up has moderate win-back odds.\"]}",
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"there are no hotels in the west part of town that have 4 stars and are moderately priced\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The bot found no moderately priced 4-star options on the west side, so the customer settled for a north-side suggestion and left without booking.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 4-star hotel on the west side of town.\",\"The bot reported no west-side match, so the customer switched to the north with free parking.\",\"The bot named one guesthouse and confirmed internet, but gave no price, dates or details.\",\"No price, payment or trust objection appears; the original location need was the only unmet constraint.\",\"No price, nights or budget were ever stated, so the revenue estimate is 0 AED.\",\"Customer was only gathering information; a west-side or nearby follow-up has moderate win-back odds.\"]}",
  "data": {
   "drop_turn": 8,
   "root_cause": "no_availability_or_poor_alternatives",
@@ -12,7 +12,7 @@
    "The bot reported no west-side match, so the customer switched to the north with free parking.",
    "The bot named one guesthouse and confirmed internet, but gave no price, dates or details.",
    "No price, payment or trust objection appears; the original location need was the only unmet constraint.",
-   "No price, nights or budget were ever stated, so the revenue estimate is 0 MAD.",
+   "No price, nights or budget were ever stated, so the revenue estimate is 0 AED.",
    "Customer was only gathering information; a west-side or nearby follow-up has moderate win-back odds."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"there are no hotels in the west part of town that have 4 stars and are moderately priced\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The bot found no moderately priced 4-star options on the west side, so the customer settled for a north-side suggestion and left without booking.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 4-star hotel on the west side of town.\",\"The bot reported no west-side match, so the customer switched to the north with free parking.\",\"The bot named one guesthouse and confirmed internet, but gave no price, dates or details.\",\"No price, payment or trust objection appears; the original location need was the only unmet constraint.\",\"No price, nights or budget were ever stated, so the revenue estimate is 0 MAD.\",\"Customer was only gathering information; a west-side or nearby follow-up has moderate win-back odds.\"]}",
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"there are no hotels in the west part of town that have 4 stars and are moderately priced\",\"lost_revenue_mad\":0,\"recoverability\":40,\"summary\":\"The bot found no moderately priced 4-star options on the west side, so the customer settled for a north-side suggestion and left without booking.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 4-star hotel on the west side of town.\",\"The bot reported no west-side match, so the customer switched to the north with free parking.\",\"The bot named one guesthouse and confirmed internet, but gave no price, dates or details.\",\"No price, payment or trust objection appears; the original location need was the only unmet constraint.\",\"No price, nights or budget were ever stated, so the revenue estimate is 0 AED.\",\"Customer was only gathering information; a west-side or nearby follow-up has moderate win-back odds.\"]}",
    "type": "text"
   }
  ],

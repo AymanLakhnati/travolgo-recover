@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 asks for a cheap room, setting pricerange to cheap. No other hotel constraints were expressed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 asks for a cheap room, setting pricerange to cheap. No other hotel constraints were expressed.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 asks for a cheap room, setting pricerange to cheap. No other hotel constraints were expressed.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 85,
+  "out": 116,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001604,
+ "latency_ms": 1464
+}

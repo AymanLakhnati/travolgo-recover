@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 stars 2; turn 2 wifi/parking; turn 4 booking details; turn 10 'a hotel, not a guestroom' sets type hotel; turn 12 area dontcare; system booked ashley hotel.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 stars 2; turn 2 wifi/parking; turn 4 booking details; turn 10 'a hotel, not a guestroom' sets type hotel; turn 12 area dontcare; system booked ashley hotel.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSwgcKEAgkGAI4AUIIdGhpbmtpbmcSDAu7XYXT9HqXzT6YKBoMAYUbx4B5Dh5EpkqsIjAvJipxvl2LpiJ/Ne8QPFm6bbZ45Q4LfWsUto7JkJpn+KG82kZgWi9C4KPlcPqQPV4q3wZ9HtL1Mk6nnuFIF6vSOdUKml1WuAwuoPdk+ocLKJgqN5Srn9anR5UitivUWsoO8UtMMVy+t2MRsyG0+r2POYAJtAgW0se0k9oTNlfl0hchdijkmiOq+jOiVyrZfWbZP/76yK8FNBXar1Ug6TMiUgg41sMB8lozvCZnaD9BxJ+aHnJ66J02LeGRm+760kAG2ofPGgS9YTqtdgVqYTL0Ya7NR7Vth4KH8QVSuzuJMBO9hBk9mi2VSlQmbQSWLKwC5deW10ayWkXZ2eByn/shuI1UNV03kzzICJf+uqONgb4f5uBXdzx8gfUvH7KQmyqZV0OXfl7jzk2EVI5Rpu/2tq9TEe4cyfoOENX4bDpyLKlHdsb0wfOvvadsDMFcI/1I7HdEqroMJ0kZrx77dZfyMw7XpLSasLu1DwiRsuJRYzaG7iIWvAEXcj6vRIpl91cz7BiAk7HRfyXXwxiT5QDyg84kjoKdx12pedHkY1CjUyjmN9upYO0XthMnAJVI5hyGXKgYK8rV9A3Aqag5kqVvQsyYns3/1b5W/bGw43BJlRSePR10erVaXBWUhyIiLwLr6j1YaoNPlvwvT+E347jnjRGdUURZTjfYj5AIfCTg+O+mfVyTj1UyCjIKhZX/5EY1knO6LlocH8zKAppAUH5NYs8AbgEZSd+nZXMCCjPBCr1D2Qk5qBgqWKGTunY+Z0U33+eMUt7iy7Weo4/pr8xIrE1t7QAdiwKTPUs3JZ9ueIJ+L+SpCEyBt8wYVFXlQqnbgUhjIduA3OZasxE9Zit9bOhuZm9VI+vqwBFz47XUeL9viMzhw/QAbuVvSLRcRPFvNR3Y9jtci6K3QFVdu/keK86LIlDYSRm/m3sEv14rRUL15MNYoBuA71UGVj1bOifoOdaAFV+bU5KTrWgvJ20Rsyt1q0DvEU70hA8cxptE87xG1Mbr6pVU8E4Y/d4wEVi3TyUOr/nODr1XApF96oQcjL+slOZwRQ3lq/TBQm5GHmCQBorik6/rUFyrJcEEmgL9WWOPacHVPd3qz7yAVOQ14w91daUPp+x6VGYnMUVwY11HLCi1qlO9VG/iyaqfrLg+xWBN1XjEg7HVmWEK5GqSPr9YJ9CQlvbcvyvqMJ4up5QTfuCI5/1zzs6xE8giwUnP2RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 stars 2; turn 2 wifi/parking; turn 4 booking details; turn 10 'a hotel, not a guestroom' sets type hotel; turn 12 area dontcare; system booked ashley hotel.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 842,
+  "out": 300,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009915,
+ "latency_ms": 3915
+}

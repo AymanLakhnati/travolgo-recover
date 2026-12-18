@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north and stars 4; turn 4 changed pricerange from expensive to moderate. Guesthouse type was only mentioned by the system, so type stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area north and stars 4; turn 4 changed pricerange from expensive to moderate. Guesthouse type was only mentioned by the system, so type stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north and stars 4; turn 4 changed pricerange from expensive to moderate. Guesthouse type was only mentioned by the system, so type stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 292,
+  "out": 135,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004415,
+ "latency_ms": 2034
+}

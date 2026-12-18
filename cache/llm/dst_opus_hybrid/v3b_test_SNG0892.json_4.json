@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 said price doesn't matter (pricerange dontcare), wants free wifi, and 'the hotel needs to have' implies type hotel. Latest turn adds nothing.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3; turn 2 said price doesn't matter (pricerange dontcare), wants free wifi, and 'the hotel needs to have' implies type hotel. Latest turn adds nothing.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS8AkKEAgkGAI4AUIIdGhpbmtpbmcSDEViFYNTYvUgm/R0MRoMNzJ5abxsH6zUObj9IjDFaXi5GqUcfgplbr59QD9MMqj344K7WIxlj2NxkZKeWcLhXYFqlb/yWF8HHwV7mboqjQmWiF1hXKMPmQE0B9M+5GnoMf57cBkFxrSb1MnmWICNugsPrsbyWziLaoy4Uoezvu+H+sbdPvJQDEUlg5R9KYBV21ag/vFTAQPOw7myXnSXXSWOimeERzUfsTK7HGeaBftpwBOrgZhN5/YZ9jiDoS7FJCZSZG0OC6szwwMLuAOvznoMOj6+SmSP+70dfB37TrHMU7YLP+PNHwLMIsCGBFy2RymdeWLfU91U6W2QJM8vZ9qcovp5cU+WA9Of/Pr5go4wxpYPLBULHCiQ2g8taVhfztsW853FJu+iIh6SYPiAQbV6yrg908Ln4uPKk6yu3IGf+ltbdazOT4ey3qMnWKhBKZajkF634KseiwS3Dst1oTEeX0MdAEnAZ1oU9JxgOfClwq4ElDcVbhIjE3tr1of88F4aI0j5BYBLrKQdsgeLYY0Enbv5HQ2slgc+TM1dI44VCs5UV5gP/fy/RIM8PFnmB7I40EPidBpj9hVc2O3hXXRjlQnkF8rAZrlHdJgg3+h7b01lC6FKuV84ndMqxj4l1o5AEikgL8l467h42ZTs9WaBimTdD1/aGxYbAhuCboSenzMRsMgg9bMwnQKPuQjDDUd+7MiSsbpQvlm+rsLFE1yNSlacbxxV1oQhAY+gq/luk2lmzoE384jvsyMnAqGPsqj3FURK5448Up1zg2yOl0xzN3hnYPzLHKQSCrtgp/pQk7Qi90KkOuVRrhcujCJTylbPcFJjYtHNmeLiiaViyc7wq9Mc5XcW6ZRh74PLZlzWM4pwrMZA1sphcr/L119Wkfd2GBNhgdz+WmvPrZlL8nFmYewPvvR+aqfqLZpYNcr94rgxZSsfqDkXRD+fkfYkIp1yUPAidI2pzSJDhGr8xPt57Vifq6zYth1DC/N4WxObESZlRKlUwtPLTcETsEdSno9kFlycb/ZOxVgZUQ3Rk3qF0WvJdmkGggcI0xjYkZh2ZG+prayTIXAVnEwXuXG9I8kT2mKZvJCpgdvVxMR9fmXSbNsfWSRhzaJz+AeYRQmUxRrBrFPAv/T1DDeMNLHLi5HDNRqbt+vwl6CRtV7K2iyW5qZIXN3K9UMOtkBryAOX+JHVcw/RdCWbLxfBo0zFXZetz565FKi0FH5BGXp2t4S7ODRylOLWyXP4OFqhHiWuvlT4G6NcHm7grHA/6doiotzj9mZT8Fp0BxDl6LdC8r0ALT9e5sYZSW+xsAVer/Lg/IjQrdZB9D9jYdzbYfyusJ4T8o92ul8P0YJIWYuAOxUimdAweBsRNvfOYngH/f+DTZkmXKXW9XkODPYf1wXVl9iDYpfmk4PaK54PRxZTrSDT+xXqvkGQUL3bjI6glkOzzkz8oO1LGjH+4DN2aHylr1WShSt8q6v2Fbvbodsq8SRxezJ4XU+fE5dXNMgMJExPgDXQ+JQpt8lZoZaukREFxEFaXiJbVKNDsFOV1MyzN9u3J8xhpesuKgtaau7x7n4Adar57NnE6qr7nLUo4wkQqdOojjHeWtrUNFZJWBuKayqyhVKJfc97M13X/gnXWYnBLqkicOOzelU2Ah5JGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 said price doesn't matter (pricerange dontcare), wants free wifi, and 'the hotel needs to have' implies type hotel. Latest turn adds nothing.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 268,
+  "out": 394,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009499,
+ "latency_ms": 4131
+}

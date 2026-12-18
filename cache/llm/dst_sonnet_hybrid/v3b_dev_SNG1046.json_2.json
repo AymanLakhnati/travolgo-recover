@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 asked for free wifi (internet yes) and 3 stars. Turn 3 asked for a hotel and rejected guesthouse, so type is hotel. Rule state matches.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 asked for free wifi (internet yes) and 3 stars. Turn 3 asked for a hotel and rejected guesthouse, so type is hotel. Rule state matches.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 asked for free wifi (internet yes) and 3 stars. Turn 3 asked for a hotel and rejected guesthouse, so type is hotel. Rule state matches.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 141,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002204,
+ "latency_ms": 2047
+}

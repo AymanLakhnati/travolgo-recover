@@ -1,7 +1,7 @@
 "use client";
 import type { HeatCell } from "@/lib/types";
 import { LANGUAGES, CITIES } from "@/lib/types";
-import { fmtMAD, langLabel, seq } from "@/lib/utils";
+import { fmtAED, langLabel, seq } from "@/lib/utils";
 import { Tip } from "@/components/ui";
 
 export function Heatmap({ cells }: { cells: HeatCell[] }) {
@@ -21,7 +21,7 @@ export function Heatmap({ cells }: { cells: HeatCell[] }) {
               const cell = get(c, l);
               const t = cell ? cell.lost_mad / max : 0;
               return (
-                <Tip key={l} className="block" text={<span className="num">{c} / {langLabel(l)}: <b>{fmtMAD(cell?.lost_mad ?? 0)}</b> lost, {cell?.count ?? 0} chats</span>}>
+                <Tip key={l} className="block" text={<span className="num">{c} / {langLabel(l)}: <b>{fmtAED(cell?.lost_mad ?? 0)}</b> lost, {cell?.count ?? 0} chats</span>}>
                   <div data-testid="heat-cell" className="flex h-12 w-full items-center justify-center rounded-md border border-white/5 text-xs font-medium transition-transform duration-150 hover:scale-[1.05] hover:ring-1 hover:ring-emerald-300/60"
                     style={{ background: cell ? seq(t) : "rgba(255,255,255,.025)", color: t > 0.55 ? "#052e1f" : "#d4d4d8" }}>
                     <span className="num">{cell ? `${Math.round(cell.lost_mad / 1000)}k` : ""}</span>
@@ -33,7 +33,7 @@ export function Heatmap({ cells }: { cells: HeatCell[] }) {
         ))}
       </div>
       <div className="mt-3 flex items-center justify-end gap-2 text-[11px] text-muted">
-        <span>Lost MAD</span><span>low</span>
+        <span>Lost AED</span><span>low</span>
         <div className="h-2 w-28 rounded-full" style={{ background: `linear-gradient(90deg, ${seq(0)}, ${seq(1)})` }} /><span>high</span>
       </div>
     </div>

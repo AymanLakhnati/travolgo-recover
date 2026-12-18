@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: four stars, free wifi. Turn 2: no price range -> pricerange dontcare; free parking and wifi; 'anything is fine' refers to price, not area, so area stays null.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: four stars, free wifi. Turn 2: no price range -> pricerange dontcare; free parking and wifi; 'anything is fine' refers to price, not area, so area stays null.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjggKEAgkGAI4AUIIdGhpbmtpbmcSDAGEYRK/3A1ng2VlQxoMML4idZoAYQIqNEcoIjDhq+4NlvEfjwLUQ0BwVESMl4ky0PMptAVPLoVrSt4IttmCFi1eyIeY1W9JPt0JibYqqweaM3QC0wZ08o31dSWcHKHnsjFkqEy5jsVrdcas/kTED+1R98i19/Et55nS4eEELGnPx+91UfPItntHNVLd/Ki4hs0FIhpifmq7pqASrtLknA5g+Jgu6HfpME3cOf7AP6UCt1JH1kh+YTJDCGr2eIA7KHgBHstXH2aGBAIvNa/sjEnpyQdcGbc6nWjexGB0ogaJhRm5p/8o5IZ1tSUKhwCyyXO3CJNXw+ZcvyEtMpaWn1ggxGKVQwi4E8UHhQFR26tzbTZjEhF9KP8H9MkPJAtQe9/OqjDmCRY+W+Am6chARTY/Fixs+FGELGUrphp1lhMC6mPkcKto4DgkrK4QqmEY0ipXFgEjEn3iU/lX0dKrECK1eRdiF6hnX7K/11QLz5qrWa1oOKWY5yMS2oJBjLgeU+SiYLJKYnYcw6QPPCaeKPAHgRDTuJQcIRbUJgfsE1oHkxmVYv3cAGjNRhJcXoZaZFhE0dL99ayISOefjGvjvHs1nlpDvXRK3PbmQf0ev3TaRWIz4NqR5nNl/Uyf/p5t2lftWoBKfiojsLJ514LFaTbqXHoXv2vYvat87NHclnkUVemjZp5IppkvdFgjYiaN5e+juo3kzVT7dDditvDnTZPMBZGC5Klf0oslTbHlAltmHeh8XdAbwkaAPTX0yWeTgXT1MGjkpx8UiodrVOjOmiF7ryNZvmlJzo1YGoiIsyw8KLgwbm+ZR/O53gpCGtGOxv9K4dkDAZG1jisZgwK9O/DEY9uJ0VU9FuP9yn95N6UePN+obpmiTf+7kf72riaQhMkOx/CvsUImR1+TfZeCjPinvKEWZ3Gc4urtIZeO2+CUruYcPGYJhuw2rONSASduR/pBmiAmlkTGE4jq0z889j8oV+C+ssDkQxvNm6gpPSZ7XUBmqo6OIthJARaVp7/qybUVtC5rM25dbUASLMs6J1+Jpv/p9sfym3Ofl/NzzWEvYrxM9Hn+JvoSyQIHZNPL2a08sgU5WbujBGBQmWZBarNYLOyWwy+IM1WM14eu6WPbQJsiCGmqbHHUWAgKwFDDWnEiNkm5zhvkhXSUp3pUusJmHXVDYRoqJqzFpSZ+b7Gpd3ZU4pevMAL+bhrqBgjI1kjVKihK34mZrUiiINjFn0xsTvjfPc5ULzUd+GXIhhuKOCi0twIkvkY5KlkS6IqB9QZ0cRWcPYJZZgf7OG1lYG13MOQSdQJb4l3lQqGCj5Bm8bCYUU4oTZ3/I7BKex2rxtP2zcra5+teK+EYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: four stars, free wifi. Turn 2: no price range -> pricerange dontcare; free parking and wifi; 'anything is fine' refers to price, not area, so area stays null.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 357,
+  "out": 280,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007575,
+ "latency_ms": 3312
+}

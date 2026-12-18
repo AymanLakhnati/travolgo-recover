@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and guesthouse type. Turn 2 set area dontcare, turn 4 moderate price. Turn 6 accepted Archway House and booked Saturday for 7 people. Turn 8 set 2 nights. Rule state is supported throughout.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and guesthouse type. Turn 2 set area dontcare, turn 4 moderate price. Turn 6 accepted Archway House and booked Saturday for 7 people. Turn 8 set 2 nights. Rule state is supported throughout.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "7",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and guesthouse type. Turn 2 set area dontcare, turn 4 moderate price. Turn 6 accepted Archway House and booked Saturday for 7 people. Turn 8 set 2 nights. Rule state is supported throughout.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 586,
+  "out": 183,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000294,
+ "latency_ms": 1220
+}

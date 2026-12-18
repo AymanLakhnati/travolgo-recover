@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named warkworth house; turn 2 gave 3 people, 5 nights, thursday. 'hotel' is generic so type is null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"thursday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 named warkworth house; turn 2 gave 3 people, 5 nights, thursday. 'hotel' is generic so type is null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "thursday",
+  "bookpeople": "3",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named warkworth house; turn 2 gave 3 people, 5 nights, thursday. 'hotel' is generic so type is null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"thursday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 230,
+  "out": 132,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004107,
+ "latency_ms": 1893
+}

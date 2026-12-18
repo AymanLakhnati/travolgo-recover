@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 parking yes; turn 2 stars 4, type hotel (actual hotel); 'No' about area/price unnamed bare no -> leave null. Turn 6 names Huntingdon Marriott.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 parking yes; turn 2 stars 4, type hotel (actual hotel); 'No' about area/price unnamed bare no -> leave null. Turn 6 names Huntingdon Marriott.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 parking yes; turn 2 stars 4, type hotel (actual hotel); 'No' about area/price unnamed bare no -> leave null. Turn 6 names Huntingdon Marriott.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 395,
+  "out": 159,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007638,
+ "latency_ms": 2326
+}

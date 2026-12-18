@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh ok, thanks for letting me know about the postcode. I'll check with them directly. I'm still not sure about staying up north though, so I'll hold off for now. Thanks!\",\"status\":\"left\"}",
+ "data": {
+  "message": "Oh ok, thanks for letting me know about the postcode. I'll check with them directly. I'm still not sure about staying up north though, so I'll hold off for now. Thanks!",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh ok, thanks for letting me know about the postcode. I'll check with them directly. I'm still not sure about staying up north though, so I'll hold off for now. Thanks!\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 644,
+  "out": 72,
+  "cache_read": 1080,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004232,
+ "latency_ms": 1641
+}

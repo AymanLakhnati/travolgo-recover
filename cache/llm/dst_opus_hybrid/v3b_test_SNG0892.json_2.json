@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3. Turn 2: 'not too worried about price' gives pricerange dontcare, 'free wifi' gives internet yes, and 'the hotel needs to have' gives type hotel.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3. Turn 2: 'not too worried about price' gives pricerange dontcare, 'free wifi' gives internet yes, and 'the hotel needs to have' gives type hotel.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShwkKEAgkGAI4AUIIdGhpbmtpbmcSDA5qG965yevM7nNLwxoMzP8LGNrwDKOB+c66IjBYJYS6itLl+66qDzNZN30BKN234MRz5esvTCS5QJDW/7Md4YFrvJ+wHMe2ivUhOTcqpAjDbYMlU+/LY+AThUuTLsPUgpPL0fkAVcLxjDP7mqGwAYxdlRkE1ymX6CiWwFSA4D2gPEMH8UwclkOZ4BzZNQ5nwKxxO+pxbuvmeTkE8oNDglUu8TEdAGnem0fiV+5I2DrllWxspM1faKXPzHltR2uqTK00/F1auXTsbTUGL133+5xapyB8peyrbdwSdVJEQK7/RaQZGZu9s8hs9RkC7TpbqYfwV4YCb8xElzz36jOSfYTCkiapig+mjbx9WPYei9kty9DdgB8w9/Kt1omgk7+pxwbTbRqg88LD1g2TjUHHdb/EET1MXJZMzmiIW2Bsg5o2W9EH6iV1PG1X9BklLnOX0/PR1ne9M4X7elZXotL2Z0kI33pf9aegPdpOWZM922eiH+0Jd/LsDUMsC14/TJYPoJ1E5fAzdoQOeomR6mBmOqubWUE+g0e9CINgrj3u6nScWGYzT2wOK2Pc6q+FnjUg/mCWePrNwMBWUdcKq6Hwy7PQ8wWF6623TvA2BHpsgMyH3NHnpYcxNeCM5l+oKqsA7uRh+N0vgy3ccVZ42Ho/a1KcUQq7jy8Sy5SjrvQevqXpq+WpdXqSNUFl9znXdzfDa+Tedpl5gGphypNtoZDUdjwQGHh4dh8bQ/OZE63EBx/74BeE30RkNJxLtGaMnEnitbGzZW6DepwFScrQH5pb90X8BNmxrAFzOVJRSNMnCMrIaXS74t/R1KJMezb/Z09DAlZNxI/fHxcTrOC3//Njxe2z3SExvksFluJrPAV015MYLwM+igeAd/BqJqXqENrXznbXjRs396uqtqtrN+roaW1K83NY6NFjaPF7HcvEZEFlGRzwwTuQ8d3UySoQK88rt5L40lzXgdjdFut03IarJeAdS19vhmZWwMWMIRX1qVRIVutxywXyiey+QpiQGZlbQWAg0WXh5lDLTEWZrnA9xChvnt5DZpUI/vVzdVmRBAF/5xB/K7V5zA0jTKnsnqzLgNTfVHKvDDuMISryRmcW0jM4007W6dDLLkMXoPamV55diy9qVaCK29zHS/+Ht71ZCjLe7p80gL65iDIC5V11uQ0+N3Ys0Y673W4GxRDGP3nkVA8tHGZwlbUx1B8K56RkTZpuhqF8eU9Hk3kLwOqCKAp0NXDw5z4UKst0jdjmiVJShl4fiFxC1+m0Q3oosZ2e/Zy9wf7G9vmPuuvhC84dbC0OrrWppc9OxLd3WyvxdYGrUVI3QPY1M4JoKvHJKo6BsaoohYOg5gzojHghIMz23V0IYpByAe7+zwOPXivVBJWeMN/1pXNVtbwOxja+4HYQfw9dTuX6cHyp9MjhiFR8qGaXV+48RZNGIR31WAg0FEkBVIziMjXNyWy4ozyPqCBvfTO6rsoYmFi1yZmokG9SeS5wgPTaGRmi3o4ohA+35uoxC76pGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3. Turn 2: 'not too worried about price' gives pricerange dontcare, 'free wifi' gives internet yes, and 'the hotel needs to have' gives type hotel.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 196,
+  "out": 359,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008511,
+ "latency_ms": 3951
+}

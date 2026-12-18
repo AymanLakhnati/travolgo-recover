@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 4 and internet yes (free wifi implied). Turn 2 set area east and pricerange moderate. Rule state is supported by spans; no contradictions or names.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set stars 4 and internet yes (free wifi implied). Turn 2 set area east and pricerange moderate. Rule state is supported by spans; no contradictions or names.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 4 and internet yes (free wifi implied). Turn 2 set area east and pricerange moderate. Rule state is supported by spans; no contradictions or names.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 273,
+  "out": 140,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000241,
+ "latency_ms": 1484
+}

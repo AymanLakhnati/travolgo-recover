@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and says parking is optional (dontcare); per the examples, 'a hotel in the south' counts as type hotel.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and says parking is optional (dontcare); per the examples, 'a hotel in the south' counts as type hotel.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSzgkKEAgkGAI4AUIIdGhpbmtpbmcSDDZ9tF7lGzuhZPjENhoM+DBbU3iASIjkyczrIjDjWCAWnRmMITZHNb50Q1/siA/gh3VhUUTbv7g+5qkw56tvSJ33RLYbfyNnJ1+2hI8q6wjzAYbiMu8VuBw90RdM58cLAuo8yUfUb/9jGJFX8j9FX+eHkuPXxZ3RY7Ct+HdB+EdJ5zV4Amc1cIXUwR7SQWl3hWmBau+sc37okxuSkMMEsOzREAbQGE2VHZe0nlgnZ0A0D4EfQ7wMlVOrs6J3lJOLtKMBI29+kfbR0tNNeA+5i35Fa21tjuL7IGiOhD9dzOsmT08Zs6jEp7WGvKOxZHmzF/ltn8ffQK6U77rrSnWEK1HRQPzoI+8ij0+7DAFNFTJ2eNWV/mKIHAp8iOLqi4SdniGd7MCSYfFmjnFFdMv3iBcDVNGcjIAh6SOW6NVZCRPP00p3PEfIopNhq0KJW4JudXHlLKwb/sE13DqJkQ5gt833xaU8RIshQa7ZD5cdPMWOj4gzYd1GDeOc1hTwOhbaKGgrRsjDDQlnXGU6hNdOqazcCcS5kjyoJlr/nKcyTi5Je8O0+y4kCFU/Q2oyTolY9krN1miDcHCgWz1MmKtZTMAwEYgiaXNEmwxUyjl1o0vBLs8ygiguLxsrrlO6vujMhV4l5BJI2i/uJpyNZAIM8R9/DlgVwAMIjyq9YG0XQB2F3O/WWOak1KQHOPBdznxMgUZcQhBQSQyWK+vmzTpfEJoVTruCbkxq6WxNgUHlgoe10qaTWghH1c1BtFTMcbXfFocSuLuTwsiMbnZygFj6W8VEMcubJ30AO2dz221spx+Vqbm7YrmW6rsYRCM1JJ+YrRzSDujIVIxiX7xGJQayZ1Z3TZypsq2k+WfUDFzMg8+g83dwL1lNMdS3Qj1oZ15PjqfaAP6N6+23ByhHJ3RVOnyUJgFaxzVq+W0claLJdrZhjjBsQd6IS3mEvTSZ64IqPZ+RZHsrJhxbqZk95j+Mf9hyAJFkygCMArxU2t+zg6icPwEwTAZ7GR7ifp8qIyKhHxOucBhQPUgijdEnJiDqIsiHix97/BocVN71LKM6oZAdq+tx3uRtxD5u7BZ9XV0fYwmumBaQlWRrZNB4izk4TKLcRjGadFyI8r+QvfG6hSWlyw7tWSz3EJYuQiuyqecP3xb8Uhgho00GYazZQMpfAl9PJ9VxYHzdLOAkABShSCBIuLScwdnw1abLftTRlK9+oaDNiGZ2iR2sTkhOz4zCY2oSi8k3D068aBDZVDHDZG0F376qGdxa9FjN2YfoTH7ivCZI1jaheNXsyBBvqYlxzBNOG5L7B2xR2dmvqF0SJHltQSa4vfS+ZnQ2XEU3FEySlbNDUr4LN725yE2vOWM4m1kJunOtMSz8nX6BwSN43bM4gqUN1HvYdFouKjev0d2qU/0FcMD0dT6kvhNEWw2HyvortD3IOUdVslF5nj+tpIt6CMnlQRrRVtj6asDIxbtfqLKc6zEi/Bo/g0mN20EUISlKyk1T6B10GR0PuHIjV8M1naocP4wX+yEr6glZhCa+Uoo/qjUFqDdEBuQ6n87w+FVKLj7oObadAKiIKNzfuDuvDYa8UMgeMcLVOIW9JErIYuyCj7YuThrjlq4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and says parking is optional (dontcare); per the examples, 'a hotel in the south' counts as type hotel.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 131,
+  "out": 359,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010582,
+ "latency_ms": 4311
+}

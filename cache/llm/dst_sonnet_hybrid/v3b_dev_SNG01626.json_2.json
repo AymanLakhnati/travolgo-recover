@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants a guest house (type guesthouse) with free parking (parking yes). Turn 1 gives dates 4/5/2018 - 4/10/2018, with no weekday or clear night count stated; the user has not accepted Acorn, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants a guest house (type guesthouse) with free parking (parking yes). Turn 1 gives dates 4/5/2018 - 4/10/2018, with no weekday or clear night count stated; the user has not accepted Acorn, so name stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants a guest house (type guesthouse) with free parking (parking yes). Turn 1 gives dates 4/5/2018 - 4/10/2018, with no weekday or clear night count stated; the user has not accepted Acorn, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 194,
+  "out": 169,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002352,
+ "latency_ms": 1922
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 parking yes; turn2 guesthouse east; turn4 moderate overrides expensive; turn6 booking tuesday 5 nights 5 people; system booked carolina, user accepted.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"carolina bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn0 parking yes; turn2 guesthouse east; turn4 moderate overrides expensive; turn6 booking tuesday 5 nights 5 people; system booked carolina, user accepted.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "carolina bed and breakfast",
+  "bookday": "tuesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 parking yes; turn2 guesthouse east; turn4 moderate overrides expensive; turn6 booking tuesday 5 nights 5 people; system booked carolina, user accepted.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"carolina bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 664,
+  "out": 163,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006463,
+ "latency_ms": 2820
+}

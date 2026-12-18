@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set moderate price and internet; turn 2 set stars 2 and parking; turn 4 named ashley hotel with 4 people, 2 nights, tuesday. Type stays null since 'hotel' is part of the name.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set moderate price and internet; turn 2 set stars 2 and parking; turn 4 named ashley hotel with 4 people, 2 nights, tuesday. Type stays null since 'hotel' is part of the name.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "tuesday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set moderate price and internet; turn 2 set stars 2 and parking; turn 4 named ashley hotel with 4 people, 2 nights, tuesday. Type stays null since 'hotel' is part of the name.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 510,
+  "out": 166,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005907,
+ "latency_ms": 2359
+}

@@ -92,9 +92,13 @@ def test_rules_evidence_covers_every_predicted_slot():
 def test_summary_shape():
     s = client.get("/api/dst/summary").json()
     assert s["split"] == "test" and s["n_turns"] == 399 and s["n_dialogues"] == 71
-    assert [m["id"] for m in s["methods"]] == ["none", "rules", "qwen", "claude", "hybrid"]
+    assert [m["id"] for m in s["methods"]] == ["none", "rules", "qwen", "claude", "hybrid", "opus"]
+    base = {"id", "label", "jga", "jga_ci", "slot_acc", "overfill_rate", "latency_ms_median", "cost_usd", "source"}
+    extra = {"slot_precision", "slot_recall", "slot_f1", "final_state_acc", "final_state_acc_ci", "jga_no_type",
+             "jga_no_type_ci", "model"}
     for m in s["methods"]:
-        assert set(m) == {"id", "label", "jga", "jga_ci", "slot_acc", "overfill_rate", "latency_ms_median", "cost_usd", "source"}
+        assert base <= set(m) <= base | extra
+        assert 0 <= m["final_state_acc"] <= 1 and m["jga"] <= m["jga_no_type"]
         assert m["source"] in ("assessment", "claude") and len(m["jga_ci"]) == 2
         assert m["jga_ci"][0] <= m["jga"] <= m["jga_ci"][1]
     assert len(s["per_slot"]) == 10 and {"slot", "rules", "claude", "hybrid"} <= set(s["per_slot"][0])
@@ -106,13 +110,13 @@ def test_dialogues_list_and_detail():
     assert len(ds) == 71 and sum(d["n_turns"] for d in ds) == 399
     s = client.get("/api/dst/summary").json()
     jga = {m["id"]: m["jga"] for m in s["methods"]}
-    for mid in ("rules", "hybrid"):
+    for mid in ("rules", "hybrid", "opus"):
         assert round(sum(d["correct"][mid] for d in ds) / 399, 4) == jga[mid]
     d = client.get(f"/api/dst/dialogues/{ds[0]['dialogue_id']}").json()
     assert len(d["turns"]) == ds[0]["n_turns"]
     t = d["turns"][0]
     assert t["system_before"] is None and t["user"]
-    assert set(t["pred"]) == set(t["joint_ok"]) == {"none", "rules", "qwen", "claude", "hybrid"}
+    assert set(t["pred"]) == set(t["joint_ok"]) == {"none", "rules", "qwen", "claude", "hybrid", "opus"}
     assert sum(t2["joint_ok"]["rules"] for t2 in d["turns"]) == ds[0]["correct"]["rules"]
     assert client.get("/api/dst/dialogues/NOPE.json").status_code == 404
 
@@ -147,3 +151,46 @@ def test_dst_endpoints_need_no_model(monkeypatch, path):
     monkeypatch.setattr(settings, "demo_mode", True)
     monkeypatch.setattr(settings, "anthropic_api_key", "")
     assert client.get(path).status_code == 200
+
+
+# ------------------------------------------------------------------ complementary metrics
+def _t(key, did, tid, gold):
+    return {"key": key, "dialogue_id": did, "turn_id": tid, "gold": gold}
+
+
+def test_slot_prf_counts_non_empty_values():
+    from app.dst.metrics import slot_prf
+    turns = [_t("a", "d1", 0, {"hotel-area": ["north"], "hotel-stars": ["4"]}),
+             _t("b", "d1", 2, {"hotel-area": ["north"]})]
+    preds = {"a": {"hotel-area": "north", "hotel-stars": "3"},        # 1 TP, 1 wrong value
+             "b": {"hotel-area": "north", "hotel-parking": "yes"}}    # 1 TP, 1 over-fill
+    r = slot_prf(turns, preds)
+    assert (r["tp"], r["predicted"], r["gold"]) == (2, 4, 3)
+    assert r["precision"] == 0.5 and round(r["recall"], 4) == 0.6667 and round(r["f1"], 4) == 0.5714
+    r = slot_prf(turns, {"a": None, "b": {}})                          # parse failure = predicts nothing
+    assert (r["tp"], r["predicted"], r["precision"], r["f1"]) == (0, 0, None, 0.0)
+
+
+def test_final_turn_and_no_type_flags():
+    from app.dst.metrics import final_turn_flags, jga_flags_excluding
+    turns = [_t("a", "d1", 0, {"hotel-type": ["hotel"]}), _t("b", "d1", 2, {"hotel-type": ["hotel"], "hotel-area": ["east"]}),
+             _t("c", "d2", 0, {"hotel-area": ["west"]})]
+    preds = {"a": {}, "b": {"hotel-area": "east"}, "c": {"hotel-area": "west"}}
+    assert jga_flags_excluding(turns, preds) == {"a": 1.0, "b": 1.0, "c": 1.0}     # only type is wrong
+    assert jga_flags(turns, preds) == {"a": 0.0, "b": 0.0, "c": 1.0}
+    last, flags = final_turn_flags(turns, preds)
+    assert [t["key"] for t in last] == ["b", "c"] and flags == {"b": 0.0, "c": 1.0}
+
+
+def test_results_file_new_metrics_recompute():
+    from app.dst.metrics import complementary
+    from scripts.dst_eval import NEW_METHODS, method_preds
+    res = json.loads((DST_DIR / "results_test.json").read_text(encoding="utf-8"))
+    m = {x["id"]: x for x in res["methods"]}
+    rules = {t["key"]: baseline.predict(t["history"]) for t in TEST}
+    c = complementary(TEST, rules)
+    assert round(c["slot_f1"], 4) == m["rules"]["slot_f1"] and round(c["final_state_acc"], 4) == m["rules"]["final_state_acc"]
+    assert c["final_state_n"] == 71
+    opus, _ = method_preds(NEW_METHODS["opus"], "test", TEST, rules)
+    assert all(v is not None for v in opus.values())
+    assert round(evaluate(TEST, opus)["jga"], 4) == m["opus"]["jga"]

@@ -1,0 +1,27 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01ErsZmGDytnhbSRGGWnos1E",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "Archway"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 678,
+  "out": 80,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004676,
+ "latency_ms": 1384
+}

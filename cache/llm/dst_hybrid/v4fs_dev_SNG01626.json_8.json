@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 sets type guesthouse and parking yes. Turn 3 gives dates only, no slot. Turn 4 sets pricerange moderate and internet yes. Turn 6 accepts Acorn Guest House, so name is set. Keep rule state.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 sets type guesthouse and parking yes. Turn 3 gives dates only, no slot. Turn 4 sets pricerange moderate and internet yes. Turn 6 accepts Acorn Guest House, so name is set. Keep rule state.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShgkKEAgkGAI4AUIIdGhpbmtpbmcSDFG+PyBq6A4+YRpzsxoMFtWJofm+XgQU1S4SIjC/Qi/JkFf20viYYahBg2x47KYJVOLzkeQUECfwZUHKvpeiHeQ/40oLDF4SSEIy8Q0qowgTwIu1Nj/B2WXyD9qSbKlXr9d/q053Uk9FGhGJjz6C3211qhcCwAIcwZhIIQUpCV1VFR3pBu8Y7Oe0WFzCQAIEg92lgJjz/nUTS1//ITvfs8VFriT0x4lPlTvZT24Z4R7co75F3yT0u1rTvLmAWtqYjhAuBnat+VloI4xoW8U/b+nyzyrYWFuh48igOMgF9ny2B04M0gZsd8POjNkGRJVCgBxCps0RolRvdIu9ra9yQhibjwZ1/qI6zkERgbViiGMgKRIejF9rsmyR3mYN7P+Fd94r6MzlyEPGmDxY1/DXAppd7pX3JFTBJ0vlO6nQWsHom9XcXHDZaE+rKLL3PA2XzUECgbpMkzAWE9GMcSej3/vWLuhpxr5to3HUtDG9XicSnpwjn4NOwVepMkyeg04HEYE0/dx1j7yiwdAhffUtLnD0Szq03CoWrafb1zaoxC7ZjWaXlmHqGo8pHoqFYV8aBWMza2ezQYMRZN3i28AQ/T1m7m96cv3Cn8z82tFSjWe9Uf4LrZINRx7CM4YIV4N3fNKSzeVFXpVbkZ78rq+WrW54H16SVX9JMhebp9ebMaQ3tn7xf3HInXuJYvROBlJbZhCQtuDXZ31nfoAiXM4maGodbNkLiI1ewR5m0IVMLS8mI/ZihY0O9m93cWFdRAYOW/kkJEU0b8XZXlqc7oBjW17YnR6fllpim/neUxT5E13K0Ql+X1wifrPEcSrT0qagtyoWvyCPNGGbZ+QXxJlmvoIE8k/i8D1KDz4ScjMN236+sLEr1Gwqml3YWX6YWTO1kzrh9g1PiKF7sSZt5To1jXxV6y+7SEe3R6v4f5dTGDDZTw9QPNYm7popIvkfT86F4kGlISYCpUSYcz406fsbft2RwKm/VrYl+jJyP0I4RlF8NtRzrOLQitVeWpLysgCw3Q3ZLgoruax70rAtBgD2yICFGql4QD6zGHRSMjarIeCRhEhFoAb0Lmn9zr4PVi33Lzds9D5U/RKoP8rYRjaFXIFJc1ok61Dxjn+k4QPOiAlawod2y3Q3GFlev4+M1VphmaMeu2oDFN3Sj7vJBKxVzw0opH6L65heTgpWoDUQ4+YcnOvLMKPnkH2M8duqjDfskcBJNoQREC82Ei5HX366ZLJnR9cib5j90pLxOtInLmYJgJ8VDlAvBtLPgqGJrY3ELQoW2/JY8sQpIACCwj7nvfk/i5KiCkwvtiR7hRQGDEzI+0475A9DAFQJfYWoznkfZq8QFi3jimb7b2xxBk+e+l/cDP/WAJ7C3z9p5yW5gLm7uSCkkOh/MunSjJ+wsGCs6HZxsXaNIiGV1G/tMD8snL/8b07bMBfQQkTKXxI6mBiWRagKbGXloJ4yqu7F//yQuT3z9p+FUdyo6f/kDbQJZ72mYsJe5KOC6wfmN1aYSLp3c6AYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 sets type guesthouse and parking yes. Turn 3 gives dates only, no slot. Turn 4 sets pricerange moderate and internet yes. Turn 6 accepts Acorn Guest House, so name is set. Keep rule state.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 511,
+  "out": 371,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00038,
+ "latency_ms": 2553
+}

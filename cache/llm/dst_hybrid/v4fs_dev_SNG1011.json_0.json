@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets type guesthouse and stars 0 as the user requests a guesthouse with 0 star rating. Rule engine values are supported by the cited span. No other slots mentioned.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"0\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and stars 0 as the user requests a guesthouse with 0 star rating. Rule engine values are supported by the cited span. No other slots mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets type guesthouse and stars 0 as the user requests a guesthouse with 0 star rating. Rule engine values are supported by the cited span. No other slots mentioned.\", \"area\": null, \"pricerange\": null, \"type\": \"guesthouse\", \"stars\": \"0\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 145,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000229,
+ "latency_ms": 1360
+}

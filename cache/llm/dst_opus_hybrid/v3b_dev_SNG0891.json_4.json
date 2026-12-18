@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set moderate price and wifi; turn 2 set 2 stars (bare 'not really' leaves area null); turn 4 gave booking details. Two hotels were proposed, so name stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set moderate price and wifi; turn 2 set 2 stars (bare 'not really' leaves area null); turn 4 gave booking details. Two hotels were proposed, so name stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS7wUKEAgkGAI4AUIIdGhpbmtpbmcSDApGxWQPMO52gvts3xoM1GEhJ5g3jZKKb+CqIjDQKjqNmAGtNAa2cX0xda2iqi86JValFc4c5GWWzQuVBJHc392dqcG9wq24WTcKWaYqjAVXAy+gkEKORGWvxgGvBzWwjbBDPP8uGrFqALPKqqnCQUScC4JaQVtbTKxhI2xNLOOl0go3yUsvJBHT9Gx67vBkmt2G4xZQez4dd6had1aCdALvD6FIqf+WAyoeA7WfZBZ/zHDrLF3hB31j6LW17SJUd8hqhJegUswDyXAU5GgZNMYDwzsYCP1OoSkYbqC53//EnrI6rHbTT363xiWCM9iPfCnfFGli7t/cAwh0u9eymtZKDFjv6hcU7G4wytNN8lJo13ImuSk8ilzYasKzAgkyEAczyAg5pMEq0+j0ui+wW9IxOHiuZilpDqOS61uCGboXQ8x8fZ/ym/p4lxx27qDdRERYyy+IesD43gA1aOvIZ59HnWIZ0Tv/Viqhak4gx9VP+4kIyhYbH36vZ30p3yqeTWwMHXpLHz4np9rquwbQcoMmnlAIrcZ4Ru7Jcg1eR7Y+OOeZWEub7Jj9x9DUg9eXhYmBdXOkEPVB/T60oG/0D/23DJ6MujgEvBuYkY+VZ6vVX8B5sp8c8A/pSszVGR6BS+zPFO24BZCbA7c8RdTXBwwdK030r86ygc20mn9U1xGp8ijCrBqahZL2GWILtgm+D4eGUYl7/kdfDG8/yfO9xrfxIn23xpwmfC6tfFRCfcV00TwTI98BuAul5F+IqdEkXAJxfsy3bZcOa3WjKZ/oNSsU49mwI5AqDEvKvI8D4lpc92uUWxJVTHkurEBPDtbwGRlQgyEkwLAOp7vk25bBM8jKyUSpjgZvFr9vLLrHQha8202a6ceRbMUNAZWUh03oaBO8hj17GOM2xMiW1Gf1Aivdbl4N3U12/BJ1gUVtbG+NAahprqDo3f5p4PtcC5StEQ0ALMK3JN7sp0elGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set moderate price and wifi; turn 2 set 2 stars (bare 'not really' leaves area null); turn 4 gave booking details. Two hotels were proposed, so name stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 399,
+  "out": 197,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006083,
+ "latency_ms": 2571
+}

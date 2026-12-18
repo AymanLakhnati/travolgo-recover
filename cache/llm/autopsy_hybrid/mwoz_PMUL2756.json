@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":6,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"can I get the address and phone number for them.?\",\"lost_revenue_mad\":0,\"recoverability\":12,\"summary\":\"The customer asked for the Cambridge Belfry's address and phone number and the bot never replied, though the customer had already said they did not want a booking.\",\"reasoning_steps\":[\"Customer wanted information on the Cambridge Belfry, not a booking.\",\"Bot gave a vague internet answer, then pushed a reservation the customer declined.\",\"The customer's final request for address and phone got no reply at all.\",\"Total silence after a customer message beats missing_info, which needs a vague or wrong answer.\",\"No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 MAD.\",\"Recovery is unlikely: there is no booking intent, though sending the contact details could build goodwill.\"]}",
+ "text": "{\"drop_turn\":6,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"can I get the address and phone number for them.?\",\"lost_revenue_mad\":0,\"recoverability\":12,\"summary\":\"The customer asked for the Cambridge Belfry's address and phone number and the bot never replied, though the customer had already said they did not want a booking.\",\"reasoning_steps\":[\"Customer wanted information on the Cambridge Belfry, not a booking.\",\"Bot gave a vague internet answer, then pushed a reservation the customer declined.\",\"The customer's final request for address and phone got no reply at all.\",\"Total silence after a customer message beats missing_info, which needs a vague or wrong answer.\",\"No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 AED.\",\"Recovery is unlikely: there is no booking intent, though sending the contact details could build goodwill.\"]}",
  "data": {
   "drop_turn": 6,
   "root_cause": "slow_or_no_reply",
@@ -12,7 +12,7 @@
    "Bot gave a vague internet answer, then pushed a reservation the customer declined.",
    "The customer's final request for address and phone got no reply at all.",
    "Total silence after a customer message beats missing_info, which needs a vague or wrong answer.",
-   "No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 MAD.",
+   "No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 AED.",
    "Recovery is unlikely: there is no booking intent, though sending the contact details could build goodwill."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":6,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"can I get the address and phone number for them.?\",\"lost_revenue_mad\":0,\"recoverability\":12,\"summary\":\"The customer asked for the Cambridge Belfry's address and phone number and the bot never replied, though the customer had already said they did not want a booking.\",\"reasoning_steps\":[\"Customer wanted information on the Cambridge Belfry, not a booking.\",\"Bot gave a vague internet answer, then pushed a reservation the customer declined.\",\"The customer's final request for address and phone got no reply at all.\",\"Total silence after a customer message beats missing_info, which needs a vague or wrong answer.\",\"No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 MAD.\",\"Recovery is unlikely: there is no booking intent, though sending the contact details could build goodwill.\"]}",
+   "text": "{\"drop_turn\":6,\"root_cause\":\"slow_or_no_reply\",\"evidence_quote\":\"can I get the address and phone number for them.?\",\"lost_revenue_mad\":0,\"recoverability\":12,\"summary\":\"The customer asked for the Cambridge Belfry's address and phone number and the bot never replied, though the customer had already said they did not want a booking.\",\"reasoning_steps\":[\"Customer wanted information on the Cambridge Belfry, not a booking.\",\"Bot gave a vague internet answer, then pushed a reservation the customer declined.\",\"The customer's final request for address and phone got no reply at all.\",\"Total silence after a customer message beats missing_info, which needs a vague or wrong answer.\",\"No price was quoted, the customer declined to book, and the hotel is outside served cities, so revenue is 0 AED.\",\"Recovery is unlikely: there is no booking intent, though sending the contact details could build goodwill.\"]}",
    "type": "text"
   }
  ],

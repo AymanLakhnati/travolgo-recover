@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 guesthouse, 3 stars; turn2 wifi; turn4 Hamilton Lodge, 6 people; turn6 2 nights Wednesday; turn8 asks for another hotel so name cleared; turn10 area dontcare.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn0 guesthouse, 3 stars; turn2 wifi; turn4 Hamilton Lodge, 6 people; turn6 2 nights Wednesday; turn8 asks for another hotel so name cleared; turn10 area dontcare.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQS3AYKEAgkGAI4AUIIdGhpbmtpbmcSDEvZ/aPHvHU/dlaDFxoMTZhNB2ljuepLu19+IjCygrgawaws73GYD9I3HJhW1Lj1JF2/xcqon5nZ/K9+CZuze7KxY+mbIvthbTunIvQq+QXsXnXJ1HflvdkxYifMwEH44aO7Hx3GBMHDrnjUyyLM1YBvMQiM60qtKrYfjvgIh2VfiP9YVqJ5v3CeMPqxHEkSp03PRmXHG8Lncm3Mb/511oB3F7WqJW4Y50UtBeNCTi+tER0RDeK8yYMWlT/EKe1IMX0479k1nXb5Ube/RJc0goCk5QTEtY333ZGkDEmfuhNLfDGNRmoYCr54glRy7ZsFuLfIzv+XpiaZWGxwl0j4pOLW7nlCvQAaNrJq2/Br0/11lQeRJtXKWhB7u7tyCuIT1VHS2+WD7gdyXvTXsfLso7Wb2UmLznoDI0YeDlJprc/6Db0eRLnjKhsP2KHY7JSX9/tdX9GYb0PS89mTViXL4/O2CkF4mPe2F6lQboIjFU29lZP2/UzjxUQvfm2tDsaZSFjgVkDAe0tjjhCwfNGxyzWlzAOTJ4FLQRAOJCNN48EjqHo0Y22iP2a66jmPpsHYLRyM1MXZT1WCiywN+V4DIciUmhAbBcHUOfu+QiTvNakXk1+fu1Qhkxdzo6p5h5LxQX42mMrSIJ0k0yyq+35L1M2BSrS1osjsrPSDqDrazAdINRU6fIGcq0iODt/83m0sPadFkmnGh32aIY0A4CKBxChsfUgDm9M5JPGls/p8bmaIABKZ614VXDmC+iEX2UDNHURyZpHwHPrrGHxVhDQAVaW0xj+vzeRWnogrRMP4tcrXQXYqKOGgQsa/uTSJFvMki5m7YCqr3K1Vuh1++gg8EkTFEx6DKjXM3c+rgGSqkxEbCdohFCDfcfnzyXc6CvGwnX4ECO6G+OV+G9Guxc3vU58HH/tGrRNHgz2EjBnmA8UbB0k4vpernywFftWFb3A98hAxBIiSiNJIvp2qJzmq2k6bZU/trqkNgKFoFGZ2zTrflvKgZhfCPB8r4h4jFY3VY15Lzoh3Q1swf7ErZm/OdU3PabR+dhuDnucot9Y4hl36zmwCHN2pIyAedMMFNJ8Nz/AXMagEsuTgc5V5bmGvCZ1q9r16NQOaxRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 guesthouse, 3 stars; turn2 wifi; turn4 Hamilton Lodge, 6 people; turn6 2 nights Wednesday; turn8 asks for another hotel so name cleared; turn10 area dontcare.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 621,
+  "out": 269,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008411,
+ "latency_ms": 3023
+}

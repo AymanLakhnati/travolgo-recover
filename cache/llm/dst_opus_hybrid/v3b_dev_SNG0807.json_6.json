@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and cheap; turn 2 asked about parking; turn 4 gave booking details (generic 'hotel', type null); final turn accepted Allenbell booking.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east and cheap; turn 2 asked about parking; turn 4 gave booking details (generic 'hotel', type null); final turn accepted Allenbell booking.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and cheap; turn 2 asked about parking; turn 4 gave booking details (generic 'hotel', type null); final turn accepted Allenbell booking.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 515,
+  "out": 146,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005527,
+ "latency_ms": 2146
+}

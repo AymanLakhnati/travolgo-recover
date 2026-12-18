@@ -19,7 +19,13 @@ from ..llm.live import client_ip, live_available, live_call, try_acquire
 
 router = APIRouter(tags=["dst"])
 RESULTS = DST_DIR / "results_test.json"
-METHOD_IDS = ("none", "rules", "qwen", "claude", "hybrid")
+METHOD_IDS = ("none", "rules", "qwen", "claude", "hybrid")     # original methods; newer ones come from the results file
+OPTIONAL = ("slot_precision", "slot_recall", "slot_f1", "final_state_acc", "final_state_acc_ci", "jga_no_type",
+            "jga_no_type_ci", "model")
+
+
+def _ids() -> list[str]:
+    return [m["id"] for m in _results()["methods"]]
 DATASET = {"name": "MultiWOZ 2.2 (hotel domain)", "license": "MIT", "url": "https://github.com/budzianowski/multiwoz"}
 
 
@@ -45,7 +51,22 @@ def _note(r: dict) -> str:
             f" Hybrid JGA {m['hybrid']['jga'] * 100:.1f}% vs rules {m['rules']['jga'] * 100:.1f}% and Claude alone "
             f"{m['claude']['jga'] * 100:.1f}%; hybrid has the lowest over-fill ({m['hybrid']['overfill_rate'] * 100:.1f}%)."
             + diff + " On DEV the rules (written against train+dev) scored highest. Claude latency is per API call; "
-            "rules latency is the assessment's CPU timing; Qwen ran on a local GTX 1650 Ti.")
+            "rules latency is the assessment's CPU timing; Qwen ran on a local GTX 1650 Ti." + _note_round2(r, m))
+
+
+def _note_round2(r: dict, m: dict) -> str:
+    o = m.get("opus")
+    if not o:
+        return ""
+    p = r.get("paired_jga_diff", {}).get("opus_minus_hybrid")
+    return (f" Round 2: Sonnet 5.5, Opus 5.5 and few-shot prompts were compared on DEV; Opus + rules won there, so it was run "
+            f"once on TEST: {o['jga'] * 100:.1f}% JGA" + (f" ({p['jga_diff'] * 100:+.1f} pts vs the Haiku hybrid, CI "
+            f"{p['ci95'][0] * 100:+.1f} to {p['ci95'][1] * 100:+.1f})" if p else "") +
+            f" at {o['cost_usd'] / max(m['hybrid']['cost_usd'], 1e-9):.0f}x the cost, so the cheap Haiku hybrid stays the pick. "
+            "Complementary metrics (diagnostics, not the headline): slot F1 over non-empty values; final-state accuracy = "
+            "all 10 slots right after the last user turn of each dialogue; JGA without type drops the hotel-type slot, which "
+            "MultiWOZ annotators label inconsistently (a generic 'a hotel' is labelled type=hotel in some dialogues and "
+            "left empty in others).")
 
 
 @router.get("/dst/summary")
@@ -53,7 +74,8 @@ def summary() -> dict:
     r = _results()
     keep = ("id", "label", "jga", "jga_ci", "slot_acc", "overfill_rate", "latency_ms_median", "cost_usd", "source")
     return {"split": r["split"], "n_turns": r["n_turns"], "n_dialogues": r["n_dialogues"],
-            "methods": [{k: m[k] for k in keep} for m in r["methods"]],
+            "methods": [{**{k: m[k] for k in keep}, **{k: m[k] for k in OPTIONAL if k in m}} for m in r["methods"]],
+            "best_method": r.get("best_method"),
             "per_slot": r["per_slot"], "note": _note(r), "dataset": DATASET,
             "paired_jga_diff": r.get("paired_jga_diff"), "dev_tuning": r.get("dev_tuning")}
 
@@ -63,7 +85,7 @@ def list_dialogues() -> list[dict]:
     pt = _results()["per_turn"]
     out = []
     for did, turns in dialogues("test").items():
-        correct = {mid: sum(bool(pt[t["key"]]["joint_ok"][mid]) for t in turns) for mid in METHOD_IDS}
+        correct = {mid: sum(bool(pt[t["key"]]["joint_ok"][mid]) for t in turns) for mid in _ids()}
         out.append({"dialogue_id": did, "n_turns": len(turns), "correct": correct})
     return out
 
@@ -81,8 +103,8 @@ def dialogue_detail(dialogue_id: str) -> dict:
         turns.append({"turn_id": t["turn_id"], "user": h[-1]["text"],
                       "system_before": h[-2]["text"] if len(h) >= 2 and h[-2]["speaker"] == "SYSTEM" else None,
                       "gold": {s: v[0] for s, v in t["gold"].items() if v},
-                      "pred": {mid: rec["pred"][mid] for mid in METHOD_IDS},
-                      "joint_ok": {mid: bool(rec["joint_ok"][mid]) for mid in METHOD_IDS},
+                      "pred": {mid: rec["pred"][mid] for mid in _ids()},
+                      "joint_ok": {mid: bool(rec["joint_ok"][mid]) for mid in _ids()},
                       "evidence": rec.get("evidence")})
     return {"dialogue_id": dialogue_id, "turns": turns}
 

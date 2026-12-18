@@ -1,0 +1,42 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01EysR6hxk7c5kwBMWipRU67",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9029,
+    "check_in": "2026-12-12",
+    "check_out": "2026-12-13"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_0114ZhFvzLzu9F4aZ4RjtC8K",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9029,
+    "nights": 1,
+    "discount_pct": 0,
+    "rooms": 1
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1007,
+  "out": 231,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009012,
+ "latency_ms": 2311
+}

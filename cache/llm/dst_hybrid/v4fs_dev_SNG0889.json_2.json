@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 1 set area west and generic 'hotel' (type stays null). Turn 3 asks for 4 stars and moderate price, so stars 4 and pricerange moderate are added. Rule state confirmed.\", \"area\": \"west\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 1 set area west and generic 'hotel' (type stays null). Turn 3 asks for 4 stars and moderate price, so stars 4 and pricerange moderate are added. Rule state confirmed.",
+  "area": "west",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnAYKEAgkGAI4AUIIdGhpbmtpbmcSDPuWjLf8Ou8eZvCQOxoMeapn43lMIRYFHUNZIjBYC2XKDwUeFcGnJjS0BOAgvQeKh7/H/pao6XWXOJvuhma/7tt7aUXLjDH08eWpB3squQVakLwQnKpHYauJ74XjvRsqxzqOe9XpmeQ1aCh+UivP/wS0wVOX01poaW9sUKlZPQn6favG4kGl4w2j338vTshW+qdhikBp+6FSI4egtBFu/jYlqRCmpLXhG+XSDSayEBRvdWrLyFD8p4qau4C9LU+FDnHszJLMEtIXSog0c/G5+J204wqZhisI897/3ijMEAgHA7GzM+RkVkpIPg/+weAGjdH6t7Vm1iqoBht8rStUbzUbvcMWu6565C9Xho39RncNYlQC16CeWUhmopWjy+1FhjZnhtadKjNtL/KInZQPulBsdiYwKgQqAP4nLN+LwNeW24IEeHonE/BSnyEA2LLDl56cFBXMghqhyidMYNe0omBUsL0+R6fUaYH4sP6mv9Goi1qxVv3et/nYwBSgJgwydwxKKbSPnkVl+acqqyq5dRe6YTTlmkw1QbbQHnRW0w6sFSwuN+OPK6B8LtstV9aEFbJND05qy46HgJGNNDjT/pb9twnu+j/ksuCFCfVSK5h/USoVsYsFhSpXH7HSImlQZ+MdUWrWbYMc0Ci7eNv0G/CtkjJiatjyt+ihmTT5jT2dC8bYQGq4xenbBEFk3oOonnSxPrh5wTM2EJ2D03scsgf+3Ehyr5cGRIaPdnXpjPlmkF0jBx+0ZR5RxOLsYURba9TReJVtevKwK8+kcfOGGz3HRdRMm0QwFB2kxvga4UT5wfExs1VOSIwvr74aSoVqB9gTKbDFB6y1Um5DdGOHrkEC53old+TEgDaHbN2dbG0hzMwcMlwZ58fvrhZoW8I0DlOkTesPxRTVif+NKtXzYeaNUDRjSigZRDDAtKCtKD1ytyA8/7Tsj2p2ZUk/N3WvlH3D/nb0EVCsdZh+WXA++UQFG5MREwqgrof56J5LUtsTOOHy1t5ya/PNG8rFed2Fk/N0ubZvf0AsGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 1 set area west and generic 'hotel' (type stays null). Turn 3 asks for 4 stars and moderate price, so stars 4 and pricerange moderate are added. Rule state confirmed.\", \"area\": \"west\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 214,
+  "out": 219,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000275,
+ "latency_ms": 1860
+}

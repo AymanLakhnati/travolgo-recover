@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"After the bot confirmed the moderate price (465 AED/night) and free wifi, the customer explicitly accepted and asked to book Acorn Guest House for 1 person, 5 nights starting 4/5/2018.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "After the bot confirmed the moderate price (465 AED/night) and free wifi, the customer explicitly accepted and asked to book Acorn Guest House for 1 person, 5 nights starting 4/5/2018."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"After the bot confirmed the moderate price (465 AED/night) and free wifi, the customer explicitly accepted and asked to book Acorn Guest House for 1 person, 5 nights starting 4/5/2018.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 989,
+  "out": 87,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005696,
+ "latency_ms": 1349
+}

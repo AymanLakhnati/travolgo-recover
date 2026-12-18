@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet and parking yes; turn 2 asked for hotel type (bare 'no preference' leaves area/price null); turn 4 accepted gonville hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet and parking yes; turn 2 asked for hotel type (bare 'no preference' leaves area/price null); turn 4 accepted gonville hotel.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4QgKEAgkGAI4AUIIdGhpbmtpbmcSDAgJmGVMFj6OD/HUZxoMcTh7zxpCRQ5nhyLcIjBeSlHirmEC9rfAGA6C2Mc+r9ocmzmcMG8hDk5XB99u4Ygf+aHzOAZnWMTDywYx+jwq/ge9uJXXDCri8LaaXA+daB1CiWVe5w2UXvSevDejkbt5hL7Sc6FEnCteZbHvtY8as9E5XNtuFU7pk+HhnPMVOKNvZfOMYxZVLTEwmSBsjVXdYqTZTmrVKLX4ODSnW7/otitH8o4ZV8o5Lm4c/GmbppKyArn9pH+724X5mM5ubfEdfS/NwPnIFgYGX5OydyT7hFgdOf2hH9fjGq2v2f6k1csG6aiucIrmcfbREA1laLZ9XLRYSbM9NCjpKU7edoOOa3YTbH55yOX62uYQTYIpNBWQkEWf+kyDCacmBaT7n8Hwph/TnP6hfMjvVWtS0pGVjNPXZ8en2s5XTYRl4Nqnma+AxeVmWUuNU+wpzUOVILf+jtmtP3avXfLtRJrADE3Ysj+gzdM/cfr8eqGtVb05UaLf7xTSLXfp3zuzxMm9R/gXwSl+4XLqaF6reSy2w6drrHQGp03glTkcrCgi76CzToJQGMZCxWe/6jfoWJaunJ2RRhaKVoTrWBvhg343b3/7Qmm57khojPT8c/BE07PahVuSdnqKuCF7t7Gk2UYiXbkOVmD6YuvwojGuyXPr887qMHy7kaeV+/W5fafPnqisgjv3NlFTcVEhwFKd5hReuuz7ZWyEpBZ3v4yxzMr7ngUblLN6S93FaeJ2bCDIqX0fw0PNOoCdyiak19cZr8mMy3S6LeHm4By/rL1PJaiMYdEiFn6qR88fV78WNFP4wqecF2lY2Ri71urgRqzPsVrOii8hlTE9Fe7UgclsHJhinnPcTc+5v4diIcL14yIXnP4lv0hGSE769hMTapYUl1Ico+R+2G9n11h2P+YELfPwB/4cUtZBpiAUvefq2TQEdAuhgmGzBFlwjC3husJbbbWIqmJ4ZqFkcKh6G1aBojuAlx0EfA5oXrxDpno3+xjyFKLWYnNsGOyuwJ8jqproPVz432vcxXghXombz5pxSxc76FRfSQwAU3Whu6njEcbAHeDqBgB54CAeuXscYq5Rv0Ivq9RTZcza6lQ9QE9cjk8ZBMfCmjz/ZhVpA8TwxGCOOUJxAMeXj3R/VAfGb4UhrSvwZZyVtPho5RKG6KwsXiVolDf37yrhPo+eLEQevemI0AmvnWA1OY6WtF9rSc7qwhbUUTWpph65cBhW6R7mRgq8e6J5HobUFgC5yrASJ7UAMtPdwPPqn5lpGK7e5eIdpbv9m1Sy/nrW9HVvwush6WRYvhKNz4oM71UsubujmPme395mDEw5FqoSmsEL+uQltj4pIV/X/quxE/MhlVVkmD64WZlAjUlEaKWKUIAqPbpgzQQsh2WOSdPPaz1sZupSeOdYWIj6Aq5vXtNnviTPSiIXnYCW6lOM56TMakNOLt6v0m+BhxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet and parking yes; turn 2 asked for hotel type (bare 'no preference' leaves area/price null); turn 4 accepted gonville hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 381,
+  "out": 298,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008031,
+ "latency_ms": 3801
+}

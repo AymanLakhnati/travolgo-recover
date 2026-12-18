@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set cheap; turn 2 guesthouse and wifi; turn 4 4 stars; turn 6 'Anywhere will do' answers the system's area question, so area is dontcare. Rule state is supported.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set cheap; turn 2 guesthouse and wifi; turn 4 4 stars; turn 6 'Anywhere will do' answers the system's area question, so area is dontcare. Rule state is supported.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set cheap; turn 2 guesthouse and wifi; turn 4 4 stars; turn 6 'Anywhere will do' answers the system's area question, so area is dontcare. Rule state is supported.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 370,
+  "out": 159,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002604,
+ "latency_ms": 2077
+}

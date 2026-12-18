@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south, parking dontcare (\\\"ok if it doesn't have free parking\\\"); 'a hotel' is generic so type stays null. Turn 2 names Lensfield, so name is lensfield hotel.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area south, parking dontcare (\"ok if it doesn't have free parking\"); 'a hotel' is generic so type stays null. Turn 2 names Lensfield, so name is lensfield hotel.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south, parking dontcare (\\\"ok if it doesn't have free parking\\\"); 'a hotel' is generic so type stays null. Turn 2 names Lensfield, so name is lensfield hotel.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 244,
+  "out": 159,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007034,
+ "latency_ms": 2721
+}

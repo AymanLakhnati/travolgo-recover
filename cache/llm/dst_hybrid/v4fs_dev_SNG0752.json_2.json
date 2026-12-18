@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and parking yes. Turn 2 sets pricerange dontcare (named price preference negated), type guesthouse, and internet yes. Rule state is supported by spans; no contradictions.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and parking yes. Turn 2 sets pricerange dontcare (named price preference negated), type guesthouse, and internet yes. Rule state is supported by spans; no contradictions.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and parking yes. Turn 2 sets pricerange dontcare (named price preference negated), type guesthouse, and internet yes. Rule state is supported by spans; no contradictions.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 296,
+  "out": 154,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00025,
+ "latency_ms": 1536
+}

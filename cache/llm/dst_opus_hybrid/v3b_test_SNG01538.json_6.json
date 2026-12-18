@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: stars 0, parking no. Turn 2: area centre. Turn 4: books cityroomz, 1 person, 5 nights, friday. Last turn asks advice, no change.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0: stars 0, parking no. Turn 2: area centre. Turn 4: books cityroomz, 1 person, 5 nights, friday. Last turn asks advice, no change.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "0",
+  "parking": "no",
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: stars 0, parking no. Turn 2: area centre. Turn 4: books cityroomz, 1 person, 5 nights, friday. Last turn asks advice, no change.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"0\",\"parking\":\"no\",\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 423,
+  "out": 147,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005179,
+ "latency_ms": 2003
+}

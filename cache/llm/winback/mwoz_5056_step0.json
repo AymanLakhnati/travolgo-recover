@@ -1,0 +1,27 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_018suFvmThZj29Gk2k4zBFU7",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "City Centre North"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 551,
+  "out": 82,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004208,
+ "latency_ms": 1745
+}

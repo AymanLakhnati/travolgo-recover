@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 named the Limehouse, so name is limehouse. The system's price, area and type are not user constraints. The last turn adds nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 named the Limehouse, so name is limehouse. The system's price, area and type are not user constraints. The last turn adds nothing.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 named the Limehouse, so name is limehouse. The system's price, area and type are not user constraints. The last turn adds nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 164,
+  "out": 125,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001852,
+ "latency_ms": 2335
+}

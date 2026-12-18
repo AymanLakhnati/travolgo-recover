@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants a guesthouse in the west, so type guesthouse and area west. Turn 2: user asks about free parking, so parking yes. Price range was volunteered by the system, so it stays null.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants a guesthouse in the west, so type guesthouse and area west. Turn 2: user asks about free parking, so parking yes. Price range was volunteered by the system, so it stays null.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants a guesthouse in the west, so type guesthouse and area west. Turn 2: user asks about free parking, so parking yes. Price range was volunteered by the system, so it stays null.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 191,
+  "out": 148,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002136,
+ "latency_ms": 1699
+}

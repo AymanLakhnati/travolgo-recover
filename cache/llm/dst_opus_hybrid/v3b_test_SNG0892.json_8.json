@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 internet yes (price dontcare later overridden); turn 6 pricerange moderate; turn 8 asks about guesthouses -> type guesthouse.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3; turn 2 internet yes (price dontcare later overridden); turn 6 pricerange moderate; turn 8 asks about guesthouses -> type guesthouse.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS4gYKEAgkGAI4AUIIdGhpbmtpbmcSDJ7YWFL+uy7AIufURhoMVhmZXKhSQueCBwhJIjAoKNzWt1jUOuUrmiKbDA0ItQ4nnBGdTkSmFNHYg6guVPOk6c4cVXjxzCW3XaCEjcQq/wVvG2kEcPd5C/HvXKBZtEQA7wFf9+50Yeamr+YT/Pe+9SpUYuWD9vAUKjOD95ut3PuJkVI6IIyYvG6O73243j6Rm/v1jiZXZjiE09UjXtm7l6/vj3z2WKZCgdr+7tqeE0//a7D6nya4BQB4FOSLuQsACtyusuCZxtjeWAGE5sO40xKLK/YmzqMGMYKteIhoUlEssMJU3wc4FRHGacxxuYIrpwJ0prqK7cK20cD5tfpF2WcIaYw+CTOxqYxdep9ApRfh03SrOV1wrGDkoODIRp3SkRIp7+u/4hRoTOOkP5R8PWQDQNj2VIs6Yxmd3HYqUIhzE5l+KYAG+C3seLqGSAfeJ1S9l5dbxKt90LhZyksn73iH/Pk4o1P4ZtdIuoN5AzC1YFNbo/IvIyuO1+Npw31Z83cyv2AJHc24xGli0a6I1ASCv5bl1UFvGJNCYwqQ1IoL7Zt6Z6w0ELiGAeR/sYK3vfVxNBsVWcHp4eEyKeXkZjP3a97awmmsH3DvLjC/oL33V+s+Sin9LNT0pDEkkfndGGwjErrahD3P6N6h157wEqdQJskTOnfX9MLldoCs3T5PBwgIrcpDgIkul69GPtk8LDS4tXaMk762rmAY6o0CBpHsQ56625RoI4vywu0FCRnuXfBWtqIn+HB9JO0AogvHjlljI/d2zX9Jwx8dPb1mnTOB5FYkBDsQqlkGpofSxbE6ZZ/kvIpiUunTpWSvcY7VKG84LTNQoEGLfltdqdEFh5YZt0cmqtANXrGF3BTADXLlqhKtJiymO7zl9ksQhgecolhxRXYFVMydL3v1aYM/KhT8eOZi5taHpZEdSdwJdLq7kMpgtRse5N2H87r8D4wr9eEcNGLQXhh+n1u07JSEcKU3NKf7amTrOc8Nf8xYU9Nsqwyav+1dZnC7GOYw6jOl76fLR9AwOzNKDxYmaECq7CvpBcNnhGbxNzpPTH0FFBovQ35hXb/yJQ5zcwcvPWnqnz3qAfjrrgZ5vSD9osPg81cqZvLtuF1fieNZklovjRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 internet yes (price dontcare later overridden); turn 6 pricerange moderate; turn 8 asks about guesthouses -> type guesthouse.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 418,
+  "out": 246,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007139,
+ "latency_ms": 2899
+}

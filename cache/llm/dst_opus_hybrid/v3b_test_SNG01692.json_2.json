@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: guesthouse, parking yes. Turn 2: stars 3, area south. Rule's type=hotel is a generic 'the hotel should' phrasing; user earlier said guesthouse, so type guesthouse.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: guesthouse, parking yes. Turn 2: stars 3, area south. Rule's type=hotel is a generic 'the hotel should' phrasing; user earlier said guesthouse, so type guesthouse.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: guesthouse, parking yes. Turn 2: stars 3, area south. Rule's type=hotel is a generic 'the hotel should' phrasing; user earlier said guesthouse, so type guesthouse.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 246,
+  "out": 156,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004651,
+ "latency_ms": 2976
+}

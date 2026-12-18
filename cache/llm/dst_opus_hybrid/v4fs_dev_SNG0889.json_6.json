@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set moderate price and 4 stars; turn 4 changed area to north and added parking; turn 6 accepted Acorn Guest House and asked about internet. The generic 'hotel' in turn 1 is not a type constraint.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 set moderate price and 4 stars; turn 4 changed area to north and added parking; turn 6 accepted Acorn Guest House and asked about internet. The generic 'hotel' in turn 1 is not a type constraint.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSgAoKEAgkGAI4AUIIdGhpbmtpbmcSDM0t0LyWM1m/lS9D9hoMn//jv0dO6ivPaLC4IjDdkwtO2b4ot/80UlLhViIqShEbgY2qPIPIuFqK91eTbZqoKkoRejt1Tsxps1dkLmYqnQlYxGwO98av7w8F9AE87IQrxVphQapf+Fe48wI+0Nl2Lk5Q4Tl6pIVkofnymXL3QWfLpyu5y+gpk+2in2L0mAVqGzfCOcYVAa1gIqloiOPYJLZXzvHq6QVBr8vfg86frQ9zZBoFftw0b1ecMVUjFsxZuvX+iwBmi10g/Wko4G2Gsj6kSYJillmefXiqgWkmyhVotV2kfLx3cH9We+Z+MsPz0nZjdGBdQmunHteoL0f2v5Fj4zhJ6InViUiwNZbVRpUSRX2k0z7Npfyu1q38FojmGQbqitq9TKPKbhh3KV+AYnRUKGKr1IKcckZJT/xSRHyPzumySWxUbTnEYtHEIVd+/V805Xn38j6DMeLbX598H857sA8/KBaeHM6tav9AD49TW+Fu0w6ToiEryzmySjWo+zwMku+XTfHkfHQr0pulnWZrd5aylbnmwnzlblZwPOCw6VzhhTHw2W4uhn56ExprEwPG/U/MGcdbhKEXbxZbpjCdiQBawY4EMjjaV050TrR+Yb8XH33NWnIxAx9RO6etqpXAUOHis+BWVsPB5sHxEm+yKtz8IXtBuh3y+vv2XrXHXViz2b5oibbiT/Jo19z+YhmZimVvFuZBRSpx5rfth14PUIHPaPUNeUuypXmqTNeFlLkVU+pEbcZSKeDyc/zYJje14L5DiadbcAjYa5bvjgXbzrQA6O1LwKZy/g4pYi1599mu8OhtcRaRgVKUScua6SO8AxDsB/kjowUBPLdM8Sf0v08x7ajBOw8ZKMJdM3EBqH9svJwa1M3KKZVoTS6LAd7bsBqGcI1tRqVIsNQjAqmTbcl8y/bsIaW2TOOP8Bc/pXMXjdI2cwqpgKmu9dpL851YXJyy0bNwV/uw5lgKB6IKHp+jRAHr3gCRgkNu4+zU+xxYbhEi2IrYZvZ8gale230lyTUqOsSLwhrafPAKA8TbJXSX4wHxt9RhFeGP4gaKAjszJrhXCaRkUWFx+x/fY+SrcZNtv/ZS5RGK2Mmdkhi/F3tXcmq+oAnOiP4nH8Z6f84nOpd9FlxK4Gh3qiOr9EXjATxBEOE20HkYsRXzfjZy5KsPnC44JxKH0gwlHK2982rjWZcx4dzpUP8clsx24iZf4OkgsLBlIjl2E8KZThCtVO9imI00IwSLe24FkVYtt6s/s3DCYJLj8mGN44BlRXxDENp2f4YLNnIc0WGiKDOC6Z7k1PIMGVa94NqOFSzq4thDlC49ahqQMkAdtmSzBQAdUBTGALQ+p9i4M78SktMD29mWFtmHC+F5VIcrJhCvXWwV9VDK846cFtWzos4EcytgyyVzJnT6Du+WMRLxYDvewS+i66qaDZuLl3dlp71nqQg1yskDVl6m0KZCcdWJifnchM/jwJtczlAgZ7xX/hvsuOloTkyJgX0CaGB87RhRKD4AqavIpgkZtsRz7zwESwe1Npbkd4KGgxzYZgHBBHdxDLDK5NeuUmR1Y8nhe6U6FfZNreDxaoMXpO3x+uT6zvZF+j0WpVxPpoyHlz033DaOYSvM+PJMo+mOOAbMhaGWWjkP3BKyDeay3hi75SbeKRkEO/0VIfhWtgKwZBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 set moderate price and 4 stars; turn 4 changed area to north and added parking; turn 6 accepted Acorn Guest House and asked about internet. The generic 'hotel' in turn 1 is not a type constraint.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 497,
+  "out": 418,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013226,
+ "latency_ms": 4580
+}

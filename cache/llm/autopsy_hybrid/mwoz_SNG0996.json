@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you have information on the Express by Holiday Inn Cambridge?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"The customer only wanted information on a Cambridge hotel. The bot gave basic facts but no price, dates or next step, so the chat ended with no booking intent.\",\"reasoning_steps\":[\"Customer asked for information about the Express by Holiday Inn Cambridge, outside TravolGo's served cities.\",\"The bot listed area, star rating, internet and parking, but no price, availability or booking prompt.\",\"The customer politely closed: 'That's all I need right now.' There was no objection.\",\"The rule engine's price_too_high flag is wrong: no price was quoted or disputed.\",\"The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 MAD at stake.\",\"Recoverability is low: the customer was only browsing, showed no booking intent, and the city is out of scope.\"]}",
+ "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you have information on the Express by Holiday Inn Cambridge?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"The customer only wanted information on a Cambridge hotel. The bot gave basic facts but no price, dates or next step, so the chat ended with no booking intent.\",\"reasoning_steps\":[\"Customer asked for information about the Express by Holiday Inn Cambridge, outside TravolGo's served cities.\",\"The bot listed area, star rating, internet and parking, but no price, availability or booking prompt.\",\"The customer politely closed: 'That's all I need right now.' There was no objection.\",\"The rule engine's price_too_high flag is wrong: no price was quoted or disputed.\",\"The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 AED at stake.\",\"Recoverability is low: the customer was only browsing, showed no booking intent, and the city is out of scope.\"]}",
  "data": {
   "drop_turn": 2,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "The bot listed area, star rating, internet and parking, but no price, availability or booking prompt.",
    "The customer politely closed: 'That's all I need right now.' There was no objection.",
    "The rule engine's price_too_high flag is wrong: no price was quoted or disputed.",
-   "The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 MAD at stake.",
+   "The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 AED at stake.",
    "Recoverability is low: the customer was only browsing, showed no booking intent, and the city is out of scope."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you have information on the Express by Holiday Inn Cambridge?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"The customer only wanted information on a Cambridge hotel. The bot gave basic facts but no price, dates or next step, so the chat ended with no booking intent.\",\"reasoning_steps\":[\"Customer asked for information about the Express by Holiday Inn Cambridge, outside TravolGo's served cities.\",\"The bot listed area, star rating, internet and parking, but no price, availability or booking prompt.\",\"The customer politely closed: 'That's all I need right now.' There was no objection.\",\"The rule engine's price_too_high flag is wrong: no price was quoted or disputed.\",\"The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 MAD at stake.\",\"Recoverability is low: the customer was only browsing, showed no booking intent, and the city is out of scope.\"]}",
+   "text": "{\"drop_turn\":2,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Do you have information on the Express by Holiday Inn Cambridge?\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"The customer only wanted information on a Cambridge hotel. The bot gave basic facts but no price, dates or next step, so the chat ended with no booking intent.\",\"reasoning_steps\":[\"Customer asked for information about the Express by Holiday Inn Cambridge, outside TravolGo's served cities.\",\"The bot listed area, star rating, internet and parking, but no price, availability or booking prompt.\",\"The customer politely closed: 'That's all I need right now.' There was no objection.\",\"The rule engine's price_too_high flag is wrong: no price was quoted or disputed.\",\"The closest fit is missing_info, since the bot never added price or availability. No price or budget, so 0 AED at stake.\",\"Recoverability is low: the customer was only browsing, showed no booking intent, and the city is out of scope.\"]}",
    "type": "text"
   }
  ],

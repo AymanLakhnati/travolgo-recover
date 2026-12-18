@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted the 465 AED/night price for Acorn Guest House and asked to book it for 2 people, 3 nights from Friday, and the booking was confirmed.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted the 465 AED/night price for Acorn Guest House and asked to book it for 2 people, 3 nights from Friday, and the booking was confirmed."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted the 465 AED/night price for Acorn Guest House and asked to book it for 2 people, 3 nights from Friday, and the booking was confirmed.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1018,
+  "out": 76,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005592,
+ "latency_ms": 2172
+}

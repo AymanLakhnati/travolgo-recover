@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking and internet to yes; turn 2 set pricerange moderate and area dontcare ('any part of town'), with generic 'hotel' leaving type null; turn 4 set name to ashley hotel.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set parking and internet to yes; turn 2 set pricerange moderate and area dontcare ('any part of town'), with generic 'hotel' leaving type null; turn 4 set name to ashley hotel.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking and internet to yes; turn 2 set pricerange moderate and area dontcare ('any part of town'), with generic 'hotel' leaving type null; turn 4 set name to ashley hotel.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 377,
+  "out": 160,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007586,
+ "latency_ms": 2145
+}

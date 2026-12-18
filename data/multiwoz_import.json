@@ -14,7 +14,7 @@
  "n_not_booked": 42,
  "derivation": "app.dst.outcome (see its docstring): booked = a SYSTEM turn confirms with a reference code or an explicit confirmation phrase; else booking_not_completed if the user gave booking details (gold bookday/bookpeople/bookstay); else info_only. The final system reply after the last user turn is not in the source files.",
  "revenue_basis": "assumed",
- "revenue_assumption": "MultiWOZ has no prices. Assumed nightly rate by the user's price range: cheap 60, moderate 100, expensive 160 GBP (rough public Cambridge averages; moderate when no range was given), converted at 12.5 MAD per GBP, x nights (the user's stated stay, else 1), one room.",
+ "revenue_assumption": "MultiWOZ has no prices. Assumed nightly rate by the user's price range: cheap 60, moderate 100, expensive 160 GBP (rough public Cambridge averages; moderate when no range was given), converted at 4.65 AED per GBP, x nights (the user's stated stay, else 1), one room.",
  "triage": {
   "n": 132,
   "abandoned_agrees_with_derived_label": 131,
@@ -69,10 +69,10 @@
    "confirm_text": "Booking was successful. Reference number is : IV8NUJOU . anything else?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5002,
@@ -83,10 +83,10 @@
    "confirm_text": "Your hotel has been booked. Your reference number is 79Z7DU6E . Is there anything else I can help you with today?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5003,
@@ -97,10 +97,10 @@
    "confirm_text": "Okay, you're all set! Your reference number is 7A2J5S4U .",
    "pricerange_assumed": "expensive",
    "nights": 2,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5004,
@@ -111,10 +111,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "slow_or_no_reply",
-   "recoverability": 12
+   "recoverability": 12,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5005,
@@ -125,10 +125,10 @@
    "confirm_text": "Okay, you're all set! Your reference number is 7A2J5S4U .",
    "pricerange_assumed": "expensive",
    "nights": 2,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5006,
@@ -139,10 +139,10 @@
    "confirm_text": "Done. The reference number is : FFE8ZDNV",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5007,
@@ -153,10 +153,10 @@
    "confirm_text": "Booking was successful. Reference number is : P16VJZDH .",
    "pricerange_assumed": "expensive",
    "nights": 2,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5008,
@@ -167,10 +167,10 @@
    "confirm_text": "I was able to book the Arbury Lodge Guesthouse on Thursday for 2 nights for two people and your reference number is K9ZNS97G . Is there anything else you need?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5009,
@@ -181,10 +181,10 @@
    "confirm_text": "Great, your reference number is O8VH7VL6 . Is there anything else I can help with?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5010,
@@ -195,10 +195,10 @@
    "confirm_text": "Booking was successful. Reference number is : QHR6UO6I .",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5011,
@@ -209,10 +209,10 @@
    "confirm_text": "I've booked that for you. The reference number is 3CRY3DDP . May I help with anything else?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5012,
@@ -223,10 +223,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 25
+   "recoverability": 25,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5013,
@@ -237,10 +237,10 @@
    "confirm_text": "Okay, that booking was successful for Tuesday. The reference number is SID7A0H4 . Is there anything else you need?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5014,
@@ -251,10 +251,10 @@
    "confirm_text": "I was able to book that for you, your reference number is DFHZ0ZL8 .",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5015,
@@ -265,10 +265,10 @@
    "confirm_text": "Very good, sir. That worked and I have a reference number for you: PU74EXCQ .",
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5016,
@@ -279,10 +279,10 @@
    "confirm_text": "Sorry, there must have been a glitch in the system. You are booked at bridge guest house starting Monday for 3 days, 8 guests. Reference # is 7CKEPRO5",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5017,
@@ -293,10 +293,10 @@
    "confirm_text": "Your booking was successful and your Reference number is : 0DW45IKS",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5018,
@@ -307,10 +307,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 55
+   "recoverability": 55,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5019,
@@ -321,10 +321,10 @@
    "confirm_text": "yes, that booking was successful for Wednesday. The reference number is J4Q4W07K . Anything else you need?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5020,
@@ -335,10 +335,10 @@
    "confirm_text": "Booking was successful. Reference number is : TUCGJ6DX .",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5021,
@@ -349,10 +349,10 @@
    "confirm_text": "I have you booked at allenbell at 710 newmarket road. The reference number is : S0JDZBTQ .",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5022,
@@ -363,10 +363,10 @@
    "confirm_text": "Your booking was successful. The reference number is : BE1VD9EH .",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5023,
@@ -377,10 +377,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 50
+   "recoverability": 50,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5024,
@@ -391,10 +391,10 @@
    "confirm_text": "I have booked you at worth house. It is a 4 star accommodation, and the postcode is cb41da. Do you have any further questions?",
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5025,
@@ -405,10 +405,10 @@
    "confirm_text": "Booking was successful for Friday. Reference number is : VRX491JS .",
    "pricerange_assumed": "cheap",
    "nights": 5,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5026,
@@ -419,10 +419,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "bot_misunderstanding",
-   "recoverability": 15
+   "recoverability": 15,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5027,
@@ -433,10 +433,10 @@
    "confirm_text": "You are booked at the Alexander B & B. It is cheap, with wifi and parking included. Your reference number is ZTRMOKWM . Is there anything else?",
    "pricerange_assumed": "cheap",
    "nights": 3,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5028,
@@ -447,10 +447,10 @@
    "confirm_text": "All set! Your reference number is 7PUKE6MS . Do you need any more help?",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5029,
@@ -461,10 +461,10 @@
    "confirm_text": "That worked, I guess you just needed a larger room. Your reference number is PR0ABUBI . Can I be of further assistance?",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5030,
@@ -475,10 +475,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5031,
@@ -489,10 +489,10 @@
    "confirm_text": "Ok. I have booked the lensfield hotel for you. The reference number is 11XDM9CC .",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5032,
@@ -503,10 +503,10 @@
    "confirm_text": null,
    "pricerange_assumed": "expensive",
    "nights": 1,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 25
+   "recoverability": 25,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5033,
@@ -517,10 +517,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 25
+   "recoverability": 25,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5034,
@@ -531,10 +531,10 @@
    "confirm_text": "You are all set for checking in on Friday. Your reference number is 32GMTM5V . Can I help with anything else?",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5035,
@@ -545,10 +545,10 @@
    "confirm_text": "Sure the Autumn House is a personal favorite. Your booking was successful.",
    "pricerange_assumed": "cheap",
    "nights": 3,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5036,
@@ -559,10 +559,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 35
+   "recoverability": 35,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5037,
@@ -573,10 +573,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 25
+   "recoverability": 25,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5038,
@@ -587,10 +587,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 15
+   "recoverability": 15,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5039,
@@ -601,10 +601,10 @@
    "confirm_text": "Your reservation is all set. Your reference number is 89S3ZAGS .",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5040,
@@ -615,10 +615,10 @@
    "confirm_text": "8L6LVYYT is your reference number.",
    "pricerange_assumed": "expensive",
    "nights": 4,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5041,
@@ -629,10 +629,10 @@
    "confirm_text": "I have that booked, the reference number is LULJ5N6X .",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5042,
@@ -643,10 +643,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5043,
@@ -657,10 +657,10 @@
    "confirm_text": "Sure. I was able to book you for the Huntingdon Marriott Hotel. Reference #IHGCTXH9 . Anything else I can help with?",
    "pricerange_assumed": "expensive",
    "nights": 3,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5044,
@@ -671,10 +671,10 @@
    "confirm_text": "OK, the booking was successful. Your reference number is 5CB11JQ8 . Is there anythng else I can help you with today?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5045,
@@ -685,10 +685,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "trust_or_safety_concern",
-   "recoverability": 40
+   "recoverability": 40,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5046,
@@ -699,10 +699,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5047,
@@ -713,10 +713,10 @@
    "confirm_text": "You are all set. The reference number is PWYHRHPR . Can I help you with anything else today?",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5048,
@@ -727,10 +727,10 @@
    "confirm_text": "This booking is successful for 1 night. Your reference number is 85BGKWO4 . Is there anything else I can assist you with?",
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5049,
@@ -741,10 +741,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5050,
@@ -755,10 +755,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5051,
@@ -769,10 +769,10 @@
    "confirm_text": "Your booking is successful! Your reference number is IZE1WK61 . Can I help you with anything else?",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5052,
@@ -783,10 +783,10 @@
    "confirm_text": "Your booking at the Alexander for 2 nights was successful. Your reference number is X7VU6Y8Y . Is there anything else I can help you with today?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5053,
@@ -797,10 +797,10 @@
    "confirm_text": "The Lensfield has been booked according to your specifications. Your reference number is: OSP4TRB9 . Is there anything else we can help you with?",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5054,
@@ -811,10 +811,10 @@
    "confirm_text": "Sure, you're booked for one night. The reference number is AJUGHITG . May I help with anything else?",
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5055,
@@ -825,10 +825,10 @@
    "confirm_text": "All right, I've booked you a room at The Lensfield Hotel. The reference number is YTMC5LL4 . What else can I do for you?",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5056,
@@ -839,10 +839,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5057,
@@ -853,10 +853,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 50
+   "recoverability": 50,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5058,
@@ -867,10 +867,10 @@
    "confirm_text": "Your booking was and your reference number is EY36GH17 . Is there anything else you need help with today?",
    "pricerange_assumed": "cheap",
    "nights": 5,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5059,
@@ -881,10 +881,10 @@
    "confirm_text": "Okay, your room is reserved. The reference number is SWVV72FS . Is there anything else I can help with?",
    "pricerange_assumed": "expensive",
    "nights": 3,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5060,
@@ -895,10 +895,10 @@
    "confirm_text": "I have booked you for alexander bed and breakfast. Reference number: H02PSC79 . Is there anything else you need?",
    "pricerange_assumed": "cheap",
    "nights": 4,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5061,
@@ -909,10 +909,10 @@
    "confirm_text": "Your reservation is all set. Your reference number is 4R3BMWNK .",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5062,
@@ -923,10 +923,10 @@
    "confirm_text": "Booked. Your reference number is 2V7EJVA7 . Is there anything else you need?",
    "pricerange_assumed": "cheap",
    "nights": 4,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5063,
@@ -937,10 +937,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 55
+   "recoverability": 55,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5064,
@@ -951,10 +951,10 @@
    "confirm_text": "I was able to get you 1 night at the Acorn Ref# E45FQB5O . Can I help you with anything else today?",
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5065,
@@ -965,10 +965,10 @@
    "confirm_text": "I've got you a reservation for 6 at Hobson's House for 2 nights. Your reference number is 4WNGILMF .",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5066,
@@ -979,10 +979,10 @@
    "confirm_text": "That did the trick, your booking was successful and your reference number is 820WCJZQ . Is there anything else you need help with today?",
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5067,
@@ -993,10 +993,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 50
+   "recoverability": 50,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5068,
@@ -1007,10 +1007,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "bot_misunderstanding",
-   "recoverability": 30
+   "recoverability": 30,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5069,
@@ -1021,10 +1021,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 25
+   "recoverability": 25,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5070,
@@ -1035,10 +1035,10 @@
    "confirm_text": "okay it went through. So you will be staying at the alexander bed and breakfast and your reference is YFLKM9UU . Can I help you with anything else today?",
    "pricerange_assumed": "cheap",
    "nights": 3,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5071,
@@ -1049,10 +1049,10 @@
    "confirm_text": "I've made your reservation. The reference number is E8NPWA4B . What else can I help you with?",
    "pricerange_assumed": "cheap",
    "nights": 4,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5072,
@@ -1063,10 +1063,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5073,
@@ -1077,10 +1077,10 @@
    "confirm_text": "ok. Booking was successful.Reference number is : YXTPY48P . is there anything else you want?",
    "pricerange_assumed": "cheap",
    "nights": 2,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5074,
@@ -1091,10 +1091,10 @@
    "confirm_text": "OK, you're booked at the Holiday Inn, reference# W1TLHAWK . Can I help you with anything else today?",
    "pricerange_assumed": "expensive",
    "nights": 3,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5075,
@@ -1105,10 +1105,10 @@
    "confirm_text": "Your booking was successful. Your reference number is 79TPBIDU . Is there anything else I can do for you?",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5076,
@@ -1119,10 +1119,10 @@
    "confirm_text": "Okay that booking was successful and the reservation number is CNP27YE8 .",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5077,
@@ -1133,10 +1133,10 @@
    "confirm_text": "Booking was successful. Reference number is : RHWJ0F1Y .",
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5078,
@@ -1147,10 +1147,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5079,
@@ -1161,10 +1161,10 @@
    "confirm_text": "Booking was successful. Reference number is : 9ZW11UHM .",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5080,
@@ -1175,10 +1175,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 55
+   "recoverability": 55,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5081,
@@ -1189,10 +1189,10 @@
    "confirm_text": "Great, I've got you booked on Monday for three nights. The reference number is 8BPFXM28 . Is there anything else I can help you with?",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5082,
@@ -1203,10 +1203,10 @@
    "confirm_text": "I was able to make a reservation for Wednesday night for 5 people. The reservation number is 4KJWHSTI . Can I help with anything else?",
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5083,
@@ -1217,10 +1217,10 @@
    "confirm_text": "Your booking was successful. The Reference number is : 4HWMO5PZ .",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5084,
@@ -1231,10 +1231,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5085,
@@ -1245,10 +1245,10 @@
    "confirm_text": "Booking was successful. Your reference number is : 7NWCZEP1 .",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5086,
@@ -1259,10 +1259,10 @@
    "confirm_text": "I was able to book for one night. The reference number is MCS16KSP . Is there anything else I can help you with?",
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5087,
@@ -1273,10 +1273,10 @@
    "confirm_text": "Your room for 4 guests has been booked at the Ashley Hotel for 2 nights starting on Tuesday. Your reference number is 6HZB65QH . Can I assist you with anything else?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5088,
@@ -1287,10 +1287,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 35
+   "recoverability": 35,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5089,
@@ -1301,10 +1301,10 @@
    "confirm_text": "Your booking was successful. Reference numbr is Y113FEV7 . Can I assist you with anything else today?",
    "pricerange_assumed": "cheap",
    "nights": 3,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5090,
@@ -1315,10 +1315,10 @@
    "confirm_text": "You have your reservation at the Ashley, reference number BOF076G4 .",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5091,
@@ -1329,10 +1329,10 @@
    "confirm_text": "Booking was successful for 2 nights on Sunday for 1. Your reference number is YK9Z9AKE . Is there anything more I can assist you with?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5092,
@@ -1343,10 +1343,10 @@
    "confirm_text": "Allenbell is available and fits all of your requirements. I have made a reservation for you. Your reference number is DQOL6QE5 .",
    "pricerange_assumed": "cheap",
    "nights": 4,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5093,
@@ -1357,10 +1357,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "trust_or_safety_concern",
-   "recoverability": 20
+   "recoverability": 20,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5094,
@@ -1371,10 +1371,10 @@
    "confirm_text": "I was able to successfully book that for you. Your reference number is MXWS56BV . Is there anything else I can assist you with?",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5095,
@@ -1385,10 +1385,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5096,
@@ -1399,10 +1399,10 @@
    "confirm_text": "You have a reservation at the carolina bed and breakfast for Tuesday. Your reference number is BOHPJIFE",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5097,
@@ -1413,10 +1413,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 15
+   "recoverability": 15,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5098,
@@ -1427,10 +1427,10 @@
    "confirm_text": "Your reservation is complete, 4 people for 2 nights at City Centre north B&B, reference 0FVDQUN1 . Can I help you with anything else?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5099,
@@ -1441,10 +1441,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "bot_misunderstanding",
-   "recoverability": 15
+   "recoverability": 15,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5100,
@@ -1455,10 +1455,10 @@
    "confirm_text": "Booking was successful! Can I get anything else for you?",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5101,
@@ -1469,10 +1469,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 40
+   "recoverability": 40,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5102,
@@ -1483,10 +1483,10 @@
    "confirm_text": "Booking at the Ashley Hotel was successful. Reference number is : VFGG7DOD . Is there anything else I can help you with?",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5103,
@@ -1497,10 +1497,10 @@
    "confirm_text": "your booking was successful. your reference number is JCVMJBRZ .",
    "pricerange_assumed": "expensive",
    "nights": 3,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5104,
@@ -1511,10 +1511,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 30
+   "recoverability": 30,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5105,
@@ -1525,10 +1525,10 @@
    "confirm_text": "Booking was successful. Reference number is : FBDR5BNR .",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5106,
@@ -1539,10 +1539,10 @@
    "confirm_text": "I have booked the allenbell for you starting on Tuesday for 4 nights for 7 people. Your reference number is IX0QVRB4 . Is there anything else I may assist with?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5107,
@@ -1553,10 +1553,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "bot_misunderstanding",
-   "recoverability": 30
+   "recoverability": 30,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5108,
@@ -1567,10 +1567,10 @@
    "confirm_text": "I have booked you at kirkwood house. Reference number: A40VC3L5 . Anything else you need?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5109,
@@ -1581,10 +1581,10 @@
    "confirm_text": "Alright, you have a reservation at the ashley hotel. The reference number is O1T3GRKQ . Can I help you find anything else?",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5110,
@@ -1595,10 +1595,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5111,
@@ -1609,10 +1609,10 @@
    "confirm_text": "I was able to book the Allenbell for 2 people for 4 nights. Would that work for you?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5112,
@@ -1623,10 +1623,10 @@
    "confirm_text": "Booked! Your reference number is HWZZ651R . Is there anything else you need?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5113,
@@ -1637,10 +1637,10 @@
    "confirm_text": "Good news. I checked again at the Huntingdon Marriott, and they were able to accommodate your party. Your reference number is 1H7F4GBJ .",
    "pricerange_assumed": "expensive",
    "nights": 3,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5114,
@@ -1651,10 +1651,10 @@
    "confirm_text": "Booked! Reference number is: DR0ZGF0P",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5115,
@@ -1665,10 +1665,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 85
+   "recoverability": 85,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5116,
@@ -1679,10 +1679,10 @@
    "confirm_text": null,
    "pricerange_assumed": "cheap",
    "nights": 1,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5117,
@@ -1693,10 +1693,10 @@
    "confirm_text": null,
    "pricerange_assumed": "expensive",
    "nights": 1,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 42
+   "recoverability": 42,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5118,
@@ -1707,10 +1707,10 @@
    "confirm_text": "I've made your reservation, and the reference number is 5NA21JWO . What else can I help you with?",
    "pricerange_assumed": "moderate",
    "nights": 3,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5119,
@@ -1721,10 +1721,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 15
+   "recoverability": 15,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5120,
@@ -1735,10 +1735,10 @@
    "confirm_text": "Booking was successful. Your reference number is : OO8QDA62 .",
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5121,
@@ -1749,10 +1749,10 @@
    "confirm_text": "You have a reservation at Autumn House, located at 710 newmarket road. Reference number BFT509GX . Can I help you with anything else today?",
    "pricerange_assumed": "cheap",
    "nights": 5,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5122,
@@ -1763,10 +1763,10 @@
    "confirm_text": "I've reserved your room for you, your reference number is 542J9WOG .",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5123,
@@ -1777,10 +1777,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 10
+   "recoverability": 10,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5124,
@@ -1791,10 +1791,10 @@
    "confirm_text": "Sorry about that - the Arbury Lodge guesthouse is, in fact, in my database. Your room is reserved, reference #N3CVYHHJ . Can I help with anything else today?",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5125,
@@ -1805,10 +1805,10 @@
    "confirm_text": "I was able to book the Alexander B&B for you for 4 people and 5 nights starting on Thursday. The reference number is 1KWO2DAQ .",
    "pricerange_assumed": "cheap",
    "nights": 5,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5126,
@@ -1819,10 +1819,10 @@
    "confirm_text": "I have made your reservation at the Autumn House. Your reference number is HWVZ52NK . Is there anything else I can help you with?",
    "pricerange_assumed": "cheap",
    "nights": 3,
-   "nightly_mad_assumed": 750,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 279
   },
   {
    "conv_id": 5127,
@@ -1833,10 +1833,10 @@
    "confirm_text": "Sure thing, your reference number is E7R5KNP0 . Would you like me to help you find anything else today?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5128,
@@ -1847,10 +1847,10 @@
    "confirm_text": null,
    "pricerange_assumed": "moderate",
    "nights": 1,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": true,
    "root_cause": "missing_info",
-   "recoverability": 45
+   "recoverability": 45,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5129,
@@ -1861,10 +1861,10 @@
    "confirm_text": "OK, you are booked into the Gonville Hotel, located in the center of town on Gonville Place. The reference number is G6FAO56J .",
    "pricerange_assumed": "moderate",
    "nights": 2,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5130,
@@ -1875,10 +1875,10 @@
    "confirm_text": null,
    "pricerange_assumed": "expensive",
    "nights": 3,
-   "nightly_mad_assumed": 2000,
    "triage_abandoned": true,
    "root_cause": "no_availability_or_poor_alternatives",
-   "recoverability": 35
+   "recoverability": 35,
+   "nightly_aed_assumed": 744
   },
   {
    "conv_id": 5131,
@@ -1889,10 +1889,10 @@
    "confirm_text": "I have you book for that time, the reference code is UA3N0Q3R .",
    "pricerange_assumed": "moderate",
    "nights": 5,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   },
   {
    "conv_id": 5132,
@@ -1903,10 +1903,10 @@
    "confirm_text": "Your reservation is set, reference number is UXVWQEL9 . Is there anything else I can help you with today?",
    "pricerange_assumed": "moderate",
    "nights": 4,
-   "nightly_mad_assumed": 1250,
    "triage_abandoned": false,
    "root_cause": null,
-   "recoverability": null
+   "recoverability": null,
+   "nightly_aed_assumed": 465
   }
  ]
 }

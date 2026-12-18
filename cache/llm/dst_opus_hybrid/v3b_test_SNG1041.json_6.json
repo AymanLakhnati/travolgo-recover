@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse and parking yes; turn 2 set east; turn 4 set cheap. The user declined booking allenbell, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse and parking yes; turn 2 set east; turn 4 set cheap. The user declined booking allenbell, so name stays null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse and parking yes; turn 2 set east; turn 4 set cheap. The user declined booking allenbell, so name stays null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 367,
+  "out": 135,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004715,
+ "latency_ms": 1736
+}

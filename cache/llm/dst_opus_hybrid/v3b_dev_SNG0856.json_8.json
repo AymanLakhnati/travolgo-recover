@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named city centre north b and b; turn 4 set 2 nights from monday; turn 6 set 4 people. Name contains 'B&B' but type not set per conventions for named hotel.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 named city centre north b and b; turn 4 set 2 nights from monday; turn 6 set 4 people. Name contains 'B&B' but type not set per conventions for named hotel.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named city centre north b and b; turn 4 set 2 nights from monday; turn 6 set 4 people. Name contains 'B&B' but type not set per conventions for named hotel.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 419,
+  "out": 149,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005203,
+ "latency_ms": 2386
+}

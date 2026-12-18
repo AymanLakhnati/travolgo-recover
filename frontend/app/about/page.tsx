@@ -10,26 +10,26 @@ import { useTour } from "@/components/tour/tour";
 import { cn } from "@/lib/utils";
 
 const NUMBERS: [string, string, string][] = [
-  ["300 / 195", "chats / abandoned", "65% abandonment on the synthetic set"],
-  ["1,057,485 MAD", "left on the table", "about 5,423 MAD per abandoned chat"],
-  ["625,352 MAD", "recoverable", "weighted by Claude's recoverability score"],
-  ["72.5% → 90%", "hard-set language accuracy", "Claude only vs Claude + rules (n=40)"],
-  ["~US$7.5", "total API spend", "the whole build, experiments included"],
-  ["0 / 195", "unverified quotes", "every evidence quote is checked in code"],
+  ["132 / 42", "real dialogues / not booked", "MultiWOZ 2.2 hotel domain, Cambridge UK"],
+  ["21,855 AED", "value at stake", "assumed nightly rate x nights, 279 / 465 / 744 AED a night"],
+  ["8,190 AED", "recoverable", "weighted by Claude's recoverability score"],
+  ["42 / 42", "evidence quotes verified", "every quote is checked in code against the dialogue"],
+  ["99.2%", "triage agrees with the text", "Claude's booked / not-booked call vs the confirmation in the dialogue"],
+  ["399 turns", "booking-state test set", "rules, local Qwen, Claude and Claude + rules on the same turns"],
 ];
 
 const FEATURES: { icon: React.ElementType; title: string; body: string; href?: string }[] = [
-  { icon: Microscope, title: "Autopsy", body: "Haiku triages every chat; Opus returns drop turn, root cause (8-class taxonomy), verbatim quote, lost MAD and recoverability." },
-  { icon: ListChecks, title: "Claude + rules", body: "A deterministic rules engine flags each chat and scores the language register. Its verdict sits next to Claude's; disagreements go to a human." },
+  { icon: Microscope, title: "Autopsy", body: "Haiku triages every dialogue; Opus returns drop turn, root cause (8-class taxonomy), verbatim quote, value at stake in AED and recoverability." },
+  { icon: ListChecks, title: "Claude + rules", body: "A deterministic rules engine flags each dialogue (unanswered questions, price objections, slow replies). Its verdict sits next to Claude's; disagreements go to a human." },
   { icon: Bot, title: "Win-back agent", body: "Opus with search_alternatives, check_price_drop and make_offer. The discount cap is enforced in code, not by the model." },
   { icon: Eye, title: "Beat this price", body: "Claude vision reads a competitor screenshot; the agent counters from our inventory, and says so when the cap can't match." },
   { icon: Wrench, title: "Bot coach", body: "Failure clusters become system-prompt patches, re-simulated before/after. Treated as hypotheses for an A/B test." },
   { icon: FlaskConical, title: "Booking-state lab", body: "Real MultiWOZ 2.2 hotel dialogues: the TravolGo assessment's rules (49.1% joint accuracy) and local Qwen (16.5%) next to new Claude runs on the same 399 test turns.", href: "/lab" },
-  { icon: PlayCircle, title: "Live mode", body: "A new chat streams over SSE, then the autopsy reasons step by step in real time." },
+  { icon: PlayCircle, title: "Live mode", body: "A real not-booked dialogue streams over SSE, then the rules and the autopsy reason step by step." },
 ];
 
 const ARCH: { icon: React.ElementType; title: string; lines: string[]; tone: string }[] = [
-  { icon: MessageCircle, title: "WhatsApp chats", lines: ["EN · FR · MSA", "Darija · Arabizi"], tone: "text-sky-300 border-sky-400/25 bg-sky-400/10" },
+  { icon: MessageCircle, title: "Real dialogues", lines: ["MultiWOZ 2.2", "132 hotel bookings", "Cambridge, English"], tone: "text-sky-300 border-sky-400/25 bg-sky-400/10" },
   { icon: Server, title: "FastAPI", lines: ["Rules engine", "LLM service layer", "prompt caching, cost log", "replay cache"], tone: "text-zinc-200 border-white/15 bg-white/[.05]" },
   { icon: Sparkles, title: "Claude", lines: ["Haiku: triage", "Opus: autopsy, agent", "vision, coach"], tone: "text-emerald-300 border-emerald-400/25 bg-emerald-400/10" },
   { icon: Database, title: "SQLite", lines: ["SQLModel", "chats, autopsies", "drafts, eval"], tone: "text-violet-300 border-violet-400/25 bg-violet-400/10" },
@@ -37,14 +37,13 @@ const ARCH: { icon: React.ElementType; title: string; lines: string[]; tone: str
 ];
 
 const CAVEATS = [
-  "The default view is synthetic: 300 generated chats across 4 cities and 5 language registers. No real customer data.",
-  "The real-data view and the Booking-state lab use MultiWOZ 2.2 (MIT licence): human-written Cambridge UK hotel dialogues in English, not Moroccan WhatsApp chats. Revenue there uses an assumed nightly rate.",
+  "Everything runs on MultiWOZ 2.2 (MIT licence): 132 human-written Wizard-of-Oz hotel dialogues from Cambridge UK, in English. They are crowd-sourced role plays, not TravolGo customers.",
+  "MultiWOZ has no prices. Money is an assumption: 60 / 100 / 160 GBP a night by price range at 4.65 AED per GBP (279 / 465 / 744 AED), x nights stated, one room. All amounts are UAE dirhams (AED).",
+  "Booked means a system turn confirms with a reference code. 39 of the 42 not-booked dialogues only asked for information, which the 8-cause taxonomy has no class for, so read root causes as 'what would have turned this into a booking'.",
   "In the lab, Claude + rules beats the rules baseline only slightly and the 95% CIs overlap; the rules were written against train+dev, Claude prompts were tuned on dev only.",
-  "Autopsy accuracy is 100% on the synthetic set because the chats are generated from the labels. That validates the pipeline, not real-world accuracy.",
-  "On 40 harder, code-switched chats written by a second model, root cause was still 34/34 and Claude-only language accuracy was 72.5% (90% with rules). Two models agreeing on LLM-written chats is weak evidence.",
-  "Bot-coach lift is within noise (5/10 → 6/10 with a lenient simulated customer; 0/10 → 0/10 with a strict one).",
+  "MultiWOZ has no root-cause labels, so autopsy accuracy is not measured here; the measured number is booking-state accuracy in the lab. The Arabic, Darija and Arabizi detectors are kept but unused on English data.",
   "The public demo runs in Demo replay: it serves cached outputs from real Claude runs, so it is fast, free and deterministic.",
-  "First real step: run the autopsy on 300 real chats and hand-label 50.",
+  "First real step: run the same pipeline on 300 real TravolGo WhatsApp chats and hand-label 50.",
 ];
 
 export default function AboutPage() {
@@ -60,7 +59,7 @@ export default function AboutPage() {
               Conversation intelligence and win-back for TravolGo&apos;s WhatsApp booking assistant
             </h1>
             <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-muted">
-              A one-night prototype. For every abandoned booking chat it answers <span className="text-fg">why the customer left</span>, <span className="text-fg">what it cost</span> and <span className="text-fg">what would bring them back</span>, then drafts that win-back in the customer&apos;s own language for a human to approve.
+              A one-night prototype. For every booking dialogue that ends without a booking it answers <span className="text-fg">why the customer left</span>, <span className="text-fg">what it cost</span> and <span className="text-fg">what would bring them back</span>, then drafts that win-back for a human to approve. It runs on 132 real MultiWOZ 2.2 hotel dialogues, with money in AED.
             </p>
             <div className="mt-6 flex flex-wrap gap-2.5">
               <Button variant="primary" onClick={start}><Compass className="h-4 w-4" />Take the 60-second tour</Button>
@@ -102,7 +101,7 @@ export default function AboutPage() {
             <span className="flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5 text-emerald-300" />Discount cap enforced in code (tested)</span>
             <span className="flex items-center gap-1.5"><ScanSearch className="h-3.5 w-3.5 text-emerald-300" />Evidence quotes verified against the chat</span>
             <span className="flex items-center gap-1.5"><UserCheck className="h-3.5 w-3.5 text-emerald-300" />Nothing is sent without a human</span>
-            <span className="flex items-center gap-1.5"><FlaskConical className="h-3.5 w-3.5 text-emerald-300" />115 pytest + Playwright smoke tests</span>
+            <span className="flex items-center gap-1.5"><FlaskConical className="h-3.5 w-3.5 text-emerald-300" />180+ pytest + Playwright smoke tests</span>
           </div>
         </Card>
       </motion.div>

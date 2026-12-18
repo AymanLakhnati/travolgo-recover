@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 4-star guesthouse. Turn 2: south, wifi. Turn 4: Rosa's, 3 nights, Friday, 8 people. 'In town' in turn 0 is generic, south overrides.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0: 4-star guesthouse. Turn 2: south, wifi. Turn 4: Rosa's, 3 nights, Friday, 8 people. 'In town' in turn 0 is generic, south overrides.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: 4-star guesthouse. Turn 2: south, wifi. Turn 4: Rosa's, 3 nights, Friday, 8 people. 'In town' in turn 0 is generic, south overrides.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 616,
+  "out": 168,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006371,
+ "latency_ms": 2142
+}

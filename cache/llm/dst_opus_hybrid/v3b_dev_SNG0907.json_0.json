@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants a room near conference in the eastern part of town, so area east. Nothing else has been specified yet.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants a room near conference in the eastern part of town, so area east. Nothing else has been specified yet.",
+  "area": "east",
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS2wUKEAgkGAI4AUIIdGhpbmtpbmcSDGt3yxrSa0azXDL7TRoMIWNsl3iPdYvfuoeGIjCt7gXLzZVAP1zwcVuEKu9CKcKIjyjutxhqqUqnmaSuAPhHooF0JlGRZQ4T82vDxx4q+ATI8qZg04h3iKf4MAZqqI2zRwNyRYhdN86Sjmu0ulkksIyrwOdOSntWXT39J+iiCL1GTTDFibEsCtO4Uy/EJtPxB0FUhpOaHn2NnBfc7tFIJrU619EZRKM/pPtZuL9pKztt4wPE5jchedoOiwR0qRUjcVwe7L1w1C8uz8XgVA4ieoAxh3IFlzNR1tr8GloNtdp5vaiPRZHKjSyP1C/bv9VaQW6aknJ+ihGI539v2t8x2sj9Y9BQA3txU6FM8Chsoepy6Perb961aqmkPe/NrLBIHRg3CpwcEShB6wJ9YdQhQaZjGbi14NFN+43RK33Turn4ZtU1UNeyA2AH6FQqAaTi/ECJjjSU5KrXGeVX8x0/GFzxn5Ov6nC8zjm0UfwqrZIDV6M7mW/qLZcy4YJGBMlUZpb1AS8ljYnp4PYl3QCZnCoWXNJy8bqqWDriUj7n9OPfd81pv4X2XGiwBv44/BtNJGXiQE9zc3rRiCfA7DKlc95xD6Wnwi02gV33fY90uoFWjxdveqD4X+yP5Ztybi6bMsm/w2Tcm7W8IFpUpkte7xZlBRlB59LGGK3V7LSzpv8loYAITec28fhGOwhcQpLF3oCPu2TqlVYG70CJYOkwlqG3x27DoqAgcSurQP4tJo5Abklu9bFYqz/z8bGh2d/cdzrNdtoRh/T4rynmPWZuRVLaulJqYzE5Tgzy8+UXBUQhnff/oYtay1dFckHJWOaauO5WJItUesy+uQjmuU4A3WFBveKb9GS29adS/AW+p9LVKWG3xz+WrCUCKFGBdR6VO1rE8Zz7rlhxrr+n0DuYQV8gCo8AjrGcTgoZp/7cDhJJeMwyWwmvvRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants a room near conference in the eastern part of town, so area east. Nothing else has been specified yet.\",\"area\":\"east\",\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 102,
+  "out": 152,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003995,
+ "latency_ms": 2157
+}

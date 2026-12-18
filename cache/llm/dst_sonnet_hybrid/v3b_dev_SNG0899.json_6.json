@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names A and B Guest House; turn 2 gives 7 people, 3 nights, Thursday. System-volunteered facts (4 stars, wifi, east) are not user constraints. Later turns add nothing new.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 names A and B Guest House; turn 2 gives 7 people, 3 nights, Thursday. System-volunteered facts (4 stars, wifi, east) are not user constraints. Later turns add nothing new.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": "thursday",
+  "bookpeople": "7",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names A and B Guest House; turn 2 gives 7 people, 3 nights, Thursday. System-volunteered facts (4 stars, wifi, east) are not user constraints. Later turns add nothing new.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":\"thursday\",\"bookpeople\":\"7\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 375,
+  "out": 159,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002614,
+ "latency_ms": 2566
+}

@@ -5,7 +5,8 @@
  "model": "claude-haiku-5-5",
  "chosen": {
   "claude": "v3",
-  "hybrid": "v3b_routed"
+  "hybrid": "v3b_routed",
+  "opus": "opus_hybrid_v3b_routed"
  },
  "rows": [
   {
@@ -117,7 +118,214 @@
    ],
    "slot_acc": 0.9291,
    "overfill_rate": 0.056
+  },
+  {
+   "name": "rules_all",
+   "description": "rules, all metrics (full DEV; written against train+dev, so DEV flatters it)",
+   "jga": 0.6038,
+   "jga_ci": [
+    0.5091,
+    0.6936
+   ],
+   "slot_acc": 0.9371,
+   "overfill_rate": 0.0566,
+   "slot_f1": 0.9248,
+   "final_state_acc": 0.5902,
+   "jga_no_type": 0.6965,
+   "missing": 0,
+   "subset": "all",
+   "n_turns": 313,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "hybrid_v3b_routed_all",
+   "description": "Haiku hybrid (previous choice), all metrics, full DEV",
+   "jga": 0.5719,
+   "jga_ci": [
+    0.4819,
+    0.6635
+   ],
+   "slot_acc": 0.9291,
+   "overfill_rate": 0.056,
+   "slot_f1": 0.9113,
+   "final_state_acc": 0.5574,
+   "jga_no_type": 0.6677,
+   "missing": 0,
+   "subset": "all",
+   "n_turns": 313,
+   "cost_usd": 0.0663
+  },
+  {
+   "name": "sonnet_hybrid_v3b_routed",
+   "description": "Sonnet 5.5 + same hybrid prompt/routing, full DEV",
+   "jga": 0.5687,
+   "jga_ci": [
+    0.4775,
+    0.66
+   ],
+   "slot_acc": 0.93,
+   "overfill_rate": 0.0601,
+   "slot_f1": 0.9129,
+   "final_state_acc": 0.541,
+   "jga_no_type": 0.6613,
+   "missing": 0,
+   "subset": "all",
+   "n_turns": 313,
+   "cost_usd": 0.9935
+  },
+  {
+   "name": "opus_hybrid_v3b_routed",
+   "description": "Opus 5.5 + same hybrid prompt/routing, full DEV  [CHOSEN]",
+   "jga": 0.6102,
+   "jga_ci": [
+    0.5216,
+    0.6971
+   ],
+   "slot_acc": 0.9374,
+   "overfill_rate": 0.056,
+   "slot_f1": 0.9222,
+   "final_state_acc": 0.5902,
+   "jga_no_type": 0.6805,
+   "missing": 0,
+   "subset": "all",
+   "n_turns": 313,
+   "cost_usd": 1.8005
+  },
+  {
+   "name": "val_rules",
+   "description": "rules on DEV-val (40 dialogues outside the few-shot pool)",
+   "jga": 0.6172,
+   "jga_ci": [
+    0.5,
+    0.7306
+   ],
+   "slot_acc": 0.9311,
+   "overfill_rate": 0.0606,
+   "slot_f1": 0.913,
+   "final_state_acc": 0.6,
+   "jga_no_type": 0.6794,
+   "missing": 0,
+   "subset": "val",
+   "n_turns": 209,
+   "cost_usd": 0.0
+  },
+  {
+   "name": "val_haiku_hybrid",
+   "description": "Haiku hybrid v3b on DEV-val",
+   "jga": 0.5981,
+   "jga_ci": [
+    0.4853,
+    0.7107
+   ],
+   "slot_acc": 0.9254,
+   "overfill_rate": 0.0597,
+   "slot_f1": 0.9019,
+   "final_state_acc": 0.575,
+   "jga_no_type": 0.6651,
+   "missing": 0,
+   "subset": "val",
+   "n_turns": 209,
+   "cost_usd": 0.0456
+  },
+  {
+   "name": "val_sonnet_hybrid",
+   "description": "Sonnet hybrid v3b on DEV-val",
+   "jga": 0.5885,
+   "jga_ci": [
+    0.4751,
+    0.7042
+   ],
+   "slot_acc": 0.9254,
+   "overfill_rate": 0.064,
+   "slot_f1": 0.9024,
+   "final_state_acc": 0.55,
+   "jga_no_type": 0.6507,
+   "missing": 0,
+   "subset": "val",
+   "n_turns": 209,
+   "cost_usd": 0.665
+  },
+  {
+   "name": "val_opus_hybrid",
+   "description": "Opus hybrid v3b on DEV-val",
+   "jga": 0.6124,
+   "jga_ci": [
+    0.5022,
+    0.7234
+   ],
+   "slot_acc": 0.9311,
+   "overfill_rate": 0.0589,
+   "slot_f1": 0.9099,
+   "final_state_acc": 0.575,
+   "jga_no_type": 0.6603,
+   "missing": 0,
+   "subset": "val",
+   "n_turns": 209,
+   "cost_usd": 1.1971
+  },
+  {
+   "name": "val_haiku_fewshot",
+   "description": "Haiku hybrid + 21 annotated DEV-pool dialogues as few-shot, DEV-val",
+   "jga": 0.5981,
+   "jga_ci": [
+    0.4951,
+    0.7035
+   ],
+   "slot_acc": 0.9297,
+   "overfill_rate": 0.0589,
+   "slot_f1": 0.9081,
+   "final_state_acc": 0.525,
+   "jga_no_type": 0.6603,
+   "missing": 0,
+   "subset": "val",
+   "n_turns": 209,
+   "cost_usd": 0.0686
+  },
+  {
+   "name": "val_opus_fewshot",
+   "description": "Opus hybrid + 21 annotated DEV-pool dialogues as few-shot, DEV-val (hurt: more over-fill)",
+   "jga": 0.5789,
+   "jga_ci": [
+    0.4643,
+    0.6932
+   ],
+   "slot_acc": 0.9278,
+   "overfill_rate": 0.0708,
+   "slot_f1": 0.9091,
+   "final_state_acc": 0.525,
+   "jga_no_type": 0.6459,
+   "missing": 0,
+   "subset": "val",
+   "n_turns": 209,
+   "cost_usd": 1.7259
   }
  ],
- "note": "Prompts and the hybrid design were chosen on DEV only, then TEST was run once. The rules were written against train+dev in the assessment, so on DEV they look better than on TEST; no Claude variant beat them on DEV."
+ "note": "Prompts and the hybrid design were chosen on DEV only, then TEST was run once. The rules were written against train+dev in the assessment, so on DEV they look better than on TEST; no Claude variant beat them on DEV.",
+ "fewshot": {
+  "pool_dialogues": [
+   "MUL0706.json",
+   "PMUL3017.json",
+   "SNG01411.json",
+   "SNG01664.json",
+   "SNG0751.json",
+   "SNG0769.json",
+   "SNG0783.json",
+   "SNG0829.json",
+   "SNG0845.json",
+   "SNG0862.json",
+   "SNG0891.json",
+   "SNG0899.json",
+   "SNG0910.json",
+   "SNG0922.json",
+   "SNG0939.json",
+   "SNG0968.json",
+   "SNG1002.json",
+   "SNG1017.json",
+   "SNG1023.json",
+   "SNG1046.json",
+   "SNG1050.json"
+  ],
+  "rule": "DEV dialogues sorted by id, every 3rd (offset 0) is the few-shot example pool; rows with subset=val are scored on the other DEV dialogues only"
+ },
+ "note_round2": "Round 2 (stronger models, few-shot): every new row was scored on DEV only. Sonnet 5.5 did not beat Haiku; Opus 5.5 with the same hybrid prompt and routing was best (+3.8 JGA pts over the Haiku hybrid on full DEV). Few-shot with 21 annotated DEV dialogues (scored on the other 40 DEV dialogues) did not help Haiku and hurt Opus. Opus hybrid was then run once on TEST. Complementary metrics (slot F1, final-state accuracy, JGA without type) are diagnostics; strict JGA stays the headline."
 }

@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer explicitly declined to make a reservation, saying they still weren't ready to book because they wanted the centre, and left with only a postcode that the bot later retracted.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer explicitly declined to make a reservation, saying they still weren't ready to book because they wanted the centre, and left with only a postcode that the bot later retracted."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer explicitly declined to make a reservation, saying they still weren't ready to book because they wanted the centre, and left with only a postcode that the bot later retracted.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1120,
+  "out": 71,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.0059,
+ "latency_ms": 1841
+}

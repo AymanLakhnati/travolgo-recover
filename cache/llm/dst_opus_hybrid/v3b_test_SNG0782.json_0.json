@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user asks about 4-star guesthouses 'in town' -> type guesthouse, stars 4, and area centre per the 'in town' convention (missed by the rules).\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user asks about 4-star guesthouses 'in town' -> type guesthouse, stars 4, and area centre per the 'in town' convention (missed by the rules).",
+  "area": "centre",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxwYKEAgkGAI4AUIIdGhpbmtpbmcSDOgtL1NlmZP4+pVKJhoMa/q5j0Yr9xbVSok2IjB4djqi1/2xwSqI7m/T4jMcycd1YnpfWwDZp2tcJ6BDC0SFvq9UkH0Hukz0jW/XjzAq5AVYXppeTWkI/l/3eA7U1yAS5IDbQJPgzmbYbDqGf0G82Z4A+rguy4MZg8kchjkLP4Y7GpTyAqZGrC3KQNqu465cJX/dm3MVio0ugdNMhSt2rEnKlmXj0Emun0QdnD1Z88us6mFM1+gOGussAdeS8Txjjcjq8cX/iuRSSXnWT/I2251SFOrr1FJUw/NaZQ7cUveZ1pe9RYB/lDElzEAn2/Oc3jx/1e64JpROFpaceqh6FUTTIJxue0VmpsWxioDsAR8+Z6bzk9en+aJYVHAF9Atl1lhnIpuBvL3M8Ns8LQjOYR5PbJf+kESBIFxAv94hp633f0fPp0YURbEDWI7GSufs60SFiw4FZR96Xl+QHYISOPSbRWAH8+/QvE1NKLBn8ZKN/QAMSm2u8x8qhmYq4aqCs0ErVanq7/LhMOuiH0jx3xBYBroIWukaxj7w9EOQHWUGE1Q21yoByJTimgWP9FC4L2VT51JWPedQeWzWFX3QXlFGKSH36bwNvvNJsqld0YY6nedAzdcbZpOLNLJPCuXRBPpT1nstSTwhOUSGPxR1tRc1Q184MlK1xUCR/fik84P2OrbCwyKGs/MlglB74lbnF1e0v0ccWJHVffZRRfhtqiAqC7/oosG0zp5+1xwj1nqFBZzpc09UkrTeR5liUzU7QpN9ga1rgykQI0xpfAC83U8wpS5BD133/fZaMTr0+PxAB68rq91kXXjFGJS2ISL2WLc+U4u0fDSzR6FgK/cZ9RLhwRIWObMg5QmS+GkixRetme7dxwhAjCLehR+XGMJgkmobKamTUZ4CGEHevMgeACu5jdQ9/t17VFfJmqgRvvfuObtHbrSnD7pZXlkhJ1TvqCGGD5IVWtOxhl4k0BmLaeR7MdiBNGmFbW+D4+tsSggCDRkmPDmeHk8Pj3uMCdvtN3gO2ghtd4/Yig+4O6/9dSGHHGsJwNAqS+2vIzi7uIdxyIojNBnJ2MZoGqBE4ja8ZhCeSxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user asks about 4-star guesthouses 'in town' -> type guesthouse, stars 4, and area centre per the 'in town' convention (missed by the rules).\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 132,
+  "out": 215,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005375,
+ "latency_ms": 3100
+}

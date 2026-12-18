@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 0. Turn 2 asked about free parking and wifi, setting parking and internet yes. Final turn asks to book one of two hotels, so no single name is set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and stars 0. Turn 2 asked about free parking and wifi, setting parking and internet yes. Final turn asks to book one of two hotels, so no single name is set.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "0",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSzgYKEAgkGAI4AUIIdGhpbmtpbmcSDKnibB7qTsZvn+lS3RoMHjQ8rwuTqJW/PoNCIjCbMF5gpPGZxDIY2gAlfIyPLZODReV+BbGfulWjQzL8MD2SZy4auhnNEiexjpQPR/wq6wXgve4OY3DbJHfPQQwVvre955cRVXrxXLPkEMwXPUcz5nkEJoz3iMKlKqiXl7m+pLxjfub9xGiFWvABZ212X3NnuOSiWyckC4AA6NWT2CBDifTnDmpoz2FpODR7ubFn8mdHIhHW1ZCKFAJj2QItfLOPMURnG5558hVDtju1gWBmIertQg1yyTtmWj9qRFPnmRo/JDb30GfW8fWesPsud6IcGlhsxOiMww3F0pZPACSEuaJbzBUdpogJvIuI7ySfVs7BqhOX8g2F2scfwVWmgYrJBULKGFVV/sz9KONbrP/y99c0+0fHwyw8Mbw14iLXnJO3ibkuJn7eY6eXvYxt8dPf/cuSLT+tvHQIC07BV/QsMJPdCnOdgdqCronWFSDRLcdpEpOighlD0WrbcIAYbdHzkXyni4w8k7CK545b9v1UZ/MBYAg3q6F3hxhmTIot4aenhIqbfn9i/U2DlhNl5nBMkGIP4LjwH+FymonC5TZgLV2COv/Zh6AH+en5ynM0AKqilVsC/OGFwlqaAS2ieQQoMW6eI/rzxHe1VHjptYueqSPhmJJcqTj76+Mxc7IL3J4gJj7+utuCBJ+bvTYz4DsGvP/4piVL8btrLPag+qqShzyeKgi78xncRRhYD4RtpMSuR+57HuQLoNTw1OtOYRpKXTOqE7FtuMs6lWORYEjQPzXgKbOKYsjn0JO6D1hL3BVVlmOzyLjkvjsbsdSchVkaI2xAWzG0V/htJxVU8Up6Q1jgMaGFXM1cUg5MGJWrgKmtev+p7vbcZFul+75Bv/glQ85ac1X1X4tddKhR9bKLMWFtiRzxcrgd63HYuxQ+50H+sK1LmhmqmLBwCe6Ta9j8zhNjZPftIdawXYxeLvn9iMZIr5bvX9hhQVFzEqut9DLmFPVNVjeOuQ+TI+LVXm9woXt7ge6ILueIUTqDqpfc+PbRBxHkBO2poJB3ogCYS3FGdpm5A7hX1wolURSwB/Qf6ZtAEdf8XF39UzwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 0. Turn 2 asked about free parking and wifi, setting parking and internet yes. Final turn asks to book one of two hotels, so no single name is set.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"0\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 290,
+  "out": 231,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000288,
+ "latency_ms": 1526
+}

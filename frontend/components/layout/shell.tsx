@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
-import { LayoutDashboard, MessagesSquare, Send, Tag, Wrench, Zap, ChevronRight, ShieldCheck, Info, Search, Compass, FlaskConical, Globe2 } from "lucide-react";
+import { LayoutDashboard, MessagesSquare, Send, Tag, Wrench, Zap, ChevronRight, Info, Search, Compass, FlaskConical, Globe2 } from "lucide-react";
 import { MotionConfig, motion } from "framer-motion";
 import { api, MOCK } from "@/lib/api";
 import type { Health } from "@/lib/types";
@@ -12,7 +12,7 @@ import { LivePanel } from "./live-panel";
 import { CommandPalette } from "./command-palette";
 import { ToastProvider } from "@/components/ui/toast";
 import { TourProvider, useTour } from "@/components/tour/tour";
-import { DatasetProvider, DatasetSwitch, useDataset } from "./dataset";
+import { DatasetProvider } from "./dataset";
 
 const NAV = [
   { href: "/", label: "Overview", short: "Overview", icon: LayoutDashboard },
@@ -90,15 +90,10 @@ function PaletteHost({ open, setOpen, openLive }: { open: boolean; setOpen: (v: 
 }
 
 function DataCard() {
-  const { dataset } = useDataset();
-  const real = dataset === "multiwoz";
   return (
-    <div className={cn("rounded-xl border p-3 text-xs text-muted", real ? "border-sky-400/20 bg-sky-400/[.04]" : "border-white/[.07] bg-white/[.02]")} data-testid="data-card">
-      <p className="flex items-center gap-1.5 font-medium text-fg">
-        {real ? <Globe2 className="h-3.5 w-3.5 text-sky-300" /> : <ShieldCheck className="h-3.5 w-3.5 text-amber-300" />}
-        {real ? "Real dialogues" : "Synthetic data"}
-      </p>
-      <p className="mt-1 leading-relaxed">{real ? "MultiWOZ 2.2 hotel dialogues (Cambridge, English, MIT licence). Money uses an assumed nightly rate." : "300 generated WhatsApp chats across 4 cities and 5 language registers. No real customer data."}</p>
+    <div className="rounded-xl border border-sky-400/20 bg-sky-400/[.04] p-3 text-xs text-muted" data-testid="data-card">
+      <p className="flex items-center gap-1.5 font-medium text-fg"><Globe2 className="h-3.5 w-3.5 text-sky-300" />Real data: MultiWOZ 2.2</p>
+      <p className="mt-1 leading-relaxed">132 human-written hotel-booking dialogues, Cambridge UK, MIT licence. Money in AED at an assumed nightly rate.</p>
     </div>
   );
 }
@@ -178,7 +173,6 @@ function ShellInner({ children }: { children: React.ReactNode }) {
                 </div>
               </div>
               <div className="flex items-center gap-2 sm:gap-3">
-                {(path === "/" || path === "/conversations") && <DatasetSwitch className="hidden xl:inline-flex" />}
                 <button onClick={() => setPalette(true)} aria-label="Open command palette" data-testid="palette-btn"
                   className="hidden h-8 items-center gap-2 rounded-lg border border-white/[.09] bg-white/[.03] px-2.5 text-[12.5px] text-muted transition-colors hover:border-white/[.16] hover:text-fg lg:flex">
                   <Search className="h-3.5 w-3.5" />Jump to...<kbd className="rounded border border-white/10 px-1 text-[10px] text-faint">Ctrl K</kbd>

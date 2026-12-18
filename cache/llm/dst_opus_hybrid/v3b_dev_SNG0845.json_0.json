@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and parking yes; rule engine also marks type hotel from 'a hotel that is expensive', which I kept.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive and parking yes; rule engine also marks type hotel from 'a hotel that is expensive', which I kept.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS+QkKEAgkGAI4AUIIdGhpbmtpbmcSDBdcdYjl46ZOt9knvhoMQ5MwLvhYuggkD3UxIjBglk1yUWju6c30/AAsoC48idW8rifE9wjN0bM1vHGNxZbrlY/CGhjVOBXgMtsszgsqlgllnobzKrUbJK34ZjRmVq5LiQjNgGkBUCP9+vhRjvIdE1fg/0JYWtmoukpYrcAvFBEOIPjtEgknObs3Ijggp19Mub0Snuk3k9s9KSkeknvUjvfgNLQnC3CN/pwoxLabMAqL/cTx6c3DksBtby3gt/3fP7OqZ7i7+ZqqDIyK7Rl+qJoa28ri9HzFxiZfLrE5bhoN3skCe6ysmuZDeSS91udUsdz1PQ0H1aZMMvntgC+txWMy1+u48zMh5sAlXOWBTBo+z4rmVEMENK2xeSRQTDmwnW+ZcSu7g5sYiAOymKewH4q8m5TzQAoXoe1/tGnCe3KjxrWpE3PhSHE07d93oQ8rIqdfBWjBgAwDEzO9MX1BB68nPDKbU8FdNodbul5ZzqycSyZdf9LHtiK96t9QLSpBCQGLwBFiLdo2hxrGnafpPe8rsdZjF3wNZP69l1RfNK/tIX2HDxIc2f+Gzz13FjeHwz+XT5cnezKNm1Oz5zgtAsNx9JkfB9Vqz1GSzL92BI7ijBy1MHs7lUPqR8A/Gc1taBV5SmQ511c1qL+jYrG7B79v1oPVNUEOSHswdfI/yu6Ck9YMzShdrkAhW6KBXEYvmoBV6tE/n7D4kWtH6U6sGnUk2LqEJ37IKRedciqjwXar/QlaKYoO19dNACUimTr34FkcKV/AKiz2Nw77Bn4vyKp9Y6+9Jv0GGXbAU6Y3y9a8oJXFoeJ9x7b2CC5CjoTewTv3/Yb0Q75g3/b0yvV7SYY0el2un1LBTjlIHGO04JsCDcrJ6HKGTr16V6ch8dxYOZrq0M5FVw169b26srHSCsk8deagSerB8in1jnaDmEnKBQ5zm2iUBP/c5FuXw9261QYz650uUdutlTOtpjgGBDlwYZ7jzA1aBTfRNinl3TM86/YZwD4nztv08GYzxescO1hvr3sUhmkigtkCDfb2w2ZSDYXWNuctNbvpQUe5c8YQsq0DET/9Prg5Bdu5xWGp4bjt/g2Zv61Whqh/Vi0bGI/UzXtQYgUafoXNLXKc0b6okwyfzJtmc6EUHPoq3oaSWaUUMti35QX4T+4OoR+Dqh6I11pknMtPGEL14Xu4SyCJmdPa2xCbqq1ZNR9O+1BCnYLR+S9JJ+u85/kUQngEogEBlE+7ki9aSAE3S1nCQpMKS697cQad8AMAgDqRk2DpD7ZT/EbTwcv10uKsiSiYJrUjUyqe6lyhse67JBjaGF8A4A/JMyspmPVIrTAX4LvMXUcsfDCEK891P7OaLwe2rLmfn5AbHwHn7cTUa+2caxOn4WIfv32VvmtRETHoZbstoAq+YDR6uX1dlip/44gDApfDjc8EfpT5qLcIQbJpuTDH0TSlDq1GppvslGxufpXndAw0K/2ARWq0NEDqDiAOepj0GVXeYhbRX1qv36Vtl40PGvzzd2k7kvMUnFzNwupHfpmqDzDrtwk3fVMDhjpKD0THA3UOYeKZbUejP2/JGGrdQyo4mgx9OSOj8b8z0O7Gke4HpxTbhQLN+PCqKmnp89oR3SZFVDZEJciga+JF93pLthIjFQcRftw/BrirJnl5NCXIXWCMGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and parking yes; rule engine also marks type hotel from 'a hotel that is expensive', which I kept.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 153,
+  "out": 368,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008519,
+ "latency_ms": 4695
+}

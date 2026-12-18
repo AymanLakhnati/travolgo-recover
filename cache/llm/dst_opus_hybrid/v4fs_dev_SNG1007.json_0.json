@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user asks to find a hotel; dataset examples like 'help me find a hotel' annotate type hotel, matching the rule engine. No other slots stated.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user asks to find a hotel; dataset examples like 'help me find a hotel' annotate type hotel, matching the rule engine. No other slots stated.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSgwcKEAgkGAI4AUIIdGhpbmtpbmcSDHtBZDIfqRWaEnGmXxoM7/baeIi0UsgMhYlvIjAEXIC5b9P7SwUZhtM4Uv+GKo4/gC7jxj9wvMl5ZAAbM0mSoD0ajrI9IOyChXFQKUwqoAbWpwBf5BfRTV0NY6EKV9TREcZIrsT5QICimH1jZ4wbbcivqhPYnV4aShQbAhqvurf7uekV6/posOaT2te4DHuvGRGOi+aaKTfuvUW6QF17P4VlZTybsQNXbkwjH71GpGsNTocGsCiRhEcvCx9cAWSs6bM4P+r88Zm46UqhkCMqPhxkyD6IF1mrztpLROyzMw9mhQpXY1b0CbpxRHFLgfXqnd+zCK+B0k0jBBh1p9CyT+qOS9ms/1oxufuF8cjYd6IRj7OQdeSJM643VH11BjSoH8422+nynY3YFaCNa1BRCnIOP8XIJBic6z2UMfCjMyQch9bxjgQqVEFoREsEC3M5PSkJLDx5p5AF6axxzpyBkEO7gmVnjeLI63V8KXRfBKfjLgLOurYbYf7STRjwZbxozcCaAwOyrBjtTag10xT5RT5zMV4l+XZtXbXONMPLD81vwQmV7vjHDFrQVPAm99RImoaxOFwDP46vW1rMFCAZ41vElYbVvIgjMB5/wnEAKOSW73q6E2njU+k0rWMrShGotjFx8SQixxl1KUqeqd4kVY5zkGUWIevNsVGL4m1cNjXCa9gmm8Y+3kz+GUqL2BTB+to5BVg6wkFo7+GlU/+B56Mt4JwtKMo3eBQnIgIalUHtrM/7p46ZcKe+Ot34i9BHUzsws6qWijXjfhOO/WrCFLmfy8JLX3DYOvhSwh2+69Z3nziytC7AlFIvJ66N2N0MplGSE91XqyxP2EPWaKR5KD6oonqRoHx/F6jxprwwSbtaUw2hIIstPoxoR3sQwqa2XLY0Dd+mLdiiYXMf1yt6Q7O3vvq9rayAUDKWEgw70tEk/5d+9Y8+alNL/+BdJ82VUffYo4G33DUwGgfamMSMvjNH52KD/XkcN5SFZhQSdJckkglGjyoZmXAMXwVIfLxvcC7prjw2V9WZHvN5zXzoqt6UWare0/QkKV7x3+qZwYQymy4NcKrFc6Mgd6r2fgz5Cdz7YdvC4lO9+YELh3gt5AcDsZMehaH2XsK0T7cMP8Wljl7M4+TPHTvBLCDqADcDmtxMOxRUB95iYVfiJA90FRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user asks to find a hotel; dataset examples like 'help me find a hotel' annotate type hotel, matching the rule engine. No other slots stated.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 84,
+  "out": 241,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008034,
+ "latency_ms": 3184
+}

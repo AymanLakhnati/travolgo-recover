@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: cheap price. Turn 2: guesthouse type, wifi yes. Turn 3: 4 stars. Turn 4: 'Anywhere will do' in reply to the area question, so area dontcare. Last turn declines booking and names no hotel.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: cheap price. Turn 2: guesthouse type, wifi yes. Turn 3: 4 stars. Turn 4: 'Anywhere will do' in reply to the area question, so area dontcare. Last turn declines booking and names no hotel.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: cheap price. Turn 2: guesthouse type, wifi yes. Turn 3: 4 stars. Turn 4: 'Anywhere will do' in reply to the area question, so area dontcare. Last turn declines booking and names no hotel.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 422,
+  "out": 173,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002848,
+ "latency_ms": 2221
+}

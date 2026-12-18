@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 area south, internet yes; turn 4 booking wednesday/3 people/3 nights; system booked lensfield hotel, user accepted. 'Either is fine' doesn't name price slot.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3; turn 2 area south, internet yes; turn 4 booking wednesday/3 people/3 nights; system booked lensfield hotel, user accepted. 'Either is fine' doesn't name price slot.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "lensfield hotel",
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSvQcKEAgkGAI4AUIIdGhpbmtpbmcSDB0NmzsHceM14Css1hoMey79hxnxEEDnB73EIjBBToF/co6CvViAP+MeNFLelvKiEU72viCGBMfNRcwOmvWQCVPnzeFiIWYhG/QCPqgq2gbsjvsVRASDWhT3SJNuLRqqCxlnA2OB9mBWzt+YrTiQjskw51AMsuFB4vY44nDLCVshxGUqMtYH9lXFpAlSEoDVMYloP4mXTpI0cpjor7/ZC6Nz7AUPpujFgXtHJgnQrJPHUoOJOWtbP5K/mRkpcd3INU69fYN4YMS+zpkK1rmhPoVhu2IvPOXQegMTi6xw0ytNI4rXXc2ZklYiJfWGvU5Ax3LhhlwWz5rMPazkkOpwvq1tMe8P7Cpe+jZ8YCTgKb1bS+8ULXvyeTT5YNF4aBwWkK+TJXW+cXxu/IYIFGpBapSVQailkivbNbqBfAZ89PCG3LIlGaRTRITkXEdLpnPSuD/KayVB6Ad4YF/5WD32/r/WPKLl2Cizc7BlTsEyLjF1mjpWYucPDZRxY4Uyk5iHxk5Blvvx2uARb8zueM/6Oe6gO0GKXPGKf7/wRknn1YRjE8DDhJZ9HCJS5/IU+/lIr4uGlf5tbm0vTBXpQ8nnKhW/U1za30zL0weojqV0Bh/+O/G7dz6cv1M+r6w0AYqNsXQDpWuZwYtN+EXjQaRAtPJUukj3v3h/1zgJMa62RKRDlyqyUOdQaxsKe1Q+h8KItzIE4XL/0arwrHSzYDjdyMSu3vXS4Lb4kJg8/mBkNC4GpqSO/HxTSlJ83mJwQbtSnTZ2sSdM0jSjEQQIYJUmKAeQueSgpzm4uwf+Kpi+CClDMW2PxDI55zT+cw/mabE+/hCajyCAA+iD75ZIvjMjnDn0KCRLPp3t3heXxJrGM+2xxNYu1Q76z2wc2bJLFumWcaYiWKSKuWQs7A01GnqkdQ0Wo8xBS1K5CySpPSns5n/QxsfiUQizRziZVtJef8r4PFICxgICu1DP4BvNz07wnJL7F9x4QHMtcX5wjdJE3vjBZc/v25GR4uJicVjxyYymnfSPD9GlzTRDVoslaha6xNHe3cwRqYRn0UynglJHdJZeIAF3toYS5S63bTjuDVv2on/gxN9yhgnaNMW4Xv+xNNNUbd3IOjHtOlaxgrF/3uNqjdrrrQWaAc+SmGIMH1U5rfRL316h02VutVNRi2E/Tv/BpcfCD4TxlIiri76kIhP/q0cDHY6MSX+bWOPLozo4MdQ7ydSc8cp7YTnkm4CJr5WxRiNuoAEHMq4YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 area south, internet yes; turn 4 booking wednesday/3 people/3 nights; system booked lensfield hotel, user accepted. 'Either is fine' doesn't name price slot.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 582,
+  "out": 282,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008515,
+ "latency_ms": 3552
+}

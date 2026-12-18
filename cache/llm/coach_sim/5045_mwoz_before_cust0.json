@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh, that's not great. Free parking was the main thing I needed, and now I'm not even sure the phone number is right. I think I'll look it up and contact the guesthouse myself. Thanks anyway.\",\"status\":\"left\"}",
+ "data": {
+  "message": "Oh, that's not great. Free parking was the main thing I needed, and now I'm not even sure the phone number is right. I think I'll look it up and contact the guesthouse myself. Thanks anyway.",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh, that's not great. Free parking was the main thing I needed, and now I'm not even sure the phone number is right. I think I'll look it up and contact the guesthouse myself. Thanks anyway.\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 80,
+  "cache_read": 0,
+  "cache_write": 899
+ },
+ "cost_usd": 0.008251,
+ "latency_ms": 2609
+}

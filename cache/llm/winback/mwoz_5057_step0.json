@@ -1,0 +1,57 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01FngB5zVTJ24DQKNsdydq3Y",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "Kirkwood"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_0175EGLvVaXYHayL2zMLTbQM",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "north",
+    "min_stars": 4,
+    "parking": true,
+    "limit": 10
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01Q85pXmGAZ47ggzsLSmgVrS",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "centre",
+    "min_stars": 4,
+    "parking": true,
+    "limit": 10
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 808,
+  "out": 364,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010876,
+ "latency_ms": 3169
+}

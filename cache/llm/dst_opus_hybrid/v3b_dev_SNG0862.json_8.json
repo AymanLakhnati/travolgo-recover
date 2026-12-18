@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 cheap; turn 2 guesthouse, wifi yes; turn 4 stars 4; turn 6 area dontcare (answering area question, 'anywhere will do'). No name chosen.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 cheap; turn 2 guesthouse, wifi yes; turn 4 stars 4; turn 6 area dontcare (answering area question, 'anywhere will do'). No name chosen.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 cheap; turn 2 guesthouse, wifi yes; turn 4 stars 4; turn 6 area dontcare (answering area question, 'anywhere will do'). No name chosen.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 422,
+  "out": 154,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005315,
+ "latency_ms": 1992
+}

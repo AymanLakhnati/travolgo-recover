@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 wanted wifi and a guesthouse; turn 2 said area unimportant; turn 4 changed price from expensive to moderate; turn 6 accepted Archway House for 7 people on Saturday; turn 8 gave 2 nights. All rule values are supported.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 1 wanted wifi and a guesthouse; turn 2 said area unimportant; turn 4 changed price from expensive to moderate; turn 6 accepted Archway House for 7 people on Saturday; turn 8 gave 2 nights. All rule values are supported.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "7",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 wanted wifi and a guesthouse; turn 2 said area unimportant; turn 4 changed price from expensive to moderate; turn 6 accepted Archway House for 7 people on Saturday; turn 8 gave 2 nights. All rule values are supported.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"7\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 667,
+  "out": 184,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003448,
+ "latency_ms": 1959
+}

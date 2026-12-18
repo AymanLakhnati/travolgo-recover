@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive; turn 2 sets internet yes; turn 4 sets stars dontcare and parking yes (fallback). Turn 6 sets bookpeople 5, bookstay 3, bookday sunday. Turn 10 accepts gonville hotel, same parameters kept. Area not stated, so null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive; turn 2 sets internet yes; turn 4 sets stars dontcare and parking yes (fallback). Turn 6 sets bookpeople 5, bookstay 3, bookday sunday. Turn 10 accepts gonville hotel, same parameters kept. Area not stated, so null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive; turn 2 sets internet yes; turn 4 sets stars dontcare and parking yes (fallback). Turn 6 sets bookpeople 5, bookstay 3, bookday sunday. Turn 10 accepts gonville hotel, same parameters kept. Area not stated, so null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 707,
+  "out": 204,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000317,
+ "latency_ms": 1621
+}

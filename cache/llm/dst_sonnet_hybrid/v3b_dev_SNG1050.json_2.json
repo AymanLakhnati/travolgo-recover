@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Cityroomz, so name is cityroomz. Turn 2 gives 4 nights starting Tuesday for 6 people. The word 'hotel' there is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 names Cityroomz, so name is cityroomz. Turn 2 gives 4 nights starting Tuesday for 6 people. The word 'hotel' there is generic, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "cityroomz",
+  "bookday": "tuesday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Cityroomz, so name is cityroomz. Turn 2 gives 4 nights starting Tuesday for 6 people. The word 'hotel' there is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"cityroomz\",\"bookday\":\"tuesday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 152,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002314,
+ "latency_ms": 2063
+}

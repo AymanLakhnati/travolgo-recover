@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set stars 4 and internet yes; turn 2 set east and moderate; turn 4 set parking dontcare; turn 6 accepted carolina bed and breakfast; turn 8 set wednesday and 5 people; latest turn changed stay to 1 night.\", \"area\": \"east\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": \"dontcare\", \"internet\": \"yes\", \"name\": \"carolina bed and breakfast\", \"bookday\": \"wednesday\", \"bookpeople\": \"5\", \"bookstay\": \"1\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and internet yes; turn 2 set east and moderate; turn 4 set parking dontcare; turn 6 accepted carolina bed and breakfast; turn 8 set wednesday and 5 people; latest turn changed stay to 1 night.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQS3QgKEAgkGAI4AUIIdGhpbmtpbmcSDFAtR7SIM9CExwtDPhoMstwCVwf24SoK4PkDIjDo/7bbhp3vm+1YW0VmWdG1qYRPCKPrJU8NNBbygQhL4pF++ObshkznriHcklIUISYq+gejy/EQmlUnJxPu6vlJrPiDV8xyzdDs8YuTrlI/uf4TO9wMDt6qJleoiU9qGQ0QZE3pPQAokjw+Q9Jmw6mdpfd507yxc883OprROejSsdRFLoZHEGLf1oZQ5NwDnPAUMAiGQSq3loFOsGtqhkd26hNdwjoUwxORuK3lJYwjMHQipNMRPvOsXccPoxD3wTTczs1F6uk57D/oVl4lqcU1Fb8STiqeBFOvMwXuiWisyxJb6P+t0GNwMaat7O+mboqcwACytKFfz4GlXyX0uonphIMLtjh87flSXUvle5/1ANHNeLrLpMWeJE8LthyJmgdIea886KkvLLBXFxNkLd9gJV7Z55zZDrU5PpzxC/2rT6hq8SfoytoGbDxSRKCoQQR1YeuKTPqBGtdKR8IYG3703bPjKFlqu2x26Qj7qZQby16W7okZKO0Be1bJsMmk6FaPLQ1tZoMh1caPWdae1xIaPMPV2lniVMPyagkJRK4COyE2oUUA291nrcOJwtUE7ufYboaQmLygiQMKR+qfXcZ9uzacZvRUI2F/9ruRU3N7DG9P6mo2x1SFvJLlwnHxne4++k5x9nRTkgWJGco3lbxEMmHMzqxlGa9ZMb9igj3L4KB43F0gwQwn1Oc1jOgIzhTtqTSIF9NeAIZyRHE7Y7GtBfy5p4LzqLBKTEZ2GCVvV8IF9zt/fg/F3Yej0BWlxOB+B6pn/SSSpPa0VMWbQjzTBZBCaRijCQCsoVqEMtePirv+VII7BbIhuZCSW8AHm4jYpO8R2zr11cJqfUEUafd1Cvrf26zWcESuDr02nyuTJolgMK7t5Y6cFf0Vk+qO2LoCVKzqO21jjkp0YUiFmipw9ENmEgZw/rO3jD9x3/ZFEiDVkpiU4TGOo022ZT/zA2GxqdwDtUEinWTE8iW51oRThpES516YjODsCcFCThEqXV/9hDFZShPdnNInwUvrYHEUBIGEnm9zVv1Qhgr2Q5jy3CiQ2+xN5agfZvecknbjtqWy4DVTOAOvy4a/VtQ6eqYjkul7NlTNH5yW9xgik2j+Bxeyt0sTZlt3QhW+V2F6hub/rT+Z+b0PrO2tRtgadNnjHAwl+OBWxc1VHuK0FL1OqmdPSQirWzqN4gUOpon7jKiNp7xxuJTnSZI3ejIBS1uGVUqHl7g96J7NeZBSGDd61U1WwfBbL0brrAo95Vq/zRWQJSw0lLj9QQEAEiRbXYyejPNwj+E9TO97uMMA/FliTepRSl/9+NGUMeJpg2HZ3CZTpMiJR8eG1OAQo5tj103YvKhJwFgLSl9zmM/MdOvqFNZdWxhVN40pZnttgtlxSJX3O5z62GOgAppRNt7WpHHvmtN/BQEExbBw1OJFGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set stars 4 and internet yes; turn 2 set east and moderate; turn 4 set parking dontcare; turn 6 accepted carolina bed and breakfast; turn 8 set wednesday and 5 people; latest turn changed stay to 1 night.\", \"area\": \"east\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": \"dontcare\", \"internet\": \"yes\", \"name\": \"carolina bed and breakfast\", \"bookday\": \"wednesday\", \"bookpeople\": \"5\", \"bookstay\": \"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 703,
+  "out": 402,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000415,
+ "latency_ms": 2146
+}

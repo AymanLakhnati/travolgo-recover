@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set stars 3 and area south. Turn 4 set price expensive. The user said yes to the Lensfield Hotel and gave Tuesday, 3 nights and 1 guest. The final cancellation does not clear the slots.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 1 set stars 3 and area south. Turn 4 set price expensive. The user said yes to the Lensfield Hotel and gave Tuesday, 3 nights and 1 guest. The final cancellation does not clear the slots.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSvwcKEAgkGAI4AUIIdGhpbmtpbmcSDKQh7BJzj1GRGx1bhhoMUxN4MgMZqShIzngKIjBTzt95ieC2wZGiFzftrlyzY+OwNQdW5N8uKpemnRWIoLCdta9NroQs/plonXzw+50q3AZ9hbqsI6KBPZRAV7mOLEZ/lc8dfhmojH7JQZeRRjTDuPCkiFOFfDawwT1ryREE886QfCFH5dJBPCCV2ZIDqhinwlmp9tyi+wGJD/dslXmaj81M4w0y9Z8oSKEVl+/V/E/faJqKUxIBw5dAQFrM4eZqMrSAnOfIWE540MyclMrAl3dUoi0RFvcvNVzlM9aynuk2QJTuVDe14sQrKaLvWsnRP76WtMjRR/ze1P2R/+YXLLCrNWDnm0JwWtqxmYJf3f6iwdBSqFP9Z+mM1v3x0GIBVHXFZ8xINIxOSHVR9/uc8jOCcYxgtfEsKtB7/2YOTVhhr+v0xkU26fCKL9YTIguSl/wRKoVYl13u7t3owDS9p86bP6LmlxS4o/B2tutKbJMnRk15h6PBBPCjh9KmvKtDWlitnCA9TP5NHYk9+WMX0Z/gDXcam3wT/8t9HHpb6ez/hlOcBxWG9tN2VWNQsWX0sCZS4yTdkWe4Kweu1on8K9wgum6f3F9ltwTaOjvedBblKg821auBqLb/3O63kYmf1/UZXzHv9znDQLZFWUtJDiQYjUnpMl1erpyIbr1FSL7RRV18NJoZzFWZxVH4kSb5k4Bjg+DSFSUwgW3wTPpjv/z5ZYV5fqvM2hqRGUIf2AZ4SQv6kuB5mYWLZijut0JF5Xj6PaXAHRWKvIGFc9RvzhKlUBhYmbiJB8Q30xKZu92PGnQmXyLXoiDNx91nMYd8E0p3d9pwVzzzZCv+Z4bZJxHW/sopl2bq6zwRkmJmzGuRU8mbo90CMGmJZMVxTQQqsvof80gkwYJGNfNlZZ2/hFIovj5L2WhWu0dpjiX7Zk5IQQSzy7EsBfsituVG5PYx6bn0z1HQhuXZdgJQ33WGcS5EGhaq16CmDCOAeOxZsGSp0hXTUO0eWYDtof3HDCY4sXSsvtvI9Ge2aD0Q6w7Vnzjf8rMdZdleeW56B+Gvv2EzJxYHxQp/ZZ9ITLD5B9dSH9asoV+ZTmr8aambvcNJO1OottJdH/1AFssafQe06jdY6ScMJ1AHnnmz4ZrUvGeO1QluEKnAxyQZVXvNmXk1Vm/5kRIvGVrhjN3AcHiv7bc8I6EOtl8eS8ltAHEz/fhp+dMaBEMDFplwAdv5GOtLx07bWsJpcVmnzpQdmRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 set stars 3 and area south. Turn 4 set price expensive. The user said yes to the Lensfield Hotel and gave Tuesday, 3 nights and 1 guest. The final cancellation does not clear the slots.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 708,
+  "out": 293,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00462,
+ "latency_ms": 4670
+}

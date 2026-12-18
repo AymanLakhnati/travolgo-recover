@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer declined the booking offer, asked for the hotel's phone number instead, and after the bot retracted that number said they weren't comfortable booking and would find the contact details themselves.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer declined the booking offer, asked for the hotel's phone number instead, and after the bot retracted that number said they weren't comfortable booking and would find the contact details themselves."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer declined the booking offer, asked for the hotel's phone number instead, and after the bot retracted that number said they weren't comfortable booking and would find the contact details themselves.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 927,
+  "out": 75,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005208,
+ "latency_ms": 1551
+}

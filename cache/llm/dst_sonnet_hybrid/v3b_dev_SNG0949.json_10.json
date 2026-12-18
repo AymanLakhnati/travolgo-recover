@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse and east. Price flipped to cheap, expensive, then finally cheap at turn 8, where the user also named Autumn House. Turn 10 asked about free parking and wifi.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse and east. Price flipped to cheap, expensive, then finally cheap at turn 8, where the user also named Autumn House. Turn 10 asked about free parking and wifi.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse and east. Price flipped to cheap, expensive, then finally cheap at turn 8, where the user also named Autumn House. Turn 10 asked about free parking and wifi.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 643,
+  "out": 155,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00311,
+ "latency_ms": 2105
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named a and b guest house; system-volunteered area/price not user constraints; address request adds nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 named a and b guest house; system-volunteered area/price not user constraints; address request adds nothing.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named a and b guest house; system-volunteered area/price not user constraints; address request adds nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 136,
+  "out": 117,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003431,
+ "latency_ms": 2282
+}

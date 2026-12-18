@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named kirkwood house; turn 2 gave 2 people, 5 nights, Friday. Final turn adds nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 named kirkwood house; turn 2 gave 2 people, 5 nights, Friday. Final turn adds nothing.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named kirkwood house; turn 2 gave 2 people, 5 nights, Friday. Final turn adds nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 349,
+  "out": 129,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006854,
+ "latency_ms": 2248
+}

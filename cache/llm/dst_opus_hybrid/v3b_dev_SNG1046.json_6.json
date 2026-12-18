@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 set stars 3, internet yes; turn2 type hotel; turn4 bookstay 2, monday, 3 people; 'No preference' area not named so null; turn6 accepted Gonville Hotel booking.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn0 set stars 3, internet yes; turn2 type hotel; turn4 bookstay 2, monday, 3 people; 'No preference' area not named so null; turn6 accepted Gonville Hotel booking.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "monday",
+  "bookpeople": "3",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 set stars 3, internet yes; turn2 type hotel; turn4 bookstay 2, monday, 3 people; 'No preference' area not named so null; turn6 accepted Gonville Hotel booking.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 597,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006135,
+ "latency_ms": 2227
+}

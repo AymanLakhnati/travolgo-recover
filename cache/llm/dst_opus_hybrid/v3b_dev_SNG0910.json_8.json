@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 parking yes; turn 2 area dontcare, price moderate; turn 6 stars 4; turn 8 booking Wednesday, 4 nights, 4 people. User only implicitly accepted guesthouses, so type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 parking yes; turn 2 area dontcare, price moderate; turn 6 stars 4; turn 8 booking Wednesday, 4 nights, 4 people. User only implicitly accepted guesthouses, so type stays null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSpQkKEAgkGAI4AUIIdGhpbmtpbmcSDGAAUmAz9ZdkcUwwrBoMbAob6fE/M5j2y+lPIjDbVZmY1aSEcje01BhnP30vI/GOCLwtcBYbV7XqXKV459WM2aokUsLZUbMOXFsBpJgqwgisEBh8YU0P43LvjWiSD2rP5Q8/O6IECQbS4S7quO7H1YBieFM4hebu4DPoShQXLzyG2L1w7F8dKfMCpOPC/3uHooVpwTVC205+2ktopW45KqZAIECTL97tk6HrHhpNGlMXzpQv4Hg9Yx7+T742Od9d12GhBZfFWdVG3svMj6h9KR/4o3IZI9J7qtScHkS8f/d1X/3TlbIezC26ittG6SmHRyMTzRXokXzUX/cJz7HELWqQ3LjnBsLHNnUFUfiCYjfpuQ/TUpB4SNE53wBAePXYghTqbhbZL7Bbh16UvoIT7cBZzU4z+V/hNYRl5Jj7wL7EHeCYUM7wrR9v55csPxiygd9fDMgy6E1mHn59WQm4rcIoSh2QQSsNORRWJSPpse0p4qEMooYwmGmj1HPWYTcmkJckoSF09g88x/PxtA0v9xHSABBiFITj1ZVkchlB2m626H6g4Co9FC/rgY85R5LUC49apHEQ+4e/qi81nrDpVowFDNvWTsFG9Bu3P3QMG9hTg0jODkBRsC7YBIusWuQuRUtTQL5aheUgOVCLKx/icUunS9/OGJ2PZ2YynXPIy7GXk71ztJsmyPrEcU8gxkIgep1PaSaTARKY+5b4nYDXesu3co6oGs7WbvfsY3RwbSah7AGSj3j2JcvzaxMgM1fiuOht61pmgP4QjHCv0C6Y4o77pG2fzrI7JRLaqfZRBHhd8DNCrWJAPAQ3fcr3RpbfTrEV08K/oxfRNBxHd12OBGNPHcas6eEDZy8/Vsw3YKKjj2iYDlyctqXJHhIoO0aJRaasU5G+ebJZpKY/zbD4XMoWbxTz8WE7m/rb0NxESqrWcMuK22hw2JmskVJTqix6FbVDQtFQPPreD2bvARenDLTRTzYQZXL3lfvE8v28G4UUzI9dJSoc0gk/bYMTXIB03or/OEg1N1uctACmdmW3xQtl9TK+qIfLYuZyalIXvxoQ8DvHskV82qBkzTG1qMM6l8bC0UTQJq5JSp0HcUmRWtsPze2dBhOYp6/JPlYcDZXdT65/NsCj9MqnwqEEeJH4FYh2KB3nwfSZ9lwIPtmrLbMZfNoa4ZWoRtIXiGenM85+p8NVd5tReIrOg0tqTgAtVJ8KLTLf+DeKdpf8gjr+yJBCn2XiZpTeL1vWYy2iX++PLSTfmDTiGkT0amE/VRWAkXt9TPxj2d9Z+rDYJVaGmHonlnrWG9Fr6ZCsGvZWgA7htX1ynE7FK8D5LwsJyjRRi59Et8VWflvIyFNHdCF+pZwxqWdwfDxkMbPhfRFnmrOqJIO9pFRCzkKUNZQQT9HHya+1IWg6m4gFruTlWwZv+xXabE9DnNI4S/ZAr3i50RLFA6+gj+JXQ4Y8hyub37b4c8fKIRyOru4e7w+JSlSuEwYZYOSf13TeLtxDURWRuubXMa1thuus6XCv//83RlXq9Fp4rNyx5a6H7K3F0s17uNJGGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 parking yes; turn 2 area dontcare, price moderate; turn 6 stars 4; turn 8 booking Wednesday, 4 nights, 4 people. User only implicitly accepted guesthouses, so type stays null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 580,
+  "out": 385,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010567,
+ "latency_ms": 4458
+}

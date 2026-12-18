@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh ok, 465 a night is fine actually. Can you book it for 2 people, 3 nights starting friday?\",\"status\":\"booked\"}",
+ "data": {
+  "message": "Oh ok, 465 a night is fine actually. Can you book it for 2 people, 3 nights starting friday?",
+  "status": "booked"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh ok, 465 a night is fine actually. Can you book it for 2 people, 3 nights starting friday?\",\"status\":\"booked\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 391,
+  "out": 53,
+  "cache_read": 852,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002794,
+ "latency_ms": 1397
+}

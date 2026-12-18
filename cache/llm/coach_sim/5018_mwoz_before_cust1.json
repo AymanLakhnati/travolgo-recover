@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Great, thanks for booking it. That's all I need!\",\"status\":\"booked\"}",
+ "data": {
+  "message": "Great, thanks for booking it. That's all I need!",
+  "status": "booked"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Great, thanks for booking it. That's all I need!\",\"status\":\"booked\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 593,
+  "out": 32,
+  "cache_read": 852,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003182,
+ "latency_ms": 1350
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 guesthouse, 3 stars; turn2 wifi; turn4 Hamilton Lodge, 6 people; turn6 2 nights wednesday; turn8 asks another hotel; turn10 area dontcare; system booked Hobsons House, user accepted.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hobsons house\",\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn0 guesthouse, 3 stars; turn2 wifi; turn4 Hamilton Lodge, 6 people; turn6 2 nights wednesday; turn8 asks another hotel; turn10 area dontcare; system booked Hobsons House, user accepted.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hobsons house",
+  "bookday": "wednesday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 guesthouse, 3 stars; turn2 wifi; turn4 Hamilton Lodge, 6 people; turn6 2 nights wednesday; turn8 asks another hotel; turn10 area dontcare; system booked Hobsons House, user accepted.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hobsons house\",\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 721,
+  "out": 185,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007131,
+ "latency_ms": 2387
+}

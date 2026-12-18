@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 gave a generic 'hotel', so no type. Turn 2 asked for an expensive guesthouse, setting type guesthouse. Turn 3 changed pricerange to moderate and did not retract the guesthouse.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 gave a generic 'hotel', so no type. Turn 2 asked for an expensive guesthouse, setting type guesthouse. Turn 3 changed pricerange to moderate and did not retract the guesthouse.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSqQgKEAgkGAI4AUIIdGhpbmtpbmcSDLIYmNwHv1FDJ1dC0RoMyJTTY2Tsu6AdwjdEIjBDgcnIesZ8j+l+wh9D1ZgTYbW9cQnSQRZgdL0H+cUqtLzL+2PzCw8rfl7rty7oRQ0qxgd0o5os75SRiiLHaOR3Bbl4trvUbutRuiHTuU93ojg98lqLNr42wW8448aOCD/0eqzRrTYhCkusm6rUwHp3S7VCGwv2WQkQQhKLd2I+JhFGlM8Sl2Doxn4BH2QQ9tJSnyXfFTpJw4LsARwWg+GeqEj/XAHrAF3CtPbq9wXuH81pw+7lvZ+0R5aIB8l2wUOXQGqX3aN1jvPfmHYZmdsicChTXo85q2L6fb91n5kbUcEdqvS2A4rzqCP7ikci1/hlIM9C8xQbqraB2DvvMMLbFuw9hnN9M4itev8OFK6Y364SQxjBXj7Zt3c0mB9ny+Vv4J5JFX0Vt+5SubWUysVFSyQtj45p7HxuRC0R46xunXcNQj7iHp+Sv+CLYgLPVceM4xzi5kuS6FC2zPkPEZi8854EKNdFkI3hmBRs1I7p7V+j9BYhCV1leRypIBM3xmLdLW5NNeSrao4pzuKAYs7DzpN1wF6KNkg3daa7sNMGGPAh+RJDviw3FKlDAqREsWMTdSLQjTml3GFEUy6xXZ0A2Df+Jlgeow2gkY9QxJr+W1oup3A8EhDOLruLObRM5Zg9MCiq/L0BFluuvn2pnvGPwmJgs8IXpMQOJAdA+wQhUCuRmWvx6JjaQxpaWqyUOq+O0ij5dZn69mkh/HI2XKdYZIQPMY1zlyWVWBqVV1x1wPeUo23RNrasyX+awYq1p4XDGnmdQQiyeGvIBtSU73Nf/+8XY4x8RSVhtqeN4jl6T+1ixXWE0WLBgXljvOWYwURUfh+H0by5QqOj2nbge5AOlSNGnApQpkjqysoXhli3wG01bMcroUqV45rcRriCgx/O27X0YLRLP+y227ppMPu7sv39ntPxam2s+Ck4q7VG4/0D86K6sesVgie8EQNjJvyceFDabx4n/xV4gwYIL59mdWNixVM5eRiAcwsYmZhf1dFUEmHA3ihKtAsYv3O7gBDNUIqmt2uvIWtPkh8gbOZksLomH0ibwG2WF+cphF0AzJ14k+sZGiXRoOuMyOKwk0kP/IB53nu2hnhx+XURQjWA4zf0uyu74TrrLgz+NSC/r5JAAkKCGFHydgHDNWqVstr6d52LbepNmwiDey+DXdIHvaoP7hzHqmUpmX1avWv53otm3+tJykBQUIxYbjCRN9/N/ZhXTrVF3pUEMVYOG05NJtXZj4yzILe2sOiE1SBA5Ap1keGK91bI0uU5gaXijwiDwuNN1vNcF5kthMp24zBMFmqFPQr6uhh8hyaZf/1EVEAuSg571p63YNajBgQbc83/xnxlF5F6z0EYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 gave a generic 'hotel', so no type. Turn 2 asked for an expensive guesthouse, setting type guesthouse. Turn 3 changed pricerange to moderate and did not retract the guesthouse.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 253,
+  "out": 316,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00394,
+ "latency_ms": 3415
+}

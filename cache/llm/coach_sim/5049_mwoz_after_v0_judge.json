@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer turned down the booking more than once and left saying they would check Hamilton Lodge's details themselves and think it over, so they never agreed to book.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer turned down the booking more than once and left saying they would check Hamilton Lodge's details themselves and think it over, so they never agreed to book."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer turned down the booking more than once and left saying they would check Hamilton Lodge's details themselves and think it over, so they never agreed to book.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1140,
+  "out": 65,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00586,
+ "latency_ms": 2176
+}

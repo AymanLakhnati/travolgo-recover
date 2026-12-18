@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 4 star guesthouse. Turn 1: area dontcare, free parking. Turn 2: accepted allenbell, 7 people, 4 nights, Tuesday. Last turn adds nothing. Rule state is supported.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0: 4 star guesthouse. Turn 1: area dontcare, free parking. Turn 2: accepted allenbell, 7 people, 4 nights, Tuesday. Last turn adds nothing. Rule state is supported.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: 4 star guesthouse. Turn 1: area dontcare, free parking. Turn 2: accepted allenbell, 7 people, 4 nights, Tuesday. Last turn adds nothing. Rule state is supported.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 587,
+  "out": 172,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003168,
+ "latency_ms": 3564
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 parking/internet yes; turn2 cheap; turn4 area dontcare, monday; turn8 me and a friend -> 2 people (rules missed); last turn 3 nights, name alexander b&b.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 parking/internet yes; turn2 cheap; turn4 area dontcare, monday; turn8 me and a friend -> 2 people (rules missed); last turn 3 nights, name alexander b&b.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 parking/internet yes; turn2 cheap; turn4 area dontcare, monday; turn8 me and a friend -> 2 people (rules missed); last turn 3 nights, name alexander b&b.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 608,
+  "out": 166,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006299,
+ "latency_ms": 2328
+}

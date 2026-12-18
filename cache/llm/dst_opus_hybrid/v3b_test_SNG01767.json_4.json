@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north and type guesthouse; turn 2 set pricerange dontcare and stars 4; latest turn reconfirms 4 stars. Rule state kept as is.\",\"area\":\"north\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area north and type guesthouse; turn 2 set pricerange dontcare and stars 4; latest turn reconfirms 4 stars. Rule state kept as is.",
+  "area": "north",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north and type guesthouse; turn 2 set pricerange dontcare and stars 4; latest turn reconfirms 4 stars. Rule state kept as is.\",\"area\":\"north\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 299,
+  "out": 143,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004603,
+ "latency_ms": 2045
+}

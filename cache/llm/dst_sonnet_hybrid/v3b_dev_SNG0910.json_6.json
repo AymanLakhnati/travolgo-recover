@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set parking yes. Turn 2 set area dontcare and pricerange moderate. Turn 3 asked about 4 stars; turn 4 confirmed four stars, moderate, parking. Type stays null since 'hotel' is generic.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set parking yes. Turn 2 set area dontcare and pricerange moderate. Turn 3 asked about 4 stars; turn 4 confirmed four stars, moderate, parking. Type stays null since 'hotel' is generic.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set parking yes. Turn 2 set area dontcare and pricerange moderate. Turn 3 asked about 4 stars; turn 4 confirmed four stars, moderate, parking. Type stays null since 'hotel' is generic.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 391,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002706,
+ "latency_ms": 2148
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state supported: wifi turn0, cheap turn2, parking turn4, hotel preference turn4 overridden by 'type does not matter' turn10, area dontcare turn12, 3 nights Sunday turn6, 4 people turn14, Alexander booked.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"dontcare\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"sunday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Rule state supported: wifi turn0, cheap turn2, parking turn4, hotel preference turn4 overridden by 'type does not matter' turn10, area dontcare turn12, 3 nights Sunday turn6, 4 people turn14, Alexander booked.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "dontcare",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "sunday",
+  "bookpeople": "4",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state supported: wifi turn0, cheap turn2, parking turn4, hotel preference turn4 overridden by 'type does not matter' turn10, area dontcare turn12, 3 nights Sunday turn6, 4 people turn14, Alexander booked.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"dontcare\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"sunday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 847,
+  "out": 187,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007675,
+ "latency_ms": 2635
+}

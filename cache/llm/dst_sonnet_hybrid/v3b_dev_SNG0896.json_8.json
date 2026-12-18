@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: wifi (internet yes), east. Turn 2: cheaper (cheap). Turn 3: asks about parking (yes). Turn 5-6: asks about the recommended guesthouse, Autumn House, so type guesthouse and name autumn house. Stars only asked, not specified.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: wifi (internet yes), east. Turn 2: cheaper (cheap). Turn 3: asks about parking (yes). Turn 5-6: asks about the recommended guesthouse, Autumn House, so type guesthouse and name autumn house. Stars only asked, not specified.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: wifi (internet yes), east. Turn 2: cheaper (cheap). Turn 3: asks about parking (yes). Turn 5-6: asks about the recommended guesthouse, Autumn House, so type guesthouse and name autumn house. Stars only asked, not specified.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 492,
+  "out": 185,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003108,
+ "latency_ms": 2855
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named limehouse; turn 2 gave 8 people, 2 nights, Tuesday. Final turn adds nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 named limehouse; turn 2 gave 8 people, 2 nights, Tuesday. Final turn adds nothing.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "limehouse",
+  "bookday": "tuesday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named limehouse; turn 2 gave 8 people, 2 nights, Tuesday. Final turn adds nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"limehouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 320,
+  "out": 129,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004407,
+ "latency_ms": 1999
+}

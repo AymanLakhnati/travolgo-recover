@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd also like the price range please.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for the price and got only a vague 'cheap' label with no actual rate, then left without booking a guesthouse they seemed to like.\",\"reasoning_steps\":[\"Customer wanted a 0-star guesthouse on the north side; no dates or guest count given.\",\"Bot found City Centre North B and B and offered to book.\",\"Customer asked for the price; the bot only said 'cheap' and quoted no rate.\",\"With no price or booking detail, the customer politely closed; there was no price objection or misunderstanding.\",\"No nightly price, dates or stay length were given, so estimated lost revenue is 0 MAD.\",\"Moderate recoverability: no objection was raised, but intent to book was never shown.\"]}",
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd also like the price range please.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for the price and got only a vague 'cheap' label with no actual rate, then left without booking a guesthouse they seemed to like.\",\"reasoning_steps\":[\"Customer wanted a 0-star guesthouse on the north side; no dates or guest count given.\",\"Bot found City Centre North B and B and offered to book.\",\"Customer asked for the price; the bot only said 'cheap' and quoted no rate.\",\"With no price or booking detail, the customer politely closed; there was no price objection or misunderstanding.\",\"No nightly price, dates or stay length were given, so estimated lost revenue is 0 AED.\",\"Moderate recoverability: no objection was raised, but intent to book was never shown.\"]}",
  "data": {
   "drop_turn": 6,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "Bot found City Centre North B and B and offered to book.",
    "Customer asked for the price; the bot only said 'cheap' and quoted no rate.",
    "With no price or booking detail, the customer politely closed; there was no price objection or misunderstanding.",
-   "No nightly price, dates or stay length were given, so estimated lost revenue is 0 MAD.",
+   "No nightly price, dates or stay length were given, so estimated lost revenue is 0 AED.",
    "Moderate recoverability: no objection was raised, but intent to book was never shown."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd also like the price range please.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for the price and got only a vague 'cheap' label with no actual rate, then left without booking a guesthouse they seemed to like.\",\"reasoning_steps\":[\"Customer wanted a 0-star guesthouse on the north side; no dates or guest count given.\",\"Bot found City Centre North B and B and offered to book.\",\"Customer asked for the price; the bot only said 'cheap' and quoted no rate.\",\"With no price or booking detail, the customer politely closed; there was no price objection or misunderstanding.\",\"No nightly price, dates or stay length were given, so estimated lost revenue is 0 MAD.\",\"Moderate recoverability: no objection was raised, but intent to book was never shown.\"]}",
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I'd also like the price range please.\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for the price and got only a vague 'cheap' label with no actual rate, then left without booking a guesthouse they seemed to like.\",\"reasoning_steps\":[\"Customer wanted a 0-star guesthouse on the north side; no dates or guest count given.\",\"Bot found City Centre North B and B and offered to book.\",\"Customer asked for the price; the bot only said 'cheap' and quoted no rate.\",\"With no price or booking detail, the customer politely closed; there was no price objection or misunderstanding.\",\"No nightly price, dates or stay length were given, so estimated lost revenue is 0 AED.\",\"Moderate recoverability: no objection was raised, but intent to book was never shown.\"]}",
    "type": "text"
   }
  ],

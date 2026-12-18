@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 2, moderate price, and 'the hotel should...' implies type hotel. Turn 1 states no preference between the two options, so no name is set.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 2, moderate price, and 'the hotel should...' implies type hotel. Turn 1 states no preference between the two options, so no name is set.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShwYKEAgkGAI4AUIIdGhpbmtpbmcSDBZ6xLvHSE23CgMd6hoMEHUKHZolR9ZivdS4IjDn7GuHULJxE5fwKbn8Ms9TKNor8xwrq4Uut0WAmMAv4ZX0dUjfYIHx7KU+cYJlm8sqpAU9W/jJZUfg80lDHRDMgIc81IhYi2gdxqUNhmV3Fn16Qs/LwzGzi3lEBzOUBwSg2eA8IUW+kSiO7HQkXeuBjSywUnpn4tyieX4MzFXNjVBJ89j1Ftq1HzO2L3buruDlf8dENe2mnmg/kCwlzzX6hKCh6rWmrltbmG35VWyt0eE1OgAHmH5D3LFQ5OqPeHPunNo7btDhlMz0B58XAp8EqK9trkYM4Tsr4SL9yS4XwwcekcZIndSQ89CF4CSD2VurFsiAbsHWxpCpoY67HNU9D4DGTKyt0f8zfmouNyD++89sZit1qH3Jfg6zdoKPaZH3XWOaOXwWfnRb523HiXJO96GVqVA479mflTLfKw2PQt6wyw0CCYU/uTEDUXt5CjSzct9PLZRvifO9LVBt+6Tq9MPVgX803HRi48iWyRbq0NJIaE4mc0I+qx/j9/LL5KnwNV4I/wAtVmqyl54GmCQqMq8/SSBm4cosm2R0RS5VnH40hcZligyUgln7bOg1Pf/+KAsZ86axPcYGruagm5CL5wgACIb4B5UflqO7gFPYZytMHEPk/8jfIFl12Sa+dlXvd00qiL2wDY11VulHzUGT4rnJYi5hiSlNS5YB0aHGnx1/UaxST39TEb+Oz2935pUVfJ/J2DBkdHbITE7NvilJTNsqrq1P8nU/5v3f4npDzNSAL6FCWGGIAqIqq3/WaQjAPSjxdcg6zKHlvTqaj2smKYffzn6HjNR2vHVBSai3lObVWmtL0AjsC8tuEAQSs8Yz9r1Jh5Awf2svR+f4bZisIYeE6aFhZwXMwFMYw8xXjsua0JFdIYV+oWPNqCkdHqxbwZOfxWvKM5vPgMkQ1sKfW/KIGZENXcfSaFemhNs1bQ9QA4rTteyKw/NR1eP0/d0g7NpkWtBgGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 2, moderate price, and 'the hotel should...' implies type hotel. Turn 1 states no preference between the two options, so no name is set.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 244,
+  "out": 189,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005303,
+ "latency_ms": 2509
+}

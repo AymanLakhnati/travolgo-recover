@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 guesthouse, parking; turn2 stars 4, wifi, area 'No' bare so null; turn4 name, people 2, Thursday; turn6 stay changed to 2.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn0 guesthouse, parking; turn2 stars 4, wifi, area 'No' bare so null; turn4 name, people 2, Thursday; turn6 stay changed to 2.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 guesthouse, parking; turn2 stars 4, wifi, area 'No' bare so null; turn4 name, people 2, Thursday; turn6 stay changed to 2.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 575,
+  "out": 158,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006007,
+ "latency_ms": 2201
+}

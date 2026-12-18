@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"T2 set cheap, 4 stars; T4 parking yes; T6 chose 'the hotel' (type hotel) with tuesday, 5 nights, 2 people; system booked Autumn House, which the user accepted, so it becomes the name.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "T2 set cheap, 4 stars; T4 parking yes; T6 chose 'the hotel' (type hotel) with tuesday, 5 nights, 2 people; system booked Autumn House, which the user accepted, so it becomes the name.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "autumn house",
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS7AgKEAgkGAI4AUIIdGhpbmtpbmcSDMiojZY8gJTGGoIriBoMrxc/iGKmkPlY+6VCIjDF0mji7SQEtMbyZ5Quzk8xOuIt58sD0uW/FXby+gf5kciZDIcfUzsmPq/wIp+lpsAqiQhTvF33k0P0kHqqUfzS00ZR5JIcsa8VEEu8Qsg8IojX40C+MEKg4Hxi5qWJVYPXRP4oKOvThPWHVMBw4lvCTfolMBRvnk0lH1gNXz+hGLBoM2m+zCq7qz4LUhyzCRcY8leDD0jK/nXemEZ9a+6jKFdbx896DoiowwvwLxhJtwzr+q04e5qJFuI12jJvwiK4bOXN78MdLspJUra7m3ioAdyu7CJIFlIulbiZ8koWSoVocQFULHWpD4Om9Kr9DI4Rol/GQAIRduahisyLch5J3CMIR1NV0Uv6QO57R6FzXagZ/wV+O6hW5xC6dJ02NKVgNdhhNG2/wNCF7gGATpZ/yBzQiEQtAu1r6xHRnDcOTFMEOO+xLEBRUjUTRUG4EpqD5AYDnjZO5MqYkudNOs67mX2e1mmVhCy+DqUe1PVLYy6OF9uDas+fXfm61NrNmEmszkVtKy7Egi3SDMzCJGpm3j/VC3z3xRQJ2LJZ4aH/PNIFRxYNtaByTIKdrKfXsZq171LC1YHUmv4Gc+q+SwpFSFUtYP/rDHMq2VXKa09DmMvlCvj0iu+xfFeTg0Hb6fibM+jictT8/PWY1bK8iOKZ55rZYaRXE7f/JJeAO2+RRR8BWMX88zsuf4gjoLKHruhGhPkPVqlczDxB8+3nNC/Qg6zMN+pHUcGGH7CaB/QbfElm7YC2272yPbTNb8BuZzTq8Wg7ynYmkqGvpu4z/IVAf9ps40NgEvRST/MmnKuZocdjINvgwZtt/rD1xdO8BrqiYVQWftxNffN0O9v3kp/J0WbEdPjupF5O6uHieOBkEzVcCT5H8J2ewKX3nGNAGyodkSNtHb0RyWfbjenOlpUdfxStVzKb0vvR0cUu6gnVUbkb3Z7aRWm+DpKQUdCaNaIGYXLlCNk6qCOx+T8ZF/grmpzIDA4sWZEloLzUTgKicqm8UTs3ssk949z/Muitu1LryY27w1+RL2metkx9jkCnvrUQ8xGm4ysTPlXL4iIpWEBulP/erxvhKcMwsu0HUzsgnpYjuS0k4b1tRcNDsSky2klmmuokzvRs8wDOLnUWso2oLh8Lxbk+kSz6BV9LhG7TG4vYylTzojbKiO2hDr89CSsGBxRsq7hYlLU1a9Num3YmkzF9NU2IZ1xUOA5fmALVPEZFDR78iSB89i6tvyQL+xEhJlTX8ATE2Uaak3g7b4TvuNtiBFF9FTAalPtwpP/I1TgW8T0H26QIKM+Hl34HYNu7+xy3UJZ10hg+gbFEX/vk3Zm0APtdAvoeYOaXgedESkyxi8ovKO+FMTfD4Awo9uBrVkS8ply1zeIrPkoRKY0ub1CDrVchAKlVPdf2hmRa+KUfhyjiLPUqhpO4FoPH2zme8DHfZC+yM4b9GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"T2 set cheap, 4 stars; T4 parking yes; T6 chose 'the hotel' (type hotel) with tuesday, 5 nights, 2 people; system booked Autumn House, which the user accepted, so it becomes the name.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"autumn house\",\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 598,
+  "out": 374,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01275,
+ "latency_ms": 3916
+}

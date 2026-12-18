@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north, cheap, type hotel ('the hotel should be'). Turn 2's bare 'don't care' leaves stars null. Turn 4 accepted Worth House. Turn 6 set 1 person, sunday, 1 night.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north, cheap, type hotel ('the hotel should be'). Turn 2's bare 'don't care' leaves stars null. Turn 4 accepted Worth House. Turn 6 set 1 person, sunday, 1 night.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "worth house",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQS+wYKEAgkGAI4AUIIdGhpbmtpbmcSDBF/WXZoL/0I52qdPRoMgctgFz6TcnDDrLl+IjCyazrwd/8i1p1s6BLp5fDVw3lX0C20XNkW1sRzzHuQITrZx8aG9m3eTEAGJIWXrGIqmAZG/n1ORg01dHx0KphgbauOiJD/g2pcTVmyybLXnqGqs81P9qKDlzD3SlBqBFFEIKs6i25HwhoihDxHZuNgaaqZOJxSRUijjoOmxsm4B2eHGk0t3DY2hFlBf5b0L0ebN6lZzMVlmqpzeY/AsSoKMkS9H4+JuVgEHYRm2r6NYsJtxsrTW5kI7VlfgscEwdEyrtCnpJojcsMS0pZYKeG3vUuh22KInrNDK/OaNKvOPFy7K5K7aS4upiiEJHQQjXbOwsVtR6TwbwtPGXd6+DV4coUrTpR/7kWOibrigWVUuj7mv111/GLfJVk1oHbYqfjrosFDMYVxudesSGdPvR+KhKJ6gM71e5WlK9puPhJAA20Vft5fZpm6DOV4wCC3ihxrx97SbL8wa8SGNKEVvUfE+8GCO+tN7o7qLelWUWCo51gOZ143ZNqmm1w2DtCiECZUJrg9bgaTzqCfpx5iZe61eUEpZpjQkgfPHXhtjarOUB9e7+WMKAGD8RdYnov3R/c3UWOnLlE9AMKOunF+jolf2YLO0AUGZ0fS31aC/yFlw+DcfREMHi8Kui/VCFEH/Cl3L3GfVdDqLbVr3SQNHCzCNm7YDoYvyEC8lmYtsp3lWya9/OdoJ019FVK+sVKL0cMvaALYHUV3p8QUTVK8uVdFfUMs1AouIyyCZnyg8+nkiUDcycF+8MrX3n7SHpp0TRF3+V7nNtQRzZr/tWvC1JIX76L6uMgY8DwU3hb19ytpsQpeg/07sX+SLpveVhuR6UQPF817GAQ2C/EANGVBVuaZ6G6nkYlbDYe6PY6ie00ySYlKG+H1EqNtKBA8jc4wMkNatpWHt4eVgW8QbjGAS+kCJ2G15QX9kcr9ZnhkEqRr4urf7P7WDgG56+0bFgnoo3yQp9SyDNPwm5qVq59o3PXEYeYEPoyARKUPjBBXslyNjL6Y5/S+kqTwhdzwe1ZQsg50saa1U2b7rh5jUhZwQfWSaT23RX4lT2Dl/bsqsIFjyhr18gryBVZItAp+C1LiU2zgtkI201kDcu+8QVWqC9Ynof5+Lw+xJhKP+fsYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north, cheap, type hotel ('the hotel should be'). Turn 2's bare 'don't care' leaves stars null. Turn 4 accepted Worth House. Turn 6 set 1 person, sunday, 1 night.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 462,
+  "out": 266,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007715,
+ "latency_ms": 3390
+}

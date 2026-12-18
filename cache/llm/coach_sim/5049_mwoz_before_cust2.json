@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok fair enough, I'll check the wifi with them. It's still a proper hotel and the price is good so let's go ahead. Check in Friday, 2 people, 3 nights please.\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "Ok fair enough, I'll check the wifi with them. It's still a proper hotel and the price is good so let's go ahead. Check in Friday, 2 people, 3 nights please.",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok fair enough, I'll check the wifi with them. It's still a proper hotel and the price is good so let's go ahead. Check in Friday, 2 people, 3 nights please.\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1255,
+  "out": 76,
+  "cache_read": 1093,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006759,
+ "latency_ms": 1797
+}

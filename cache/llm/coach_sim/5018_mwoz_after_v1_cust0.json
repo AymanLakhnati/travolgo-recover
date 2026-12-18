@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok thanks, 465 per night works for me. Can you book it for 2 people, 3 nights starting Friday?\",\"status\":\"continuing\"}",
+ "data": {
+  "message": "Ok thanks, 465 per night works for me. Can you book it for 2 people, 3 nights starting Friday?",
+  "status": "continuing"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok thanks, 465 per night works for me. Can you book it for 2 people, 3 nights starting Friday?\",\"status\":\"continuing\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 363,
+  "out": 54,
+  "cache_read": 852,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002702,
+ "latency_ms": 1479
+}

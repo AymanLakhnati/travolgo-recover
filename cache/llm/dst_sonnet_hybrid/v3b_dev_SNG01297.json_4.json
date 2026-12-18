@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes, cheap, and hotel type (\\\"the hotel should include...\\\"). Turn 2 asked about parking, so yes. Turn 4 books the Belfry for 1 person, 2 nights from Friday. The system-stated area west is not a user constraint.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes, cheap, and hotel type (\"the hotel should include...\"). Turn 2 asked about parking, so yes. Turn 4 books the Belfry for 1 person, 2 nights from Friday. The system-stated area west is not a user constraint.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSywcKEAgkGAI4AUIIdGhpbmtpbmcSDIMkWkujjwY4iK/7IRoM2rvhs0Y6d4m3Tz/HIjC3teRifyAIAVrJAfs61JBwhli+Kbaxw3x0P/WHzpch5HsqVlVdKKnnDl6teAaKpoMq6AYVw4YcyeRYEz2sXdEyhMIG+leMc9oLgXG4XE+DRKMITSaQNZNMdnCHh/ys3b1g5/pKm8U3akaBdb47bPCbHqMl7VX8y/ccveTQhcA57P4T/udDcv2NX6Vv3gQg0txlUBIw4kLT4GbeqoY1v5yU7Ewbbig374bgHAGSrJGf58PRiqx7RCvHvuixQVCKeHHMFpi6WMTV3qBwHbqS2lsgw2E8KW4kb2kyKXtAUQDpF5IMnkhdC0MblbdZRnTxUPzMVaeegufYAJb+uyzNd1432Nk3PlKH4pljxHj/XdukDL8F3fkoBNLD+jteMbRbabg1fBnwxsFJtbbN7edhmKcJK1vLJKur0jfJZcO90qtGMT9acEbtSfUWGWk6WM2Ch7+DnvduGV5z7GSO6UGkgLeVjj8/9ku0AhfbCZBYCo1DRq5siIemGBM8hvDNCRRI3p1vCHAQo7sRdoD1YRCGwbJ5ZUSHRAro4AQhKzOaIevhGQpMA5lJm2VfE4J5XUVPpZ/zJ07P7HXxwBp5cg3faw64FnOzBbZFwIyMlo1Qjh9G9ySkqDcbFbJTmpS2MyGgpJfTp68jFwRkrejvYb2lyHHblRHX0ovtofy5z/y8D7zJkk81ed3ccsdCaOQYLU5TqHPuuDnubhFdghYohSRM1j38LSjDepvbCu2YdmOo6GB8LJfW+Yi02tvUD3xBFKuhsU+XGOqn76bh4xVjrYcjM3swYQ89b+c2ZRRAsWT5wYNKslpwHGatagNtUN7Nb2a2XT/DmP1sYSsyIjFAnYBNuGrRlsY0HnNeDL8S07Q9H4plYjqQhR7POasrZxX8EbqU9DB8X2UjFfu3kgHCxyQ0vz0UGa5gV2vjRaHw4/ugnuMrKhSIGrPsgufuwA1a1LaQrwUUjm9Vx7my3Z7b9FLztXMbHF3y3cuSH2/e1X1focrjnHh/qzoRJ+Iqa1o4GdY2aoGotLKMURVeF30dncHxFBtTLQ0xjCn6V4VRi8ErNXoJQtEMC91gZC0vV/mWigGjW5bpc690+qWM1T3Pi20lYqsgTp/e6ju/wkvl5O9uY9Wd3kVKJw5Law/bSGtpeQDh+UJvRPSF66dMIC92D5IU5TKkp0p4DdM+qYL9F2itdzaGSeoIa+trfpYKwgwXPNFisVOfgqABccDV3OCUSBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes, cheap, and hotel type (\\\"the hotel should include...\\\"). Turn 2 asked about parking, so yes. Turn 4 books the Belfry for 1 person, 2 nights from Friday. The system-stated area west is not a user constraint.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 457,
+  "out": 310,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004288,
+ "latency_ms": 2864
+}

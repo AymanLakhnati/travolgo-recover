@@ -43,7 +43,7 @@ export default function PricePage() {
 
   return (
     <div data-testid="price">
-      <PageHeader eyebrow={<><Eye className="h-3.5 w-3.5" />Claude vision + tools</>} title="Beat this price" sub="A customer sends a competitor screenshot. Claude vision reads it and we answer with a counter-offer from our own inventory, within a discount cap enforced in code." />
+      <PageHeader eyebrow={<><Eye className="h-3.5 w-3.5" />Claude vision + tools</>} title="Beat this price" sub="A customer sends a competitor screenshot of a Cambridge hotel (in GBP, EUR or AED). Claude vision reads it, converts it to AED, and answers with an honest counter-offer from our MultiWOZ Cambridge inventory, within a discount cap enforced in code." />
       <div className="mb-4 grid grid-cols-1 gap-2 sm:grid-cols-3" data-testid="price-steps">
         {([[Eye, "Read", "Claude vision extracts hotel, dates and price"], [Search, "Match", "Agent searches our inventory and price drops"], [MessageSquareReply, "Counter", "Reply drafted in the customer's language"]] as const).map(([I, t, d], i) => (
           <div key={t} className="flex items-center gap-3 rounded-xl border border-white/[.07] bg-white/[.02] px-3.5 py-2.5">
@@ -135,7 +135,7 @@ export default function PricePage() {
                 {res.offer ? <OfferCard offer={res.offer} /> : <Card className="p-5 text-sm text-muted">No inventory option beats this price.</Card>}
                 {res.alternatives.length > 0 && (
                   <Card><CardHeader title="Other options considered" /><div className="flex flex-wrap gap-2 p-5 pt-3">
-                    {res.alternatives.slice(0, 5).map((a, i) => <Badge key={i} className="text-fg">{String(a.hotel ?? a.name ?? a.hotel_name ?? "Option")}{(a.nightly_mad ?? a.price_mad) != null ? ` · ${fmtMAD(Number(a.nightly_mad ?? a.price_mad))}` : ""}</Badge>)}
+                    {res.alternatives.slice(0, 5).map((a, i) => <Badge key={i} className="text-fg">{String(a.hotel ?? a.name ?? a.hotel_name ?? "Option")}{(a.price_aed_night ?? a.nightly_mad ?? a.price_mad) != null ? ` · ${fmtMAD(Number(a.price_aed_night ?? a.nightly_mad ?? a.price_mad))}` : ""}</Badge>)}
                   </div></Card>
                 )}
                 <Card><CardHeader title="Agent tool trace" /><div className="p-5 pt-4"><ToolTrace steps={res.tool_trace} /></div></Card>

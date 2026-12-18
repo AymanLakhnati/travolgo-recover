@@ -98,13 +98,13 @@ export function SignalsPanel({ signals, activeFlag, onFlag }: { signals?: Signal
   return (
     <Card data-testid="signals-panel" className="overflow-hidden">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-sky-400/[.06] to-transparent" />
-      <CardHeader icon={<Scale />} title="Signals: Claude + rules" sub="Deterministic rules run first, Claude reads the whole chat. Click a flag to find it in the chat."
+      <CardHeader icon={<Scale />} title="Signals: Claude + rules" sub="Deterministic rules run first, Claude reads the whole dialogue. Click a flag to find its turn."
         right={<div className="hidden shrink-0 gap-1 sm:flex"><RulesBadge /><ClaudeBadge /></div>} />
       <div className="relative space-y-4 p-5 pt-4">
         <Verdict s={signals} />
         <div>
           <SectionLabel className="mb-2 flex items-center gap-1.5"><ListChecks className="h-3.5 w-3.5" />Rule flags <span className="num font-normal normal-case tracking-normal text-faint">({signals.flags.length})</span></SectionLabel>
-          {signals.flags.length === 0 ? <p className="text-xs text-muted">No rule fired on this chat.</p> : (
+          {signals.flags.length === 0 ? <p className="text-xs text-muted">No rule fired on this dialogue.</p> : (
             <div className="flex flex-wrap gap-1.5" data-testid="signal-flags">
               {signals.flags.map((f) => <FlagChip key={f.id} f={f} active={active?.id === f.id} onClick={() => onFlag(active?.id === f.id ? null : f)} />)}
             </div>

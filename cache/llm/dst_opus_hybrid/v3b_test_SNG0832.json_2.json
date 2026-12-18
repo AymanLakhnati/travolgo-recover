@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area centre and pricerange cheap; turn 2 added parking yes and stars 0. The system's options were not accepted, so name stays null.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area centre and pricerange cheap; turn 2 added parking yes and stars 0. The system's options were not accepted, so name stays null.",
+  "area": "centre",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "0",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area centre and pricerange cheap; turn 2 added parking yes and stars 0. The system's options were not accepted, so name stays null.\",\"area\":\"centre\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"0\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 267,
+  "out": 130,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004215,
+ "latency_ms": 2383
+}

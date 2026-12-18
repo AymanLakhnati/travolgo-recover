@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south and stars 3 from the user's request; turns 2 and 4 ask whether the place is cheap, so pricerange cheap stays. The hotel is never accepted or booked, so name stays null. Type stays null because 'hotel' was generic.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south and stars 3 from the user's request; turns 2 and 4 ask whether the place is cheap, so pricerange cheap stays. The hotel is never accepted or booked, so name stays null. Type stays null because 'hotel' was generic.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS/AgKEAgkGAI4AUIIdGhpbmtpbmcSDG4GgdBCbV+f6t9HERoMmsSaOGIKuDiJiw+nIjChaIRnRyLqHwpHVTaPGR1DMNia5MOnVLMF3Ew8bQZByeLpIAD6+l6H99vpQavAE9UqmQh8E+9RpLiEECxyguuDMcBx6bvxI9R9oPxRErQpqtpn+7Y3BSRQsh1u4LgOTsPS/AbvO5bz+2ncdFtBmmbsTNwvk5wqQYNa972kqfQUR5ZfnY9jA7daWGRDI2nMR48i/3MfZqVVuv27XYZkbULv+mW/XLIerz8BAH9uOcTQ/jN94t2jX6U9bXsjVvAUQ2zzI9E9wD+NfdUoLujH0cnt7Yvw6q6OWANTV+JtUz7wIgG0LyLglCnA2QNfy1G9zNHyWBw+K6gHxPTH1NNLtGqvwlxNWyt6h0y97vVsM3ew7/ZiJUFWIZYflMiqxiwKOgVHYmf5j9tQUDuavxFQ3DpSfI6kt2OTwhNISPE0/nfml7fagW68shmbNq0TgmbuLEhsAf0uqIJIBiwr0h28xD+k2Id7UNbtE+jIxUP+xoykneTI7O4/Hrg8j4EEHmKuEZ4YVL2fjE/RZGRcIoSmM+V7MZCYmsPd8c6WlkT4XFTKbIRUk7L8X42zgn9Nkb0tRipBd8PbFyyNxxJKFvkeV1tk6LTgaRm+jUxkBpXQ/a8pUi5ijnLWewOHTNXc2d9wXLBF4SE/skyhRFKKBMRWVBFsH0EwFxYbq2HoQEFhkt1HXAXsxt/DhJT9O6Y8toeWmPGSNgugS9EcdI6aU1tLtb/YYnkO8atRpmQEOzjR7NjHOQchmUuidG4e+wP+QvpeXv1xRLa7qlMk4Kvxz5DC0j0zHmEHtecL5fHircy6vijd2WmrC8e1z77+uC1d59IgtvHCahRJTKGO00m7MUjxiqTOhF39tv2WIqeUNEof3ogNhjinfl7Yqkswy7RG3xqnVsx/UP2dUUWBP8FRhToKJh28k8er6bN34+jKbam3PR9FzatLPuxdyzTV67i3+n3qGs1lPUZyV0hS6pyLn8KGHdyJaPKbtT0lEZvaGNLVP1j/K1tXQmtc7eMc8K4gzcsJHLqSxJ2AwEwl+IHCzO+oe+KchbgxFDcRowF+zVz2ZX5k0Na0Ud1pVG4TaUm66frml/ikxZrW7PTvgjIfu5okxh1J4HK66CtiyryFJq2DMY4eGKtu0lHRSXDK4zhtlDAmQlJVF3tTkdBNcADE03+tGKdCP1VKo85p5z63QT6XR/MW/lIYmlJ8J+yY+7H9NNhvKOacgfqG5mXPgFYhPkTpnwNT5KjRHCBdj4cu9dt6N6hLsOgegDC9stjgc/uLecJdbx/et348BNIudykI8hqU+kvUECRpZhYKGAiwOdvfvzDCdBfDGjlEBFmawPoHfjNLyMUfUbXuSTVm4dlTyyKyT/x5bSeAsWyZtF7+fKkmvFumqrZK4TV07OWRcLwBLu6xjjaAig43fyEaMaEPiFdPups+9WOEkA4qXH4QHqIFn4eVK/j0g0MvnL0ETaWZ2hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south and stars 3 from the user's request; turns 2 and 4 ask whether the place is cheap, so pricerange cheap stays. The hotel is never accepted or booked, so name stays null. Type stays null because 'hotel' was generic.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 349,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000344,
+ "latency_ms": 2644
+}

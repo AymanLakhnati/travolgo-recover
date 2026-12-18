@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: area south, internet yes. Turn 2: pricerange cheap. Turn 4: accepted Rosa's, 5 people. Turn 6: thursday, 3 nights. Type is not set because the cheap option was not explicitly chosen as a guesthouse.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0: area south, internet yes. Turn 2: pricerange cheap. Turn 4: accepted Rosa's, 5 people. Turn 6: thursday, 3 nights. Type is not set because the cheap option was not explicitly chosen as a guesthouse.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: area south, internet yes. Turn 2: pricerange cheap. Turn 4: accepted Rosa's, 5 people. Turn 6: thursday, 3 nights. Type is not set because the cheap option was not explicitly chosen as a guesthouse.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 540,
+  "out": 184,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006387,
+ "latency_ms": 3173
+}

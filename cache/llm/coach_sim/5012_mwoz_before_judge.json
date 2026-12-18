@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer explicitly declined to book through the bot, saying they would verify the contact details and arrange things directly with the guesthouse.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer explicitly declined to book through the bot, saying they would verify the contact details and arrange things directly with the guesthouse."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer explicitly declined to book through the bot, saying they would verify the contact details and arrange things directly with the guesthouse.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 786,
+  "out": 59,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004324,
+ "latency_ms": 2014
+}

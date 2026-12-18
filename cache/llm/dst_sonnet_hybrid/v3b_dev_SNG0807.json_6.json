@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: cheap, east. Turn 2: asks about free parking -> yes. Turn 3: 6 people, Thursday, 4 nights; 'hotel' is generic so type null. Allenbell offered and user accepted, so name set.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 1: cheap, east. Turn 2: asks about free parking -> yes. Turn 3: 6 people, Thursday, 4 nights; 'hotel' is generic so type null. Allenbell offered and user accepted, so name set.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "6",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: cheap, east. Turn 2: asks about free parking -> yes. Turn 3: 6 people, Thursday, 4 nights; 'hotel' is generic so type null. Allenbell offered and user accepted, so name set.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"6\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 515,
+  "out": 166,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002964,
+ "latency_ms": 2607
+}

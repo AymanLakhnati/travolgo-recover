@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south, pricerange expensive (hotel generic). Turn 2 accepted Lensfield Hotel booking offer, setting name. No booking details given.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south, pricerange expensive (hotel generic). Turn 2 accepted Lensfield Hotel booking offer, setting name. No booking details given.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south, pricerange expensive (hotel generic). Turn 2 accepted Lensfield Hotel booking offer, setting name. No booking details given.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 262,
+  "out": 140,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004395,
+ "latency_ms": 2204
+}

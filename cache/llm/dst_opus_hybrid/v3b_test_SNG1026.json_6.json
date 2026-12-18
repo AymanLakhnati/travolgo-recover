@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set moderate price and parking; turn 2 asked about wifi and 2 stars (rules missed stars); last turn asks address of Ashley Hotel, so name is set.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set moderate price and parking; turn 2 asked about wifi and 2 stars (rules missed stars); last turn asks address of Ashley Hotel, so name is set.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkAYKEAgkGAI4AUIIdGhpbmtpbmcSDOgjA5UKTztwNmq/XhoMEFwPI//PtglpukvyIjDDazc3svwLtT/ZPSEET59w9FhnjQOEzoTYk6zAaGg1SCMPtXxqnaywBu5uq9+MSXIqrQWGVNTsid1yTduHGSPayrcbetd5ReZhcml6pFNUR2FpuUhfg48tokqxI5po4kqzPY52T1oqTJ8O8v59ZGJAEBM9FR/3wK1BTBhwoZ+PZ0pzvRUrcl6OMRkaYMbSVGTEyyeX1X3KLQq2KXQ68dOPQxN4w+kIa4arJgOwJ//aNjrBSUUzJMN7o1QyugzymMhSTvGWcCFNQP111CjRYIl3CqEgus17lk3BEvPg/FI1OEGFNK3a8uajFP8TzjHFCVO2A3irzdjO059rSwiOD8sph9FiZHWbbbR9sAThATNWHt455nbq3vwNybQLdNs17o7SogYkiYz5LcaZU86uK5ap/bRjlGhMBENFw2qLLgWiauWP6cIV2IMrY6eor+iSNoc28CYSxcXfATZ1W6t7Sv+27fDTARW/9k9gdBB9zyMz+ShlM55Q/cQFprFe/Sfa4L2XmgR33HU8rbXsjHOuR/1s4nvApM0IfBdl3Q7O3tn/jepXWsDNAsj++HeouC5sPnG2JLkTWkQwZt4J7m5Y0zIAV7TYyeagBJBFIhWFfE1Fsz4sFkK7O52YmnfQ5QoxqQCXtQkC4/Z4lPOZCYw6I6/U7kFfmyPhU2qP6vatGep4aEvyasWFxdUXZUl1zvcmvuZQhhJ7cBeb+fjE6u7F2220nPmk1mBu5X5Kre1hfSrgbqbDpruJKAvUedH+Q2Edh+v24TJm94fddxB6tJZJorABHLkZND8ufIKMu2kkbofYQ2kxMkw5lw/DPDWTz/B4GthVAMyM5mi95/oo+ePtok8qwNLwq27T32m9sVZkSg4UJr1nxeJBRSGxIXCX/Fs9AvgfLfeH620aNMVGAxyjwMZpJpuu/oDcYaxUb3TWcftWNYOlvk5yfT2WV6XQTW62rIVexGS3zIt0G3WvylQtGhRiGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set moderate price and parking; turn 2 asked about wifi and 2 stars (rules missed stars); last turn asks address of Ashley Hotel, so name is set.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 413,
+  "out": 209,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006379,
+ "latency_ms": 2639
+}

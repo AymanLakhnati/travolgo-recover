@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: guesthouse, wifi yes. Turn 2: parking yes, stars 4. Rule state confirmed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: guesthouse, wifi yes. Turn 2: parking yes, stars 4. Rule state confirmed.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: guesthouse, wifi yes. Turn 2: parking yes, stars 4. Rule state confirmed.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 247,
+  "out": 124,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004015,
+ "latency_ms": 2019
+}

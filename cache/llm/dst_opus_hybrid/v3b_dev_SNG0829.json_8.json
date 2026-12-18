@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area west, internet yes; turn2 price dontcare, parking yes; turn4 type hotel (chosen over guesthouses); turn6 named Huntingdon Marriott Hotel; last turn declines booking.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 area west, internet yes; turn2 price dontcare, parking yes; turn4 type hotel (chosen over guesthouses); turn6 named Huntingdon Marriott Hotel; last turn declines booking.",
+  "area": "west",
+  "pricerange": "dontcare",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 area west, internet yes; turn2 price dontcare, parking yes; turn4 type hotel (chosen over guesthouses); turn6 named Huntingdon Marriott Hotel; last turn declines booking.\",\"area\":\"west\",\"pricerange\":\"dontcare\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 539,
+  "out": 167,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006043,
+ "latency_ms": 2211
+}

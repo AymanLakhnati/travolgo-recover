@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets pricerange expensive and internet yes from wifi wording. Rule state matches the user's explicit statements; no contradictions. Type, area, and others remain null.\", \"area\": null, \"pricerange\": \"expensive\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive and internet yes from wifi wording. Rule state matches the user's explicit statements; no contradictions. Type, area, and others remain null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets pricerange expensive and internet yes from wifi wording. Rule state matches the user's explicit statements; no contradictions. Type, area, and others remain null.\", \"area\": null, \"pricerange\": \"expensive\", \"type\": null, \"stars\": null, \"parking\": null, \"internet\": \"yes\", \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 113,
+  "out": 140,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000225,
+ "latency_ms": 1218
+}

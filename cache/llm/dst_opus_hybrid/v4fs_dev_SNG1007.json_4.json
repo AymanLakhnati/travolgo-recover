@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 'find a hotel' set type hotel (per examples); turn 2 set cheap and 4 stars, with area unsure so left null; turn 4 set parking yes.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 'find a hotel' set type hotel (per examples); turn 2 set cheap and 4 stars, with area unsure so left null; turn 4 set parking yes.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS2AYKEAgkGAI4AUIIdGhpbmtpbmcSDPDxWS4b3KMu1NyhvBoMVKXjhgkI2b8UfSn+IjAOiUWY8RYecVOQDGPHYgL5uvCwFpMPoYOhOIfyeXYaAeQZRw3Y+p0Qs6dkeHeUVOkq9QUMS+IGNzFS2XhK1myK7dAwlQzXk+btFWthQ6/XFGxcSKV4HRUNjzDEQzErQtq80jPmxaXxu+l0ZUQ7uPY06wTH0UriKCw014trvSx37a5yyxoqQiqD/udd7H9nOGn77hY+iNc7mSM1+vzLVGINuaDG6oLYAPBWR6LQvrv5OyFkf4WhB528O7REgvXoqzYUc7uonUGp5xu59uf45OGCJZX8dM0Ubt6oxh+0lbPK6DQFgnxi4Y+QbS49Ptyur907v3d4VDqUTK6vwt8DPoXJFKsUgFdqC3P6MDlzinOY2mwhp0q43DD3ovpTC3Z61J4fIgbiHIzwfzNyH6Gzq3Q2EpKAhGwEW19hpgkjuqrvuiCigY1TqYA66qF3WMvknR+1m36tk8cn3hufNkOpTVyDkFNWhNMBEGafa6vmUfFO3py9fqNjpmtL+U0PUhGqVPvkaGspzuMIRrx0nAr/Qbco2DH32WN5I6Gzfi4iRPxLjSNMwITG74XHmqMrWilQcAAm4uOhd/0CKnTlVX4pw5NghwEO7EbXJDYywEEyNJcG3RIRmzFLxaQbVK7UbOdXLfal3gHhv4r05W4aCLpWPBJ+SUY9HOpojC0hvaWoEa2OYuw742e9HUiuRObiHzvV0LWr4ED0qyZ7Mj2RTna2I9WZbg/ca4q+ew9DQptekxzrIQs6eLQFNBZWVMk+SD1HVq01XbVCshsQJYPMavVrD9rB3RDwJPR/qU+sQ63P8PTeh0UF/xGeTtDbtkP/MtEqRZz234YJs+bAixZlh3sA0g3VoPPRg4fZnp31VQYnEtIDTO+5cV5mLdLxaRO9z33l3mRvEd+SoaeUCb+UxfsEgC9zAFNreGwrNIhGOJQSkPCJAWx+OlfG/2XfPp940g0mBmhS0RliKFaiSgfxZ0GRPkpGPHnKBRc/4SHCp8P2FWlIkcxfd974Pw9xfnONFsBRYs3JPWgccLcI0dWm0TN50uSRPjrKQWerXZRYNHwJMd6KOkGSfNQjgcj0GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 'find a hotel' set type hotel (per examples); turn 2 set cheap and 4 stars, with area unsure so left null; turn 4 set parking yes.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 282,
+  "out": 237,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008746,
+ "latency_ms": 3007
+}

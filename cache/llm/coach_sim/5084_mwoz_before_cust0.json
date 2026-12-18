@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Great, thanks. Bye!\",\"status\":\"left\"}",
+ "data": {
+  "message": "Great, thanks. Bye!",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Great, thanks. Bye!\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 647,
+  "out": 25,
+  "cache_read": 0,
+  "cache_write": 1155
+ },
+ "cost_usd": 0.008863,
+ "latency_ms": 1915
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names City Centre North B&B. Turn 4 gives 2 nights starting Monday. Turn 6 gives 4 guests. Rule values match; no type, area or other constraints stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 names City Centre North B&B. Turn 4 gives 2 nights starting Monday. Turn 6 gives 4 guests. Rule values match; no type, area or other constraints stated.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names City Centre North B&B. Turn 4 gives 2 nights starting Monday. Turn 6 gives 4 guests. Rule values match; no type, area or other constraints stated.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 419,
+  "out": 151,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002622,
+ "latency_ms": 2130
+}

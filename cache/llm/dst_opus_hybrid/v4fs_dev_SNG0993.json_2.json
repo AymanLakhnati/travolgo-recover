@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set cheap and wifi; turn 2 refines 'place to stay' to a hotel with 2 stars, so type is hotel and stars 2.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set cheap and wifi; turn 2 refines 'place to stay' to a hotel with 2 stars, so type is hotel and stars 2.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSgwkKEAgkGAI4AUIIdGhpbmtpbmcSDAsy0qQzlBFj0QzkMBoMjWPtoqTd6G3wN5sfIjA6tV32oNMjphl+8HNzDjH6WaqGB4sz2o3+GjFw6FiSO8q/8go8yJWZiRQN9+wfraEqoAiFo55sJVUJIN2HGGpRiKGfG3MG+MofM2Ip06L9T6jsGr1cm+w1XlP0UDeSVZ0nwBY1wsMGShlmH55LTuZJJwytuxi3ym1Uw0eKV8iRPJ5NAihrHNRyFOjHYncsKrmViDqQ5ATtQ4KfEcGfc8JDJb6rLXrgxB84qhRyJ9LeQCmxopT89WTkVAS+rb1ZIp/49fr09VjZxwN+ukqoWSj9YcPr3ZsHHcmq1CFfuN/vNA20Ri34Y+aSTKeykzGC1V22iKOj8cud3wPaYiugMv82rOSXwXdOQ544ELKMBsmQHH0yL4Pyp1bEMIqd4mWn/ijLRvP4SxXNhFLu0pnRmO7W0FaQuwl03fvV1uJo/DqDmBgXwVf5GGazzYt1HN5Tf8D/cQfJ40F4S7kBy2sRKzjqPuHLxoob1TXMWBuVZlndoj7f/8ptd7G/up7MmUrBlxjaOiabSaYFBtY2OYb3B21NMXZnQC1CBbmRm19KSf/ZLwzOmyaQaqWDqp2IBw2UAKiUm1S0qA5qDgc/r1rvIZdIqsymqerKjdMIKoVVWiVbJ5oSJ0yHt7MwoW+x8jpdZOyce58HRr/bwd1Z2ETQuUHSHebK8SaDRi2jdGOlJI1NN4YWFfbLQk/5ayC/zCwO4jnLK9ANp1ksyHWM8uwmPXDcIvZ3LOjxS3IazaJnBr7LZmW2/WWnE/wuKiu+2wjbrqeqb+16JZTik7Kty4uShoSLmR+QJGZgBC9mAeJmKqfQ3IFnpm319pkNH5BHH+1Ll6Zm5e7S3hlcB7JSZR0FlZWFUxB1t/Rp9WJQnBbMnjsDoqleXdzW6MmVe1Vp8dy+UxtxSXgK+YfiRdcV6eSKBp4n9Ts2l+JUjFbq71h8NHyng8g8nn2o+rG8CxS3+nBbQo7S+T8x/6ze+QKw+d/0KIFPbVGpRKRGEnvLMkkn+544NIA35fjHiu/k2NQKsho8V/yKFn9au1RfVyWNjbGKMVxqFsqVvaqo3Ks1c1qdo2YGuztdGW5nJ4KJCxVeHinE7zBRwv00JFhKFacDC4j998imabeqrblO/Ut8U06voXJQTjysJm61DT42QXMmj5eAQTunOuUy0iQIvBxiX+9jzaAHE7plADEEB8/jNJNGGR+yCH1HZqYyGydmRVTyhuUpMR7k2MVv5XfzQQSodFrxaidH4EDWOwDgXycyAN2dCG9e0vYZrTKJFI3st5CGcWiiuvoo8Dh81bnWcdr70V6On0hRmwRQ8nrnR2YwfRCf74hpHtx5+X28a8nMSAjCEIfuYAQ0C/wQ7ayGi1FG5fSOmVEHfcvMLj+qe6NI3rOY1uaggjgx5qmLMINQ0+MFsdic67ecq2PwyBvQpSlbk400zzpm9Fzg4ua2Xtp4z4Bahkm+GMLxG2M0MuDjKqER+kmT1InnFQQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set cheap and wifi; turn 2 refines 'place to stay' to a hotel with 2 stars, so type is hotel and stars 2.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 209,
+  "out": 332,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010354,
+ "latency_ms": 3729
+}

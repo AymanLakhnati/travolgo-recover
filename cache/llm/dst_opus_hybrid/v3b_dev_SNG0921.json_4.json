@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: parking and wifi yes. Turn 2: moderate price, any area -> dontcare; 'hotel' generic. Turn 4: book Ashley Hotel -> name.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: parking and wifi yes. Turn 2: moderate price, any area -> dontcare; 'hotel' generic. Turn 4: book Ashley Hotel -> name.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: parking and wifi yes. Turn 2: moderate price, any area -> dontcare; 'hotel' generic. Turn 4: book Ashley Hotel -> name.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 377,
+  "out": 150,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005055,
+ "latency_ms": 2369
+}

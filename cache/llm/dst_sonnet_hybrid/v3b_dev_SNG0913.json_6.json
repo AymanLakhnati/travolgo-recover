@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 gave 2 stars and 'somewhere in town' (centre). Turn 2 asked about wifi and parking. Turn 4 gave Wednesday, 2 guests and 3 nights. Turn 6 asks for another hotel, so no name is set.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 gave 2 stars and 'somewhere in town' (centre). Turn 2 asked about wifi and parking. Turn 4 gave Wednesday, 2 guests and 3 nights. Turn 6 asks for another hotel, so no name is set.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS+wgKEAgkGAI4AUIIdGhpbmtpbmcSDNORzW+jV04oze/jMRoM8kaW3HGG5JYQk25ZIjDnRDSXXvwHHLw9C5sF5sNwEcQGvKULRaCZj9U82mZcw/0w2KxfPomVlhK27mLY6fEqmAhVIUhY6ly+8Vzb9XJZiX0ltIdrMJh4rV/EWn7fZvkZlFK+hLNX+a3I9IaJSBgu4aqYg730pmwW56qOxsLhir1Zy7Rr2HJt/GII5810RAEPNiHMn4yxpCL8HhUHlCvtZ4OWNdamwbgOflNyjQf3fzcL5do5EGEIz9H0yeGveYWKVdXuQPGfHn/XgP/l8mi2A3Yik5CMtbaDlCBAJxEOS49D7R2CMt7GlJPKoNdKPnUxHbp2JdagCiSbco+v/30uaxtRXqdIiB1UhpySoDxPQBL+RgY/u+IHALGF0aXtuTuttogN/g61vuh5KauzKOpUmMvz1pjfa3DZkcyDTZx8plPs8CnpiansGM6EAcN63KMYkvBbvCjlfua49niufaPdDha3fIMKWw6JVR3byzSebKj/AFnH1t9fGUw3+CeIajs51szvoFNgSpVgbdT24ynK/OKVdjyIgKcJgSL7uX51QjhxiKNXiH8ds3gQr99U9EyKup/ptod1kI0XGkZajAUTGiunmwgRV6Ei/qEGoj9TqlHCbNwGNHkeeLxvxd8ROYfpNMPU4wZRBvil5unyYOqoJlxN4rujMpY3nLoG4sf4aGMWSjgmogcR172uCLiY8KgThHXvu1TwoIwxwRq0NrSgZcYJUWtq3xnlX6xq64XTQj089IxuunSydTAst4N+TiAGsfMnVcmBjgy3DigsJ0oYoyUaAH7r9hrFIKT/fX1+NUSehJLA4XZVFtZMBcflWuiO9yz4nSuU1VXyNrp8gCzCq1VAaf202CbBOWQZxGHBeYYNnYGcrFQseUjoAEs1zzfLFQ/3guGo4+H85kArAuqPvbVwQ6xHQWqsWWQIsTN9j4YqYbqCInijMxCFV8WuwurExhtc2FHoFiscNF1u8B+80C2hm0AH3AZVyMfnUDygUoc7bOXTotad1kwc26DbUCeY8cg95DUn0bmaYoTpT6KF5TbqbykzVSHaSYy7xE86jctPU0N3sVK+s/ggjOCtEXqE2QCEqcOYfTPlphYJmMAeux3mXvVv5rUlILRYPok+xxuhvfPy/ujWCd9CJWP01sQsOhvRNAydTomfrNSChBUqq9Nu7Ak3LawTa/AtK+lBbkrYNwHsi5wXORFZQmcmDd2ibfQYIMXfRLo4iMEg6Ghaye7YG5F6YUYqtn4m0mLuzoGkCgpLDRe1e/dC8Tqb6frBd5/3uO5RJnFQkM0BgiIgCZfl5RcJXx95EdZl5rKt3FueOE4X7oPftw4ovoj0Yy0ucMQJmRztk06jBy3CpqO259D9RMPK5d5LZ3r6IQWwIYcLbQeMRNHAzUDTOUhq1ZCax61D9fj5J9QibGnCJqlTF4+lFTO/zkIfjsnwYHIP3g4BOw/mUZpKjPzo0sPJaxtp1ViVBTeX9pDsGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 gave 2 stars and 'somewhere in town' (centre). Turn 2 asked about wifi and parking. Turn 4 gave Wednesday, 2 guests and 3 nights. Turn 6 asks for another hotel, so no name is set.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 458,
+  "out": 380,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00499,
+ "latency_ms": 3809
+}

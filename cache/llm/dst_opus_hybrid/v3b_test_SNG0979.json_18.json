@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn1 wifi yes (rule's dontcare misparsed '(any area)'); turn2 guesthouse; turn4 cheap; turn10 tuesday/4 nights/3 people; turn14 area dontcare; system booked alexander, user accepted.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn1 wifi yes (rule's dontcare misparsed '(any area)'); turn2 guesthouse; turn4 cheap; turn10 tuesday/4 nights/3 people; turn14 area dontcare; system booked alexander, user accepted.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSuwkKEAgkGAI4AUIIdGhpbmtpbmcSDNkteFNOjCEgUcg41xoMMjA2DOuC+aJm5292IjD2eXh/vF1SLSkho4/DWPCucC3WsGMyQ7WJm5ab8l38OuqaF8nBHfPh+36pZ6TlVm0q2AjqEjlXoR2tEnlzX6Hy/HXdAQZhtz7iZDCjRc/FKxlK+zio5XX9djjRj6GWJAxL0hnXqL8M/KLomAfR2FHjr0vS70J6DEnECn0Gjd5wOkOET+brBycA4bsUZqYO5J75t/oIy/tCe7cgECGDG64Oatz42fTTwjUlaXKUJDyUF3vnAkK9YI++DikYQokeZBaBwayYvNs2ZoS2C0rhPBVvC1OvWSfvf+J2NkMtxPjYeRUPL4kUHvN+tN7e1/A7mZ5GpOn8T6w2aXgKQiP2Itmx6erJ6Gt41GHZGmakbeGvXyUpWmP6pk39Y3eGUJ8P/o2/UgJ2xuQnqI4eTdimI8F1qQ1n0TlEwJIalp5xBu2ja1FNSYJH/2/qMJoxWSXbbNsVwY8DL9J/9MIlFDLbiijsxHD0haIGlwd962d7iyAGk+hK61DZVlvhzKYAV6V2oyUogYv+76Nkek5M2RkcP27ctdd6T97fpYOyeNeMTHtvrrTMeKGV50umo2H0n2+dYzOBlC8dgNxC3XHq38tSfrTslxMrJnhxL9d5nUwdTZ8ccP2q/M2DYGVuQj9WRSYKSuxWvugcf+v+k3zYej6JlXIemK5ARArboEUiAyrY7AyvXJd6VkrOWDOEdgRlDH/aMV3zWZNvEyJt13TOlcDFeMQ2cBWoZ/NnkzU3ZsKj1T8DBG9bD5AghH+KY6jMayZ1i3zN5KzSC8drrnxo1M8jfyyUMqUokhyX/cAMy3IokbN2Bxurd0GQtcmJRAsMo75rm/NY+dimbikfVykN8xqu1IxeSfl4KLjTz/Dzci277i9pZWZv8PYiGSoHE/z0d3jBJ6zeMJltAb7z+igMLANgC489JSGoz/whIpcoyeTbZBh+VlGQEPrAoBWEhOKCf9t0T/Gdkv6jUa/LWcANX3bO5rdvEvEcTjJY3YbpBOaFmSZaAzW1FWPGpRWzvUaA7cqFT3rPy0HijghKp7KDF0KbdiQflGmdLZUFLmUETVzZyTuNvb+ki0DmLwyt4gcrRm1HBkg53Lr0sUjoWkM6/mNiI6grSfGM/HDkqraYuKgS2PxdUlPaN4MX5IGaODxS2WEjVN1FC+9Xm+8LHc9l7A6KgOn0p/EHW7lX5w83GD0ow1q7DmZypQU51H68rW7wCsaogawNP86mI9NvlxUamUYnPcqtc/cwvOgjbhWWK5BfTheesjjeXbzv9HMu5g+PGDk6XTAJms0ulIJjU631P5tHvNLs82DtMwbIp4aO3V7uP6gQOHwhDvP84K/cIWQrAG+VxMjUyxFywtgld3bw8+MfZhZ4MMckBwkrbHB3h7IXJBhiEco/oQvHHYOobFob6jZwvauOFdtS7NFqPlPHCkrClMwUJ+t/bKpql8/ZV/nEAHWBBvLR8VB1c/5ArbL4JZLoQlgDz7gcjpGUxkXOWX88id6aRhi7FKt6r3skEdghU41CMLPVimthSwnEQcEyupH6idY0G+77VC2GTsxP5RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn1 wifi yes (rule's dontcare misparsed '(any area)'); turn2 guesthouse; turn4 cheap; turn10 tuesday/4 nights/3 people; turn14 area dontcare; system booked alexander, user accepted.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1034,
+  "out": 390,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.012483,
+ "latency_ms": 4096
+}

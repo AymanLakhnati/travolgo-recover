@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area east, internet yes; turn2 cheap; turn4 parking yes; turn6 guesthouse and autumn house; turn8 names Autumn House again. Declining booking doesn't remove name.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 area east, internet yes; turn2 cheap; turn4 parking yes; turn6 guesthouse and autumn house; turn8 names Autumn House again. Declining booking doesn't remove name.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 area east, internet yes; turn2 cheap; turn4 parking yes; turn6 guesthouse and autumn house; turn8 names Autumn House again. Declining booking doesn't remove name.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 548,
+  "out": 156,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005859,
+ "latency_ms": 1968
+}

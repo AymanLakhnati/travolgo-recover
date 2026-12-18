@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 'Sure' accepts system's 4-star suggestion, so stars 4; parking yes from turn 2. 'hotels' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3; turn 2 'Sure' accepts system's 4-star suggestion, so stars 4; parking yes from turn 2. 'hotels' is generic, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5AgKEAgkGAI4AUIIdGhpbmtpbmcSDEEvs9Zc0H16BFssrBoMxwatX9gXRqWwGlyxIjBZFgk/k6oGWFE0yIv740OdAUYEzaHhKFHaW3lWzNgCx2tiKgDU3d7Wk3QCMc3qmzgqgQilSIuE0vj/UwN24QEjjXuvHuhRO2gQnmtsTaaHlmotE9vtSrWK0MexQtmo5Czme2EfyzRuj0MLgQN14cLx7NDIU26M2E6OjL2nMStraBF7dlYgqAdazXdncaI7MO5aVPx38CaDv2SlcFxRCbd41bEue+rTJZ1GkodjaVmWWkuPCCYxQuR9k2ddlMi+BKh4sZnnYP1SpxfhEQ/vR/kKjsGDyZu0fm6zq/NPHuN64WomjETrx2NDXZ/AaYZH6ob4kbzgGL6T7wS+f0Z0N6Xu75LfBjvc+ZJj6vXSjDZSmhy4BVOUrU679TJ7HpwDFne/fqPIwnui8pbxa1HCyp6MMMt0N4KFV+x6sXyZWvY5640Z293bzkj3eVBYZHP6fDXQMa/ibMiDk+PqBPgn8GJKQt11dfMZdTo8Hge8w1uLbc+mXivn3L6k9s0o1QIY5dPiISpsxQZc2vKADabFgTw1amD3QMRWOfoIlf/bLOCbXVeRBni+aQjBZAADc+yrphfDTu0MNSpDyD6dEFtaoWFXJy3GeeSf5q5jeyWB7vpbhpmtGlwtXGOo1krCDVcihI+M2YM4gse8j2BLaQhDJYc+58S2vfZxJlj1PccYBEp0AzlmIPLKan+WYq2D7qHk45fwEXPu32N8ONjv08r4Yl1QJiMupK+67r9eO3L5O6bevfS249bYp9TvC2sJl5s5K1SK0yzalxy9QIuaRuGXL3+zbQaztwnHg0mvo3BlE8nNcUtqtw8xd+JJOyuNnngg5z93jQF+2PQCgbUitROMIIZa2NinXZJb4IM8viYWu0sethISmMMnIbAXl9A0EpL4h7GKwQQe2JWjapU+wECQ6wNZ8AaPUx0+zEtBn6+jGUN7Wk7n8BVMwELrqGarbd0GU+oGvecwHQWcJmmepbr4xS15qqqtq+eTIdVQi5z+YGMEknMZRAosICqPLlaUdsW1eji5js2SHJoZCPdQBuwtYqUOatfIwUvdfU65UBSpSVRH8nwdrURFeiXSQtF6BajQZd5k1nKrLq9Zqngq5m5U8SyJolI35QwJdglxIkH+Qw3/mmUV+K9dME4pT8BPg069Doo1u/ltrsHIdBq11SwZarWoTwTlx6PRf7WuHkirrycKIX82fx52Zv2wp8fWM7BwGOMngF293HOuC28zQOV8J6KLv/tSDJgulc3+v7trlfLxuqDxYQtpYQjQ9cAVMzQB8aMdg22/ManRowtkSsFwMjn8Svu4KoksFjrh+tzJHu4C4hCYCCgc8FY5ddMHo/1jK4CrhYL+fXbThMSgR8caCzMWUYLj8PKpT0E+qDTmhhL1sbpQ8MqrKfxWyv4x2xSvqjWv3yRAkUJxbTb7OF66mzHC0yA3BxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 'Sure' accepts system's 4-star suggestion, so stars 4; parking yes from turn 2. 'hotels' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 180,
+  "out": 325,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007767,
+ "latency_ms": 3424
+}

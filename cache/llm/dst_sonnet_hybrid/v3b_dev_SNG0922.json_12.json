@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Guesthouse with WiFi (turn 2), east and 4 stars (turn 3), price dontcare and Monday (turn 4), 2 people for 4 nights (turn 5), accepted Allenbell booking (turn 6). Rule state supported.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Guesthouse with WiFi (turn 2), east and 4 stars (turn 3), price dontcare and Monday (turn 4), 2 people for 4 nights (turn 5), accepted Allenbell booking (turn 6). Rule state supported.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Guesthouse with WiFi (turn 2), east and 4 stars (turn 3), price dontcare and Monday (turn 4), 2 people for 4 nights (turn 5), accepted Allenbell booking (turn 6). Rule state supported.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 727,
+  "out": 173,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003458,
+ "latency_ms": 2077
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set stars 4 and area north (hotel is generic, not type). Turn 4 set pricerange moderate. Later turns add no new constraints; user asks for a suggestion, no single hotel chosen, so name stays null.\", \"area\": \"north\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 4 and area north (hotel is generic, not type). Turn 4 set pricerange moderate. Later turns add no new constraints; user asks for a suggestion, no single hotel chosen, so name stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSrAcKEAgkGAI4AUIIdGhpbmtpbmcSDKFwttpYZqa9pjXpSBoM7ARz0abqHoapvWGYIjAxQtGURaLiuWVCSE+ltsPrgJc34htRk9z6pGpaLz8e3q+GKq3OjZeL0rlseRYbh6oqyQaIgT8lkvmpInMopUVd73bWc9/MlWV9LbjthPAPNgHOHPtH5sxcogpXg6t7Cm89JLHsSOGmWtq18dmD/grR71eZUsZlJXJV9ZCM6Ya3psaH92T6khEyU9lWud0zyQs2WwYH0qx4oFgFsGIG8STBlSBAU/vzf7KM1d191gxPFL+jQcMTv8Yew+O29hJCWdOC3s6hXDwA8n3eh5oytRRjo5FjMzBPLid6Khho938p+iTMlk3s5fPOIxQZNcODefiPOvQ6Xx2TdZ32gEvSb4LYeUlnWjyF9sKC5raWdl7tELYR4963VvcLWbgqwE4EpOHOO35lArHa83IkqplTT1/kQpA6A9ANwKk5gYwwkwLMD85BKDaKzCmMTNYxsdU6b6GY2xDMGX0XHToZlpooBxr3jNZVK3G2yaPsRAZ2eoETSvAFZ/bQGeTzBnnCvuA+zQ5ybptmqeUGbZDbSumjw13bHyPeK4DGcQEvqr+kDwffkyZTtfTLS2UcIBPYyBcFoFYDreAI9JcFZkLTSNZn+25EE8BpIwug0AIa+j3NfdO8C7BFP8C9R7cqnxos4iXCAIt2DKWwZBf/pSLegA5RYlvmC2Z4Dli6bB9Egj5mXI0/M5Y+GBYMZmsw+R0clvJLi6O4bNy9pZMWdcu2frWmU5OjGTevMBPP2SNPO4pwSRQYyIr0mdveb8Ba3kf/T0AJedScp+SjQ0UgvLgkK0mwIEx54Zkx4PfHhki3bRRDkO8DeDW7CXMChHrKc05y4wosKrr072vphbSi79KLlmfULDJoqDkN1dVwzZzDq8GoryjZqHg/PxIncRtzikmJhwPb6rSETfwN2T6angu0Lzl9fCsDB/AX3nEM5r1yHIR9BhXGTzPFyhazY2d5iIKPren+HDXP16a+x01CeebXppr4W2UgG3DDWTCLbAG/Hg4UX2eEwbFixq4piwdhMH24EUkJA3UCOxoKg8XH4ozdLH25/sybh3NBzMXAj74kRc6Qqoj+ArmqaC8nOW/u7EnfLPjFngEZzFE2wgHo1CNHU3mYfExh1WETQ/8ms/Fu8XsjRUylgZRypqVa0BBAQQJEOirPYaTZM/PNUYGEJeRXpanWm/OaYy/j5rZeWrU1ORFPGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set stars 4 and area north (hotel is generic, not type). Turn 4 set pricerange moderate. Later turns add no new constraints; user asks for a suggestion, no single hotel chosen, so name stays null.\", \"area\": \"north\", \"pricerange\": \"moderate\", \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 292,
+  "out": 274,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00031,
+ "latency_ms": 1927
+}

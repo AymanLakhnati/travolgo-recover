@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok thanks for the heads up. I'd already said it's for tonight though, so the asking again thing threw me off. I'll just call the hotel directly. Bye\",\"status\":\"left\"}",
+ "data": {
+  "message": "Ok thanks for the heads up. I'd already said it's for tonight though, so the asking again thing threw me off. I'll just call the hotel directly. Bye",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok thanks for the heads up. I'd already said it's for tonight though, so the asking again thing threw me off. I'll just call the hotel directly. Bye\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 612,
+  "out": 66,
+  "cache_read": 0,
+  "cache_write": 1001
+ },
+ "cost_usd": 0.008773,
+ "latency_ms": 1346
+}

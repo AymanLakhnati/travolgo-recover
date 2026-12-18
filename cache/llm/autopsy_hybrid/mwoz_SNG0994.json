@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I would like it to have free parking and wifi, though. And of course, 4 stars like I mentioned.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot suggested Archway House without confirming the required free wifi, free parking or 4-star rating and gave only a vague 'moderate' price, so no booking followed.\",\"reasoning_steps\":[\"Customer wanted a 4-star stay with free wifi and free parking; budget was open.\",\"Bot proposed Archway House but never confirmed wifi, parking or star rating.\",\"The price question got only a vague 'moderate price range', with no figure, dates or booking step.\",\"Missing info beats bot misunderstanding: the customer stayed polite, but key facts and a price were never supplied.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.\",\"Moderately recoverable: the customer was friendly, and confirming the amenities and a firm price could restart the booking.\"]}",
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I would like it to have free parking and wifi, though. And of course, 4 stars like I mentioned.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot suggested Archway House without confirming the required free wifi, free parking or 4-star rating and gave only a vague 'moderate' price, so no booking followed.\",\"reasoning_steps\":[\"Customer wanted a 4-star stay with free wifi and free parking; budget was open.\",\"Bot proposed Archway House but never confirmed wifi, parking or star rating.\",\"The price question got only a vague 'moderate price range', with no figure, dates or booking step.\",\"Missing info beats bot misunderstanding: the customer stayed polite, but key facts and a price were never supplied.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 AED.\",\"Moderately recoverable: the customer was friendly, and confirming the amenities and a firm price could restart the booking.\"]}",
  "data": {
   "drop_turn": 10,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "Bot proposed Archway House but never confirmed wifi, parking or star rating.",
    "The price question got only a vague 'moderate price range', with no figure, dates or booking step.",
    "Missing info beats bot misunderstanding: the customer stayed polite, but key facts and a price were never supplied.",
-   "No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.",
+   "No price, dates or nights were quoted, so estimated lost revenue is 0 AED.",
    "Moderately recoverable: the customer was friendly, and confirming the amenities and a firm price could restart the booking."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I would like it to have free parking and wifi, though. And of course, 4 stars like I mentioned.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot suggested Archway House without confirming the required free wifi, free parking or 4-star rating and gave only a vague 'moderate' price, so no booking followed.\",\"reasoning_steps\":[\"Customer wanted a 4-star stay with free wifi and free parking; budget was open.\",\"Bot proposed Archway House but never confirmed wifi, parking or star rating.\",\"The price question got only a vague 'moderate price range', with no figure, dates or booking step.\",\"Missing info beats bot misunderstanding: the customer stayed polite, but key facts and a price were never supplied.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 MAD.\",\"Moderately recoverable: the customer was friendly, and confirming the amenities and a firm price could restart the booking.\"]}",
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I would like it to have free parking and wifi, though. And of course, 4 stars like I mentioned.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot suggested Archway House without confirming the required free wifi, free parking or 4-star rating and gave only a vague 'moderate' price, so no booking followed.\",\"reasoning_steps\":[\"Customer wanted a 4-star stay with free wifi and free parking; budget was open.\",\"Bot proposed Archway House but never confirmed wifi, parking or star rating.\",\"The price question got only a vague 'moderate price range', with no figure, dates or booking step.\",\"Missing info beats bot misunderstanding: the customer stayed polite, but key facts and a price were never supplied.\",\"No price, dates or nights were quoted, so estimated lost revenue is 0 AED.\",\"Moderately recoverable: the customer was friendly, and confirming the amenities and a firm price could restart the booking.\"]}",
    "type": "text"
   }
  ],

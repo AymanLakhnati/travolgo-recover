@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set area north. Turn 2 asked about moderate price and free wifi, so pricerange moderate and internet yes. Turn 3 asks to book one of the 2 hotels, which is generic, so no type or name is set and no booking details were given.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set area north. Turn 2 asked about moderate price and free wifi, so pricerange moderate and internet yes. Turn 3 asks to book one of the 2 hotels, which is generic, so no type or name is set and no booking details were given.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set area north. Turn 2 asked about moderate price and free wifi, so pricerange moderate and internet yes. Turn 3 asks to book one of the 2 hotels, which is generic, so no type or name is set and no booking details were given.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 260,
+  "out": 161,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002404,
+ "latency_ms": 1898
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set expensive and wifi; turn 2 says area doesn't matter (names slot -> dontcare) and asks for guesthouse.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set expensive and wifi; turn 2 says area doesn't matter (names slot -> dontcare) and asks for guesthouse.",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS0QUKEAgkGAI4AUIIdGhpbmtpbmcSDC22ZiaRTgVn4Dl2MxoMe0n37PGrAgdRNW32IjA1BR7RqkhkA23slQCqmKyqpaSAv7lnHb5o/8cdrtIP5mxJHedZA4KTXpaGXw+n6Icq7gR6Zdh6Uhf//XgEDVNUCC96Q8h7CMIKsMlv0U4Pg8MSb+yvnYs9OSQiFSGeIurR6WJw/HiIJ1gCBwPweL/GvjgOa99MDaIRhrzsESu3bn/H/yih9GZR/NI2MNRHQonuVvcpgnjSDYbVbQ+s3UiJFUb0AkDxP5y43EMwCYzXTFEkJwGWUbDIb6Ll6r1qLYJwRtA8XJHzzB8x0wa/HA6hx9x3lQqcaNI0VPDkWF4DKqtUwXGSqvpSXptbnidS392fem6bmc/EolOL2ltntJF0SM3mBi06Vpi2yBOKk0fAnanl7BxH3rdHhdvFN70E9qKGaqm0Rc0XzupKnHNyErk3FVwP4+02xlLGxmUybeq5fxawKejBsX3IB0pSYNtqDXqJnCOTw2DYztZuw3hafOBVxxWq+yZwJ6RNJHHxXE1k+fTv2+jgnFx3TDHA32qIT2NRprSX8pmlC/1WXt3+Sncz+JyK0gu1I48neXZNPFupd2E7cM5IthufYvJ71NxQ2QpBLHpGqt9aWlc5KZHSbs7n9ZidJ07gd0YMj6nn7FyWHzRo0NDTqgCTpP+KKcM2SFobsRxY6b9A19DKU86/ogpUQLaVNoSo9OizJ6yumteZi9l/RYldW2Hm6hrjhv3VF4Ukq7y3t5vcgB7V0rG6KN36wWe4klBtd8A2qSvB/sj/TR6Q5WQYERiPfQIqIVA++ok7GQ1kX7HltB68wHz0etG8hCj3VqqVAnZvLdJSiSkNhWPwSGzu5LKRna5x8KQDsv738xMjez/BP7ZGIxzbanVBNg/QCs7yTh9M0GIR9cuNq/jBGLCjOXjsk75jUya124PcGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set expensive and wifi; turn 2 says area doesn't matter (names slot -> dontcare) and asks for guesthouse.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 221,
+  "out": 171,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004851,
+ "latency_ms": 2201
+}

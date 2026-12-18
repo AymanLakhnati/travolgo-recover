@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: east, free wifi, 'the hotel should include' -> type hotel. Turn 2: 4 stars, parking. Turn 4: bare 'No' to price leaves null; wednesday, 1 person, 5 nights.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0: east, free wifi, 'the hotel should include' -> type hotel. Turn 2: 4 stars, parking. Turn 4: bare 'No' to price leaves null; wednesday, 1 person, 5 nights.",
+  "area": "east",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSmAcKEAgkGAI4AUIIdGhpbmtpbmcSDBbaBi/Ath0aei72YhoM6xVtL/rjcUdCDEhYIjAQCZhjAkEb0R2peh36C4dzfMQ2usjf+21FzilKowPFFE7LaDhklHX3ohe4+vzEn+kqtQalg8RBfz23qpDTn76RHf9Ig8sIqO1wAoucNS/p3uqLquITY3gts+1kwxK0QaU9inSbS3gIpF0R4Zu9mf6ZMxYRSWyFp5y2eNKCSzQXOprkbxJvXuap1UdY50hfy6VHHeQVIyYLuzd5xbV97kK5owEdQN3e+EyvZzh2XaHjqnCp3p7+HZpWQ716LGx1p5oINiDrU98w8WrEV1oVe1eGwKYrG7zxIKH+Y13McblNLfJTBTaugJJiAMETh645D9BLiU1eeF28uMViq42QgwbLDHxKfMD26AgsX+BgtXGk9/SGs1YibL1JGVSwd5WGgO1DRShUv9dOiUIQ2nWXTpESmG3za0/68T/ZZwk5bN6/ILhtKHLZSgW1YVmzaUT16ZIY8wLS67+bVkhDKL2mzQUPAiqbBI9Md6zGUsQl7eNxgLmChFwSrF4vtnupYbCkb9QURTTFDd9RTsN3EuMrBZJOf6ZCj4TLm00xV9ksi91kbeRmV2xGk93eDGFRFceqYn0bhYguYxk4tI0VUHlJrJsSR2nVYiUUQ6X4oHoaGnFP+qU4jqaaqVZgj2wwTHh/+oWXh9leBcf1QzIffzJxaSf5YqIYCWtcJngVPBGgUWoxLcHUFnAX2YpXjFOsbQVpSMpJ9EvLQZN7DJ8Gagr+oJMPdPSYVEILk+ZSJb3ubDzTA7qeaLYmgs3DBj2o9Mc8Em91SInNSk9a76EGom5cBCeX4YRwkR4qdNZUN7LgxlUUVLAKDg9FEv0c3SoUPbxqo7dFYRT7lWU45LdpmeqSdUaraMUBGhFQAUkR+rKjtZnJ96S+dVezb93KUkQOLK8aEcNeexXzUCIy/SfRnsBYUa1ov83fX/vhR/dgoV6s2WMnOhJpEOWPK107amctrDcWu7myn6VWPOOpwNopWmpCVXsZC6sy2tnkaXKRFITGSkxiFlTe5I1eaoqw2nysKuqNnzZM+pTHwxNoUmU5TJ8TxtyeolGhWd6zJuGUP09SKoguGpwwULoual6CpVFS40dPuN2Xl4OyxwswNcm1s89TsbgC9BgzphxTvNllwvmK+6d0OybFcE8ceJNjY4ZM4MhPn0KhGSRZh3GOtRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: east, free wifi, 'the hotel should include' -> type hotel. Turn 2: 4 stars, parking. Turn 4: bare 'No' to price leaves null; wednesday, 1 person, 5 nights.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 442,
+  "out": 270,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007715,
+ "latency_ms": 3152
+}

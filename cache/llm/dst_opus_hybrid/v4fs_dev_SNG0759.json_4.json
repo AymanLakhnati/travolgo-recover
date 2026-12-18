@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named home from home; turn 2 gave 8 people, Monday, 4 nights; turn 4 changed stay to 1 night.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 named home from home; turn 2 gave 8 people, Monday, 4 nights; turn 4 changed stay to 1 night.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named home from home; turn 2 gave 8 people, Monday, 4 nights; turn 4 changed stay to 1 night.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 328,
+  "out": 128,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00675,
+ "latency_ms": 2347
+}

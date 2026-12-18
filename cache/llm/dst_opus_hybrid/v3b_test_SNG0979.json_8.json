@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes; turn 2 said area doesn't matter (dontcare) and guesthouse; turn 4 changed price to cheap. The last turn questions El Shaddai rather than accepting it, so name stays null.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes; turn 2 said area doesn't matter (dontcare) and guesthouse; turn 4 changed price to cheap. The last turn questions El Shaddai rather than accepting it, so name stays null.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSyQYKEAgkGAI4AUIIdGhpbmtpbmcSDN5Hmpz5z3JHpOwxbRoMOqZDfCdp21s/F3RzIjB7ht9E2e9UYRd1B8x9By0/Jx4qsBviI5+LnFvuZB1x6wG8UErlOuGIJSZVHypWtb8q5gWv5930YiNipQ4stq49Nndj6sZhyYzSOGiTt2Lh9mr+Jw84vXsGituTPEICUmSzLIoUffT0FesqoHLicYnaQn8k6d6JIy8hjq4zgzH7Bl6+LHoJ8bhk3SotD61kmjlX5fBge4nqovzy/vV9yGIrAGIht7SMQSymgeRHyqVCUPOvO1cg0ixZx+zRWUeMCMEN2SZYZo9F0aUF/b5EBnN4ukqTn86oJe0ubQt259T3MoCxbo6/KaBsRfXfsnG8gslqxWVr+R2wRkU4Fdnw0EX4UkWLBvxz63IR6YZVsgPzKgxpUs3UJkHG37vI3WmsE31dlKQE7A+TrVJcyFk39PfW0/1UsVdMRglf2mqyNTOLVRMDKHXYyHJhsKCy6ymxq1z42WG9JLWZeI2khvwZFuk0MO070Zv9LMWfB/WeRnlMBnR7DGPubRoiumPFFByEY6YZ48BrXMpX0g6nEBxLhF7frYgL73xazg3rZdjtvHCbLzcESu3AXaMyOld4f7RXOWg0tn7mgdcPHIjCP6Nv3vAnDPJwkoVDgB98tufsNWhQmaaqkNAJdEtQrTv5JgNnISWFvtUHogXh0quWdOd6fpqLbSwGegbO2RwGhthlb0aud2tO7i7tFM0DfSovF2GNvZkcWNSoq/OH/QsHGdQNqm0k6r6plPU42CCmN0HduIqouMPHE9PjwD/XWV/hXrCiXsppNUtxDI0R7nZWpBtmOy+wpq33SOc4jM55vg5DmLLdQbrBZzSE7JoBaBSeUzc4gjv7r/O9dY9xBeXu9R6bFA6KRTZeBoxai2v2tMT8pMNZA5W0UfHiGc4A0IK8Qf3VXVEMhsk0v5uRxyyLrCajEK3vKA2DJ5GVCYZ+SLHBTVsqUTd3LknvOIwfQq0MI4APGnttL7HrGtraaCKM2GtkpLRCa9AL/i02EU9AIX/iYn0Qux+/6eJt0Zahr8iSuUmcdwWURwEC8QQaaZw8kQLojQPog4Y7xuTkYyS3GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes; turn 2 said area doesn't matter (dontcare) and guesthouse; turn 4 changed price to cheap. The last turn questions El Shaddai rather than accepting it, so name stays null.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 428,
+  "out": 247,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007199,
+ "latency_ms": 3458
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east and parking yes. Turn 2 sets pricerange dontcare, type guesthouse, internet yes. Turn 4 accepts Allenbell and gives bookday monday, 5 people, 3 nights. Final turn is only a closing remark, so the state carries over unchanged.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area east and parking yes. Turn 2 sets pricerange dontcare, type guesthouse, internet yes. Turn 4 accepts Allenbell and gives bookday monday, 5 people, 3 nights. Final turn is only a closing remark, so the state carries over unchanged.",
+  "area": "east",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "monday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east and parking yes. Turn 2 sets pricerange dontcare, type guesthouse, internet yes. Turn 4 accepts Allenbell and gives bookday monday, 5 people, 3 nights. Final turn is only a closing remark, so the state carries over unchanged.\",\"area\":\"east\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"monday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 588,
+  "out": 192,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000299,
+ "latency_ms": 2175
+}

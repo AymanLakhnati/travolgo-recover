@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north, stars 4; 'hotel' generic so type null. Turn 2 asks about expensive -> pricerange expensive.\",\"area\":\"north\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area north, stars 4; 'hotel' generic so type null. Turn 2 asks about expensive -> pricerange expensive.",
+  "area": "north",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north, stars 4; 'hotel' generic so type null. Turn 2 asks about expensive -> pricerange expensive.\",\"area\":\"north\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 207,
+  "out": 126,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006226,
+ "latency_ms": 1800
+}

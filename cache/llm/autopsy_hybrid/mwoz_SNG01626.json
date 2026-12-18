@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am looking for something in the moderate price range and free internet, please.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot never confirmed the price, moderate price range or free internet the customer asked about, so they left with information only and no booking.\",\"reasoning_steps\":[\"Customer wanted a guest house with free parking for 5 nights, 4/5 to 4/10.\",\"At message 4 they added two concrete needs: moderate price range and free internet.\",\"Bot only said 'good match' without confirming price, internet, or quoting a nightly rate.\",\"There was no price objection, distrust or payment issue, so vague answers on stated needs fit best.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.\",\"Moderately recoverable: polite exit and real interest; a follow-up quoting price and wifi could close it.\"]}",
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am looking for something in the moderate price range and free internet, please.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot never confirmed the price, moderate price range or free internet the customer asked about, so they left with information only and no booking.\",\"reasoning_steps\":[\"Customer wanted a guest house with free parking for 5 nights, 4/5 to 4/10.\",\"At message 4 they added two concrete needs: moderate price range and free internet.\",\"Bot only said 'good match' without confirming price, internet, or quoting a nightly rate.\",\"There was no price objection, distrust or payment issue, so vague answers on stated needs fit best.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 AED.\",\"Moderately recoverable: polite exit and real interest; a follow-up quoting price and wifi could close it.\"]}",
  "data": {
   "drop_turn": 10,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "At message 4 they added two concrete needs: moderate price range and free internet.",
    "Bot only said 'good match' without confirming price, internet, or quoting a nightly rate.",
    "There was no price objection, distrust or payment issue, so vague answers on stated needs fit best.",
-   "No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.",
+   "No price was ever quoted and no budget was given, so the revenue estimate is 0 AED.",
    "Moderately recoverable: polite exit and real interest; a follow-up quoting price and wifi could close it."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am looking for something in the moderate price range and free internet, please.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot never confirmed the price, moderate price range or free internet the customer asked about, so they left with information only and no booking.\",\"reasoning_steps\":[\"Customer wanted a guest house with free parking for 5 nights, 4/5 to 4/10.\",\"At message 4 they added two concrete needs: moderate price range and free internet.\",\"Bot only said 'good match' without confirming price, internet, or quoting a nightly rate.\",\"There was no price objection, distrust or payment issue, so vague answers on stated needs fit best.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.\",\"Moderately recoverable: polite exit and real interest; a follow-up quoting price and wifi could close it.\"]}",
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"I am looking for something in the moderate price range and free internet, please.\",\"lost_revenue_mad\":0,\"recoverability\":55,\"summary\":\"The bot never confirmed the price, moderate price range or free internet the customer asked about, so they left with information only and no booking.\",\"reasoning_steps\":[\"Customer wanted a guest house with free parking for 5 nights, 4/5 to 4/10.\",\"At message 4 they added two concrete needs: moderate price range and free internet.\",\"Bot only said 'good match' without confirming price, internet, or quoting a nightly rate.\",\"There was no price objection, distrust or payment issue, so vague answers on stated needs fit best.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 AED.\",\"Moderately recoverable: polite exit and real interest; a follow-up quoting price and wifi could close it.\"]}",
    "type": "text"
   }
  ],

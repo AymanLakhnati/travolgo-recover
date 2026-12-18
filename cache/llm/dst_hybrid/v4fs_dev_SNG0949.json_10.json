@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set area east and type guesthouse. Turn 8 set pricerange cheap and focused on Autumn House. Turn 10 asks about free parking and wifi, so parking and internet are yes.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": \"autumn house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set area east and type guesthouse. Turn 8 set pricerange cheap and focused on Autumn House. Turn 10 asks about free parking and wifi, so parking and internet are yes.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpAcKEAgkGAI4AUIIdGhpbmtpbmcSDNbxdImItVOmHtE+FBoMdIik/PWnOirVabvQIjBeGqGOw4Lhx4biBKxnDpLwrZtDrTRcrOEIWji09EFCE0TqM8V1Fmsz0o/19vIZ/jgqwQZ0spx+sloWRhneupKSuTUbsQaxTWlub2peV5pq/Xac4ig9OT96zbiGzAQtIUGEsy9ue7LbC3+dGShsCQgZisiCXMLGDwUQFemBwGKRoPKjUcXw7Mbn49Ucl1R2l3Czwqd3hH78HpOq+l3yf2HAoQsOilCd6FU2c7AeiOqlPcDGxrSlO1l3XSajKqvt4Wal6F4WVEXcjUrwLwz0Nk9Y7CyZ0XzL/XG5OFvQr0Igl/EkcF8cc+9Ixowizeak1AyTLVV2ekeKAjrLBVfaZAkFj4y4PSBNrDQtmG6lvETYRXybXFs4ZFVuuWdyEYo1mvqWzxu7g3BP4NFtctqCcepzhc+xhJXqay4PBe11hyu1Ieo4XmfpEpluzinuCqOyr0Y0vSzw/tO2ZIHkKUb6m4x8p2GfQ+nlvbC32loht5gdtdgZPM9IOTztH2eAgyvHDHgISNkTMT/pwEJrIhbKZ1j+ntdjwPczhR5X2w9JjZD8IOHyZLgxPz/Izf4CzWcQDmHqBTI3Queu7hoxkA0VKn9ZhfOQq5j4j5iGDsZheMI5f9IThcGQP8pdOTlV/rNzsk/5eocimbEoae0F0aGlvXZOaLIGRKX2wAy6CLBpD9G37hvB4taIxmF0KQowTC0aciSlmpLTMMNAdTQ6te3ndWthHETNgK2fgkFLw9t1TCs4VICYQr8w7dd1rSMYwNaU/txKoks0ZVM8Uwi5WdSU3nVOsctXxqdXVKj4ap9KEwj0n5GEmYUFyPTvc70iqQ7vMZA9oqxoLOzP/PgbjtRTVuwHlUCD2kA8IqFKjJsEYW5pbRGL1i8tNClwByNkSokftxgnDRQsACxM7UJyiuxvcYI/+CKH4vbZVr5aLLzo6QyVlAQJYvvFGMKe2p6yO3EKl7XjHXzpv79VFc2dEXR5/FCe3rj402SLUPcEYMKyL/SW4CN5NIqAWmIG+Bx4QtO5jlRxCEiRgMuz/mKhAam7BA3NQ5yF5s4bN87lkgwELrNf2XG6tQsNMSsc7k0uEeuloR7pBf7/P3Ynghv4x/bkkkDz36CiOcl9pO2tH57OKQGiemx/GUMa73Aa+w96t/j4pKKzT2MwQBGoZoveFdcjAgIdqE7VqBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 set area east and type guesthouse. Turn 8 set pricerange cheap and focused on Autumn House. Turn 10 asks about free parking and wifi, so parking and internet are yes.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": \"guesthouse\", \"stars\": null, \"parking\": \"yes\", \"internet\": \"yes\", \"name\": \"autumn house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 643,
+  "out": 267,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000342,
+ "latency_ms": 1791
+}

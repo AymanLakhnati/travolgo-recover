@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: free wifi, cheap. Turn 2: free parking. Turn 4: books Cambridge Belfry for 1 person, Friday, 2 nights. Turn 6: changed to 1 night. 'The hotel should include' is generic, so type stays null, removing the rule's hotel.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0: free wifi, cheap. Turn 2: free parking. Turn 4: books Cambridge Belfry for 1 person, Friday, 2 nights. Turn 6: changed to 1 night. 'The hotel should include' is generic, so type stays null, removing the rule's hotel.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": "friday",
+  "bookpeople": "1",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: free wifi, cheap. Turn 2: free parking. Turn 4: books Cambridge Belfry for 1 person, Friday, 2 nights. Turn 6: changed to 1 night. 'The hotel should include' is generic, so type stays null, removing the rule's hotel.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"friday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 488,
+  "out": 188,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00313,
+ "latency_ms": 1984
+}

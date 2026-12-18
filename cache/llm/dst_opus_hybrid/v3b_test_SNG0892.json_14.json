@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 stars 3; turn2 wifi yes (price dontcare later overridden by moderate in turn6); turn8 asks guesthouses -> type guesthouse; turn10 names hamilton lodge.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 stars 3; turn2 wifi yes (price dontcare later overridden by moderate in turn6); turn8 asks guesthouses -> type guesthouse; turn10 names hamilton lodge.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hamilton lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 stars 3; turn2 wifi yes (price dontcare later overridden by moderate in turn6); turn8 asks guesthouses -> type guesthouse; turn10 names hamilton lodge.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 640,
+  "out": 159,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006287,
+ "latency_ms": 2635
+}

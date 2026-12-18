@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 internet yes; turn2 area dontcare, guesthouse; turn4 cheap replaces expensive; star 'no not in particular' doesn't name slot; turn8 names el shaddai.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 internet yes; turn2 area dontcare, guesthouse; turn4 cheap replaces expensive; star 'no not in particular' doesn't name slot; turn8 names el shaddai.",
+  "area": "dontcare",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "el shaddai",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 internet yes; turn2 area dontcare, guesthouse; turn4 cheap replaces expensive; star 'no not in particular' doesn't name slot; turn8 names el shaddai.\",\"area\":\"dontcare\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"el shaddai\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 596,
+  "out": 157,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006071,
+ "latency_ms": 2131
+}

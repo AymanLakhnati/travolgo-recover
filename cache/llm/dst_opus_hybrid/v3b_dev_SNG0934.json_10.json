@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area north, stars 4; turn4 pricerange moderate; turn8 booked avalon for 4 people, 4 nights, saturday. Type guesthouse only system-stated; keep null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0 area north, stars 4; turn4 pricerange moderate; turn8 booked avalon for 4 people, 4 nights, saturday. Type guesthouse only system-stated; keep null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 area north, stars 4; turn4 pricerange moderate; turn8 booked avalon for 4 people, 4 nights, saturday. Type guesthouse only system-stated; keep null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 566,
+  "out": 150,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005811,
+ "latency_ms": 2481
+}

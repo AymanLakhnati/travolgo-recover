@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse. Turn 2 asked about free wifi, so internet yes. Turn 4 asked for phone of acorn, so name acorn guest house is the focus; the user asked about this hotel. Final turn asks about moderate price, so pricerange moderate. Weekend is not a weekday, so bookday stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse. Turn 2 asked about free wifi, so internet yes. Turn 4 asked for phone of acorn, so name acorn guest house is the focus; the user asked about this hotel. Final turn asks about moderate price, so pricerange moderate. Weekend is not a weekday, so bookday stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse. Turn 2 asked about free wifi, so internet yes. Turn 4 asked for phone of acorn, so name acorn guest house is the focus; the user asked about this hotel. Final turn asks about moderate price, so pricerange moderate. Weekend is not a weekday, so bookday stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 297,
+  "out": 200,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000274,
+ "latency_ms": 1637
+}

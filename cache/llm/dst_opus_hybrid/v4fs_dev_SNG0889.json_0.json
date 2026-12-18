@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area west; following dataset examples, 'need a hotel' is annotated as type hotel.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area west; following dataset examples, 'need a hotel' is annotated as type hotel.",
+  "area": "west",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkAoKEAgkGAI4AUIIdGhpbmtpbmcSDP3W6iTt11SUxbP6oBoMQDYpmBB1M4rJW0iwIjB/xh0Wjc2vBRwHYaAXo/EjcfswrSawiWm7WlcP4ntXx6goriTk2X3t+8VwU1YswtUqrQk0YkGQVriaB5sxbCBREX8nP8A+gNpPGVq9a3aqRhbPzWCMNR1sI9gHdWgqiJesO7Oba+RVB16QxnpSwgZD7qSnKP01CqqrCoG6cOIu6JNGHByoRItBnXjnMMr9dXlFX6TkWTPJgWdZJXLA65O0kFn1xpqBYJE3/IG/m0u9j+GFzce8Rx73lkIHScDvK5pf4ckvX/8UAZZ6z2UDRu3T8Xy0E0mStGDJBCFd2e+1/PtJ7itJ9iLysdN0txlyvO2C1x4XAHW6+zsK5SkMAwKDVuQNJ68zkJ4/L4W2y0aJodTv677xeiK/F2bTKozCvcwKtrk5Chs+3jvRevooySW+sE3Wf9CXxPE3oY4MdgvQyPqkjSHafF4X9x25ZlvyJ/jX1PxmjaXNjVQNeM4F+vN78tzhWjPTbcwBLFMJeAx+U6/l7iFVHI3SVu1O09FXnesxxx25S+lFYzVvgb6H7u9Yo5KyJKSplk40p7LR6jbNbCz1QLcJ0IdGwpJ8sbiCibV34nJwoqUvWm+6S7gA8CXfl3vxIsORL65jiTgJ4uI/XkhsQsuNCoLFvT84y8Y6Zsy7bejeUZNcZ0U1GRbJGNEwPSnNNZARB4mlbc5N1apEG7+eFzMV9bjxYwJ2aZb0+2iMgJKN/qfr1YexfU+UjJjR2AGIL0JWQjg71Wy3fGMSoBX7tCV27nYi4LfBI6OVlzH1jbvQq1URXzx97UsXerFe2q8h6Xn8+x+f3fbRAVkwe/azSfsEhE2p82O+gvoe7yZs4H4FZQM8aVe3g/W6cN0b71TgxaTuVLX5mx7xNXP1maoIOU2Py9Y+oFNeghc4zgg09s/Nz/JhNZ5aZQbZK0EDkckhxlWZgFUK5cpmnelrn39OXLiR3+qFBXxM73r0fiktRJtXGkro+HSZacBiSrL9oEJd+yOoXrQSLJT7pc75mDOu5nFW51d2Bjw5aIRA4o6mHd1zJ3F/ZlTStL4Txkbh55FoSTe+0WfZ/sbhQntuJDdegQOzfrzWufZpG2NFMDskSnx0lICwY5YHJw5SLaaR0FYYQ1mUDLJQ4ab8MmaE87gQz5wFQGswMLPd2bZu7N2R+ggD62V//qf0xA04IX9R0D5zFiGPuARDUn7Tua4aRqEyKs4FaYdNMByeZjmyWPpmcyraXQaV5UwYB80i4nqwdlgnhoM7U2ffAZiqBV8c9J4CKQzGhKxSHi2B84jmPcYel030FyOkaiP4rmEztPXiRYUUvpgMEs8J51oL8h9H0fykex8sL0hgl/DpUfyN4bFBSomSTtC4yvgQWKT+/2qBmquBPxqHLZfyS3PGfqxDWGzLMovD2lDBkuCBN+g7VnWQ1fuzlXHbh4IVc7QOt49QwuFTikC9L0ilLiURtzci8x8Ax+hIHjGa7LDaf9ClRBb2/OTimfvbhSMc1qViPIOmvK0zR1qKq7JLtdKeli8QzGj3JgVRy1W5nYAm3fWFXk99GRIF7mUTVTaAPEVkoauWjCrlXS1aLL4sxEoUd68MnG8laOmHYMzlggps0viw9+LIkcNhvvGCN+PtGvOqKxEV5FSnmXtAS627s3L0W27AMfx1rVXBhx7Eh/QNtxEJh8IYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area west; following dataset examples, 'need a hotel' is annotated as type hotel.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 73,
+  "out": 380,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01077,
+ "latency_ms": 4328
+}

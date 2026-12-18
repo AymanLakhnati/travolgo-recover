@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 named Home from Home. Turn 2 gave 8 people, 4 nights, Monday. Turn 3 changed stay to 1 night. The system's 4 stars and north area are not user constraints; the generic word hotel leaves type null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1 named Home from Home. Turn 2 gave 8 people, 4 nights, Monday. Turn 3 changed stay to 1 night. The system's 4 stars and north area are not user constraints; the generic word hotel leaves type null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 named Home from Home. Turn 2 gave 8 people, 4 nights, Monday. Turn 3 changed stay to 1 night. The system's 4 stars and north area are not user constraints; the generic word hotel leaves type null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 390,
+  "out": 163,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002684,
+ "latency_ms": 2177
+}

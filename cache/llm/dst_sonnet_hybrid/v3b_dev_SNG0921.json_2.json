@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 asked for free parking and wifi (parking yes, internet yes). Turn 3 gave moderate price and any part of town (area dontcare). Generic 'hotel' is not a type constraint.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 asked for free parking and wifi (parking yes, internet yes). Turn 3 gave moderate price and any part of town (area dontcare). Generic 'hotel' is not a type constraint.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 asked for free parking and wifi (parking yes, internet yes). Turn 3 gave moderate price and any part of town (area dontcare). Generic 'hotel' is not a type constraint.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 262,
+  "out": 150,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002298,
+ "latency_ms": 2047
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area south, stars 3 (hotel generic). Turn6 pricerange expensive. Turn10 accepts Lensfield, bookday tuesday, stay 3. Turn12 people 1.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 area south, stars 3 (hotel generic). Turn6 pricerange expensive. Turn10 accepts Lensfield, bookday tuesday, stay 3. Turn12 people 1.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 area south, stars 3 (hotel generic). Turn6 pricerange expensive. Turn10 accepts Lensfield, bookday tuesday, stay 3. Turn12 people 1.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 619,
+  "out": 157,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008494,
+ "latency_ms": 2015
+}

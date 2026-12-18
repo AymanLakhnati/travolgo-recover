@@ -3,7 +3,15 @@ import { motion } from "framer-motion";
 import type { DstMethod, DstPerSlot } from "@/lib/types";
 import { Tip } from "@/components/ui";
 import { cn, fmtPct } from "@/lib/utils";
-import { METHOD, METHOD_ORDER, SLOT_ORDER, slotLabel } from "./lab-utils";
+import { Info } from "lucide-react";
+import { METHOD, METHOD_ORDER, METRIC_HELP, SLOT_ORDER, slotLabel } from "./lab-utils";
+
+const COLS = "lg:grid-cols-[minmax(170px,1.1fr)_2fr_60px_60px_64px_60px_64px_60px]";
+const Head = ({ label, help, right = true }: { label: string; help: string; right?: boolean }) => (
+  <Tip text={help} wide align={right ? "end" : "start"} side="top" className={right ? "justify-end" : ""}>
+    <span className="inline-flex cursor-help items-center gap-1 border-b border-dotted border-white/20" tabIndex={0}>{label}<Info className="h-2.5 w-2.5 opacity-60" /></span>
+  </Tip>
+);
 
 const SourceTag = ({ source }: { source: string }) =>
   source === "assessment"
@@ -19,18 +27,18 @@ export function JgaChart({ methods }: { methods: DstMethod[] }) {
   const max = Math.min(1, Math.max(0.7, ...rows.map((m) => m.jga_ci?.[1] ?? m.jga)) + 0.05);
   const pct = (v: number) => `${(v / max) * 100}%`;
   const best = Math.max(...rows.map((m) => m.jga));
-  const ticks = [0, 0.2, 0.4, 0.6].filter((t) => t <= max);
+  const ticks = [0, 0.2, 0.4, 0.6, 0.8].filter((t) => t <= max);
   return (
     <div data-testid="jga-chart">
-      <div className="hidden grid-cols-[minmax(170px,1.1fr)_2.2fr_72px_72px_72px_64px] gap-4 px-1 pb-2 text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted lg:grid">
-        <span>Method</span><span>Joint goal accuracy (95% CI)</span><span className="text-right">Slot acc.</span><span className="text-right">Over-fill</span><span className="text-right">Latency</span><span className="text-right">Cost</span>
+      <div className={cn("hidden gap-3 px-1 pb-2 text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted lg:grid", COLS)} data-testid="metric-head">
+        <span>Method</span><Head label="Strict JGA (95% CI)" help={METRIC_HELP.jga} right={false} /><Head label="Slot acc." help={METRIC_HELP.slot_acc} /><Head label="Slot F1" help={METRIC_HELP.slot_f1} /><Head label="Final state" help={METRIC_HELP.final_state_acc} /><Head label="Over-fill" help={METRIC_HELP.overfill} /><span className="text-right">Latency</span><span className="text-right">Cost</span>
       </div>
       <div className="space-y-1.5">
         {rows.map((m, i) => {
           const meta = METHOD[String(m.id)] ?? METHOD.none;
           const top = m.jga === best;
           return (
-            <div key={String(m.id)} data-testid="jga-row" className={cn("grid grid-cols-1 gap-2 rounded-xl px-2.5 py-2.5 lg:grid-cols-[minmax(170px,1.1fr)_2.2fr_72px_72px_72px_64px] lg:items-center lg:gap-4", top ? "bg-emerald-400/[.05] ring-1 ring-emerald-400/20" : "hover:bg-white/[.02]")}>
+            <div key={String(m.id)} data-testid="jga-row" className={cn("grid grid-cols-1 gap-2 rounded-xl px-2.5 py-2.5 lg:items-center lg:gap-3", COLS, top ? "bg-emerald-400/[.05] ring-1 ring-emerald-400/20" : "hover:bg-white/[.02]")}>
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-1.5">
                   <span className={cn("h-2 w-2 shrink-0 rounded-full", meta.dot)} />
@@ -57,6 +65,8 @@ export function JgaChart({ methods }: { methods: DstMethod[] }) {
               </div>
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-[11.5px] text-muted lg:contents">
                 <span className="num lg:text-right lg:text-[13px] lg:text-fg"><span className="lg:hidden">slot acc </span>{fmtPct(m.slot_acc, 1)}</span>
+                <span className="num lg:text-right lg:text-[13px] lg:text-fg" data-testid={`f1-${m.id}`} title={m.slot_precision == null ? undefined : `precision ${fmtPct(m.slot_precision, 1)} · recall ${fmtPct(m.slot_recall ?? 0, 1)}`}><span className="lg:hidden">slot F1 </span>{m.slot_f1 == null ? "-" : fmtPct(m.slot_f1, 1)}</span>
+                <span className="num lg:text-right lg:text-[13px] lg:text-fg" data-testid={`final-${m.id}`} title={m.final_state_acc_ci ? `95% CI ${fmtPct(m.final_state_acc_ci[0], 1)} to ${fmtPct(m.final_state_acc_ci[1], 1)}` : undefined}><span className="lg:hidden">final state </span>{m.final_state_acc == null ? "-" : fmtPct(m.final_state_acc, 1)}</span>
                 <span className={cn("num lg:text-right lg:text-[13px]", (m.overfill_rate ?? 0) > 0.1 ? "text-rose-300" : "lg:text-fg")}><span className="text-muted lg:hidden">over-fill </span>{m.overfill_rate == null ? "-" : fmtPct(m.overfill_rate, 1)}</span>
                 <span className="num lg:text-right lg:text-[13px] lg:text-fg"><span className="lg:hidden">latency </span>{fmtMs(m.latency_ms_median)}</span>
                 <span className="num lg:text-right lg:text-[13px] lg:text-fg"><span className="lg:hidden">cost </span>{fmtUsd(m.cost_usd)}</span>
@@ -68,7 +78,7 @@ export function JgaChart({ methods }: { methods: DstMethod[] }) {
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 px-1 text-[11px] text-muted">
         <span className="flex items-center gap-1.5"><span className="inline-block h-2 w-5 rounded-sm bg-white/20" />bar = joint goal accuracy</span>
         <span className="flex items-center gap-1.5"><span className="inline-block h-3 w-5 border-x border-white/70" style={{ background: "linear-gradient(transparent 45%, rgba(255,255,255,.7) 45%, rgba(255,255,255,.7) 55%, transparent 55%)" }} />95% bootstrap CI</span>
-        <span>Over-fill: share of gold-empty slots the method filled anyway. Cost: whole test split.</span>
+        <span>Hover a column title for its definition. Strict JGA is the headline; the other columns are complementary. Cost: whole test split.</span>
       </div>
     </div>
   );
@@ -77,7 +87,7 @@ export function JgaChart({ methods }: { methods: DstMethod[] }) {
 /** Per-slot accuracy strip: methods x 10 slots. */
 export function SlotStrip({ rows }: { rows: DstPerSlot[] }) {
   const slots = SLOT_ORDER.filter((s) => rows.some((r) => r.slot === s)).concat(rows.map((r) => r.slot).filter((s) => !SLOT_ORDER.includes(s)));
-  const methods = (["rules", "qwen", "claude", "hybrid"] as const).filter((m) => rows.some((r) => typeof r[m] === "number"));
+  const methods = (["rules", "qwen", "claude", "hybrid", "opus"] as const).filter((m) => rows.some((r) => typeof r[m] === "number"));
   const get = (slot: string, m: string) => rows.find((r) => r.slot === slot)?.[m as "rules"] as number | undefined;
   const color = (v: number) => {
     const t = Math.max(0, Math.min(1, (v - 0.5) / 0.5));

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 names kirkwood house. Turn 3 gives booking details: Friday, 2 people, 5 nights. Rule values are supported; 'hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 names kirkwood house. Turn 3 gives booking details: Friday, 2 people, 5 nights. Rule values are supported; 'hotel' is generic, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": "friday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 names kirkwood house. Turn 3 gives booking details: Friday, 2 people, 5 nights. Rule values are supported; 'hotel' is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":\"friday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 295,
+  "out": 148,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002344,
+ "latency_ms": 1787
+}

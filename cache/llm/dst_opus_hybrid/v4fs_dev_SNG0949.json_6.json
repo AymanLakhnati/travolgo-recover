@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse and east; turn 2 expensive; turn 4 changed to cheap; latest turn reverts to expensive. Rule state is consistent.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse and east; turn 2 expensive; turn 4 changed to cheap; latest turn reverts to expensive. Rule state is consistent.",
+  "area": "east",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse and east; turn 2 expensive; turn 4 changed to cheap; latest turn reverts to expensive. Rule state is consistent.\",\"area\":\"east\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 138,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007186,
+ "latency_ms": 1866
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 names the A and B Guest House, so name is set. Type is not set: the user named a hotel but did not state a type constraint. No other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 names the A and B Guest House, so name is set. Type is not set: the user named a hotel but did not state a type constraint. No other slots expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "a and b guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 names the A and B Guest House, so name is set. Type is not set: the user named a hotel but did not state a type constraint. No other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"a and b guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 82,
+  "out": 132,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001758,
+ "latency_ms": 2689
+}

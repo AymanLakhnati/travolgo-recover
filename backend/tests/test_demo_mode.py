@@ -50,7 +50,7 @@ def test_overview_from_db_only(demo, monkeypatch):
                 s.add(Autopsy(conv_id=i, drop_turn=1, root_cause=cause, evidence_quote="q", lost_revenue_mad=1000,
                               recoverability=rec, reasoning_steps=[]))
         s.commit()
-        ov = O.build_overview(s)
+        ov = O.build_overview(s, "synthetic")
     assert ov.kpis.total == 3 and ov.kpis.abandoned == 2 and ov.kpis.lost_mad == 2000
     assert ov.kpis.recoverable_mad == 1100                      # 800 + 300
     names = [n.name for n in ov.sankey_nodes]

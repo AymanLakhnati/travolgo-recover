@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area south, parking yes; turn2 internet yes (no price stated by name); turn4 type hotel, booking 6 people 5 nights friday; system booked lensfield hotel, user accepted.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn0 area south, parking yes; turn2 internet yes (no price stated by name); turn4 type hotel, booking 6 people 5 nights friday; system booked lensfield hotel, user accepted.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "lensfield hotel",
+  "bookday": "friday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 area south, parking yes; turn2 internet yes (no price stated by name); turn4 type hotel, booking 6 people 5 nights friday; system booked lensfield hotel, user accepted.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 549,
+  "out": 156,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005863,
+ "latency_ms": 2494
+}

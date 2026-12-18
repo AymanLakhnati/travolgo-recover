@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"T1 stars 4; T2 type hotel (east replaced); T3 area centre; T4 accepted University Arms, Saturday; T5 3 nights, 3 people.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "T1 stars 4; T2 type hotel (east replaced); T3 area centre; T4 accepted University Arms, Saturday; T5 3 nights, 3 people.",
+  "area": "centre",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "saturday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"T1 stars 4; T2 type hotel (east replaced); T3 area centre; T4 accepted University Arms, Saturday; T5 3 nights, 3 people.\",\"area\":\"centre\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 597,
+  "out": 144,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005815,
+ "latency_ms": 2073
+}

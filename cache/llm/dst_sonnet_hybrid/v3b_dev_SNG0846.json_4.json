@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: user asked about Lovell Lodge, so name is lovell lodge. Later turns only request phone and address and end the dialogue. System-stated area, stars and price are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: user asked about Lovell Lodge, so name is lovell lodge. Later turns only request phone and address and end the dialogue. System-stated area, stars and price are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: user asked about Lovell Lodge, so name is lovell lodge. Later turns only request phone and address and end the dialogue. System-stated area, stars and price are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 228,
+  "out": 144,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00217,
+ "latency_ms": 1843
+}

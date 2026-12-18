@@ -20,7 +20,7 @@ class TriageOut(BaseModel):
     abandoned: bool
     language: Language
     intent: str = Field(description="short phrase, e.g. 'beach hotel, 3 nights, family'")
-    budget_mad: Optional[int] = Field(default=None, description="customer's stated nightly budget in MAD, null if none")
+    budget_mad: Optional[int] = Field(default=None, description="customer's stated nightly budget in AED, null if none")
 
 
 class AutopsyOut(BaseModel):
@@ -130,12 +130,18 @@ class Offer(BaseModel):
     hotel_name: str
     city: str
     nights: int
-    nightly_mad: int
+    nightly_mad: int = 0                 # legacy (synthetic MAD inventory); 0 for AED offers
     discount_pct_requested: float
     discount_pct_applied: float
     capped: bool
-    total_mad: int
+    total_mad: int = 0
     note: str = ""
+    currency: str = "MAD"                # "AED" for the Cambridge (MultiWOZ) inventory
+    list_nightly: Optional[int] = None   # in `currency`
+    nightly: Optional[int] = None        # in `currency`, after the capped discount
+    total: Optional[int] = None          # in `currency`
+    rooms: int = 1
+    rate_basis: Optional[str] = None     # "assumed rate ..." for MultiWOZ hotels (the dataset has no prices)
 
 
 class WinbackDraftOut(BaseModel):
@@ -152,6 +158,11 @@ class WinbackDraftOut(BaseModel):
     tool_trace: list[ToolStep] = []
     status: Literal["draft", "approved", "sent"]
     source: str = "model"
+    lost_aed: int = 0                      # assumed lost revenue in AED (MultiWOZ has no prices)
+    category: Optional[str] = None         # MultiWOZ outcome: info_only | booking_not_completed
+    dialogue_id: Optional[str] = None      # MultiWOZ dialogue file, e.g. PMUL1804.json
+    summary: Optional[str] = None          # autopsy one-liner (internal)
+    dataset: str = "multiwoz"
 
 
 class WinbackPatch(BaseModel):
@@ -195,6 +206,9 @@ class ClusterOut(BaseModel):
     lost_mad: int
     patch_text: str
     sims: list[Sim]
+    lost_aed: int = 0
+    member_conv_ids: list[int] = []
+    rationale: str = ""
 
 
 class CoachOut(BaseModel):
@@ -202,6 +216,10 @@ class CoachOut(BaseModel):
     before_booked: int
     after_booked: int
     n_sims: int
+    dataset: str = "multiwoz"
+    n_failed: int = 0                     # real not-booked dialogues clustered
+    method: str = ""
+    note: str = ""
     source: str = "model"
 
 
@@ -220,7 +238,7 @@ class SankeyNode(BaseModel):
 class SankeyLink(BaseModel):
     source: int
     target: int
-    value: int                     # lost MAD
+    value: int                     # lost AED
 
 
 class HeatCell(BaseModel):
@@ -267,6 +285,8 @@ class Overview(BaseModel):
     revenue_basis: Optional[Literal["quoted", "assumed"]] = None
     revenue_note: Optional[str] = None
     dataset_note: Optional[str] = None
+    outcomes: Optional[dict] = None        # MultiWOZ: {"booked": 90, "info_only": 39, "booking_not_completed": 3}
+    currency: str = "AED"                  # all money fields (lost_mad, recoverable_mad, ...) are UAE dirhams; names are historical
 
 
 class Health(BaseModel):

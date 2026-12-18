@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names University Arms Hotel (name set). Turn 2 sets bookday sunday, bookpeople 1, bookstay 3. Turn 4 changes bookstay to 2, newest wins. System-volunteered facts (centre, expensive, stars) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 names University Arms Hotel (name set). Turn 2 sets bookday sunday, bookpeople 1, bookstay 3. Turn 4 changes bookstay to 2, newest wins. System-volunteered facts (centre, expensive, stars) are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names University Arms Hotel (name set). Turn 2 sets bookday sunday, bookpeople 1, bookstay 3. Turn 4 changes bookstay to 2, newest wins. System-volunteered facts (centre, expensive, stars) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 347,
+  "out": 180,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000269,
+ "latency_ms": 1242
+}

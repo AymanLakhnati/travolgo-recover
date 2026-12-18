@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn2 guesthouse; turn4 moderate; turn6 east, wifi; turn8/10 accepted carolina and gave booking details (5 nights, 4 people, friday). Later declining booking doesn't erase annotated values.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn2 guesthouse; turn4 moderate; turn6 east, wifi; turn8/10 accepted carolina and gave booking details (5 nights, 4 people, friday). Later declining booking doesn't erase annotated values.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "4",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn2 guesthouse; turn4 moderate; turn6 east, wifi; turn8/10 accepted carolina and gave booking details (5 nights, 4 people, friday). Later declining booking doesn't erase annotated values.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 835,
+  "out": 172,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007327,
+ "latency_ms": 2964
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes from 'guesthouse with free parking'. Turn 2 sets stars 2 ('at least two stars'). Price 'No' does not name the slot, so pricerange stays null. Rule state is supported.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets type guesthouse and parking yes from 'guesthouse with free parking'. Turn 2 sets stars 2 ('at least two stars'). Price 'No' does not name the slot, so pricerange stays null. Rule state is supported.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets type guesthouse and parking yes from 'guesthouse with free parking'. Turn 2 sets stars 2 ('at least two stars'). Price 'No' does not name the slot, so pricerange stays null. Rule state is supported.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 203,
+  "out": 165,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000247,
+ "latency_ms": 1926
+}

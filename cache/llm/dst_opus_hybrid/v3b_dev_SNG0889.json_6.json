@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn1 west then turn4 changed area to north; turn2 moderate, 4 stars; turn4 parking; turn6 accepts Acorn and asks internet. Type null (generic hotel).\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn1 west then turn4 changed area to north; turn2 moderate, 4 stars; turn4 parking; turn6 accepts Acorn and asks internet. Type null (generic hotel).",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn1 west then turn4 changed area to north; turn2 moderate, 4 stars; turn4 parking; turn6 accepts Acorn and asks internet. Type null (generic hotel).\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 497,
+  "out": 149,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005515,
+ "latency_ms": 2204
+}

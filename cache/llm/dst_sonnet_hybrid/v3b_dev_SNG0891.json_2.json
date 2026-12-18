@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: moderately priced -> moderate, free wifi -> internet yes. Turn 2: 'Not really' to area is a bare no-preference, so area stays null; 2 stars -> stars 2.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: moderately priced -> moderate, free wifi -> internet yes. Turn 2: 'Not really' to area is a bare no-preference, so area stays null; 2 stars -> stars 2.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: moderately priced -> moderate, free wifi -> internet yes. Turn 2: 'Not really' to area is a bare no-preference, so area stays null; 2 stars -> stars 2.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 220,
+  "out": 147,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002184,
+ "latency_ms": 1753
+}

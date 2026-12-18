@@ -1,0 +1,47 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSxwcKEAgkGAI4AUIIdGhpbmtpbmcSDEtEj0EwlIf0unMEPBoMJhvtvwGJrxI9zOqzIjDBM3o1wAjZ/Yf1Nmc1D6rBuhtwsnr57L+xuDmoeY7itpm7Jwq5bfn9kTp4VBj5aB8q5AbAEIZXjqOyRdi5m4lZ5d6O3gZfacCnA5GtAZ7ceCvIw6gTr8FuqvptOjz+rGvNlF4CYTprg3fcL9ejLGgw0BJhb4qwnQYHb7cJRhRAhP+emv03TEytgtSCvYFECTFSBaYDn9O77BYer1Ei2oV+Sy5TTwV3oFiTBuSUjA2wATowBCZtaWVvmOABwbvohPLkSeXeCmFHlTiOaaKXtZgB1Kur7SBQ48Jbb1yD9fPkqqOIXSSaSwCvgL8/dAtvJUEpY4f9ZmNF8iigYwTI7RMzwmxU9yPAUIsPdw6pRdFbOIiJtZar52mngdYp55ZClIXQCSMFztgGH1uQWXOQTZ1EcYNLgNc8QyhtftctQzW5vemOYQSidMlSKtaWDl2frGdfQr/tTTB2mlki1dXBiLE56Yx4LfS3YiB+a3Jg/hu9eC1kL5wDm7z06IIpZCZikHoTt3APv1Uo4HBu7LkXu+N8lBtV/FJ1xwYL+IdIrwi09IVAocQRqf4Ak/n1rYrahZwzUn9noXauj0OdJMfzmB5qoRChSjxcNki09Ht9rLVxGw2DgeuOGJVy+VezwMdRkdqCezA6yWji1OG0RDpMolpwwKjhpYwncdcNT4rvgzj+2DyaOFXmz3IRjyX1ONS6EXCSqJWo/aVpkLsH6ozQptFUU6Pdg3ArBOA5eQbqkit6U6gmBS0Flg5/xdpclgLLOIOW7hsJ3x3RlnLydF4zEzVTXLzlPNimko6Ds8RK0B4WjwJQFGVO31zdx/mb8whLjhD/MxNyfJ4I3eYFxQvTspgAOkdWwybTfz5rGQU1lxq60FqdaLFNQurGWjAOeqltHH0vgRZxFsB5lR+NzfO/8qWSJfszkZQ9vcY1bnwo6XkahqiKJ/jebtOIw+QFhUA5Hpw8DAVuHJmdl8m1wyL+TEmbXJsDRU01rGStpbDhUv0DwWVqiggrzlcqE8xo6Ct0tPfffU5hOIq2lhatDRYWiZTiLwYqECXMp9PxVjA84zp0e5Hxv7ut5p8WQznsClGTBv0pG12b/rxfbTSof5XSGpR+etDG4POVshK0ueqc8Tz1R3q22iu2Feb26tkHYO8RqrAVUnlWjqjqyhqBz4Ix3pClIA/RwmdpBkWJrnrFfLHdCzC3mh6VDRuZ06NMdVMgpjjitfm8be2OGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01Ghzmi7xryw6DUdwsrkRroL",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9028,
+    "check_in": "2026-12-31",
+    "check_out": "2027-01-03"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01P7xiPKyzGG4fGhMNgEJ8LF",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9028,
+    "nights": 3,
+    "discount_pct": 0,
+    "rooms": 1
+   },
+   "name": "make_offer",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 1929,
+  "out": 378,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01564,
+ "latency_ms": 3978
+}

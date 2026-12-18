@@ -1,0 +1,35 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQS2wUKEAgkGAI4AUIIdGhpbmtpbmcSDEYOrwqBYnedX1ciMRoMQ5Ap5QgISpbqqNdcIjB3fItejVCC3yyg00boGyOdY/PHYNSnvFp0GT119aclxEmnkXIHwhJKtFKa8WmUbJsq+ASA1rXcscFj7IDUGoWq36jcKQW+yxu3NEFhfFjiZrvX2NcdUrA13bgaxmRGCDQcu5Lw0DiB2t56z0rWpGmcLMjh4UyOp/5E1VRYVJfrC8kSxCgQae3ME5q2Od8aX+weiHpCxUN37aaDeAPiZiyihkOFwVVPixbnkLhBTdLLGhxsZfE7mcYp7/EQiLizg8+sXMRyVG6vXoSzdJjjkazazIoKq0ThxXsSjiIXmImRX0g3nGZ2DL48ohbP8ldRxZBjgJbeOxrwMTruww5z81DcvF6VH83V/rdh01ZDvsyFEz0ImTjf28+/oxOfcFtipdkHTZ7KtInLDXNjgCdMqosZ+6y15oPDec3oWqOodSDDGmAdJD3wUyFk1LLYr8K/iiSqPc+SR0MAuzpm8s38VHp9eEOQOqASumKy6O9L07lW8q2kfpbQ4VJOQSAMHTtBlk7X9NroYeOB7jybmp98AYKkCLkJLubhbfDRkmyOkUkSrj3YAAh0qkvoY+CGUADElVisyLlQzxaYiEV1tJIFVWwnt/Z/1PNwvdMxUT/5geHq32yxHESR637LGldYw39QGTp7ueE4wHaz8sd0OQ7JgEWl2XkJOqu7i6TQ4QAuIhQNFqCcMEH+76cHIFH01L6D0lYv9F205wy3Y2ERpNMF+Lxp+A2Q8x6QNSJjCwslckNVyZC70qtpmLYo/72qx/wQvG4YPSii+vxFS30sGYqwjeVPYwjN1JJ5J5peuRF+7k+bHWf1Bk4IWpxW/7qKoyjEJ8rUfgCW9zzKptoei+iKMiAtVUfwmzZ0ZKuZAVRAaU9iRxsqlgWGjSDhe2p9fFhLChi3r8109/dtGkxc+BgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01JB5dRu14eExRv1NPDeXEd1",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "min_stars": 4,
+    "parking": true,
+    "internet": true,
+    "limit": 10
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 953,
+  "out": 184,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007856,
+ "latency_ms": 1849
+}

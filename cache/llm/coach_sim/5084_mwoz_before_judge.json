@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer withdrew the booking request, saying they did not want to book today and would book it themselves later, so no booking was made.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer withdrew the booking request, saying they did not want to book today and would book it themselves later, so no booking was made."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer withdrew the booking request, saying they did not want to book today and would book it themselves later, so no booking was made.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1087,
+  "out": 55,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005448,
+ "latency_ms": 2366
+}

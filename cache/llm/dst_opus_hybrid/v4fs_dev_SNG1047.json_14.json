@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 set south, 3 stars; turn6 expensive; turn10 accepted Lensfield, tuesday, 3 nights; turn12 one person. Cancelling the booking keeps the values, as in the examples.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 set south, 3 stars; turn6 expensive; turn10 accepted Lensfield, tuesday, 3 nights; turn12 one person. Cancelling the booking keeps the values, as in the examples.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 set south, 3 stars; turn6 expensive; turn10 accepted Lensfield, tuesday, 3 nights; turn12 one person. Cancelling the booking keeps the values, as in the examples.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 708,
+  "out": 161,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00893,
+ "latency_ms": 3265
+}

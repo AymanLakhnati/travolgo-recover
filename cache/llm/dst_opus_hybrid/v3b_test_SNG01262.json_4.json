@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: wifi, parking yes. Turn 2: north, guesthouse. Turn 4: 2 people, 2 nights, Thursday; the bare 'it doesn't matter' does not name stars, so stars stays null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0: wifi, parking yes. Turn 2: north, guesthouse. Turn 4: 2 people, 2 nights, Thursday; the bare 'it doesn't matter' does not name stars, so stars stays null.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "2",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQS4ggKEAgkGAI4AUIIdGhpbmtpbmcSDCvH/tvgYJOKm8tn6BoMOteuPp31rjJpzfb+IjBXD8vPsi77fYL5CLsdpWmIMG1BQv+SW42YqfoJKIRuRFjRblH+654kNPpqjyTmJbkq/wf5mw2dHbuCgdV46LaQ789HVVszgZPeI4iVsEU+Sk6A2X1bdW588qwnsx9UTgpEyvgPvHTNCfNd79NIj/BKpNwLwKC062SSJz5cnfenYEAffbrWsXxmfZq/zLipzwbZtfVIclOZU/e6S8aoqT46QQm+cWlXBfyj1mhE85TaAjhA8TKXHZABstHEEHWvM8F+aTAy3nsUSkAUx8LowT0/qRZ1vYp6jEMJflh8B10VY6Cb5CaF+/imIjF8zfSUE9R6ZsctGD/GeEmDdrKgDZV/qZU1rlygjwRKuM22cwvNcp/MZdmGcHi1YCZTwhusNajwMkPT+skMOatqvyM1Cl+zRhlzSJfFJHrwRCcnkXvLEem0DiK454fH4wXuRkgioV4u+umLuPIw+cAUtsKMBu51mwbMTkgyfLlad/HcXF1GJrFMkkXm0MsabpVDS9hf5xbEZ77mllEwIobIFuRZvQzB1w990t55PbiP3x76ecRycAN0PKk7hXBWlgakT7nejVxp37RoYPLeeQ8orWHNRWEQIaDLrB6ZR6hvrba/hbh+jDlpW55OA6BMU5mlvU3D3J+GLR1ZPACcMmWCFRm1EUL3qv++rZ6+0JTMpOO9Y0JhHblrJmdghqv4uxP2GbcgCTxyUhNT+F1mmqEtTEafpoYofUeaMRCFPnACKL5+ccbGj2BzxeRHxsGwZ2DYyia1f1wsA6AExpQRpAs0ZCn44Pa7B4Fw0uKhQFuxEOo2/aN5ALAErWbhITioXdDMHpQmrkMOQG/UDtg+u8Jxvks9bkl0429Zs7/qEnZQyvN47W+uTtg95mZ6FUkbMdybdoHcXmfwWrY2+W5+2jdc9mZG7CwZG25y87ajhC1ZCS+7L9liN/WqLKjOU7nOM4WHDfBpcBwDw686mYdUnvasdeBHkRgM9cUXCr7FvydfHfuO1jcY2XJ5Zq4ENCm24AfHYYY9E2b3G4hId9AiLsiyh4F/wDCUb0AGcUldJ+UxtHwfIgN3jDMDk7m1hX/r4kRt0bgQoWk/JePzf3jeODXgHNm0U8GtoUEansvhCbshKu4SxcrJBB3xXr9Why561gm+x+r2/1zaP1MdUKRPSApsvW82Ry7XQfBdpnq5OGPUpzVM6wM7nBKoK7MivDzs6MeGkXHhfMQlsLIdYmtyVqd1VH4NnT4lTzrz8RZuoCQ+eigw3Vq18e+MTVD4BkU2d4JSZWNgZ4KC5hasPTeLfvnZWO4LOfXKvIC1vwFWYhRNQ1Dtb6K6k8OPJ52Gfz7ZruWl58pf1NILWrEj6dyoJypcvZRYk0WVQ3KCsZX4SIzMkJFVugVqHcM/dC4YxQPYUW5jyPKacaSrb0YDBmi2Vnna/jVRU89mGHgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: wifi, parking yes. Turn 2: north, guesthouse. Turn 4: 2 people, 2 nights, Thursday; the bare 'it doesn't matter' does not name stars, so stars stays null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"2\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 415,
+  "out": 345,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009107,
+ "latency_ms": 3982
+}

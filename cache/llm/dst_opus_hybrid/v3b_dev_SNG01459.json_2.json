@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: expensive, wifi. Turn 2: guesthouse; 'doesn't really matter' doesn't name area, so area stays null per convention.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: expensive, wifi. Turn 2: guesthouse; 'doesn't really matter' doesn't name area, so area stays null per convention.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSnwgKEAgkGAI4AUIIdGhpbmtpbmcSDNQkR34NX4Aptj1XqxoM+bzyizBvszWHPPDhIjCnlTbFtlz32PEoxpkMk83DseiBrid1vcgarEvqwykYMjt2xKl0DLwyKAxf9cpOJOAqvAfjrG62kAYhn6AnExPMiM5SxMsJ1yImInDU3/sqPlNTC7TJOjNLJ+icMchT4eiEboe+xn3ClTy+8894kMTmzzs+TBGq6WxnJizXRC21ystG6aWkuZbfiF1mjt9kkGIS4mUF9sYYBCEKKdOrJQQYvxikSrgzboe1hYPl1vjMHChZJje9Id6D+EmtOj9uFFi/WDx1BUjcp+PUiAqgKG6Jkj6lDeM7nppqJk+6JAnTBGs0d3fdPyt/UBnk2UPA85eOTpIMlKZyi0RIcwGBda/8Jc7fRZFfVdcapxq9Le9q8O0sDI/b2TMxcqDHFBTgOjv7qz6iuuSjWKipviB1aeB0M0VYd6qI7AmTRwm2/2ak1mksrR2PLYwx7pOFtVx8rULzBOIz5n7TWuL3jhyrryB4lI03Qv0RyqzDeI30nt2e0TeEqXWTkjo5DvxSoCo8zPD2xJ+PNDotK20Zq8vztUTSoeCVabHeWUl6DRD+9SiA3mulbe/pINpM70b1vJyHJlggTDS81KCmuUn5S9jEhUcTKH0RcFdDhesfP7tI7VpqlwFGKGZTUgwBWbGRw5m2PI/FgU4yXeLOPxkccnmu7zso8d5M+vNY3IAOWvv/GJ3Lv8hE9wn1Ap7z/B1WZo5gppoOdRR06i1d88e1rGNzmUI/zb7vV2bKbK4FZFRSg7IR6ND6JuuMkZcPmUo0Zh73QItxAZpSRIvEsHugInUup3P4g8MjTtcm1xmYhfcR4dCAI9vnC6WePpxpeuE41JAFLGN6KCtSogGwuwrJ1UBtlHK5REhSEM+4SEnGvIejyX6q90vLAWf3x17u6ZvhLh4x/hQsN8m7d8GxLlzTd8aWCY18tGduPNs7emsAzbt4a3Qh/rwNXNouWuk46kzx7hab4gwVM2+rC+VtIxQIYu4tOLlxSBKjNLvSDudQqOfFgEhQAIY/Ef/v3O4GX9RB1AP6+dDx485HDrUEYCDcFB18HWZw4/FXBcUSzeYoeYJM95kKfFnQv5J8l3Bxx7+nsQAGwJfckqcS1wcfrSrB9XODo5SzEuTlv5YE7i7UX8+XCM1YdYxmlP+ccV4GIID0zd20XVvU+2JUq3n96vmjs15AeGSH2lDyVSt9aoWjGZ+xTZz0gfTHCAk60esIYWTIbREWPLI1BGApuB5BZrGGo60/DzAs9YsokSV/+QKgXkBySlzp9LO/wYV6Wvsg3WM3K+5+J5KbCJaHl0MvHvtkBArafwhyKdHQbGUHty2fjw3uKmPrm+RAmh3i4QxXV8WZrI4JrRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: expensive, wifi. Turn 2: guesthouse; 'doesn't really matter' doesn't name area, so area stays null per convention.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 242,
+  "out": 283,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007175,
+ "latency_ms": 3022
+}

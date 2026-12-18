@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh ok, I'll check the contact details myself then. No booking for now, I'll sort it out directly with them. Thanks\",\"status\":\"left\"}",
+ "data": {
+  "message": "Oh ok, I'll check the contact details myself then. No booking for now, I'll sort it out directly with them. Thanks",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh ok, I'll check the contact details myself then. No booking for now, I'll sort it out directly with them. Thanks\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 350,
+  "out": 54,
+  "cache_read": 0,
+  "cache_write": 741
+ },
+ "cost_usd": 0.006185,
+ "latency_ms": 1673
+}

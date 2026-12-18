@@ -3,8 +3,12 @@ import { twMerge } from "tailwind-merge";
 
 export const cn = (...i: ClassValue[]) => twMerge(clsx(i));
 
-export const fmtMAD = (n: number | null | undefined) =>
-  n == null ? "-" : `${Math.round(n).toLocaleString("en-US")} MAD`;
+/** All money in the product is UAE dirhams (AED). API field names ending in _mad are historical. */
+export const CURRENCY = "AED";
+export const fmtAED = (n: number | null | undefined) =>
+  n == null ? "-" : `${Math.round(n).toLocaleString("en-US")} AED`;
+/** @deprecated legacy name, formats AED */
+export const fmtMAD = fmtAED;
 export const fmtNum = (n: number) => Math.round(n).toLocaleString("en-US");
 export const fmtPct = (n: number, d = 0) => `${(n * 100).toFixed(d)}%`;
 

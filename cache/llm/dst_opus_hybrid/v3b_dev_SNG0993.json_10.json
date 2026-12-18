@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet; turn 2 stars 2 (generic hotel); turn 4 changed price to moderate; turn 6 named Ashley Hotel; turn 8 booking details. Rule state kept.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet; turn 2 stars 2 (generic hotel); turn 4 changed price to moderate; turn 6 named Ashley Hotel; turn 8 booking details. Rule state kept.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet; turn 2 stars 2 (generic hotel); turn 4 changed price to moderate; turn 6 named Ashley Hotel; turn 8 booking details. Rule state kept.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 602,
+  "out": 159,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006135,
+ "latency_ms": 2813
+}

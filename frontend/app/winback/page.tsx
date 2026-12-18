@@ -15,7 +15,9 @@ import { ChatReplay } from "@/components/chat/chat-replay";
 import { cn, fmtMAD, hasArabic, isRtlLang } from "@/lib/utils";
 
 const body = (d: WinbackDraftOut) => d.edited_body ?? d.body;
-const expected = (d: WinbackDraftOut) => Math.round((d.lost_mad * (d.recoverability ?? 0)) / 100);
+const lost = (d: WinbackDraftOut) => d.lost_aed ?? d.lost_mad;
+const expected = (d: WinbackDraftOut) => Math.round((lost(d) * (d.recoverability ?? 0)) / 100);
+const intent = (d: WinbackDraftOut) => d.category === "booking_not_completed";
 
 function OriginalChat({ convId }: { convId: number }) {
   const [open, setOpen] = useState(false);
@@ -95,8 +97,13 @@ function Detail({ d, onChange, onRegen, regen }: { d: WinbackDraftOut; onChange:
         <Badge tone={sent ? "accent" : d.status === "approved" ? "info" : "neutral"} data-testid="draft-status">{d.status}</Badge>
         <Badge tone={d.source === "stub" ? "warn" : "neutral"}>source: {d.source}</Badge>
         <div className="flex w-full items-center gap-4 text-xs text-muted sm:ms-auto sm:w-auto">
-          <span>Lost <span className="num text-fg">{fmtMAD(d.lost_mad)}</span></span><RecovMeter value={d.recoverability} compact />
+          <span title="Assumed value: MultiWOZ has no prices">At stake <span className="num text-fg">{fmtMAD(lost(d))}</span> <span className="text-faint">(assumed)</span></span><RecovMeter value={d.recoverability} compact />
         </div>
+      </div>
+      <div className="flex flex-wrap items-start gap-2 rounded-xl border border-line bg-white/[.02] px-4 py-3 text-xs text-muted" data-testid="winback-context">
+        <Badge tone={intent(d) ? "accent" : "neutral"}>{intent(d) ? "booking intent" : "info request"}</Badge>
+        {d.dialogue_id && <span className="font-mono text-[11px] text-faint">MultiWOZ {d.dialogue_id}</span>}
+        {d.summary && <p className="w-full leading-relaxed"><span className="text-faint">Why they left (Claude autopsy): </span>{d.summary}</p>}
       </div>
       <OriginalChat convId={d.conv_id} />
       <div className="grid gap-4 xl:grid-cols-[1fr_330px]">
@@ -104,8 +111,8 @@ function Detail({ d, onChange, onRegen, regen }: { d: WinbackDraftOut; onChange:
           <Card><CardHeader icon={<Bot />} title="Agent tool trace" sub="Discount cap is enforced in code, not by the model" /><div className="p-5 pt-4"><ToolTrace steps={d.tool_trace} /></div></Card>
           {d.offer && <OfferCard offer={d.offer} />}
           <Card>
-            <CardHeader title="Message draft" sub="Edit before sending. Language and tone match the customer." />
-            <div className="space-y-3 p-5 pt-3">
+            <CardHeader title="Message draft" sub="Edit before sending. Every price comes from make_offer (AED)." />
+            <div className="space-y-3 p-5 pt-3" data-testid="winback-draft">
               <textarea ref={ta} data-testid="draft-textarea" dir="auto" value={text} onChange={(e) => setText(e.target.value)} disabled={sent} rows={5}
                 className={cn("w-full resize-y rounded-lg border border-line-strong bg-bg p-3 text-sm leading-relaxed focus:border-accent/60 focus:outline-none focus:ring-2 focus:ring-accent/20 disabled:opacity-60", rtl && "font-arabic text-[15px]")} />
               {err && <p className="text-xs text-rose-300" data-testid="winback-error">{err}</p>}
@@ -121,7 +128,7 @@ function Detail({ d, onChange, onRegen, regen }: { d: WinbackDraftOut; onChange:
           </Card>
         </div>
         <div className="xl:sticky xl:top-20 xl:self-start">
-          <PhoneFrame body={text} sent={sent} time={sent ? "just now" : "draft"} />
+          <div data-testid="winback-phone"><PhoneFrame body={text} sent={sent} time={sent ? "just now" : "draft"} /></div>
           <AnimatePresence>
             {sent && (
               <motion.div initial={{ opacity: 0, y: 8, scale: 0.96 }} animate={{ opacity: 1, y: 0, scale: 1 }} className="mx-auto mt-4 flex w-[300px] items-center gap-2 rounded-lg border border-emerald-400/30 bg-emerald-400/10 px-3 py-2 text-xs text-emerald-300" data-testid="sent-banner">
@@ -143,7 +150,7 @@ function Inner() {
   const [regen, setRegen] = useState(false);
   const [genFor, setGenFor] = useState<number | null>(null);
 
-  const list = useMemo(() => (data ?? []).slice().sort((a, b) => expected(b) - expected(a)), [data]);
+  const list = useMemo(() => (data ?? []).slice().sort((a, b) => (Number(intent(b)) - Number(intent(a))) || (expected(b) - expected(a))), [data]);
   const upsert = useCallback((n: WinbackDraftOut) => setData((p) => { const a = p ?? []; return a.some((x) => x.id === n.id) ? a.map((x) => (x.id === n.id ? n : x)) : [...a, n]; }), [setData]);
 
   useEffect(() => {
@@ -198,7 +205,7 @@ function Inner() {
   ];
   return (
     <div data-testid="winback">
-      <PageHeader eyebrow={<><Bot className="h-3.5 w-3.5" />Agent drafts, a human approves</>} title="Win-back inbox" sub={<><span className="num text-fg">{pending}</span> drafts awaiting review, sorted by expected recovery. <span className="hidden text-faint md:inline">J/K to move · A approve · S send</span></>} />
+      <PageHeader eyebrow={<><Bot className="h-3.5 w-3.5" />Agent drafts, a human approves</>} title="Win-back inbox" sub={<><span className="num text-fg">{pending}</span> drafts for real MultiWOZ customers who left without booking. Claude Opus used tools on the Cambridge inventory to write each one; booking-intent chats first. <span className="hidden text-faint md:inline">J/K to move · A approve · S send</span></>} />
       <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4" data-testid="winback-stats">
         {stats.map(([I, l, v, c], i) => (
           <motion.div key={l} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25, delay: i * 0.04 }}>
@@ -217,7 +224,8 @@ function Inner() {
               <button key={d.id} onClick={() => setSel(d.id)} data-testid="lead-item"
                 className={cn("relative w-[250px] shrink-0 rounded-xl p-3 text-start transition-colors lg:mb-0.5 lg:w-full", sel === d.id ? "bg-white/[.06] ring-1 ring-white/[.12]" : "hover:bg-white/[.03]")}>
                 {sel === d.id && <motion.span layoutId="lead-active" className="absolute inset-y-3 left-0 hidden w-[2px] rounded-full bg-accent shadow-[0_0_10px_rgba(52,211,153,.8)] lg:block" />}
-                <div className="flex items-center justify-between"><span className="text-[13px] font-medium">#{d.conv_id} · {d.city}</span><LangBadge lang={d.language} /></div>
+                <div className="flex items-center justify-between"><span className="text-[13px] font-medium">#{d.conv_id} · {d.city}</span>{intent(d) ? <Badge tone="accent">intent</Badge> : <LangBadge lang={d.language} />}</div>
+                {d.offer && <div className="mt-1 truncate text-[11px] text-faint">{d.offer.hotel_name} · <span className="num">{d.offer.currency ?? "AED"} {(d.offer.nightly ?? d.offer.nightly_mad).toLocaleString("en-US")}</span>/night</div>}
                 <div className="mt-1.5 flex items-center justify-between"><CauseBadge cause={d.root_cause} />
                   {d.status === "sent" ? <Badge tone="accent"><CheckCheck className="h-3 w-3" />sent</Badge> : d.status === "approved" ? <Badge tone="info">approved</Badge> : null}</div>
                 <div className="mt-2 flex items-center justify-between text-xs text-muted"><span>Expected <span className="num font-medium text-fg">{fmtMAD(expected(d))}</span></span><RecovMeter value={d.recoverability} compact /></div>

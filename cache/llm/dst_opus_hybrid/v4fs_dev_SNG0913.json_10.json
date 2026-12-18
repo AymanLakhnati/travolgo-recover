@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 stars 2; turn2 wifi/parking; turn4 booking 2 people, 3 nights, wednesday; turn8 chose Express; last turn insists hotel not guesthouse -> type hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 stars 2; turn2 wifi/parking; turn4 booking 2 people, 3 nights, wednesday; turn8 chose Express; last turn insists hotel not guesthouse -> type hotel.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSxQYKEAgkGAI4AUIIdGhpbmtpbmcSDLdLox3pL2/gc4QZkRoMv//JW5FX7HI7NWD9IjCJBG1JdAQFLCSa51CSpYM1Dnj4dOhJmVX02XbzORCrytX6f9wWHyrbdrTAi08iizMq4gURMqLTnpLbPBsFyNC52QqlzgfP1DbSkpLRqwx/YRU1dZ3GPNMNCMfZW/ABsAirmbSPeqaTmOb8V11AWwL6e8TqMbV5PIalpIq4486o11iAgAzocTRat4Zwf2xfMH9EAA3Z6anx89k+9d6iUfTBMaD1gkbu9U3B44s2yyMvmSmpCWunr1gd+vVpFdyRCTcsAKN/6dzGppZwVz8Oysyb/FvhdN5yd00V1aOz1U8CO2DIonnS/DuMW9XeHtMieQopvMuVLR3MvIIHxe6CLdaGgezRhJFF36j9YtW+oKCkWrh+mnSc269V4XM3vQhnArgReDLNVI9vLnTe25FcXu0zHOyfAWPRtkHaKa7eMypxVRo6Q6yaxm2oKU3eoyJghWDvwrUhs1Dz5vVM3Tehsh7SJ9KWA7dd0+z6aBZOwRVUFW1nQQ7e/yDNpZYk3mtq/ILRfj9Gwc4rKHEB5ExIP8HG6NkEBri5P5D9MUohzPE7Ymbs2eQY3FoD2C8djCCLWlamkWshv7pBK/+Mq1bheA/JA8DMRSp2UhOrWRKs0U+V+ySqRtrUDs9DJ4PjmTSWquGqyaJR0Od6qdrsIhCnprJnUm3sBORKCWkV7pjV2IgGBQQ40aDVWFQeT5Wf1vwKuU6gkE0ZeNnrgjSn1ba9MLU0EXOxVR7PcXW3cgLKtVUhf63s/tWXTGWlZ7tXK7LBYg4qzR7RjaYoqRznRZDi1xOUVioyM1Cm92kGdES97goB3XbmotQWbcjvTqxR/WimyETvLv1AIromacODEKHc/vyt07FGkomJ8tjrO+YaLQdwTq0oKCAR/gPrv5YCw/mlTLJwQ4gPupBrgncnUTfoeKV6IsO52ES1I9eOt37f6TtlneWsz/5C8BJFYWgueLtjQ8rJMC85dnvCyUPUiJ2+QB/KRPyJUkrFSUfaO+gczeMBdzgBfRPV3CNRfMNy05XLiVClEiQ9V+Y2df4EpavTNrGmr2EFkQgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 stars 2; turn2 wifi/parking; turn4 booking 2 people, 3 nights, wednesday; turn8 chose Express; last turn insists hotel not guesthouse -> type hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 634,
+  "out": 247,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010354,
+ "latency_ms": 3399
+}

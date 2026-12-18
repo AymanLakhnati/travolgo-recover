@@ -1,0 +1,62 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQS+AUKEAgkGAI4AUIIdGhpbmtpbmcSDIrusJcCLoM5iaaczhoMiO52Rxr7zG+LWDwwIjBneVn85K89Vkb+9+THhoSioWNoALLsnIdq+6W0OPcdqFTlqRgffTCkky0E/vvwotcqlQV3fupDd1gRkxCdGm63+UMsvifk9WanNbZPljZgFPmmXWVqW492TgJsc/Bnrw7Q6y1ydEyQ8NXdxdOsStYYP83aFiU/jVHpGcWy3fkfpkCfsoaDJMMtT+iio1ERKWMfvq3c0QbpcCQHpi9bAc4FCzhRC3PW41oejiTHsGsoNdvqoxAAZrRlNOhsTsGICH4EZcaoZIhOYhcLA9vetiFNaC5SAjAakfI6TSjs3FDZIlbvO4IGSb9XTHmaC+yXHL8nGXEe8oMC/yG8FYjCJFq2hBsD/j4k3XoMhX0yz4CwMoYgJZatBC71tMnDxsvnyhssuLUoOqr1b8FMG1/zCohQHLUCz5xHTBOLd7nIiyqBPQtuen28+IsJBnNtnrP65Dhz26f3jTnummBU++6lkn6Qs3gpN5GE/u1Re8cuUOYa6q8tvMLYrP1BoQlUwyVVCzvssvdA2urtqXN9nyU0nm91SgtB/m4nnTB+PHFrKIO2eY4NmJtfDUVvAXSphIih+uHdFDYlvWllWFrg11yDwE1FnpnqTIyDMXfzZB3rnIN//O1kBl8XUSpnUJHMpu5ci6i0kXIzMEc0zDhiUnYkFNA0UBmZNx+12Y5a8XoOkWX+Iw5VbP3BykniOejVoqW2EwHQLelP02S9uS4bkRELCNL8p/gVfNehH192Q8OQxLuwzdmg6qkg+FMVSk3jHavaOPTsk8qMwTL2nnCkOCuhBHfQIEiI+pITPapfW0oqn6jof0xq7SzcGC3J0WXzbeZmiQFt+JtW5TcwIZnOoJls4avpGXSC6mRllUtM8X+e7eaNadzcTShxe1WsQochsmkCAEZ7viI0p/jlQt08i8TONRYSfLjbtA6cc8nMUzF1t84RhSKN877pHLmbGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01RNZcrxLiDzqGessAVdRMLP",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "west",
+    "min_stars": 4,
+    "pricerange": "moderate"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01TN6d3RHsaawGudBgvY17gr",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "north",
+    "min_stars": 4,
+    "pricerange": "moderate",
+    "parking": true,
+    "internet": true
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01AC7ptWBTchuuVVQhXSi8uo",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "acorn"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 659,
+  "out": 419,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01138,
+ "latency_ms": 3625
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set cheap and wifi yes; turn 2 set 2 stars. 'a hotel with a 2 star rating' is generic use of hotel, so type stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set cheap and wifi yes; turn 2 set 2 stars. 'a hotel with a 2 star rating' is generic use of hotel, so type stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set cheap and wifi yes; turn 2 set 2 stars. 'a hotel with a 2 star rating' is generic use of hotel, so type stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 209,
+  "out": 137,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004123,
+ "latency_ms": 2552
+}

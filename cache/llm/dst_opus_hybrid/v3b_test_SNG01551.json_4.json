@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 stars 3; turn 2 accepted 4 stars, parking yes; turn 3 changed stars to 5. 'hotels' generic, type null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"5\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 stars 3; turn 2 accepted 4 stars, parking yes; turn 3 changed stars to 5. 'hotels' generic, type null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "5",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 stars 3; turn 2 accepted 4 stars, parking yes; turn 3 changed stars to 5. 'hotels' generic, type null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"5\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 252,
+  "out": 131,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004175,
+ "latency_ms": 2011
+}

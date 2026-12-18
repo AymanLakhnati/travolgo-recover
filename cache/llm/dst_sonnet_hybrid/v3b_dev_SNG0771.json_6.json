@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes. Turn 2 sets cheap. Turn 4 books Rosa's B&B for 5 people. Turn 6 sets Thursday and 3 nights. Stars were only asked about, with no value given.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 sets area south and internet yes. Turn 2 sets cheap. Turn 4 books Rosa's B&B for 5 people. Turn 6 sets Thursday and 3 nights. Stars were only asked about, with no value given.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "rosa's bed and breakfast",
+  "bookday": "thursday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS0gYKEAgkGAI4AUIIdGhpbmtpbmcSDP6EtL7SJUTq2dxbBhoMVXOfY3YlL7o+kCzLIjC0Xg56HJ24iM4X/T1nB9gRqRscPUHPMFwBs3cAf7/ji/rZP23mehQj0rk0wbpl3n8q7wWcQHqPP34tQ3te3jK1bo4cpWGDaphC/iK9nDyZ7V3hb7iQAToHd+KTEVmA0mIfQR5KdJMxA6bhvHApYYuw5cgdMdpdJBqHUEwnzrZpjzIv0Jr5a6qlxAAJYEyIZPv1c3+idHXSSPpA07qwEdGwZ88uf7VCaZyFjVdl2V7GdjP/j2w7HGI4SG06jWrjeppmNqkVrzuoWaSsgNhE1Q9FkBWOzQROFHw1F8h+gjnxhLutikC+j7RGTry9QxURLohumQ3J+LdwqZadO3XMMNPY0xZV9UwP/pubfpCpeT0JhFiHnrZp10RwKFV0SeYE81QMRE78DflRq8pZzTHaa+frQHgGOPue/QiTxxslnRCK6hh2dX9jUBqjj+McmLo0Fxi2tpzsyjVfuIRBQDInv8Yn1IiT7BSYC1I05rLUFqOvSJPrM47Nsfe3Kh0DoeanR4T3JA77biFc3jcyrXhY+CHIm3Zo/RCPuFsa21I8h0W7LLKX1g9MoIsA2RokWJXvSESC9peFPMFFuvH0iDJ5WxVQ1io1EvJcFxEEH241Qhk3vKSqoTzv2w4aUUTzidQzo+jX5nB7YY5pUlqYCr6T692Pr39R3WPLsRgy+Usw0qeUcp+BVL8FQqrG9mdHudHLdrfdqe7+PhredKzlUoqigP2062QDbchh+xeBv1QV1NIg4w22hno0fDLuZZ2612bKIUITiQ0D0XvBKyYWks/NDuzSK4m5sW684IUYf/jdMxlhgWJBO8zMvvUeDEnuoj5AOwlCXZFoS4T5ZV+qD4UNBzLvYN5w95tq8ysTVcNSWjP/rBp8J7ZfcTEoVT4S8HElLIHV406Vl4Dh0gDysZawo8DFv78SBIdV7+Q9mpoRK4eIR53v8K9sYeR8ZP1+JkayefHSd5x+arBI9KiG1C44lFoxiXUfGfEe5JTZahTB3BwaLZieknkW5mQ/YExpaJsJpAnyeSLR24AGZhZAZ8FIf0W5xrOx2FzlNtCSKihaVXPvm36cGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area south and internet yes. Turn 2 sets cheap. Turn 4 books Rosa's B&B for 5 people. Turn 6 sets Thursday and 3 nights. Stars were only asked about, with no value given.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"rosa's bed and breakfast\",\"bookday\":\"thursday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 483,
+  "out": 252,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00376,
+ "latency_ms": 2884
+}

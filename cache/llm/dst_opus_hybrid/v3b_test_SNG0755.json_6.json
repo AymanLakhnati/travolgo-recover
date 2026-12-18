@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"T1 internet yes; T2 cheap; T3 'no not really' to area leaves null, hotel type, parking yes; T4 accepts cambridge belfry, sunday, 3 nights.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"sunday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "T1 internet yes; T2 cheap; T3 'no not really' to area leaves null, hotel type, parking yes; T4 accepts cambridge belfry, sunday, 3 nights.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "cambridge belfry",
+  "bookday": "sunday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"T1 internet yes; T2 cheap; T3 'no not really' to area leaves null, hotel type, parking yes; T4 accepts cambridge belfry, sunday, 3 nights.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"cambridge belfry\",\"bookday\":\"sunday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 502,
+  "out": 155,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005655,
+ "latency_ms": 2322
+}

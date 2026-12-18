@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 named warkworth house; turn2 set 3 people, 5 nights, thursday; turn4 changed day to friday.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn0 named warkworth house; turn2 set 3 people, 5 nights, thursday; turn4 changed day to friday.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "warkworth house",
+  "bookday": "friday",
+  "bookpeople": "3",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 named warkworth house; turn2 set 3 people, 5 nights, thursday; turn4 changed day to friday.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"warkworth house\",\"bookday\":\"friday\",\"bookpeople\":\"3\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 293,
+  "out": 125,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004219,
+ "latency_ms": 1807
+}

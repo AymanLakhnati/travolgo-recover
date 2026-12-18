@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 'find a hotel' is generic, so type should be null, not hotel. Turn 2 sets pricerange cheap and stars 4. Turn 3 sets parking yes. Turn 4 gives bookday tuesday, bookstay 5, bookpeople 2. No area or name given.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 'find a hotel' is generic, so type should be null, not hotel. Turn 2 sets pricerange cheap and stars 4. Turn 3 sets parking yes. Turn 4 gives bookday tuesday, bookstay 5, bookpeople 2. No area or name given.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "tuesday",
+  "bookpeople": "2",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS4AcKEAgkGAI4AUIIdGhpbmtpbmcSDKNA4YIrvSbZEI5QMRoMPdvDZZBZmOHs1i8TIjApyUfZvpjIuV2OlGsf+1MOODkfWNe1dSb9Umc71u4cLB0kl8XgSVqPF4oOpHKVElAq/QaD5tqk/oIaXI+0Gs5nlTR9U15gL6eLcbfAotLKdGTzYQFuIS9pup8+AqnWH18dKFup9Fmh/fjVV83TVZOcFneCbcwb6orN5BS9Ucay83Twaz8s8UAEkW4t7l8J7TEcUau/BCyTI+CTYMj0mFVcQCRw2hgzrsaSnpfe0hOtePs7daGEe+XD4FrIJhllBNFTM4nFrKsdlgs9LsrGQOJu6l8bx5a+6J3i5BCMR/foE+Ty2gIe+0osCEeHBkRNFUYLOQzUnXBppDXPvhmRvvMnURAEiOHjm9LMCtO8mONzbnU6sZ/qC3jsdypnOQ/lYDzrND73zzS/u89T/fMPJZ3UBRgO5HH7fE9HQhyGQY+x3xfn298w1xZXSl68UPPIgu/jyk296hbU6VkUZZYHkGwGWoaHde4VfIafAPAtNBPYtrFW0AiuBSU9WdTvQ8HMFgHRtJlUFbbTXVmncMpODpEXHpJb0v6dM1AStQ5MzXLWKQC+D72FfS6v36YkmTG320Xsu78JYQOSB4mB6AsRnFm3XYgvY/4GDIZ6OV4+QUbAySo+c9/craA9ykewAYrUZL+c8HE9hxT4lSDCyZ0bUAg9vMnSZm+C1Qe8hG5EcyyxoYiuC3cLQsK1I3jiysp6kn/5YO/99aVo00JnnRFFwGXfrMChoa+Aq8jPNdv9VdbQOg2xb0tsyMce7/Kii1oFXEDhpMggIf10AJ46TY1/TLFPLs3QtkcsSJOOs14x7phr5oDODA+1gxiY9h1/ceMvm3t09ZCNj0Rie81kyPz0v3qYQOkChbPJRhutvM3WMNvpTjN6iSyGD0jzchtqIz9Cdq95od8oASgsgwjKb5wQtljVXNTILrbTD+FKESs//lZn9VnCTlTCq82CDZShFM8S/BaHP7gt79CF6+BsRxqzgXRm1hPS0pLutMCtZ0wzU8IYN/AS39rifbYDyjWkxWDQvq/vQsItrWKEW9AYdDslxq2M2L8WZkG8OLf+mFrAZaRUuRpGnPwDE79fY9n81pGSNXYKdNy8tcPObYVL3DYzr6tV05BRMSirDqeyR8P2Cp6FphSC1v3GI/digzO8BtobwHdXvIKMJVqG8+Jd3NY0rSm8jfDOnMrtHZ28IBbBcUsFSyWQOCsQn7uHyapjoWKioQVL0AonUbDbSDubbukGO/Qp1I4DfxazL373JHV60/GT7RgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 1 'find a hotel' is generic, so type should be null, not hotel. Turn 2 sets pricerange cheap and stars 4. Turn 3 sets parking yes. Turn 4 gives bookday tuesday, bookstay 5, bookpeople 2. No area or name given.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"tuesday\",\"bookpeople\":\"2\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 479,
+  "out": 325,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000354,
+ "latency_ms": 2108
+}

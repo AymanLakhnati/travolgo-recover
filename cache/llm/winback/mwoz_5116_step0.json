@@ -1,0 +1,40 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01PN48BdzJ6DpSphzQQnar1v",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "Autumn"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01KEMiL1QkjQqGSJGRwU2iBF",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "east",
+    "type": "guesthouse"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 836,
+  "out": 178,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007268,
+ "latency_ms": 2115
+}

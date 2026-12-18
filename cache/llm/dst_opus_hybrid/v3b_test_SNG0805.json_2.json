@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 sets moderate price. The user explicitly wants a place without free parking, so parking is no; the rule engine's 'yes' ignored the negation. 'Hotel or guesthouse' sets no type.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 2 sets moderate price. The user explicitly wants a place without free parking, so parking is no; the rule engine's 'yes' ignored the negation. 'Hotel or guesthouse' sets no type.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "no",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSzgYKEAgkGAI4AUIIdGhpbmtpbmcSDFYCwyXn6chz2WYRMhoMHPI1orpF3VHIrem3IjBbiLzZl+oWJfIqet4zSsjrN0RXq9mPNGtOYWNoJ0+gryluQjQ//c/sZozYWSEmOmAq6wXhd08VFvLJAS+KI5Y0nCEr2BH+owGaW4hScF40Kcq/T9n20+p1N/YzDpEDSqY77ADIVQerWwugx3rbrZzUY+shLP4XF8x7Y3QKsUHbOzzedsr4a8KYfdYwPrjv216HA0tnaLYptmrxWde9vBQEG9rjcu2p+yLC0sdJHqxP5e944NQ84yctin2GI6nTIRbCcfDXk+3OWqy17zRW5wH10UGAMCeffFJTF/YEeJAjhZ5igzsqmlOE9wj7qW1qq3eFWWoqglPsLx3/QY97CzrKrvr2u/dH1WkbhUtJjb1iPXkiW7hCVnm16n9HQUNKLYkzIxSAxuf2GijC2rpghTnqs16Pp7okAKKO9BINn3T48uoIyZNeEubqYbH2pRvbBZOJsKg/mZpM7lMjxHKG56+cmIUqomqewj0mAwKrM6/oZHS67FvWnP6Xd3URPmbO/9Rx46yPPemJVTryLHO96j/0iXwdf3V+LUTkgOLpHCb8DWrERaxFnkg+bmcaKQvK7I0CClfAVgpsuAoyz1kVfuVmVmG4Ww7+5sbc8N1Wm9rBINRcGZU6Sjo0+M+k9xTOoD2uS5G/WFezzNudhIDVV7vNdHrZcc7l4qmAVWeQDySLcc7hexGwYHs9vEO89UlhQSgozYsQJHFRBRrmPwgCnKBag2e++SGAxwTEd+JZP4Okcy8/ZHVhMRm8C485CJAV6EpfPLfOETz+DpuRBG8rkX2toaiD7IoTh4YJgUCk+cnZX+zgX5YYPrhPqcNH2xF8GPQemHeatpfhrlVmr8Eeux89dklarqH6+zzmVsA4lelUymimhCP7mEMGkxA+YzgQVoaDMxVsc6h5tlYC/T6iU5HWBGVG1mo90yA4Xv4MJ+4VB/1qLvuboaMKlzgF4eHyBNbOJ4t0VaQMpc9ACnWLAZHIXfvfSYKV0YUR9wSn19teMYTFVp+irkZQLKVubiV/qkz2xwXZcCIpVxBnDlAeXdcX0X3x9CKzyAqptCYggmQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 2 sets moderate price. The user explicitly wants a place without free parking, so parking is no; the rule engine's 'yes' ignored the negation. 'Hotel or guesthouse' sets no type.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"no\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 183,
+  "out": 227,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005819,
+ "latency_ms": 3069
+}

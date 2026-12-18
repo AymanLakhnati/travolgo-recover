@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of Allenbell?\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer asked for Allenbell's actual price, but the bot only said 'cheap price range' and pushed to book, so the customer left without the fact.\",\"reasoning_steps\":[\"Customer first wanted an expensive guesthouse, then switched to cheap guesthouses.\",\"The bot offered Allenbell; the customer asked for its star rating, then its exact price.\",\"The bot gave only a vague 'cheap price range' instead of a nightly price, then pushed to book.\",\"This is missing_info, not price_too_high: the customer never objected to a price because none was quoted.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Recoverability is moderate: the exit was polite and interest was real, so a follow-up quoting the exact price could restart it.\"]}",
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of Allenbell?\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer asked for Allenbell's actual price, but the bot only said 'cheap price range' and pushed to book, so the customer left without the fact.\",\"reasoning_steps\":[\"Customer first wanted an expensive guesthouse, then switched to cheap guesthouses.\",\"The bot offered Allenbell; the customer asked for its star rating, then its exact price.\",\"The bot gave only a vague 'cheap price range' instead of a nightly price, then pushed to book.\",\"This is missing_info, not price_too_high: the customer never objected to a price because none was quoted.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.\",\"Recoverability is moderate: the exit was polite and interest was real, so a follow-up quoting the exact price could restart it.\"]}",
  "data": {
   "drop_turn": 10,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "The bot offered Allenbell; the customer asked for its star rating, then its exact price.",
    "The bot gave only a vague 'cheap price range' instead of a nightly price, then pushed to book.",
    "This is missing_info, not price_too_high: the customer never objected to a price because none was quoted.",
-   "No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.",
+   "No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.",
    "Recoverability is moderate: the exit was polite and interest was real, so a follow-up quoting the exact price could restart it."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of Allenbell?\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer asked for Allenbell's actual price, but the bot only said 'cheap price range' and pushed to book, so the customer left without the fact.\",\"reasoning_steps\":[\"Customer first wanted an expensive guesthouse, then switched to cheap guesthouses.\",\"The bot offered Allenbell; the customer asked for its star rating, then its exact price.\",\"The bot gave only a vague 'cheap price range' instead of a nightly price, then pushed to book.\",\"This is missing_info, not price_too_high: the customer never objected to a price because none was quoted.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Recoverability is moderate: the exit was polite and interest was real, so a follow-up quoting the exact price could restart it.\"]}",
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of Allenbell?\",\"lost_revenue_mad\":0,\"recoverability\":50,\"summary\":\"The customer asked for Allenbell's actual price, but the bot only said 'cheap price range' and pushed to book, so the customer left without the fact.\",\"reasoning_steps\":[\"Customer first wanted an expensive guesthouse, then switched to cheap guesthouses.\",\"The bot offered Allenbell; the customer asked for its star rating, then its exact price.\",\"The bot gave only a vague 'cheap price range' instead of a nightly price, then pushed to book.\",\"This is missing_info, not price_too_high: the customer never objected to a price because none was quoted.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.\",\"Recoverability is moderate: the exit was polite and interest was real, so a follow-up quoting the exact price could restart it.\"]}",
    "type": "text"
   }
  ],

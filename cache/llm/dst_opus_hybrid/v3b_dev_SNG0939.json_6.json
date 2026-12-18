@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 4-star guesthouse. Turn 2: moderate price. Turn 4: parking/wifi don't matter (that refers to them). Turn 6: books the proposed Avalon for Tuesday, 5 nights, 7 people.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":\"avalon\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0: 4-star guesthouse. Turn 2: moderate price. Turn 4: parking/wifi don't matter (that refers to them). Turn 6: books the proposed Avalon for Tuesday, 5 nights, 7 people.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "dontcare",
+  "name": "avalon",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSlgkKEAgkGAI4AUIIdGhpbmtpbmcSDOWwywmFiEFCrvO0xBoMDd05r63cnHfea/dJIjAz0DK1wiFp5ohDQfl4fmJVZ7b7Q1UcZgIC2rbniqneyyvc83DgEMpSCjASMYfhqDEqswi5MaZWfGr6Vp1myhxa72QOxsLSU5Dhgfcot86Q+62MLpLMr8CduiTju1eC6LdAigZ2kE5clOGm7dafFEDzRW5o2sctFB9ibjsy++YpFoc+ZwYtxeMLcXsu+sfHZY7dZsZFCK3IIgH0Si2asjJz/RbaZVv70HVWsSpEJkL6AfwvzR+lfG5ETww0xW/7OVRZMKxd4W7ZpLUv1seqHUyqm6RTaoSKIDWxzOf1nweeXNF39w6AXnRyozgf3XJDr5qfJ008MtlNEoBHQavNxhIdJ/TDLtl8rEfbiT2CVotfR2qeMm1XeLrFf4fgGipwwnCruINubyJNJ0BjFLWCk3FLG8CCKkCFq2U+IOk+wjREPrgNpQeObiL1h8ntSh6rNdsi6GDn6Sc+vfaStuUcCAnNfA9Y7p3yMc+gPTr3g21o40wVJ8BFBymoVN9E8hpErRoqz/If3RjwOK0N0/BAN/oJwaAa3VlUGB375Rxg9A6MKP72bIngTyOt2bTASzu4u27QKOVnm7i0NjEwfHLcHtHh6+XaKB3b2c2ZBNCkgN+i+SijAvoAbXwsu6zVEtRO5Lk4rnoToFyuEabVNu/1wXridLhvO5+tu+cS6FZUij3WsjD23Lxk3w9BHoRYfLW0eAjKsH6D+OOfZzIuMFEbj4y+5MEyWl/NhTc7qedcCfCpmFlcSnxW3MnywNY5l2uJcfRNt3kezmLCeAqSKQ9BZQz5aztxWtILaZ+JJbu66hEn2KwCacgV+K57+aIZhZsrrGy0WyjYK8vENazEDmYeShfWPIryzkCAgJzhuJluhWUNR9iT/Khaitybiop5fU5N8wFk8mgREC7KXgCR4ynd4GoB/I3EEYWcGybc1fb05AsrRiiOFTfx0jeMm5FtEfxXClKkPnc5yMiCnvtsPM03ot6gFIBPPq3l0Q3aSjRLat8qn5ValqqWxp0Eee0A4Y4d76ZZ99w7dV2JFMJth007GTwNnz7LjkkJJ4fgVq7ECzT8upFkhv/Ce1LG0xjZjAhVC2sgxd0nbaf9YZ0wsaBzzff5tcmMPD/DJnjAf49hj2bU6XELh31cLxOfwj16PWnJJfitUN4eOuL1AHOSRXUgoJl6gxGlOuhqiyCrf2oJw6GadjdEWVAiCESOm/1X0RB95pVxJitwk/zHu6J6j8VFxj+RXESlRNoyZ2Ae+Etv93r/IC123bjoXNH4Qmf2NL4BCdXJu7uOunIebgg1MqA5xwcAW9HEd1p+K2hveliYY3LMWmqBGXEiyWxXKvgvjgiEXQge4+25F0YYMF6lfJuXC5OaFK01Yb8sGL6nDxBarMsCZ0qIrbIM11KKUfY891IUoVa9QHOqyEUjUCnreHSpUMF3ALFd1GaXiUmT0qPAvNG2hdL+ZlIlYmXoa5NeDuXaZC4qFMR5pw0/gKHV5lsZHL0in7NSp4kWGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: 4-star guesthouse. Turn 2: moderate price. Turn 4: parking/wifi don't matter (that refers to them). Turn 6: books the proposed Avalon for Tuesday, 5 nights, 7 people.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":\"avalon\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 618,
+  "out": 377,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010559,
+ "latency_ms": 3846
+}

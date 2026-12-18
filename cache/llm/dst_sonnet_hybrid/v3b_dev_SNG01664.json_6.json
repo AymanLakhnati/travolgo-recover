@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: guesthouse, free wifi. Turn 2: at least 4 stars, moderate; area unsure (not named, stays null). Turn 4: no parking. Turn 6: accepts A and B Guest House, 3 nights, 3 people, Sunday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0: guesthouse, free wifi. Turn 2: at least 4 stars, moderate; area unsure (not named, stays null). Turn 4: no parking. Turn 6: accepts A and B Guest House, 3 nights, 3 people, Sunday.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "no",
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: guesthouse, free wifi. Turn 2: at least 4 stars, moderate; area unsure (not named, stays null). Turn 4: no parking. Turn 6: accepts A and B Guest House, 3 nights, 3 people, Sunday.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"no\",\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 622,
+  "out": 181,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003328,
+ "latency_ms": 2012
+}

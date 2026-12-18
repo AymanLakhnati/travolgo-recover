@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 'The hotel should include free wifi' sets type hotel and internet yes; 'cheap price range' sets pricerange cheap. Turn 2: asks about free parking, so parking yes. The user declined the booking, so name stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: 'The hotel should include free wifi' sets type hotel and internet yes; 'cheap price range' sets pricerange cheap. Turn 2: asks about free parking, so parking yes. The user declined the booking, so name stays null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSmAkKEAgkGAI4AUIIdGhpbmtpbmcSDEXDRJuHx2Qpfo/d2xoMq0f929YFxYeGpjm8IjCzPvA1CQO8Hliz8vjeTIfXA4Bl9RiJEBe0/UjC8rBwu9lMfR+x/ww7oTy1BDAYltkqtQhhCT9jMrbN0qCIr2DlzQQ+DJpwgg/ELPKNXQAH2gJTOt5v0/2kDRqJItcTv8eKJ4YGY/GiYBAyY/CST4iKTyIDaiS4Rdo4qJp8w0qJwR9sXPAUMuX1g87a7e0VGR03mRbFHWU/mTjxalqwGZgr/Sg7wM+MlA7QCqVsRIfg95vxzkgFVtH2CNZwBEfjOra5ct0nqokn3lYuTMQO3LYGn+fRugPreWUxJAqN/SsdP7+6BPqQprbOheqtYlz89NRV73TLf2mJ00zBVDrEyi0EzbRFyRbAG6vgHCFFHQCR62AuVJjpITXb5xWDZmMZKi6gNtEy7krqrxMOxTPPEt42VP5Bitp4usnyBbO9Z6wU47pah621kVjRpe2z6f36Xuz++Ur6F+MFSN2S4EZF4NgLpM+oRxnYgGNtEQIHGpzd+pjk6JLkJ4sGrBxymfvggI4MtJU/LffkCxf/CLqOLhkN+zJs3HA+pPLapQTwEvi+oHvkRoLIXNDTzZ1xrmU7/9Z+NiQ8CnY7ck/ngFEmJqc+YxaySVbBACAwpo0Sup9owOA0D8SxTXHLRFZr4x1aYzf4RKJe10pIdI9i1rJvOWUyU67SQC0VOo99GPeXDgRag8D9/5qaxZVPkKq+YwciZMBAMdwxyHyILLOr9ZM4mCYj9hgxxHPmPW2+0h0ZtdWa4ab8YB0bKQGH1jXZr4RSV+aeCWPXQtezq9qjHq6z/HB1zL0vlHHjNt2HZeyj1tL5Q+64v4s19rsqzxphTVS1dA2PRhV57Px/5gJCnOLAKvfjKgq6VGXyEcRJTLvPjRm5vuh/xUZ+O3uXcRhu7pGabcClN4oYB/lz+dqvQgg4mpXE/EP7iprnX+sQhEC2prAqAKcnhu1rFwH8FR6l2AsGozK37AjDH1wtmDeP2m9YaYBtbUEWo1Lrq9XIeSx5HiuUoiMOsY5Y2TMmJdhRysBVX4begK9RUb+MSJu070GUMr3Bf72f8ZQftCA97pIVvhwpDz9Vcb+QKRjmSDZcik19IL8GJHAn3/nRVLx61YX2qFccs43olGK/Gz8rGdaKIgqCQOrtucUmZZrX9Sff6wlHmN6MMb6Cll2ULWAPy6e5FbxzZhfcs1h/ilKeqe5LiJluDXzHCbY04GQEPN3STc/hVWtPjQP2+OFDjA3QuZnuY44TqrMkcYzF6zdowJ19E3kOfsTNo21dG9s/xf6b4LZKqjrJrjr1ePDYat+4bsmsyYPPpfKH/NMFX3XoM97GzqI/pKMJx9Daw8f1imlBpC313v75YzSBviao9PItupR/VTHdx0RBiKBr7B/pXu/OP4Jnm2LpSEka2FJJiuBjzuhwTBIf31xGVkxF2p1KCyiAG5lrK7x7hCV1HiotGrU6PvWBHAdF8GlXzAVgVI0U/as4dtKzPtiF9guRbSVqYjs6XRN3EK9t+gtClJcYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: 'The hotel should include free wifi' sets type hotel and internet yes; 'cheap price range' sets pricerange cheap. Turn 2: asks about free parking, so parking yes. The user declined the booking, so name stays null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 257,
+  "out": 356,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004348,
+ "latency_ms": 3360
+}

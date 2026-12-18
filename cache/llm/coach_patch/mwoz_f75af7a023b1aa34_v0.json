@@ -1,0 +1,29 @@
+{
+ "text": "{\"lines\":[\"When the customer asks about price, never answer with only a label like 'cheap' or 'moderate': quote the actual nightly rate in AED from the inventory, alongside the price-range label.\",\"If the customer has given dates or a number of nights, also state the total for their stay (nightly rate x nights) in AED; if not, quote the nightly rate and ask how many nights they need.\",\"When recommending a property, include its nightly rate in AED, area, stars, and whether it has free parking and free wifi in the same message, before asking whether they want to book.\",\"Answer every question the customer asked (price, stars, area, internet, parking) explicitly before offering to book; do not reply to a factual question with only a booking prompt.\",\"If the customer says they are not ready to book or only want information, give the requested facts, offer to hold or book later when they share day, people and nights, and do not repeat the booking push.\",\"Do not offer discounts unprompted; if the customer says the quoted rate is too high, first suggest a cheaper matching option from the inventory, and only if they still hesitate you may offer up to 10% off the stated total.\"],\"rationale\":\"Customers in this cluster left because they asked for real prices and details but got vague labels and premature booking pushes, so the patch makes the bot give concrete AED rates, totals and full property facts before any booking offer, without pressuring browsers.\"}",
+ "data": {
+  "lines": [
+   "When the customer asks about price, never answer with only a label like 'cheap' or 'moderate': quote the actual nightly rate in AED from the inventory, alongside the price-range label.",
+   "If the customer has given dates or a number of nights, also state the total for their stay (nightly rate x nights) in AED; if not, quote the nightly rate and ask how many nights they need.",
+   "When recommending a property, include its nightly rate in AED, area, stars, and whether it has free parking and free wifi in the same message, before asking whether they want to book.",
+   "Answer every question the customer asked (price, stars, area, internet, parking) explicitly before offering to book; do not reply to a factual question with only a booking prompt.",
+   "If the customer says they are not ready to book or only want information, give the requested facts, offer to hold or book later when they share day, people and nights, and do not repeat the booking push.",
+   "Do not offer discounts unprompted; if the customer says the quoted rate is too high, first suggest a cheaper matching option from the inventory, and only if they still hesitate you may offer up to 10% off the stated total."
+  ],
+  "rationale": "Customers in this cluster left because they asked for real prices and details but got vague labels and premature booking pushes, so the patch makes the bot give concrete AED rates, totals and full property facts before any booking offer, without pressuring browsers."
+ },
+ "content": [
+  {
+   "text": "{\"lines\":[\"When the customer asks about price, never answer with only a label like 'cheap' or 'moderate': quote the actual nightly rate in AED from the inventory, alongside the price-range label.\",\"If the customer has given dates or a number of nights, also state the total for their stay (nightly rate x nights) in AED; if not, quote the nightly rate and ask how many nights they need.\",\"When recommending a property, include its nightly rate in AED, area, stars, and whether it has free parking and free wifi in the same message, before asking whether they want to book.\",\"Answer every question the customer asked (price, stars, area, internet, parking) explicitly before offering to book; do not reply to a factual question with only a booking prompt.\",\"If the customer says they are not ready to book or only want information, give the requested facts, offer to hold or book later when they share day, people and nights, and do not repeat the booking push.\",\"Do not offer discounts unprompted; if the customer says the quoted rate is too high, first suggest a cheaper matching option from the inventory, and only if they still hesitate you may offer up to 10% off the stated total.\"],\"rationale\":\"Customers in this cluster left because they asked for real prices and details but got vague labels and premature booking pushes, so the patch makes the bot give concrete AED rates, totals and full property facts before any booking offer, without pressuring browsers.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 2037,
+  "out": 438,
+  "cache_read": 518,
+  "cache_write": 0
+ },
+ "cost_usd": 0.017012,
+ "latency_ms": 5678
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 set area west, type guesthouse; turn2 asked parking -> yes; turn4 chose Finches, booking 2 people Saturday 4 nights.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0 set area west, type guesthouse; turn2 asked parking -> yes; turn4 chose Finches, booking 2 people Saturday 4 nights.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "finches bed and breakfast",
+  "bookday": "saturday",
+  "bookpeople": "2",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 set area west, type guesthouse; turn2 asked parking -> yes; turn4 chose Finches, booking 2 people Saturday 4 nights.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"finches bed and breakfast\",\"bookday\":\"saturday\",\"bookpeople\":\"2\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 453,
+  "out": 147,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00763,
+ "latency_ms": 2421
+}

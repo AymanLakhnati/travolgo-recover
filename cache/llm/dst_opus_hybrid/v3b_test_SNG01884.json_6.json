@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: east, wifi, 'the hotel should' -> type hotel. Turn 2: 4 stars, parking. Turn 4: bare 'No' leaves price null; wednesday, 1 person, 5 nights. Accepted booking at allenbell.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0: east, wifi, 'the hotel should' -> type hotel. Turn 2: 4 stars, parking. Turn 4: bare 'No' leaves price null; wednesday, 1 person, 5 nights. Accepted booking at allenbell.",
+  "area": "east",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "allenbell",
+  "bookday": "wednesday",
+  "bookpeople": "1",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQS4ggKEAgkGAI4AUIIdGhpbmtpbmcSDCklH5EY6oxW4hryZRoMA+arMiVHdFSW/hwNIjChQH2tuvjsr4QTVXUhtshI8ktfSeyaJ5+dlmjplkhvAce9MAQFGzEgSDiapo5Fgv8q/wdkflVwpMx/VP6KMxYNGOOObLvpDqQ0irnXMWlp1uRIYEN0YnOs1M3pL+m6B4FQgEadrUAFB1WoqwAPA/rZGd71BQTxxz8s9jVEkQhDOtGPQHv0k94RQftd4I8KR4LC9mN/oeQznMAwG8dcrGvRQde88B8XKo1Vx7/5OcsU0FbkuSH8D69Ww3KoKMUreOZmRcaC6KMerVtL1cYKjrsX/JT+JLx/+IVp2R9lq36Y++/gsBtQv3HdQHbYsdV/jRxg2wSou2qj4xnVUQQicYqVc+MGBJj3/GDW1VOAgEuL43I2MpVM/vDL5iRFbYDaOYAGMfmzKSFYNKPDfhs9pbuTmQlZrhkAYVmsTVTd0BGkCKB5f3B33FiJ5pQHVQxJGWBSqjWAZqaY781Svw1camqnh/2m8h0QDwqInwaLdfbCta+ZCrkesIOIDSvFVQLL2wKvbHm65+izRFPADcPG+jC3eH0ywKhSlLhMQZc845ep8ZQqtNp1Gc9y2IpV0JXCSfGWkPFThe9YHE5G7zetW+n1t0S7V1eEd4ubre7jEXJTdQjS4i61v7iRthqN2nbMkSdIYBni5xUYPiDF7SGuewtLOKlRzPFe4L3UU2F6G8VYfyOz2nwdG2QVL7LyAfOarO5QPXCZplCJAyTVjEcaM7lwJdvQXsTX9jT0PG/czBOPpzIFAsCCUpM4lF0VXia6JTlDbFg2xQ7O1uApM/PWSZqLw+dLvuybHfNewizx9arbU10wgQqJoW5/OA+HAqHbD99CaCn/WhC6zv5BwQm63Xhysr43UjOtHLzyftecU/rBgLBonWG6TQtQapvc6XfZ9l2yao8mEWAeRl8wgCNarqIyfKSHObHeFP6O6DoG6oip+RX+cmY2USG8BQ7V1t0eWGjIz1nGT+vhKrq0Xc3S0+M08pgcWO2BZq7vQP7vvG/5c2HjlCOAoVDlK6Sop65nn8a6JhfuuNtJ2NwYL822fHpvm2kTaNcvMF+tsVThzIc4TYMpu+8lPp+VZmik2WVJmk0GOpJCaScy0bOlZ7KpokiYXL5/269Au2wT8CyyTc94okG6oHnq8ZJnxNVLwFqZX431cHHrCNP7ek9xPwwyNRHuzNpgrycIT8rwuyDbg6PoT6IuZWK+UGfJuO7UaWI98VZfMSS7S0gaR8b+aOWkEPPPodGwCwA8hW6ZIMcoPWxOzKxf6Lgcj8q4KaPa0zOK+ufWUp9FC5VuwpUQqOrVUarSYcExDXg8oitN9IiMvdpqzKYgls4mwhxNaO4joDZLdJF6FQ4NjerhzH7Q9PfXNv57TDJiKDHsoSUYPooDa5vUlvaca/oGHIvFFuYpuxMoXrvjP+apYVIvL2/ZiO6lM64CzqoYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: east, wifi, 'the hotel should' -> type hotel. Turn 2: 4 stars, parking. Turn 4: bare 'No' leaves price null; wednesday, 1 person, 5 nights. Accepted booking at allenbell.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"allenbell\",\"bookday\":\"wednesday\",\"bookpeople\":\"1\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 557,
+  "out": 358,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009935,
+ "latency_ms": 3859
+}

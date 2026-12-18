@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user asks for 2-star hotel or guesthouse; 'somewhere in town' is generic, not a centre constraint; type ambiguous so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user asks for 2-star hotel or guesthouse; 'somewhere in town' is generic, not a centre constraint; type ambiguous so null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvwcKEAgkGAI4AUIIdGhpbmtpbmcSDNpRilFc+CJlZjQeZxoMVNp7tQkyu8fSGUIAIjA1DL6elJWiv7Idea2IPVomBnq1K/hboRNwtvsuOYEJ0a9tZhl0GIfvZBC4GsYVD/4q3AZoT0EZLGKfVcGtyWxSIi9EqFogtnfVv521Yj5KQl71cFyqJMlYnKU0PJPYoMXCVN0lAuOyaOX3Cu39Rns475Gx1kVope098o46YwGgQrxLQvBpxAovFx/ziOuzds6WReVsWYu9f6sXZAXGGcDSOOaAPI519u2Xe5zpD3jRaQ1U8HdPwbjERvtFXVbg/wNcHXHvBj7EjokZQuFkv0ImocjahDGgAS4/bkIrpbFgHACjKHJtgwirGtOxfbeW+Tt6CDcr+s6elMCH9B38bZtTkH52qnzCZV/1ZRhPzUiSsS5U3HoDanx4p/XBoVEmH62WLhuHmBmeN6HIX9iPkhEBJxgtPEeLT1kgHA+Y9kjwsCp3AyR9fC7AGnFDznf2qCtc+hx5aFrmkCWregUmd7Fmi9HQYTAYeL9McgBkncbOu8+ad0BJvHMP8jr7v7H6riQdBgPhgDgxlvn8W2HOf/tdLXV1wbUbF/mj9LE4pYOSPXBImtprwR9XwpZH5gOS4/My6JTKWqhYqckqDM3b7NSEfrnyJW03VeQiFYStxXUupk2vmt74eLfPWQpetq00TrFmHBvmRruJbnlq5cMPycEyWiI7hsFWi0wgCZJL0rStg1FHHgkRpbryjjMZYERU7yyNJIEbkgZ2tqRfR43IZW27VONNVKEKkltSaGP0n9GbVMGY2Rh9G0yeuUldBWSk5GUbbPT+68Hi7LitD29mxhh/ruqmselOkdyinPETvw1Sg/oyI40uVnGInAYmWYqSyTWn5Jwsdxh/OVeppRcnbUBDqNxm/1MTNtiV7euPjZoP8C9AlLIsB73fefMEGxkHb3KYgd6+CX0dbtC7w289AURx0K45hjEPyMlP9WmwHSZ1ZibP4cpMtU/3wOod4slsr/DaN3I5vznNy7NFT4aUhxGKT/hRYk6Q9bVWViygkDflF76NSpVATQMxBEhSAlGd7Mh/oDtaRuDBAxNMQUY7tfjYT8ggnkLZ1flvVxlE7JsrMw1hUOpXpzyr7dUSF8J269+NoG+eJKxH+pMny7OFLpJ3ZFHFlYGQfiv5ZsdgJqkYGi6e+8YxrzxxDQyBenHORmh/0ND0JuTAYgRFiBhE198upG7q4YXTuIWRmTJ0iFDfMyH1gO8x42tsc7k715L3ERgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user asks for 2-star hotel or guesthouse; 'somewhere in town' is generic, not a centre constraint; type ambiguous so null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 107,
+  "out": 264,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006255,
+ "latency_ms": 3899
+}

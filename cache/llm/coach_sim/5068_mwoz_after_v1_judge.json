@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"After the bot apologized and stated the 279 AED/night price, the customer explicitly asked it to book The Cambridge Belfry for 1 night tonight for one guest and then confirmed receipt of the booking reference.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "After the bot apologized and stated the 279 AED/night price, the customer explicitly asked it to book The Cambridge Belfry for 1 night tonight for one guest and then confirmed receipt of the booking reference."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"After the bot apologized and stated the 279 AED/night price, the customer explicitly asked it to book The Cambridge Belfry for 1 night tonight for one guest and then confirmed receipt of the booking reference.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1178,
+  "out": 86,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006432,
+ "latency_ms": 1866
+}

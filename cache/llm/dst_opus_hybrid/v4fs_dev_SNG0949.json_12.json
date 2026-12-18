@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 set east guesthouse; price changed several times, final cheap (turn8); turn8 named Autumn House; turn10 asked about parking and wifi -> yes.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 set east guesthouse; price changed several times, final cheap (turn8); turn8 named Autumn House; turn10 asked about parking and wifi -> yes.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "autumn house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 set east guesthouse; price changed several times, final cheap (turn8); turn8 named Autumn House; turn10 asked about parking and wifi -> yes.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"autumn house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 712,
+  "out": 143,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008586,
+ "latency_ms": 2285
+}

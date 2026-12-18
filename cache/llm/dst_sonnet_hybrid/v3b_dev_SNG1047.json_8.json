@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3 and area south. Cheap was asked about in turns 2 and 4 but changed to expensive in turn 6. The last turn only asks the type, which sets no constraint. No name, since the user has not committed to a hotel.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3 and area south. Cheap was asked about in turns 2 and 4 but changed to expensive in turn 6. The last turn only asks the type, which sets no constraint. No name, since the user has not committed to a hotel.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3 and area south. Cheap was asked about in turns 2 and 4 but changed to expensive in turn 6. The last turn only asks the type, which sets no constraint. No name, since the user has not committed to a hotel.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 158,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002586,
+ "latency_ms": 2740
+}

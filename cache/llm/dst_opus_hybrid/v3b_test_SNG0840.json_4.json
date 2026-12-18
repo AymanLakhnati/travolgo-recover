@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 'the hotel should include free wifi' -> type hotel, internet yes. Turn 2: stars 4, expensive. Turn 4: 4 nights; no single hotel chosen, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0: 'the hotel should include free wifi' -> type hotel, internet yes. Turn 2: stars 4, expensive. Turn 4: 4 nights; no single hotel chosen, so name stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: 'the hotel should include free wifi' -> type hotel, internet yes. Turn 2: stars 4, expensive. Turn 4: 4 nights; no single hotel chosen, so name stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 387,
+  "out": 155,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005195,
+ "latency_ms": 3184
+}

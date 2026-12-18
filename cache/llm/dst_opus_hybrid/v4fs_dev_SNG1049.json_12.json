@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"T0 guesthouse+parking; T2 'No' to price question -> dontcare (per MUL0706); T4 four stars; T6 area dontcare, guesthouse; T8 accepted Acorn, 8 people Saturday; T10 5 nights.\",\"area\":\"dontcare\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "T0 guesthouse+parking; T2 'No' to price question -> dontcare (per MUL0706); T4 four stars; T6 area dontcare, guesthouse; T8 accepted Acorn, 8 people Saturday; T10 5 nights.",
+  "area": "dontcare",
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": "saturday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "signature": "CAQSrgkKEAgkGAI4AUIIdGhpbmtpbmcSDEraEuuZa+8cW0Ad6BoM4NPDP54gfNpzhpHFIjB7GEoolW04NSX8PArSMXesZREbJQ2pm9PnKf+sWT5Jj53HvGv4dOLV9NLeuBUdNXIqywimPeBO6Z3FAeyF5uE1Oe7SulVnrBIXqi2n7B0XQ2RJ8VSCQNQDEzkk9F0vQwzyY0D/1EubjB4X/zIEdYyYja3NvDW0hgI8ZKIH40O6ldnjx38Fw1/FckhFLa0CFmr538bnQQQ6PuW+aPgVeL//M8Ro+B+icJo73E6HLN09gftvQZzu8Ip2G33bthOjUehAfztwL0ZZ9GcoIlI+cfHilfOMJOSn8fWd5zOLT4Zn6PC4TaR/PkKImJXX6Pm+TKocsJZZQCfYH1r68a9/kDBZr1ngYUwTK+LkRnXVx/IffCUY9XNeOCxaQfabL+ULlgbSvae/haVn4NzeITaDFtpiQpz3wf2lh9N662sd/1hhPT5BZx8NkCgY4FE707ZZhnZ5v9xDvdyop1kXSiHXl9Pj+bSWntPMUkQBMWQZZfXK3jXoQh11UcNYn17KOgUvCIIVb0EWs86VcyD5DeAb4qy7HO4XNZeVskO3Xlusrw6/52vejgHEz+Xp0C3uqT0Vcsz3TlyLIc9kJ4ch2PSahpYpzWlmtUnx8dhglkKn6/8kfppDy8TGiYUnkoKiEGpepz4PCFORidLt5Z1Aivlm4OhyLm9n3snTI3CNHsDVsfccJ8I+JoRopHMvgYa8sImuUti3zpUvy9j7Py9WPCldA4NPPvwrqVtL2Fpk7qpfcqpl+2gUPxQiRL4ewm4kI7Z2lmiAZw+TCsPx7pgQ5xV+kBEEXfkBhylUbov95cj7VHYpLTN+cJ34kIHunoXbEODjq/g+HsRvkSuiRSEvNreeo96JlGeA5MiR9GB8/TyWVUzeCbgmGpVOTDPBZNZFFOCaMJtksp2HgJ2yTmr2bBHqdFD8KbiPwEVTOPH/FwurWzw1J1r9WpRvROfUPLsz7/feRFo/tr6ee8p+RAxxHm5oKWjQNuQVQX1Y0BRhp1AjzzmbEwnaVisuUjn30WZA+fHqlpWoQYApRZW43+hbnhTwbq9cFuukwqcPM1wgdlCPCCaEfmad4OZr0sHXSZtaZHZBNibXGMitRjxITR6cGs7td6NBQcoamWshFwSzYsEbfgNLlCDgM/ucJlTL9Mp1WtwATvxgDpz81pYungYzUeTtay0fvRoLYEuM48WOFBa44vvh1/uFOcEXXDIbl647hWzWlr75cSkQyz91C8URm4ducJurYq/G6Yy8j/7cWda1ZOjyNBWHDaPwWETRH/JnA7VePGOvjGlKOtMe4dJAM8grHNS3Q5L2IdRtt5AqWkc4E2f/F7XV92kUxT5yNRFdNEP6WsTXWfS2kf07hD0t20srIs4f/soa+bZ2bseGNluHhjk4iPWhhtRCJqGahnmXGAax54gZQqYKFjlSgtFCPpENkboeg2xKYONhF26GpWIooP+B4YoWXOQZ5MP3dJY5cIEC1Wt4B16zSiVEdGvmQvawS3bNCuNI6j1tImkUnYbf9AlYH93gx8WzfmsLt/624AQpGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"T0 guesthouse+parking; T2 'No' to price question -> dontcare (per MUL0706); T4 four stars; T6 area dontcare, guesthouse; T8 accepted Acorn, 8 people Saturday; T10 5 nights.\",\"area\":\"dontcare\",\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 722,
+  "out": 386,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.013486,
+ "latency_ms": 3973
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3 and area south. The user later switched to expensive. They asked what type of accommodation it is, which is not an insistence on a hotel, so type stays null. They accepted Lensfield Hotel and gave tuesday, 3 days and 1 person.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3 and area south. The user later switched to expensive. They asked what type of accommodation it is, which is not an insistence on a hotel, so type stays null. They accepted Lensfield Hotel and gave tuesday, 3 days and 1 person.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3 and area south. The user later switched to expensive. They asked what type of accommodation it is, which is not an insistence on a hotel, so type stays null. They accepted Lensfield Hotel and gave tuesday, 3 days and 1 person.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":\"1\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 619,
+  "out": 177,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003282,
+ "latency_ms": 2848
+}

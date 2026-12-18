@@ -4,6 +4,8 @@ import type {
   MessageOut, Offer, Overview, PriceBeatResult, PriceSample, SendResult, WinbackDraftOut, WinbackPatch, Language, RootCause,
   Signals, SignalFlag, DstSummary, DstDialogue, DstDialogueRow, DstExtractIn, DstExtractOut, SlotState,
 } from "./types";
+import { REAL_CONVS, REAL_DETAILS, REAL_OVERVIEW } from "./mock-real";
+import { REAL_COACH, REAL_PRICE, REAL_SAMPLES, REAL_WINBACK } from "./mock-real-ops";
 
 type M = [("customer" | "bot"), string, number]; // sender, text, minutes offset
 
@@ -212,7 +214,24 @@ const DB = build();
 export const mockHealth = (): Health => ({ ok: true, demo_mode: true, has_key: false, cache_source: "model" });
 
 export function mockConversations(q: ConvQuery = {}): ConvList {
-  if (q.dataset === "multiwoz") return mockMultiwozConversations();
+  if (q.dataset === "synthetic") return mockSyntheticConversations(q);
+  let items = [...REAL_CONVS];
+  if (q.reason) items = items.filter((c) => c.root_cause === q.reason);
+  if (q.status === "abandoned") items = items.filter((c) => !c.booked);
+  if (q.status === "booked") items = items.filter((c) => c.booked);
+  if (q.q) {
+    const n = q.q.toLowerCase();
+    items = items.filter((c) => (REAL_DETAILS[c.id]?.messages ?? []).some((m) => m.text.toLowerCase().includes(n)) || String(c.id) === n);
+  }
+  const sort = q.sort ?? "lost";
+  items.sort((a, b) => sort === "recent" ? +new Date(b.started_at) - +new Date(a.started_at)
+    : sort === "recov" ? (b.recoverability ?? -1) - (a.recoverability ?? -1) : b.lost_mad - a.lost_mad || b.id - a.id);
+  const off = q.offset ?? 0;
+  return { items: items.slice(off, off + (q.limit ?? 50)), total: items.length };
+}
+
+/** Legacy synthetic fixtures (the product no longer serves them). */
+function mockSyntheticConversations(q: ConvQuery = {}): ConvList {
   let items = [...DB.list];
   if (q.city) items = items.filter((c) => c.city === q.city);
   if (q.language) items = items.filter((c) => c.language === q.language);
@@ -232,7 +251,12 @@ export function mockConversations(q: ConvQuery = {}): ConvList {
 }
 
 export const mockConversation = (id: number): ConvDetail => {
-  if (id >= 1000) {
+  if (REAL_DETAILS[id]) return REAL_DETAILS[id];
+  if (id === LIVE_CONV_ID) {
+    const src = REAL_DETAILS[LIVE_SOURCE_ID];
+    return { ...src, conv: { ...src.conv, id, is_live: true, started_at: new Date().toISOString() } };
+  }
+  if (id >= 1000 && id < 5000) {
     const now = new Date().toISOString();
     const messages = LIVE_SCRIPT.map(([sender, text, off], idx) => ({ idx, sender, text, ts: t0(now, off) }));
     return {
@@ -265,17 +289,7 @@ export const mockConversation = (id: number): ConvDetail => {
 };
 
 export function mockOverview(dataset?: string): Overview {
-  if (dataset === "multiwoz") {
-    const o = mockOverviewBase();
-    const f = 0.36;
-    return {
-      ...o, dataset: "multiwoz", revenue_basis: "assumed", eval: null,
-      kpis: { total: 71, abandoned: 24, abandon_rate: 24 / 71, lost_mad: Math.round(o.kpis.lost_mad * f / 12), recoverable_mad: Math.round(o.kpis.recoverable_mad * f / 12) },
-      heatmap: [{ city: "Cambridge", language: "en", count: 24, lost_mad: Math.round(o.kpis.lost_mad * f / 12) }],
-      sankey_links: o.sankey_links.map((l) => ({ ...l, value: Math.round(l.value * f / 12) })),
-      by_cause: o.by_cause.map((r) => ({ ...r, lost_mad: Math.round(Number(r.lost_mad) * f / 12), count: Math.max(1, Math.round(Number(r.count) / 8)) })),
-    };
-  }
+  if (dataset !== "synthetic") return { ...REAL_OVERVIEW, cost: mockCosts() };
   return { ...mockOverviewBase(), dataset: "synthetic", revenue_basis: "quoted" };
 }
 function mockOverviewBase(): Overview {
@@ -389,16 +403,16 @@ export const mockWinback: WinbackDraftOut[] = [
   },
 ];
 
-const store = new Map<number, WinbackDraftOut>(mockWinback.map((d) => [d.id, { ...d }]));
+const store = new Map<number, WinbackDraftOut>(REAL_WINBACK.map((d) => [d.id, { ...d }]));
 export const mockWinbackList = (status?: string) =>
   [...store.values()].filter((d) => !status || d.status === status).sort((a, b) => ((b.recoverability ?? 0) * b.lost_mad) - ((a.recoverability ?? 0) * a.lost_mad));
 export function mockWinbackDraft(convId: number): WinbackDraftOut {
   const ex = [...store.values()].find((d) => d.conv_id === convId);
   if (ex) { store.set(ex.id, { ...ex, status: "draft", edited_body: null }); return store.get(ex.id)!; }
-  const c = DB.details.get(convId);
+  const c = REAL_DETAILS[convId];
   if (!c) throw new Error("Conversation not found");
   const id = 100 + convId;
-  const d: WinbackDraftOut = { ...mockWinback[1], id, conv_id: convId, city: c.conv.city, language: c.conv.language, root_cause: c.conv.root_cause, recoverability: c.conv.recoverability, lost_mad: c.conv.lost_mad };
+  const d: WinbackDraftOut = { ...REAL_WINBACK[0], id, conv_id: convId, city: c.conv.city, language: c.conv.language, root_cause: c.conv.root_cause, recoverability: c.conv.recoverability, lost_mad: c.conv.lost_mad };
   store.set(id, d);
   return d;
 }
@@ -408,16 +422,17 @@ export function mockPatch(id: number, p: WinbackPatch): WinbackDraftOut {
 }
 export function mockSend(id: number): SendResult {
   const d = store.get(id)!; store.set(id, { ...d, status: "sent" });
-  return { draft_id: id, status: "sent", to: "+212 6 61 ** ** 42", body: d.edited_body ?? d.body, sent_at: new Date().toISOString() };
+  return { draft_id: id, status: "sent", to: "+44 7700 ** ** 42", body: d.edited_body ?? d.body, sent_at: new Date().toISOString() };
 }
 
-export const mockSamples: PriceSample[] = [
-  { id: "booking_riad", label: "Booking.com: Riad, Marrakech", url: "/mock/sample-1.svg" },
-  { id: "agoda_dubai", label: "Agoda: Marina hotel, Dubai", url: "/mock/sample-2.svg" },
-  { id: "expedia_istanbul", label: "Expedia: Taksim, Istanbul", url: "/mock/sample-3.svg" },
-];
+export const mockSamples: PriceSample[] = REAL_SAMPLES;
 
 export function mockPrice(sampleId?: string): PriceBeatResult {
+  return REAL_PRICE[sampleId ?? ""] ?? REAL_PRICE[REAL_SAMPLES[0].id];
+}
+
+/** Legacy synthetic price fixture (unused). */
+export function mockPriceSynthetic(sampleId?: string): PriceBeatResult {
   const dubai = sampleId === "agoda_dubai";
   return {
     extracted: dubai
@@ -484,7 +499,7 @@ function sims(): CoachOut["clusters"] {
   ];
 }
 export function mockCoach(): CoachOut {
-  return { clusters: sims(), before_booked: 0, after_booked: 7, n_sims: 10, source: "model" };
+  return REAL_COACH;
 }
 
 // ---- live ----
@@ -507,12 +522,20 @@ export const LIVE_AUTOPSY: AutopsyOut = {
     "Recoverability: budget gap is only 31%, so a win-back is likely (81)",
   ],
 };
+/** Live mode replays a REAL not-booked MultiWOZ dialogue, like the backend does. */
+export const LIVE_CONV_ID = 5133;
+const LIVE_SOURCE_ID = 5063;
 export function mockLiveEvents(): { delay: number; ev: LiveEvent }[] {
   const out: { delay: number; ev: LiveEvent }[] = [];
   const base = new Date().toISOString();
-  LIVE_SCRIPT.forEach(([sender, text], idx) => out.push({ delay: 900, ev: { type: "message", data: { idx, sender, text, ts: t0(base, idx) } } }));
-  LIVE_AUTOPSY.reasoning_steps.forEach((text, i) => out.push({ delay: 1100, ev: { type: "step", data: { i, text } } }));
-  out.push({ delay: 900, ev: { type: "autopsy", data: LIVE_AUTOPSY } });
+  const src = REAL_DETAILS[LIVE_SOURCE_ID];
+  const a = src.autopsy!;
+  src.messages.forEach(({ sender, text }, idx) => out.push({ delay: 500, ev: { type: "message", data: { idx, sender, text, ts: t0(base, idx) } } }));
+  ["Rules: 1 friction signal (question unanswered); language en (1.00 confidence)", "Reading the transcript and running triage (replayed)",
+   "Triage: abandoned, language en [rules], intent: 4-star hotel with free wifi and parking", "Deep autopsy (Opus + rule evidence) replayed from cache",
+   ...a.reasoning_steps, `Value at stake: ${a.lost_revenue_mad.toLocaleString("en-US")} AED = 465 AED/night x 1 night(s), an assumed rate (MultiWOZ dialogues carry no prices)`]
+    .forEach((text, i) => out.push({ delay: 600, ev: { type: "step", data: { i, text } } }));
+  out.push({ delay: 700, ev: { type: "autopsy", data: a } });
   out.push({ delay: 200, ev: { type: "done", data: {} } });
   return out;
 }
@@ -523,23 +546,26 @@ export function mockDstSummary(): DstSummary {
   return {
     split: "test", n_turns: 399, n_dialogues: 71,
     methods: [
-      { id: "none", label: "Predict nothing (reference)", jga: 0.0025, jga_ci: [0, 0.0079], slot_acc: 0.5206, overfill_rate: null, latency_ms_median: null, cost_usd: 0, source: "assessment" },
-      { id: "rules", label: "Rules baseline (assessment)", jga: 0.4912, jga_ci: [0.4086, 0.5771], slot_acc: 0.9241, overfill_rate: 0.0477, latency_ms_median: 1.329, cost_usd: 0, source: "assessment" },
-      { id: "qwen", label: "Qwen2.5-1.5B local LLM (assessment)", jga: 0.1654, jga_ci: [0.1259, 0.2102], slot_acc: 0.7341, overfill_rate: 0.1985, latency_ms_median: 774.4, cost_usd: 0, source: "assessment" },
-      { id: "claude", label: "Claude Haiku 5.5 (structured output)", jga: 0.4937, jga_ci: [0.4124, 0.5778], slot_acc: 0.9263, overfill_rate: 0.0448, latency_ms_median: 2207, cost_usd: 0.0745, source: "claude" },
-      { id: "hybrid", label: "Claude + rules", jga: 0.5113, jga_ci: [0.431, 0.596], slot_acc: 0.9316, overfill_rate: 0.0395, latency_ms_median: 2137, cost_usd: 0.0824, source: "claude" },
+      { id: "none", label: "Predict nothing (reference)", jga: 0.0025, jga_ci: [0, 0.0079], slot_acc: 0.5206, overfill_rate: null, latency_ms_median: null, cost_usd: 0, source: "assessment", slot_precision: null, slot_recall: 0, slot_f1: 0, final_state_acc: 0, final_state_acc_ci: [0, 0], jga_no_type: 0.0075, jga_no_type_ci: [0, 0.0172] },
+      { id: "rules", label: "Rules baseline (assessment)", jga: 0.4912, jga_ci: [0.4086, 0.5771], slot_acc: 0.9241, overfill_rate: 0.0477, latency_ms_median: 1.329, cost_usd: 0, source: "assessment", slot_precision: 0.9233, slot_recall: 0.8934, slot_f1: 0.9081, final_state_acc: 0.4366, final_state_acc_ci: [0.3239, 0.5493], jga_no_type: 0.6366, jga_no_type_ci: [0.5656, 0.7092] },
+      { id: "qwen", label: "Qwen2.5-1.5B local LLM (assessment)", jga: 0.1654, jga_ci: [0.1259, 0.2102], slot_acc: 0.7341, overfill_rate: 0.1985, latency_ms_median: 774.4, cost_usd: 0, source: "assessment", slot_precision: 0.7194, slot_recall: 0.6848, slot_f1: 0.7017, final_state_acc: 0.0563, final_state_acc_ci: [0.0141, 0.1127], jga_no_type: 0.2281, jga_no_type_ci: [0.1913, 0.269] },
+      { id: "claude", label: "Claude Haiku 5.5 (structured output)", jga: 0.4937, jga_ci: [0.4124, 0.5778], slot_acc: 0.9263, overfill_rate: 0.0448, latency_ms_median: 2207, cost_usd: 0.0745, source: "claude", slot_precision: 0.9391, slot_recall: 0.8949, slot_f1: 0.9165, final_state_acc: 0.4366, final_state_acc_ci: [0.3239, 0.5493], jga_no_type: 0.6441, jga_no_type_ci: [0.5685, 0.7212], model: "claude-haiku-5-5" },
+      { id: "hybrid", label: "Claude + rules", jga: 0.5113, jga_ci: [0.431, 0.596], slot_acc: 0.9316, overfill_rate: 0.0395, latency_ms_median: 2137, cost_usd: 0.0824, source: "claude", slot_precision: 0.942, slot_recall: 0.9002, slot_f1: 0.9206, final_state_acc: 0.4789, final_state_acc_ci: [0.3662, 0.5915], jga_no_type: 0.6642, jga_no_type_ci: [0.5916, 0.7407], model: "claude-haiku-5-5" },
+      { id: "opus", label: "Claude Opus 5.5 + rules (same hybrid prompt and routing; chosen on DEV)", jga: 0.5038, jga_ci: [0.412, 0.5954], slot_acc: 0.9293, overfill_rate: 0.0525, latency_ms_median: 2395, cost_usd: 2.3041, source: "claude", slot_precision: 0.9305, slot_recall: 0.9096, slot_f1: 0.9199, final_state_acc: 0.4789, final_state_acc_ci: [0.3662, 0.5915], jga_no_type: 0.6617, jga_no_type_ci: [0.5841, 0.7407], model: "claude-opus-5-5" },
     ],
     per_slot: [
-      ["hotel-area", 0.8847, 0.5363, 0.8496, 0.8772], ["hotel-pricerange", 0.9574, 0.6817, 0.9323, 0.9298], ["hotel-type", 0.7594, 0.5915, 0.7669, 0.7694],
-      ["hotel-stars", 0.9023, 0.7393, 0.9123, 0.9273], ["hotel-parking", 0.9649, 0.7293, 0.9749, 0.9774], ["hotel-internet", 0.9524, 0.7644, 0.9674, 0.9674],
-      ["hotel-name", 0.8847, 0.7018, 0.9123, 0.9123], ["hotel-bookday", 0.9875, 0.8622, 0.985, 0.9875], ["hotel-bookpeople", 0.9599, 0.8747, 0.9799, 0.9799],
-      ["hotel-bookstay", 0.9875, 0.8596, 0.9825, 0.9875],
-    ].map(([slot, rules, qwen, claude, hybrid]) => ({ slot: slot as string, rules: rules as number, qwen: qwen as number, claude: claude as number, hybrid: hybrid as number })),
+      ["hotel-area", 0.8847, 0.5363, 0.8496, 0.8772, 0.8672], ["hotel-pricerange", 0.9574, 0.6817, 0.9323, 0.9298, 0.9273], ["hotel-type", 0.7594, 0.5915, 0.7669, 0.7694, 0.7594],
+      ["hotel-stars", 0.9023, 0.7393, 0.9123, 0.9273, 0.9273], ["hotel-parking", 0.9649, 0.7293, 0.9749, 0.9774, 0.9799], ["hotel-internet", 0.9524, 0.7644, 0.9674, 0.9674, 0.9674],
+      ["hotel-name", 0.8847, 0.7018, 0.9123, 0.9123, 0.9098], ["hotel-bookday", 0.9875, 0.8622, 0.985, 0.9875, 0.9875], ["hotel-bookpeople", 0.9599, 0.8747, 0.9799, 0.9799, 0.9799],
+      ["hotel-bookstay", 0.9875, 0.8596, 0.9825, 0.9875, 0.9875],
+    ].map(([slot, rules, qwen, claude, hybrid, opus]) => ({ slot: slot as string, rules: rules as number, qwen: qwen as number, claude: claude as number, hybrid: hybrid as number, opus: opus as number })),
     note: "MOCK FIXTURE. Joint goal accuracy = all 10 slots right after a user turn. The rules baseline was written against train+dev; Claude prompts were tuned on dev only. Overlapping 95% CIs: Claude + rules is a small, not significant, gain over rules.",
     dataset: { name: "MultiWOZ 2.2 (hotel domain, test split)", license: "MIT", url: "https://github.com/budzianowski/multiwoz" },
+    best_method: "hybrid",
     paired_jga_diff: {
       claude_minus_rules: { jga_diff: 0.0025, ci95: [-0.071, 0.0732] }, hybrid_minus_rules: { jga_diff: 0.0201, ci95: [-0.0449, 0.0884] },
       hybrid_minus_claude: { jga_diff: 0.0175, ci95: [-0.0267, 0.063] }, claude_minus_qwen: { jga_diff: 0.3283, ci95: [0.2449, 0.4118] },
+      opus_minus_rules: { jga_diff: 0.0125, ci95: [-0.0472, 0.0696] }, opus_minus_qwen: { jga_diff: 0.3383, ci95: [0.25, 0.4275] }, opus_minus_hybrid: { jga_diff: -0.0075, ci95: [-0.0632, 0.042] },
     },
   };
 }
@@ -570,7 +596,7 @@ export function mockDstDialogue(id: string): DstDialogue {
       const rules = gold["hotel-name"] ? without(gold, "hotel-name") : gold;
       const claude = i === 1 && id === "SNG0888.json" ? { ...gold, "hotel-area": "south" } : gold;
       const hybrid = gold;
-      const pred = { rules, claude, hybrid, qwen: i % 2 ? { ...gold, "hotel-parking": "yes" } : gold };
+      const pred = { rules, claude, hybrid, opus: hybrid, qwen: i % 2 ? { ...gold, "hotel-parking": "yes" } : gold };
       const eq = (a: SlotState) => JSON.stringify(Object.keys(a).sort().map((k) => [k, a[k]])) === JSON.stringify(Object.keys(gold).sort().map((k) => [k, gold[k]]));
       return { turn_id: i * 2, user, system_before: sys, gold, pred, joint_ok: Object.fromEntries(Object.entries(pred).map(([k, v]) => [k, eq(v)])), evidence };
     }),

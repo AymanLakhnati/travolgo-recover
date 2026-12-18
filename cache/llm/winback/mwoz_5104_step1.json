@@ -1,0 +1,28 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01QZC1XpVG7oD1USPbkBf712",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9009,
+    "check_in": "2026-12-23",
+    "check_out": "2026-12-24"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 928,
+  "out": 111,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006296,
+ "latency_ms": 1489
+}

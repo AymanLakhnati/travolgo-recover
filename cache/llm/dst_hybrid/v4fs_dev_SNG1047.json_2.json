@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south and stars 3; 'hotel' is generic so type stays null. Turn 2 asks if it is cheap, so pricerange cheap. Lensfield was only suggested, not chosen, so name stays null.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south and stars 3; 'hotel' is generic so type stays null. Turn 2 asks if it is cheap, so pricerange cheap. Lensfield was only suggested, not chosen, so name stays null.",
+  "area": "south",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSygYKEAgkGAI4AUIIdGhpbmtpbmcSDHMzGirGSiG+kETchBoMBl+WBTyU1WEFvWl5IjDfG0VsFbRWzEK7buFHfoK1Va1f3usCMcrH/cqYh2a9M5znhkV/QAUD/IjlVA0kcE8q5wWHjramPwE1bZQFSDpKRuoJklwUXgNF3J61jTeUQ2knbA53Njg7F+sOxydPLZhy8x1OJAdt8DE102pOGtH8ARicP5a/OfIRXo/AYnRCuuUXMkLoZgrK4BFx5QP2gZS2jM2MNmAim4flZWccsjOxJp8afV8LMWDQ2vyff9XCDe2ZQw+a55TUuYhL55e0FodI2LKckPDqNawPRHfiunhec5davAwq4uDsyuRz+uPozb9oqdVu+acDGMCkUHY0qUDpG/wuBAHfu1b7Z1j+nCPAd5J5smtaecdPHMMkmuEXJs96omMzZDWZObdsV6RWdhzlkMDqQyJ++OosurfdqA55ektSdaV5q3gcd14zMgWl2lJSFwfd54NXTTofWsIYqB7K0agLokO38jZcBAZNtlr0rBX4ZQ278yCtxK3Y0eYDAtaZG3HHiXwxxVIxcj2plkX8yPst+sw4VqHgDuw0kTw75msnBLqGKeAXYSIFDIzoReGWit8yIoemhVlK2Vt0QpKQd+QmmxcegP8P2ZtwE7CdIKEjkucVoREPPzOtaSW2WIrVOMZuxdbbZDHXUIMCGTL5B2Y17KJa522TAweokQ5umQLrG6whkDgmqf4PqYX/qzSqKlaNL3/0XHjBt9PIZHO7Krm0kIGVgMgGTGXgA2hnAkApgmkezOeZsBnWwvphZC+bwYsTM00qvW+rK91avmsfpROzRtc0BW24RgJnIX1k6UAq3z2F+mkq/4n5a49lzV9+/uc6Nch2XOTH9zXco1AuCAAPOMZ7TSh3wbwUvmcPmpRAVGEp/rYpppbrmPt05XX1OJd6EDqMqjotRXvrt5Kp6CuOTvdFKao0rCYQ7yEVB99IBxbD1JqWhxH0EEAaEvRNUyKSHEqiMvZhHyC/yNj2qqt5bN+/01Xjy3HPkYiryFdDs4eQdC7rLKDSNe42i18VL/Stbd6/WT/uOgR2IYeynzlQo9XfimTW9sKJyprYZGiqRSC7yzWZRxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south and stars 3; 'hotel' is generic so type stays null. Turn 2 asks if it is cheap, so pricerange cheap. Lensfield was only suggested, not chosen, so name stays null.\",\"area\":\"south\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 199,
+  "out": 233,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00028,
+ "latency_ms": 2179
+}

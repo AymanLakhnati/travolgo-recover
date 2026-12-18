@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 internet yes, cheap; turn2 area dontcare, stars 3; turn4 price changed to moderate. Guesthouse mentioned only by system, so type null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 internet yes, cheap; turn2 area dontcare, stars 3; turn4 price changed to moderate. Guesthouse mentioned only by system, so type null.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 internet yes, cheap; turn2 area dontcare, stars 3; turn4 price changed to moderate. Guesthouse mentioned only by system, so type null.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 366,
+  "out": 140,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004811,
+ "latency_ms": 2320
+}

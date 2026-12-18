@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Rules kept; turn 10 'hotel, not a guestroom' sets type hotel; turn 8 accepted Express, name carried forward; turn 12 area dontcare.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Rules kept; turn 10 'hotel, not a guestroom' sets type hotel; turn 8 accepted Express, name carried forward; turn 12 area dontcare.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS+ggKEAgkGAI4AUIIdGhpbmtpbmcSDCV1kJQwu8bcAxf7eBoMZxR84bETsDGLbMsMIjBadQsLTAL/TaA7K/J2pk1LD20hlIkVdZ66sJjlvTZnRsgkEDjRkCkvlHA2wySI7KwqlwgARvIh5z5Z/Fl0cQg7rkndQbONxuvG468G5cOJWi1KyaN5ZWYlS0RIAJknc1hYMFY6IexwuvGGUKCPI5td4L0HgIwGAsjgXw34e5qUPMUjC0dghbuiJGcDE2hQGySzZOmyDNvwETX6fVlZ8CqHml1a9CB9L52Ww1bTxVaAWNXgJSPvgiq5FkaoIEsnOP4UgGY/ak89gP3RJAEFBWjIZBKJ2IS7pJLNZwv663TX+B9rVIGN4VXNtXGck3Vwg+PxAMDx/knZCbAjpd6MABnW9mTXBde93mexgy23cJLGoTqGOQ0BoPTsO8LKXrUudRH6bF5UYvgDxCGbrOa4we6iudCY0jYwzeXUH5nXBah8GoHojrjfnPNuukdMJwPN8jm974cBi2nLo05zX8Jc8gDYVnSlBYGiONb0jmGxxAZfpTbPzSgJ+a29jfg8dHPN8odmhOEzZrAH60M9Ad4Q9QlaTqIaMnLEgQzxCpbDASNiLueKRHYleCG58lCZFiHJYt1zVyBMLyi+2QD4Hy4qyeOuzbjat3gdeB90dd6C65j2wdiMMa8UkocS/UB4ADxQstIKvC05CYmeOL/AW+2FMUxTOrIL0kdkmz4Vg406g83K/0i43SFP3eVQV40JAxGXDw7Ce5HVrGAT88rURO5tKm7jw4eis6uaew0sStyXEjng2Bh7PEpmgIqWwu6sjFSdCPytC3GDNyHSfrF0lm0GzwQQH1rcfTk4xRD3tbXdqOJZ10YdhLDqq9gju7+CgublVbAOxYbiLtqjQ4A47cHrZxpqAweqmbZn8nLhafRNWnO+cJDGcfLK7s8D2ng2cSaAUqSjOWtWC2DBPCNdQJ775Kqd+JavG3FeEO4jbNa8GuV+c9wf6uLS+ConPQyQB/MDR1Kf29tH8IfbzVGvO5JhQiy/1o+NUc7xXPptMSYUCyB/ub58xe39FS9YomhVb2VzRNtrJKiQFnfRvmZaj/t4WL17C1KILSy7QnMyBtbiOQ7jPwFCFxz6kId0yRiJkjBUIk2U9R1xlxS7OWPCFeMyGFukCOEvw/6lIT9+kqToNf0HMbJYdvuGccIhYaibuSwPGC9JRKtg/0pxKzT7Z5NVv9XZrPq0QDCs/WJ1tXlA07eebQ6lfIQVH65gTXQr1LnLssSrjGKRysU/1DzdYd+oqmX7949EtlIGjRDYdf5N8cFtdSEJiM638utUglV2R2WVhVOvetq2kArb45dwwrl12nn7g4kH+G0MHzq0DIzTwV8cTJL9eKx84VlZMQL3UVxWGj8wMKSpdmT+0WRd9PmRw/wrB4tg4D93Szk4il52yhN+sePmm2n/5r/OlW9xklkdl0OAXgHe3GvWLpFbvS80trQ5Hv08ZgADi6I5qUMsIfwlyjb75eiSZidgXtAYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Rules kept; turn 10 'hotel, not a guestroom' sets type hotel; turn 8 accepted Express, name carried forward; turn 12 area dontcare.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 715,
+  "out": 355,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010507,
+ "latency_ms": 4410
+}

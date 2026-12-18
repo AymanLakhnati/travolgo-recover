@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 asked for free parking (parking yes). Turn 2 set 4 stars and insisted on an 'actual hotel' (type hotel). Bare 'No' to area/price leaves them null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 asked for free parking (parking yes). Turn 2 set 4 stars and insisted on an 'actual hotel' (type hotel). Bare 'No' to area/price leaves them null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 asked for free parking (parking yes). Turn 2 set 4 stars and insisted on an 'actual hotel' (type hotel). Bare 'No' to area/price leaves them null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 218,
+  "out": 145,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00216,
+ "latency_ms": 2397
+}

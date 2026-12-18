@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: 4 days (bookstay 4), free wifi, no parking needed. Turn 2: guesthouse, and parking is optional, which overrides the earlier 'no' (dontcare). Turn 4: area changed from south to east.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0: 4 days (bookstay 4), free wifi, no parking needed. Turn 2: guesthouse, and parking is optional, which overrides the earlier 'no' (dontcare). Turn 4: area changed from south to east.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSpwcKEAgkGAI4AUIIdGhpbmtpbmcSDL8l/kUj/m62K1wLtBoMeCW5yXoQIBbx0vyYIjD4wm5gC4YL9TQfGYiOZTF2DsSr5r+qYBWy1MdAHhoirU0svr+ah89c9D7uy9lqpX8qxAb1mfyw+Lp5IJjlwjZW8/Gn2S20BySstxMcGJj6q+J9Sfm0d+C7SdQf87IoSsoxToyRM8gcfph7oBiEBPYy0o+9PjRz/usukq+sLlkJmkKEON2zaGVeDNAmiDxIecnLF5nEQbFbyrHPH+SzTEdtOfPaLnE1tyA/znjGlT8LYanMRktZUUNwjOiMcwqsekrO9URIZzfqbSZUreT2a5C1W/ba7b+QV98AnhuwYCyNvfzwENqJTT8usa5QqB/uZ0JDLexN4z+R4PwCRG6Kr/3mgGqTx5gD/nBawg2ztnP071baTs4eLJiWX59z1DcfSIgzEXvYxpBlVSmMyT1BmB4IG+5neLYG8BLvnJ8icJjVEzPN1tui2QjUaYllT0TaithLOMjwjgQLDOthpTFMMqmwuX1nhLb+nHJBKXGaS7XirRwma040GJggLO4mNgkgr924hUzUkosEswcK+iaagBQHn+BPUGwLuyNBE5u8535rfqiJVFQLndzX7y1oFq/DfM8RsASLJaIdE5mQW+B7SeVY7TR4Oc147NX7rY5cJ8cB6lNvg3UWknH0rrR7KyHRkBvm+cMlDff2LulwcbjzWkRlzu22ucEYZmFfy2bCqGg61wQbtWGkJUzJuOWhD25BagvGoZqjl1O7F1SlhOYncvXKuQc99hd6SlIHgE3TQq0LHoEK5uq00ODUMc2nCCXGWWDVhX/KgP/LYG6A4oFSaoy8F5uENPYFk906DzMB1x38nGdQkNyOX0m+LiRfJ5cCMv86M+fURbdxO564RgWQMvKFVYu/FxMcVwA/bqNpU/tdTbpETw7nIHeVQLJKQS+htpztGYhkTapLCDgpHx7NKpEFQfmgBf6N7dOI+54SFVmq0YrIhEV1eO3zlXxbOnxzu6BfOS746pJC/J9RBty6qlJtQ7AKQFBLLlwnQXDC5hH8kR1G78RCg9ojMv/Z1BJpH25SbIUbQyby5FIj7jwieJbMMD1ShlJi1ZhGJqEW1IcIAF0ith/qMbvunfhv5W465X+qZqgiZ0fz3Cc+CTWMo/+s5QxfRQzK0Q9Ma3bEo/BTH6+sUiDuWFFWoniRA00Qvo2sVxrbuIJnENOG9pi1g3zBpADg+3YbBRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: 4 days (bookstay 4), free wifi, no parking needed. Turn 2: guesthouse, and parking is optional, which overrides the earlier 'no' (dontcare). Turn 4: area changed from south to east.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 298,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00393,
+ "latency_ms": 3397
+}

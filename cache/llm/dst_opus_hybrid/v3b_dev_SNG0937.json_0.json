@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: expensive price range; parking optional -> dontcare. 'hotel' generic, type null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: expensive price range; parking optional -> dontcare. 'hotel' generic, type null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: expensive price range; parking optional -> dontcare. 'hotel' generic, type null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 134,
+  "out": 115,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003383,
+ "latency_ms": 2034
+}

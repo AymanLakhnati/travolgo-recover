@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user asks for 2-star hotel or guesthouses 'somewhere in town'. Stars=2 from the rule engine. Type is ambiguous (hotel or guesthouse), so null. 'In town' maps to centre per the conventions.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user asks for 2-star hotel or guesthouses 'somewhere in town'. Stars=2 from the rule engine. Type is ambiguous (hotel or guesthouse), so null. 'In town' maps to centre per the conventions.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user asks for 2-star hotel or guesthouses 'somewhere in town'. Stars=2 from the rule engine. Type is ambiguous (hotel or guesthouse), so null. 'In town' maps to centre per the conventions.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 107,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002088,
+ "latency_ms": 1851
+}

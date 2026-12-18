@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 1 names the hotel kirkwood house, so name is set. The generic word 'hotel' is not a type constraint. No other slots were mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 1 names the hotel kirkwood house, so name is set. The generic word 'hotel' is not a type constraint. No other slots were mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 1 names the hotel kirkwood house, so name is set. The generic word 'hotel' is not a type constraint. No other slots were mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"kirkwood house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 90,
+  "out": 131,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001764,
+ "latency_ms": 2452
+}

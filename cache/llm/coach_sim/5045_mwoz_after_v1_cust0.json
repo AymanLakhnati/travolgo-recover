@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh, that's a bit concerning. So the number you gave me isn't real? I wanted to contact the hotel directly before booking anything. If I can't reach them I'm not comfortable booking right now. I'll look up their contact details myself, thanks.\",\"status\":\"left\"}",
+ "data": {
+  "message": "Oh, that's a bit concerning. So the number you gave me isn't real? I wanted to contact the hotel directly before booking anything. If I can't reach them I'm not comfortable booking right now. I'll look up their contact details myself, thanks.",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh, that's a bit concerning. So the number you gave me isn't real? I wanted to contact the hotel directly before booking anything. If I can't reach them I'm not comfortable booking right now. I'll look up their contact details myself, thanks.\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 433,
+  "out": 94,
+  "cache_read": 899,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003792,
+ "latency_ms": 2841
+}

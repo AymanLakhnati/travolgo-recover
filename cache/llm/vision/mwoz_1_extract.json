@@ -1,0 +1,28 @@
+{
+ "text": "{\"hotel\":\"University Arms Hotel\",\"city\":\"Cambridge\",\"check_in\":\"2027-02-12\",\"check_out\":\"2027-02-15\",\"nights\":3,\"price_total\":447,\"price_per_night\":149,\"currency\":\"GBP\"}",
+ "data": {
+  "hotel": "University Arms Hotel",
+  "city": "Cambridge",
+  "check_in": "2027-02-12",
+  "check_out": "2027-02-15",
+  "nights": 3,
+  "price_total": 447.0,
+  "price_per_night": 149.0,
+  "currency": "GBP"
+ },
+ "content": [
+  {
+   "text": "{\"hotel\":\"University Arms Hotel\",\"city\":\"Cambridge\",\"check_in\":\"2027-02-12\",\"check_out\":\"2027-02-15\",\"nights\":3,\"price_total\":447,\"price_per_night\":149,\"currency\":\"GBP\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 724,
+  "out": 82,
+  "cache_read": 0,
+  "cache_write": 614
+ },
+ "cost_usd": 0.007606,
+ "latency_ms": 2838
+}

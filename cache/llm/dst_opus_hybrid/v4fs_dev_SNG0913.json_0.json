@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user asks for 2-star hotel or guesthouse; stars 2. Type ambiguous (either), so null. 'somewhere in town' is generic, not centre.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user asks for 2-star hotel or guesthouse; stars 2. Type ambiguous (either), so null. 'somewhere in town' is generic, not centre.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user asks for 2-star hotel or guesthouse; stars 2. Type ambiguous (either), so null. 'somewhere in town' is generic, not centre.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 107,
+  "out": 134,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005986,
+ "latency_ms": 1951
+}

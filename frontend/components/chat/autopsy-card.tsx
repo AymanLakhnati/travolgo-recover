@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { CheckCircle2, ShieldAlert, ShieldCheck, XCircle, Cpu, Quote } from "lucide-react";
 import type { AutopsyOut, GroundTruth } from "@/lib/types";
 import { Badge, CauseBadge, Gauge } from "@/components/ui";
-import { fmtMAD, causeLabel } from "@/lib/utils";
+import { fmtAED, causeLabel } from "@/lib/utils";
 import { AssumedMark } from "@/components/layout/dataset";
 
 export function AutopsyCard({ a, source, quoteVerified, gt, compact, assumed, revenueNote }: { a: AutopsyOut; source?: string | null; quoteVerified?: boolean | null; gt?: GroundTruth | null; compact?: boolean; assumed?: boolean; revenueNote?: string | null }) {
@@ -32,7 +32,7 @@ export function AutopsyCard({ a, source, quoteVerified, gt, compact, assumed, re
       <div className="flex items-end justify-between gap-4 rounded-lg border border-white/[.07] bg-black/20 p-3.5">
         <div>
           <div className="text-[11px] uppercase tracking-wider text-muted">Lost revenue{assumed && <AssumedMark note={revenueNote} />}</div>
-          <div className="num mt-0.5 text-2xl font-semibold tracking-tight text-fg" data-testid="autopsy-lost">{fmtMAD(a.lost_revenue_mad)}</div>
+          <div className="num mt-0.5 text-2xl font-semibold tracking-tight text-fg" data-testid="autopsy-lost">{fmtAED(a.lost_revenue_mad)}</div>
           <div className="mt-0.5 text-xs text-muted">Drop after turn <span className="num text-rose-300">{a.drop_turn}</span></div>
         </div>
         <div className="text-center">

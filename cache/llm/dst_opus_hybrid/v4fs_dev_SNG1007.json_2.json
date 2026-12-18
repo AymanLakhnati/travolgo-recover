@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 asked for a hotel, which the examples treat as type hotel. Turn 2 set cheap pricerange and 4 stars. \\\"Not sure\\\" about area leaves area null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 asked for a hotel, which the examples treat as type hotel. Turn 2 set cheap pricerange and 4 stars. \"Not sure\" about area leaves area null.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQStgcKEAgkGAI4AUIIdGhpbmtpbmcSDAZ55qtiNp4hwZ6goBoMgEV03D+aM7CsfM4XIjCS1W5BdZgX0fFjpEmlsI0O4VwwA8Ns1La1m0PC/p5ujW9Qxh/JlLlzL14m58mxOu4q0waeUA+OsiJwGlde9WD5L/hYYSpbU6vM0bvV4scBySoNcXciJyD0H+IHz4JPga5wWAtP2yWLYO+NsWxPAb0pQiOw2jwfcFr49rdWKS0Amaj+ANq8QReXkSnB+hUw5R/C5E3CthchPKJu3iUkKmp7vhae8fXMhggpweIVAIACc7fL+shxe4w8v1Wl90ZyGzL2B0PQ3HeVCp2xY4B7vOo9/JjL/d2nT1mCOMf6A4Za3k9z7bhIzKft7/ZTcYgKKhQ5sWLx9RQpQ2t0ZDMQFvOH4TcO7ZZtAEip580tdC7MWxw60TG6NlCwxYhRwi1JD2kachjeltAKqku9ZYE/KX0+WFHci1Zgo1ia0FPtTXAFh8aNi1kvnFc/dUnUaLj3rCVP/99SuE9ILsDzg32Wa9rnmLnhUwPzjqNrirNE6MWCYiEkEAkfOGwSaZ3b9h06vjd30qlaJ1k/zpmC24tY7GUvTVyOL3/6CxRGakvYU+qf8L9WbdO325NYFnbzwmgFa4090WVqfdpxjy1htUtORrOWJD5GlGcvPBQsMFHSy33Xq2cSyg0h1y+2iPc99l6lfaujvj76VjXJ5BhPpCUt+TBfFJLpF499mpEJ2McDboigoZZQ4FfnbDGkf9XVL94Rn+GUasjBtOn2QwHP5GV796j6OJs2vtPj3YghSfEVDg3mGo86EyNIn68fN1t3QU6HfRmJmEfsQNqOUK1ppj20zIkoTc34pw98tiR80Mh9CCPEVkDnpFhHmtS9E794dl+r6WevYsPtIAZroJHpoX5dpigt1nxkEevsKSKN9AWtdfM/cBhu72cnbfwNDTIi7Nca7o0VMPjoSvCNKSCVVNoWWgMld213+tNZSoyW43S+dF2H7MzeB+zLCg1EYD2MCH8JvJvuADkCZr0iJht9UXxyNtNNWXMOuSFfcWwtxkimzUzJ690L/tPq9FvAcB09JwR6+mjbkwu+F5QBaWSBm4X82S7qdy7syaOXYUTMXnRjWBzlqu6etYsTgnTZ8rILXR7dcyPrmVPB5T53fHRF8Gv6/j9rc2PyIaKN7GdmHqLTyqwrIQaflsISoTu/zW/WZX4OIebSpTqkzDZ/zPHuvZWehcnOULGd/QCU61XRhaRJBRQTXNjEM7QFgRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 asked for a hotel, which the examples treat as type hotel. Turn 2 set cheap pricerange and 4 stars. \\\"Not sure\\\" about area leaves area null.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 204,
+  "out": 271,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009114,
+ "latency_ms": 3251
+}

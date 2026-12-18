@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 internet yes; turn2 moderate, 4 stars; turn4 area dontcare; turn6 accepted a and b guest house; turn8 sunday, 3 nights, 6 people.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"6\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 internet yes; turn2 moderate, 4 stars; turn4 area dontcare; turn6 accepted a and b guest house; turn8 sunday, 3 nights, 6 people.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": "a and b guest house",
+  "bookday": "sunday",
+  "bookpeople": "6",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 internet yes; turn2 moderate, 4 stars; turn4 area dontcare; turn6 accepted a and b guest house; turn8 sunday, 3 nights, 6 people.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":\"a and b guest house\",\"bookday\":\"sunday\",\"bookpeople\":\"6\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 531,
+  "out": 157,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005811,
+ "latency_ms": 2536
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named City Centre North B&B; turn 4 set 2 nights from Monday; turn 6 set 4 people. B&B as part of name not type constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 named City Centre North B&B; turn 4 set 2 nights from Monday; turn 6 set 4 people. B&B as part of name not type constraint.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named City Centre North B&B; turn 4 set 2 nights from Monday; turn 6 set 4 people. B&B as part of name not type constraint.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 140,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007062,
+ "latency_ms": 1921
+}

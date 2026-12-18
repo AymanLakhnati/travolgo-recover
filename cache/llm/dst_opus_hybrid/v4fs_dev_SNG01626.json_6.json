@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse and parking yes; turn 4 set moderate price and internet yes; turn 6 accepted Acorn Guest House, setting the name. Dates were given as calendar dates, not weekdays, so bookday stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse and parking yes; turn 4 set moderate price and internet yes; turn 6 accepted Acorn Guest House, setting the name. Dates were given as calendar dates, not weekdays, so bookday stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse and parking yes; turn 4 set moderate price and internet yes; turn 6 accepted Acorn Guest House, setting the name. Dates were given as calendar dates, not weekdays, so bookday stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 443,
+  "out": 170,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00805,
+ "latency_ms": 3201
+}

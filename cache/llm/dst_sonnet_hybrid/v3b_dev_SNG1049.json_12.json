@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Guesthouse with free parking (turn 0), four stars replaces two (turn 4), location doesn't matter (turn 6), accepted Acorn Guest House and booked Saturday, 8 people (turn 8), 5 nights (turn 10).\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Guesthouse with free parking (turn 0), four stars replaces two (turn 4), location doesn't matter (turn 6), accepted Acorn Guest House and booked Saturday, 8 people (turn 8), 5 nights (turn 10).",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "acorn guest house",
+  "bookday": "saturday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Guesthouse with free parking (turn 0), four stars replaces two (turn 4), location doesn't matter (turn 6), accepted Acorn Guest House and booked Saturday, 8 people (turn 8), 5 nights (turn 10).\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"acorn guest house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 722,
+  "out": 174,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003458,
+ "latency_ms": 2766
+}

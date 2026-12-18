@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set 4 stars and north; the user changed price from expensive to moderate; the booking turn named Avalon, 4 people, 4 nights, Saturday. Type stays null since 'hotel' was generic and the system, not the user, said guesthouses.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set 4 stars and north; the user changed price from expensive to moderate; the booking turn named Avalon, 4 people, 4 nights, Saturday. Type stays null since 'hotel' was generic and the system, not the user, said guesthouses.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "avalon",
+  "bookday": "saturday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set 4 stars and north; the user changed price from expensive to moderate; the booking turn named Avalon, 4 people, 4 nights, Saturday. Type stays null since 'hotel' was generic and the system, not the user, said guesthouses.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"avalon\",\"bookday\":\"saturday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 566,
+  "out": 169,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003096,
+ "latency_ms": 2488
+}

@@ -149,14 +149,14 @@ function TurnView({ turn, idx, total }: { turn: DstTurn; idx: number; total: num
       </div>
       <div className="flex flex-wrap items-center gap-1.5" data-testid="joint-row">
         <span className="me-1 text-[11px] text-muted">All 10 slots right?</span>
-        {["rules", "qwen", "claude", "hybrid"].filter((m) => m in (turn.joint_ok ?? {})).map((m) => (
+        {["rules", "qwen", "claude", "hybrid", "opus"].filter((m) => m in (turn.joint_ok ?? {})).map((m) => (
           <span key={m} data-testid={`joint-${m}`} data-ok={turn.joint_ok[m] ? "1" : "0"}
             className={cn("inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium", turn.joint_ok[m] ? "border-emerald-400/30 bg-emerald-400/10 text-emerald-200" : "border-rose-400/30 bg-rose-400/10 text-rose-200")}>
             {turn.joint_ok[m] ? <Check className="h-3 w-3" /> : <X className="h-3 w-3" />}{methodName(m)}
           </span>
         ))}
       </div>
-      <SlotGrid gold={turn.gold} pred={turn.pred} active={hover} onHover={setHover} />
+      <SlotGrid gold={turn.gold} pred={turn.pred} methods={"opus" in (turn.pred ?? {}) ? [...GRID_METHODS, "opus"] : GRID_METHODS} active={hover} onHover={setHover} />
       <div className="flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-muted">
         <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm border border-emerald-400/30 bg-emerald-400/10" />matches gold</span>
         <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm border border-amber-400/40 bg-amber-400/10" />missed</span>
@@ -192,7 +192,7 @@ function DialogueList({ rows, sel, onSel }: { rows: DstDialogueRow[]; sel: strin
                 <span className="shrink-0 text-[10.5px] text-muted">{d.n_turns} turns</span>
               </div>
               <div className="mt-1.5 flex gap-2.5 text-[11px]">
-                {["rules", "claude", "hybrid"].filter((m) => m in d.correct).map((m) => (
+                {["rules", "claude", "hybrid", "opus"].filter((m) => m in d.correct).map((m) => (
                   <span key={m} className="flex items-center gap-1 text-muted" title={`${methodName(m)}: ${d.correct[m]}/${d.n_turns} turns fully right`}>
                     <span className={cn("h-1.5 w-1.5 rounded-full", METHOD[m].dot)} /><span className="num">{d.correct[m]}/{d.n_turns}</span>
                   </span>

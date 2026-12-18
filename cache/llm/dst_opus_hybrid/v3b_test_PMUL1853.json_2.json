@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named archway house; turn 2 gave 8 people, 4 nights, Saturday. System-volunteered area/price not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 named archway house; turn 2 gave 8 people, 4 nights, Saturday. System-volunteered area/price not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "archway house",
+  "bookday": "saturday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named archway house; turn 2 gave 8 people, 4 nights, Saturday. System-volunteered area/price not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"archway house\",\"bookday\":\"saturday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 264,
+  "out": 130,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004203,
+ "latency_ms": 1857
+}

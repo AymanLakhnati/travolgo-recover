@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Hamilton Lodge is very popular. Would you like to try there?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot pushed Hamilton Lodge for booking without giving its price, location or details, so the browsing customer declined and left.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 3-star guesthouse with free internet and parking.\",\"Bot narrowed it to three matches but named only Hamilton Lodge, with no price, area or amenities.\",\"Bot jumped straight to booking, so the customer had nothing concrete to decide on.\",\"There was no price objection, payment issue or distrust, so missing details best explain the exit.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Lukewarm but polite exit; sending the three options with prices and details could re-engage them.\"]}",
+ "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Hamilton Lodge is very popular. Would you like to try there?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot pushed Hamilton Lodge for booking without giving its price, location or details, so the browsing customer declined and left.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 3-star guesthouse with free internet and parking.\",\"Bot narrowed it to three matches but named only Hamilton Lodge, with no price, area or amenities.\",\"Bot jumped straight to booking, so the customer had nothing concrete to decide on.\",\"There was no price objection, payment issue or distrust, so missing details best explain the exit.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.\",\"Lukewarm but polite exit; sending the three options with prices and details could re-engage them.\"]}",
  "data": {
   "drop_turn": 6,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "Bot narrowed it to three matches but named only Hamilton Lodge, with no price, area or amenities.",
    "Bot jumped straight to booking, so the customer had nothing concrete to decide on.",
    "There was no price objection, payment issue or distrust, so missing details best explain the exit.",
-   "No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.",
+   "No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.",
    "Lukewarm but polite exit; sending the three options with prices and details could re-engage them."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Hamilton Lodge is very popular. Would you like to try there?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot pushed Hamilton Lodge for booking without giving its price, location or details, so the browsing customer declined and left.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 3-star guesthouse with free internet and parking.\",\"Bot narrowed it to three matches but named only Hamilton Lodge, with no price, area or amenities.\",\"Bot jumped straight to booking, so the customer had nothing concrete to decide on.\",\"There was no price objection, payment issue or distrust, so missing details best explain the exit.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 MAD.\",\"Lukewarm but polite exit; sending the three options with prices and details could re-engage them.\"]}",
+   "text": "{\"drop_turn\":6,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Hamilton Lodge is very popular. Would you like to try there?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot pushed Hamilton Lodge for booking without giving its price, location or details, so the browsing customer declined and left.\",\"reasoning_steps\":[\"Customer wanted a moderately priced 3-star guesthouse with free internet and parking.\",\"Bot narrowed it to three matches but named only Hamilton Lodge, with no price, area or amenities.\",\"Bot jumped straight to booking, so the customer had nothing concrete to decide on.\",\"There was no price objection, payment issue or distrust, so missing details best explain the exit.\",\"No price, dates or nights were ever given, so lost revenue is estimated at 0 AED.\",\"Lukewarm but polite exit; sending the three options with prices and details could re-engage them.\"]}",
    "type": "text"
   }
  ],

@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh ok, thanks for letting me know. I was really hoping for an actual hotel rather than a guesthouse though, so I'll hold off for now and check the details myself. Bye!\",\"status\":\"left\"}",
+ "data": {
+  "message": "Oh ok, thanks for letting me know. I was really hoping for an actual hotel rather than a guesthouse though, so I'll hold off for now and check the details myself. Bye!",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh ok, thanks for letting me know. I was really hoping for an actual hotel rather than a guesthouse though, so I'll hold off for now and check the details myself. Bye!\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 617,
+  "out": 73,
+  "cache_read": 1093,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004147,
+ "latency_ms": 1494
+}

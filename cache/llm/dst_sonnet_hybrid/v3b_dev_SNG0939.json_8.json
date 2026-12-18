@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set 4 stars and guesthouse; turn 2 moderate price; turn 4 parking and internet dontcare; turn 6 accepted Avalon and gave Tuesday, 5 nights, 7 people. Area was not named as dontcare, so it stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":\"avalon\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 set 4 stars and guesthouse; turn 2 moderate price; turn 4 parking and internet dontcare; turn 6 accepted Avalon and gave Tuesday, 5 nights, 7 people. Area was not named as dontcare, so it stays null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "dontcare",
+  "internet": "dontcare",
+  "name": "avalon",
+  "bookday": "tuesday",
+  "bookpeople": "7",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set 4 stars and guesthouse; turn 2 moderate price; turn 4 parking and internet dontcare; turn 6 accepted Avalon and gave Tuesday, 5 nights, 7 people. Area was not named as dontcare, so it stays null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"dontcare\",\"internet\":\"dontcare\",\"name\":\"avalon\",\"bookday\":\"tuesday\",\"bookpeople\":\"7\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 664,
+  "out": 187,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003472,
+ "latency_ms": 2402
+}

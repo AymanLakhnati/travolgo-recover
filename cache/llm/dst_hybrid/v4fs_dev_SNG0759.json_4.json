@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Home from Home (name set). Turn 2 gives 8 people, 4 nights (later changed), Monday. Turn 4 changes stay to 1 night. Rule state is supported; keep name, bookday monday, bookpeople 8, bookstay 1.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 names Home from Home (name set). Turn 2 gives 8 people, 4 nights (later changed), Monday. Turn 4 changes stay to 1 night. Rule state is supported; keep name, bookday monday, bookpeople 8, bookstay 1.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "home from home",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Home from Home (name set). Turn 2 gives 8 people, 4 nights (later changed), Monday. Turn 4 changes stay to 1 night. Rule state is supported; keep name, bookday monday, bookpeople 8, bookstay 1.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"home from home\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 328,
+  "out": 172,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000263,
+ "latency_ms": 1708
+}

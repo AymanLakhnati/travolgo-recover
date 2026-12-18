@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets area east, internet yes, and 'the hotel should...' counts as type hotel per convention; turn 2 sets stars 4 and parking yes.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets area east, internet yes, and 'the hotel should...' counts as type hotel per convention; turn 2 sets stars 4 and parking yes.",
+  "area": "east",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQShQYKEAgkGAI4AUIIdGhpbmtpbmcSDEdjIBUhuewi3ivD1hoM9dx/VaTd4QqIzElGIjAyrd5fjrZah0kAzKwu/rJIn2P5Bqs8qm3pQnbkQz1xCvG4wFkiva3nwRDuTGBCoUYqogWVlydJcluMtXEG/vVLSpZkaI8+NhuHpO0+D6TDyo1naw/qn6+pCTJ6qJVcC+tdNVWY4aGlxM6p47IfMeufUhJjm9FVDi4uPK7NPq6wS7bMTBLWjkDOp24QQqUeSm3jKs4t33waYT+bCjTnsJ1NTULb4B6syQLbDUd5i9zFVghyzT/to/XXUAD59tEiJ68KwMtq1BUx12VAfW3ah+bq1Xk/K8OIzoF5JTCLw5q71h2kUM728czxk+8HKU00dWBFgI1OaX6mB7OM4BXdCpv8nEkuss1/hhNqrOZOOdYkido8eHgO7eCPsYHis4owqaENDOveoNv3xNTWaulpmS+V8KD8uc5qco4ChSCYhxswRtkkO5hs0d1awxY+KpFKNWOUTxQAeUsGewyRDeParj6QZt+8mBcK6LNp5vUtF1yrsluGvHc2o9iu8qJllRhAjH87AjGwowS0JxnxdyyHYImlsBQH3UsR2tUmv1EzwySWywRWi2GBvcW85gsZ2sd6e7wIToRrVpm8Skep6rQMvy19KJAsCRXDBMRr2wyBDpV/35dFUKFMTQZJHanYXt0+SC0QUQgmgDtqu1mnQmE+ur+4oroT0VZSPyJD8KTtGvudRLzdfjfJot6UBDdSAm0Y0Xd9HDx6F7HMOlKLVJNS39KKlGY9EXTPErZLB3XJamKsXMnc8tNScIQasEV9oyqbBr1D/PyjqwbnYKhvH8xEyJy23+dYCCh9oh6deRTBNpG3IiFK69j+3sSs2mlLEOchmbn32QO1jOF0l9cRNsKRfVnlMDAh3xYXaqUQX8F62Vyt0Yu0OifVAlf9SiG5F4EJK4gGXG8U62KJ1F8pwUr3GAgvjil86KPmeMrfdFZtHfehzHKmRZN6Zv5tJlmIHmkOl7iB8WOGJhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets area east, internet yes, and 'the hotel should...' counts as type hotel per convention; turn 2 sets stars 4 and parking yes.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 261,
+  "out": 184,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005271,
+ "latency_ms": 2251
+}

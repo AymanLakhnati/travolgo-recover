@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer declined the booking offer and left uncertain about free parking and internet, never agreeing to a hotel or price.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer declined the booking offer and left uncertain about free parking and internet, never agreeing to a hotel or price."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer declined the booking offer and left uncertain about free parking and internet, never agreeing to a hotel or price.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 887,
+  "out": 55,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004648,
+ "latency_ms": 1155
+}

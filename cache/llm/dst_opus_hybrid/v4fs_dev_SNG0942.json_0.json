@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants free parking; 'looking for a hotel ... with free parking' mirrors the SNG0910 example, where type was annotated as hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants free parking; 'looking for a hotel ... with free parking' mirrors the SNG0910 example, where type was annotated as hotel.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSuQkKEAgkGAI4AUIIdGhpbmtpbmcSDJegGM0Y5MO4JegyeRoMnnyQaasvByBh8VduIjBJEnwGRCUargRnNpeRpjOwNvbeaUTaW0s44mk9GHgcyck4fNRGxG6k7H5frvb/wscq1ggPqHEV9tPA5XRWVVoK5I0zLX5m4bEZAw0jsDqVXTM/7fdg0K0ZGOK9bgg+tFba33LScp/wpqaErNwnVEcZbrWDptuFDBKK8pTuITyKmFO8hLB/mLtbKCBdn27QZHa5ILxWPu3yout3rI2ZYXYYfvVM7oyJOkPG4XarsuO3M52FtSmNwb7RKohKdvbU9sQ/io1V056avKMMd028SbdxKxeT+YLeS9+Y/BE1VWmH4f554N7ANuYBXY3kl/CRFNl5uOKpMn6m4IoDkX4cuD+xXChbV8nA9slpFFsnYgnqua+Uyd6cv5gzeT+fLLjD4KljVtnzy+UfBgkp81nCMpafbs8ZFpRWKAyTaCCk1yy7Y499KMaU5o6eg4tmO4xMeeWMFLsgQVw36F1qIv/aBAg3u+gqQC2VfGfpmDmpDCfylOZVxDopgSBDbo7vsSbZFcrsSnQR1yuSLrvIUCNXQvQKuDkvi+6SIa0fzaYjpMDKYJOSW4XdPTQYbXSkOEksNRhhwuuj9JCOntXetUyv0akgETgNYun3d2GxGZN6BLQAU6QTJJ8P6nv5EYsU56ddpSGWHsdQ6FvVUGpbSgnL/FlkRfdIN7cYR2XrC1D9RCbifP6NK9MD+jOjO6hifNqUi6FwXlxI7ob9DiQheePGdosLlw5oZ8NuPirrX64kh4K7zRWqd3yRWM1nFHlfOqHAsiAFS1IqQMsdt8xYuVttPGXwV8LEASrourqM8XZLtv7DKVK7CdJoNPKfCqsFV+ZqeloDWc/0nQ9MXhlFQDDiPIA5B9KtQpLCC6ckm9iJz1ykMwc1F7fwSYgi4c1HnszVEkk+envUsRLUdMGi7/cwfmKk1E6Ov2poQhRrlMpOA3r8QUZ6oedflR+AezAGc8fu2IdRi6DqyfIeZ/zKLJyp9xV+mLjTCwBoq8T9ZHd976RdZ+7qAyobispGteZtY46kpspIMCqQJDcZztUzJ5ktjlfTcdsC2PAVuXO5+ZvOnw1B99gELIpg7AwDdznaZ5ZXPc6vps+PLaJf709Ra+70dnsccyMTdOvcGxu3fqf2BKI1JO2E3vyv7kOpIAt4nEKyimyE9GKIP3nO57SfNegqRGACBQ178a4hySHGOK3GKgS4CUO/Q5IAlmXAJyZz7nv+qlqyBrHFjYtzUgLAuN/+XswjraOMcsuhliCjiBRgYTlkqnY/9CdpeE455fIDepo0TFEENDG9vD8zHwezXwkwAnMNJBKABB/RtBe1ofBGeUbiKiKm3rQUWQ2hUmWkR181LEFl3stjHbeo+7ko59nPHJPvIVWWPhJxoUxPCGT3497Or3g6Kcg17SfN1X1Coyi28IgO60Ty2rpouHAjAdqBXS/1Bau8XWyYq6iCzk9HEg7S5/bWOF/QJPjG5UWIxgiiivQDRC0duF9QaCHa8tRcmx3nj1xAAiyb+Doz/oUSJi/7ZF1+mXGJiFtyXK50HlSZLaySQF/bWmg9xz8YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants free parking; 'looking for a hotel ... with free parking' mirrors the SNG0910 example, where type was annotated as hotel.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 84,
+  "out": 350,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010214,
+ "latency_ms": 4422
+}

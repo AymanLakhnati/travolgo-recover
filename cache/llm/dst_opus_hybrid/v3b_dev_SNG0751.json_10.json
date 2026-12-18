@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 2 set guesthouse; turn 4 changed price to moderate (\\\"hotels\\\" generic); turn 6 area east, wifi; turn 10 books carolina for friday, 4 people, 5 nights.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 2 set guesthouse; turn 4 changed price to moderate (\"hotels\" generic); turn 6 area east, wifi; turn 10 books carolina for friday, 4 people, 5 nights.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "carolina bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "4",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 2 set guesthouse; turn 4 changed price to moderate (\\\"hotels\\\" generic); turn 6 area east, wifi; turn 10 books carolina for friday, 4 people, 5 nights.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"carolina bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"4\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 653,
+  "out": 166,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006479,
+ "latency_ms": 2239
+}

@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Oh ok, thanks for letting me know. I'll look it up myself then. Bye\",\"status\":\"left\"}",
+ "data": {
+  "message": "Oh ok, thanks for letting me know. I'll look it up myself then. Bye",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Oh ok, thanks for letting me know. I'll look it up myself then. Bye\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 314,
+  "out": 42,
+  "cache_read": 741,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002244,
+ "latency_ms": 1499
+}

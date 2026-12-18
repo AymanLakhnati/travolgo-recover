@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: expensive, parking optional (dontcare); 'hotel' generic so type null. Turn2: bare 'No' to area question leaves area null; wifi yes.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0: expensive, parking optional (dontcare); 'hotel' generic so type null. Turn2: bare 'No' to area question leaves area null; wifi yes.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: expensive, parking optional (dontcare); 'hotel' generic so type null. Turn2: bare 'No' to area question leaves area null; wifi yes.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 210,
+  "out": 138,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006478,
+ "latency_ms": 2552
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names arbury lodge guesthouse. Turn 2 gives booking details: 3 people, 3 nights, starting Tuesday. System-volunteered facts (4 stars, north, moderate, internet, parking) are not user constraints. Type stays null since the name is only a hotel name.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names arbury lodge guesthouse. Turn 2 gives booking details: 3 people, 3 nights, starting Tuesday. System-volunteered facts (4 stars, north, moderate, internet, parking) are not user constraints. Type stays null since the name is only a hotel name.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "tuesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names arbury lodge guesthouse. Turn 2 gives booking details: 3 people, 3 nights, starting Tuesday. System-volunteered facts (4 stars, north, moderate, internet, parking) are not user constraints. Type stays null since the name is only a hotel name.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"tuesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 350,
+  "out": 189,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002864,
+ "latency_ms": 2479
+}

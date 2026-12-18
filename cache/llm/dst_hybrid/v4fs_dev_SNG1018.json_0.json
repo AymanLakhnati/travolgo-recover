@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User names Arbury Lodge Guesthouse, setting name. Rule engine name supported by span. 'hotel' here is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User names Arbury Lodge Guesthouse, setting name. Rule engine name supported by span. 'hotel' here is generic, so type stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User names Arbury Lodge Guesthouse, setting name. Rule engine name supported by span. 'hotel' here is generic, so type stays null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 125,
+  "out": 134,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000223,
+ "latency_ms": 1265
+}

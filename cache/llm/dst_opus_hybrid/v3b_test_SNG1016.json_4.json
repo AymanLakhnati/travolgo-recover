@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named el shaddai; turn 2 set monday, 7 people, 3 nights; turn 4 changed stay to 1 night.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 0 named el shaddai; turn 2 set monday, 7 people, 3 nights; turn 4 changed stay to 1 night.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "el shaddai",
+  "bookday": "monday",
+  "bookpeople": "7",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named el shaddai; turn 2 set monday, 7 people, 3 nights; turn 4 changed stay to 1 night.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"el shaddai\",\"bookday\":\"monday\",\"bookpeople\":\"7\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 345,
+  "out": 130,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004527,
+ "latency_ms": 1889
+}

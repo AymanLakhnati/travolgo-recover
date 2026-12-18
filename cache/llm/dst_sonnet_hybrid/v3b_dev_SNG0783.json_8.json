@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area north. Turn 2 set moderate price and wifi. Turn 6 named Ashley and gave 3 people, 4 nights. Turn 8 set Sunday. 'Hotel' was used generically, so type stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set area north. Turn 2 set moderate price and wifi. Turn 6 named Ashley and gave 3 people, 4 nights. Turn 8 set Sunday. 'Hotel' was used generically, so type stays null.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSmAYKEAgkGAI4AUIIdGhpbmtpbmcSDGjmaDZ4Koxiu1FmDRoMDwPHI4bR21+7UbVfIjBlklffV8W49ytcqiNHRl1THHj4oAcFFN/YI5NCB0WKn+f+EemTmodoQYQf2FMfLAMqtQVxFk6YjoNV5rDIgIUppdpAHe0Vw2C7HU+LcqhDvGKIcRkSHhfOJe3dhdoa+gSaTF5G7Bz0Q4pgurIbV9T4ZSTC+uABaDUqkeRhEqvyoGHaS1AgM0Ml8QF/I6LHqd7JV14PS4M6CfwhZrfO5buhY/tWaoGEIQNXzwU3hPYx2RxZCLgQEc9NvwjkV09lvYo4+k6qgjYXMu365ifLsDuU2NC+VcyJJaz9G1i8A5L6T9mTZgcMFC789mScXbj1uSpv/ty7iThwuxBNacyTFAgqwGVH+J8u+8UFgGaWUGUaTrUNU5LIc7LxdaBNS86vDTcHNBtQJQddVcJGBEPzQKXqNTmQkMnqGLVLBiBd9+KscTaL5ZspQHwJM0766BnIEIo8xUkYqaOkVLMHT0S5BgiyY0ULEvmDpvuWlNJO0i9Jqplx66j9jC1Ny8pdktx767ypfWOH9aMvq8SiNMIwGji4H4ZlGLzJ92kYHieTiS97FVKe78vsdyaZcyxADw0nHZSegIjYmOwMAE6+/MUSysGUavfPTMcSbDNeajcYTUH9j+Iyl+4SiyJNH5kHt/qfudJKs14VeAV8QxNPGukeHi0GYYrhVaJ+orGh5WB4l43AdbW3Gj72910ZHhTlNJSZkZWvS96yTSQEtQcV8i6C2rbR8ZxQ19HQhNLq+PB4FQREB0G85p7Tk0oHSUtcRT0kaOeY7QB7LV7Ywa3xqT/Tu7HZdWX35SnJOdxQ2do7+z0uQSteZRrltwPdvZhdas7vqJghyxbwlMMyeiCkF/el9IpF0nBJdwylFYDKEN59arzQEqdxQe/fYH4Ew6VUzG3gHfqHVcnh3MrVbZVEBbuaPSErzb/ecWtkLs0ti5VH9uEKqvYMUOqMMH3rJQakXngn2mHUkgtKUv5lMuuqF4uCg6WdSxrrL//PJKUYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area north. Turn 2 set moderate price and wifi. Turn 6 named Ashley and gave 3 people, 4 nights. Turn 8 set Sunday. 'Hotel' was used generically, so type stays null.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 540,
+  "out": 227,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003624,
+ "latency_ms": 2394
+}

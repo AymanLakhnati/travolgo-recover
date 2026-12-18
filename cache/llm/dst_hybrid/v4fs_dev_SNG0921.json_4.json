@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking yes and internet yes. Turn 2 set moderate and hotel type not stated explicitly; area dontcare from 'any part of town'. Turn 4 user books Ashley Hotel, setting name. Rule state is supported.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set parking yes and internet yes. Turn 2 set moderate and hotel type not stated explicitly; area dontcare from 'any part of town'. Turn 4 user books Ashley Hotel, setting name. Rule state is supported.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking yes and internet yes. Turn 2 set moderate and hotel type not stated explicitly; area dontcare from 'any part of town'. Turn 4 user books Ashley Hotel, setting name. Rule state is supported.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 377,
+  "out": 170,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000267,
+ "latency_ms": 1654
+}

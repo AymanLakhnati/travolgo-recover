@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: stars 4, wifi. Turn 2: price/area dontcare, parking yes. Turn 4 'either' doesn't name type, so type stays null. Turn 6 accepted Archway House, so name is set.\",\"area\":\"dontcare\",\"pricerange\":\"dontcare\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: stars 4, wifi. Turn 2: price/area dontcare, parking yes. Turn 4 'either' doesn't name type, so type stays null. Turn 6 accepted Archway House, so name is set.",
+  "area": "dontcare",
+  "pricerange": "dontcare",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "archway house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6QgKEAgkGAI4AUIIdGhpbmtpbmcSDNFgx/L8WhkUOteaXBoMk9FKNCUZSYiyXwr7IjCok6oBmdL9WJIe7KMgSjWZMpoEEQp/EOO3ib9DS+hGDkojgRIj4V2CiQbZbxr2BJwqhggRTBOhEHCdYFiAMUZSU1A3vHhI++G/tsBFhJoKiZCuFCmQbPpaQV9XsHNz3JKggXpTkkGTEL9wDY1XNBiEpD6b4ov1Qir6hTAQ12Vc4jKJusFPFNiw7klSCuH0vXJAvEYiAGro+UJP3OGQThKSV+ZH1iuxN1rQYHjueu1/IFkOAizr2gke5m0PI2eEYY0aRoqj3Zxke8ESf2L4wiNI2b8rvvZpXhYKxKBAZLWs9uxjp7unAm4jtmluNqylNr2T+pjzQJtSIdoaKoO9rgufEEdCFuBr0x+tBSKfIi1kkRY7I0mKz/x6Ud99ovFbhfcf0I3Yhv8hzPNUqWuwHqgGz6+t8yDhJYJf0rqSDCTLx55ScawFCRFimEW1MykoiHipBJMXoZqkWmDuN0Z7A7/4CRcJYGFl3eJy/d62kOYMgflfUC13RMlZU/90+pZdwRzaGL437V7VPL+iye/1Ip9dJCuKof7nRsp+2W57S/Kp9Wsv0niIgqNoCz9JAWAWLSHkhUMOLPaZvUF87ojMXGetUfrOeW6QW6qjXy9E7f2J9aHTrwr1cgq6bJdC2I9gVzxPXmHBX6fRxL3pf0/JiV/FQtSC+R2MX+X1EgJtVfkEWgonPtKDaFVXPRWNN8umzbtCZITNjqrh24kLGEACPzKE+3srxNkkQnUpPFQCnIOySLyr0oc4wNXDoql1CEA4DSndnbIWpZKfi2OhBNFBi6qlxTxExocp8kYJGxCd4XV7g0n6RqIAt154sPP2y8KMflaJH/aSXq9wrsXoPKRiplEzyLirVCD1PTw8IlNlSzFanGPAMdHgOE49qszWH1APYoVYoW3EmbIngfNDyLSjG08rt68eC6zs9NXPq3ruXfY/CxOQ4dZ8OuSjgIHE5knQ2pFixbCSq9Zd3D0DenaOj7wH7Vvzt9Cx2SKpP/WEN9Mz1AJ535OxaBnpTtEIn1Q1Mgu7gsnjcWQF7J2UqAuesWu4CQeu7t98S5aS6QEK0jvdpQB4JMGO05IG50lRk4wiYAubAwVv/xueQQIBd4VQhjcke+dFBzVdv6gajh8pxAva9Bpkx1daPJkLQVN4S5UhxVT8XCwWxGmLQfRob2B2R5aUcjQiAX07k9rG5VDA6sc8PH/9k0ydVOGRqLE2C+g0OYTddbXNh2LAqdB4UBd5cWZZAPPH574ZRBK4nb/otftZ9at2BV+Uo6SgKPePm2UlKgJVruXAhsIyvjo5k3VBdlH630LlyFiNfmHl3iowKckJXeifK52uhCbY2axsUbsecKlyzNHZGT4DMwx2RXCI9i9CqupwBikSt9ln4SdSGmhwxgEEGgo+bGWgTgim0C2EKeGAu7xTO8dlhr6x9qQc7nLyLL3T2OCNH2BNGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: stars 4, wifi. Turn 2: price/area dontcare, parking yes. Turn 4 'either' doesn't name type, so type stays null. Turn 6 accepted Archway House, so name is set.\",\"area\":\"dontcare\",\"pricerange\":\"dontcare\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"archway house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 491,
+  "out": 342,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009351,
+ "latency_ms": 4494
+}

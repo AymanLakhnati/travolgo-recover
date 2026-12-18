@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Only one user turn: asks for help finding a hotel. Generic 'hotel' is not a type constraint, so the rule engine's type=hotel is removed. No other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Only one user turn: asks for help finding a hotel. Generic 'hotel' is not a type constraint, so the rule engine's type=hotel is removed. No other slots expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxgYKEAgkGAI4AUIIdGhpbmtpbmcSDNfGQxnf22Iq3L2vLhoM1x/+vc9gNsSq+1jvIjBzAlYfqYbYipiadW0y5AoaSvJ29sl44v8m5kKwU2DpqH2YK9WMQOLkaZCUKPfRSloq4wU5yZzpCKaihYK7d2hdplLkPTn/aA0imJkHkfm+1x2oBd9grb+9+KaIg81DRi+MKBYf2ccJuaXMdoAG3IL0Y4b/sftD2zCAqBwXbOhqMn2THA/WIeuURjPCoXn5XATAsnzIN5ZulUnZpJhNYf68RSMoS8gtiBqSUzIfS0apxsB3Mz9rEl93m+97OWm1mVoDAKwm2FooOw0atua5BZcu6JKHYmeEKNK1e5ilvn5kI+oKK08+cmucXYbbJZPQA/troYCOQljwecreLL+8XKO3JaKNOfzMQgdOmKYvYWEWfYGKWfDQ99HSuG1u0s+M2Y7dVfmKWBsBIM3YXvfD0xU3WifYoXap+H/vBQTk07LxmQH1BjHIx/ZNJf80I5gTV1UOTGYDxqdIwbskPs5RbY/0EG2kzDKCczx1Nr83Z1wEjXTU0RIDI9L8/EzWJt7DywrtgvdZfRSDttcGnKFdR6CS76lRzGRsO0/Of7dxtwgUn9Stqsvut+KqDMw7+uq38SWxqkHZkV0AsVJcgNakH59NiNqwRmK/HbvAg+CECp4vrvAZQCxSRCfD6FIVjJZn5gScwqzSiDrcV3kp4GcOtp4j6XECymTwIhB6dUtW2NlSam1rE4IRdb/j+YoijBJ6jela4m6EmyUVBOwlmS35cwp3QSmYt5+g2HTkbU0pWTTygzVQ2wSIelxOboq8r/jq1wFmrULFMwERbC3qRbilKFarVd3MqMmgbeuYYPzvPyLcZgb151um2lEjUDont8wtQIoDA8kkdzdO47RkWznhjb/kDRNFaepBuzuNiQtjZsoUf4AooecSLB/9l/qD1F/1uwbaR/MxzC/Kq00Dr0cU+moiXoB92LCFVk4jb/OGbIHMbodTVe7HUOQe9mOzFByxpMzu5nl2OxNkkp61biUXlti+DNF52izezNGP1zj5pCaiJttrV9m+Eap+sjaEBcn6NPOdxYCRx4dqjNlkBhechflnTzBGHd6iGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Only one user turn: asks for help finding a hotel. Generic 'hotel' is not a type constraint, so the rule engine's type=hotel is removed. No other slots expressed.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 84,
+  "out": 204,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000254,
+ "latency_ms": 1554
+}

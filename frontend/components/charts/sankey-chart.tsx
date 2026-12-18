@@ -39,10 +39,10 @@ function NodeEl({ x, y, width, height: h, index, payload }: NodeProps) {
       </text>
       {h > 26 && (
         <text x={rightSide ? x + width + 10 : x - 10} y={y + h / 2 + 15} textAnchor={rightSide ? "start" : "end"} fill="#a1a1aa" fontSize={11} stroke="#0c0c0f" strokeWidth={3} paintOrder="stroke" strokeLinejoin="round">
-          {fmtNum(payload.value / 1000)}k MAD
+          {fmtNum(payload.value)} AED
         </text>
       )}
-      <title>{`${payload.name}: ${fmtNum(payload.value)} MAD`}</title>
+      <title>{`${payload.name}: ${fmtNum(payload.value)} AED`}</title>
     </g>
   );
 }
@@ -58,7 +58,7 @@ function LinkEl(p: LinkProps) {
       onMouseEnter={() => setHover({ kind: "link", i: p.index })} onMouseLeave={() => setHover(null)}
       style={{ transition: "stroke-opacity .15s", cursor: "pointer" }}
     >
-      <title>{`${p.payload.source.name} to ${p.payload.target.name}: ${fmtNum(p.payload.value)} MAD`}</title>
+      <title>{`${p.payload.source.name} to ${p.payload.target.name}: ${fmtNum(p.payload.value)} AED`}</title>
     </path>
   );
 }

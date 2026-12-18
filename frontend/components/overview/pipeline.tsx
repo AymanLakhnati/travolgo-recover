@@ -5,10 +5,10 @@ import { cn } from "@/lib/utils";
 
 const STEPS = [
   { icon: ListChecks, title: "Rules engine", tag: "deterministic", tone: "sky", desc: "Flags budget gaps, slow replies and payment friction. Scores the language register.", meta: "0 tokens · <5 ms" },
-  { icon: ScanSearch, title: "Claude Haiku triage", tag: "every chat", tone: "emerald", desc: "Abandoned or booked? Language, intent and budget for each chat.", meta: "fast + cheap" },
-  { icon: Microscope, title: "Claude Opus autopsy", tag: "abandoned chats", tone: "emerald", desc: "Root cause, drop turn, verbatim evidence quote (checked in code) and recoverability.", meta: "structured output" },
+  { icon: ScanSearch, title: "Claude Haiku triage", tag: "every dialogue", tone: "emerald", desc: "Booked or not? Language, intent and budget for each dialogue.", meta: "fast + cheap" },
+  { icon: Microscope, title: "Claude Opus autopsy", tag: "not-booked dialogues", tone: "emerald", desc: "Root cause, drop turn, verbatim evidence quote (checked in code) and recoverability.", meta: "structured output" },
   { icon: Bot, title: "Win-back agent", tag: "tools", tone: "violet", desc: "search_alternatives, check_price_drop, make_offer. The discount cap is enforced in code.", meta: "cap = 12%" },
-  { icon: UserCheck, title: "Human approves", tag: "in the loop", tone: "amber", desc: "Edit, approve and send from a WhatsApp preview. Nothing goes out without a person.", meta: "A · S shortcuts" },
+  { icon: UserCheck, title: "Human approves", tag: "in the loop", tone: "amber", desc: "Edit, approve and send from a message preview. Nothing goes out without a person.", meta: "A · S shortcuts" },
 ] as const;
 
 const TONE: Record<string, string> = {

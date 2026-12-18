@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 set area south and internet yes; turn 4 set Wednesday, 3 people, 3 nights. 'Either is fine' doesn't name price, so pricerange stays null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3; turn 2 set area south and internet yes; turn 4 set Wednesday, 3 people, 3 nights. 'Either is fine' doesn't name price, so pricerange stays null.",
+  "area": "south",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSngcKEAgkGAI4AUIIdGhpbmtpbmcSDNOM/3cTyO7kJsqyphoMBgcXkWBH/VjZGEwzIjBvLuDhAuH55wcdMCOAJ0MRfXa9GM/Z1XZg3a4t3EQyqqZMuWL47S3520XbN2T4V44quwaPEMrIV9yYSyk6s4yjNugJSzSCS2Pb4ZzksXc8gvY71ZVeaIQbnyfpxcmTKGK8xRn7pqq02bwJMpZrBvX/Xc5x1tKmzhJlDcE/PSoS+czYJ5zN6+T461K2Rd1vIayXub0td0KqVcrr2PSbMLoPmE72MJfvy6K9iUrWb2zs12F3CUNgciToV2nq5gR696ummXIiyth2Q+3h6bWZKrHeNF43HeBYriDC/x6QBQhCtifrcxntppz4PmxU2PZuUcIk3yiJU2h1Rn43G60ZXMPi/ahTJqqSC3C1DmM+XGn+CgcPGBTCUMppv0pv5E1glwzZRVHb6uS5kMqLqUC9ayd1tbRhIYPIUT6QdNPEcFTfLoGcMN5QCgNnvcCm4rWoEgmdjs4wkTsWb7ZTaXstgcOhCZKLYB5bvkiR2yyZ2/Px36LiZ3voNX/X/TU25/+UOz/ctHlH1+0bP2qCVJZeajjCfY6YV4fDKNughUrL0ssD47uqnyz5hkKPi8O3Jgvyy25y3KHUbxjY/mGvZ7cUyVU6wWzgiUJZeIX32W/BG8Gz5su822vsAj4iHMnIy4qu10Ag2lPehKoLqIeC3LA89hOuM6To/KOSq4tWNxhfrpiv7WLeUZXM1ZpaWO3clJ3cD7TNxkEI7LOfEybuXXEeGz1uoSzoYd7RNADAOfwg4GZAWNNdWZPrrGmUsOFCmB4D4uk/cwqsWzVoFdD+rqSNpmPOu6l5HX+snb+8V/bGSuF49H0yBAhliWAfN1hAST2OqZ2T8M6sbUI0os8xE8fhfofjHUR2bKp83fZ7fDZkPU4JBtsWLYxVQEhRCZP3lEDINYECoz7pkYoZADNyhiGpnSx0NieLkafIVeZDx5InqX4yOr4+0V6c1YgjKDxs+BieH7XFuLieZexn55O4XAXMjxzf58tBymjFjYnbvHZqaD4LAoNNjVrFhBj056UnPIoYCJYM3QtcPJCsvJu8cdYHxv8TWIxATBFsfCXOdM70IKNtVxbakJhU6cSxbAOweekwkPGQO/mT2/5cRpEBZdvnx311gmKh0B1CY/rE8YwoV7gb71MSe6yRs/abItWanTzEFn84p0hmIwy4ATW6yKIR8xgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 set area south and internet yes; turn 4 set Wednesday, 3 people, 3 nights. 'Either is fine' doesn't name price, so pricerange stays null.\",\"area\":\"south\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 415,
+  "out": 255,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007307,
+ "latency_ms": 3227
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"T1 expensive+wifi; T2 area dontcare (answering area question), guesthouse; T3 moderate; T5 booked Avalon for 3 people, 4 nights, wednesday.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "T1 expensive+wifi; T2 area dontcare (answering area question), guesthouse; T3 moderate; T5 booked Avalon for 3 people, 4 nights, wednesday.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "avalon",
+  "bookday": "wednesday",
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"T1 expensive+wifi; T2 area dontcare (answering area question), guesthouse; T3 moderate; T5 booked Avalon for 3 people, 4 nights, wednesday.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"avalon\",\"bookday\":\"wednesday\",\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 666,
+  "out": 156,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008662,
+ "latency_ms": 2194
+}

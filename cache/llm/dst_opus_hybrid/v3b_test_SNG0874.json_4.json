@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named arbury lodge guesthouse; turn 2 gave 5 people, 5 nights, Wednesday. Type not explicitly insisted; system facts ignored.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 named arbury lodge guesthouse; turn 2 gave 5 people, 5 nights, Wednesday. Type not explicitly insisted; system facts ignored.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named arbury lodge guesthouse; turn 2 gave 5 people, 5 nights, Wednesday. Type not explicitly insisted; system facts ignored.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 354,
+  "out": 151,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004983,
+ "latency_ms": 2018
+}

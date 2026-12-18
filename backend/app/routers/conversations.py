@@ -6,7 +6,7 @@ from ..models import Autopsy, Conversation, Message, Triage
 from ..llm.service import llm
 from ..rules import LANG_THRESHOLD, analyze
 from ..schemas import (AutopsyOut, ConvDetail, ConvList, ConvSummary, GroundTruth, MessageOut, Signals, TriageOut)
-from ..services.datasets import DATASET_PATTERN, is_multiwoz, revenue_basis, revenue_note
+from ..services.datasets import DATASET_PATTERN, DEFAULT_DATASET, is_multiwoz, revenue_basis, revenue_note
 from ..services.revenue import lost_revenue
 from ..services.triage import HYBRID_TASK as TRIAGE_HYBRID_TASK
 
@@ -42,7 +42,7 @@ def build_signals(c: Conversation, msgs: list[Message], t: Optional[Triage], a: 
     claude_label = t.language if t else None
     label, source = lg["label"], "rules"
     if not (lg["label"] and lg["confidence"] >= LANG_THRESHOLD):
-        key = c.persona if c.is_live and (c.persona or "").startswith("live_") else str(c.id)
+        key = c.persona if c.is_live and (c.persona or "").startswith(("live_", "mwoz_")) else str(c.id)
         hyb = None
         try:
             if llm.has_cached(TRIAGE_HYBRID_TASK, key):
@@ -69,7 +69,7 @@ def list_conversations(
     city: Optional[str] = None, language: Optional[str] = None, reason: Optional[str] = None,
     status: str = Query("all", pattern="^(abandoned|booked|all)$"), q: Optional[str] = None,
     sort: str = Query("lost", pattern="^(lost|recent|recov)$"), limit: int = Query(50, ge=1, le=500),
-    offset: int = Query(0, ge=0), dataset: str = Query("synthetic", pattern=DATASET_PATTERN),
+    offset: int = Query(0, ge=0), dataset: str = Query(DEFAULT_DATASET, pattern=DATASET_PATTERN),
     session: Session = Depends(get_session),
 ) -> ConvList:
     convs = session.exec(select(Conversation).where(Conversation.dataset == dataset)).all()

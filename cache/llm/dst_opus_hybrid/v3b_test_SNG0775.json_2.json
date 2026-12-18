@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 set area south, internet yes, and 'the hotel to ... include free wifi' matches the explicit-hotel pattern, so type is hotel.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 3; turn 2 set area south, internet yes, and 'the hotel to ... include free wifi' matches the explicit-hotel pattern, so type is hotel.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSyQkKEAgkGAI4AUIIdGhpbmtpbmcSDEXX4JTg1JDgDJ8a6hoMMaEPi9lFWXBv2w5iIjBdxA3szxckbJ9d819AkCaYKNTktLmUQbjOL2heIbs2OYVeGeMi+GwlWRO65xS8Zp0q5ggRrV0GyYAif4MJ9ujMUkFfcfJZclw2ur4zPer2mUFUeYtCHaPsAGz8B9g8mtNMDBBtkzG2Nf1eZ5ZPBFMmlDycxE140HzNYY6C698rLYEmBL7L7o6l11su4+ALAAXeT1LyOFpjyWsphZoOncwjhoRnNZohpikmDNcF2+HbCXaEO7Cv+cF1S3KDQDMqYIgJ08aKgXN6dRWDdzA554UUhT7fTOxu40+/1ZzBiXWsQVsfXcKtMbfzBu4+nf76fYe4Ep87mIcQmuR7AIyBgemKWLTcNCxDzzjdx4/o57oVP5eH4ECwksz0k0RKCN4AWwJwfqgzKOR7RAqiRAGSI4Plrsjx9xcuB5DaV9zq37F6RePlqXY34FXVbypHt1oflJZHAsDz8aN2+L1hKOHihrV3Ir8d2AHAprcZWwxLW3N8JzmqnFCWZUOLyhbai9aFqAVDUUyyl8uYlJzxhmaZUjKUvazJVZ6nwfSOArCGf0vl816XMLK/Q9JAzO8vqcC81ASss6jY+/AS3ve/m9B/AvB5oJXgOsx7SnuSwj+Ep0freS0UjJfKdhlbp4LF6YvNhAlSlFncNISarBlR1I/yv2ePo+k1ni19UWqA4WyGrVMdmqu4OYLHBT3VLTkY5Nu2gOh0XQjTJpl/K3odsEZZMb0V7j6nR6FR3R9i/NjLR2G/tT4YuKunO8Mmq/24LlZFcRidBPFiX3iUO2iaSC7ieLln1rDWvlURxC2Q1JRMjtAR4MOdSzN47ac0WerGbJjK+xq2yMgNA2u9qzmiV6p4iwaoVMy/lKdlTx3UzMesrP2lEmd/9tjXZcxody0wtJOU+rOgYiiGicSBqq6Xxk+228k0aEHx2OjX8XUvfIp7A0iaz0DGOhATMVvdnvvfWz21A7cXxzNmncE2DhY8MaLslhkQ9rNKsBp3f2s5jyP+0jioGKDONooatzoh05sftXW9MfrA+3/mtViLrIKC+vxWnmTmQO+z6t4HbES192hEnH8bxzG/d1VcYQOUVSlu0n1/hcRSlg1f+nUdTGved8zWrIohxNurmfyiBEHC+FGURsPsK47/3krE5ULbMwoJ261U1jaZmuV/wzACnCdXf91rqMbt74AO3J7Q9gZeMMCUglOdyJaVFFYSu7O28JK8GnAxRZuNWNtA7Edy26kGVMDdKzkOHwPpzTx00Q6BCJI9eMJlag66MsW6yuKyZimV0BWE1lfBvHI/etl0c+qjXDQhFgrwkdo0F5Ig5gYgPwWYZDBeMeX+/TPrTskkCAIuIvpskmnUdKLJhgu7Xi+fBfkr0cPVrmC5MZ4NMzjqAGWX99FyJxcuOinTgHUji5LThjvzqqheTGX4X5DptJR9X8DnSsro2jtVJaTosPref2O/yGBzYzlka5sOgcmOfPQSCYKLH32s/uhozwSwvOE+xE+JMz30SXBOBlQ8W9Y0sphO6V5jHw24vGHCUCQJKGDUdEMLRlC4msGqG3i7TTe2YzypTzyr/fM5VqmlAm91GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 3; turn 2 set area south, internet yes, and 'the hotel to ... include free wifi' matches the explicit-hotel pattern, so type is hotel.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 212,
+  "out": 342,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008235,
+ "latency_ms": 4306
+}

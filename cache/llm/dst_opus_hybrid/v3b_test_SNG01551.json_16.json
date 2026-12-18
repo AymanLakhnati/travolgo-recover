@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Rule state supported: stars 3 (turn 8), parking yes, area centre, gonville hotel booked for 8 people Wednesday, stay changed to 1 night. Type hotel? 'only for hotels' generic; leave null. Pricerange from system only.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Rule state supported: stars 3 (turn 8), parking yes, area centre, gonville hotel booked for 8 people Wednesday, stay changed to 1 night. Type hotel? 'only for hotels' generic; leave null. Pricerange from system only.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": "gonville hotel",
+  "bookday": "wednesday",
+  "bookpeople": "8",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Rule state supported: stars 3 (turn 8), parking yes, area centre, gonville hotel booked for 8 people Wednesday, stay changed to 1 night. Type hotel? 'only for hotels' generic; leave null. Pricerange from system only.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"gonville hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"8\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 800,
+  "out": 173,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007207,
+ "latency_ms": 2915
+}

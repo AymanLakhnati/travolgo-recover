@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: expensive, 3 stars; 'I need a hotel' is generic so type null. Turn 2: wifi -> internet yes. Turn 4: booking gonville hotel, 6 people, 2 nights, saturday.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0: expensive, 3 stars; 'I need a hotel' is generic so type null. Turn 2: wifi -> internet yes. Turn 4: booking gonville hotel, 6 people, 2 nights, saturday.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: expensive, 3 stars; 'I need a hotel' is generic so type null. Turn 2: wifi -> internet yes. Turn 4: booking gonville hotel, 6 people, 2 nights, saturday.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 438,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005599,
+ "latency_ms": 2980
+}

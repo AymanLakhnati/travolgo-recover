@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok thanks for letting me know. I'll leave it for now since I really wanted a hotel not a guesthouse. Bye.\",\"status\":\"left\"}",
+ "data": {
+  "message": "Ok thanks for letting me know. I'll leave it for now since I really wanted a hotel not a guesthouse. Bye.",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok thanks for letting me know. I'll leave it for now since I really wanted a hotel not a guesthouse. Bye.\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 581,
+  "out": 56,
+  "cache_read": 1029,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00365,
+ "latency_ms": 1115
+}

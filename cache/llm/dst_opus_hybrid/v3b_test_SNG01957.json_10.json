@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area/price; turn4 accepted Worth House; turn6 booking details; turn8 guesthouse+wifi. Latest turn adds nothing new; keep rule state.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn0 area/price; turn4 accepted Worth House; turn6 booking details; turn8 guesthouse+wifi. Latest turn adds nothing new; keep rule state.",
+  "area": "north",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "worth house",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "signature": "CAQSxAkKEAgkGAI4AUIIdGhpbmtpbmcSDLi9nRse2ryDvgoa1xoMj/HX5OHXw+gdflovIjBJIqkRhY6Q80YFrWhZoEUOaiN1FBRF14PGoldzWVEh+lY5xKzIIYg1ezNWkNb+ooQq4QjsgtLwTb6G1AORKbYsbl6TPdT8g5uLlzfUPsA2IWQhnrLcFLZSVFYOEPtWfPjLk6fUXo4/KqOu00SK9L+GfciaE6c2/CKACiR2nMULbrVGrqjyGPDL24pF1oUK7Yb0Rnknhi2M8Ov2Bf9B4MhK+QaTJdXPVAtLT2LR1UimBcCHmOx35TVrOZhNF15S/LII7VfbT/CLV5t3xjYSU40AYIA3ojoMbdPxQJKwa1/TgiHvYLcj6SYKkkN3pnZH5r1+nQrr/ZkGxNaHiQC6QEOmZBVB3IAFZXgXv4u5Day+piqI8bw0PjxOFM0Jd3plL5JxRm8LjWTj4aLAsqBUgbFZPlfm4srndfKlVRZAnmRwJCmLVNXCFCgNjrzqtsc6o14gtbvwHfpjR2Y9zvM0WO1g5+vbjnFMtucp4emv+3M8C2qH5xfgSZVDRNL9h/UnF0tB6zqXa4xtZXYDuXXfyX5QfxZtPpq3aeW39jp6EM5easumKNUrvok6v1l5q7PF4VvSwPiSvSsG9PefXhupeRlpNzX4Ldo+MofTunbYix5FaWHjRYtttYYTdveNq1ozg2cb3VURqxzZe5MM6AHcVAFyeX5sGqewGp4eXotcJJhzNFSQJC+i+W6px/2Ihz7eZpPqxuaN3wVU5/7vocqiY1T9AeX7FI4n767ggj8eTP8JppXLaHGRHqAqEzQzsiadEsrUNuPfycxoZFEUDtnrnkwHG73CJy2KjqfIsv6B73CRjro43GrYG8P49LazegP49AA/wdadK7k98nYVn9pCHoFoFVBQzAfWYRhFL4UQ9/wocYOcV2om6DaKyy9DKJ3IA7/4b2GUmJgQswKE9m+kbSy+r0JzUwPwQRYSzq/y+ArfOTedjVkMaYUqrioHZNxnrv4GtqbHLqRKNt9+sNYIv1Gc8VGhFxhV83zd0kevvDLvKZdKeFkegAdpMp4j4VH1jAsiZBHHNLF+9Fyi51Bw3Qlp2649TplLMpaEAnV4WA0Vpy+daAHGovMHp+PrL4wAF/IPGtVybA7xOJmGEExZfDfmJzxWAytxvJrvKegc/9wNWFSNtrxOX+nf9ryS7RK0COTOH0Pq9NaQespgWQdFKSuJEaH9+0oxOK4ehBz/8aqGxEYV6Jq4G1FsQzpVsnVeVEQ+oG6NHkORXcU7Q6TGTbqUny2E4WaOKmipJI/emQ2389B3VP/4uwdTph/D3/YhcYGGT3/P1iY6dxl8F4Ml8TN4GcJX3JbTOBVDjgXkW/L72y+0xRV3Ub13PfQCfCN2tEF7axySU+oRe644WEGM9szWicAvl1lTMaLIGp78FCDUc9nTauaOOUh07dHZZ5oYQlCaRGrvDnpau5cW33Wt2pcuWTeJT+XM4p9q68aEPrvR2uiAlrRundz2vzq57aDdAnRu0zEXiaxFDqWu2OE2RgPIbCEb1hWArQK3PuP1Q08DR2bSzykW3V9i4rsRO8ws84UnSCMiBJH6AAunipLDEpFGV+qchBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 area/price; turn4 accepted Worth House; turn6 booking details; turn8 guesthouse+wifi. Latest turn adds nothing new; keep rule state.\",\"area\":\"north\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 640,
+  "out": 350,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010107,
+ "latency_ms": 4184
+}

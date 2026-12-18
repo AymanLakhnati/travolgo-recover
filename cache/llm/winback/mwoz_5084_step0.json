@@ -1,0 +1,41 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01MnTyTuYVfKF7Cmv6VbTfM9",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "carolina"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01WrDPKDiJvD92YDnJgWaWNA",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "east",
+    "type": "guesthouse",
+    "internet": true
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 893,
+  "out": 199,
+  "cache_read": 0,
+  "cache_write": 1819
+ },
+ "cost_usd": 0.016647,
+ "latency_ms": 8011
+}

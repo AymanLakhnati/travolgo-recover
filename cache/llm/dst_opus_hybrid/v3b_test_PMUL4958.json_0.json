@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and stars 3. 'I need a hotel' is generic wording, so the rule engine's type=hotel is dropped and type stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets pricerange expensive and stars 3. 'I need a hotel' is generic wording, so the rule engine's type=hotel is dropped and type stays null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSogcKEAgkGAI4AUIIdGhpbmtpbmcSDLfzeVSzJOlsP1sdxBoMhGsa+0weGIf6FhENIjBwtgdl3Iq+hv5udKcEcPay+73TUjAbqyTcYq8tUKDIphIdjCnCR/lFGbJvwVU1Mk8qvwZm/O8ODqdaiSEmNuLAqXt52G81HH+Ldp1ams2Q90DRwHg+VXZf3muzta6+8hl7ZGfI8LoRInW/TZ3AEAEtitPMLy+oabC2koym8is3yZdA2gqQ3JCi8ijMsQdpRLZGTL5N9RNpZ+Mv3VWwQD2twN/j+ext/mBkZNVJ0bfkmKrnpHX+U8YvOwtK3JmYEFxO0wOFGnMaXSMZX//0ov0GIGx5S70JUD2ZXXbw1DiZbyfuZLnQcm/FSl/9VuM609I2NSdq33akF217G1i0CIc96X9C66oKk9g2gis5uL2yMZ/4hVOp46Ke4aaa8GEBjVHbsFIf7fdZigRsVkbCn90UiOs81ygEXtIGW0VjIMfMM1MpI69PCM1x0ID3oY+1jJRK+PrD6te+NvyQTCUjojaQ4bWlNSCVyeQ0lfXuw3JkN05+I5MbbYzIm11XIeYeKTcRk1/WN0Q9DFFNY6FNJ+FthSGQ2PaWjomz0q+lu8K5MAlI/mHNH/jRlz7UbZUygmgZKJy01rvxyoltG65ABycRr7Kr/P8lJzhCRDgzH2nnkDjy8+j+DFuyXfDxu/qIjp5/GjjTzeGDgZb/UsXSgyMaRfAkS9Ycg5qQ076xZewPOREyAsFbr8gMm0gIsWwiMJsC3Ik6mqTyIs1ubKEHN9xb0O8mJ2FDb0DlMBaUALNNUkBN8S9Hbh1PheQ2ZPj1E14XxbDjGp3K71NUSXQX+DygR/dWFbdsRGT7t6nP0liyQTk6XEXbC0dGHS0Cu454moJvvnoq9Z68KwlWOlxPUeNbvePK5BdOMzQ5ttdbd2BNU9vOmg4R+JU2a8C+IgBzHRyzIjYKmPnb/AJGPnlBhsRtFInZBWWD9taW/OTxfMMASLnROg+LtBDe+ajttbq7AFb+S3NZsaNv0FBAXIPOymhjRuBTNwDIh0f8eaUsMwQWcrdIFiHZ/6mCtURW4uFGfIYAAIsGqm6LjlaETCulAvB4HSc3UcAHzbyprhhLaxRgLxasBzs9wEttav3k+iJ33jp8KvsrgVJDwNoygoghWHmOvoL01SbjQ1OFLOUFswcvH+CcMCucuFL4yswoKa2VfsSW1Rf79tFjXd6UKLYSHbWI/kwYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets pricerange expensive and stars 3. 'I need a hotel' is generic wording, so the rule engine's type=hotel is dropped and type stays null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 161,
+  "out": 240,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005991,
+ "latency_ms": 3210
+}

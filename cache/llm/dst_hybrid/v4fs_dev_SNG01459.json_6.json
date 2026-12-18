@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes and pricerange expensive; turn 2 sets type guesthouse and area dontcare (doesn't matter). Turn 4 changes pricerange to moderate. Turn 6 'any place suits me' is a bare no-preference, leaving area as dontcare from the rule engine.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes and pricerange expensive; turn 2 sets type guesthouse and area dontcare (doesn't matter). Turn 4 changes pricerange to moderate. Turn 6 'any place suits me' is a bare no-preference, leaving area as dontcare from the rule engine.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes and pricerange expensive; turn 2 sets type guesthouse and area dontcare (doesn't matter). Turn 4 changes pricerange to moderate. Turn 6 'any place suits me' is a bare no-preference, leaving area as dontcare from the rule engine.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 336,
+  "out": 188,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000271,
+ "latency_ms": 1318
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 1 and parking yes; turn 2 added type guesthouse and repeated parking and one star.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set stars 1 and parking yes; turn 2 added type guesthouse and repeated parking and one star.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "1",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 1 and parking yes; turn 2 added type guesthouse and repeated parking and one star.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"1\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 218,
+  "out": 120,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003819,
+ "latency_ms": 2421
+}

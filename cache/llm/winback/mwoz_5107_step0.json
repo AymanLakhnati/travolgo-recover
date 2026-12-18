@@ -1,0 +1,41 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01JTfGhTGsucQWSqzg1Zb6LN",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "east",
+    "pricerange": "cheap"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01Tb5KtPXqzU6imBRA8HxnH5",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "east",
+    "type": "hotel"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 725,
+  "out": 196,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007184,
+ "latency_ms": 2005
+}

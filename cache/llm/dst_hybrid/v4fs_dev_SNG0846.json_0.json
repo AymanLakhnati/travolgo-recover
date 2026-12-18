@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 names Lovell Lodge, a hotel in the list; rule engine set name lovell lodge, which the span supports. No other constraints expressed.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"lovell lodge\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 names Lovell Lodge, a hotel in the list; rule engine set name lovell lodge, which the span supports. No other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 names Lovell Lodge, a hotel in the list; rule engine set name lovell lodge, which the span supports. No other constraints expressed.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"lovell lodge\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 89,
+  "out": 134,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00022,
+ "latency_ms": 1143
+}

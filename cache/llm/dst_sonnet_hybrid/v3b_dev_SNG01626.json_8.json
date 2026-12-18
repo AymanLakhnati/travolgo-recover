@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 asked for a guest house with free parking. Turn 3 gave moderate price and free internet. Turn 5 accepted acorn guest house and asked about stars and area. Dates in turn 2 are not a weekday or stay length.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 asked for a guest house with free parking. Turn 3 gave moderate price and free internet. Turn 5 accepted acorn guest house and asked about stars and area. Dates in turn 2 are not a weekday or stay length.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 asked for a guest house with free parking. Turn 3 gave moderate price and free internet. Turn 5 accepted acorn guest house and asked about stars and area. Dates in turn 2 are not a weekday or stay length.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 511,
+  "out": 167,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002966,
+ "latency_ms": 2565
+}

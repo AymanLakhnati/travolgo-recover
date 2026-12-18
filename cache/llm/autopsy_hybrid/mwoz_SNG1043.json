@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of the Lensfield?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered the price question with only 'expensive' and never quoted rates, dates or a booking offer, so the customer left with just an address.\",\"reasoning_steps\":[\"Customer wanted a hotel in the south of the city; parking was optional.\",\"Customer asked for the Lensfield's price; the bot replied only 'expensive', with no figure.\",\"The bot pivoted to moderate guesthouses but gave only an address, never prices, dates or a booking prompt.\",\"Missing info beats no-availability: suitable guesthouses existed, but concrete facts like price were never provided.\",\"No price, dates or stay length were ever stated, so estimated lost revenue is 0 MAD.\",\"Customer ended politely and seemed satisfied; a follow-up with guesthouse prices and a booking offer could plausibly convert.\"]}",
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of the Lensfield?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered the price question with only 'expensive' and never quoted rates, dates or a booking offer, so the customer left with just an address.\",\"reasoning_steps\":[\"Customer wanted a hotel in the south of the city; parking was optional.\",\"Customer asked for the Lensfield's price; the bot replied only 'expensive', with no figure.\",\"The bot pivoted to moderate guesthouses but gave only an address, never prices, dates or a booking prompt.\",\"Missing info beats no-availability: suitable guesthouses existed, but concrete facts like price were never provided.\",\"No price, dates or stay length were ever stated, so estimated lost revenue is 0 AED.\",\"Customer ended politely and seemed satisfied; a follow-up with guesthouse prices and a booking offer could plausibly convert.\"]}",
  "data": {
   "drop_turn": 10,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "Customer asked for the Lensfield's price; the bot replied only 'expensive', with no figure.",
    "The bot pivoted to moderate guesthouses but gave only an address, never prices, dates or a booking prompt.",
    "Missing info beats no-availability: suitable guesthouses existed, but concrete facts like price were never provided.",
-   "No price, dates or stay length were ever stated, so estimated lost revenue is 0 MAD.",
+   "No price, dates or stay length were ever stated, so estimated lost revenue is 0 AED.",
    "Customer ended politely and seemed satisfied; a follow-up with guesthouse prices and a booking offer could plausibly convert."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of the Lensfield?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered the price question with only 'expensive' and never quoted rates, dates or a booking offer, so the customer left with just an address.\",\"reasoning_steps\":[\"Customer wanted a hotel in the south of the city; parking was optional.\",\"Customer asked for the Lensfield's price; the bot replied only 'expensive', with no figure.\",\"The bot pivoted to moderate guesthouses but gave only an address, never prices, dates or a booking prompt.\",\"Missing info beats no-availability: suitable guesthouses existed, but concrete facts like price were never provided.\",\"No price, dates or stay length were ever stated, so estimated lost revenue is 0 MAD.\",\"Customer ended politely and seemed satisfied; a follow-up with guesthouse prices and a booking offer could plausibly convert.\"]}",
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"What is the price of the Lensfield?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The bot answered the price question with only 'expensive' and never quoted rates, dates or a booking offer, so the customer left with just an address.\",\"reasoning_steps\":[\"Customer wanted a hotel in the south of the city; parking was optional.\",\"Customer asked for the Lensfield's price; the bot replied only 'expensive', with no figure.\",\"The bot pivoted to moderate guesthouses but gave only an address, never prices, dates or a booking prompt.\",\"Missing info beats no-availability: suitable guesthouses existed, but concrete facts like price were never provided.\",\"No price, dates or stay length were ever stated, so estimated lost revenue is 0 AED.\",\"Customer ended politely and seemed satisfied; a follow-up with guesthouse prices and a booking offer could plausibly convert.\"]}",
    "type": "text"
   }
  ],

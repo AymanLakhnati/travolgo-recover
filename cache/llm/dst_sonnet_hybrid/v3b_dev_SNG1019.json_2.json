@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1: free wifi -> internet yes, moderately priced -> moderate; generic 'hotel' leaves type null. Turn 2: guesthouse in the centre -> type guesthouse, area centre.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1: free wifi -> internet yes, moderately priced -> moderate; generic 'hotel' leaves type null. Turn 2: guesthouse in the centre -> type guesthouse, area centre.",
+  "area": "centre",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1: free wifi -> internet yes, moderately priced -> moderate; generic 'hotel' leaves type null. Turn 2: guesthouse in the centre -> type guesthouse, area centre.\",\"area\":\"centre\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 244,
+  "out": 153,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002292,
+ "latency_ms": 1805
+}

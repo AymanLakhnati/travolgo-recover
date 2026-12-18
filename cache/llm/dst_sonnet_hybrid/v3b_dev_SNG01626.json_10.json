@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 3 set pricerange moderate and internet yes. Turn 4 'Perfect' accepted acorn guest house. Dates 4/5-4/10 are not a weekday or clear stay length, so booking slots stay null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 1 set type guesthouse and parking yes. Turn 3 set pricerange moderate and internet yes. Turn 4 'Perfect' accepted acorn guest house. Dates 4/5-4/10 are not a weekday or clear stay length, so booking slots stay null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set type guesthouse and parking yes. Turn 3 set pricerange moderate and internet yes. Turn 4 'Perfect' accepted acorn guest house. Dates 4/5-4/10 are not a weekday or clear stay length, so booking slots stay null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 558,
+  "out": 183,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00322,
+ "latency_ms": 2279
+}

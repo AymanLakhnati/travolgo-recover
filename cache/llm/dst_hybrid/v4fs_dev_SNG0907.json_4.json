@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east; turn 2 said prefer guesthouse; final turn asks for a hotel instead (newest type wins, replacing guesthouse) and cheap price range.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area east; turn 2 said prefer guesthouse; final turn asks for a hotel instead (newest type wins, replacing guesthouse) and cheap price range.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSjwoKEAgkGAI4AUIIdGhpbmtpbmcSDIJ1bi8m/nxEOe9kBBoM5bboahnaNmOg0BxjIjBNwTaUED0U0wjPAeD+grqXVw08Yw1/qDsW30OMF1g8GHvkkHh4pV+DMoi/8U+eXU4qrAlAb8FRkYUVO+17CkjNnpL1d60uyYS15h2Iuo71xdcczQEXQqTW7tR2IMnqUkOW6/d0jsHNu9VWcHXLksfou2bjnJyqDH9SmIluTR4ix7kL7WHA/ndNWiDmknwHhN7rnX0LqDzBxwzAOthn/S4G28DzVsuR2fRPWaoQdzRYaqc/8jWiP4FzciY8wE9xELmyUeN/brKf03Ep1/zZlpSj+d0FY8wBbdgKDsRsRoh80XYPLjOh7qwkjeYg/FZ9HZ0FIwqe9X9vlnPR2AQr+JPai+EpYhEN6af/fRTM9xlZtk3k1CyYJKoQBioC1VDjBu7InYe0VBBBxjhHCKvfI1Y/qa0Ga/wutsZdPSvwNJxu5XLkw3thqc9AVWLSQKTqGyLnWYlr/25/k6SMl66YKrGuIlZa9U23xXZs7Pf4kILrs8mPXavPsuRoY+ipkQrJyrZJUL4zJ13ve+WD0PdLdbazsFKMBPtSidDGxcOT7QB/XLGyukm/lGzs7m9vA6/jOMw+Snb4ahLI7vh+7Q7jW9U+RegFx+GFS5EGRnh6Fw1bo9KtSn8jtshaXmnCabUte75gHhKqFCbKOBKjVYm4S+fJeHpD+VPhc/6srtuL3mqB728lYDxtcvWPxgwsfsuv5By/2ejBkTRP4Lsc1d7mW/RBH9+JR8uzqBr+u6mLVgc2s/cgsc9cdEf1yx+xFM5GRE1b4rmNlPlKL2QxGr1RFgfkWIs7YsO1ierorKKACjh7k5lrGklBy1+M3WKdCQMxlUoUcBEAyx4MHLmhpLJ+I6ZNFl58rEcPppIjjREFzz1Mz3ZRGIbbX7DI3b7KxxndIBY+VPPOpO7EMTMvMjCgaWEF87yzpSUWbueTh6W2lS3vUNOKL/TPZBy2Opuso0TPaT65B8SLR7pqoivJo1dMsqZQnnYEKZxD+nMZS4T6yFiDnaig9qk49ncUIzDYkozxHaWAbGyhTzrf5rTWY6Hg8N8jK5zRkSH0Yv4+yF3Tlw06hNhQTbWWlHE2Fuv07MdIJKkwqT9YluYNssmbwxV9Z6LtoVv3Ze3Oq8rYueEh9OmqYvsRymR6dlmG4YN7y5Dik6d+I3Yt3BkxtAcm3R5RTImiZPu24LI518g2XHOKiYOBjkJj4w5dA9oYMTNhu1XxCfhmhPRzsXuiIgmBAYbU528p/DVly6Q1an0m5maPhkcBlS/SahHIyN10VSiFNg6S01DPiUXar5Nu2RulgMZHLSF9cF/Fpo5rjpbhKIqgxW0hwNS6Ikip08hrgvw0r67B2XLn/9CxEt/sif7gUu77HA/RzNwe11S4H6GPqkVzRPb6sqhI58XAO91OtHaTBBpfnnzw5jN00W4cWqJfSaZ8UA7dzwhVsmYd5sgHDgVSQDeR2JsoLrEQ2z5oJa08Pc8cjOwwIWJbGoyixS1mukcUbDktV1MiDgU4nx93eSVh2KgJac1HaHqhYfDO24UludAOvhm93Wzo4UFsmA9FLOR6roGwVAwc7/3/jMlrWr33YXz1/xC4rT0VrPI1bLlFa2NmU3sC+fJeZXfYrvN7hWNrQMKgZgwF/GXk9r9RRMwPCNpfMwxF4WfSDcHwQl7DcxPmQhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east; turn 2 said prefer guesthouse; final turn asks for a hotel instead (newest type wins, replacing guesthouse) and cheap price range.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 300,
+  "out": 387,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000367,
+ "latency_ms": 2613
+}

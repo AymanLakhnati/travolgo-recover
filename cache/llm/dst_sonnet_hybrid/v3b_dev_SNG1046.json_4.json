@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and stars 3. Turn 2 insisted on a hotel, not a guesthouse, so type hotel. Turn 4 gave 2 nights from Monday for 3 people; \\\"no preference\\\" names no slot, so area stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and stars 3. Turn 2 insisted on a hotel, not a guesthouse, so type hotel. Turn 4 gave 2 nights from Monday for 3 people; \"no preference\" names no slot, so area stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "monday",
+  "bookpeople": "3",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and stars 3. Turn 2 insisted on a hotel, not a guesthouse, so type hotel. Turn 4 gave 2 nights from Monday for 3 people; \\\"no preference\\\" names no slot, so area stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"monday\",\"bookpeople\":\"3\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 449,
+  "out": 168,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002852,
+ "latency_ms": 1909
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set internet yes and cheap (price later changed to moderate in turn 4). Turn 2 set type hotel? No: generic 'hotel' is not type. Stars 2 from turn 2. Turn 6 named Ashley Hotel (user wrote Ashley House, canonical ashley hotel). Turn 8 set bookday, people, stay.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set internet yes and cheap (price later changed to moderate in turn 4). Turn 2 set type hotel? No: generic 'hotel' is not type. Stars 2 from turn 2. Turn 6 named Ashley Hotel (user wrote Ashley House, canonical ashley hotel). Turn 8 set bookday, people, stay.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set internet yes and cheap (price later changed to moderate in turn 4). Turn 2 set type hotel? No: generic 'hotel' is not type. Stars 2 from turn 2. Turn 6 named Ashley Hotel (user wrote Ashley House, canonical ashley hotel). Turn 8 set bookday, people, stay.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 602,
+  "out": 208,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000308,
+ "latency_ms": 1465
+}

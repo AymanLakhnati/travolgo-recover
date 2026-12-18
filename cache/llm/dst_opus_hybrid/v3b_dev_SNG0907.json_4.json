@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east; turn 2 set type guesthouse; turn 4 changed price to cheap. 'A hotel' there reads as generic, so type stays guesthouse.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area east; turn 2 set type guesthouse; turn 4 changed price to cheap. 'A hotel' there reads as generic, so type stays guesthouse.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS5ggKEAgkGAI4AUIIdGhpbmtpbmcSDDO43Eo1FYBxrrh4ZBoMqQoNqcwGWsSTq5qxIjCFBVXv1lP9RA2QCyFo0KJ0ZiiyJ28OVS68Peu4+XMCp35mkyDamILSsf6/u2thpZ8qgwiWPInKRZeZ106gu2Ik9JWzgNLsFapasHdrOFHDpoJNCSl3n26T0CJHp0J+MwnXy1N2uV70wZ/NGzrQ3yt7pnQkR4SOACWicoAwTLdxeTXVxM9zcJ7M43w0/j6J7nGJiJoGjv7vLHgr3N80P7Bc2jQ61qXVWqJGg4mKn0WhsCYErzi4/aeQS+fOx3EXHRj8NR7jFZbLxZFMiv3r8KGVfgAUpTdUmqX6QFh+45OHFZjiSgXBTbgx/HVhTtJGEgiPpSOLlxYyf0w2ZJ0Fd6vicydpwB9MZSQmQZkMxu8088Ec3MncMzVeNeJ4BCC2RUzyQqkCYbsOU0AtqnTg+RVa5gamsDXlD3rsg3mhKhgfqDoyHeKvgigpJGpkkxouFD1N1MOjggjtTQnfr3mKJzSR346SHeITOUe1/F/aEIlqaOK+1FdDPayAj0aOpTOslrBG8HqiajccDv6iVIcUvY7ZvYfEOA/xo7KgbHCB6CX1gazlItrHKcoGTYQ55EynL4pCkb2Y77TMqc67zYfP/Mli0wdc+EpZ9K6cf5AFOtRoQiO1dT4JmIjqKLc77YnDUT9sxnyhql75zHpzvOQsuLZy3GSia6bItxJYM/QDVZ/OytBWMIVDBZwzjWfWbD0iX0A8O6itWShrk0tuW/JjbbRQBYBglKQm6ven0s72bsHzYULucEEPmHDOK4a6l6b9MmaB28nQcTBCVjBlLG1FQWNTSDceb3SJZdWfvnwhekeM/B3FRcnZV0RCeDkZrZThJGkW9QN8Cxg8khuGqWNk8mQJQo0C2dEwlm6506agQAov1veQTg2kPwr4iPBOMNQIOLF/h6rNe5o9/vCHJXu3N/zDtTZ3bAcRwgTm2PiJ9Pf0DgEaaUKQC8FU6ic4yQA3tCNoOcVMgLWh4JzeAx4xAeIt3/t0hN+9njIxEpW2EE8DLYaujM1Lo4KjeTMSZkSXGC6Q6D2mu7eS63g4XFjuZqzPeQzuVEzQe7ekRC/ojI8JmqbCD4MfYYn52ToS0RLqDH+6nL0NsTUGlUHoyQU6spn2UxahWLtdacRGfT0aH28y896BSdosJOcKF7f1sTfI3hOzSCjS4n9ngpOJS0/IqWTW/4rouqkWMPxdBD0dLSjvywjy/BieuE7KL+CyYnhfTNdPwkCyxbQIpJLGKBcU4n3wW/nmKpVOVqTMmDH1bjuhYgJuwjyGrAwjwYClkzoMoxLIIQkYLzt/aYfSbF1g5hEMwldjvhM5CAOGLNBqAbyoUNX1LlZ3oYnqXHp99jLiI+a58Cbe0MYmSRP1aWa1JD0FMJN29ys9PlKogRbbf+JnFeai61a2A9dkn8hT3KwmjePR78qqeZPpYifzgp+sFTEiHYxQbMYzGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east; turn 2 set type guesthouse; turn 4 changed price to cheap. 'A hotel' there reads as generic, so type stays guesthouse.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 300,
+  "out": 328,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008307,
+ "latency_ms": 3733
+}

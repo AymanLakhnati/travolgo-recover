@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants a guesthouse, so type is guesthouse. Turn 2: asks whether it has free WiFi, so internet is yes. The user has not yet chosen acorn guest house, and 'weekend' gives no specific bookday.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants a guesthouse, so type is guesthouse. Turn 2: asks whether it has free WiFi, so internet is yes. The user has not yet chosen acorn guest house, and 'weekend' gives no specific bookday.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants a guesthouse, so type is guesthouse. Turn 2: asks whether it has free WiFi, so internet is yes. The user has not yet chosen acorn guest house, and 'weekend' gives no specific bookday.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 175,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002244,
+ "latency_ms": 2174
+}

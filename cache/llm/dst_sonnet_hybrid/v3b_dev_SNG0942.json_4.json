@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: free parking wanted. Turn 2: 4 stars and 'an actual hotel' (explicit type hotel). The 'No' did not name a slot. 'Perhaps' to Huntingdon Marriott is not a clear commitment, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: free parking wanted. Turn 2: 4 stars and 'an actual hotel' (explicit type hotel). The 'No' did not name a slot. 'Perhaps' to Huntingdon Marriott is not a clear commitment, so name stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: free parking wanted. Turn 2: 4 stars and 'an actual hotel' (explicit type hotel). The 'No' did not name a slot. 'Perhaps' to Huntingdon Marriott is not a clear commitment, so name stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 261,
+  "out": 167,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002466,
+ "latency_ms": 2455
+}

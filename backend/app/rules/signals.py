@@ -60,7 +60,7 @@ def _excerpt(text: str, rx: re.Pattern, width: int = 60) -> str:
 
 # ---------------------------------------------------------------- price
 _NUM = r"(\d{1,3}(?:[ ,. ]\d{3})+|\d{2,6})"
-_CUR = r"(?:mad|dh|dhs|dirhams?|درهم|د\.م|dirham)"
+_CUR = r"(?:aed|mad|dh|dhs|dirhams?|درهم|د\.م|د\.إ|dirham)"
 _NIGHT = r"(?:/\s*(?:night|nuit|nite|lila)|per\s+ni(?:ght|te)|a\s+night|la\s+nuit|par\s+nuit|/nuit|f\s+lila|l\s*lila|للّيلة|لليلة|الليلة|ليلة|ف\s*الليلة|للغرفة|par\s+chambre|per\s+room)"
 QUOTE_RX = re.compile(_NUM + r"\s*" + _CUR + r"[^\n.!?]{0,25}?" + _NIGHT, re.I)
 QUOTE_ANY_RX = re.compile(_NUM + r"\s*" + _CUR, re.I)
@@ -88,7 +88,7 @@ def first_nightly_quote(ms: list[M]) -> Optional[tuple[int, M]]:
         q = QUOTE_RX.search(m.text)
         if q:
             return _num(q.group(1)), m
-    for m in ms:     # fallback: a MAD price in a bot message that is not a total
+    for m in ms:     # fallback: a dirham price (AED or MAD) in a bot message that is not a total
         if m.sender == "bot":
             for q in QUOTE_ANY_RX.finditer(m.text):
                 ctx = m.text[max(0, q.start() - 20): q.end() + 20]
@@ -115,7 +115,7 @@ def detect_price(ms: list[M]) -> list[dict]:
         gap = (q[0] - b[0]) / b[0]
         if gap >= 0.10:
             sev = "high" if gap >= 0.5 else "med" if gap >= 0.25 else "low"
-            out.append(_flag("price_shock", f"Price shock +{round(gap * 100)}% ({q[0]} vs budget {b[0]} MAD)", "price_too_high", sev,
+            out.append(_flag("price_shock", f"Price shock +{round(gap * 100)}% ({q[0]} vs budget {b[0]})", "price_too_high", sev,
                              _excerpt(q[1].text, QUOTE_RX), q[1].idx))
     for m in ms:
         if m.sender == "customer" and PRICE_OBJ_RX.search(m.text):

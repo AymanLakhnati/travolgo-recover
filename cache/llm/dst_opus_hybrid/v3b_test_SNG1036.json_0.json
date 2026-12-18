@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user asks for a cheap room, so pricerange is cheap. \\\"Stay in town\\\" means staying in Cambridge rather than a centre-area constraint, and \\\"tonight\\\" gives no weekday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user asks for a cheap room, so pricerange is cheap. \"Stay in town\" means staying in Cambridge rather than a centre-area constraint, and \"tonight\" gives no weekday.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS7gYKEAgkGAI4AUIIdGhpbmtpbmcSDEZJBJ6Wl59qxo7QOBoM/d6pYQbi3L9fsofeIjAXepZQDW2vrm3Alsm0ffNpZA1e2+u9HhZIG+jS3OgSd3TX5g6tkg9u98l1Yo4na1AqiwbUlrK/4wKzKQ+f1RbE2f2wQaOCLYQgiJnnGPC/v2YC2fEau8S12bQNnjVnGgefgIVuyv5qxmr/6qquLG9zcv5tlvXQkSsgBJNmTg9PYAonMjjX5+ypFxBE41E27YU0WQvOilz7fyniSuz1Ouin/8ukXcJLi3s7ZXLttkBSD/HML/QTDUrqMhPItfSOZ+P4OT5FyhSLHlu9Lq4Tts0YsfX2auuq07/NlDZ4wu8ZnaXkNI7IuBckIiAsWaLmHQz41NPSrcAwelBtYhee6QjrhhXc2HV9eL07gHor0fvDQzahv0+21czLSD6+pb+lqRdljDEgP5wZ4tGrP7Yf2AmaTGfwH8zyQa2IBInUm6N33c/sehBBoA19ObiXxYhxonbkSxCwWbpDfW1j+FWhkRxzarcRgj4uSZqldnV/vaiBOiky9ZjjNkKbySO5Su5NJYXgH8zKNUnCVDMsRvZTLDk8zlP8WjUC0/g/os3TH2LHKvPR1rsMQIataYtBLvlfZluqWrgrJrkwMRLml93LYuU9oYYuri+ktrxQ70EZH5DHmbWV7nqGRlefaEeX1vRMn41L6oMz+E58+JfjrQ1cwGNxsWKMBqorePipo9u/8s9cCkn8eCQRF2aJa6vZdKp0ho7GuPzSUGeT0LL1BW/pWZa7BMFPpft0htEna/nbaKY6E5K3bdMKqBBqDMo8NkMCA8NcmaXaSRCbWwdIPrq/VFtoAgZUn+u4++hXZMfOfc1OKUxLjNY0195VVNBwMWh19Y+ZLR3ngVV1OwWYc9eZ92oh9yWBYZ5R/qtfYR0lcEiQw2/7/TsS7qjrEHqxZBXDJ4nY53763TsKBzKqbc5dT1uOv8Ebu8rOnJycCDS5tl0Qv+0zYIQzLrqBniVnViO7dON+45dhCfNLHOdMmiJoIewmpOmtDD1NG1O/3vjWeIN7SBxriWIZxGZ4GcrvcivKsJ73xzSBjEN14xaQYyB+OJ7J3F8b4WjdBhQnj90JcrfqHScjzt70S9bHxFyGThbjVT/WkDIO5LB42s0OPPVMvRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 user asks for a cheap room, so pricerange is cheap. \\\"Stay in town\\\" means staying in Cambridge rather than a centre-area constraint, and \\\"tonight\\\" gives no weekday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 114,
+  "out": 246,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005923,
+ "latency_ms": 2835
+}

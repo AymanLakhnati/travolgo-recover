@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "TravolGo Recover: turn abandoned WhatsApp chats into recovered bookings";
+export const alt = "TravolGo Recover: why 42 of 132 real booking dialogues never booked";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -14,21 +14,21 @@ export default function OgImage() {
             <div style={{ fontSize: 30, fontWeight: 700 }}>TravolGo</div>
             <div style={{ fontSize: 22, color: "#34d399", fontWeight: 600 }}>Recover</div>
           </div>
-          <div style={{ marginLeft: "auto", display: "flex", padding: "8px 18px", borderRadius: 999, border: "1px solid rgba(52,211,153,.4)", background: "rgba(52,211,153,.12)", color: "#6ee7b7", fontSize: 22, fontWeight: 600 }}>Claude + rules</div>
+          <div style={{ marginLeft: "auto", display: "flex", padding: "8px 18px", borderRadius: 999, border: "1px solid rgba(52,211,153,.4)", background: "rgba(52,211,153,.12)", color: "#6ee7b7", fontSize: 22, fontWeight: 600 }}>Claude + rules · real data</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.08, letterSpacing: -2, display: "flex" }}>Turn abandoned WhatsApp chats</div>
+          <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.08, letterSpacing: -2, display: "flex" }}>Why 42 of 132 real dialogues</div>
           <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.08, letterSpacing: -2, display: "flex" }}>
-            <span>into&nbsp;</span><span style={{ color: "#34d399" }}>recovered bookings</span>
+            <span>never&nbsp;</span><span style={{ color: "#34d399" }}>booked</span>
           </div>
-          <div style={{ marginTop: 22, fontSize: 25, color: "#a1a1aa", display: "flex" }}>Autopsy every lost chat with Claude, then win it back with an agent a human approves.</div>
+          <div style={{ marginTop: 22, fontSize: 25, color: "#a1a1aa", display: "flex" }}>MultiWOZ 2.2 hotel dialogues: a Claude + rules autopsy, booking-state accuracy, a win-back agent.</div>
         </div>
         <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between" }}>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ fontSize: 76, fontWeight: 800, color: "#34d399", letterSpacing: -2, display: "flex" }}>625,352 MAD</div>
-            <div style={{ fontSize: 24, color: "#a1a1aa", display: "flex" }}>recoverable, of 1,057,485 MAD lost in 195 abandoned chats</div>
+            <div style={{ fontSize: 76, fontWeight: 800, color: "#34d399", letterSpacing: -2, display: "flex" }}>8,190 AED</div>
+            <div style={{ fontSize: 24, color: "#a1a1aa", display: "flex" }}>recoverable, of 21,855 AED at stake in 42 not-booked dialogues</div>
           </div>
-          <div style={{ fontSize: 20, color: "#5c5c66", display: "flex" }}>synthetic data, prototype</div>
+          <div style={{ fontSize: 20, color: "#5c5c66", display: "flex" }}>assumed rates, prototype</div>
         </div>
       </div>
     ),

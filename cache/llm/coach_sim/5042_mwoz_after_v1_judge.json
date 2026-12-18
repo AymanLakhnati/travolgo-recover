@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer never agreed to book El Shaddai and left without booking because it was a guesthouse rather than a hotel, after the bot retracted the postcode it had given as unverified.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer never agreed to book El Shaddai and left without booking because it was a guesthouse rather than a hotel, after the bot retracted the postcode it had given as unverified."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer never agreed to book El Shaddai and left without booking because it was a guesthouse rather than a hotel, after the bot retracted the postcode it had given as unverified.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1006,
+  "out": 74,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005504,
+ "latency_ms": 2564
+}

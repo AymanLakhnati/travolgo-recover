@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south, pricerange expensive (generic 'hotel', type null). Turn 2 accepted Lensfield Hotel. Turn 4 gave 4 people, 3 nights, Thursday.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set area south, pricerange expensive (generic 'hotel', type null). Turn 2 accepted Lensfield Hotel. Turn 4 gave 4 people, 3 nights, Thursday.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "thursday",
+  "bookpeople": "4",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south, pricerange expensive (generic 'hotel', type null). Turn 2 accepted Lensfield Hotel. Turn 4 gave 4 people, 3 nights, Thursday.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 494,
+  "out": 159,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008034,
+ "latency_ms": 2155
+}

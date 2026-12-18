@@ -1,0 +1,33 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSrAYKEAgkGAI4AUIIdGhpbmtpbmcSDD7E6huSOPw02RxgoBoMBVOtTla09PXtXLJaIjBPtirkigw9GLA901V/1DxB/IuQtUb9pA27UZ9oBPh8UaaSVgq7SR36z1OYq5tYaYYqyQXLx+fyvXsQU1dLX/5sxP0ONioC30n9ElFXjwsZwiLNdqp/TuqJoUiCq7AVnsHPpwRY4W+IGAV7K4nRibaGVZEPFjVj9qNYDQP5fkwX2kxksRwR66VJoRpOLIzTpMfeIdAm7X+rgn4WPOexTneStCI1Bc0NalXvKEWut0Jbbxrqev+j4/YNZug5nlhEs3ioZTJ3/bgrkE0OirgQXsPkutOvkiABa8yzg2CxmrMBO+/aTThuTnr8qX8GAlc+CNzz/CExbyCCU5Xdmsc61c6/+ukM3T1IZqSfS2tsMV7jiRKjRdgdrlBMwNeiYrHKbsf32bRjc4ltBWwbrluK1LWR04OwUqUJaWETv5Co8cHXZ2itT8eMh232ZVJop46F0XzT9UfDQBgWdDk9lVGp0BvnR0enTvOK7poe3XI/j7AM1dIPBETc49IDij6ZMuHwiBtP6Pl5uU7qq86KoRofhfjkwb8/TSXokxIn1gaw0dT6+XDkLQCVAThbVZO/GbLeMVf77RvYDIZHoKePqKvQ7F3UzMdDbRRVAakh0VHcWSFun46tIrXfEhdb5kleIv2UOMMSjmu8tRO4CadV1nSNWYyaH3EHj+4YONyd3REqCOw76NMU1Y2zeJ8MH/JYL/lorQAtItPoKwYFeHaOWojt2wX6jNQXGUhr7jVSoOd4Vyaya0txVnd8AcwQ4WfJSyLLFSlJkMPrJGgXaONawZB8AIKY89r+bDsC2sx4k9EbetyOqGyU59K47PTcUm7Xk+yZQ14OveQm0Cc4kkjYdYA+U4ZOEL2k/XUwpRTNEFqHMQ3RvKoP9JqlsauXp4S+ILNk9qR54F/H6azArM6LRuki5nw94uBylUrVfU0Ch2/FCSpQJRVYW4knUOZsrQDHIo6FsjXjNAGDE0KdMHJiwhLren2U7j4Zz/vj9kVx8ZrDwm2ovtB8nFbxmG9RKixQ1hgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_01SVbWYEwx3muF84evRVwz8R",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "hotel_id": 9002,
+    "check_in": "2026-12-11",
+    "check_out": "2026-12-12"
+   },
+   "name": "check_price_drop",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 2614,
+  "out": 155,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.01392,
+ "latency_ms": 1784
+}

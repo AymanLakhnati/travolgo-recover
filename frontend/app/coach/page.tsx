@@ -73,12 +73,15 @@ function ClusterCard({ c }: { c: ClusterOut }) {
           </div>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted">
             <span><span className="num text-base font-semibold text-fg">{c.size}</span> chats</span>
-            <span><span className="num text-base font-semibold text-fg">{fmtMAD(c.lost_mad)}</span> lost</span>
+            <span title="Assumed value: MultiWOZ has no prices"><span className="num text-base font-semibold text-fg">{fmtMAD(c.lost_aed ?? c.lost_mad)}</span> at stake</span>
             <Badge tone={won > c.sims.filter((x) => x.before_outcome === "booked").length ? "accent" : "neutral"}>booked in sims: {c.sims.filter((x) => x.before_outcome === "booked").length}/{c.sims.length} before → {won}/{c.sims.length} after</Badge>
           </div>
         </div>
         <div className="space-y-4 p-5">
-          <div><div className="mb-2 text-[11px] font-medium uppercase tracking-wider text-muted">Proposed system-prompt patch</div><PatchBlock text={c.patch_text} /></div>
+          <div><div className="mb-2 text-[11px] font-medium uppercase tracking-wider text-muted">Proposed system-prompt patch (written by Claude Opus)</div><PatchBlock text={c.patch_text} />
+            {c.rationale && <p className="mt-2 text-xs leading-relaxed text-muted"><span className="text-faint">Why: </span>{c.rationale}</p>}
+            {c.member_conv_ids && c.member_conv_ids.length > 0 && <p className="mt-1.5 text-[11px] text-faint">Real chats in this cluster: {c.member_conv_ids.map((id) => <a key={id} href={`/conversations/${id}`} className="num me-1.5 hover:text-accent">#{id}</a>)}</p>}
+          </div>
           {c.sims.length > 0 && sim && (
             <div>
               <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
@@ -105,7 +108,7 @@ export default function CoachPage() {
   const n = data.n_sims || 10;
   return (
     <motion.div variants={stagger} initial="hidden" animate="show" data-testid="coach">
-      <PageHeader eyebrow="Close the loop" title="Bot coach" sub="Failure clusters, a concrete system-prompt patch for each, and a re-simulation of failed chats with the patch applied." />
+      <PageHeader eyebrow="Close the loop" title="Bot coach" sub={data.n_failed ? <>The <span className="num text-fg">{data.n_failed}</span> real MultiWOZ chats that ended without a booking, clustered by why they failed. Claude writes a system-prompt patch per cluster, then failed chats are re-simulated with the old and the patched bot.</> : "Failure clusters, a concrete system-prompt patch for each, and a re-simulation of failed chats with the patch applied."} />
       <motion.div variants={fadeUp}>
         <Card className="mb-4 overflow-hidden border-emerald-400/20" data-testid="coach-summary">
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(500px_200px_at_10%_0%,rgba(52,211,153,.1),transparent_70%)]" />
@@ -124,7 +127,8 @@ export default function CoachPage() {
                 <motion.div className="absolute inset-y-0 start-0 rounded-full bg-zinc-500" initial={{ width: 0 }} animate={{ width: `${(data.before_booked / n) * 100}%` }} transition={{ duration: 0.5 }} />
                 <motion.div className="absolute inset-y-0 start-0 rounded-full bg-accent/90" initial={{ width: 0 }} animate={{ width: `${(data.after_booked / n) * 100}%` }} transition={{ duration: 0.6, delay: 0.2 }} style={{ mixBlendMode: "normal", opacity: 0.9 }} />
               </div>
-              <p className="mt-2 text-xs text-muted">{n} previously failed chats replayed against the old and the patched bot. Customer replies are simulated from the original chat; a judge model decides the outcome. Source: {data.source}. The simulated customer is lenient (the old bot already books about half), so a 1-chat difference is within noise: treat these patches as hypotheses to A/B test on live traffic, not proven lift.</p>
+              <p className="mt-2 text-xs text-muted">{n} real chats that ended without a booking, replayed from their real opening against the old and the patched bot. Customer replies are simulated by Claude from the original chat and the autopsy&apos;s root cause; a judge model decides the outcome. {data.note ?? "Small n and a simulated customer: treat these patches as hypotheses to A/B test on live traffic, not proven lift."}</p>
+              {data.method && <details className="mt-1.5 text-[11px] text-faint"><summary className="cursor-pointer hover:text-muted">Method</summary><p className="mt-1 leading-relaxed">{data.method}</p></details>}
             </div>
           </div>
         </Card>

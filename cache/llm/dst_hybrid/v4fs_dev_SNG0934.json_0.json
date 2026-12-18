@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 sets area to north and stars to 4, as the rule engine found. 'Hotel' is generic, so type stays null. No other slots are mentioned.\", \"area\": \"north\", \"pricerange\": null, \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 sets area to north and stars to 4, as the rule engine found. 'Hotel' is generic, so type stays null. No other slots are mentioned.",
+  "area": "north",
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSsgYKEAgkGAI4AUIIdGhpbmtpbmcSDPjPy27SeslNhKqqyBoM7eK6tVDSQGyKTdHmIjC9XE+7ECEXuGVokcv2G/T46t48kNog9BJhIoopUtgoWa7kHjCSXFEXgsTryr9+oG8qzwWBhgoP6P47W4I7INeYR43ACE5fGzjl8OSv/q5fefbJAYEiw2NzoWMXJ4MC6T6vLawgPzrqqDggg9Eqim/esbnUc/MSgVWsStbrWX6PQcilCq7twHuWo9UKRhBedAsiGVSZ9T+zTaKRXA0Q/SAb1b8HHliddc/t6hkNySulH6TWNlQf3UR40dpwXyqcBiMZN79VgmUwd3G5Zm0LRe/MSTQNRjwI6xZZ44Dq9Xh3PuLolRrtzD/8Vv23AXQFx7hL2T3o3RpAelbxJ1SNfaSYQQk34mqt83FHvY9IJ335+wqgoFr56ZfwowquyFOZuQ7dz41bTGqwAJNEaXGaFTHVrQBgsu59aOd4e0Dd40KlmaAZizYB5W/EYpy3CS1WAoO+KdGBF8srCMYyha9tDLlAz8fv4HSRGYw4KwHIOSYmfRdG7A3Mwegv9OGaU892q+PcrlxmuGWR2imlnUuMk0ne/gT2WH3xQKIxMw6DNiVXE93Ika8QXk85zb51GxO/tfnl99pZdhyEjEZ8waf6o9hRP+LBrz8O8IgwGwOUlLA7vgB7uBtvJF2Aq6NSx+re6gKtSlU6kArsgU3NX7N8M4W3d6thCxSkoau/jHkU+eHTnddtO79yzxaQuonqdeR/EmbcIHBdk5uFWcJztQKoVfFC1XNCv89YubiixrO2ooQIMKs/vPK8w6feMkTglK0D5t7saCb0zM8z46UTywaSC6UNt8mppHfFf7BVc/SazCRzGRfUqwziLoH34hHCxTDLNyB+VqQh5Gh0wazkzfuOfLAQhru6ySnTMLbL5OFWSpo3rOdkQa8zL72PDwr4eRuDb9JZx2xaTkOJvwFdQbgl/aKIRGcE1xP88i2om8xX1Iwa9chrPoc2tXQif2DXS4K13bcKR4GA0jK/IB+Aywg99JlP6MOGchHgMQ99LIAhE1EgJRrlUzWcD//uRMf3dBVrzICmPBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 0 sets area to north and stars to 4, as the rule engine found. 'Hotel' is generic, so type stays null. No other slots are mentioned.\", \"area\": \"north\", \"pricerange\": null, \"type\": null, \"stars\": \"4\", \"parking\": null, \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 108,
+  "out": 205,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000257,
+ "latency_ms": 1909
+}

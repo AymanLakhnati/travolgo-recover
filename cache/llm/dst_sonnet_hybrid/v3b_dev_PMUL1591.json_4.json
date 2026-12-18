@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: cheap, east (generic 'hotel' so type null). Turn 2: asks about free parking -> yes. Turn 4: 8 people, 2 nights, Thursday. No specific hotel chosen; stars only volunteered by system.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0: cheap, east (generic 'hotel' so type null). Turn 2: asks about free parking -> yes. Turn 4: 8 people, 2 nights, Thursday. No specific hotel chosen; stars only volunteered by system.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: cheap, east (generic 'hotel' so type null). Turn 2: asks about free parking -> yes. Turn 4: 8 people, 2 nights, Thursday. No specific hotel chosen; stars only volunteered by system.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 371,
+  "out": 165,
+  "cache_read": 0,
+  "cache_write": 2736
+ },
+ "cost_usd": 0.009232,
+ "latency_ms": 2574
+}

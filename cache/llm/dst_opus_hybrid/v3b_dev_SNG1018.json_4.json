@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named arbury lodge guesthouse; turn 2 gave 8 people, 5 nights, Monday. Super 5 not in list; system booked arbury lodge. Type not explicitly constrained beyond name.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 named arbury lodge guesthouse; turn 2 gave 8 people, 5 nights, Monday. Super 5 not in list; system booked arbury lodge. Type not explicitly constrained beyond name.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "arbury lodge guesthouse",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 named arbury lodge guesthouse; turn 2 gave 8 people, 5 nights, Monday. Super 5 not in list; system booked arbury lodge. Type not explicitly constrained beyond name.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"arbury lodge guesthouse\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 429,
+  "out": 163,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005523,
+ "latency_ms": 2347
+}

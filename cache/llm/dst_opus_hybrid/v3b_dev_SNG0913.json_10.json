@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 stars 2; turn2 wifi/parking; turn4 booking details; turn8 chose Express by Holiday Inn; final turn insists on hotel not guesthouse. 'Somewhere in town' means anywhere, so area stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 stars 2; turn2 wifi/parking; turn4 booking details; turn8 chose Express by Holiday Inn; final turn insists on hotel not guesthouse. 'Somewhere in town' means anywhere, so area stays null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "express by holiday inn cambridge",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSpgkKEAgkGAI4AUIIdGhpbmtpbmcSDA+hgxfKU8xw5vrZBxoMkV9jHVN+fcfzsyD6IjDAmMQgK24FlwJ0vwo3fPsNHgGFquh9LIJiPIKWypjfo/uaDGQQX7zMUL9BJzT7mgYqwwiO7fo5GEM6bk2ZKDS/GplBjgxWe5JbGeEoSCM2dzpAp0Wfi0Wj4lw3abuJlYTlvTdQtpCtJXRO/FOp72+oUgbyaY87VpXgKLWPxyHhQ04CeO7tRQA9Pm2NrpsEx5iEfbShmnpLOor3drdqCJ/Tw6E5vGx3TUQb2TDpIkSrNytODGKd+68p2BN3kcRuRNKxG+cwuE4/YVyqkFNASX8VltjUy7hg6UaB6rw3XpvGFxfNanIkNACamaQGu/29bPdI7/TvxzhxkUNHx/vA3pCl9Pd6WdoHClDIvpNVpsDpeHJ+sXtqY1YaYm6VrmzChrwD8lD2147AfHLuZh4ryWAZelldU/5nc0VH6voDvWOO9n5EwFXoGWB1r4e3bS4ZMEVP5XAfVeJ1qU/AFdszPgv6xPsbr8IgS6240WJtx9GwIEKmZMajCTErcQJLScpLKzljm/lqv6aLzKRUPE99IrduRIeDYXxbT749BJI/juYSwp3HWAQD5cqmasHpQHLiKqHHeFGES20AjZhnSF5Nu1roqBcNWcwMvqVpmtTCcBCyB8wVwbDu9Cme7v9YwsDHiKfocQ2LdjuKJKuVZUTbatj4WLQRofByKOP04y9PTIONf2yce6R4hC7q/zCkJPPvlGWf6RRpM0+abneYNV9wDbRfN69vk5c+KA15ZEITqbT9cZlaQWIoTdP04LiCVsGEsy1zi0pLcQFJLGhBhh/hi1olFXjdpfNE/MOBbww1axrwGVEmdcPhwCoOdn0lxv/8Pjc7k3MW+T8ijuZC4+9HpkiFKRavhGiDumLnMyuSvFQ8UTNfYJ5zdxZ8syn2VFJy4Sc1pYsGOlRwXdioqcC+Ugd50/Gh8kV+pMqhaTCXJ5jTUtjI2xRwFyOQFb7cBziroiianGRu2f/+ICPLoZlXaDQnUMwCr92zJjiGp85xN273x/APYASnJoJibRk7ygKN7rGIi30O4tTZndDyyYCf579aSWhbUZMMPHEJM9c++uNJkTDvsMEsK0cVQG7ajO3Ygf7NQSCtm9zZY7iZp8zW39sYcvf9Bs8LhtQdB5cKwUKS0OM4FSrjbGt3+rHRU6TbFIICtaQiVCWU7fwGGTTxjN63JuqzDc7TVZuhCq3HvT7gEKzh6Y5XlYsZL4coMGT5ELvvrc6viXqWDmjHtg7u4D9RNEFNqBJLbg4CfhI8hqY3q3hgfYHHe2nX7YUTVYVWnTbbk6WeOWguOeivtWqKe/Z8D0Tiepq4iBV8N//4b8yfkfUjyCmJHFPAJyK7ZY+PRmF7TfK2b5xKRSxMuQG7+wjm6HtA8VICxP/wuhex6wGXzRTpKMVgmIMNvsd9FXGJvXoIzL1yHuEotCzsvlApRcLi7PO80Xdwg8fMyvmJpu7bFcZqUH/xPV5olm+TuW73BLk3jUbJAUoQZqC+m+QB3PPXnBwhcz6whY96BCg2cTb3IEmA1YPzwhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 stars 2; turn2 wifi/parking; turn4 booking details; turn8 chose Express by Holiday Inn; final turn insists on hotel not guesthouse. 'Somewhere in town' means anywhere, so area stays null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"express by holiday inn cambridge\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 634,
+  "out": 412,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.011323,
+ "latency_ms": 4789
+}

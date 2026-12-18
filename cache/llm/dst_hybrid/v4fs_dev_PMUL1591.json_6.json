@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area east and pricerange cheap; turn 2 parking yes (asks about free parking); turn 4 set bookday thursday, bookpeople 8, bookstay 2; turn 6 accepts Allenbell, so name allenbell. Type not explicitly insisted on, so null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 set area east and pricerange cheap; turn 2 parking yes (asks about free parking); turn 4 set bookday thursday, bookpeople 8, bookstay 2; turn 6 accepts Allenbell, so name allenbell. Type not explicitly insisted on, so null.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": "thursday",
+  "bookpeople": "8",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area east and pricerange cheap; turn 2 parking yes (asks about free parking); turn 4 set bookday thursday, bookpeople 8, bookstay 2; turn 6 accepts Allenbell, so name allenbell. Type not explicitly insisted on, so null.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":\"thursday\",\"bookpeople\":\"8\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 500,
+  "out": 184,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000286,
+ "latency_ms": 1808
+}

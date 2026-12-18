@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0: south, wifi yes, parking no, 4 days stay. Turn2: guesthouse, parking 'doesn't need to have' -> dontcare. Turn4: area changed to east.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0: south, wifi yes, parking no, 4 days stay. Turn2: guesthouse, parking 'doesn't need to have' -> dontcare. Turn4: area changed to east.",
+  "area": "east",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "dontcare",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSsAYKEAgkGAI4AUIIdGhpbmtpbmcSDDwj9zbiLuKfTre8SxoMjcXEPaX80waWdgEFIjCZn3t9AJYTCtDlJRs4zeGYeVfEDxpI1hlLfEtU5MasQe0aCeLnrBK3RHQ81PmPe+AqzQXGX8Y33OU83f/CilYI94lAU0pkumGpEQFON8NAXqbmyiDUO2pPF9CdMYhpnEttr2SMwjagaVidX/Ob6J8ig1Ggm9qhdj4cWlOUiLtqT+XX3ErO6PoRI6gv2ckBNK3Vbj1nUvwfLNY832CidL9lqExS3i2bPXNNPb6OO7/uqCGCZMVniTr2IzlDVf/kALDFCzyAybgZdKhzenKRPlS/ekFNHhRNEkX7AIVac1QqG5Zt43l9OcRMxfutHPmOEdMJ/PYFDkYysR3CuyRNNGYQXPPTLK03C+zwlZzttjzJ2HG+mRd3HtEG1u6MRViwVQ25JC8oc/PyDHO08RJHmHn41M0UGj/PRwF9oGZO3YsTxXRJ3IXhzBvJjZHT3+wDKNdEhQuN3C2Cr31PEeMGyMiW+0u2vFMQFKCKH3+XSh0ivRACTcHdowyluLwVYuCO6tiReXrmjuW5DW8G3ZbjO51JyHmjDytVPZYyTswLI8WofGswRLf8tNHd48rzxO/jpFuHIEbc1CnkXJ/61YfBM51duPfXVd0Sv3R5LFH5y/kUpFztbGjPq3uimCgAVoqwdq8440VQD9UTzssMJSkgnf5ZV5Sd3YYC3OCZPsPTI85b2CxDPJPK3bXrMfpU/3fOND+zaIFd/r5HO0vWhhNqpk/VqAoWYxyCGLkaWqDmESF96vqrYRc3aMx+zytu/7rLxMMtLSx3n4ZOog3R4SGyT8uc3koM6CpeiV1WQFNHHv5YZkHxppmkspL1mP6DZUjt/b3q2xhvQsAv2c1G1+yLL6Z+0mUVdu+ilHZ0C14qMlqjQmndzkEg9KuW6QAj4cZ1rgr+XlnsG1Ctik+ro3pTv3mNSY1IvgMDh/4+uKxiE59Up+1jQ6C61IafJr9qTH1jk10ipu1eQIU4v6xaf/eDf85S5/o+NG0/41jhbUWMy8nfP0UrCELYdvNadMKC44YnSbQYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0: south, wifi yes, parking no, 4 days stay. Turn2: guesthouse, parking 'doesn't need to have' -> dontcare. Turn4: area changed to east.\",\"area\":\"east\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"dontcare\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 338,
+  "out": 240,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006699,
+ "latency_ms": 2710
+}

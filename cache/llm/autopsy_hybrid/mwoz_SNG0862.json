@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, that's not needed. Just give me the name address and phone number\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"Weak fit: the bot pushed a booking without collecting city, dates or price, so the customer took the hotel's contact details and left satisfied to book directly.\",\"reasoning_steps\":[\"Customer wanted a cheap 4-star guesthouse with free wifi, any area.\",\"Bot never asked city, dates or guests, and quoted no price.\",\"Bot offered to book prematurely; the customer declined and asked only for contact details.\",\"No price, payment, trust or delay complaint, so the bot's failure to qualify the request fits best.\",\"No price was quoted and no budget or stay length given, so lost revenue is 0 MAD.\",\"Recovery is unlikely: the customer left happy and will probably contact the hotel directly.\"]}",
+ "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, that's not needed. Just give me the name address and phone number\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"Weak fit: the bot pushed a booking without collecting city, dates or price, so the customer took the hotel's contact details and left satisfied to book directly.\",\"reasoning_steps\":[\"Customer wanted a cheap 4-star guesthouse with free wifi, any area.\",\"Bot never asked city, dates or guests, and quoted no price.\",\"Bot offered to book prematurely; the customer declined and asked only for contact details.\",\"No price, payment, trust or delay complaint, so the bot's failure to qualify the request fits best.\",\"No price was quoted and no budget or stay length given, so lost revenue is 0 AED.\",\"Recovery is unlikely: the customer left happy and will probably contact the hotel directly.\"]}",
  "data": {
   "drop_turn": 10,
   "root_cause": "bot_misunderstanding",
@@ -12,7 +12,7 @@
    "Bot never asked city, dates or guests, and quoted no price.",
    "Bot offered to book prematurely; the customer declined and asked only for contact details.",
    "No price, payment, trust or delay complaint, so the bot's failure to qualify the request fits best.",
-   "No price was quoted and no budget or stay length given, so lost revenue is 0 MAD.",
+   "No price was quoted and no budget or stay length given, so lost revenue is 0 AED.",
    "Recovery is unlikely: the customer left happy and will probably contact the hotel directly."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, that's not needed. Just give me the name address and phone number\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"Weak fit: the bot pushed a booking without collecting city, dates or price, so the customer took the hotel's contact details and left satisfied to book directly.\",\"reasoning_steps\":[\"Customer wanted a cheap 4-star guesthouse with free wifi, any area.\",\"Bot never asked city, dates or guests, and quoted no price.\",\"Bot offered to book prematurely; the customer declined and asked only for contact details.\",\"No price, payment, trust or delay complaint, so the bot's failure to qualify the request fits best.\",\"No price was quoted and no budget or stay length given, so lost revenue is 0 MAD.\",\"Recovery is unlikely: the customer left happy and will probably contact the hotel directly.\"]}",
+   "text": "{\"drop_turn\":10,\"root_cause\":\"bot_misunderstanding\",\"evidence_quote\":\"No, that's not needed. Just give me the name address and phone number\",\"lost_revenue_mad\":0,\"recoverability\":15,\"summary\":\"Weak fit: the bot pushed a booking without collecting city, dates or price, so the customer took the hotel's contact details and left satisfied to book directly.\",\"reasoning_steps\":[\"Customer wanted a cheap 4-star guesthouse with free wifi, any area.\",\"Bot never asked city, dates or guests, and quoted no price.\",\"Bot offered to book prematurely; the customer declined and asked only for contact details.\",\"No price, payment, trust or delay complaint, so the bot's failure to qualify the request fits best.\",\"No price was quoted and no budget or stay length given, so lost revenue is 0 AED.\",\"Recovery is unlikely: the customer left happy and will probably contact the hotel directly.\"]}",
    "type": "text"
   }
  ],

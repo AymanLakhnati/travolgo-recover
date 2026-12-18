@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted The Cambridge Belfry at 279 AED/night, gave the check-in day, guest count and number of nights, and told the bot to go ahead, so the booking was confirmed.\"}",
+ "data": {
+  "outcome": "booked",
+  "note": "The customer explicitly accepted The Cambridge Belfry at 279 AED/night, gave the check-in day, guest count and number of nights, and told the bot to go ahead, so the booking was confirmed."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"booked\",\"note\":\"The customer explicitly accepted The Cambridge Belfry at 279 AED/night, gave the check-in day, guest count and number of nights, and told the bot to go ahead, so the booking was confirmed.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1916,
+  "out": 83,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009324,
+ "latency_ms": 1724
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0/2 parking yes; turn 2 guesthouse then turn 6 switched to hotel with 4 stars per system's offer; turn 8 alone=1 person, sunday, 2 nights.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0/2 parking yes; turn 2 guesthouse then turn 6 switched to hotel with 4 stars per system's offer; turn 8 alone=1 person, sunday, 2 nights.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQS8wcKEAgkGAI4AUIIdGhpbmtpbmcSDAjq/46CqB4lDzDRuRoMrxn3Fw48KZpyXjuMIjACjdS6QDAvhwx4wsmnQMegPIiXzJ8fBFyldSD1VEDJ2mDJ7qDXOr2u5rpoDTKsrEEqkAe+Fw5DDQVcbmnIvbsdMfrIbDZxQ4vtge8mXu9GbtbeJKFLd+WvyQaA24wyc/mBPduYyEb8rPA7e5ZLwScAuK4H4Fgg7UfHtCnSTS+3sWlaxjpnhu4ErBRMEzJZreHys3xpH3oIAu0GjSE7mx9qAZOcD/cndOtnGe3LMFnZAVBolfYhopXMR6wY4aMk/A/HdZoS5GpmKK0Nu2LOlGpZXwG6bVPOOjCto+zv7rlHw60ct1rWP5QI/A9MUFCWiFgHL58jToA8LAb0y5zXf8wC/NFuvvk4OC82WDLFUR82MiCrxaR1TuzeLbUqZH1IGBWM84YZE9gchbaJ8GBADSIOVAIF81S92rWofDCekOm4KasKYUP+sxNGJvcgcelTTdreYl5Q48ZBP4qILi0XIqVlFS3j2T9jtWfLfbIK56ylsZ05wOMojK7IoPmQpAxj8Lx1qyrIA2sLYfA6C2FSEvneDPOLZwniDF+EgNYPD+xn74Ss5UoVLwY+l6eZ3QeGiO9DQnJHel86wHrNIHgbGTYegJcWXKZFG/11glnasVaOpDlzc2oNtXrIDhweMuWZSmqk7B7wWwN8EZe7TgUEmTBhtE4dSJxErK5juoGh8QtFMEOhXJrvPSjqXhRXHYGtlqngmwiuGM4w70eZYWE95exrRjFPaAi+fkrsDYPoUXmU0PMWfc2pVpzHKM735QUODV/vde2BCS+VCwP24eU+E4F2ZadGxRSFRNREKM46Gnnb1iV4LM4howdOVxvZ8lU8hR6JIcFxw/0k/lZstFZB0SkwI3h0gCeGVygjvQ9qSbnJ7QXLQs7S0h6AwU6XEp3dJLs5QLmMtKxu8ys3zhnsX34CAwFOl1YKB+o24zRfhVrt3U9gp9hZgaOGnuZNri2reuth7+CYIaPVN0EhC5ElGKJZcXZqQLVHFWBvBtvsqkdydt0ABktblIeMMsTJM1yn2gDpt4aJHt2Y/JKl76f9YRf+ZmBJ2h/8dk+F5k08SBJogChWaY4rNCR+izQnIam6aYYjhqhJoJHKx8GtNWi+d1gNKQg7xdxo2Q5sPpRUlXy6V8O1Z4GZREDUOMt4y2RJC2OWzZieMmijeJ/iKBEUCdA5vlkjvuPJHWdbX+XbZ1QuPXLbmgYV2854o+mijaW61jNm2CVKls6V2kZYe344GYiNeEsDrJlpbUVsvMA9yg3Mb/njfH6leBZZ/SQeZXPk/AfPpakYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0/2 parking yes; turn 2 guesthouse then turn 6 switched to hotel with 4 stars per system's offer; turn 8 alone=1 person, sunday, 2 nights.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"sunday\",\"bookpeople\":\"1\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 439,
+  "out": 298,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008263,
+ "latency_ms": 3241
+}

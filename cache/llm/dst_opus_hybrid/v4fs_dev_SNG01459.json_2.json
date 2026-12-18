@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set pricerange expensive and internet yes. Turn 2 answered the area question with 'doesn't really matter', giving area dontcare, and asked for a guesthouse, giving type guesthouse.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set pricerange expensive and internet yes. Turn 2 answered the area question with 'doesn't really matter', giving area dontcare, and asked for a guesthouse, giving type guesthouse.",
+  "area": "dontcare",
+  "pricerange": "expensive",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set pricerange expensive and internet yes. Turn 2 answered the area question with 'doesn't really matter', giving area dontcare, and asked for a guesthouse, giving type guesthouse.\",\"area\":\"dontcare\",\"pricerange\":\"expensive\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 242,
+  "out": 155,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006946,
+ "latency_ms": 2173
+}

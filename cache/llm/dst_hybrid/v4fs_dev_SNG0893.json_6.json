@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south and pricerange expensive; type hotel is generic so null. Turn 2 accepted Lensfield Hotel, setting name. Turn 4 gave bookpeople 4, bookstay 3, bookday thursday. Rule state is supported; keep all.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set area south and pricerange expensive; type hotel is generic so null. Turn 2 accepted Lensfield Hotel, setting name. Turn 4 gave bookpeople 4, bookstay 3, bookday thursday. Rule state is supported; keep all.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "thursday",
+  "bookpeople": "4",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south and pricerange expensive; type hotel is generic so null. Turn 2 accepted Lensfield Hotel, setting name. Turn 4 gave bookpeople 4, bookstay 3, bookday thursday. Rule state is supported; keep all.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"thursday\",\"bookpeople\":\"4\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 494,
+  "out": 180,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000283,
+ "latency_ms": 1394
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 names kirkwood house explicitly, so name is set from the rule engine's span. No other constraints are expressed, so all other slots stay null.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"kirkwood house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 names kirkwood house explicitly, so name is set from the rule engine's span. No other constraints are expressed, so all other slots stay null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "kirkwood house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 names kirkwood house explicitly, so name is set from the rule engine's span. No other constraints are expressed, so all other slots stay null.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"kirkwood house\", \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 90,
+  "out": 132,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000219,
+ "latency_ms": 1460
+}

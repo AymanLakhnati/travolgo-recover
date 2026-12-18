@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set parking yes (free parking). Latest turn: user explicitly wants an actual hotel (type hotel) and 4 stars. Area and price not mentioned as dontcare, so null. Rule state accepted.\", \"area\": null, \"pricerange\": null, \"type\": \"hotel\", \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set parking yes (free parking). Latest turn: user explicitly wants an actual hotel (type hotel) and 4 stars. Area and price not mentioned as dontcare, so null. Rule state accepted.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 set parking yes (free parking). Latest turn: user explicitly wants an actual hotel (type hotel) and 4 stars. Area and price not mentioned as dontcare, so null. Rule state accepted.\", \"area\": null, \"pricerange\": null, \"type\": \"hotel\", \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 218,
+  "out": 156,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000244,
+ "latency_ms": 1258
+}

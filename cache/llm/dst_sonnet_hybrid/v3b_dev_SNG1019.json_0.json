@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants a hotel with free wifi (internet yes) and moderately priced (pricerange moderate). Generic 'hotel' is not a type constraint.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants a hotel with free wifi (internet yes) and moderately priced (pricerange moderate). Generic 'hotel' is not a type constraint.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants a hotel with free wifi (internet yes) and moderately priced (pricerange moderate). Generic 'hotel' is not a type constraint.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 130,
+  "out": 134,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001874,
+ "latency_ms": 2385
+}

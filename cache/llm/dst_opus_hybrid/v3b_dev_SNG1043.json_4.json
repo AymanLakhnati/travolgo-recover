@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south. Turn 2 named Lensfield, but turn 4 asks for a different moderate place, so name is cleared. Turn 4 also sets price moderate and changes parking to yes.\",\"area\":\"south\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south. Turn 2 named Lensfield, but turn 4 asks for a different moderate place, so name is cleared. Turn 4 also sets price moderate and changes parking to yes.",
+  "area": "south",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSlAcKEAgkGAI4AUIIdGhpbmtpbmcSDEKgOEBOzK56iW21LBoMdjoO8zATh0G8BRARIjArTkk9aQQEI6UNDuzXXsy4XGdYy+kWVBT7wy6l7IZEkKwwH+2xuFNj52kK7limc6QqsQYgZk3rmiHdEZE9jV84dYpr2Tohxz2gUQ/Pf9qvfhKxE30/uDdKkGbaxa5KQgNYdCfOk3n/rFDrrHsPft5BOil/GWBod1fcH7hLc+BIgAAmXKCGfXSivwbmucCo4S0JoR2enF213A3xkaL30se+wUX6rmMtfPn4ylQ5rSnPKQE+sYqw4GHJj1a11DtE98ohK4w8XEm82pwUKkd1H2pwwWjVcraQo5f6zpy5iVDQIgk4N1CbfDyAZQsD0SzP16YsGQz8XJdxIbzZmDHu7tl8qGohXyJZTFXhw/lUBHf6DsPx5GWPsUoqatip4pyS7mCwNsLOfSUh+bLBN/z4lyPgH41wYX+HN/Q/VhKptHEXVwFeCg+F1NEyFF3KXxDIOALNlpzOHmVHgDmowloNDSPo1qRQCIDbGzP1HsaOmIRtkHU8H5EcLlyte9ROm3R3N0GaG7aT2ddV2qGOiYJQxPG1xGX+oiyVy3JcVafEXRtwrbpwphxrsixfy5P7djOiOfnTefo2ad3dkXL3yZxgskmnokEiYnFx8bDnSolF8U6h0NGuHzVxUdjCRghitmwcMiOjOWy+gstEaozGALVimOVbPW28YxWt8S7Fs8ZXw0viSxRl1A2SS0m5hD2J2Z1EzVJ+cOr4/InLZ1znyc3ZZ053clx4H6/dLdKGGBkmH6VIeEOVkGx5CNzRButDBz1LbPd0ZJfX3UX4RCMHdHrPuI/Kylgi65ekzJdJcygt65Q2HFurfdCTsxreMNwURDZ9TlvpSSZ8B/QxFRnRNbHnp7c+82MMnIK+gvxUmlc/QcaosfeQJipd1DWRz2C5scXVCxCxlxYLc7PnABFYKak5wsyoY4h8CHo1FrH1ptEVjun7MJtqTYs1Q3ZchybSMTI1njfoPFB7S0YxXPRm3dgo5P4ZwaPc31iqk2VUbZ1bYwavZOG2ZN9bdFPosxFoJcOypCitHwn5gy0660eCCiuRSZQxEowLbqmIfxp6ZsjFs8vTeBrVR4uQioGOk2ukDh2E6xQpsMY6PfAIIlB1OQHr0peowQw6N+arbyLgOtoRxr3b3EJA9tDKHb8b/FWNQPwXroypIj7vGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south. Turn 2 named Lensfield, but turn 4 asks for a different moderate place, so name is cleared. Turn 4 also sets price moderate and changes parking to yes.\",\"area\":\"south\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 318,
+  "out": 248,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006779,
+ "latency_ms": 2769
+}

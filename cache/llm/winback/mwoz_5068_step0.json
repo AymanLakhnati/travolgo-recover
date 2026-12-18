@@ -1,0 +1,27 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01C176RXkTbgb8SWKBqituw6",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "belfry"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 728,
+  "out": 80,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004876,
+ "latency_ms": 1300
+}

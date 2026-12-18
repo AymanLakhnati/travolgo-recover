@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"No, it's fine. I just wanted something more upscale and it's not quite what I had in mind. I'll think it over and book later myself. Thanks, bye.\",\"status\":\"left\"}",
+ "data": {
+  "message": "No, it's fine. I just wanted something more upscale and it's not quite what I had in mind. I'll think it over and book later myself. Thanks, bye.",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"No, it's fine. I just wanted something more upscale and it's not quite what I had in mind. I'll think it over and book later myself. Thanks, bye.\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 640,
+  "out": 64,
+  "cache_read": 1155,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004071,
+ "latency_ms": 1329
+}

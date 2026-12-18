@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User turn 0 asks for a guesthouse on the west side, so area is west and type is guesthouse. No other slots were mentioned.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User turn 0 asks for a guesthouse on the west side, so area is west and type is guesthouse. No other slots were mentioned.",
+  "area": "west",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User turn 0 asks for a guesthouse on the west side, so area is west and type is guesthouse. No other slots were mentioned.\",\"area\":\"west\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 116,
+  "out": 122,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.001726,
+ "latency_ms": 2033
+}

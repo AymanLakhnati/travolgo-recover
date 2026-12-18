@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Huntingdon Marriott Hotel; turn 2 gives booking for 6 people, 5 nights, starting Saturday. System-volunteered facts (west, expensive, 4 stars, wifi, parking) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 0 names Huntingdon Marriott Hotel; turn 2 gives booking for 6 people, 5 nights, starting Saturday. System-volunteered facts (west, expensive, 4 stars, wifi, parking) are not user constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": "saturday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Huntingdon Marriott Hotel; turn 2 gives booking for 6 people, 5 nights, starting Saturday. System-volunteered facts (west, expensive, 4 stars, wifi, parking) are not user constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":\"saturday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 313,
+  "out": 174,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00264,
+ "latency_ms": 2358
+}

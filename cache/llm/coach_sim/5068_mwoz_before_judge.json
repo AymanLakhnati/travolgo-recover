@@ -1,0 +1,22 @@
+{
+ "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer initially agreed to book but backed out after the bot re-asked for the arrival day, then said they would call the hotel directly, so no booking was completed.\"}",
+ "data": {
+  "outcome": "abandoned",
+  "note": "The customer initially agreed to book but backed out after the bot re-asked for the arrival day, then said they would call the hotel directly, so no booking was completed."
+ },
+ "content": [
+  {
+   "text": "{\"outcome\":\"abandoned\",\"note\":\"The customer initially agreed to book but backed out after the bot re-asked for the arrival day, then said they would call the hotel directly, so no booking was completed.\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 1070,
+  "out": 67,
+  "cache_read": 0,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00562,
+ "latency_ms": 2112
+}

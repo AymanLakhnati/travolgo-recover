@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1/8 stars 3 (final); parking yes turns 2,5,8; 'try out 1 night' sets bookstay 1; area centre turn 10. 'hotel' used generically, type null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+ "data": {
+  "reasoning": "Turn 1/8 stars 3 (final); parking yes turns 2,5,8; 'try out 1 night' sets bookstay 1; area centre turn 10. 'hotel' used generically, type null.",
+  "area": "centre",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": "1"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1/8 stars 3 (final); parking yes turns 2,5,8; 'try out 1 night' sets bookstay 1; area centre turn 10. 'hotel' used generically, type null.\",\"area\":\"centre\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":\"1\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 476,
+  "out": 147,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005391,
+ "latency_ms": 2208
+}

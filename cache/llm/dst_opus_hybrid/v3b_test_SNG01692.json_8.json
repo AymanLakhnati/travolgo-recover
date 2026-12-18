@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set guesthouse type and parking; rule's 'hotel' type is generic phrasing, so guesthouse kept. Turn 2 set stars 3 and area south. Turn 4 booked bridge guest house: 8 people, 3 nights, monday.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set guesthouse type and parking; rule's 'hotel' type is generic phrasing, so guesthouse kept. Turn 2 set stars 3 and area south. Turn 4 booked bridge guest house: 8 people, 3 nights, monday.",
+  "area": "south",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": "yes",
+  "internet": null,
+  "name": "bridge guest house",
+  "bookday": "monday",
+  "bookpeople": "8",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set guesthouse type and parking; rule's 'hotel' type is generic phrasing, so guesthouse kept. Turn 2 set stars 3 and area south. Turn 4 booked bridge guest house: 8 people, 3 nights, monday.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":\"yes\",\"internet\":null,\"name\":\"bridge guest house\",\"bookday\":\"monday\",\"bookpeople\":\"8\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 563,
+  "out": 177,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006339,
+ "latency_ms": 2633
+}

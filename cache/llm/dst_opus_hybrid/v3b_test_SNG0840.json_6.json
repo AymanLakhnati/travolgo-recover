@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: hotel type ('the hotel should include'), wifi; turn2: 4 stars, expensive; turn4: 4 nights; turn6: saturday. No single hotel chosen, name null; area null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0: hotel type ('the hotel should include'), wifi; turn2: 4 stars, expensive; turn4: 4 nights; turn6: saturday. No single hotel chosen, name null; area null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": "hotel",
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": "saturday",
+  "bookpeople": null,
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: hotel type ('the hotel should include'), wifi; turn2: 4 stars, expensive; turn4: 4 nights; turn6: saturday. No single hotel chosen, name null; area null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":\"hotel\",\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":\"saturday\",\"bookpeople\":null,\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 484,
+  "out": 154,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005563,
+ "latency_ms": 3007
+}

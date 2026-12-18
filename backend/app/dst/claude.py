@@ -112,9 +112,50 @@ A deterministic rule engine has already read the same dialogue. Its state and th
 Output your final state.
 """
 
+# ---- few-shot (v4fs): annotated DEV dialogues teach the MultiWOZ labelling conventions -------------------------
+# DEV is split by dialogue: every 3rd dialogue (sorted ids, offset 0) is the few-shot POOL, the rest is the
+# VALIDATION part on which the few-shot variants are compared. TEST never contributes examples.
+FEWSHOT_EVERY = 3
+
+
+def fewshot_split() -> tuple[list[str], list[str]]:
+    from .data import dialogues
+    ids = sorted(dialogues("dev"))
+    pool = [d for i, d in enumerate(ids) if i % FEWSHOT_EVERY == 0]
+    return pool, [d for d in ids if d not in pool]
+
+
+def _fmt_gold(gold: dict) -> str:
+    st = {s.removeprefix("hotel-"): v[0] for s, v in sorted(gold.items()) if v}
+    return json.dumps(st, ensure_ascii=False) if st else "{}"
+
+
+def fewshot_block() -> str:
+    from .data import dialogues
+    d = dialogues("dev")
+    parts = []
+    for did in fewshot_split()[0]:
+        ts = d[did]
+        hist = ts[-1]["history"]
+        gold_by_len = {len(t["history"]): t["gold"] for t in ts}
+        lines = [f"### Example {did}"]
+        for i, u in enumerate(hist, 1):
+            lines.append(f"{u['speaker']}: {' '.join(u['text'].split())}")
+            if i in gold_by_len:
+                lines.append(f"  => STATE {_fmt_gold(gold_by_len[i])}")
+        parts.append("\n".join(lines))
+    return "\n\n".join(parts)
+
+
+FEWSHOT_INTRO = """
+Below are real dialogues from the same dataset with the gold state the annotators wrote after every USER turn. They are the ground truth you are scored against, so copy their conventions exactly: when "hotel" counts as a type, when dontcare is used, when a suggested hotel's name enters the state, when booking slots appear, and how values are spelled. Where the instructions above and the examples disagree, follow the examples.
+
+"""
+
 # hybrid variant -> (base prompt variant, addendum)
 HYBRID_VARIANTS: dict[str, tuple[str, str]] = {"v1": ("v1", HYBRID_ADDENDUM), "v3": ("v3", HYBRID_ADDENDUM),
-                                               "v3b": ("v3", HYBRID_ADDENDUM_B)}
+                                               "v3b": ("v3", HYBRID_ADDENDUM_B), "v4fs": ("v3", HYBRID_ADDENDUM_B)}
+FEWSHOT_VARIANTS = {"v4fs"}
 
 CHOSEN_VARIANT = "v3"          # chosen on DEV (see data/dst/dev_tuning.json), then run once on TEST
 CHOSEN_HYBRID = "v3b"
@@ -130,7 +171,10 @@ def render(history: list[dict]) -> str:
 def system_prompt(variant: str, hybrid: bool = False) -> str:
     if hybrid:
         base, add = HYBRID_VARIANTS[variant]
-        return PROMPTS[base].replace("{hotels}", hotel_list()) + add
+        out = PROMPTS[base].replace("{hotels}", hotel_list()) + add
+        if variant in FEWSHOT_VARIANTS:
+            out += FEWSHOT_INTRO + fewshot_block()
+        return out
     return PROMPTS[variant].replace("{hotels}", hotel_list())
 
 
@@ -160,10 +204,21 @@ def live_key(variant: str, history: list[dict]) -> str:
     return f"{variant}_live_{stable_hash(history)}"
 
 
+# Stronger-model runs (added after the Haiku study): model id -> cache task prefix. Haiku keeps the original tasks.
+MODELS: dict[str, str] = {"haiku": "claude-haiku-5-5", "sonnet": "claude-sonnet-5-5", "opus": "claude-opus-5-5"}
+
+
+def task_for(hybrid: bool, model: str = "haiku") -> str:
+    if model == "haiku":
+        return HYBRID_TASK if hybrid else TASK
+    return f"dst_{model}_hybrid" if hybrid else f"dst_{model}"
+
+
 async def extract(history: list[dict], *, key: str, variant: str = CHOSEN_VARIANT, hybrid: bool = False,
-                  use_cache: bool = True):
+                  use_cache: bool = True, model: str = "haiku"):
     """Returns (slots_or_None, LLMResult)."""
-    r = await llm.complete(task=HYBRID_TASK if hybrid else TASK, key=key, model=settings.haiku_model,
+    model_id = settings.haiku_model if model == "haiku" else MODELS[model]
+    r = await llm.complete(task=task_for(hybrid, model), key=key, model=model_id,
                            system=system_prompt(variant, hybrid), messages=request(history, hybrid),
                            schema=DSTState, max_tokens=MAX_TOKENS, use_cache=use_cache)
     if r.data is None:

@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"I'm sorry, but there are no hotels that match your criteria.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The bot found no cheap three-star hotel or guesthouse, so the customer accepted a pricier fallback, took its phone number, and left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap three-star hotel, then a cheap guesthouse.\",\"The bot found nothing matching either request and offered no close alternatives.\",\"The customer had to raise their budget to moderate before the bot found one guesthouse.\",\"They declined to book, asked for its phone number, and left to contact it directly.\",\"This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 MAD.\",\"Low recoverability: the customer already has the hotel's direct number and will likely book around us.\"]}",
+ "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"I'm sorry, but there are no hotels that match your criteria.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The bot found no cheap three-star hotel or guesthouse, so the customer accepted a pricier fallback, took its phone number, and left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap three-star hotel, then a cheap guesthouse.\",\"The bot found nothing matching either request and offered no close alternatives.\",\"The customer had to raise their budget to moderate before the bot found one guesthouse.\",\"They declined to book, asked for its phone number, and left to contact it directly.\",\"This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 AED.\",\"Low recoverability: the customer already has the hotel's direct number and will likely book around us.\"]}",
  "data": {
   "drop_turn": 8,
   "root_cause": "no_availability_or_poor_alternatives",
@@ -12,7 +12,7 @@
    "The bot found nothing matching either request and offered no close alternatives.",
    "The customer had to raise their budget to moderate before the bot found one guesthouse.",
    "They declined to book, asked for its phone number, and left to contact it directly.",
-   "This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 MAD.",
+   "This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 AED.",
    "Low recoverability: the customer already has the hotel's direct number and will likely book around us."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"I'm sorry, but there are no hotels that match your criteria.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The bot found no cheap three-star hotel or guesthouse, so the customer accepted a pricier fallback, took its phone number, and left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap three-star hotel, then a cheap guesthouse.\",\"The bot found nothing matching either request and offered no close alternatives.\",\"The customer had to raise their budget to moderate before the bot found one guesthouse.\",\"They declined to book, asked for its phone number, and left to contact it directly.\",\"This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 MAD.\",\"Low recoverability: the customer already has the hotel's direct number and will likely book around us.\"]}",
+   "text": "{\"drop_turn\":8,\"root_cause\":\"no_availability_or_poor_alternatives\",\"evidence_quote\":\"I'm sorry, but there are no hotels that match your criteria.\",\"lost_revenue_mad\":0,\"recoverability\":35,\"summary\":\"The bot found no cheap three-star hotel or guesthouse, so the customer accepted a pricier fallback, took its phone number, and left without booking.\",\"reasoning_steps\":[\"Customer wanted a cheap three-star hotel, then a cheap guesthouse.\",\"The bot found nothing matching either request and offered no close alternatives.\",\"The customer had to raise their budget to moderate before the bot found one guesthouse.\",\"They declined to book, asked for its phone number, and left to contact it directly.\",\"This beats trust concern: no doubt was voiced, and the original need went unmet. No price quoted, so 0 AED.\",\"Low recoverability: the customer already has the hotel's direct number and will likely book around us.\"]}",
    "type": "text"
   }
  ],

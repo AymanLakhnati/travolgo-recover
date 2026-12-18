@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 names Lovell Lodge, so name is lovell lodge. Turn 1 asks for phone and address of that hotel, no new constraints. Rule engine state matches; keep name only.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 names Lovell Lodge, so name is lovell lodge. Turn 1 asks for phone and address of that hotel, no new constraints. Rule engine state matches; keep name only.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "lovell lodge",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 names Lovell Lodge, so name is lovell lodge. Turn 1 asks for phone and address of that hotel, no new constraints. Rule engine state matches; keep name only.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"lovell lodge\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 159,
+  "out": 145,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000232,
+ "latency_ms": 1850
+}

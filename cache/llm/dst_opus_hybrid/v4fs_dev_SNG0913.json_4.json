@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: stars 2, 'somewhere in town' arguably area but ambiguous; keep null. Turn 2: wifi, parking yes. Turn 4: books Ashley, 2 people, 3 nights, wednesday.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0: stars 2, 'somewhere in town' arguably area but ambiguous; keep null. Turn 2: wifi, parking yes. Turn 4: books Ashley, 2 people, 3 nights, wednesday.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: stars 2, 'somewhere in town' arguably area but ambiguous; keep null. Turn 2: wifi, parking yes. Turn 4: books Ashley, 2 people, 3 nights, wednesday.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 461,
+  "out": 165,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008022,
+ "latency_ms": 2419
+}

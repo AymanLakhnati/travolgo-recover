@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: stars 3, internet yes (rule's dontcare wrong; wifi is required). Turn2: area dontcare. Turn4: book gonville, 5 people, 2 nights. Turn6: day changed to sunday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn0: stars 3, internet yes (rule's dontcare wrong; wifi is required). Turn2: area dontcare. Turn4: book gonville, 5 people, 2 nights. Turn6: day changed to sunday.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "gonville hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: stars 3, internet yes (rule's dontcare wrong; wifi is required). Turn2: area dontcare. Turn4: book gonville, 5 people, 2 nights. Turn6: day changed to sunday.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"gonville hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 516,
+  "out": 165,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005911,
+ "latency_ms": 3201
+}

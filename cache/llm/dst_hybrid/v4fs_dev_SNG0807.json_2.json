@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 set area east and pricerange cheap; turn 2 asks about free parking, so parking yes. Rule state is supported; no type or name stated.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": null, \"stars\": null, \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 0 set area east and pricerange cheap; turn 2 asks about free parking, so parking yes. Rule state is supported; no type or name stated.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 set area east and pricerange cheap; turn 2 asks about free parking, so parking yes. Rule state is supported; no type or name stated.\", \"area\": \"east\", \"pricerange\": \"cheap\", \"type\": null, \"stars\": null, \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 211,
+  "out": 133,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000231,
+ "latency_ms": 1224
+}

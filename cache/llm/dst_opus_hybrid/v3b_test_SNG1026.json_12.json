@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0: moderate, parking. Turn2: wifi and asked about 2 stars -> stars 2 (rules missed). Turns 6-10: user focuses on Ashley Hotel, asking address/postcode/area.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0: moderate, parking. Turn2: wifi and asked about 2 stars -> stars 2 (rules missed). Turns 6-10: user focuses on Ashley Hotel, asking address/postcode/area.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS6gYKEAgkGAI4AUIIdGhpbmtpbmcSDJ4O0HIbHNrPWOjEjhoMfRtCwly93afvc6UnIjDLcUb3DFEVNY/TryEyuh4donW/w9CQ2N46fFY6sKT8bNaJWd2nq7E4mkCfu8oOF7oqhwaf4z3b7TOHmG0nj8+jhGkdJvPzjwlT978FdSJJ7QTPPrjFDJUjMCjZOfM7vTMY9PxMd3SbFzPGutKfJIW3HmmmfxZvDvaonePucdMizs81qKTKhYm60oG05aPcNyH339lgIF+bWZeN7QzEQcKKbzxNwP8jxkpRAWof8TKmdiA9oNLhlohSpklNcaDzbSNTMEhjbxIeVqTH+Dngpyg1l5Py/6UIXQ3dwSXJSehyiOtf3XRnXCsSAjmk/xeIN7OQFadnE5iOzE84I2FM5rtSKYZPr+kDppSUeC7kcyMSdSTvIIxt9KsTeLLvuvqsMCQG5gBeBc4lQRRf4kobZPVpZBfv32xfM7/Wq/BeOjNIhd+jqO0Asb+s7fvyZO1+OwpM8CccBIOaCByJ7nMGL/+QoBIiG56OPSC72m/j8cfNR9J329ZmiSdrysZLg4hccUyZTmekGiRwssY/kBa9Moikj0Oon0OwTpyziB3sCw0PuL8zcWGd5QMQk78+tzWKHlVwXGFW8yLiznS1oasEkfeES5kREaxXGcsMrtglaBfiU+y7Uv3W4wDdx4OM9NGxUqLknS1XBF3trohcquEgmCekrnbXusXggbfVpcQN0MZrhGSSWF+j96Lpiluxs28LNgwGilBopUNQm3QxReQocBMPqPigo3RSI28tHweK1OutaeQMXp294YC/YmHUpPyO9LhWrRgQILO58m1e3jbbDPmuAuG0tG8GTGoYvYGGA5A2RpOxV8TGXcC76AA88hWKtAY8CDVisYydId78pqW7UOL8jdim/cKfQYKxrt5kBCEIaVEQ1ZkN98CBWGDvjBZH/OT7AErJELRSACNIXCFXbYbRspSKcx6rpLMagSw051CNyJdMjOA8GWW6XcfF1OXR3CjUw7vdlZ1/fjGSE3/SyMa97LOhN9mrOxTKPu8mBLGKmIRpe/rELyN1ftCbNSF/FOT7SlnpnMxq2sULC+VQVMbinSpmDCSJ9pbrSGsoZ5UHxkk/PliJBhOGBFcMntU96Icq7xsg/TzmZckiGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0: moderate, parking. Turn2: wifi and asked about 2 stars -> stars 2 (rules missed). Turns 6-10: user focuses on Ashley Hotel, asking address/postcode/area.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 549,
+  "out": 261,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007963,
+ "latency_ms": 2975
+}

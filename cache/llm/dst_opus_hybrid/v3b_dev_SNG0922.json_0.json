@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"User only asks for a place to stay; no constraints expressed. Rule engine found nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "User only asks for a place to stay; no constraints expressed. Rule engine found nothing.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"User only asks for a place to stay; no constraints expressed. Rule engine found nothing.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 74,
+  "out": 104,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.002923,
+ "latency_ms": 1661
+}

@@ -1,0 +1,28 @@
+{
+ "text": "{\"hotel\":\"Gonville Hotel\",\"city\":\"Cambridge\",\"check_in\":\"2027-04-02\",\"check_out\":\"2027-04-04\",\"nights\":2,\"price_total\":1190,\"price_per_night\":595,\"currency\":\"AED\"}",
+ "data": {
+  "hotel": "Gonville Hotel",
+  "city": "Cambridge",
+  "check_in": "2027-04-02",
+  "check_out": "2027-04-04",
+  "nights": 2,
+  "price_total": 1190.0,
+  "price_per_night": 595.0,
+  "currency": "AED"
+ },
+ "content": [
+  {
+   "text": "{\"hotel\":\"Gonville Hotel\",\"city\":\"Cambridge\",\"check_in\":\"2027-04-02\",\"check_out\":\"2027-04-04\",\"nights\":2,\"price_total\":1190,\"price_per_night\":595,\"currency\":\"AED\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 724,
+  "out": 82,
+  "cache_read": 614,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004659,
+ "latency_ms": 1303
+}

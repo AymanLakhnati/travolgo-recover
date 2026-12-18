@@ -1,0 +1,22 @@
+{
+ "text": "{\"message\":\"Ok thanks for clarifying. Not sure about the free parking and internet though, so I'll leave it for now. Bye\",\"status\":\"left\"}",
+ "data": {
+  "message": "Ok thanks for clarifying. Not sure about the free parking and internet though, so I'll leave it for now. Bye",
+  "status": "left"
+ },
+ "content": [
+  {
+   "text": "{\"message\":\"Ok thanks for clarifying. Not sure about the free parking and internet though, so I'll leave it for now. Bye\",\"status\":\"left\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 450,
+  "out": 53,
+  "cache_read": 0,
+  "cache_write": 946
+ },
+ "cost_usd": 0.00759,
+ "latency_ms": 1463
+}

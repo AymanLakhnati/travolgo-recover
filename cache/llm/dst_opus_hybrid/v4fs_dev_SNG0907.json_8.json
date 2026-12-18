@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area east; turn2 guesthouse; turn4 cheap (generic 'hotel', type stays guesthouse); turn8 accepts Allenbell and asks parking.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 area east; turn2 guesthouse; turn4 cheap (generic 'hotel', type stays guesthouse); turn8 accepts Allenbell and asks parking.",
+  "area": "east",
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "allenbell",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 area east; turn2 guesthouse; turn4 cheap (generic 'hotel', type stays guesthouse); turn8 accepts Allenbell and asks parking.\",\"area\":\"east\",\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"allenbell\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 490,
+  "out": 146,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007758,
+ "latency_ms": 2245
+}

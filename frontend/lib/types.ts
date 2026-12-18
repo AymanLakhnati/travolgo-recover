@@ -49,11 +49,15 @@ export interface ToolStep { tool: string; input: Record<string, unknown>; output
 export interface Offer {
   hotel_id: number; hotel_name: string; city: string; nights: number; nightly_mad: number;
   discount_pct_requested: number; discount_pct_applied: number; capped: boolean; total_mad: number; note: string;
+  /** Currency-aware fields (AED for the Cambridge / MultiWOZ inventory). */
+  currency?: string; list_nightly?: number | null; nightly?: number | null; total?: number | null; rooms?: number;
+  rate_basis?: string | null;
 }
 export interface WinbackDraftOut {
   id: number; conv_id: number; city: string; language: Language; root_cause: string | null;
   recoverability: number | null; lost_mad: number; body: string; edited_body: string | null;
   offer: Offer | null; tool_trace: ToolStep[]; status: "draft" | "approved" | "sent"; source: string;
+  lost_aed?: number; category?: string | null; dialogue_id?: string | null; summary?: string | null; dataset?: string;
 }
 export interface WinbackPatch { edited_body?: string | null; status?: "draft" | "approved" }
 export interface SendResult { draft_id: number; status: "sent"; to: string; body: string; sent_at: string }
@@ -68,8 +72,12 @@ export interface Sim {
 export interface ClusterOut {
   id: number; rank: number; label: string; root_cause: string; size: number; lost_mad: number;
   patch_text: string; sims: Sim[];
+  lost_aed?: number; member_conv_ids?: number[]; rationale?: string;
 }
-export interface CoachOut { clusters: ClusterOut[]; before_booked: number; after_booked: number; n_sims: number; source: string }
+export interface CoachOut {
+  clusters: ClusterOut[]; before_booked: number; after_booked: number; n_sims: number; source: string;
+  dataset?: string; n_failed?: number; method?: string; note?: string;
+}
 export interface Kpis { total: number; abandoned: number; abandon_rate: number; lost_mad: number; recoverable_mad: number }
 export interface SankeyNode { name: string }
 export interface SankeyLink { source: number; target: number; value: number }
@@ -92,6 +100,8 @@ export interface Overview {
   kpis: Kpis; sankey_nodes: SankeyNode[]; sankey_links: SankeyLink[]; heatmap: HeatCell[];
   by_cause: Record<string, unknown>[]; eval: EvalReport | null; cost: CostSummary; source: string;
   dataset?: string; revenue_basis?: "quoted" | "assumed" | null; revenue_note?: string | null; dataset_note?: string | null;
+  /** Money fields are AED. MultiWOZ: how the real dialogues ended. */
+  currency?: string; outcomes?: { booked: number; info_only: number; booking_not_completed: number } | null;
 }
 export interface Health { ok: boolean; demo_mode: boolean; has_key: boolean; cache_source: string; live_enabled?: boolean }
 export interface LiveStart { conv_id: number }
@@ -110,18 +120,23 @@ export interface ConvQuery {
 
 // ---- Booking-state lab (MultiWOZ 2.2 hotel DST) ----
 export type DatasetId = "synthetic" | "multiwoz";
-export type DstMethodId = "none" | "rules" | "qwen" | "claude" | "hybrid";
+export type DstMethodId = "none" | "rules" | "qwen" | "claude" | "hybrid" | "opus";
 export type SlotValue = string | string[] | null;
 export type SlotState = Record<string, SlotValue>;
 export interface DstMethod {
   id: DstMethodId | string; label: string; jga: number; jga_ci: [number, number]; slot_acc: number;
   overfill_rate: number | null; latency_ms_median: number | null; cost_usd: number | null; source: "assessment" | "claude" | string;
+  // complementary metrics (optional: older results files lack them)
+  slot_precision?: number | null; slot_recall?: number | null; slot_f1?: number | null;
+  final_state_acc?: number | null; final_state_acc_ci?: [number, number] | null;
+  jga_no_type?: number | null; jga_no_type_ci?: [number, number] | null; model?: string;
 }
-export interface DstPerSlot { slot: string; rules: number; claude: number; hybrid: number; qwen?: number }
+export interface DstPerSlot { slot: string; rules: number; claude: number; hybrid: number; qwen?: number; opus?: number }
 export interface DstSummary {
   split: string; n_turns: number; n_dialogues: number; methods: DstMethod[]; per_slot: DstPerSlot[]; note: string;
   dataset: { name: string; license: string; url: string };
   paired_jga_diff?: Record<string, { jga_diff: number; ci95: [number, number] }> | null;
+  best_method?: string | null;
 }
 export interface DstDialogueRow { dialogue_id: string; n_turns: number; correct: Record<string, number> }
 export interface DstTurn {

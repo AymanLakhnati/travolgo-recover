@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"is that in the moderate price range?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer left to 'think about it' after asking about price; the bot gave only a vague 'moderate range' label, with no nightly rate or dates.\",\"reasoning_steps\":[\"Customer wanted a guesthouse for the weekend; the bot suggested Acorn Guest House.\",\"The bot answered the wifi and phone questions correctly, so the rule-engine wifi flag is wrong.\",\"Customer asked about price; the bot said only 'moderate range' with no actual rate.\",\"No concrete objection was given, so the last unresolved question, cost, points to missing information rather than price.\",\"No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 MAD.\",\"Lukewarm but polite exit; sending an exact weekend rate could revive it, so recoverability is moderate.\"]}",
+ "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"is that in the moderate price range?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer left to 'think about it' after asking about price; the bot gave only a vague 'moderate range' label, with no nightly rate or dates.\",\"reasoning_steps\":[\"Customer wanted a guesthouse for the weekend; the bot suggested Acorn Guest House.\",\"The bot answered the wifi and phone questions correctly, so the rule-engine wifi flag is wrong.\",\"Customer asked about price; the bot said only 'moderate range' with no actual rate.\",\"No concrete objection was given, so the last unresolved question, cost, points to missing information rather than price.\",\"No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 AED.\",\"Lukewarm but polite exit; sending an exact weekend rate could revive it, so recoverability is moderate.\"]}",
  "data": {
   "drop_turn": 8,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "The bot answered the wifi and phone questions correctly, so the rule-engine wifi flag is wrong.",
    "Customer asked about price; the bot said only 'moderate range' with no actual rate.",
    "No concrete objection was given, so the last unresolved question, cost, points to missing information rather than price.",
-   "No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 MAD.",
+   "No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 AED.",
    "Lukewarm but polite exit; sending an exact weekend rate could revive it, so recoverability is moderate."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"is that in the moderate price range?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer left to 'think about it' after asking about price; the bot gave only a vague 'moderate range' label, with no nightly rate or dates.\",\"reasoning_steps\":[\"Customer wanted a guesthouse for the weekend; the bot suggested Acorn Guest House.\",\"The bot answered the wifi and phone questions correctly, so the rule-engine wifi flag is wrong.\",\"Customer asked about price; the bot said only 'moderate range' with no actual rate.\",\"No concrete objection was given, so the last unresolved question, cost, points to missing information rather than price.\",\"No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 MAD.\",\"Lukewarm but polite exit; sending an exact weekend rate could revive it, so recoverability is moderate.\"]}",
+   "text": "{\"drop_turn\":8,\"root_cause\":\"missing_info\",\"evidence_quote\":\"is that in the moderate price range?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer left to 'think about it' after asking about price; the bot gave only a vague 'moderate range' label, with no nightly rate or dates.\",\"reasoning_steps\":[\"Customer wanted a guesthouse for the weekend; the bot suggested Acorn Guest House.\",\"The bot answered the wifi and phone questions correctly, so the rule-engine wifi flag is wrong.\",\"Customer asked about price; the bot said only 'moderate range' with no actual rate.\",\"No concrete objection was given, so the last unresolved question, cost, points to missing information rather than price.\",\"No price or dates were captured, so the lost revenue cannot be estimated and is set to 0 AED.\",\"Lukewarm but polite exit; sending an exact weekend rate could revive it, so recoverability is moderate.\"]}",
    "type": "text"
   }
  ],

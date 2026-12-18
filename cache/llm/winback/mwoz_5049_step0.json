@@ -1,0 +1,46 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "signature": "CAQSyAUKEAgkGAI4AUIIdGhpbmtpbmcSDMZbrl49ECphl/7ugBoM3lrzfs6CA8f4lo16IjBgSsbGKqolrirNoAcqJv8t80fyjahzFno7uifHi7PwFTzobklyKDnH1FOcd9mE4e4q5QScjX3prkfSuVZxlGGw7S0XrwVPbJ8LYBUmHXiXSB9EmkwsHuzzhZD1iqgIXd8x9C7pe/AV/A9W7JHdJ7cNQmTtLx+0jr71J3HV+ZBXth26v1K7KP+m2pTAcMmnSjN/AnPqY8Lmp8PwQEoFnlYJZ1tIYRveROWFwNJKXFOAIH0b+6iQmd6vdniuTPAhfXz4WSwpvCwimlMvEVWSPQ5TI2YDBeYY3Mgh1BfdynVs5ui9M3OuFQDW8LyqNag9YoZGQ4um7hdF9DYGXf7IEDX6ALL57e8s0A34Nv1hrLg4Lr/vFlt6gFXRhieMy4ta5j+UBzSd+DKNRCA/cGKMwXbGtk/GyqMo++v8dx7KT4nbQoNacaNyX8JvQAshEj2DycJ335DJozeMp+jBQ55ObGY4sEJfkGlLMNfG2jWIYsBDrhe3Me2rOf3NvxRExptWrp/BrL5YlmXWZR7Cq79PprvR5WF3aj/dN1OyWjrfMN98u3YOCWu/810whVqbBU6svvoK8RZHxV3/0Kxoe4DC7dUmgQhYL1EJjyAm+LE2QxNSFkBZnGAtj9sg0bSt2IgZ1ltQFIXroVEJrvBmeAmmSZ0lVrdhxD81oM/xHzDLa6x1GwrXkCqLxmqaEHE9UHPYxh9JRS+zQiMKwKQJ6pk+7BraCOnRbou8aaLdpkuE+RxxWWExdRmJcKs2R5hs5b+Hr17UnaoXzLTrdNb1N013vuf6RBNA07P+HZC0qy6f7sb7ZrcoGGQx3CcN4S39xouNraZejPhJsEkgVYkz6FELDmMgS7AIr3mXwBLq+ZRsGN6ymXQa19/VcST9GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "toolu_0133y1FRYbHL1jQVbhQAtcke",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "type": "hotel",
+    "min_stars": 3,
+    "internet": true
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01CGPBTxYzwFzDCp8SFFC31r",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "hamilton"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 821,
+  "out": 238,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008408,
+ "latency_ms": 2639
+}

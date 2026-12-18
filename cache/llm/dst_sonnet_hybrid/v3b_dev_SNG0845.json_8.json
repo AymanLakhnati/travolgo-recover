@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 1 set parking yes (expensive was overridden). Turn 2 set guesthouse, east. Turn 3 changed price to moderate. Turn 4 gave Tuesday, 5 nights, 5 people; the system booked Carolina, which the user accepted.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"carolina bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn 1 set parking yes (expensive was overridden). Turn 2 set guesthouse, east. Turn 3 changed price to moderate. Turn 4 gave Tuesday, 5 nights, 5 people; the system booked Carolina, which the user accepted.",
+  "area": "east",
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": "carolina bed and breakfast",
+  "bookday": "tuesday",
+  "bookpeople": "5",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 1 set parking yes (expensive was overridden). Turn 2 set guesthouse, east. Turn 3 changed price to moderate. Turn 4 gave Tuesday, 5 nights, 5 people; the system booked Carolina, which the user accepted.\",\"area\":\"east\",\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":\"carolina bed and breakfast\",\"bookday\":\"tuesday\",\"bookpeople\":\"5\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 664,
+  "out": 186,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003462,
+ "latency_ms": 2486
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set parking yes; turn 2 area dontcare and price moderate; turn 6 stars 4 (generic 'hotel', so type null); turn 8 booking Wednesday, 4 nights, 4 people. User accepted guesthouses generally, not one named hotel.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn 0 set parking yes; turn 2 area dontcare and price moderate; turn 6 stars 4 (generic 'hotel', so type null); turn 8 booking Wednesday, 4 nights, 4 people. User accepted guesthouses generally, not one named hotel.",
+  "area": "dontcare",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "4",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set parking yes; turn 2 area dontcare and price moderate; turn 6 stars 4 (generic 'hotel', so type null); turn 8 booking Wednesday, 4 nights, 4 people. User accepted guesthouses generally, not one named hotel.\",\"area\":\"dontcare\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"4\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 580,
+  "out": 180,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.003234,
+ "latency_ms": 2262
+}

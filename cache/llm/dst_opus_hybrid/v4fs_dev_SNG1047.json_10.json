@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: area south, stars 3 (generic hotel). Turn2/4 cheap, turn6 changed to expensive. Final turn accepts Lensfield, books tuesday, 3 days. Type not explicitly insisted.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0: area south, stars 3 (generic hotel). Turn2/4 cheap, turn6 changed to expensive. Final turn accepts Lensfield, books tuesday, 3 days. Type not explicitly insisted.",
+  "area": "south",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "3",
+  "parking": null,
+  "internet": null,
+  "name": "lensfield hotel",
+  "bookday": "tuesday",
+  "bookpeople": null,
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: area south, stars 3 (generic hotel). Turn2/4 cheap, turn6 changed to expensive. Final turn accepts Lensfield, books tuesday, 3 days. Type not explicitly insisted.\",\"area\":\"south\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"3\",\"parking\":null,\"internet\":null,\"name\":\"lensfield hotel\",\"bookday\":\"tuesday\",\"bookpeople\":null,\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 557,
+  "out": 165,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008406,
+ "latency_ms": 2327
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: parking yes. Turn 2: 4 stars, actual hotel. Bare 'No' leaves area/price null. Turn 4 asks the postcode of the proposed Huntingdon Marriott, so name is set.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: parking yes. Turn 2: 4 stars, actual hotel. Bare 'No' leaves area/price null. Turn 4 asks the postcode of the proposed Huntingdon Marriott, so name is set.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": "huntingdon marriott hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSvAYKEAgkGAI4AUIIdGhpbmtpbmcSDA7evUYpYkDYPBm2jhoMI+Z/dnOpm7FORA/lIjCMn2Fn3pqcksDntVBNSn/XrewpSZWW/r7fCmIDB4BvCJYbcjoxGQH7uTSZS5xnOpsq2QVTlkuOrN9jFh3B0Ab0Fvh010yLe65XBsWK5hW1v96NyviBewZBmo9c7+AVhgL1JRnsGh1ohzbsunq6LAhdXw78dCQ9HTnYs52USgQBge+cYFMsGTsi47/+470RkG4CBpDRxttGy+OiJHklP0JQ6OGJMsyo2Z6wTCYzyE74vl/skYKDYGoBzVpOvk3eFfxI29+kYwMqhQqxPxuDlJ/Ov39JPIL/vHT3g4yrlkPJJSHDQJMZrZbw59FkhtBGm9HQP+T6SI4E9NvgkYPO57PAPZzbiwtpKXUHNihbLgDjBHiSqT8vF1HqAEf7byjvxypab5q5qhYse2Vbvw/yUbhIyJd8UyD1GUOjBPE2Zj5zNg97zUB6hVGBIaG1X2tKL3Om7TfkSgQ+xGKWpECFvLyV8hV3e0BQHxVBHO2WxmszvwDg7sx3PpWmcQcyF3qXwNIh5tBEcS7UAXM6Ot9UFyVa1KiRsWjoR8Wr1wqyKGOCZzLFG/3q+zNcvWEvpLhinqZl2VvIIJ78pFRJqvElFyiipuyWigMh7PJUvPJAzFb9RzvA8YGDm2Mek8i/OJUu/qDNWOlSXZfSTRaoMubxYXRwixwZA1A81UGbCYVT6FrzdzGwOX+RW64ffoCyjsa33wmqaDedTYQSulqk4zPC9IAoe3c2+YcqZwF92vupaxBN3EEuOSxmaPAi4DEf1UL0z9nb1NBXkoZmcla4+LmTO0Im+o3dYsVJGsnsBQvfmKD92Vceqs8yZi77H6sNn0tDv9lakXwALvQvxKNu8qPc+pYYSLQGzgFT41opkitVnb/ZUSEidPfmPjexzEH1iNEjNmmXKuKRXZNRZU/4cQKoS8SJcigEsGp+MEnSZbo7b4Va3Mv7y54E8Tb4n5KzIGk5gRdmHQXXvHW5HBpKLCDl4YY5ACwDd62ShJDVL8xocW5xhsqPB+o9npNTzOi942nNCe9a7YUZUqGheEdpCvIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0: parking yes. Turn 2: 4 stars, actual hotel. Bare 'No' leaves area/price null. Turn 4 asks the postcode of the proposed Huntingdon Marriott, so name is set.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":\"huntingdon marriott hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 261,
+  "out": 243,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008782,
+ "latency_ms": 3067
+}

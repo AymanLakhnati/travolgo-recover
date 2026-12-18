@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: parking yes. Turn 2: 4 stars, insists on actual hotel -> type hotel. 'No' to area/price doesn't name slot explicitly, so leave null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: parking yes. Turn 2: 4 stars, insists on actual hotel -> type hotel. 'No' to area/price doesn't name slot explicitly, so leave null.",
+  "area": null,
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: parking yes. Turn 2: 4 stars, insists on actual hotel -> type hotel. 'No' to area/price doesn't name slot explicitly, so leave null.\",\"area\":null,\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 218,
+  "out": 141,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.004239,
+ "latency_ms": 1949
+}

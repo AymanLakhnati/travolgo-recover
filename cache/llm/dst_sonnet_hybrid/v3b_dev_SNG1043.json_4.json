@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set area south. Turn 2 asked about Lensfield's price, but turn 4 asks for a moderate place, so moderate is set and the name is dropped. Turn 4 asks for free parking, which overrides the earlier dontcare.\",\"area\":\"south\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set area south. Turn 2 asked about Lensfield's price, but turn 4 asks for a moderate place, so moderate is set and the name is dropped. Turn 4 asks for free parking, which overrides the earlier dontcare.",
+  "area": "south",
+  "pricerange": "moderate",
+  "type": null,
+  "stars": null,
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSpggKEAgkGAI4AUIIdGhpbmtpbmcSDPbUJvrhi7LTXR/B6BoM6MeHWJ2qzH++fO0pIjCho5Fl/EsBEpWZI0bjFuKOFPH7NdzWoU/1HqrRsPbr42XE8nRr4O1DBLcjw7MatowqwwcUHUkYN4qvhvD1Z2UIZ3/JvcClDEmFzVxDmZOmQquMp8AskDLSlnRLOabgdvSnNBEEzU+GXqUa7PjMqX113elDd9meXfBsTNXiWqzN0v/4B7eLw87JWq1/E7QhCfQX9Rmyhg6rIApj3UbEMkCGIo5lWdg+/Otbe570LBnp5BkhhFQoIkp0yjWQ8/ZRxfwkdlx1PqQud1e5bHkQZwTF0+ynTjZDlIiZRatYxfHiSt85sMIy9JV0yZt1jXm0uIh5890GChigLUEch2u7k73GIlBd58mmnWgVatjfN31dl3g4I3XmPvKDEzQgzOWxKZ7qyLWxEVxlOTEqt7HPJSsWTO22EziQAvMJwNG5PiThSUMk4OV2xca5nkqccQVK/uaB5MO04DfmujMVcgl0wqz+SlmA2XRz5cuw9A8xq6LE29p9ugXEvfA5Bd3XYfEy4K0Len5VX0qtiVDjOJyQwB2cpG6Qm9deFr6SOxDh4jpHhV9JQOEfs50nJ0Im8wgplOWkT8BVpRITLxRbsersJ+aLwuVBktgI3mCK8etEMcYO6KkXxVH96n0dket6HDWS/8I8QRVwdNaQKw4lTXWff5gCrSnOCws3wlhd/dywLFpkSnGWp4Rv9K0Qh3GiqBsdpNYDRVFqQU4/BaVHLn1CicqB5QkRa7d2xh4lQ/QD4rkCNLEyVjVd4EJCAmNR054NrPOzw9DRFWMttS7HqTwDCxTvROcGLi3I8rNaHYv/IHpsRkKvuRTg0VvhK6GfdKufFj6At4qhTXjOD0ENu/GTK4w+V0XXC8mPd0WT8K5mD60VL86Qb+tAZsY+kN8di7lhJVcjeW7xXOb/V0Q7XkPNryldIZYBBLImNJcJ59oWfJZUWiVwwk5eIhVbd0xJMF1QfPUnvds/AH9TvX4NpisK1si0N7J3K8yZMmCWtgNgT6h8VZvMypZskXVH/4OmWov/Wyn2Vt7AC80k+7/u4Swuzer70eJdbqnkVp5IV7DO/FmnF1zxUxDK2BxxJMV+zwAb3TXVgKnLDWfB3UsyhNijOD+Xws3c5iDKHnoxgVlWr0OudIW7FftdgU/D261Q5rkdvuJlb18EEdRdG5ICfa6cpfjI+nTrZgkFcgiaLhpRcbwqRzjFHLrLeAU/SLxjBpY9lo7ozAllrx+RZIcBXIfVLujpAGgrYJ5qW2pwjznz+tKoZhUYUCGptZrFmYIYm5tVa77kf8y1bSJyY6bn4G0yd3KlDo0vAELRjVOeVmJGxFqoYtOWf7iPKwhCtCPO4rdmgQfYItHTHl0YAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set area south. Turn 2 asked about Lensfield's price, but turn 4 asks for a moderate place, so moderate is set and the name is dropped. Turn 4 asks for free parking, which overrides the earlier dontcare.\",\"area\":\"south\",\"pricerange\":\"moderate\",\"type\":null,\"stars\":null,\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 318,
+  "out": 308,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00399,
+ "latency_ms": 2939
+}

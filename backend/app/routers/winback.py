@@ -15,11 +15,14 @@ router = APIRouter(tags=["winback"])
 
 def _out(s: Session, d: WinbackDraft) -> WinbackDraftOut:
     conv, a = s.get(Conversation, d.conv_id), s.get(Autopsy, d.conv_id)
+    m = W.mwoz_meta().get(d.conv_id) or {}
     return WinbackDraftOut(
         id=d.id, conv_id=d.conv_id, city=conv.city if conv else "", language=d.language,
         root_cause=a.root_cause if a else None, recoverability=a.recoverability if a else None,
         lost_mad=a.lost_revenue_mad if a else 0, body=d.body, edited_body=d.edited_body, offer=d.offer,
-        tool_trace=d.tool_trace or [], status=d.status, source=d.source)
+        tool_trace=d.tool_trace or [], status=d.status, source=d.source,
+        lost_aed=W.lost_aed(d.conv_id) if m else 0, category=m.get("category"), dialogue_id=m.get("dialogue_id"),
+        summary=a.summary if a else None, dataset=getattr(conv, "dataset", "synthetic") if conv else "multiwoz")
 
 
 @router.get("/winback", response_model=list[WinbackDraftOut])
@@ -29,7 +32,8 @@ def list_drafts(status: Optional[str] = None, s: Session = Depends(get_session))
     if status and status != "all":
         q = q.where(WinbackDraft.status == status)
     outs = [_out(s, d) for d in s.exec(q).all()]
-    return sorted(outs, key=lambda o: -(o.lost_mad * (o.recoverability or 0)))
+    outs = [o for o in outs if o.dataset == "multiwoz"]          # the product runs on the real MultiWOZ dialogues only
+    return sorted(outs, key=lambda o: (o.category != "booking_not_completed", -(o.lost_aed * (o.recoverability or 0))))
 
 
 @router.post("/winback/{conv_id}/draft", response_model=WinbackDraftOut)
@@ -48,8 +52,9 @@ async def regenerate(conv_id: int, request: Request, s: Session = Depends(get_se
     except (CacheMiss, RuntimeError, Exception) as e:  # never a 500 for the demo
         if existing is not None:
             return _out(s, existing)
-        gen = {"body": W.stub_body(conv, a), "language": conv.language, "offer": None, "tool_trace": [],
-               "source": "stub"}
+        body = W.stub_body_mwoz(conv) if getattr(conv, "dataset", "") == "multiwoz" else W.stub_body(conv, a)
+        gen = {"body": body, "language": "en" if getattr(conv, "dataset", "") == "multiwoz" else conv.language,
+               "offer": None, "tool_trace": [], "source": "stub"}
     return _out(s, W.persist(s, conv_id, gen))
 
 

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 2. Turn 2 asked about wifi and parking. Turn 4 gave 2 people, 3 nights, Wednesday. Turn 10 insisted on 'a hotel, not a guestroom', so type is hotel. Turn 12 said area doesn't matter.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 2. Turn 2 asked about wifi and parking. Turn 4 gave 2 people, 3 nights, Wednesday. Turn 10 insisted on 'a hotel, not a guestroom', so type is hotel. Turn 12 said area doesn't matter.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS5AkKEAgkGAI4AUIIdGhpbmtpbmcSDHQAmRl86i+34hwFnRoMDJ1GSdsLqNv7X3KZIjD92d68tuVKZezJ7FOsGRY8zJ3dqlISZQ83pEITOyO9QnX9Y6Tx7OFJAb1dfJtxCMoqgQn4r2YfmEQK4aNG58LKctennvNxPJTqAQGowLgJescR3OwhfhLNbb9fuiVTFex5xNqioWzEjGE5gzY1V8S2eWp8AkkxPQDzntXochd27CNt0/Z5FxF3BXFThgK0FqyWqWG+FMDH5eEBPnnxBAch9yWBSG0H4K7GhJtlqonU3CptyhW32oZysLF0mdexLAk1v1JHSAlPqvmcjqOJDz8DO+m/+hVDcqH06SavlCxje7+Qb0Sg9BAR3O9ocho1LmL4UICh3nsLTmB+ZQIYpGw4Lhah1+3hr55sEzKd930wTyYvgETZM3wsbmgAxcuKKWk2VjQyLlfnLsc2B4/984rkrzG9fv8wdxYD3mlzvJU4lSKlQ9/ouiiagQzPOLgHFrJMyvk9T40KJyEd7rTIQtkJ8TIKqwdy5Y70beCDLHApcSfYegqd1GKCRWH9e2ka1cbwsXML2QuE51n7NLgRVQcGOdh+qCKeWH9dM+H7uKzPV2bDlt3b2ohs+EHAeQkQuHoOj+P0fQF/hHhOQ9l00EftFLXWfBxLpd3v3xXCBGdD5u8H2jsJNuwjL/gy7vid2HwOoq8ZSIFHgl7JLE8Ur+aDF4z9DTCL2BiSlcbbdfARfYuZuI8RK92E/EMD1JQGS268P5DWXkaK0JLbldNWXNsW1P7e9CbHdoPMfIVJEQBo1mia8tG5RfD/4GeKF6qrsTCaWu6oJXPHyhGqWuiPFVbC6tnkb62L0fiX2csJEqiu0aIyIBswgrYFRotznK+2q2fvIXyOCxz0bbqkx6qFWgEIiORPcRDqr6QJgY0NQUqlPD9j3tebomnxqXEaoZLHyYwYjBShlMU9l2dgtqeWD1sAesg2YUh5w4bjKyiJ16TAtN2P2F3lkCexcVirxVWAqD7xSH+g1xo3cV64UejVFfDNna/OfNsiU5CYTTXE0weUR2t6s3yX9kLvYr/A/QKYq/evPTEr4pFydmy4+6X336efHWmxgFOb4KHZzjchk4Z8Nebanx9T3h+ujrXmUXq70UAQ0nB4RQtDQPBQFczaPgvf2YWEGYtcNFe3kfHpqHbFZs+n7puWU4sqHwXYCpmQPOsWtfNV/EpSniTaLVPTdJgbzTesnIu7ZI0bhLLeROIblxkafJe1kdrsyPvwE0z34XeYDSu5gvgsRR4+Egpwqdiz1fR1PkHjPyIPsoCLz17b6lupRIZyZZZOiTD/WiKkSZGAn4XgVz7BGMYmxJ3U4cxg8/4zzsviaVWwsmvb+P2L7yw3ypXSWRSmOUhN4YqYGPConiZkuTAWRF+lfBlwTxezl00TWoGhZ5hKNDvA6GbJ4zMdFNrXsbbuSZS60JtIZXFS5JDHTVn0vprbmsU47b+5I0ONmyPlMW3QeSoX/CxOGitbb/WPlGSCGYxPe81sGw5C19nxsy09ppnCr+54b3Kr9uOBPtNDu0JPRsQQ99QURz2e/7uDoNw2bFG7Ede8Sw8TD/ozb+fohnnEAF6VcyjlrCSkuhGJM11T4jLW1PY8b9a3hDslsFyoXfRnp05mIJjWrwXeGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 2. Turn 2 asked about wifi and parking. Turn 4 gave 2 people, 3 nights, Wednesday. Turn 10 insisted on 'a hotel, not a guestroom', so type is hotel. Turn 12 said area doesn't matter.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 715,
+  "out": 410,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005804,
+ "latency_ms": 4305
+}

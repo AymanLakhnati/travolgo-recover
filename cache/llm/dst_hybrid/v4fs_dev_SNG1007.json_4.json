@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\": \"Turn 2 sets pricerange cheap and stars 4. Turn 4 sets parking yes. Turn 0 'find a hotel' is generic, not an explicit hotel insistence, so type is removed. Area and others unset.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+ "data": {
+  "reasoning": "Turn 2 sets pricerange cheap and stars 4. Turn 4 sets parking yes. Turn 0 'find a hotel' is generic, not an explicit hotel insistence, so type is removed. Area and others unset.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": null,
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSuQYKEAgkGAI4AUIIdGhpbmtpbmcSDHtj/HYZPL1II96NPBoML6QtXxRjiy/BXELfIjAVtLvjV7xIr0JwXw00kVJMdaA28DEz3xkgtHyGzXENc1CpidcM3kph9tkNcm6Hw1Qq1gVZh6Ic3ZKAPaIBJYrb1oVqfBWSX1D1dqYxuR1MO72jGObb+seYQKjJhLux/8E4El3/6PatfILw+/b9+AHBa1aqCaULHLDo3z3t8bT4ZAamvtIK050GA8UQ+OxlfpIabTlZedXGJJbCgMf5zU1ABUxuWMLzngcs4p+yoGuOxoT2mCOL80bbtAk40fPZ+yQZG18ToIvTgWOD7TKoQG25NBR8SF6l/1N8B4PFwHa0xgYkM3aMlH1GBpd4pI6VLg6l72Oa8dz1SQkvKOPmzfsO/CXKxLg5rxZJJSQ4g8I+38ed5HPxAkPX6nlBvJmsVQajbP+8Auu4vf4as3dyvFlg46rlvxCA8mYTXLDQoIAZxUdAefsLLVvkKzccdo8Y1JWJxugLd9clii0bPe/VPf1Mk+0aDAKsG+dV4ZrftrWW6lS4E2cSn7019SEupGY8rpr0TcZdVxrhuEru1YQVW1PmqPriV0Y/ym0MpQqPgvFYoKrYdYNnkuzyUEUi0Z3Ei9omGCLJU4CICms9SKU8Beya1doiYIrnmvkJvgzaCFmS2tftsX9QlBlpTacp4jrIZz8lV1IK4osNMMK0jZ/7kojYfI2cMlss2SxdTs8oYsPwT1BBEzkfgPrBvAfWshmanSXLs3CKd4JjAFP0auZ0LsM5AdxuUEvWzku9nFus2jUfSLpb3c7Kpnm86fD2sdqedaHoi5STfITbi4nz7s8FvShO7rHKi5nzt8zMTGmfTvwYaCysFHIVD/fwt3RpF3xIuuJ+U8y0DjxhBScncrv2cBfkT3RHrQKyKmWfoVBOKRerLIWUgHJJDPabX7SPNrb4ayxDAIStgnkJi1VsDrmVmiQAlnmMJNc3bhxsVI0g89BVE+KBQLHoAn7lc5+d1KyhGLFOf4BtFE+AR5MguwIuyzfPH4NXjE8TypLBHGZ6CZAV8lWR+e52IlMfagDSFGxaykn+alBfvZNPw7MYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\": \"Turn 2 sets pricerange cheap and stars 4. Turn 4 sets parking yes. Turn 0 'find a hotel' is generic, not an explicit hotel insistence, so type is removed. Area and others unset.\", \"area\": null, \"pricerange\": \"cheap\", \"type\": null, \"stars\": \"4\", \"parking\": \"yes\", \"internet\": null, \"name\": null, \"bookday\": null, \"bookpeople\": null, \"bookstay\": null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 282,
+  "out": 230,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000287,
+ "latency_ms": 2221
+}

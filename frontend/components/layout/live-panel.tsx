@@ -52,11 +52,11 @@ export function LivePanel({ open, onClose }: { open: boolean; onClose: () => voi
   const streaming = phase === "chat" || phase === "autopsy" || phase === "starting";
   return (
     <Sheet open={open} onClose={onClose} width={560} title={
-      <span className="flex items-center gap-2"><Radio className="h-4 w-4 text-accent" />Live conversation
+      <span className="flex items-center gap-2"><Radio className="h-4 w-4 text-accent" />Live autopsy · real dialogue
         {streaming && <span className="flex items-center gap-1 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-2 py-0.5 text-[11px] text-emerald-300"><span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />streaming</span>}
       </span>}>
       <div ref={scroller} className="h-full overflow-y-auto px-3 py-4 sm:px-5 sm:py-5" data-testid="live-panel">
-        {phase === "starting" && <div className="flex items-center gap-2 text-sm text-muted"><Loader2 className="h-4 w-4 animate-spin" />Opening a new WhatsApp chat...</div>}
+        {phase === "starting" && <div className="flex items-center gap-2 text-sm text-muted"><Loader2 className="h-4 w-4 animate-spin" />Picking a real not-booked MultiWOZ dialogue...</div>}
 
         <div className="wa-pattern flex flex-col gap-1.5 rounded-xl border border-line p-4" data-testid="live-chat" hidden={messages.length === 0}>
           {messages.map((m) => (
@@ -90,7 +90,7 @@ export function LivePanel({ open, onClose }: { open: boolean; onClose: () => voi
         <AnimatePresence>
           {autopsy && (
             <motion.div key="a" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} className="mt-6 rounded-xl border border-emerald-400/25 bg-surface p-4 shadow-[0_0_40px_-12px_rgba(52,211,153,.35)]" data-testid="live-autopsy">
-              <AutopsyCard a={autopsy} compact />
+              <AutopsyCard a={autopsy} compact assumed />
               {convId != null && (
                 <Link href={`/conversations/${convId}`} onClick={onClose} data-testid="view-in-explorer" className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline">
                   View in explorer <ArrowUpRight className="h-3.5 w-3.5" />

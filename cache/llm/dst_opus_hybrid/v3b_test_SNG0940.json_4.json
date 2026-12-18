@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: south, parking. Turn2: wifi; 'No' to price leaves null. Turn4: hotel chosen over guesthouse, 6 people, 5 nights, Friday. Name not given by system.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+ "data": {
+  "reasoning": "Turn0: south, parking. Turn2: wifi; 'No' to price leaves null. Turn4: hotel chosen over guesthouse, 6 people, 5 nights, Friday. Name not given by system.",
+  "area": "south",
+  "pricerange": null,
+  "type": "hotel",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "friday",
+  "bookpeople": "6",
+  "bookstay": "5"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: south, parking. Turn2: wifi; 'No' to price leaves null. Turn4: hotel chosen over guesthouse, 6 people, 5 nights, Friday. Name not given by system.\",\"area\":\"south\",\"pricerange\":null,\"type\":\"hotel\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"friday\",\"bookpeople\":\"6\",\"bookstay\":\"5\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 414,
+  "out": 152,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005243,
+ "latency_ms": 2789
+}

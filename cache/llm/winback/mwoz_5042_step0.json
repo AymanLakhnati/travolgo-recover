@@ -1,0 +1,55 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01UPDx28KSsvvJuXgCpUcQ9d",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "centre",
+    "type": "hotel",
+    "parking": true
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01KFhtTMZgqUQaUKQsWr8Kos",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "El Shaddai"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_01TkVW8agewWZAKtqCiPV7EN",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "type": "hotel",
+    "pricerange": "cheap",
+    "parking": true
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 756,
+  "out": 323,
+  "cache_read": 1819,
+  "cache_write": 0
+ },
+ "cost_usd": 0.009848,
+ "latency_ms": 3021
+}

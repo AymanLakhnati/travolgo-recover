@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area centre; turn2 expensive, 4 stars; turn4 accepted University Arms, booking 4 nights Wednesday 5 people. Type not explicitly insisted.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0 area centre; turn2 expensive, 4 stars; turn4 accepted University Arms, booking 4 nights Wednesday 5 people. Type not explicitly insisted.",
+  "area": "centre",
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "wednesday",
+  "bookpeople": "5",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 area centre; turn2 expensive, 4 stars; turn4 accepted University Arms, booking 4 nights Wednesday 5 people. Type not explicitly insisted.\",\"area\":\"centre\",\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"university arms hotel\",\"bookday\":\"wednesday\",\"bookpeople\":\"5\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 627,
+  "out": 151,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006075,
+ "latency_ms": 3339
+}

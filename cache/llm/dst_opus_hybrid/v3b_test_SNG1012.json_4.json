@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 3; turn 2 added internet yes, while 'No, I don't' doesn't name area so it stays null; turn 4 set name hamilton lodge and bookpeople 6.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":null,\"bookpeople\":\"6\",\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and stars 3; turn 2 added internet yes, while 'No, I don't' doesn't name area so it stays null; turn 4 set name hamilton lodge and bookpeople 6.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hamilton lodge",
+  "bookday": null,
+  "bookpeople": "6",
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and stars 3; turn 2 added internet yes, while 'No, I don't' doesn't name area so it stays null; turn 4 set name hamilton lodge and bookpeople 6.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":null,\"bookpeople\":\"6\",\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 347,
+  "out": 160,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005135,
+ "latency_ms": 2100
+}

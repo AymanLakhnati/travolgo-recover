@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0: 3 stars, cheap; turn2: guesthouse; turn4: price changed to moderate, internet optional ('doesn't need to include' ~ 'doesn't have to have') -> dontcare.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0: 3 stars, cheap; turn2: guesthouse; turn4: price changed to moderate, internet optional ('doesn't need to include' ~ 'doesn't have to have') -> dontcare.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "dontcare",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS/gcKEAgkGAI4AUIIdGhpbmtpbmcSDLV8oJTst471RN6fxRoMn8BW7MQ4Tt/9MTXmIjCc8LYnC1MRF6c91l/+e/LzKHp3u4bx6EDVM8eWcOVQyHkxpVxY5bTEo6wJNqNDcDwqmwfqSEAomw167+8RILUdsclTQxeeOMeP15ANvUaw/asscUMEUxR9mF5McvyefQ9ZaUj9DANMnkP7pXH3IXqTP7Ex0Sh+6bMfgZPrBJE2lpOulmdji83cEZQ5f/pcUxLnsZvZAm1Aa6zcT+j/N8IPSak8AlQFYq4Yabrs1BiGwxJydIU9hJ6SL+QCOSv8ae8+T1DJ3mzOeP5a1zs5hXxYfBRYN2v5GERzMVqqJq4Hm787csD0aZ8o4BpBXmJd6SW9j0IFp0GFwZIpk1k9/GX1tC1RAnAcT7Fl2ac5nlpstALckGI7xrUN7RSLQGKpjdD2u4YOHhadK8s02AMyVekiW7MnZg0CKdWdvlP3ULt+zUlxjqkrLc3Uq4a242QkRQg/9fRMMa04CJaC/zBoMQx3HkwPsfie6c7nN9vAiEf6yPwWEqZLOFxUKWoj+KRMWs3tzI6zMK5PYWYSrF6A72CQY7VUz4o1C1amSce2H5NP2+S/OVgURQ/18sTJan7116mKEvDeWZGorTEm0QrMSlobQM+dRTaB6VZ1G7+wSTXVbM8ptU6baKzy3423vGX1LBaSzLqNHEjBkqS/CJez6Ns2fp2TTthm5q9rnSgIbgTeZo8jpn9JIju+dIxZ9FM7pv34H3HAyhrPIX42u6FU7GSzfNSeEzbXkxaZMhTKA4oCSMw2ebmVgrpJ1At+RIwmTtpp1kAM5QcX38xwLJxZNmeBzPCc/1r6m8OqqjQBig90SdgeQhaHOYNw1FwghyEdyrnHXoX8IX3DJTdipgMGaxHmnP7R2j39EPecCk2zcfHpeOtkc8krASt0nJIzcPePkFBmyUFC8bnsE3QjKsRgqLQdUiATmB3MPooI074k9PrGpt2mDzugfI5smvL3Zq5Qt2xc8jZ3zazaf3RpHGqYFIG7cS+Dr26/V0M9KicPcHZSoDnW+yM4cnJwazliaROOFT/0dpqBCE5uhYIf9rV/bqLIlfb97N3kH1jyJSVxWI3P9CHNm2vla2JUG4tWwN1usqClT4bxY93QMZ6GKIhAmW6/2wXvZCvwVAnP5tuuC7z0ErpFEV63prf52P6FdwH98i8OKE4vu0/uAUGtD4y7mb179nRf8GhLTHInHUn5tkvX9pTPt58WK3LSD5kxyrNtARQKCdwhZT/nGKY4djAHlGkePZJkx6FmMNJ74/zAPK8RPesGj7PtZ+O8rOnY0U9lsfB3j4qCemOXxi07hXVdyBgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0: 3 stars, cheap; turn2: guesthouse; turn4: price changed to moderate, internet optional ('doesn't need to include' ~ 'doesn't have to have') -> dontcare.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"dontcare\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 339,
+  "out": 293,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.007763,
+ "latency_ms": 3283
+}

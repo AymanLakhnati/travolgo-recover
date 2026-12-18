@@ -35,7 +35,7 @@ def test_derive_not_booked():
 
 def _mw():
     with Session(engine) as s:
-        convs = s.exec(select(Conversation).where(Conversation.dataset == "multiwoz").order_by(Conversation.id)).all()
+        convs = s.exec(select(Conversation).where(Conversation.dataset == "multiwoz", Conversation.is_live == False).order_by(Conversation.id)).all()
         ids = [c.id for c in convs]
         msgs = s.exec(select(Message).where(Message.conv_id.in_(ids))).all()
         aut = {a.conv_id: a for a in s.exec(select(Autopsy).where(Autopsy.conv_id.in_(ids))).all()}
@@ -74,9 +74,10 @@ def test_import_rows():
 
 
 def test_conversations_dataset_filter():
-    syn = client.get("/api/conversations", params={"limit": 500}).json()
+    syn = client.get("/api/conversations", params={"dataset": "synthetic", "limit": 500}).json()
     assert all(i["dataset"] == "synthetic" and i["revenue_basis"] == "quoted" for i in syn["items"])
-    mw = client.get("/api/conversations", params={"dataset": "multiwoz", "limit": 500}).json()
+    mw = client.get("/api/conversations", params={"limit": 500}).json()          # the product default is the real data
+    mw = {"items": [i for i in mw["items"] if not i["is_live"]], "total": sum(not i["is_live"] for i in mw["items"])}
     assert mw["total"] == 132 and all(i["city"] == "Cambridge" and i["revenue_basis"] == "assumed" for i in mw["items"])
     ab = client.get("/api/conversations", params={"dataset": "multiwoz", "status": "abandoned"}).json()
     assert ab["total"] == 42
@@ -87,13 +88,26 @@ def test_conversations_dataset_filter():
 
 
 def test_overview_per_dataset():
-    syn = client.get("/api/overview").json()
+    syn = client.get("/api/overview", params={"dataset": "synthetic"}).json()
     assert syn["kpis"]["total"] == 300 and syn["dataset"] == "synthetic" and syn["eval"] is not None
-    mw = client.get("/api/overview", params={"dataset": "multiwoz"}).json()
+    mw = client.get("/api/overview").json()                                       # default = real MultiWOZ data
+    assert mw["dataset"] == "multiwoz" and mw["currency"] == "AED"
+    assert mw["outcomes"] == {"booked": 90, "info_only": 39, "booking_not_completed": 3}
     assert mw["kpis"]["total"] == 132 and mw["kpis"]["abandoned"] == 42
     assert mw["eval"] is None and mw["revenue_basis"] == "assumed" and mw["revenue_note"]
     assert [(h["city"], h["language"]) for h in mw["heatmap"]] == [("Cambridge", "en")]
     assert sum(c["count"] for c in mw["by_cause"]) == 42
+    assert "AED" in mw["revenue_note"] and "MAD" not in mw["revenue_note"]
+
+
+def test_assumed_rates_are_aed():
+    """60/100/160 GBP at 4.65 AED/GBP; lost = nightly x nights for every not-booked real dialogue."""
+    convs, _, aut, _ = _mw()
+    assert {c.quoted_nightly_mad for c in convs} <= {279, 465, 744}
+    for c in convs:
+        assert c.gt_lost_mad == (c.quoted_nightly_mad * c.nights if c.gt_abandoned else 0)
+        if c.id in aut:
+            assert "MAD" not in aut[c.id].summary and not any("MAD" in s for s in aut[c.id].reasoning_steps)
 
 
 def test_migration_adds_dataset_column(tmp_path):
@@ -106,3 +120,21 @@ def test_migration_adds_dataset_column(tmp_path):
     assert "dataset" in {c["name"] for c in inspect(eng).get_columns("conversation")}
     with eng.connect() as c:
         assert c.execute(text("SELECT dataset FROM conversation")).scalar() == "synthetic"
+
+
+async def test_live_replays_real_dialogues_in_demo_mode(monkeypatch):
+    """Live mode streams real not-booked MultiWOZ dialogues; every one replays triage + autopsy from cache (no network)."""
+    from app.config import settings
+    from app.llm.service import llm
+    from app.services import live
+    monkeypatch.setattr(settings, "demo_mode", True)
+    monkeypatch.setattr(settings, "anthropic_api_key", "")
+    monkeypatch.setattr(llm, "_client", None)
+    with Session(engine) as s:
+        pool = live.live_pool(s)
+        assert len(pool) == 42 and all(c.dataset == "multiwoz" and c.gt_abandoned for c in pool)
+        for c in pool[:5]:
+            msgs = list(s.exec(select(Message).where(Message.conv_id == c.id)).all())
+            tri, fin, note, _ = await live._analyse(live.mwoz_key(c), c, msgs)
+            assert fin is not None and not note
+            assert fin["lost_revenue_mad"] == c.quoted_nightly_mad * c.nights

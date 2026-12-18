@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area north; turn2 stars 4; turn4 guesthouse; turn8 accepted Worth House, 3 nights Sunday, 3 people. Price 'no, it doesn't' doesn't name slot, so null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 area north; turn2 stars 4; turn4 guesthouse; turn8 accepted Worth House, 3 nights Sunday, 3 people. Price 'no, it doesn't' doesn't name slot, so null.",
+  "area": "north",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": "worth house",
+  "bookday": "sunday",
+  "bookpeople": "3",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS6QYKEAgkGAI4AUIIdGhpbmtpbmcSDGwh3rXN4f2PBpQV5hoMeyoUvdMY4CrKWWiCIjBe+NfA2s8+b73HDP0u4L97gH6SRN2yqh0OyV/0A0nXPENCm1sYBBI6qHZkvoz8DVUqhgboBMwqztbSK131xWb254ey1h6sOd15mGojuW1aaOeuQyVso8aEZ+aJq1a+khYhgI+UyG51sKZ6kRiE8jb16VorM1QpOuvI3wQWYvbydYBHn8rlrrYGDGOObJmUVd7XOWGcuFEn/sTKoeCJRPwdSnb4z6NOIfKoLGQgvjjX8eo6/Rx31f0bNGxrkqm/NMwfc6pZ/QnuU62EQUS+h2stQRtHITskXYeOyYRrJKJA6XSky9sDarsNtmRd6mm4YQyXkWTJrEcSodTY74+suhRNuNgybmCnou3Qp4GaNFFDOjJrIq6GfQ9z+SVIpZfFfiC5Y3RtPo8fHtpNlpG9jmBMYXRYbkHXRodfUBN6mWdOd0NyzWcQUKtmlpll38qtIdmhd6rpjboqmQBokfrq/73jk/FsF7P61SD8Dl4jN3p+KgSUYjDpCf4UhBChjVy1g8CAoN4leliGczPtnJD8QM2olN7Slib5v7CbPw9RWk1NtRfEcPcvlpw7xhAQz9y802s6NfmdIOwGqkAZmSWLe86rNqamIDEXLs0wxER3JftoOAFdh0LKyVXYaqDLldV+qL++RNR1NAeQrjcB6ndmiNxQbgrtV2/JbNOjUdUGZpd56dk+QuA/eRSfHH5hQ1bHgFnYJK5fk6vyPDh6MP1WAHkXmT16fXpVgnslFeaTmWQt1ngJWl5nBHRVJuetrg4/hhg0WYF0RqpIqDqI3b8ytcsQj+p7CjKJmIvAMjEG4FwtIGkJbyArMsT//0UNVPmpNvB7TzyeMQHRdn86KDTyTGWov+xEcgB4093mw3SmpUMO9sWuZLVnjGT3Rh+6HeONqnVKoApnm1vHrUtbi52ZWXbdIT2GWY4TNJYA0SJjAsOd0NwpF9n9nscQOuavsV2IsjhL2ZjY63O6BCv1VWkuZdIfZ4EEMZoeqNPalsfSrj1CCNJ5YKFbaXLiWFlodmU9b7J6fcufz1yfRfmguMjAotBAa0WE45pW2u8vn20YiQGxD2fQmrKVxwPdiKXADV9fAGueEHzcAf1A7ioYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 area north; turn2 stars 4; turn4 guesthouse; turn8 accepted Worth House, 3 nights Sunday, 3 people. Price 'no, it doesn't' doesn't name slot, so null.\",\"area\":\"north\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":\"worth house\",\"bookday\":\"sunday\",\"bookpeople\":\"3\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 681,
+  "out": 256,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008391,
+ "latency_ms": 3016
+}

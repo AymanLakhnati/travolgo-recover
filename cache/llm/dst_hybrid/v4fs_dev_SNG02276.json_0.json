@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0: user wants 4-star accommodation (stars 4) and free wifi, not nickel-and-dime for wifi (internet yes). Rule values are supported; no type, area, or price mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0: user wants 4-star accommodation (stars 4) and free wifi, not nickel-and-dime for wifi (internet yes). Rule values are supported; no type, area, or price mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "4",
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0: user wants 4-star accommodation (stars 4) and free wifi, not nickel-and-dime for wifi (internet yes). Rule values are supported; no type, area, or price mentioned.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"4\",\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 140,
+  "out": 144,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00023,
+ "latency_ms": 1414
+}

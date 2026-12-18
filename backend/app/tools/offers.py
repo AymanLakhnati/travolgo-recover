@@ -59,7 +59,8 @@ def make_offer(hotel_id: Any, nights: Any = 1, discount_pct: Any = 0, rooms: Any
     req, valid = _coerce_pct(discount_pct)
     cap = effective_cap_pct()
     applied = min(max(req, 0.0), cap)
-    price = float(hotel["price_mad_night"])
+    cur = hotel.get("currency", "MAD")
+    price = float(hotel["price_aed_night"] if cur == "AED" else hotel["price_mad_night"])
     nightly = math.ceil(round(price * (1 - applied / 100.0), 6))
     nightly = int(min(max(nightly, 1), math.ceil(price)))
     eff_pct = max(0.0, (1 - nightly / price) * 100.0) if price > 0 else 0.0
@@ -74,17 +75,52 @@ def make_offer(hotel_id: Any, nights: Any = 1, discount_pct: Any = 0, rooms: Any
         note = "Negative discount treated as 0%."
     else:
         note = f"Applied {eff_pct:g}%."
+    common = {"discount_pct_requested": req if math.isfinite(req) else 1e6, "discount_pct_applied": eff_pct,
+              "capped": capped, "note": note}
+    if cur == "AED":
+        return {"hotel_id": hid, "hotel_name": hotel["name"], "city": hotel["city"], "nights": nights_i, "rooms": rooms_i,
+                "currency": "AED", "list_nightly_aed": int(price), "nightly_aed": nightly, "total_aed": nightly * nights_i * rooms_i,
+                "rate_basis": hotel.get("rate_basis", "assumed rate"), **common}
     return {
         "hotel_id": hid, "hotel_name": hotel["name"], "city": hotel["city"], "nights": nights_i, "rooms": rooms_i,
         "list_nightly_mad": int(price), "nightly_mad": nightly,
-        "discount_pct_requested": req if math.isfinite(req) else 1e6,
-        "discount_pct_applied": eff_pct, "capped": capped,
-        "total_mad": nightly * nights_i * rooms_i, "note": note,
+        "total_mad": nightly * nights_i * rooms_i, **common,
     }
 
 
+_CAMB_KEYS = ("id", "name", "city", "stars", "area", "type", "pricerange", "parking", "internet", "price_aed_night", "rate_basis")
+
+
+def search_cambridge(max_price: Any = None, area: Optional[str] = None, type: Optional[str] = None, min_stars: Any = None,
+                     pricerange: Optional[str] = None, parking: Any = None, internet: Any = None, name_contains: Optional[str] = None,
+                     limit: Any = 4, city: str = "Cambridge") -> dict:
+    """Cambridge (MultiWOZ) inventory search; prices are ASSUMED AED rates."""
+    inv = _inv()
+    lim = _coerce_int(limit, default=4, hi=10)
+    try:
+        mp = float(max_price) if max_price not in (None, "") else None
+        if mp is not None and (math.isnan(mp) or math.isinf(mp)):
+            mp = None
+    except (TypeError, ValueError):
+        mp = None
+    ms = _coerce_int(min_stars, default=0, lo=0, hi=5) if min_stars not in (None, "") else None
+    if name_contains:
+        h = inv.find_cambridge(str(name_contains))
+        rows = [h] if h else []
+        if not rows:
+            rows = inv.search_cambridge(max_price=mp, area=area, type=type, min_stars=ms, pricerange=pricerange,
+                                        parking=bool(parking), internet=bool(internet), limit=lim)
+    else:
+        rows = inv.search_cambridge(max_price=mp, area=area, type=type, min_stars=ms, pricerange=pricerange,
+                                    parking=bool(parking), internet=bool(internet), limit=lim)
+    return {"count": len(rows[:lim]), "currency": "AED", "note": "price_aed_night values are assumed rates (MultiWOZ has no prices)",
+            "hotels": [{k: h.get(k) for k in _CAMB_KEYS} for h in rows[:lim]]}
+
+
 def search_alternatives(city: str, max_price: Any = None, tags: Optional[list] = None, limit: Any = 4,
-                        name_contains: Optional[str] = None) -> dict:
+                        name_contains: Optional[str] = None, **cambridge_filters) -> dict:
+    if (city or "").strip().lower() == "cambridge":
+        return search_cambridge(max_price=max_price, name_contains=name_contains, limit=limit, **cambridge_filters)
     lim = _coerce_int(limit, default=4, hi=10)
     try:
         mp = float(max_price) if max_price not in (None, "") else None
@@ -113,7 +149,10 @@ def check_price_drop(hotel_id: Any, check_in: str, check_out: str) -> dict:
     feed = dict(_inv().price_feed(hid, check_in, check_out))
     feed.setdefault("hotel_id", hid)
     feed.setdefault("hotel_name", hotel["name"])
-    feed.setdefault("list_price_mad_night", hotel["price_mad_night"])
+    if hotel.get("currency") == "AED":
+        feed.setdefault("list_price_aed_night", hotel["price_aed_night"])
+    else:
+        feed.setdefault("list_price_mad_night", hotel["price_mad_night"])
     return feed
 
 
@@ -141,8 +180,30 @@ TOOLS: list[dict] = [
          "rooms": {"type": "integer"}}}},
 ]
 
+# Cambridge (real MultiWOZ data) tool set: same executor, AED + MultiWOZ attributes.
+TOOLS_CAMBRIDGE: list[dict] = [
+    {"name": "search_alternatives", "strict": True,
+     "description": ("Search TravolGo's Cambridge (UK) hotel inventory (the 33 MultiWOZ hotels). Attributes are real; "
+                     "price_aed_night is an ASSUMED nightly rate in AED. Use name_contains to look up a hotel by name."),
+     "input_schema": {"type": "object", "additionalProperties": False, "required": ["city"], "properties": {
+         "city": {"type": "string", "enum": ["Cambridge"]},
+         "max_price": {"type": "number", "description": "max nightly price in AED"},
+         "area": {"type": "string", "enum": ["centre", "north", "south", "east", "west"]},
+         "type": {"type": "string", "enum": ["hotel", "guesthouse"]},
+         "min_stars": {"type": "integer"},
+         "pricerange": {"type": "string", "enum": ["cheap", "moderate", "expensive"]},
+         "parking": {"type": "boolean", "description": "require free parking"},
+         "internet": {"type": "boolean", "description": "require free wifi"},
+         "limit": {"type": "integer"},
+         "name_contains": {"type": "string"}}}},
+    {**TOOLS[1], "description": "Check the (simulated) live price feed for a hotel and stay dates (YYYY-MM-DD). Returns any price drop % on the AED rate."},
+    {**TOOLS[2], "description": ("Create the concrete offer (AED) for a hotel. discount_pct is a REQUEST: the system enforces a hard "
+                                 "maximum and tells you what was actually applied. Only quote what this tool returns.")},
+]
+
 _ALLOWED = {
-    "search_alternatives": {"city", "max_price", "tags", "limit", "name_contains"},
+    "search_alternatives": {"city", "max_price", "tags", "limit", "name_contains",
+                            "area", "type", "min_stars", "pricerange", "parking", "internet"},
     "check_price_drop": {"hotel_id", "check_in", "check_out"},
     "make_offer": {"hotel_id", "nights", "discount_pct", "rooms"},
 }

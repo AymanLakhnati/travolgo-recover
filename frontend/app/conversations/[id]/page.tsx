@@ -48,7 +48,7 @@ export default function ConversationDetail() {
               <Badge>{conv.city}</Badge><LangBadge lang={conv.language} />
               {conv.is_live && <Badge tone="info">live</Badge>}
               {conv.dataset === "multiwoz" && <Badge tone="info" data-testid="real-badge">MultiWOZ 2.2 · real dialogue</Badge>}
-              {conv.booked ? <Badge tone="accent">Booked</Badge> : <Badge tone="bad">Abandoned</Badge>}
+              {conv.booked ? <Badge tone="accent">Booked</Badge> : <Badge tone="bad">Not booked</Badge>}
             </div>
             <p className="mt-1.5 text-xs text-muted">{langLabel(conv.language)} · {fmtDay(conv.started_at)} · {conv.n_messages} messages</p>
           </div>

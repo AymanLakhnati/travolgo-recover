@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set moderate price and parking; turn 2 asked about wifi and 2 stars (stars missed by rules); later turns focus on Ashley Hotel by name.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set moderate price and parking; turn 2 asked about wifi and 2 stars (stars missed by rules); later turns focus on Ashley Hotel by name.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSgAYKEAgkGAI4AUIIdGhpbmtpbmcSDK9dbBQadza9DHbtJRoM7c2nNJ3GvmxcA2elIjCMCpKQLve4YAh9F32+hKEpOjfNPamGltrA+3b3zA8TkI93oWcZfjRyM66F1Nr2OW8qnQUAplERAwF6ojYLtcXTfM55HxHwx7wCMz6KZHTjJ8l3u7ucNek7Iqb1Jz+HeY9FiYkCGkpC3uVoscHX1rePn4xYNag74ZQmGzmS3zpN9bfzGP5MRAVfgCoLd3IehDX6InQzpaghOI5VF8tsaRg/CAD3UOmyUrjNFe8BSR0rROhr5pYce75NGYvn/hVALIKKL/DjSefwwaDUYB9mfxNE1ZLtRy+B0FhdKYNYvpdGsxoUKrL3+kIG238By6lk99SfIsqu5NQKVCVwYhR3oJwjPO9KNf8jL/8rLEpVRs0ht/d40BFWGMgsz1KMI370ERNonJ8RqlRAyYJ3HlbQm2PMMKxWXI3CI9BdA1VXOYwk2gPTSdxv2wftuyJL8XRMOX5Ln9hKqepy7joPDkqZG18aofKaPmJmMSuU9j9zCuBizAAOsCFvgf0g7o1nax6iWee1JoVnBIMhvvuiSUan/xduAiInl5TnDX0vq5W9E2GUkLdqWp3FoZxtvRb0VWvI2+wzfk6qB2LbNW8Rkpl4a3clF9Xp/vRD+W3axahsDrRHj9lh8320dprmVNbgOkRwFik+e8FsgcvbJSgiP89zlGParURICTazeEpx4FTHiwPvzSU+77TPLTSb6xloY4RGK0pAh0Wu2WWU9+vkoW2xVensm0/wAD58o6hlvPVMBc8BkEzfyguw7yeG7s3rGcURUtzPZBVGSnaATQJ7b7i8ZuuF3cQh1DE5fy8P4MCf83WpKdJdT9eJYkdPg7hKqYa2F0+wmwpIEBhXjZGNP1CgMLj2sAPm/apl+NzU3vw6Zkd0Tk+efytS5iZLD/8x9dqdIj9kzrdWOwL5tZwAJbiihAE2SmLF9oECsyW1iVUtbTas2YW1Gi0BGg+C93KRlaDHG3YYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set moderate price and parking; turn 2 asked about wifi and 2 stars (stars missed by rules); later turns focus on Ashley Hotel by name.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 511,
+  "out": 206,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006711,
+ "latency_ms": 3676
+}

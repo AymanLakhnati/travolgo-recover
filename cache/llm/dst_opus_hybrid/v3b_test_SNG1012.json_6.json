@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 type guesthouse, stars 3; turn2 internet yes (area 'No' bare, null); turn4 name hamilton lodge, 6 people; turn6 2 nights wednesday.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn0 type guesthouse, stars 3; turn2 internet yes (area 'No' bare, null); turn4 name hamilton lodge, 6 people; turn6 2 nights wednesday.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "3",
+  "parking": null,
+  "internet": "yes",
+  "name": "hamilton lodge",
+  "bookday": "wednesday",
+  "bookpeople": "6",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 type guesthouse, stars 3; turn2 internet yes (area 'No' bare, null); turn4 name hamilton lodge, 6 people; turn6 2 nights wednesday.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"3\",\"parking\":null,\"internet\":\"yes\",\"name\":\"hamilton lodge\",\"bookday\":\"wednesday\",\"bookpeople\":\"6\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 507,
+  "out": 158,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005735,
+ "latency_ms": 2077
+}

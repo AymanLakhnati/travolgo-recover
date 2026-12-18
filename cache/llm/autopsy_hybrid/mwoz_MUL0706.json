@@ -1,5 +1,5 @@
 {
- "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the star rating, price, and phone number for Finches instead?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for Finches' actual price, but the bot only said \\\"cheap\\\", so they left to research options themselves.\",\"reasoning_steps\":[\"Customer wanted a West Cambridge hotel with free parking and WiFi, and specifically a hotel.\",\"They tried to book Finches for three nights but backed out and asked for its stars, price and phone.\",\"The bot gave stars and phone but only called the price \\\"cheap\\\", with no figure, then pushed to book.\",\"This beats bot_misunderstanding: listing a B&B ignored the hotel request, but the customer never objected to it.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.\",\"Recoverability is moderate: the customer left politely to compare, and a clear price plus true hotel options could win them back.\"]}",
+ "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the star rating, price, and phone number for Finches instead?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for Finches' actual price, but the bot only said \\\"cheap\\\", so they left to research options themselves.\",\"reasoning_steps\":[\"Customer wanted a West Cambridge hotel with free parking and WiFi, and specifically a hotel.\",\"They tried to book Finches for three nights but backed out and asked for its stars, price and phone.\",\"The bot gave stars and phone but only called the price \\\"cheap\\\", with no figure, then pushed to book.\",\"This beats bot_misunderstanding: listing a B&B ignored the hotel request, but the customer never objected to it.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 AED.\",\"Recoverability is moderate: the customer left politely to compare, and a clear price plus true hotel options could win them back.\"]}",
  "data": {
   "drop_turn": 10,
   "root_cause": "missing_info",
@@ -12,7 +12,7 @@
    "They tried to book Finches for three nights but backed out and asked for its stars, price and phone.",
    "The bot gave stars and phone but only called the price \"cheap\", with no figure, then pushed to book.",
    "This beats bot_misunderstanding: listing a B&B ignored the hotel request, but the customer never objected to it.",
-   "No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.",
+   "No price was ever quoted and no budget was given, so the revenue estimate is 0 AED.",
    "Recoverability is moderate: the customer left politely to compare, and a clear price plus true hotel options could win them back."
   ]
  },
@@ -23,7 +23,7 @@
    "type": "thinking"
   },
   {
-   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the star rating, price, and phone number for Finches instead?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for Finches' actual price, but the bot only said \\\"cheap\\\", so they left to research options themselves.\",\"reasoning_steps\":[\"Customer wanted a West Cambridge hotel with free parking and WiFi, and specifically a hotel.\",\"They tried to book Finches for three nights but backed out and asked for its stars, price and phone.\",\"The bot gave stars and phone but only called the price \\\"cheap\\\", with no figure, then pushed to book.\",\"This beats bot_misunderstanding: listing a B&B ignored the hotel request, but the customer never objected to it.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 MAD.\",\"Recoverability is moderate: the customer left politely to compare, and a clear price plus true hotel options could win them back.\"]}",
+   "text": "{\"drop_turn\":10,\"root_cause\":\"missing_info\",\"evidence_quote\":\"Can I get the star rating, price, and phone number for Finches instead?\",\"lost_revenue_mad\":0,\"recoverability\":45,\"summary\":\"The customer asked for Finches' actual price, but the bot only said \\\"cheap\\\", so they left to research options themselves.\",\"reasoning_steps\":[\"Customer wanted a West Cambridge hotel with free parking and WiFi, and specifically a hotel.\",\"They tried to book Finches for three nights but backed out and asked for its stars, price and phone.\",\"The bot gave stars and phone but only called the price \\\"cheap\\\", with no figure, then pushed to book.\",\"This beats bot_misunderstanding: listing a B&B ignored the hotel request, but the customer never objected to it.\",\"No price was ever quoted and no budget was given, so the revenue estimate is 0 AED.\",\"Recoverability is moderate: the customer left politely to compare, and a clear price plus true hotel options could win them back.\"]}",
    "type": "text"
   }
  ],

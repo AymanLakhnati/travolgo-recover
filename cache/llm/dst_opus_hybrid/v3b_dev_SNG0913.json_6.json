@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set stars 2; turn 2 asked wifi/parking; turn 4 booked Ashley with 2 people, 3 nights, Wednesday; latest turn asks for another hotel, so name is null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn 0 set stars 2; turn 2 asked wifi/parking; turn 4 booked Ashley with 2 people, 3 nights, Wednesday; latest turn asks for another hotel, so name is null.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": "wednesday",
+  "bookpeople": "2",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQS3AcKEAgkGAI4AUIIdGhpbmtpbmcSDPdgI/gkKhZqUV8P3RoMA9PxFFUq6f5iED4KIjDurmHuQkcgcJcG1qZGf1N7zdrAgqr2/jZ6zm5F1aBFkhseVlujqkjhXafI0lvDq2sq+QZEGLswKQwL4fb5mjFTTWSsbFyTVYjvkkwNPGITJnRCgQDrctWfFduwcXW/stSypXXmWrT32C2xbKSPfwxdABgiUo7FKsIxDwujliPZke6UGOXiNMdVn3foY8uJlAGalQn/gDu06NQuN1lBIMOj2sgFsX4wV8r2eaC6/KffLPYFGDQ/3H4sAdx/Y+c69DclVW57MUQDJdXn11e85Lsfl0qrbzpdmQ01z/6txDTtOWXx1eWIzbbicVCSrGCYJP4pipJFcjmLSFZexK8V6ox1NXpd5BHmwvG6d1108SJ3keKzttZjcmp3VtjswTvyzgey3cp3mTtHUNOKFhXGUdniHMUH0F135ck/U9na0qriPk84Nf3I/cgmzxkDqsGSj+3LG3m6ciYqsIT3VaeqF1gQuoAiwJtGf1eBJBOJEzlEpWbtxkoZMLfa2HtHmz2aV6furW/oQPlnq7y8rPBxNlpvHFTixqa1iDsAPRvtO2YUZmDn+XUz5KpgBDZ2dGh96x2F9jRvTWn4m4r34U0Spo5Hcg0so8B3PBveiuRMo9cv4fHZ4aM8oPRrVR2Do63+8CYQGJbAfBBhnlwMjMmT+JbF3x0AcHa9HRrQjH/Q7Noian5hO+OnMQ6VDkc7n/o1Vu6rnUFDl9ybHbKzPj439ULafv/5STe/MTQfnvUh5GOyHyd/JQPRrG4gr7QNjP4sh9Vn2A6KQntBLt8/YKOx568PBgMHYJf+cwoQj2VSQwhtKg0OJBAdkCJAQnuDUo8N32WKJWZBKoP1olM4NsfP+Zzw2Jd6zRT8fw83IDoFTYtFRv869WAm7q6CUwly3LhN7hvVhU7qD+fV7AGKcYIF9Lxh2qSSO3oiBIRrbsFUckkdxtFjFHdvkEL+UcNg5h25gHLzG8FJDzu2AteHHVWdKYJRdXeteQ6A8o4QdimPDPzv+bYefZEeu3VibG48zqDJ0USNxKeFmJofWmY88k9dp8j+MXw4AsSnmT9YvR6QaBsjp/FlNZdQMl05gC8DLBH2NlQOztSs/+asDcx2BAJnPq3OInQ0CCWEbX0cvQO0UsT3IcyTpXl5b3i96i2NqBKeFTJ1svosR4jelw3QM9sC7r/siUsLRvVN1KVJHhfAZ1gcScFZmh5gQ5zQoctoUFJWRWZBW2kl5fIW32Yc2DcTudkY7ZVQOV60d53UpVi/GAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set stars 2; turn 2 asked wifi/parking; turn 4 booked Ashley with 2 people, 3 nights, Wednesday; latest turn asks for another hotel, so name is null.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":\"wednesday\",\"bookpeople\":\"2\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 458,
+  "out": 300,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.008379,
+ "latency_ms": 3982
+}

@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes. Turn 2's 'No' answers the price question (dontcare, as in a similar example); 'at least two stars' sets stars 2.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set type guesthouse and parking yes. Turn 2's 'No' answers the price question (dontcare, as in a similar example); 'at least two stars' sets stars 2.",
+  "area": null,
+  "pricerange": "dontcare",
+  "type": "guesthouse",
+  "stars": "2",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQS8AYKEAgkGAI4AUIIdGhpbmtpbmcSDEBNupoazgT6Ur+FXhoM+WQRrXelCyQPbUtrIjCqS3/Z1fPmK3cddiCUl7D0v/rkymiPne/AyKRHl6r8TXrfnwJ7Y1wmBRQIkASr8OwqjQbo2kHgeWAwXtBzim87YWtb5wIkdRYMl6FSyzBSWZBdwPAEDspQpi3pZTy48hgz0tHYKfYhRaY2iTMdFbkS9CFDi2bQDNcuyTb5wr2SOXEmpm95njSIAjqDcE60PXsLEj0FqlvM9E0kuifi1HcwWFMeT1wrRgYloOOLUzYbtXR2qDpPJQa3gEg0HvvnVkIcGBHdtglZi8qXnJophXz7+6Zqng1YGpNC6+FFni1xQorbtNqgCRZrhdbPPGwlUqnVeSVqx6TbzeYgzdcN40zwpPbS+b01KDz/BHl0SWYxUoWjtJ7UQs1s2Fx25L98GhgSMzhlBLp+KTJf3UGtY7eN5uLltw09EJzzUn2atYqGlwe9VWr5wZ+yGCRFjnPPj+7/THkS6JmZlQux42VjDA35YAWR/QVLotw8YkK9D4meDjT6nr2x5RjFkXdKj+cuMuoF+5si4QzK7l6wELG9Umqfj0AKYsJ3SNs+PNS2Rc1sGBZo6Z9EAvdiFDB/YdKg3jRu+KWn8W/C52KMPpoX+/pXxw0md5uHLxjaneAamAofIMVjbC5+CmSV/PVV8r4U0b6HIYYB8yGgUQCjUVxENS+Mh/Jqc/u8UEpahnwkdEPqBTo6J9EuBplHNdc6+4fvpioulyy17jXbnI3GTuuqUMqd0VIgrLnuMomKzolxhErARA5SYXKQhtTvEqmuSLB3NOdQMpXgvpP3pfynrTZw+xu4v3PmJaAp1g+5EvusK3lpMAo70KpOQ5O0Wkg5oIg4tBXnu264bZ0f0+vLN4KSFwoeIgBZQMfCr6FzXq/cIpZIlvo0V3FEO1+GvjWPIJ+r2PJS3Tcm5KodE07znIfxt6UPA8PCIEBRVtgZumKaYXn2wIV8kR6bLKGE3rMSt9XJLeRzCpUOXiBFowVfiicF5d9qYbvqXgt1i19qwlXP8wG/F5UethVYyTV6XRGkKsQPD9rB0JrhnUxCGjWAkJ2EWgT0dqFFedWFGV356y/GN/wQYE11xvjuYCL/ETSvB4GqP19YYvUib3vFMEZuz6fniE5AGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set type guesthouse and parking yes. Turn 2's 'No' answers the price question (dontcare, as in a similar example); 'at least two stars' sets stars 2.\",\"area\":null,\"pricerange\":\"dontcare\",\"type\":\"guesthouse\",\"stars\":\"2\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 203,
+  "out": 235,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00839,
+ "latency_ms": 3305
+}

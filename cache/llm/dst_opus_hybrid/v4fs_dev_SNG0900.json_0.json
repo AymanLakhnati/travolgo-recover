@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 user requests a 4 star guesthouse: stars 4, type guesthouse. Nothing else mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 user requests a 4 star guesthouse: stars 4, type guesthouse. Nothing else mentioned.",
+  "area": null,
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": null,
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn 0 user requests a 4 star guesthouse: stars 4, type guesthouse. Nothing else mentioned.\",\"area\":null,\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":null,\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 141,
+  "out": 121,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005862,
+ "latency_ms": 1800
+}

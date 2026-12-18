@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 expensive; turn2 wifi; turn4 stars dontcare, parking accepted; turn6 booking details; turn12 accepted lensfield hotel. Bare 'No' leaves area null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+ "data": {
+  "reasoning": "Turn0 expensive; turn2 wifi; turn4 stars dontcare, parking accepted; turn6 booking details; turn12 accepted lensfield hotel. Bare 'No' leaves area null.",
+  "area": null,
+  "pricerange": "expensive",
+  "type": null,
+  "stars": "dontcare",
+  "parking": "yes",
+  "internet": "yes",
+  "name": "lensfield hotel",
+  "bookday": "sunday",
+  "bookpeople": "5",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "signature": "CAQSnggKEAgkGAI4AUIIdGhpbmtpbmcSDA2Si/Pe8iBt7sGe8RoMUYzjFWcb/X4neqvBIjCkLRyo/DZqu33CxqV40yh2O1XpNcB+fO17vc0V5PtEy0DSki6yx1gmTJTFgp4/Ui0quwdTu1qyoT2H9mAhZGu8iNzLZr6P2SqNiWloltM0v+XJO/yAZ2wESNCElPS42HKv3m+/uDes8HMo/HL1wGpWiO7EyJcQpeZECAtInfrLygROrvJl92Gzm4UZ/8Nw9P4By58h3p4Pzxs1TjiCTbPm8TE/sgmpz2r+yUK1Ewhuade0RiZGVOylK3kkUwMC5WweU5gEFRU5v4EC9rrnHcixvBGMGgC92noBkdtDWOabeU2LSMBFX1YEkjZryVHfkbzanPZN7cwVKZ7zTtD79o870IuZq91Aq1YLLAWkw2aJJb7Ep0/XiZrjk/70OFVMfEh94394Vhu+lbxgfrFRbx/sIiOPYUsKi97FfzeEVkvKtb8dgrldqalf3ou0sbqnJboNGDvcrgdzisVRnWlXBDG+qFGyGYlx54bqV+ovOeYaPWwaEzxp7jO4vxTYyicvBbcQC0sNeqMzBdD/K5I5pz7WZtaJMA+FbSdP3moUPrf1mbOtNQfxbNmUEc3zztsahB/fjWPLXluujJKhzlyzDIUja9JWnmgrrNlgAVCIoLzo7jXVR9w13kK1RamGOM9z8M9K9EEz+fjo3lOkfPMFvrnLueH4fGm3MjrDJ32wGtppZmoDPVuvzFjvR5wemFzcqobtZmYLfY36kyTsUH4OAK191ANhovIkAFJVh1KQVB3zHDZ+4zDZEOe8M6pi64VmhsyYR31JvnlG0jLG8Aif8eSNNx19+34Azy9WwuPXWMzhWazBpdzOlsCn6MD/N2+1CjXX84/HsZNWd4BBollCkE+UA6HzWavzzX3psarmRfhB9OWjZmI5T/2UPF0Ceg6Un6ag3VBmS6zuSgUO3l4A4p0+ZxHhi+xbVpZRkmCgyEg1RRZWLkHn0OW/+/uu7fXV0vO6owpRGvjRYMfSAVAOJ7vy1Qo8eh0+KPsCkI7SR6MuDYKAYpw0dMGQ2QO8aWqtpRejzs+Y7g1+eEysXfctV/q10fUIHtrW0FdLDXkus8Gl4spDhCHhBnm4iO1qP0GxNNcPcTORnUYx579qFye8N8+PJfp0Ihffzjw7G7uFLjmezz2TgKcrYzi1vBrTXqUYlOz0yVqqAYJE4ChivZ8hi3kDDNkhdfck2XWiWwAPOyJJ2l2/9G74VDk+6YknmCNcwE3bmYTM4Um0ROS7+njEgVhw9N0a7nyMzCpAhZSCK+pd4TIMpKvt6waay+aLTib9LIAfsypCLqeJUTNKhG1yKNetGoHeP2w1WdSFyKMprSnEeVQ2elFM+sxOQCNWxDWkGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 expensive; turn2 wifi; turn4 stars dontcare, parking accepted; turn6 booking details; turn12 accepted lensfield hotel. Bare 'No' leaves area null.\",\"area\":null,\"pricerange\":\"expensive\",\"type\":null,\"stars\":\"dontcare\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"lensfield hotel\",\"bookday\":\"sunday\",\"bookpeople\":\"5\",\"bookstay\":\"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 813,
+  "out": 329,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010379,
+ "latency_ms": 3735
+}

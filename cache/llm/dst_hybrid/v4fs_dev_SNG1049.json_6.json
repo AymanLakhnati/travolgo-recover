@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 sets guesthouse and parking yes. Turn2 'at least two stars' is overridden by turn4 'four stars' (stars 4). Turn6 sets area dontcare and reaffirms guesthouse. Price 'No' is bare, so null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0 sets guesthouse and parking yes. Turn2 'at least two stars' is overridden by turn4 'four stars' (stars 4). Turn6 sets area dontcare and reaffirms guesthouse. Price 'No' is bare, so null.",
+  "area": "dontcare",
+  "pricerange": null,
+  "type": "guesthouse",
+  "stars": "4",
+  "parking": "yes",
+  "internet": null,
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSxAkKEAgkGAI4AUIIdGhpbmtpbmcSDDqihcXWQaXI41i5MxoMuWufm9A8X19cKvqmIjCZ9Y9KVJgFf1qu5voUo3AyHRWA4oTaIXCXJL+PyJ3cJrP9tWeM4aZokQtLbKrLKNoq4Qg5QI3/HdyHyMkCC3YXIzZ/slDhcnwUgb0vpuZU7SdnkPzPhMAq7PHW7i+lgSqUEM0Yzz7TEHXDm7zDyIT1NsYXGYmd3fIbh3lsJbGQAB7QSAFMFFiAj35OV3mc40huMDVkBe+l8f6Bi/lgiL5CuJvoNOqqY9wB9RcbmB7jQ86pFsPfEzbf+G1H6hutftDm3wS2MAWGpXel+8Y3bbzcKXjnHFscAfE4modzVaoV4AU0w/wsfZO1IlpzBiJ/P2LPJ3fO3MFnUnpvTfeuDWKqX+vKHqpSy1cc5DP4qP8oqSAZpGKEfwGtlv2zwfQUVM4JGcdzOTz8XdWx+RzwujwP9fIbhzewgv1vrX5wKR/x803rMhy30KMg6fA2Llicl/8jkr3qijCGQX2rYKrbr56CGCjlm9S0nngFRstI+bTVQUpd5iU65ULVXdAm331mZkkBDX1vFq3U44vMGKqk0R/jJXhPHXkpHCSW86l36PCDjFzYeQnQDxVJrnu9c/RjXpJWp7c1rdwwn1HVPpjz/+MXxsfFtV9VcPSNi34AcZmN1m30JetdBRld9uWEXv7HQd9AbKd4M3gyKpjBQo54AjqLTzHXnNYKakvk55cG9DiG1cJBRAHv8+jxcT0TchRHQfPwAjH2q6AV/A6Dikz+Ecb8PB09oHW9DhrcgaKHV4Oa6XtLdv/aEIDNZy0oBZdHaW0ORovuG/+NDUQELaVxbJG32qC/gXVExcjzNV6OcitghAfnvUW2HdE7XAyX/k1cCFMv5NJ1GqDKFH/NG5KfcwTOKM8OzvFhbi6hndhIrwjvaFuvkCI7XhLO26trLx4ugvpO5b/Fx/SQWxnsaozNahOZG7GnIScUiTbcSUXooAXm9VYELQy4En9BYRejOBmooyDGe1R1dTX1iCu4dhAk3Aad4wrq1Ru3cYlnG8KzHn+JfprTed8+JVEKb3tmQJwxr9/yMdXp+d14ELU2KYENfbvoGXOPMQ/YTYnhel+nhXAAZf7ZNyTXkKLNsQmSXNQP7lI2jwcBFC244PKsYq1PfzBZvlngFdFEisbHg2s7M8U2Vx6KbusWal89Vu9+0/OSIy7tSYrrdXzbVthwBCZ3RLFTW9tKvFpqp1V9M/a+9lByNwGhcppqz602KSZKmEGJiSZleju0LQ7HdrecXN6/WALHtAn0YeIfipl5hTIDtPiAx2AotLTykiBSSBWbV4Ai81S/yGT2K48dP+LE82oDh4hVFZ95Ma4ALTF5xoZ9gEmKr5O7DdeGE1ZQW7st8sMLVh/DD+8nssu+FusIUxvccLNg8QfWXBN26e2MBxIAILUJZ9nzbZZ6ASeX9RSpeXrLBTbgT4SFaqm96ttEV0rn4nyW/ei/GRoLKjqS2Qy1IS13E76A1xMRczCkOZb0aJKa2wPIlcVjIFVdcLjK8adMp0n6eFAvmNgkN80P3lUKGkBpzLAHbjDtcqLF4Q7CIy6DfuOjY3yHnS+LZdxGHzE3xLFZqnRXdxgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 sets guesthouse and parking yes. Turn2 'at least two stars' is overridden by turn4 'four stars' (stars 4). Turn6 sets area dontcare and reaffirms guesthouse. Price 'No' is bare, so null.\",\"area\":\"dontcare\",\"pricerange\":null,\"type\":\"guesthouse\",\"stars\":\"4\",\"parking\":\"yes\",\"internet\":null,\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 360,
+  "out": 413,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000386,
+ "latency_ms": 3107
+}

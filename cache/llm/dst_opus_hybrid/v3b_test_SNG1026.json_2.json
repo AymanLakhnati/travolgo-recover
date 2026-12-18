@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 set moderate price and parking; turn 2 asks about wifi (internet yes) and 2 stars (stars 2, rules missed it). Name not set since the user is only asking about it.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 set moderate price and parking; turn 2 asks about wifi (internet yes) and 2 stars (stars 2, rules missed it). Name not set since the user is only asking about it.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": null,
+  "stars": "2",
+  "parking": "yes",
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkwcKEAgkGAI4AUIIdGhpbmtpbmcSDM5brq1lgqoVConEDRoM+JI9ZMk0PZ3RUhSxIjDaeEtCu9VwFqfQ6ovzTVT0xJF7Xt2u7pcR5Km+heaLNap0vqQNsGZqnuRrw3AfWO8qsAYWIL2Qmi2qP4I/ojH6+QPDneGChUdShDyHnvma9Sq5pF6eJW/jBL/CdrD5YpBgWtSGhJENmsz8YsjidXIJFsAQXiJAIn45/+lMUBfpdVMSEHOeMGNGg678Nc3Q8wO/HLxERPojVLxSIcQKHxUQ4xHsf3wC0+PuEFPrfu4Lgf4qU9ovQ7hX/P+7WEUGY53J8g1jbTKL0e78UN+3YnhWZwt+bjM/MezdXJshXE7Dg6HpyGkCxeyXzgzW1c340Cp8ZeLKoON8CFBSdKIOBerliQ3LhunyqznB74GVxymcD80xu+b2mTpM9ud0gHXTrXPC2XWus5mEIZVAlo5Oc7Ja4//iCfJFU4+b3EdJChpW/C/wYFJsS6XOrGLrpIKzLs/V98iEbELEb/cK33VTGDV47vlqzt+nFIyrury5BSbyXbtdUbVCyfFAMSJF7Aaotgvk5yk84tVAwGVKvAus7IOPB6tvFlCmNSsZoiEqAmxk/RDpQhss2AdKuofOxpwnrpHkzccPLt1gpcGmE22AXu0zI9L8fw/UwDZ0Ffp411ORGM1HXbQGYvMdLhdg33VOZ/ouR8/CW+9E5CAfqN89uEB26hG7s1VhKAOcGXnUcarU+C5TcY3IUWt7wZTn6nm5vDOcxSPx+0kRRVeBGM6argCpCv45dBnGCAvX6fvsnMon+Xd+483mYI1hRD8Xv2wK8jrMgz8d9mrzvdyqzUeR4+Pp+ZTTEOjaBrNVut4I4NieCwVBxMeh+m1IydlVdd0z4bIKvfe92HwcVzhyiUaPyz1cz2mW2PC6iNyXGQ3XJzqCw95gNIf70dVYR+yu631DJjXpGOYO8welPZdGg80d0j49vyDMonV6x591VKP+SmfjnK5xd7FM+ny/yTOay71kxPV28cToTrkLh11XKIXDknimCTOXh6T62aJ4sXgvR9HmaOlkwP6w7KDfdztgxjezBjN9sdhMLH+qcodl6kcMYbSmMFegVYhxcfkIRqIYYsaHolPe2StwzoY5LjUhs8zLKPDekjXV7dkAXur9plG3URxiiws/fV++2rxQU5ue4LsRIMUSsFXBGXpuPqgjwCTrZ1waTYgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 set moderate price and parking; turn 2 asks about wifi (internet yes) and 2 stars (stars 2, rules missed it). Name not set since the user is only asking about it.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":null,\"stars\":\"2\",\"parking\":\"yes\",\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 210,
+  "out": 248,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006347,
+ "latency_ms": 3234
+}

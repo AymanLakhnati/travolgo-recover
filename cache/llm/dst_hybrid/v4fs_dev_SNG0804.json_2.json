@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\": \"Turn 0 names University Arms Hotel, setting name. Turn 2 gives booking: sunday, one person, 3 nights. Rule values are supported by spans; no other constraints expressed.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"university arms hotel\", \"bookday\": \"sunday\", \"bookpeople\": \"1\", \"bookstay\": \"3\"}",
+ "data": {
+  "reasoning": "Turn 0 names University Arms Hotel, setting name. Turn 2 gives booking: sunday, one person, 3 nights. Rule values are supported by spans; no other constraints expressed.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "university arms hotel",
+  "bookday": "sunday",
+  "bookpeople": "1",
+  "bookstay": "3"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\": \"Turn 0 names University Arms Hotel, setting name. Turn 2 gives booking: sunday, one person, 3 nights. Rule values are supported by spans; no other constraints expressed.\", \"area\": null, \"pricerange\": null, \"type\": null, \"stars\": null, \"parking\": null, \"internet\": null, \"name\": \"university arms hotel\", \"bookday\": \"sunday\", \"bookpeople\": \"1\", \"bookstay\": \"3\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 285,
+  "out": 152,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.000248,
+ "latency_ms": 1730
+}

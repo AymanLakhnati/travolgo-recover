@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn0 area north; turn2 moderate, wifi; turn4 chose hotels over guesthouses -> type hotel; turn6 Ashley named, 3 people, 4 nights.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0 area north; turn2 moderate, wifi; turn4 chose hotels over guesthouses -> type hotel; turn6 Ashley named, 3 people, 4 nights.",
+  "area": "north",
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": "ashley hotel",
+  "bookday": null,
+  "bookpeople": "3",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "signature": "CAQSwwYKEAgkGAI4AUIIdGhpbmtpbmcSDASUnzQrPJuWg770LxoMTMgTskykt30JtHrKIjBkLyLS2Gnno3Ig+EkHxKUdkWmUH08d0acELArlEHoErJshdFGhS9NlUjMIbl1KV70q4AUHclHXDwiKT7TVd5QqyDaK4ENAa6pLAWsV4zxgM7m5i8BJ1WiID0HHbHgqG1Polivu332ZWWRgAdWIiCpNrTj43z2j+2AfQTtxGY/9iSo03VBIPa48Gm3zRWgB4wusKyb60WaZwX5crwxz/FQ+vwUDewQa/MXO2NFeWJTUpsNk1/N2xDSFlMqlRuDM1JctNEPciPsLvXQYoEGFxVdVifKbv0m0JuNdbptnda7EUE9nsthDdLZuNfcxKUVwMumSz52HouJRCAaGeW+5bD3Wj0kBnneU+QC1+WZz9nVPArHGvg1z6APWrin6BEpR02y4LUXD3WDmTwg7/0KxGJUkG9heyRotNLc5t935sN8/jBkw2m23SN+yUt8TkjUlK7W/D4z0d9aK8UmJuzVCodXkpmM9I3rrDEt0kEl1xzj130fwZPL1PjeuZgCFvHeul8OwDKkyobS8AeSaWevMTpXp/cKjC2GYoxZgOzeMEY9dQbKf122bEUWr0RPXzt6RvZrIlHHdmo49dcczcdGwneR71OjcOfVp8DmyeKPNzI/cO0ZFYP+MW8Y5LhXnaWsxMnOjInZLqjQV64DxvUKAARYDpFzep9JR7G/VCAuQPh7VpSwzEU+D9fiPvDDcPJqZiwTJL1NJHfQ7dNWpHZQIaGGfAODlBf0ryGtO/UCic+P9XEvrvGtyJjfjfVQ2H8VlsIwYZzd1tzT6lnYXWToRXyUJUbK1Fkml2FEg8YKLDIRwDkBcF53v7N3V2TWB1+Nv0fdoX3x27cCI8ZiQsF8UzqgU0KYdGGHZ9F6Z5aprlHbt03oMzeIQW70F8L/ROUC+81Lsx5S7Ev0Bz/BZsUjKx7lBnWbTqjfrpQ7Ikh9ywAFCEXLjDq5AF1wcbqg25SyHuN1x6OU7yVlGAWjfYmBN0y3jzI8+qg+yonz47gfgW8i+FFrj97eEBxpFdih2SzJOBxyT5OShRG8EQOZ6JpNahbloofBYGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn0 area north; turn2 moderate, wifi; turn4 chose hotels over guesthouses -> type hotel; turn6 Ashley named, 3 people, 4 nights.\",\"area\":\"north\",\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":\"ashley hotel\",\"bookday\":null,\"bookpeople\":\"3\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 455,
+  "out": 231,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006987,
+ "latency_ms": 2782
+}

@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0: guesthouse, parking yes. Turn4: moderate, internet yes. Turn6: accepts acorn guest house. Dates not weekday/nights explicitly; leave booking null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn0: guesthouse, parking yes. Turn4: moderate, internet yes. Turn6: accepts acorn guest house. Dates not weekday/nights explicitly; leave booking null.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "acorn guest house",
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0: guesthouse, parking yes. Turn4: moderate, internet yes. Turn6: accepts acorn guest house. Dates not weekday/nights explicitly; leave booking null.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"acorn guest house\",\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 443,
+  "out": 154,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.005399,
+ "latency_ms": 2324
+}

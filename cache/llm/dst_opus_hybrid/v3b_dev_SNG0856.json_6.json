@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 named City Centre North B&B; turn 4 gave 2 nights from Monday; turn 6 gave 4 people. B&B and centre are part of the name, not constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+ "data": {
+  "reasoning": "Turn 0 named City Centre North B&B; turn 4 gave 2 nights from Monday; turn 6 gave 4 people. B&B and centre are part of the name, not constraints.",
+  "area": null,
+  "pricerange": null,
+  "type": null,
+  "stars": null,
+  "parking": null,
+  "internet": null,
+  "name": "city centre north b and b",
+  "bookday": "monday",
+  "bookpeople": "4",
+  "bookstay": "2"
+ },
+ "content": [
+  {
+   "signature": "CAQSrwYKEAgkGAI4AUIIdGhpbmtpbmcSDGcK3bd8Qg7AfrTaURoMoSXdQIAUphBAxPmAIjDmozHQKNn1g5YM8s73vgXi2s9l7ADqyszGC+Xoh3bM0aX4qf3sseWT0i4dq7/45v8qzAVhz8MeNjS5Ik5Ncv6V6rdMTOPKAKOrTqK+M7msoqS3d5c6aDFOI4JoGSUuYDlOycWjEIN2+1048gjggSsJvcpevWs/ipY+TWR/7OqVxYsSPBjEFJi3DO6gu2AiQt//oE2ZB7VqT4MFTlRu5BHYs4fr5oDj+iqxv+yVTSpraM7/a64Blk99g6NVHmxQVTiWv7/xqeg0KZDALOCJMhpUXSQ5RuoRf8mWVyHWNH9XuGLCNqLLON3DbUPCK1k7hZ+vcsbZBNl7GSt724vFwAzqIJCaZUrtE2+CIEafosa5azR3zZA32AaA++Og/0SXfb6BtPWFkWUz4jY+MkkOq2yDFErUsxIomYei81Vs/FoLVVoqvfVCsiCm3/X4J+010sD2AKzNVMFUbMNJhpmJd+uHKJ0j3mxErGS6uChneVD9IYsv4OUpsXxqsMputljFpf6xJuCYHD6ObHItxs0mlaZpdy9Ufz7nJKIWOsz/k+9YMh6F1nfP+adCWkpgXyPNIXxqGQx5wrp+1KwuDMO58oPl+ZouPDR52kN8tpAlvyct2jXQAvCOvixRRty826jxjmSwyMhG8709LgQ4Y4UnhTYoUdcDAy/CTTjvRoaROLo58CfgQp28Kdsk62PBQmgUfB7qrDroS52tGdBVzh1A3btrZCG8t4HxbQAbx9460TbtJBouAdu1VHuFgNnV08rSaij5RHqFR8Y16AnrY5vPcyt+yiM7is0QbN1yJTcRPoYWzmn/w9mTBLR4M+Ef+WUAu1w9ui0L+g8awpEkrdE1/0pG45yixfg4NKwRZlk24NZGyRgVZ3ItiY7d1hCL9K/1TPEzGSKgyWe1PwQUkUgawhvP+wLY0fn6toAmnFSEEv2gS36sTahAQUv8eXplT1KHnGMNsqH7DRLMFz3Hebm/b5t2c+krl56vJ8JfG8jFVrIw1mZmbzmmmBeTd6f2b1+djRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 named City Centre North B&B; turn 4 gave 2 nights from Monday; turn 6 gave 4 people. B&B and centre are part of the name, not constraints.\",\"area\":null,\"pricerange\":null,\"type\":null,\"stars\":null,\"parking\":null,\"internet\":null,\"name\":\"city centre north b and b\",\"bookday\":\"monday\",\"bookpeople\":\"4\",\"bookstay\":\"2\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 346,
+  "out": 220,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006331,
+ "latency_ms": 2867
+}

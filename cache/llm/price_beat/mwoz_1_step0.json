@@ -1,0 +1,40 @@
+{
+ "text": "",
+ "data": null,
+ "content": [
+  {
+   "id": "toolu_01UJWGHHM9bbgCw97P3RKnMu",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "name_contains": "University Arms"
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  },
+  {
+   "id": "toolu_014t5SKFCurB5dmWfePiC3Th",
+   "caller": {
+    "type": "direct"
+   },
+   "input": {
+    "city": "Cambridge",
+    "area": "centre",
+    "limit": 10
+   },
+   "name": "search_alternatives",
+   "type": "tool_use"
+  }
+ ],
+ "stop_reason": "tool_use",
+ "usage": {
+  "in": 251,
+  "out": 176,
+  "cache_read": 0,
+  "cache_write": 1450
+ },
+ "cost_usd": 0.011774,
+ "latency_ms": 2009
+}

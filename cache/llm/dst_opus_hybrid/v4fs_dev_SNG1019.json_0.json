@@ -1,0 +1,36 @@
+{
+ "text": "{\"reasoning\":\"Turn 0 sets internet yes and pricerange moderate; following the dataset examples, 'looking for a hotel with ...' is annotated as type hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+ "data": {
+  "reasoning": "Turn 0 sets internet yes and pricerange moderate; following the dataset examples, 'looking for a hotel with ...' is annotated as type hotel.",
+  "area": null,
+  "pricerange": "moderate",
+  "type": "hotel",
+  "stars": null,
+  "parking": null,
+  "internet": "yes",
+  "name": null,
+  "bookday": null,
+  "bookpeople": null,
+  "bookstay": null
+ },
+ "content": [
+  {
+   "signature": "CAQSkgkKEAgkGAI4AUIIdGhpbmtpbmcSDP3BQwrwnrVkcpOkjRoMS5VPSM4TZzVzmcXTIjBvpw8XQPBIjxcGZv3MRh6p/CC7jLX1G9YFhDuRzG/hsaTEOr68x+MxiwlK9QLMqtUqrwgyYp6RqauiPfeVzdzkmTeuHbQkwJ/xMI2/bnFDHHX6U462JxQV/6WarFLSRBBM6GQinKXYOBjnrvyWiha6rphUVqF4VsCh5x/lx44/9ImGUcFAD+60ZHCyE3o+exXs6wgkGn6R59AaCDMypg0IvLUqmEG3PbOKpYAJ8+4c/+OI2+tNbMmgnEemfH1Lxuxu1ppI3r/+euRMzKQmIx9qJDmOVSCbd/FxumExtdDsU9gRp6tUD5JbB/Da8ttREL7peN4DnyrhKZyXxj9ISfCPoTEQ0pADaxweKiGUaVVIERpvyu1+tvme1RPtkG3GJraHOFqFXNdqyae6xogll9sc+Rlz3hOlMO2Wq3iQ693aG6wQ/I+eQqyJ3+h2UFuI8nfTj+3NjG/mlrpIId2ZoIKkKj8wuxJC4dfzmWNgR86UAMY41s8XoOPpyqmZXkMx4xUIuQ0zRK0gy+OTFOHzohoHpP12P8tvOn7/m02y1eSjFl08dLzsnFZYT7M0ZhNUPMO9RXlep/L2QC5hM0yvbmPFLhytCPIgegJSr96X6OqW+Rkke6fdLbnq2jJ0c8x0e8DVMzjPQ9hBj+nx/qdnTU7WGK3uBvk3pGtTeBGUu9waE3L2S2eCT++2Voq+xActY6O5U3+xCt3N8+0ubnmjb05P5sglJuQHgotvRudSsFWvcPk9CgZCCbFI5+Z37FARNJIafl+yez6acnj6YGwai5MjdDAe3vKI2ec/c8RXMiQXy88rbJxmq72voyP0ug3aHdAdurCLroNb6pVuij/UHn0cW3X3DMQTFCK6x4etfOdhXQ5a8WN50r/+kiMFQviO5igvQZE+StJVaeABGnqhpXRt3Oz8vvBJ8IWwwq8PadWsRgS/ruI23T81WEW9bvmZEIBRL4f80VvwaPrZQLKRlA8e1x4+Ee2zdwMF9IQR7j2CtBW3fpVZpuuepBOkhLSQind+b+pJ7LAxYxs4eTqgEpDoRbGm47sARnLIMHcg7S8/6WcCqspeJAArdyjNV3MxCijuLmrTybRxwXoEDULmpgigVY268uaU1EobYD4rSe8C5RFnbke83WZuUOH3P4fan6DIwWMVfjKwOqrYzUYKPS49LJ3lgIwBTucm26rW8VH2jiuzJIkVfkn/FtDmcnBbzpb7fFiY0nQQv6pzxXpxG1NwDxYlYvzvhPZ8tR0K2QzU+JX0Ke8ftAaIoSKIeO61TsAXLd/+TZ4za72uzZ2xgDyJqiQXbeD2B3dNnYevVwTgmrdl9pRjP1DKAoSQga8Oe8P2wYnwyo3nL+rZIWi5j4AOHMFe89eCzoMZtAq6jL+ZEpxN0ndXPi5eVNqI+FLIq426dMEYO28hYWKC89M2C08bSgQLPNG4cYDzKjq7Dp74P+t6r2HAfYOUHAe4ILlB71lVRj1AiN0w7Jf1B7CcdEioWhMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "text": "{\"reasoning\":\"Turn 0 sets internet yes and pricerange moderate; following the dataset examples, 'looking for a hotel with ...' is annotated as type hotel.\",\"area\":null,\"pricerange\":\"moderate\",\"type\":\"hotel\",\"stars\":null,\"parking\":null,\"internet\":\"yes\",\"name\":null,\"bookday\":null,\"bookpeople\":null,\"bookstay\":null}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 130,
+  "out": 347,
+  "cache_read": 14389,
+  "cache_write": 0
+ },
+ "cost_usd": 0.010338,
+ "latency_ms": 4064
+}

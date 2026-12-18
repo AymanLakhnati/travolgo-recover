@@ -1,0 +1,31 @@
+{
+ "text": "{\"reasoning\":\"Turn0 guesthouse+parking; turn4 cheap (replacing expensive); turn6 wifi; turn8 accepts Alexander B&B, 8 people, 4 nights, Friday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+ "data": {
+  "reasoning": "Turn0 guesthouse+parking; turn4 cheap (replacing expensive); turn6 wifi; turn8 accepts Alexander B&B, 8 people, 4 nights, Friday.",
+  "area": null,
+  "pricerange": "cheap",
+  "type": "guesthouse",
+  "stars": null,
+  "parking": "yes",
+  "internet": "yes",
+  "name": "alexander bed and breakfast",
+  "bookday": "friday",
+  "bookpeople": "8",
+  "bookstay": "4"
+ },
+ "content": [
+  {
+   "text": "{\"reasoning\":\"Turn0 guesthouse+parking; turn4 cheap (replacing expensive); turn6 wifi; turn8 accepts Alexander B&B, 8 people, 4 nights, Friday.\",\"area\":null,\"pricerange\":\"cheap\",\"type\":\"guesthouse\",\"stars\":null,\"parking\":\"yes\",\"internet\":\"yes\",\"name\":\"alexander bed and breakfast\",\"bookday\":\"friday\",\"bookpeople\":\"8\",\"bookstay\":\"4\"}",
+   "type": "text"
+  }
+ ],
+ "stop_reason": "end_turn",
+ "usage": {
+  "in": 598,
+  "out": 162,
+  "cache_read": 2736,
+  "cache_write": 0
+ },
+ "cost_usd": 0.006179,
+ "latency_ms": 2091
+}
