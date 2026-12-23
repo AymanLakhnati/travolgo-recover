@@ -14,6 +14,7 @@ Conversation intelligence and win-back for abandoned WhatsApp booking chats. Bui
 | **Beat this price** | Upload a competitor screenshot; Claude vision extracts hotel, dates and price; the agent counters from our inventory, and says so honestly when the cap doesn't allow a match. |
 | **Bot coach** | Clusters failure reasons (TF-IDF + KMeans), proposes a system-prompt patch for the top 3 clusters and re-simulates 10 failed chats before/after. |
 | **Live mode** | "Simulate new chat" streams a chat over SSE, then a live autopsy reasoning step by step. |
+| **MCP server** | Use Recover from Claude or another MCP client: find lost bookings, price offers and save drafts for approval. It cannot approve or send. See [docs/MCP.md](docs/MCP.md). |
 | **DEMO_MODE=1** | Replays cached model outputs. Zero API calls, no key needed. |
 
 ## Claude + rules (hybrid engine)
