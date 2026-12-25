@@ -105,7 +105,14 @@ run.bat          # Windows: creates venv, installs, starts API :8000 + UI :3000
 ```
 or `make setup`, then `make api` and `make ui`. Copy `.env.example` to `.env`; default is `DEMO_MODE=1`. Set `DEMO_MODE=0` plus `ANTHROPIC_API_KEY` for live model calls.
 
-Tests: `make test` (115 pytest: discount cap, schemas, revenue math, DEMO_MODE replay, data), `make e2e` (6 Playwright smoke tests on fixtures), `make e2e-real` (6 on the real API; run the API with DEMO_MODE=1).
+Backend tests, with the virtualenv active (no API key and no model call needed):
+```
+python -m pip install -r backend/requirements.txt
+cd backend && python -m pytest tests -q
+```
+GitHub Actions runs them on every push and pull request, plus the frontend type check and build (`.github/workflows/ci.yml`).
+
+Shortcuts: `make test` (210 pytest: discount cap, schemas, revenue math, DEMO_MODE replay, data), `make e2e` (6 Playwright smoke tests on fixtures), `make e2e-real` (6 on the real API; run the API with DEMO_MODE=1).
 
 ## Results
 **All money is in UAE dirhams (AED).** The product serves only the real MultiWOZ 2.2 data (132 dialogues, 90 booked, 42 not): **21,855 AED** at stake (assumed rates), **8,190 AED** recoverability-weighted. By root cause: missing info 10,695 AED (24 dialogues), no availability / poor alternatives 8,463 AED (11), bot misunderstanding 1,302 AED (4), trust or safety 930 AED (2), slow or no reply 465 AED (1). `scripts/convert_to_aed.py` moved the stored figures from the old 12.5 MAD/GBP basis (idempotent).
