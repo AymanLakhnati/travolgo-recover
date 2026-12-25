@@ -85,6 +85,19 @@ async def test_message_that_promises_more_is_rejected(db):
     assert row(db, args["conversation_id"]) == before
 
 
+async def test_free_extras_come_from_the_hotel_record(db):
+    async with connect(db) as c:
+        args = await priced(c)
+        hotels = (await ok(c, "search_hotels", limit=10))["hotels"]
+        hotel = next(h for h in hotels if h["internet"] and not h["parking"])
+        o = await ok(c, "make_offer", hotel_id=hotel["id"], nights=2)
+        assert o["free_perks"] == ["free wifi"]
+        text = f"Hi! {o['hotel_name']} is AED {o['nightly_aed']} a night, with free wifi"
+        args.update(hotel_id=hotel["id"], message=text + " and free parking.")
+        assert "parking" in await fails(c, "save_draft", **args)
+        await ok(c, "save_draft", **{**args, "message": text + "."})
+
+
 @pytest.mark.parametrize("change", ["status='approved'", "status='sent'", "edited_body='Edited by a person'"])
 async def test_human_decisions_are_never_overwritten(db, change):
     async with connect(db) as c:

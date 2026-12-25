@@ -33,7 +33,7 @@ from app.models import Autopsy, Conversation, Message, WinbackDraft  # noqa: E40
 from app.services import winback as W  # noqa: E402
 from app.services.draft_guard import MAX_WORDS, check_message  # noqa: E402
 from app.tools import offers as T  # noqa: E402
-from app.tools.inventory import CAMBRIDGE_ID_MIN  # noqa: E402
+from app.tools.inventory import CAMBRIDGE_ID_MIN, get_hotel  # noqa: E402
 
 init_db()
 
@@ -71,7 +71,7 @@ def _offer(hotel_id: int, nights: int, discount_pct: float) -> dict:
     offer = T.make_offer(hotel_id, nights, discount_pct)
     if "error" in offer:
         raise ToolError(f"{offer['error']}. Use search_hotels to get valid ids.")
-    return offer
+    return {**offer, "free_perks": [t for t in get_hotel(hotel_id)["tags"] if t.startswith("free ")]}
 
 
 def _draft(s: Session, conv_id: int) -> Optional[WinbackDraft]:
@@ -137,7 +137,8 @@ def search_hotels(
 def make_offer(hotel_id: HotelId, nights: Nights, discount_pct: Discount = 0) -> dict[str, Any]:
     """Price a stay. This is the only source of prices you may quote. Nothing is saved or sent.
 
-    If capped is true, the server lowered your discount: quote discount_pct_applied, never what you asked for."""
+    If capped is true, the server lowered your discount: quote discount_pct_applied, never what you asked for.
+    free_perks lists the only extras you may call free or included."""
     return _offer(hotel_id, nights, discount_pct)
 
 
@@ -151,8 +152,8 @@ def save_draft(
 ) -> dict[str, Any]:
     """Save a win-back message to the approval inbox. It is NOT sent: a person must approve it first.
 
-    The server prices the offer again and rejects the message if its numbers don't match. Replaces an earlier
-    unapproved draft for the same chat, but never one a person has edited, approved or sent."""
+    The server prices the offer again and rejects the message if its prices, discounts or free extras don't match.
+    Replaces an earlier unapproved draft for the same chat, but never one a person has edited, approved or sent."""
     message = message.strip()
     with Session(engine) as s:
         conv, _ = _lead(s, conversation_id)
@@ -179,6 +180,7 @@ def policy() -> str:
     return (f"Maximum discount: {T.effective_cap_pct():g}%. Higher requests are lowered to this.\n"
             f"Maximum message length: {MAX_WORDS} words.\n"
             "Every AED amount and percentage in a draft must match an offer priced by the server.\n"
+            "Extras may be called free or included only if they are in the offer's free_perks.\n"
             "Drafts need a person's approval. This server cannot approve or send.\n")
 
 
